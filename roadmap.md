@@ -209,4 +209,4 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 - [ ] DOB in enquiry, booking and self check-in forms
 - [ ] Check-in page: fetch paid booking by mobile + DOB (no OTP), then selfie + Aadhaar per guest
 - [ ] Folio redesign around arrival/check-in workflow; add/remove group guests
-- [ ] Publish
+- [ ] Publish (only after all v2 items above are done — owner decision)
