@@ -21,6 +21,7 @@ import { openWhatsAppDirectly } from '@/utils/privacyCompliantWhatsApp';
 import { LIVE_PROPERTY, sendLiveStage } from '@/booking/liveStage';
 import BreakfastPicker, { picksToList } from './BreakfastPicker';
 import { breakfastItem } from '@/data/breakfastMenu';
+import { enquiryAvailabilityProblem } from '@/booking/enquiryAvailability';
 
 import { QuoteInputs, XtDialog, date, longDate, nightsLabel, type Cart, type EngineMode, type Line, type QuoteData } from './stayShared';
 
@@ -82,12 +83,15 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
   };
 
   /** Enquiry mode: open WhatsApp on the guest's click with everything filled in. */
-  const sendEnquiry = () => {
+  const sendEnquiry = async () => {
     if (!quote) return;
-    const tab = window.open('', '_blank');
+    const problem = enquiryAvailabilityProblem({ checkIn: result.checkIn, checkOut: result.checkOut, guests: totalGuests, rooms }, result.rooms, quoteInputs.sheet ?? {});
+    if (problem) { setMsg(problem); return; }
+    setBusy(true);
+    setMsg('');
     const reference = localEnquiryRef();
     const source = bookingPageSource();
-    const roomsText = lines.map((l) => `${l.units}× ${l.room!.name} (${formatInr(l.room!.fromRate)}/night plus GST)`).join(', ');
+    const roomsText = lines.map((l) => l.room ? `${l.units}× ${l.room.name} (${formatInr(l.room.fromRate)}/night plus GST)` : '').filter(Boolean).join(', ');
     const extras = [
       `Lead guest: ${guest.gender}, ${nationality}`,
       breakfast.length > 0 && `TAB Bistro breakfast each morning: ${breakfast.map((b) => `${b.qty} × ${breakfastItem(b.item)?.name ?? b.item}`).join(', ')}`,
@@ -100,18 +104,18 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
       totalPrice: Math.round(quote.quote.total / 100), guestName: guest.name, email: guest.email, phone: guest.phone,
       specialRequests: extras, reference, source,
     });
+    const saved = await recordEnquiryFn({ data: {
+      reference, kind: 'stay', name: guest.name.trim(), phone: guest.phone.trim(), checkIn: result.checkIn, checkOut: result.checkOut,
+      guests: totalGuests, rooms, summary: [roomsText, extras].join(' | ').slice(0, 1500), estimate: Math.round(quote.quote.total / 100),
+    } }).catch(() => ({ saved: false, reason: 'The enquiry could not be saved. Please try again.' }));
+    setBusy(false);
+    if (!saved.saved) { setMsg(saved.reason === 'rate-limited' ? 'Too many requests. Please contact the desk.' : saved.reason ?? 'The enquiry could not be saved. Please try again.'); return; }
     try {
       trackBookingStart(lines[0]?.room?.name ?? 'Multiple', Math.round(quote.quote.total / 100), result.checkIn, result.checkOut, lines.reduce((s, l) => s + l.units, 0));
     } catch { /* analytics is optional */ }
-    const url = `https://wa.me/918837317070?text=${encodeURIComponent(message)}`;
-    if (tab && !tab.closed) { tab.opener = null; tab.location.href = url; } else openWhatsAppDirectly(message);
     setSentRef(reference);
     sendLiveStage(LIVE_PROPERTY.hostel, 'contacted', reference);
-    // Copy to the console inbox after WhatsApp has opened; never waits on or reports to the guest.
-    void recordEnquiryFn({ data: {
-      reference, kind: 'stay', name: guest.name.trim(), phone: guest.phone.trim(), checkIn: result.checkIn, checkOut: result.checkOut,
-      guests: totalGuests, summary: [roomsText, extras].join(' | ').slice(0, 1500), estimate: Math.round(quote.quote.total / 100),
-    } }).catch(() => undefined);
+    window.location.assign(`https://wa.me/918837317070?text=${encodeURIComponent(message)}`);
   };
 
   const whatsapp = () => openWhatsAppDirectly(
@@ -241,7 +245,7 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
             {!enquiry && <BotCheck onToken={setBotToken} onRequired={setBotRequired} />}
             <button type="submit" className="mt-2 flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full bg-xt-crimson font-bold text-white hover:bg-[#B52B4E] disabled:cursor-not-allowed disabled:opacity-40" disabled={busy || !quote || !ready}>
               {enquiry ? <MessageCircle className="h-4 w-4" aria-hidden /> : <ShieldCheck className="h-4 w-4" aria-hidden />}
-              {enquiry ? 'Send enquiry on WhatsApp' : busy ? 'Opening payment…' : quote ? `Confirm & pay ${formatInr(quote.advanceCharge.payable)}` : 'Confirm & pay'}
+              {busy ? enquiry ? 'Checking availability…' : 'Opening payment…' : enquiry ? 'Send enquiry on WhatsApp' : quote ? `Confirm & pay ${formatInr(quote.advanceCharge.payable)}` : 'Confirm & pay'}
             </button>
             {sentRef && (
               <p className="rounded-2xl bg-xt-slate p-3 text-sm" role="status">

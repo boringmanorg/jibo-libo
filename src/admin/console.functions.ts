@@ -339,23 +339,18 @@ export const allocateCheckInRooms = createServerFn({ method: 'POST' })
     const allocs = (others ?? []).map((o: any) => ({ id: o.id, roomTypeId: o.allocated_room_type_id, units: o.allocated_units ?? [], checkIn: o.check_in_date, checkOut: o.check_out_date }));
     validateAllocation({ roomTypeId: data.roomTypeId, units: data.units, guests: Number(row.total_guests), checkIn: row.check_in_date, checkOut: data.checkOut }, allocs, row.id);
     const affected: { propertyId: string; unitTypeId: string }[] = [{ propertyId: HOSTEL_ID, unitTypeId: data.roomTypeId }];
-    if (row.allocation_override_id) {
-      await ctx.supabase.from('console_inventory_overrides').delete().eq('id', row.allocation_override_id);
-      if (row.allocated_room_type_id && row.allocated_room_type_id !== data.roomTypeId) affected.push({ propertyId: HOSTEL_ID, unitTypeId: row.allocated_room_type_id });
-    }
+    if (row.allocated_room_type_id && row.allocated_room_type_id !== data.roomTypeId) affected.push({ propertyId: HOSTEL_ID, unitTypeId: row.allocated_room_type_id });
     const units = [...new Set(data.units)];
     const { ENGINE_ROOM_ID } = await import('@/data/publicRates');
+    const { findRoomType } = await import('@/booking/catalogue');
+    const room = findRoomType(data.roomTypeId);
+    if (!room) throw new Error('Unknown room type.');
     const consoleId = Object.entries(ENGINE_ROOM_ID).find(([, e]) => e === data.roomTypeId)?.[0] ?? data.roomTypeId;
-    const { data: hold, error } = await ctx.supabase.from('console_inventory_overrides').insert({
-      property_id: HOSTEL_ID, unit_type_id: consoleId, start_date: row.check_in_date, end_date: lastNight(data.checkOut),
-      state: 'blocked', units: units.length, reason: `Check-in ${row.guest_name} · ${units.join(', ')}`,
-    }).select('id').single();
-    if (error || !hold) throw new Error('Could not hold the rooms. Nothing was changed.');
-    const { error: upd } = await ctx.supabase.from('be_self_check_ins').update({
-      check_out_date: data.checkOut, allocated_room_type_id: data.roomTypeId, allocated_units: units,
-      allocation_override_id: hold.id, allocated_at: new Date().toISOString(), status: 'checked_in',
-    }).eq('id', row.id);
-    if (upd) { await ctx.supabase.from('console_inventory_overrides').delete().eq('id', hold.id); throw new Error('Could not save the allocation.'); }
+    const { getServiceClient } = await import('./serviceClient.server');
+    const service = getServiceClient();
+    if (!service) throw new Error('Room allocation is temporarily unavailable.');
+    const { error } = await service.rpc('be_commit_checkin_allocation', { p_id: row.id, p_engine: room.id, p_console: consoleId, p_units: units, p_checkout: data.checkOut, p_capacity: room.units, p_actor: ctx.userId });
+    if (error) throw new Error(error.code === 'P0001' ? error.message : 'Could not save the allocation. Nothing was changed.');
     await audit(ctx, 'checkin.allocate', { id: row.id, roomTypeId: data.roomTypeId, units, checkOut: data.checkOut });
     const prevEnd = row.check_out_date && row.check_out_date > data.checkOut ? row.check_out_date : data.checkOut;
     const channel = await channelAfterClosure(affected, row.check_in_date, lastNight(prevEnd));
@@ -371,8 +366,11 @@ export const releaseCheckInRooms = createServerFn({ method: 'POST' })
     const { data: row } = await ctx.supabase.from('be_self_check_ins').select('*').eq('id', data.id).maybeSingle();
     if (!row) throw new Error('Check-in not found.');
     assertDeskScope(context, row.property_id);
-    if (row.allocation_override_id) await ctx.supabase.from('console_inventory_overrides').delete().eq('id', row.allocation_override_id);
-    await ctx.supabase.from('be_self_check_ins').update({ allocated_room_type_id: null, allocated_units: [], allocation_override_id: null, allocated_at: null }).eq('id', row.id);
+    const { getServiceClient } = await import('./serviceClient.server');
+    const service = getServiceClient();
+    if (!service) throw new Error('Room release is temporarily unavailable.');
+    const { error } = await service.rpc('be_release_checkin_allocation', { p_id: row.id });
+    if (error) throw new Error('Could not release the rooms. Nothing was changed.');
     await audit(ctx, 'checkin.release', { id: row.id });
     const channel = row.allocated_room_type_id && row.check_out_date
       ? await channelAfterClosure([{ propertyId: HOSTEL_ID, unitTypeId: row.allocated_room_type_id }], row.check_in_date, lastNight(row.check_out_date)) : null;

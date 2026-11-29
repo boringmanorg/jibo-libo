@@ -1168,6 +1168,7 @@ export type Database = {
           id: string
           kind: string
           reference: string
+          room_selections: Json
           status: string
           summary: string
           updated_at: string
@@ -1185,6 +1186,7 @@ export type Database = {
           id?: string
           kind: string
           reference: string
+          room_selections?: Json
           status?: string
           summary: string
           updated_at?: string
@@ -1202,6 +1204,7 @@ export type Database = {
           id?: string
           kind?: string
           reference?: string
+          room_selections?: Json
           status?: string
           summary?: string
           updated_at?: string
@@ -3108,6 +3111,7 @@ export type Database = {
           pms_status: string
           property_id: string
           reason: string | null
+          reservation_reference: string | null
           start_date: string
           state: string
           unit_type_id: string
@@ -3122,6 +3126,7 @@ export type Database = {
           pms_status?: string
           property_id: string
           reason?: string | null
+          reservation_reference?: string | null
           start_date: string
           state: string
           unit_type_id: string
@@ -3136,6 +3141,7 @@ export type Database = {
           pms_status?: string
           property_id?: string
           reason?: string | null
+          reservation_reference?: string | null
           start_date?: string
           state?: string
           unit_type_id?: string
@@ -7401,6 +7407,30 @@ export type Database = {
         Args: { p_property_id: string }
         Returns: boolean
       }
+      be_commit_checkin_allocation: {
+        Args: {
+          p_actor: string
+          p_capacity: number
+          p_checkout: string
+          p_console: string
+          p_engine: string
+          p_id: string
+          p_units: string[]
+        }
+        Returns: string
+      }
+      be_inventory_free: {
+        Args: {
+          p_capacity: number
+          p_console: string
+          p_engine: string
+          p_exclude?: string[]
+          p_from: string
+          p_reference?: string
+          p_to: string
+        }
+        Returns: number
+      }
       be_is_checkin_staff: { Args: never; Returns: boolean }
       be_is_console_admin: { Args: never; Returns: boolean }
       be_live_funnel: {
@@ -7428,6 +7458,10 @@ export type Database = {
       be_next_invoice_seq: {
         Args: { p_fy: string; p_kind: string }
         Returns: number
+      }
+      be_release_checkin_allocation: {
+        Args: { p_id: string }
+        Returns: undefined
       }
       be_sheet_publish: {
         Args: { p_rows: Json; p_version: number }

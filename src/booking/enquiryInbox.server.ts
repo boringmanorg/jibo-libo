@@ -3,6 +3,7 @@
  * WhatsApp opens, so a slow or paused database never holds the guest. Server only.
  */
 import { createHash } from 'node:crypto';
+import type { EnquiryRoom } from './enquiryAvailability';
 
 export interface EnquiryInput {
   reference: string;
@@ -14,6 +15,7 @@ export interface EnquiryInput {
   guests: number;
   summary: string;
   estimate: number;
+  rooms?: EnquiryRoom[];
 }
 
 /** At most this many enquiries per visitor per hour reach the inbox (stops a script filling it). */
@@ -33,6 +35,7 @@ export async function recordEnquiry(db: any, input: EnquiryInput, ip: string | u
     reference: input.reference, kind: input.kind, guest_name: input.name, guest_phone: input.phone,
     check_in: input.checkIn, check_out: input.checkOut, guests: input.guests, summary: input.summary,
     estimate_rupees: Math.round(input.estimate), visitor_hash: hash,
+    room_selections: input.rooms ?? [],
   });
   return error ? { saved: false, reason: 'db' } : { saved: true };
 }

@@ -344,6 +344,13 @@
       "when": 1795878180319,
       "tag": "0048_live_funnel_counts",
       "breakpoints": true
+    },
+    {
+      "idx": 49,
+      "version": "7",
+      "when": 1795923048287,
+      "tag": "0049_sales_room_reservations",
+      "breakpoints": true
     }
   ]
 }

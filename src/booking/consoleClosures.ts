@@ -22,6 +22,8 @@ export interface ClosureRow {
   units: number | null;
   /** When the row was made (ISO), so a later opening wins over an earlier block. */
   at: string;
+  /** Guest reservations cannot be cancelled by an ordinary manual opening. */
+  reserved?: boolean;
 }
 
 const engineId = (unit: string) => ENGINE_ROOM_ID[unit] ?? unit;
@@ -35,7 +37,7 @@ export function closedUnits(rows: ClosureRow[], roomTypeId: string, night: IsoDa
   let closed = 0;
   for (const b of mine) {
     if (b.state !== 'blocked') continue;
-    if (opens.some((o) => o.at > b.at)) continue;
+    if (!b.reserved && opens.some((o) => o.at > b.at)) continue;
     closed += b.units ?? Infinity;
   }
   return closed;
@@ -52,5 +54,5 @@ export function closureFromRow(row: Record<string, unknown>): ClosureRow | null 
   const end = typeof row.end_date === 'string' ? row.end_date.slice(0, 10) : null;
   if (!state || !start || !end || typeof row.unit_type_id !== 'string') return null;
   const units = typeof row.units === 'number' && row.units > 0 ? row.units : null;
-  return { unit: row.unit_type_id, start, end, state, units, at: String(row.created_at ?? '') };
+  return { unit: row.unit_type_id, start, end, state, units, at: String(row.created_at ?? ''), ...(row.reservation_reference ? { reserved: true } : {}) };
 }

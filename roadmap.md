@@ -1,5 +1,12 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Fresh start and room-aware guest operations — 29 November 2026
+- [x] Remove existing test enquiries, sales invoices and payment records without resetting invoice numbers or property settings.
+- [ ] Recheck every selected hostel room and stay night before saving an enquiry or opening WhatsApp.
+- [ ] Reserve invoice rooms immediately and transfer to staff allocation atomically without double-counting.
+- [ ] Show arrivals, in-house guests and departures on Today and selected inventory dates, property/room scoped.
+- [ ] Run rule tests and verify the guest and staff flows; remove verification records afterwards.
+
 ## Console revamp, Guest Folio and audit fixes — 28 November 2026
 - [x] Camp channel setup: add the ₹700 per-person bed space next to the tent.
 - [x] Live insights: owner-triggered clean-up of entries older than 90 days.

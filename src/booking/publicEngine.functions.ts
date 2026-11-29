@@ -102,8 +102,7 @@ export const getBotCheckConfigFn = createServerFn({ method: 'GET' }).handler(asy
 });
 
 /**
- * Copies a guest's enquiry into the console inbox. The guest has already been sent to WhatsApp;
- * this never blocks them and never reports an error to them.
+ * Saves the enquiry before WhatsApp opens; hostel room availability is checked again server-side.
  */
 export const recordEnquiryFn = createServerFn({ method: 'POST' })
   .inputValidator(z.object({
@@ -115,15 +114,33 @@ export const recordEnquiryFn = createServerFn({ method: 'POST' })
     guests: z.number().int().min(1).max(60),
     summary: z.string().trim().min(1).max(1500),
     estimate: z.number().min(0).max(10_000_000),
+    rooms: rooms.optional(),
   }))
   .handler(async ({ data }) => {
     const { recordEnquiry } = await import('./enquiryInbox.server');
     const req = getRequest();
     const ip = req?.headers.get('cf-connecting-ip') ?? req?.headers.get('x-forwarded-for')?.split(',').pop()?.trim() ?? undefined;
     try {
-      return await recordEnquiry((await deps()).db, data, ip);
+      const d = await deps();
+      if (!d.db) return { saved: false, reason: 'Availability is temporarily unavailable. Please try again.' };
+      if (data.kind === 'stay') {
+        const core = await import('./publicEngine.core');
+        const { staticSearch } = await import('./staticSearch');
+        const { enquiryAvailabilityProblem } = await import('./enquiryAvailability');
+        const { checkIn, checkOut } = core.validateDates(data.checkIn, data.checkOut, d.now);
+        const [sheet, profile] = await Promise.all([
+          core.loadSheetAvailability(d),
+          d.db.from('be_property_profiles').select('hidden_room_types').eq('property_id', 'XTSY-SHL-HOSTEL').maybeSingle(),
+        ]);
+        if (profile.error) return { saved: false, reason: 'Availability could not be checked. Please try again.' };
+        const closures = await core.loadClosures(d, sheet);
+        const search = staticSearch(checkIn, checkOut, {}, closures, sheet, d.now);
+        const problem = enquiryAvailabilityProblem({ ...data, rooms: data.rooms ?? [] }, search.rooms, sheet, profile.data?.hidden_room_types ?? [], d.now);
+        if (problem) return { saved: false, reason: problem };
+      }
+      return await recordEnquiry(d.db, data, ip);
     } catch {
-      return { saved: false, reason: 'error' };
+      return { saved: false, reason: 'The enquiry could not be saved. Please check the dates and try again.' };
     }
   });
 

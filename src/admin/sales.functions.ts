@@ -11,7 +11,7 @@ const uuid = z.string().uuid();
 const todayIndia = () => new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
 
 async function enquiry(ctx: Ctx, id: string) {
-  const { data } = await ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,summary,estimate_rupees,status').eq('id', id).maybeSingle();
+  const { data } = await ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,summary,estimate_rupees,status,room_selections').eq('id', id).maybeSingle();
   if (!data) throw new Error('Enquiry not found.');
   const propertyId = propertyForKind(data.kind);
   assertPropertyScope(ctx.isSuperAdmin, propertyId);
@@ -79,7 +79,7 @@ export const issueSalesInvoice = createServerFn({ method: 'POST' })
       ctx.supabase.from('be_property_invoice_profiles').select('legal_name,gst_registered,gstin,business_address,state_code,sac_code').eq('property_id', e.propertyId).maybeSingle(),
       ctx.supabase.from('be_sales_payments').select('amount_rupees,method,paid_on,note').eq('enquiry_id', e.id).order('paid_on'),
       ctx.supabase.from('be_sales_invoices').select('id').eq('enquiry_id', e.id).maybeSingle(),
-      ctx.supabase.from('be_self_check_ins').select('guest_name,phone,email,city,state,country,total_guests,purpose,check_in_date,check_in_time,check_out_date,check_out_time,allocated_units').eq('booking_reference', e.reference).order('created_at', { ascending: false }).limit(1),
+      ctx.supabase.from('be_self_check_ins').select('guest_name,phone,email,city,state,country,total_guests,purpose,check_in_date,check_in_time,check_out_date,check_out_time,allocated_units').eq('property_id', e.propertyId).eq('booking_reference', e.reference).order('created_at', { ascending: false }).limit(1),
     ]);
     if (!biz.data || String(biz.data.legal_name ?? '').trim().length < 3) throw new Error('Save this property’s legal name and address first.');
     const registered = !!biz.data.gst_registered;
@@ -88,6 +88,16 @@ export const issueSalesInvoice = createServerFn({ method: 'POST' })
     const payments = (pays.data ?? []).map((p) => ({ amount: Number(p.amount_rupees), method: p.method as SalesPayment['method'], paidOn: p.paid_on, note: p.note ?? '' }));
     const blocker = invoiceBlocker({ status: e.status, kind: e.kind, payments: payments.length, gstRegistered: !!biz.data.gst_registered, hasInvoice: !!existing.data, lines });
     if (blocker) throw new Error(blocker);
+    const { z } = await import('zod');
+    const { findRoomType } = await import('@/booking/catalogue');
+    const { ENGINE_ROOM_ID } = await import('@/data/publicRates');
+    const selected = z.array(z.object({ roomTypeId: z.string(), units: z.number().int().positive(), guests: z.number().int().positive() })).parse(e.room_selections);
+    const roomSelections = selected.map((r) => {
+      const room = findRoomType(r.roomTypeId);
+      if (!room || r.units > room.units || r.guests > r.units * room.maxGuestsPerUnit) throw new Error('Check the booked room types and guest counts.');
+      return { ...r, capacity: room.units, consoleUnitId: Object.entries(ENGINE_ROOM_ID).find(([, id]) => id === room.id)?.[0] ?? room.id };
+    });
+    if (e.kind === 'stay' && !roomSelections.length) throw new Error('Choose the booked room types before issuing this invoice.');
     const { getServiceClient } = await import('./serviceClient.server');
     const { financialYear, invoiceNumber } = await import('@/booking/invoiceNumber');
     const fy = financialYear(todayIndia());
@@ -103,11 +113,11 @@ export const issueSalesInvoice = createServerFn({ method: 'POST' })
       address: c ? [c.city, c.state, c.country].filter(Boolean).join(', ') : '', guests: c?.total_guests ?? e.guests, purpose: c?.purpose ?? '',
       checkIn: e.check_in, checkOut: e.check_out, arrival: c ? `${c.check_in_date} ${String(c.check_in_time ?? '').slice(0, 5)}` : '',
       departure: c?.check_out_date ? `${c.check_out_date} ${String(c.check_out_time ?? '').slice(0, 5)}` : '', rooms: (c?.allocated_units ?? []) as string[],
-      lines, payments, ...folioTotals(lines, payments), ...(registered ? { gst: gstBreakdown(lines) } : {}),
+      lines, payments, roomSelections, ...folioTotals(lines, payments), ...(registered ? { gst: gstBreakdown(lines) } : {}),
     };
     const business = { legalName: biz.data.legal_name, gstRegistered: registered, gstin: registered ? String(biz.data.gstin).trim().toUpperCase() : '', address: biz.data.business_address ?? '', stateCode: biz.data.state_code ?? '17', sacCode: biz.data.sac_code ?? '996311' };
     const ins = await ctx.supabase.from('be_sales_invoices').insert({ enquiry_id: e.id, property_id: e.propertyId, kind, fy, seq: seq.data, number, folio: folio as unknown as Json, business_snapshot: business as unknown as Json, total_rupees: folio.total, issued_by: ctx.userId }).select('id').single();
-    if (ins.error) throw new Error(ins.error.code === '23505' ? 'This booking already has an invoice.' : 'Could not save the invoice.');
+    if (ins.error) throw new Error(ins.error.code === '23505' ? 'This booking already has an invoice.' : ins.error.code === 'P0001' ? 'The selected room type is no longer available for every booked night. Check Inventory before invoicing.' : 'Could not save the invoice.');
     return { id: ins.data.id as string, number };
   });
 
