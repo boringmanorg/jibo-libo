@@ -8,6 +8,7 @@ import { toast } from 'sonner';
 import { PageHead, Panel } from '@/admin/components/ConsoleBits';
 import { getCheckInDocumentFn, listCheckInsFn } from '@/checkin/checkIn.functions';
 import { AllocationPanel } from '@/admin/components/AllocationPanel';
+import { LinkBookingPicker } from '@/admin/components/LinkBookingPicker';
 import { CHECK_IN_PROPERTIES, roomPreferences, type CheckInPropertyId } from '@/checkin/checkInModel';
 import { useConsoleAccess, useConsoleProperty, useConsoleScope } from '@/admin/consoleScope';
 import { checkInUrl } from '@/admin/consoleProperties';
@@ -163,6 +164,7 @@ function CheckInDesk() {
             <div><dt className="font-bold text-xt-ink">Email</dt><dd className="break-all text-xt-mute"><a className="inline-flex min-h-[48px] items-center underline" href={`mailto:${r.email}`}>{r.email}</a></dd></div>
             <div><dt className="font-bold text-xt-ink">Traveller type</dt><dd className="text-xt-mute">{r.isInternational ? 'International · passport and visa' : 'Domestic · national ID'}</dd></div>
           </dl>
+          {!r.bookingReference && <LinkBookingPicker id={r.id} />}
           {r.propertyId === 'XTSY-SHL-HOSTEL'
             ? <AllocationPanel row={r} all={q.data ?? []} />
             : <div className="mt-4 rounded-2xl bg-xt-cream p-4 text-sm"><span className="font-bold text-xt-ink">Guest chose:</span> <span className="text-xt-mute">{roomName(r.propertyId, r.roomTypeId)}. Camp tents are arranged on WhatsApp.</span></div>}

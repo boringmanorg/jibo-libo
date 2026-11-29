@@ -377,6 +377,54 @@ export const releaseCheckInRooms = createServerFn({ method: 'POST' })
     return { ok: true, channel };
   });
 
+/** Confirmed bookings a reference-less self check-in could belong to: phone match first, then nearest arrival date. */
+export const checkInBookingCandidates = createServerFn({ method: 'POST' })
+  .middleware([requireCheckInStaff])
+  .inputValidator(z.object({ id: z.string().uuid(), q: z.string().trim().max(60).optional() }))
+  .handler(async ({ data, context }): Promise<{ reference: string; guestName: string; phoneTail: string; checkIn: string; checkOut: string; guests: number; phoneMatch: boolean }[]> => {
+    const ctx = context as Ctx;
+    const { data: row } = await ctx.supabase.from('be_self_check_ins').select('id,property_id,phone,check_in_date').eq('id', data.id).maybeSingle();
+    if (!row) throw new Error('Check-in not found.');
+    assertDeskScope(context, row.property_id);
+    const kind = row.property_id === 'XTSY-SHN-CAMP' ? 'camp' : 'stay';
+    const shift = (d: string, n: number) => { const x = new Date(`${d}T00:00:00Z`); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+    const term = (data.q ?? '').replace(/[%,()*]/g, '').trim();
+    let q = ctx.supabase.from('be_enquiries').select('reference,guest_name,guest_phone,check_in,check_out,guests,cancellation').eq('kind', kind).eq('status', 'confirmed').order('check_in').limit(40);
+    q = term ? q.or(`reference.ilike.%${term}%,guest_name.ilike.%${term}%,guest_phone.ilike.%${term}%`) : q.gte('check_in', shift(row.check_in_date, -7)).lte('check_in', shift(row.check_in_date, 7));
+    const { data: list, error } = await q;
+    if (error) throw new Error('Could not load bookings.');
+    const refs = (list ?? []).map((e: any) => e.reference);
+    const { data: used } = refs.length ? await ctx.supabase.from('be_self_check_ins').select('booking_reference').eq('property_id', row.property_id).in('booking_reference', refs) : { data: [] };
+    const taken = new Set((used ?? []).map((u: any) => u.booking_reference));
+    const tail = (p: string) => String(p ?? '').replace(/\D/g, '').slice(-10);
+    const day = (d: string) => Math.abs(Date.parse(d) - Date.parse(row.check_in_date));
+    return (list ?? []).filter((e: any) => !e.cancellation && !taken.has(e.reference))
+      .map((e: any) => ({ reference: e.reference as string, guestName: e.guest_name as string, phoneTail: tail(e.guest_phone).slice(-4), checkIn: e.check_in as string, checkOut: e.check_out as string, guests: Number(e.guests), phoneMatch: !!tail(row.phone) && tail(e.guest_phone) === tail(row.phone) }))
+      .sort((a: any, b: any) => Number(b.phoneMatch) - Number(a.phoneMatch) || day(a.checkIn) - day(b.checkIn)).slice(0, 15);
+  });
+
+/** Desk links a self check-in that arrived without a reference to a confirmed booking of the same property. */
+export const linkCheckInBooking = createServerFn({ method: 'POST' })
+  .middleware([requireCheckInStaff])
+  .inputValidator(z.object({ id: z.string().uuid(), reference: z.string().trim().min(4).max(40) }))
+  .handler(async ({ data, context }) => {
+    const ctx = context as Ctx;
+    const { data: row } = await ctx.supabase.from('be_self_check_ins').select('id,property_id,booking_reference').eq('id', data.id).maybeSingle();
+    if (!row) throw new Error('Check-in not found.');
+    assertDeskScope(context, row.property_id);
+    if (row.booking_reference) throw new Error('This check-in is already linked to a booking.');
+    const reference = data.reference.toUpperCase();
+    const kind = row.property_id === 'XTSY-SHN-CAMP' ? 'camp' : 'stay';
+    const { data: e } = await ctx.supabase.from('be_enquiries').select('reference,status,cancellation').eq('kind', kind).eq('reference', reference).maybeSingle();
+    if (!e || e.status !== 'confirmed' || e.cancellation) throw new Error('Only an active confirmed booking of this property can be linked.');
+    const { count } = await ctx.supabase.from('be_self_check_ins').select('id', { count: 'exact', head: true }).eq('property_id', row.property_id).eq('booking_reference', reference);
+    if ((count ?? 0) > 0) throw new Error('Another check-in is already linked to this booking.');
+    const { data: done, error } = await ctx.supabase.from('be_self_check_ins').update({ booking_reference: reference }).eq('id', row.id).is('booking_reference', null).select('id');
+    if (error || !done?.length) throw new Error('Could not link the booking. Nothing was changed.');
+    await audit(ctx, 'checkin.link_booking', { id: row.id, reference });
+    return { ok: true, reference };
+  });
+
 /** Property admin or super admin: permanently delete an unallocated check-in and its private documents. */
 export const deleteCheckIn = createServerFn({ method: 'POST' })
   .middleware([requirePropertyAdmin])
