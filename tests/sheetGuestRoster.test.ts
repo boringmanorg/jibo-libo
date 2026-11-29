@@ -54,3 +54,23 @@ leadTest('count written before the name ("1B Rama Krishna", "4B Chirag Oberoi")'
   leadExpect(leadNoteGuests('1B Rama Krishna')[0]).toMatchObject({ name: 'Rama Krishna', guests: 1 });
   leadExpect(leadNoteGuests('4B Chirag Oberoi')[0]).toMatchObject({ name: 'Chirag Oberoi', guests: 4 });
 });
+
+import { redRanges, keepRosterColours } from '@/admin/sheetRosterValues';
+describe('red = in-house, black = awaiting check-in', () => {
+  it('reads per-guest colour in a split cell', () => {
+    const note = 'Fardeen Khan 1B + 1B Revanth';
+    const red = redRanges({ formattedValue: note, effectiveFormat: { textFormat: { foregroundColor: {} } }, textFormatRuns: [{ startIndex: 0, format: { foregroundColorStyle: { rgbColor: { red: 1 } } } }, { startIndex: 15, format: { foregroundColorStyle: { rgbColor: {} } } }] });
+    expect(noteGuests(note, red).map((g) => [g.name, g.inHouse])).toEqual([['Fardeen Khan', true], ['Revanth', false]]);
+  });
+  it('whole red cell marks the stay in-house; no colour read means no tag', () => {
+    const red = redRanges({ formattedValue: 'NIFT 2B', effectiveFormat: { textFormat: { foregroundColorStyle: { rgbColor: { red: 0.8, green: 0.1, blue: 0.1 } } } } });
+    expect(sheetGuestStays([{ roomNo: '2', night: '2026-11-30', note: 'NIFT 2B', red }])[0]?.checkInMark).toBe('in_house');
+    expect(sheetGuestStays([{ roomNo: '2', night: '2026-11-30', note: 'NIFT 2B', red: [] }])[0]?.checkInMark).toBe('awaiting');
+    expect(sheetGuestStays([{ roomNo: '2', night: '2026-11-30', note: 'NIFT 2B' }])[0]?.checkInMark).toBeUndefined();
+  });
+  it('a word-only Sheet update keeps colours for unchanged notes only', () => {
+    const prev = [{ roomNo: '2', night: '2026-11-30', note: 'NIFT 2B', red: [[0, 7]] as [number, number][] }];
+    expect(keepRosterColours([{ roomNo: '2', night: '2026-11-30', note: 'NIFT 2B' }], prev)[0]?.red).toEqual([[0, 7]]);
+    expect(keepRosterColours([{ roomNo: '2', night: '2026-11-30', note: 'NIFT 3B' }], prev)[0]?.red).toBeUndefined();
+  });
+});

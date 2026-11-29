@@ -4,6 +4,7 @@ export interface MovementGuest {
   checkIn: string; checkOut: string; status: string; roomTypeIds: string[]; units: string[];
   invoiceId?: string; invoiceNumber?: string;
   source?: 'sheet'; note?: string; channel?: string; arrivalKnown?: boolean; departureKnown?: boolean;
+  checkInMark?: 'in_house' | 'awaiting';
 }
 export function guestMovements(rows: MovementGuest[], day: string) {
   const active = rows.filter((r) => !['lost', 'cancelled', 'cancelled_by_guest', 'cancelled_by_xtsy'].includes(r.status));

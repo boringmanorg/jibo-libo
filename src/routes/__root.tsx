@@ -48,7 +48,6 @@ import { BRAND } from '@/data/brandFacts';
 import { useSheetDoorbell } from "@/hooks/useSheetDoorbell";
 import { createClientOnlyFn } from '@tanstack/react-start';
 
-const portalClient = createClientOnlyFn(async () => (await import('@/guestPortal/client')).getGuestClient());
 
 // ---------------------------------------------------------------------------
 // Inline head scripts ported verbatim from index.html
@@ -353,26 +352,6 @@ function RootComponent() {
       window.addEventListener("load", run, { once: true });
     }
   }, [isGuestPortal]);
-
-  // A single portal-only identity listener; private accounts never join public analytics.
-  useEffect(() => {
-    if (!isGuestPortal) return;
-    let stopped = false;
-    let unsubscribe: (() => void) | undefined;
-    void portalClient().then((client) => {
-      if (stopped) return;
-      const { data } = client.auth.onAuthStateChange((event) => {
-        if (!['SIGNED_IN', 'SIGNED_OUT', 'USER_UPDATED'].includes(event)) return;
-        if (event === 'SIGNED_OUT') {
-          void queryClient.cancelQueries({ queryKey: ['guest-portal'] });
-          queryClient.removeQueries({ queryKey: ['guest-portal', 'account'] });
-        }
-        void queryClient.invalidateQueries({ queryKey: ['guest-portal', 'identity'] });
-      });
-      unsubscribe = () => data.subscription.unsubscribe();
-    }).catch(() => {});
-    return () => { stopped = true; unsubscribe?.(); };
-  }, [isGuestPortal, queryClient]);
 
   if (isGuestPortal) return <QueryClientProvider client={queryClient}><div className="dark public-design" id="main-content"><TooltipProvider><Sonner /><RouteErrorBoundary routeKey={pathname}><RouteBoundary><Outlet /></RouteBoundary></RouteErrorBoundary></TooltipProvider></div></QueryClientProvider>;
 

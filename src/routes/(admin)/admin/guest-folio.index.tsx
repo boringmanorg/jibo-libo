@@ -2,7 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router';
 import { useQuery } from '@tanstack/react-query';
 import { useServerFn } from '@tanstack/react-start';
 import { useState } from 'react';
-import { Search, Users, ReceiptText } from 'lucide-react';
+import { Search, Users, ReceiptText, Contact } from 'lucide-react';
 import { listGuestFolios, listSalesInvoices } from '@/admin/sales.functions';
 import { PageHead, Panel } from '@/admin/components/ConsoleBits';
 import { useConsoleProperty, useConsoleScope } from '@/admin/consoleScope';
@@ -25,7 +25,7 @@ function GuestFolioList() {
   const invoices = useServerFn(listSalesInvoices);
   const property = useConsoleProperty() as PropId | undefined;
   const isSuper = useConsoleScope() === 'super';
-  const [tab, setTab] = useState<'guests' | 'invoices'>('guests');
+  const [tab, setTab] = useState<'guests' | 'directory' | 'invoices'>('guests');
   const [q, setQ] = useState('');
   const [seg, setSeg] = useState<'all' | 'due' | 'repeat' | 'uninvoiced'>('all');
   const [day, setDay] = useState(() => new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10));
@@ -48,10 +48,10 @@ function GuestFolioList() {
         <Panel><p className="text-sm text-xt-mute">Balance due on invoices</p><p className={`text-3xl font-extrabold tabular-nums ${due > 0 ? 'text-xt-crimson' : ''}`}>{inr(due)}</p></Panel>
       </div>
       <div className="flex flex-wrap items-center gap-2" role="tablist">
-        {([['guests', 'Guests', Users], ['invoices', 'Invoices', ReceiptText]] as const).map(([id, label, Icon]) => (
+        {([['guests', 'Guests', Users], ['directory', 'Directory', Contact], ['invoices', 'Invoices', ReceiptText]] as const).map(([id, label, Icon]) => (
           <Button key={id} role="tab" aria-selected={tab === id} variant={tab === id ? 'default' : 'outline'} onClick={() => setTab(id)} className="min-h-12"><Icon className="h-4 w-4" aria-hidden />{label}</Button>
         ))}
-        {tab === 'guests' && <label className="relative ml-auto w-full sm:w-72"><Search className="absolute left-3 top-3.5 h-4 w-4 text-xt-mute" aria-hidden /><input aria-label="Search guests" placeholder="Name or WhatsApp number" value={q} onChange={(e) => setQ(e.target.value)} className="h-11 w-full rounded-full border border-xt-line bg-white pl-9 pr-3 text-base" /></label>}
+        {tab !== 'invoices' && <label className="relative ml-auto w-full sm:w-72"><Search className="absolute left-3 top-3.5 h-4 w-4 text-xt-mute" aria-hidden /><input aria-label="Search guests" placeholder="Name, phone or email" value={q} onChange={(e) => setQ(e.target.value)} className="h-11 w-full rounded-full border border-xt-line bg-white pl-9 pr-3 text-base" /></label>}
       </div>
       {tab === 'guests' && <div className="flex gap-2 overflow-x-auto pb-1" aria-label="Guest filters">{segs.map(([id, label, n]) => <button key={id} type="button" aria-pressed={seg === id} onClick={() => setSeg(id)} className={`inline-flex min-h-12 shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-bold transition ${seg === id ? 'border-xt-ink bg-xt-ink text-xt-paper' : 'border-xt-line bg-white text-xt-ink hover:border-xt-crimson'}`}>{label}<span className={`rounded-full px-2 py-0.5 text-xs tabular-nums ${seg === id ? 'bg-white/20' : 'bg-xt-cream'}`}>{n}</span></button>)}</div>}
       {tab === 'guests' ? (
@@ -66,6 +66,25 @@ function GuestFolioList() {
                   <span className={`text-right text-sm ${x.balance > 0 ? 'text-xt-crimson' : 'text-xt-pine'}`}>{x.balance > 0 ? <>Due<br /><b>{inr(x.balance)}</b></> : x.billed > 0 ? 'Settled' : <span className="text-xt-mute">Not invoiced</span>}</span>
                 </Link>
               </li>))}</ul>
+          )}
+        </Panel>
+      ) : tab === 'directory' ? (
+        <Panel>
+          <p className="mb-3 text-sm text-xt-mute">Private guest directory{isSuper && !property ? ' for all properties' : ' for your property'}. Guest emails stay here in the console and are never made into website accounts.</p>
+          {guests.isLoading ? <p className="text-xt-mute">Loading…</p> : all.length === 0 ? <p className="text-xt-mute">No guests found.</p> : (
+            <div className="overflow-x-auto"><table className="w-full min-w-[46rem] text-left text-sm">
+              <thead className="text-xs uppercase tracking-wide text-xt-mute"><tr><th className="py-2 pr-3">Name</th><th className="py-2 pr-3">Phone</th><th className="py-2 pr-3">Email</th><th className="py-2 pr-3">Date of birth</th><th className="py-2 pr-3 text-right">Visits</th><th className="py-2 pr-3 text-right">Spend</th><th className="py-2">Last stay</th></tr></thead>
+              <tbody className="divide-y divide-xt-line">{all.map((x) => (
+                <tr key={x.key} className="hover:bg-xt-cream/50">
+                  <td className="py-2 pr-3"><Link to="/admin/guest-folio/$key" params={{ key: x.key }} search={{ ...(property ? { property } : {}) }} className="inline-flex min-h-12 items-center font-semibold text-xt-ink underline-offset-2 hover:underline">{x.name}</Link></td>
+                  <td className="py-2 pr-3 tabular-nums">{x.phone}</td>
+                  <td className="max-w-[14rem] truncate py-2 pr-3">{x.email || <span className="text-xt-mute">—</span>}</td>
+                  <td className="py-2 pr-3 tabular-nums">{x.dob ? new Date(`${x.dob}T00:00:00`).toLocaleDateString('en-IN') : <span className="text-xt-mute">—</span>}</td>
+                  <td className="py-2 pr-3 text-right tabular-nums">{x.visits}</td>
+                  <td className="py-2 pr-3 text-right tabular-nums">{inr(x.paid)}</td>
+                  <td className="py-2 tabular-nums">{x.lastStay}</td>
+                </tr>))}</tbody>
+            </table></div>
           )}
         </Panel>
       ) : (

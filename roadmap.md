@@ -3,7 +3,9 @@
 ## Console UI & booking intelligence — 29 November 2026
 - [x] Today: quick-action bar, In-house KPI, 14-night booking intelligence (sold out / selling fast / quiet soon) with room-by-night heat map.
 - [x] Guest Folio: filter chips (balance due, repeat guests, not invoiced).
-- [ ] Guest portal by email or booking reference + date of birth (replaces Google sign-in) — next; publish only after.
+- [x] Guest portal by email or booking reference + date of birth (replaces Google sign-in); desk enables it per stay. Publish waits on the owner.
+- [x] Guest directory tab (name, phone, email, DOB, visits, spend), property-scoped.
+- [x] Sheet red/black text → In-house / Awaiting check-in tags on refresh.
 
 ## Booking lifecycle management — 29 November 2026
 - [x] Add payment-aware actions, cancellation reasons and retained-payment/refund status without deleting financial history; cancelled bookings have their own Sales filter and preserve issued invoices.

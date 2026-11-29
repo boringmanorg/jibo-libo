@@ -1,27 +1,16 @@
 import { createHash } from 'node:crypto';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database } from '@/integrations/supabase/types';
-import { PORTAL_TOKEN_PATTERN, portalLinkActive, type PortalBooking } from './model';
+import type { PortalBooking } from './model';
 import { propertyForKind } from '@/admin/sales';
 import { findRoomType } from '@/booking/catalogue';
 import { bookingLifecycle, validPaymentRequest, type Cancellation, type PaymentRequest } from '@/admin/bookingLifecycle';
 
 type Db = SupabaseClient<Database>;
 export const portalTokenHash = (token: string) => createHash('sha256').update(token).digest('hex');
-export async function claimPortalInvitation(db: Db, userId: string, token: string) {
-  if (!PORTAL_TOKEN_PATTERN.test(token)) throw new Error('This invitation is unavailable. Ask the desk for a new link.');
-  const hash = portalTokenHash(token);
-  const { data: link, error } = await db.from('be_guest_portal_links').select('enquiry_id,guest_account_id,revoked_at,expires_at').eq('token_hash', hash).maybeSingle();
-  if (error || !link || !portalLinkActive(link, Date.now()) || (link.guest_account_id && link.guest_account_id !== userId)) throw new Error('This invitation is unavailable. Ask the desk for a new link.');
-  // Compare-and-set: two accounts cannot claim the same invitation concurrently.
-  let q = db.from('be_guest_portal_links').update({ guest_account_id: userId }).eq('enquiry_id', link.enquiry_id).eq('token_hash', hash).is('revoked_at', null).gt('expires_at', new Date().toISOString());
-  q = link.guest_account_id ? q.eq('guest_account_id', userId) : q.is('guest_account_id', null);
-  const saved = await q.select('enquiry_id').maybeSingle();
-  if (saved.error || !saved.data) throw new Error('This invitation is unavailable. Ask the desk for a new link.');
-}
-
-export async function readPortalBookings(db: Db, userId: string): Promise<PortalBooking[]> {
-  const links = await db.from('be_guest_portal_links').select('enquiry_id,property_id').eq('guest_account_id', userId).is('revoked_at', null).gt('expires_at', new Date().toISOString()).order('created_at', { ascending: false }).limit(100);
+export async function readPortalBookings(db: Db, enquiryIds: string[]): Promise<PortalBooking[]> {
+  if (!enquiryIds.length) return [];
+  const links = await db.from('be_guest_portal_links').select('enquiry_id,property_id').in('enquiry_id', enquiryIds).is('revoked_at', null).gt('expires_at', new Date().toISOString()).order('created_at', { ascending: false }).limit(100);
   if (links.error) throw new Error('Your stays are temporarily unavailable.');
   if (!links.data?.length) return [];
   const ids = links.data.map((l) => l.enquiry_id);

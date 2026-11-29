@@ -1,39 +1,27 @@
-import { Suspense, useEffect, useState } from 'react';
+import { useState } from 'react';
 import { useMutation, useQueryClient, useSuspenseQuery } from '@tanstack/react-query';
 import { useServerFn } from '@tanstack/react-start';
 import { Link } from '@tanstack/react-router';
-import { BedDouble, CalendarDays, CheckCircle2, CreditCard, Download, FileText, LogOut, RefreshCw, ShieldCheck, UserRound } from 'lucide-react';
-import { LovableMark } from '@lovable.dev/cloud-auth-js/react';
-import { toast } from 'sonner';
+import { BedDouble, CalendarDays, CheckCircle2, CreditCard, Download, FileText, LogOut, RefreshCw, ShieldCheck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import logo from '@/assets/xtsy-brand-logo.webp';
-import { getGuestClient } from './client';
-import { guestSignIn } from './auth';
-import { acceptPortalInvitation, getGuestPortal, updateGuestProfile } from './portal.functions';
-import { PORTAL_TOKEN_PATTERN, portalPaymentSummary, type PortalBooking } from './model';
+import { getGuestPortal, guestPortalLogin, guestPortalLogout } from './portal.functions';
+import { portalPaymentSummary, type PortalBooking } from './model';
 import { bookingLifecycle } from '@/admin/bookingLifecycle';
 import { guestInvoiceHtml } from './invoice';
 
 const inr = (n: number) => `₹${n.toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
 const date = (d: string) => new Date(`${d}T12:00:00+05:30`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
-const INVITE_STORE = 'xtsy-guest-invitation';
 const methods: Record<string, string> = { cash: 'Cash', upi: 'UPI', card: 'Card', bank_transfer: 'Bank transfer', other: 'Other' };
-
-function currentInvitation() {
-  const hash = new URLSearchParams(window.location.hash.slice(1)).get('invite');
-  return hash ?? sessionStorage.getItem(INVITE_STORE) ?? '';
-}
+const PORTAL_KEY = ['guest-portal', 'account'];
 
 export default function GuestPortal() {
-  const identity = useSuspenseQuery({ queryKey: ['guest-portal', 'identity'], queryFn: async () => {
-    const { data, error } = await getGuestClient().auth.getUser();
-    if (error || !data.user) return null;
-    return { id: data.user.id, email: data.user.email ?? '' };
-  }, staleTime: 0, retry: false });
+  const get = useServerFn(getGuestPortal);
+  const q = useSuspenseQuery({ queryKey: PORTAL_KEY, queryFn: () => get(), staleTime: 0, retry: false });
   return <div className="min-h-screen bg-background text-foreground">
     <header className="border-b border-border"><div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-4 sm:px-6"><img src={logo} width={96} height={40} alt="XTSY" className="h-10 w-24 object-contain" /><span className="flex items-center gap-2 text-sm font-medium text-muted-foreground"><ShieldCheck className="h-4 w-4" aria-hidden />Guest portal</span></div></header>
     <main className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-12">
-      {identity.data ? <Suspense fallback={<PortalLoading />}><GuestAccount userId={identity.data.id} email={identity.data.email} /></Suspense> : <GuestSignIn />}
+      {q.data ? <GuestAccount data={q.data} refreshing={q.isFetching} onRefresh={() => void q.refetch()} /> : <GuestSignIn />}
     </main>
   </div>;
 }
@@ -41,55 +29,35 @@ export default function GuestPortal() {
 export function PortalLoading() { return <p role="status" className="p-6 text-muted-foreground">Loading your stay…</p>; }
 
 function GuestSignIn() {
+  const login = useServerFn(guestPortalLogin);
+  const qc = useQueryClient();
+  const [identifier, setIdentifier] = useState('');
+  const [dob, setDob] = useState('');
   const [consent, setConsent] = useState(false);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-  const start = async (provider: 'google' | 'lovable') => {
-    setError(''); setBusy(true);
-    const token = currentInvitation();
-    if (PORTAL_TOKEN_PATTERN.test(token)) sessionStorage.setItem(INVITE_STORE, token);
-    try { await guestSignIn(provider); } catch { setError('Sign-in could not be completed. Please try again.'); } finally { setBusy(false); }
-  };
+  const m = useMutation({ mutationFn: () => login({ data: { identifier, dob } }), onSuccess: (r) => { if (r.ok) void qc.invalidateQueries({ queryKey: PORTAL_KEY }); } });
+  const error = m.data && !m.data.ok ? m.data.error : m.error ? 'Sign-in could not be completed. Please try again.' : '';
+  const field = 'mt-2 h-12 w-full rounded-md border border-input bg-background px-3 text-base';
   return <section className="mx-auto max-w-md space-y-6 py-8">
-    <div><p className="text-sm font-medium text-primary">Your XTSY stay</p><h1 className="mt-2 text-3xl font-bold">Welcome, traveller</h1><p className="mt-3 text-muted-foreground">Sign in to your guest account.</p></div>
-    <label className="flex min-h-12 items-start gap-3 text-sm leading-6"><input type="checkbox" className="mt-1 h-5 w-5 shrink-0 accent-primary" checked={consent} onChange={(e) => setConsent(e.target.checked)} /><span>I agree to the <Link to="/about/terms-of-service" className="underline">terms</Link> and <Link to="/about/privacy-policy" className="underline">privacy policy</Link> for my guest account.</span></label>
-    <div className="space-y-3"><Button variant="outline" className="guest-google-button min-h-12 w-full gap-2.5 font-medium" disabled={!consent || busy} onClick={() => void start('google')}><svg aria-hidden="true" className="h-[18px] w-[18px]" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>Continue with Google</Button><Button variant="outline" className="min-h-12 w-full" disabled={!consent || busy} onClick={() => void start('lovable')}><LovableMark />Continue with Lovable</Button></div>
-    {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
+    <div><p className="text-sm font-medium text-primary">Your XTSY stay</p><h1 className="mt-2 text-3xl font-bold">Welcome, traveller</h1><p className="mt-3 text-muted-foreground">Open your booking with the email you booked with, or your booking reference, plus your date of birth.</p></div>
+    <form className="space-y-4" onSubmit={(e) => { e.preventDefault(); m.mutate(); }}>
+      <label className="block text-sm font-medium">Booking email or booking reference<input className={field} required autoComplete="email" inputMode="email" placeholder="you@example.com or XTSY-AB12C" maxLength={254} value={identifier} onChange={(e) => setIdentifier(e.target.value)} /></label>
+      <label className="block text-sm font-medium">Date of birth<input type="date" className={field} required max={new Date().toISOString().slice(0, 10)} value={dob} onChange={(e) => setDob(e.target.value)} /></label>
+      <label className="flex min-h-12 items-start gap-3 text-sm leading-6"><input type="checkbox" className="mt-1 h-5 w-5 shrink-0 accent-primary" checked={consent} onChange={(e) => setConsent(e.target.checked)} /><span>I agree to the <Link to="/about/terms-of-service" className="underline">terms</Link> and <Link to="/about/privacy-policy" className="underline">privacy policy</Link>.</span></label>
+      <Button type="submit" className="min-h-12 w-full" disabled={!consent || m.isPending}>{m.isPending ? 'Checking…' : 'Open my booking'}</Button>
+      {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
+    </form>
+    <p className="text-sm text-muted-foreground">Can’t get in? Ask the desk to enable your guest portal and check the date of birth on your booking.</p>
   </section>;
 }
 
-function GuestAccount({ userId, email }: { userId: string; email: string }) {
-  const get = useServerFn(getGuestPortal);
-  const accept = useServerFn(acceptPortalInvitation);
-  const update = useServerFn(updateGuestProfile);
+function GuestAccount({ data, refreshing, onRefresh }: { data: NonNullable<Awaited<ReturnType<typeof getGuestPortal>>>; refreshing: boolean; onRefresh: () => void }) {
+  const logout = useServerFn(guestPortalLogout);
   const qc = useQueryClient();
-  const key = ['guest-portal', 'account', userId];
-  const q = useSuspenseQuery({ queryKey: key, queryFn: () => get(), staleTime: 0, retry: false });
-  const [invite, setInvite] = useState(currentInvitation);
-  useEffect(() => {
-    const read = () => setInvite(currentInvitation());
-    window.addEventListener('hashchange', read);
-    return () => window.removeEventListener('hashchange', read);
-  }, []);
-  const [name, setName] = useState(q.data.profile.name);
-  const [phone, setPhone] = useState(q.data.profile.phone);
-  const fail = (e: Error) => toast.error(e.message);
-  const claim = useMutation({ mutationFn: () => accept({ data: { token: invite } }), onSuccess: () => { sessionStorage.removeItem(INVITE_STORE); window.history.replaceState(null, '', window.location.pathname + window.location.search); setInvite(''); void q.refetch(); toast.success('Stay linked to your account'); }, onError: fail });
-  const save = useMutation({ mutationFn: () => update({ data: { name, phone } }), onSuccess: () => { void q.refetch(); toast.success('Profile saved'); }, onError: fail });
-  const signOut = async () => {
-    await qc.cancelQueries({ queryKey: ['guest-portal'] });
-    qc.setQueryData(['guest-portal', 'identity'], null);
-    qc.removeQueries({ queryKey: ['guest-portal', 'account'] });
-    sessionStorage.removeItem(INVITE_STORE);
-    window.history.replaceState(null, '', window.location.pathname);
-    await getGuestClient().auth.signOut({ scope: 'local' });
-    await qc.invalidateQueries({ queryKey: ['guest-portal', 'identity'] });
-  };
+  const signOut = useMutation({ mutationFn: () => logout(), onSettled: () => { qc.setQueryData(PORTAL_KEY, null); } });
+  const name = data.bookings[0]?.guestName ?? '';
   return <div className="space-y-8">
-    <div className="flex flex-wrap items-start justify-between gap-4"><div className="min-w-0"><p className="text-sm text-muted-foreground">Your XTSY account</p><h1 className="mt-1 break-words text-3xl font-bold">{q.data.profile.name || 'Your stays'}</h1><p className="mt-2 break-all text-sm text-muted-foreground">{email}</p></div><div className="flex gap-2"><Button variant="outline" className="h-12 w-12" title="Refresh booking and payments" aria-label="Refresh booking and payments" disabled={q.isFetching} onClick={() => void q.refetch()}><RefreshCw aria-hidden className={q.isFetching ? 'animate-spin' : ''} /></Button><Button variant="outline" className="min-h-12" onClick={() => void signOut()}><LogOut aria-hidden />Sign out</Button></div></div>
-    {invite && <section className="border-y border-border py-5"><h2 className="text-lg font-semibold">Booking invitation</h2>{PORTAL_TOKEN_PATTERN.test(invite) ? <Button className="mt-3 min-h-12" disabled={claim.isPending} onClick={() => claim.mutate()}><ShieldCheck aria-hidden />{claim.isPending ? 'Connecting…' : 'Connect your stay'}</Button> : <p role="alert" className="mt-2 text-sm text-destructive">This invitation is invalid. Ask the desk for a new link.</p>}{claim.error && <p role="alert" className="mt-3 text-sm text-destructive">{claim.error.message}</p>}</section>}
-    <section><h2 className="text-xl font-bold">Your bookings</h2>{!q.data.bookings.length ? <p className="mt-4 text-muted-foreground">No stays linked to this account yet.</p> : <div className="mt-4 space-y-8">{q.data.bookings.map((booking) => <BookingDetails key={booking.reference} booking={booking} />)}</div>}</section>
-    <details className="border-t border-border pt-4"><summary className="flex min-h-12 cursor-pointer items-center gap-2 font-semibold"><UserRound className="h-5 w-5" aria-hidden />My profile</summary><form className="mt-4 grid gap-4 sm:grid-cols-2" onSubmit={(e) => { e.preventDefault(); save.mutate(); }}><label className="text-sm">Display name<input className="mt-2 h-12 w-full rounded-md border border-input bg-background px-3 text-base" required minLength={2} maxLength={120} value={name} onChange={(e) => setName(e.target.value)} /></label><label className="text-sm">Phone (optional)<input type="tel" className="mt-2 h-12 w-full rounded-md border border-input bg-background px-3 text-base" maxLength={30} value={phone} onChange={(e) => setPhone(e.target.value)} /></label><div><Button type="submit" className="min-h-12" disabled={save.isPending}>{save.isPending ? 'Saving…' : 'Save profile'}</Button></div></form></details>
+    <div className="flex flex-wrap items-start justify-between gap-4"><div className="min-w-0"><p className="text-sm text-muted-foreground">Your XTSY stay</p><h1 className="mt-1 break-words text-3xl font-bold">{name ? `Hello, ${name}` : 'Your stays'}</h1><p className="mt-2 break-all text-sm text-muted-foreground">Signed in with {data.signedInWith}</p></div><div className="flex gap-2"><Button variant="outline" className="h-12 w-12" title="Refresh booking and payments" aria-label="Refresh booking and payments" disabled={refreshing} onClick={onRefresh}><RefreshCw aria-hidden className={refreshing ? 'animate-spin' : ''} /></Button><Button variant="outline" className="min-h-12" disabled={signOut.isPending} onClick={() => signOut.mutate()}><LogOut aria-hidden />Sign out</Button></div></div>
+    <section><h2 className="text-xl font-bold">Your bookings</h2><div className="mt-4 space-y-8">{data.bookings.map((booking) => <BookingDetails key={booking.reference} booking={booking} />)}</div></section>
   </div>;
 }
 

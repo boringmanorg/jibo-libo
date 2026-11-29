@@ -1,4 +1,4 @@
-- Keep guest account sessions isolated from console sessions; the explicit private-account requirement does not change public pages’ offline data access.
-- Claim invitations atomically by verified account ID, never match guest access by phone, and project only the owned enquiry’s property-scoped payments and allocations so staff notes and identity documents remain private.
-- Keep invitation secrets in URL fragments and essential temporary storage only; hash them at rest and check expiry/revocation on every read so copied or revoked links cannot become public booking lookups.
-- Guest invoice documents come only from minimal account-authorised projections; omit staff notes and cancellation reasons, read payments/refunds live, and hide cancelled, expired or amount-mismatched payment links.
+- Guests sign in with booking email OR booking reference plus the booking's date of birth (`portalLogin.server.ts`); no Google/OAuth and no guest auth users, so guest emails stay in console records only.
+- A stay is visible only while the desk has published it (active, unrevoked `be_guest_portal_links` row); the signed http-only cookie (`GUEST_PORTAL_SESSION_SECRET`, 12 h) holds only the identity, and published stays are re-checked on every read so turning the portal off ends access at once.
+- Failed sign-ins are throttled per visitor and per identifier in `be_guest_lookups` with one answer for every mismatch.
+- Guest invoice documents come only from minimal projections; omit staff notes and cancellation reasons, read payments/refunds live, and hide cancelled, expired or amount-mismatched payment links.

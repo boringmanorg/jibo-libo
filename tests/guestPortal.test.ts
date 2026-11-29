@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { portalLinkActive, portalPaymentSummary } from '@/guestPortal/model';
-import { claimPortalInvitation, portalTokenHash, readPortalBookings } from '@/guestPortal/portal.server';
+import { readPortalBookings } from '@/guestPortal/portal.server';
+import { publishedEnquiryIds } from '@/guestPortal/portalLogin.server';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { Database } from '@/integrations/supabase/types';
 
@@ -14,6 +15,7 @@ function fakeDb(tables: Record<string, Row[]>) {
       eq: (key: string, value: unknown) => { rows = rows.filter((r) => r[key] === value); return q; },
       is: (key: string, value: unknown) => { rows = rows.filter((r) => r[key] === value); return q; },
       gt: (key: string, value: string) => { rows = rows.filter((r) => String(r[key]) > value); return q; },
+      ilike: (key: string, value: string) => { rows = rows.filter((r) => String(r[key] ?? '').toLowerCase() === value.toLowerCase()); return q; },
       in: (key: string, values: unknown[]) => { rows = rows.filter((r) => values.includes(r[key])); return q; },
       update: (value: Row) => { patch = value; return q; },
       maybeSingle: async () => { if (patch) rows.forEach((r) => Object.assign(r, patch)); return { data: rows[0] ?? null, error: null }; },
@@ -25,16 +27,15 @@ function fakeDb(tables: Record<string, Row[]>) {
 const active = { revoked_at: null, expires_at: '2099-12-01T00:00:00Z' };
 const token = 'a'.repeat(64);
 describe('private guest portal', () => {
-  it('a booking invitation belongs to exactly one signed-in guest', async () => {
-    const row = { ...active, enquiry_id: 'one', guest_account_id: null, token_hash: portalTokenHash(token) };
-    const db = fakeDb({ be_guest_portal_links: [row] });
-    await claimPortalInvitation(db, 'guest-one', token);
-    expect(row.guest_account_id).toBe('guest-one');
-    await expect(claimPortalInvitation(db, 'guest-two', token)).rejects.toThrow('unavailable');
-  });
-  it('revoked and expired invitations cannot connect a booking', async () => {
-    const db = fakeDb({ be_guest_portal_links: [{ ...active, revoked_at: '2026-11-29', token_hash: portalTokenHash(token) }] });
-    await expect(claimPortalInvitation(db, 'guest-one', token)).rejects.toThrow('unavailable');
+  it('opens only stays the desk published, matching email or reference AND date of birth', async () => {
+    const tables = () => ({
+      be_enquiries: [{ id: 'one', kind: 'stay', reference: 'XTSY-ONE', guest_email: 'guest@example.com', guest_dob: '1990-05-01' }, { id: 'two', kind: 'stay', reference: 'XTSY-TWO', guest_email: 'guest@example.com', guest_dob: '1990-05-01' }],
+      be_guest_portal_links: [{ ...active, enquiry_id: 'one' }, { ...active, enquiry_id: 'two', revoked_at: '2026-11-29' }],
+    });
+    expect(await publishedEnquiryIds(fakeDb(tables()), { kind: 'email', value: 'guest@example.com', dob: '1990-05-01' })).toEqual(['one']);
+    expect(await publishedEnquiryIds(fakeDb(tables()), { kind: 'ref', value: 'XTSY-ONE', dob: '1990-05-01' })).toEqual(['one']);
+    expect(await publishedEnquiryIds(fakeDb(tables()), { kind: 'ref', value: 'XTSY-ONE', dob: '1991-05-01' })).toEqual([]);
+    expect(await publishedEnquiryIds(fakeDb(tables()), { kind: 'ref', value: 'XTSY-TWO', dob: '1990-05-01' })).toEqual([]);
     expect(portalLinkActive({ revoked_at: null, expires_at: '2026-11-28T00:00:00Z' }, Date.parse('2026-11-29T00:00:00Z'))).toBe(false);
   });
   it('returns only the guest’s own booking, property-matched room and payments', async () => {
@@ -45,7 +46,7 @@ describe('private guest portal', () => {
       be_sales_payments: [{ enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', amount_rupees: 500, method: 'upi', paid_on: '2026-11-29', note: 'PRIVATE' }, { enquiry_id: 'two', property_id: 'XTSY-SHL-HOSTEL', amount_rupees: 9999 }],
       be_self_check_ins: [{ booking_reference: 'XTSY-ONE', property_id: 'XTSY-SHN-CAMP', allocated_units: ['Wrong property'] }, { booking_reference: 'XTSY-ONE', property_id: 'XTSY-SHL-HOSTEL', allocated_units: ['Room 3 · Bed 2'], id_front_path: 'PRIVATE' }],
     });
-    const rows = await readPortalBookings(db, 'guest-one');
+    const rows = await readPortalBookings(db, ['one']);
     expect(rows).toHaveLength(1);
     expect(rows[0]).toMatchObject({ reference: 'XTSY-ONE', rooms: ['Room 3 · Bed 2'], checkIn: '2026-11-30', checkOut: '2026-12-02', payments: [{ amount: 500, method: 'upi', paidOn: '2026-11-29' }] });
     expect(JSON.stringify(rows)).not.toContain('PRIVATE');
@@ -64,9 +65,9 @@ describe('private guest portal', () => {
       be_sales_payments: [{ enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', amount_rupees: 500, method: 'upi', paid_on: '2026-11-29' }],
       be_sales_refunds: [{ enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', amount_rupees: 200, method: 'upi', refunded_on: '2026-11-29', reference: 'PRIVATE REF' }],
     });
-    const rows = await readPortalBookings(db, 'guest-one');
+    const rows = await readPortalBookings(db, ['one']);
     expect(rows[0]).toMatchObject({ status: 'cancelled', paymentRequest: null, refunds: [{ amount: 200 }], invoice: { number: 'INV-1', lines: [{ description: 'Accommodation', amount: 1200 }], gstin: '' } });
     expect(JSON.stringify(rows)).not.toContain('PRIVATE');
-    expect(await readPortalBookings(db, 'other-account')).toEqual([]);
+    expect(await readPortalBookings(db, [])).toEqual([]);
   });
 });

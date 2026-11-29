@@ -4,7 +4,7 @@ import { requirePropertyAdmin } from './adminAuth';
 import { assertPropertyScope, HOSTEL_ID } from './consoleScope';
 import { isIsoDate } from '@/booking/dates';
 import { dobProblem, phoneKey } from '@/checkin/guestDob';
-import { sheetGuestStays } from './sheetGuestRoster';
+import { sheetGuestStays, rosterCellsSchema } from './sheetGuestRoster';
 import { sheetFolioReference } from './sheetFolio';
 
 /** Staff turn a Sheet stay (today or later) into a confirmed console booking so it gets a guest folio. Holds no extra inventory: the Sheet already counts it. */
@@ -22,7 +22,7 @@ export const createFolioFromSheet = createServerFn({ method: 'POST' })
     if (data.dob && (!isIsoDate(data.dob) || dobProblem(data.dob, new Date()))) throw new Error('Check the date of birth.');
     const links = await context.supabase.from('be_sheet_links').select('guest_roster').eq('status', 'active').order('guest_roster_synced_at', { ascending: false, nullsFirst: false }).limit(1);
     if (links.error) throw new Error('Could not read the Sheet guests.');
-    const cells = z.array(z.object({ roomNo: z.string(), night: z.string().refine(isIsoDate), note: z.string() })).safeParse(links.data?.[0]?.guest_roster);
+    const cells = rosterCellsSchema.safeParse(links.data?.[0]?.guest_roster);
     const stay = cells.success ? sheetGuestStays(cells.data).find((s) => s.id === data.sheetStayId) : undefined;
     if (!stay) throw new Error('That Sheet stay is no longer in the latest Sheet data. Refresh Sheet guests and try again.');
     const today = new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);

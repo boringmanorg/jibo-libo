@@ -185,8 +185,8 @@ export const listGuestFolios = createServerFn({ method: 'GET' })
     const term = (data.q ?? '').trim().toLowerCase();
     return [...groups.entries()].map(([key, list]) => {
       const n = names.get(list[0]!.enquiryId)!;
-      return summarizeGuest(key, n.name, n.phone, list);
-    }).filter((g) => !term || g.name.toLowerCase().includes(term) || g.phone.replace(/\D/g, '').includes(term.replace(/\D/g, '') || '\u0000'))
+      return summarizeGuest(key, n.name, n.phone, list, { email: n.email, dob: n.dob });
+    }).filter((g) => !term || g.name.toLowerCase().includes(term) || (term.includes('@') || term.length > 2) && g.email.toLowerCase().includes(term) || g.phone.replace(/\D/g, '').includes(term.replace(/\D/g, '') || '\u0000'))
       .sort((a, b) => b.lastStay.localeCompare(a.lastStay));
   });
 
@@ -229,11 +229,11 @@ async function loadStays(ctx: Ctx, propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CA
   if (propertyId) assertPropertyScope(ctx.isSuperAdmin, propertyId);
   const { guestKey } = await import('./guestFolio');
   const kinds = propertyId ? [propertyId === 'XTSY-SHN-CAMP' ? 'camp' : 'stay'] : ctx.isSuperAdmin ? ['stay', 'camp'] : ['stay'];
-  let q = ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,status,estimate_rupees,cancellation').in('kind', kinds).order('check_in', { ascending: false }).limit(2000);
+  let q = ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,guest_email,guest_dob,check_in,check_out,guests,status,estimate_rupees,cancellation').in('kind', kinds).order('check_in', { ascending: false }).limit(2000);
   if (key) q = q.ilike('guest_phone', `%${key.slice(-4)}%`);
   const { data: rows, error } = await q;
   if (error) throw new Error('Could not load guests.');
-  type E = { id: string; reference: string; kind: string; guest_name: string; guest_phone: string; check_in: string; check_out: string; guests: number; status: string; estimate_rupees: number; cancellation: Json | null };
+  type E = { id: string; reference: string; kind: string; guest_name: string; guest_phone: string; guest_email: string | null; guest_dob: string | null; check_in: string; check_out: string; guests: number; status: string; estimate_rupees: number; cancellation: Json | null };
   const list = ((rows ?? []) as E[]).filter((e) => canManageProperty(ctx.isSuperAdmin, propertyForKind(e.kind)) && (!key || guestKey(e.guest_phone) === key));
   const ids = list.map((e) => e.id);
   const [inv, pay] = ids.length ? await Promise.all([
@@ -243,7 +243,10 @@ async function loadStays(ctx: Ctx, propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CA
   const invBy = new Map(((inv.data ?? []) as { id: string; number: string; total_rupees: number; enquiry_id: string }[]).map((i) => [i.enquiry_id, { id: i.id, number: i.number, total: Number(i.total_rupees) }]));
   const paidBy = new Map<string, number>();
   for (const p of (pay.data ?? []) as { enquiry_id: string; amount_rupees: number }[]) paidBy.set(p.enquiry_id, (paidBy.get(p.enquiry_id) ?? 0) + Number(p.amount_rupees));
-  const names = new Map(list.map((e) => [e.id, { key: guestKey(e.guest_phone), name: e.guest_name, phone: e.guest_phone }]));
+  // Rows are newest first: the most recent email/DOB recorded for a guest number wins.
+  const contact = new Map<string, { email: string; dob: string }>();
+  for (const e of list) { const k = guestKey(e.guest_phone); const c = contact.get(k) ?? { email: '', dob: '' }; contact.set(k, { email: c.email || e.guest_email || '', dob: c.dob || e.guest_dob || '' }); }
+  const names = new Map(list.map((e) => [e.id, { key: guestKey(e.guest_phone), name: e.guest_name, phone: e.guest_phone, ...(contact.get(guestKey(e.guest_phone)) ?? { email: '', dob: '' }) }]));
   const stays: FolioStay[] = list.filter((e) => guestKey(e.guest_phone).length === 10).map((e) => ({
     enquiryId: e.id, reference: e.reference, propertyId: propertyForKind(e.kind), checkIn: e.check_in, checkOut: e.check_out, guests: e.guests,
     status: e.cancellation ? 'cancelled' : e.status, estimate: Number(e.estimate_rupees), invoice: invBy.get(e.id) ?? null, paid: Math.round((paidBy.get(e.id) ?? 0) * 100) / 100,

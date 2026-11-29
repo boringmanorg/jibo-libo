@@ -109,8 +109,15 @@ export async function handleSheetAvailability(request: Request, now = Date.now()
   // by the sheet alone. Recorded after publishing, so a booking is never counted twice as free.
   const { recordSheetAcks } = await import('./sheetWrites.server');
   const acked = applied.length || waiting.length ? await recordSheetAcks(client, applied as never, waiting, new Date(now)) : [];
+  let roster = parsed.data.roster;
+  if (roster) {
+    // The script sends only words; keep the red/black check-in colour last read for unchanged notes.
+    const prev = await client.from('be_sheet_links').select('guest_roster').eq('id', link.id).maybeSingle();
+    const { keepRosterColours } = await import('@/admin/sheetRosterValues');
+    if (!prev.error) roster = keepRosterColours(roster, prev.data?.guest_roster);
+  }
   const sync = await client.from('be_sheet_links').update({ last_sync_at: new Date(now).toISOString(), last_sync_rows: rows.length,
-    ...(parsed.data.roster ? { guest_roster: parsed.data.roster, guest_roster_synced_at: new Date(now).toISOString() } : {}),
+    ...(roster ? { guest_roster: roster, guest_roster_synced_at: new Date(now).toISOString() } : {}),
   }).eq('id', link.id);
   if (sync.error) return json({ error: 'Counts published, but guest notes could not be saved' }, 500);
   // The owner edited the sheet: send the hostel nights whose count changed to the channel manager
