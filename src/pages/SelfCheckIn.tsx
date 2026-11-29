@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type ReactNode } from 'react';
-import { ArrowLeft, ArrowRight, Camera, Check, Download, FileCheck2, FileText, Globe2, LockKeyhole, ScanLine, Upload, UserRound, Wifi } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Camera, Check, Download, FileCheck2, FileText, Globe2, LockKeyhole, ScanLine, Search, Upload, UserRound, Wifi } from 'lucide-react';
 import { useServerFn } from '@tanstack/react-start';
 import { cn } from '@/lib/utils';
 import {
@@ -7,7 +7,9 @@ import {
   arrivalFromOpen, LATEST_CHECK_OUT, checkInPolicies, checkOutProblem, clientFileProblem, requiredDocumentKeys, roomPreferences, validateCheckInDetails,
   type CheckInPropertyId, type DocumentMode,
 } from '@/checkin/checkInModel';
-import { getGuestCheckInFn, submitCheckInFn } from '@/checkin/checkIn.functions';
+import { findCheckInBookingFn, getGuestCheckInFn, submitCheckInFn } from '@/checkin/checkIn.functions';
+import { dobProblem } from '@/checkin/guestDob';
+
 
 const STEPS = ['Property', 'Your details', 'Documents', 'Room preference', 'Policies'] as const;
 const field = 'min-h-[48px] w-full rounded-2xl border border-xt-line bg-xt-paper px-4 text-base text-xt-ink outline-none focus:ring-2 focus:ring-xt-ink';
@@ -15,6 +17,7 @@ const button = 'inline-flex min-h-[48px] items-center justify-center gap-2 round
 
 type DocumentLinks = Record<string, { viewUrl: string; downloadUrl: string }>;
 type Receipt = { id: string; accessToken: string };
+type Fetched = { reference: string; guestName: string; checkIn: string; checkOut: string; guests: number; roomTypeId: string | null; email: string | null; lookupToken: string };
 type GuestReceipt = { checkIn: { documentList: { key: string; label: string }[]; guestName: string; propertyId: CheckInPropertyId; roomTypeId: string; checkInDate: string; checkInTime: string; totalGuests: number }; documents: DocumentLinks };
 
 function Field({ label, children, hint }: { label: string; children: ReactNode; hint?: string }) {
@@ -53,6 +56,12 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
   const [isInternational, setIsInternational] = useState(false);
   const [bookingReference, setBookingReference] = useState('');
   const [guestName, setGuestName] = useState('');
+  const [dob, setDob] = useState('');
+  const [fetched, setFetched] = useState<Fetched | null>(null);
+  const [lookupPhone, setLookupPhone] = useState('');
+  const [lookupDob, setLookupDob] = useState('');
+  const [lookupBusy, setLookupBusy] = useState(false);
+  const [lookupMsg, setLookupMsg] = useState('');
   const [checkInDate, setCheckInDate] = useState('');
   const [checkInTime, setCheckInTime] = useState('');
   const [checkOutDate, setCheckOutDate] = useState('');
@@ -82,11 +91,33 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
   const policyRef = useRef<HTMLDivElement>(null);
   const submit = useServerFn(submitCheckInFn);
   const getReceipt = useServerFn(getGuestCheckInFn);
+  const findBooking = useServerFn(findCheckInBookingFn);
+
+  const fetchBooking = async () => {
+    setLookupMsg('');
+    if ((lookupPhone.match(/\d/g)?.length ?? 0) < 10) return setLookupMsg('Enter the mobile number used for your booking.');
+    const dp = dobProblem(lookupDob);
+    if (dp) return setLookupMsg(dp);
+    setLookupBusy(true);
+    try {
+      const r = await findBooking({ data: { propertyId, phone: lookupPhone, dob: lookupDob } });
+      if (!r.ok) { setLookupMsg(r.error); return; }
+      const b = r.booking;
+      setFetched(b);
+      setGuestName(b.guestName); setPhone(lookupPhone); setDob(lookupDob); setBookingReference(b.reference);
+      setCheckInDate(b.checkIn); setCheckOutDate(b.checkOut); setTotalGuests(Math.max(1, Math.min(60, b.guests)));
+      if (b.email) setEmail(b.email);
+      if (b.roomTypeId && roomPreferences(propertyId).some((x) => x.id === b.roomTypeId)) setRoomTypeId(b.roomTypeId);
+    } catch {
+      setLookupMsg('Booking lookup is unavailable right now. Continue without it.');
+    } finally { setLookupBusy(false); }
+  };
+  const clearFetched = () => { setFetched(null); setBookingReference(''); setLookupMsg(''); };
 
   const property = CHECK_IN_PROPERTIES.find((p) => p.id === propertyId) ?? CHECK_IN_PROPERTIES[0];
   const rooms = useMemo(() => roomPreferences(propertyId), [propertyId]);
   const policies = useMemo(() => checkInPolicies(propertyId), [propertyId]);
-  const documentLabel = isInternational ? 'Passport' : 'National ID';
+  const documentLabel = isInternational ? 'Passport' : 'Aadhaar or national ID';
   const slotLabel = (key: string) => {
     if (key === 'selfie') return 'Your selfie';
     if (key === 'visa') return 'Visa';
@@ -145,11 +176,14 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
   const chooseProperty = (id: CheckInPropertyId) => {
     setPropertyId(id);
     setRoomTypeId(roomPreferences(id)[0]?.id ?? '');
+    setFetched(null);
     setError('');
   };
 
   const detailsProblem = (): string | null => {
     if (guestName.trim().length < 2) return 'Enter the lead guest’s full name.';
+    const dp = dobProblem(dob);
+    if (dp) return dp;
     if (!checkInDate || !checkInTime) return 'Choose the check-in date and arrival time.';
     if (city.trim().length < 2 || state.trim().length < 2 || country.trim().length < 2) return 'Enter your city, state and country.';
     if ((phone.match(/\d/g)?.length ?? 0) < 10) return 'Enter a phone number with country code.';
@@ -181,7 +215,7 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
       if (total > MAX_CHECK_IN_UPLOAD_BYTES) return setError('All documents together are too large. Please use smaller photos.');
     }
     if (step === 3 && !roomTypeId) return setError('Choose your preferred room, bed or tent.');
-    setStep((s) => Math.min(STEPS.length - 1, s + 1));
+    setStep((s) => Math.min(STEPS.length - 1, s + (fetched && s === 2 ? 2 : 1)));
   };
 
   const send = async () => {
@@ -190,7 +224,7 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
     setBusy(true);
     try {
       const details = validateCheckInDetails({
-        propertyId, bookingReference, guestName, checkInDate, checkInTime, checkOutDate, checkOutTime,
+        propertyId, bookingReference, guestName, dob, ...(fetched ? { lookupToken: fetched.lookupToken } : {}), checkInDate, checkInTime, checkOutDate, checkOutTime,
         ...(formOpenedAt ? { formOpenedAt } : {}), emergencyName, emergencyPhone, referralSource, mainDocMode, guests, city, state, country, phone, email,
         totalGuests: Number(totalGuests), purpose, isInternational, roomTypeId, policyAccepted, policyVersion: CHECK_IN_POLICY_VERSION,
       });
@@ -211,7 +245,7 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
 
   const reset = () => {
     try { sessionStorage.removeItem(`xtsy-self-check-in-receipt-${initialPropertyId ?? 'choose'}`); } catch { /* no-op */ }
-    setReceipt(null); setGuestReceipt(null); setStep(0); setFiles({});
+    setReceipt(null); setGuestReceipt(null); setStep(0); setFiles({}); setFetched(null); setLookupPhone(''); setLookupDob('');
     setPolicyAccepted(false); setReadPolicies(false); setError('');
   };
 
@@ -245,17 +279,40 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
           <fieldset className="rounded-[24px] bg-xt-cream p-5"><legend className="px-1 text-base font-extrabold text-xt-ink">Are you an international traveller?</legend><p className="mt-1 text-sm text-xt-mute">Select Yes if you are not an Indian citizen. Passport and visa documents will be required.</p><div className="mt-4 grid grid-cols-2 gap-3">
             {[false, true].map((value) => <button key={String(value)} type="button" aria-pressed={isInternational === value} onClick={() => { setIsInternational(value); if (!value) setFiles((f) => ({ ...f, visa: null })); }} className={cn('min-h-[48px] rounded-full border-2 font-extrabold', isInternational === value ? 'border-xt-ink bg-xt-ink text-xt-sand' : 'border-xt-line bg-xt-paper text-xt-ink')}><Globe2 className="mr-2 inline h-4 w-4" aria-hidden />{value ? 'Yes' : 'No'}</button>)}
           </div></fieldset>
+          <section aria-labelledby="find-booking" className="rounded-[24px] border-2 border-xt-ink bg-xt-paper p-5">
+            <h3 id="find-booking" className="flex items-center gap-2 text-lg font-extrabold text-xt-ink"><Search className="h-5 w-5" aria-hidden />Already paid an advance? Fetch your booking</h3>
+            {fetched ? <div className="mt-3 space-y-3" role="status">
+              <p className="flex items-center gap-2 font-extrabold text-xt-pine"><Check className="h-5 w-5" aria-hidden />Booking {fetched.reference} found</p>
+              <p className="text-sm text-xt-ink">{fetched.guestName} · {fetched.checkIn} → {fetched.checkOut} · {fetched.guests} guest{fetched.guests === 1 ? '' : 's'}</p>
+              <p className="text-sm text-xt-mute">Your details are filled in. Next, add a few remaining details, then your selfie and one ID for each guest.</p>
+              <button type="button" onClick={clearFetched} className={cn(button, 'border border-xt-line bg-xt-paper text-xt-ink')}>Not my booking</button>
+            </div> : <>
+              <p className="mt-1 text-sm text-xt-mute">Use the mobile number and date of birth given when you booked. No code is sent.</p>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2">
+                <Field label="Mobile number"><input type="tel" inputMode="tel" autoComplete="tel" className={field} placeholder="With country code" value={lookupPhone} onChange={(e) => setLookupPhone(e.target.value)} /></Field>
+                <Field label="Date of birth"><input type="date" autoComplete="bday" className={field} value={lookupDob} onChange={(e) => setLookupDob(e.target.value)} /></Field>
+              </div>
+              {lookupMsg && <p role="alert" className="mt-3 rounded-2xl bg-xt-blush p-3 text-sm font-semibold text-xt-crimson-dark">{lookupMsg}</p>}
+              <button type="button" disabled={lookupBusy} onClick={() => void fetchBooking()} className={cn(button, 'mt-4 w-full bg-xt-ink text-xt-sand sm:w-auto')}>{lookupBusy ? 'Searching…' : 'Fetch my booking'}</button>
+              <p className="mt-3 text-xs text-xt-mute">No booking yet, or walking in? Just tap Next and fill in the form.</p>
+            </>}
+          </section>
         </section>}
 
         {step === 1 && <section className="space-y-5">
           <div><h2 className="xt-display text-4xl text-xt-ink">Lead guest and arrival</h2><p className="mt-2 text-xt-mute">Use the same name shown on the identity document.</p></div>
+          {fetched ? <div className="rounded-[24px] bg-xt-cream p-5 text-sm text-xt-ink"><p className="font-extrabold">From booking {fetched.reference}</p><p className="mt-1">{guestName} · {checkInDate} → {checkOutDate} · {totalGuests} guest{totalGuests === 1 ? '' : 's'} · {phone}</p></div> : <>
           <Field label="Full name"><input className={field} autoComplete="name" value={guestName} onChange={(e) => setGuestName(e.target.value)} /></Field>
+          <Field label="Date of birth"><input type="date" autoComplete="bday" className={field} value={dob} onChange={(e) => setDob(e.target.value)} /></Field>
+          </>}
+          {!fetched && <>
           <div className="grid gap-4 sm:grid-cols-2"><Field label="Check-in date" hint="Filled in from when you opened this form. Tap to change."><input type="date" className={field} value={checkInDate} onChange={(e) => setCheckInDate(e.target.value)} /></Field><Field label="Check-in time" hint="Your arrival time. Tap to change."><input type="time" className={field} value={checkInTime} onChange={(e) => setCheckInTime(e.target.value)} /></Field></div>
           <div className="grid gap-4 sm:grid-cols-2"><Field label="Check-out date"><input type="date" className={field} min={checkInDate || undefined} value={checkOutDate} onChange={(e) => setCheckOutDate(e.target.value)} /></Field><Field label="Check-out time"><input type="time" className={field} max={LATEST_CHECK_OUT} value={checkOutTime} onChange={(e) => setCheckOutTime(e.target.value)} /><span className="mt-1 block text-xs opacity-70">Latest 11:30 AM. Later than 10 AM may carry additional charges.</span></Field></div>
           <Field label="Booking reference (optional)" hint="For example XTSY-ABCDEF. Leave blank if the desk has not given you one."><input className={field} value={bookingReference} onChange={(e) => setBookingReference(e.target.value.toUpperCase())} /></Field>
+          </>}
           <div className="grid gap-4 sm:grid-cols-3"><Field label="City"><input className={field} autoComplete="address-level2" value={city} onChange={(e) => setCity(e.target.value)} /></Field><Field label="State"><input className={field} autoComplete="address-level1" value={state} onChange={(e) => setState(e.target.value)} /></Field><Field label="Country"><input className={field} autoComplete="country-name" value={country} onChange={(e) => setCountry(e.target.value)} /></Field></div>
-          <div className="grid gap-4 sm:grid-cols-2"><Field label="Phone number"><input type="tel" inputMode="tel" className={field} autoComplete="tel" placeholder="With country code" value={phone} onChange={(e) => setPhone(e.target.value)} /></Field><Field label="Email ID"><input type="email" inputMode="email" className={field} autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></Field></div>
-          <div className="grid gap-4 sm:grid-cols-2"><Field label="Total number of guests"><input type="number" min={1} max={60} inputMode="numeric" className={field} value={totalGuests} onChange={(e) => setTotalGuests(Number(e.target.value))} /></Field><Field label="Purpose of travel"><select className={field} value={purpose} onChange={(e) => setPurpose(e.target.value as typeof purpose)}>{CHECK_IN_PURPOSES.map((p) => <option key={p}>{p}</option>)}</select></Field></div>
+          <div className="grid gap-4 sm:grid-cols-2">{!fetched && <Field label="Phone number"><input type="tel" inputMode="tel" className={field} autoComplete="tel" placeholder="With country code" value={phone} onChange={(e) => setPhone(e.target.value)} /></Field>}<Field label="Email ID"><input type="email" inputMode="email" className={field} autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></Field></div>
+          <div className="grid gap-4 sm:grid-cols-2"><Field label="Total number of guests" {...(fetched ? { hint: 'If someone joined or dropped out of your group, change it here. The desk updates your booking.' } : {})}><input type="number" min={1} max={60} inputMode="numeric" className={field} value={totalGuests} onChange={(e) => setTotalGuests(Number(e.target.value))} /></Field><Field label="Purpose of travel"><select className={field} value={purpose} onChange={(e) => setPurpose(e.target.value as typeof purpose)}>{CHECK_IN_PURPOSES.map((p) => <option key={p}>{p}</option>)}</select></Field></div>
           <p className="text-sm text-xt-mute">You are the main guest. You will upload ID for each of the {totalGuests} guest{totalGuests === 1 ? '' : 's'} in the next step.</p>
           <div className="grid gap-4 sm:grid-cols-2"><Field label="Emergency contact name"><input className={field} value={emergencyName} onChange={(e) => setEmergencyName(e.target.value)} /></Field><Field label="Emergency contact phone"><input type="tel" inputMode="tel" className={field} placeholder="With country code" value={emergencyPhone} onChange={(e) => setEmergencyPhone(e.target.value)} /></Field></div>
           <Field label="How did you find XTSY?"><select className={field} value={referralSource} onChange={(e) => setReferralSource(e.target.value as typeof referralSource)}><option value="" disabled>Choose one</option>{REFERRAL_SOURCES.map((r) => <option key={r}>{r}</option>)}</select></Field>
@@ -319,7 +376,7 @@ export default function SelfCheckIn({ initialPropertyId }: { initialPropertyId?:
         {step < STEPS.length && <>
           {error && <p role="alert" className="mt-5 rounded-2xl bg-xt-blush p-4 text-sm font-semibold text-xt-crimson-dark">{error}</p>}
           <div className="mt-8 flex items-center justify-between gap-3">
-            <button type="button" disabled={step === 0 || busy} onClick={() => { setError(''); setStep((s) => Math.max(0, s - 1)); }} className={cn(button, 'border border-xt-line bg-xt-paper text-xt-ink')}><ArrowLeft className="h-5 w-5" aria-hidden />Back</button>
+            <button type="button" disabled={step === 0 || busy} onClick={() => { setError(''); setStep((s) => Math.max(0, s - (fetched && s === 4 ? 2 : 1))); }} className={cn(button, 'border border-xt-line bg-xt-paper text-xt-ink')}><ArrowLeft className="h-5 w-5" aria-hidden />Back</button>
             {step < 4 ? <button type="button" onClick={next} className={cn(button, 'bg-xt-ink text-xt-sand')}>Next<ArrowRight className="h-5 w-5" aria-hidden /></button>
               : <button type="button" disabled={busy || !readPolicies || !policyAccepted} onClick={() => void send()} className={cn(button, 'bg-xt-crimson text-xt-paper')}>{busy ? 'Uploading securely…' : 'Complete self check-in'}<Check className="h-5 w-5" aria-hidden /></button>}
           </div>

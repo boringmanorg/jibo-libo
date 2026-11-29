@@ -1,4 +1,5 @@
 import { createHash, randomBytes } from 'node:crypto';
+import { lookupTokenValid } from './bookingLookup.server';
 import { requiredDocumentKeys, validateCheckInDetails, type CheckInDetails } from './checkInModel';
 
 export const CHECK_IN_BUCKET = 'guest-identity-documents';
@@ -58,7 +59,8 @@ export async function submitCheckIn(db: Db, input: unknown, files: Files, ip: st
     emergency_contact_name: details.emergencyName, emergency_contact_phone: details.emergencyPhone, referral_source: details.referralSource, city: details.city, state: details.state,
     country: details.country, phone: details.phone, email: details.email, total_guests: details.totalGuests,
     purpose: details.purpose, is_international: details.isInternational, room_type_id: details.roomTypeId,
-    policy_accepted_at: now.toISOString(), visitor_hash: visitorHash,
+    policy_accepted_at: now.toISOString(), visitor_hash: visitorHash, guest_dob: details.dob,
+    enquiry_reference_verified: lookupTokenValid(details.lookupToken, details.bookingReference ?? '', details.propertyId, details.phone, details.dob),
   }).select('id').single();
   if (insert.error || !insert.data?.id) throw new CheckInError('Could not save your check-in. Please try again.');
   const id = insert.data.id as string;

@@ -5,6 +5,7 @@
 import { createServerFn } from '@tanstack/react-start';
 import { getRequest } from '@tanstack/react-start/server';
 import { z } from 'zod';
+import { dobSchema } from '@/checkin/guestDob';
 import { PAYMENT_METHODS, type PaymentMethod } from './payments/fees';
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
@@ -77,6 +78,7 @@ export const startCheckoutFn = createServerFn({ method: 'POST' })
       email: z.string().trim().max(160),
       gender: z.enum(['female', 'male', 'other']),
       nationality: z.string().trim().max(60),
+      dob: dobSchema,
     }),
     policyAccepted: z.boolean(), femaleOnlyAck: z.boolean().optional(), skyViewAck: z.boolean().optional(),
     botToken: z.string().max(2048).optional(),
@@ -115,6 +117,8 @@ export const recordEnquiryFn = createServerFn({ method: 'POST' })
     summary: z.string().trim().min(1).max(1500),
     estimate: z.number().min(0).max(10_000_000),
     rooms: rooms.optional(),
+    dob: dobSchema,
+    email: z.string().trim().email().max(160).optional(),
   }))
   .handler(async ({ data }) => {
     const { recordEnquiry } = await import('./enquiryInbox.server');

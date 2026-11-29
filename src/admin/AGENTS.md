@@ -17,3 +17,4 @@
 - Sales invoices read payments live, so balance payments recorded after issue appear on every print; once invoiced, a payment may not exceed the balance due (`paymentProblem`).
 - Live insights counts in the database (`be_live_funnel`, security invoker); old step rows are removed only by the super admin's clean-up button (90 days).
 - Sales cancellations use enquiry metadata with the existing lost status; database guards preserve financial history and release matching reservations atomically. Manual refunds have an append-only ledger; bookingLifecycle owns shared financial decisions, and staff-pasted payment links never activate collection or messages.
+- Guest folio stays show the arrival stage from pure `arrivalStage.ts`; group size changes go through `changeStayGuests` (property-scoped, dated desk note, prices not recalculated).

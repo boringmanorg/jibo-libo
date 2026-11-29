@@ -16,6 +16,8 @@ export interface EnquiryInput {
   summary: string;
   estimate: number;
   rooms?: EnquiryRoom[];
+  dob?: string;
+  email?: string;
 }
 
 /** At most this many enquiries per visitor per hour reach the inbox (stops a script filling it). */
@@ -36,6 +38,7 @@ export async function recordEnquiry(db: any, input: EnquiryInput, ip: string | u
     check_in: input.checkIn, check_out: input.checkOut, guests: input.guests, summary: input.summary,
     estimate_rupees: Math.round(input.estimate), visitor_hash: hash,
     room_selections: input.rooms ?? [],
+    guest_dob: input.dob || null, guest_email: input.email?.trim().toLowerCase() || null,
   });
   return error ? { saved: false, reason: 'db' } : { saved: true };
 }

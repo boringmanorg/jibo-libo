@@ -12,6 +12,7 @@ import { HOUSE_RULES } from '@/booking/houseRules';
 import { roomContent } from '@/booking/roomContent';
 import type { SearchResult } from '@/booking/publicEngine.core';
 import { isIndian } from '@/booking/guestRules';
+import { dobProblem } from '@/checkin/guestDob';
 import { getBotCheckConfigFn, quoteFn, recordEnquiryFn, startCheckoutFn } from '@/booking/publicEngine.functions';
 import { staticQuote } from '@/booking/staticSearch';
 import { localEnquiryRef } from '@/lib/localEnquiry';
@@ -34,7 +35,7 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
   const [picks, setPicks] = useState<Record<string, number>>({});
   const breakfast = picksToList(picks);
   const [method, setMethod] = useState<PaymentMethod>('upi');
-  const [guest, setGuest] = useState({ name: '', phone: '', email: '', gender: '' as '' | 'female' | 'male' | 'other', nationality: 'India', otherNationality: '' });
+  const [guest, setGuest] = useState({ name: '', phone: '', email: '', gender: '' as '' | 'female' | 'male' | 'other', nationality: 'India', otherNationality: '', dob: '' });
   const [policy, setPolicy] = useState(false);
   const [female, setFemale] = useState(false);
   const [sky, setSky] = useState(false);
@@ -66,13 +67,15 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     if (femaleBeds > 0 && guest.gender !== 'female') return setMismatch(true);
+    const dobIssue = dobProblem(guest.dob);
+    if (dobIssue) return setMsg(dobIssue);
     if (enquiry) return sendEnquiry();
     if (mode === 'preview') return setMsg('Preview only: payment opens when the launch switch is on.');
     setBusy(true);
     setMsg('');
     const r = await startCheckoutFn({ data: {
       checkIn: result.checkIn, checkOut: result.checkOut, rooms, breakfast, method,
-      guest: { name: guest.name, phone: guest.phone, email: guest.email, gender: guest.gender as 'female' | 'male' | 'other', nationality },
+      guest: { name: guest.name, phone: guest.phone, email: guest.email, gender: guest.gender as 'female' | 'male' | 'other', nationality, dob: guest.dob },
       policyAccepted: policy, femaleOnlyAck: female, skyViewAck: sky, botToken: botToken || undefined,
     } }).catch(() => ({ ok: false as const, error: 'The booking service did not respond. Check your connection and try again.' }));
     if (r.ok) { window.location.assign(r.data.redirectUrl); return; }
@@ -106,7 +109,7 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
     });
     const saved = await recordEnquiryFn({ data: {
       reference, kind: 'stay', name: guest.name.trim(), phone: guest.phone.trim(), checkIn: result.checkIn, checkOut: result.checkOut,
-      guests: totalGuests, rooms, summary: [roomsText, extras].join(' | ').slice(0, 1500), estimate: Math.round(quote.quote.total / 100),
+      guests: totalGuests, rooms, dob: guest.dob, ...(guest.email.trim() ? { email: guest.email.trim() } : {}), summary: [roomsText, extras].join(' | ').slice(0, 1500), estimate: Math.round(quote.quote.total / 100),
     } }).catch(() => ({ saved: false, reason: 'The enquiry could not be saved. Please try again.' }));
     setBusy(false);
     if (!saved.saved) { setMsg(saved.reason === 'rate-limited' ? 'Too many requests. Please contact the desk.' : saved.reason ?? 'The enquiry could not be saved. Please try again.'); return; }
@@ -135,6 +138,7 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
             <Field id="g-name" label="Full name (as on ID)" required value={guest.name} onChange={(v) => setGuest({ ...guest, name: v })} autoComplete="name" />
             <Field id="g-email" label="Email for your receipt" required type="email" value={guest.email} onChange={(v) => setGuest({ ...guest, email: v })} autoComplete="email" />
             <div><Field id="g-phone" label="WhatsApp number" required type="tel" value={guest.phone} onChange={(v) => setGuest({ ...guest, phone: v })} autoComplete="tel" /><p className="mt-1.5 text-xs text-xt-mute">WhatsApp number only: the desk confirms your booking and shares updates on WhatsApp, so please use the number that has WhatsApp.</p></div>
+            <div><Field id="g-dob" label="Date of birth" required type="date" value={guest.dob} onChange={(v) => setGuest({ ...guest, dob: v })} autoComplete="bday" /><p className="mt-1.5 text-xs text-xt-mute">With your WhatsApp number, this lets you fetch your booking at self check-in.</p></div>
             <div className="space-y-1.5">
               <label htmlFor="g-nat" className="text-sm font-semibold text-xt-ink">Nationality<span className="text-xt-crimson"> *</span></label>
               <select id="g-nat" className={inputCls} value={guest.nationality} onChange={(e) => setGuest({ ...guest, nationality: e.target.value })}>

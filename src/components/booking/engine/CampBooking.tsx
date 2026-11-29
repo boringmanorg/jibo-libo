@@ -15,6 +15,7 @@ import { trackBookingStart } from '@/utils/dataLayerService';
 import { CAMP, CAMP_GST_NOTE, CAMP_MEALS, CAMP_PHOTOS, CAMP_PLANS, campGuests, campProblem, campQuote, type CampMealId } from '@/data/shnonpedengCamp';
 import { PhotoStrip } from './BookExtras';
 import PropertyOverview from '@/components/booking/PropertyOverview';
+import { dobProblem } from '@/checkin/guestDob';
 import { recordEnquiryFn } from '@/booking/publicEngine.functions';
 
 const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
@@ -54,6 +55,7 @@ export default function CampBooking({ onBack }: { onBack?: () => void }) {
   const [meals, setMeals] = useState<Record<CampMealId, number>>({ combo: 0, breakfast: 0, dinnerVeg: 0 });
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
+  const [dob, setDob] = useState('');
   const [notes, setNotes] = useState('');
   const [sent, setSent] = useState('');
   const [tried, setTried] = useState(false);
@@ -66,7 +68,7 @@ export default function CampBooking({ onBack }: { onBack?: () => void }) {
   const req = { nights, tents, beds, meals };
   const problem = campProblem(req);
   const quote = useMemo(() => campQuote(req), [nights, tents, beds, meals]); // eslint-disable-line react-hooks/exhaustive-deps
-  const contactProblem = !name.trim() ? 'Add your name.' : phone.replace(/\D/g, '').length < 10 ? 'Add a phone number we can WhatsApp.' : null;
+  const contactProblem = !name.trim() ? 'Add your name.' : phone.replace(/\D/g, '').length < 10 ? 'Add a phone number we can WhatsApp.' : dobProblem(dob);
 
   const setMeal = (id: CampMealId, n: number) => setMeals((m) => ({ ...m, [id]: n }));
   const pickCheckIn = (v: IsoDate) => { setCheckIn(v); if (daysBetween(v, checkOut) < 1) setCheckOut(addDays(v, 1)); };
@@ -102,7 +104,7 @@ export default function CampBooking({ onBack }: { onBack?: () => void }) {
     setSent(ref);
     // Copy to the console inbox after WhatsApp has opened; never waits on or reports to the guest.
     void recordEnquiryFn({ data: {
-      reference: ref, kind: 'camp', name: name.trim(), phone: phone.trim(), checkIn, checkOut, guests: Math.max(1, guests),
+      reference: ref, kind: 'camp', name: name.trim(), phone: phone.trim(), dob, checkIn, checkOut, guests: Math.max(1, guests),
       summary: [`${CAMP.name}`, ...quote.lines.map((l) => `${l.label}: ${inr(l.amount)}`), notes.trim() && `Requests: ${notes.trim()}`].filter(Boolean).join(' | ').slice(0, 1500),
       estimate: quote.total,
     } }).catch(() => undefined);
@@ -165,6 +167,10 @@ export default function CampBooking({ onBack }: { onBack?: () => void }) {
               <label className="space-y-1 text-sm font-semibold text-xt-ink">WhatsApp number
                 <input className={field} type="tel" inputMode="tel" autoComplete="tel" value={phone} onChange={(e) => setPhone(e.target.value)} />
                 <span className="block text-xs font-normal text-xt-mute">WhatsApp number only: the desk confirms your booking and shares updates on WhatsApp, so please use the number that has WhatsApp.</span>
+              </label>
+              <label className="space-y-1 text-sm font-semibold text-xt-ink">Date of birth
+                <input className={field} type="date" autoComplete="bday" value={dob} onChange={(e) => setDob(e.target.value)} />
+                <span className="block text-xs font-normal text-xt-mute">With your WhatsApp number, this lets you fetch your booking at self check-in.</span>
               </label>
             </div>
             <label className="block space-y-1 text-sm font-semibold text-xt-ink">Anything we should know (optional)

@@ -54,3 +54,15 @@ export const getCheckInDocumentFn = createServerFn({ method: 'POST' }).middlewar
     const { staffCheckInDocument } = await import('./checkIn.server');
     return staffCheckInDocument(context.supabase, data.id, data.kind, data.mode);
   });
+
+export const findCheckInBookingFn = createServerFn({ method: 'POST' })
+  .inputValidator(z.object({ propertyId: z.enum(['XTSY-SHL-HOSTEL', 'XTSY-SHN-CAMP']), phone: z.string().trim().min(10).max(20), dob: z.string().regex(/^\d{4}-\d{2}-\d{2}$/) }))
+  .handler(async ({ data }) => {
+    setResponseHeader('Cache-Control', 'no-store');
+    const { findPaidBooking, LookupError } = await import('./bookingLookup.server');
+    try {
+      return { ok: true as const, booking: await findPaidBooking(await serviceDeps(), data, requestIp()) };
+    } catch (e) {
+      return { ok: false as const, error: e instanceof LookupError ? e.message : 'Booking lookup is unavailable right now. Continue without it.' };
+    }
+  });

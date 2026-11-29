@@ -850,6 +850,7 @@ export type Database = {
           created_at: string
           date_changes_used: number
           gst_paise: number
+          guest_dob: string | null
           guest_email: string | null
           guest_name: string
           guest_phone: string
@@ -879,6 +880,7 @@ export type Database = {
           created_at?: string
           date_changes_used?: number
           gst_paise: number
+          guest_dob?: string | null
           guest_email?: string | null
           guest_name: string
           guest_phone: string
@@ -908,6 +910,7 @@ export type Database = {
           created_at?: string
           date_changes_used?: number
           gst_paise?: number
+          guest_dob?: string | null
           guest_email?: string | null
           guest_name?: string
           guest_phone?: string
@@ -1163,6 +1166,8 @@ export type Database = {
           created_at: string
           desk_note: string | null
           estimate_rupees: number
+          guest_dob: string | null
+          guest_email: string | null
           guest_name: string
           guest_phone: string
           guests: number
@@ -1183,6 +1188,8 @@ export type Database = {
           created_at?: string
           desk_note?: string | null
           estimate_rupees: number
+          guest_dob?: string | null
+          guest_email?: string | null
           guest_name: string
           guest_phone: string
           guests: number
@@ -1203,6 +1210,8 @@ export type Database = {
           created_at?: string
           desk_note?: string | null
           estimate_rupees?: number
+          guest_dob?: string | null
+          guest_email?: string | null
           guest_name?: string
           guest_phone?: string
           guests?: number
@@ -1996,7 +2005,9 @@ export type Database = {
           email: string
           emergency_contact_name: string | null
           emergency_contact_phone: string | null
+          enquiry_reference_verified: boolean
           form_opened_at: string | null
+          guest_dob: string | null
           guest_documents: Json
           guest_name: string
           id: string
@@ -2034,7 +2045,9 @@ export type Database = {
           email: string
           emergency_contact_name?: string | null
           emergency_contact_phone?: string | null
+          enquiry_reference_verified?: boolean
           form_opened_at?: string | null
+          guest_dob?: string | null
           guest_documents?: Json
           guest_name: string
           id?: string
@@ -2072,7 +2085,9 @@ export type Database = {
           email?: string
           emergency_contact_name?: string | null
           emergency_contact_phone?: string | null
+          enquiry_reference_verified?: boolean
           form_opened_at?: string | null
+          guest_dob?: string | null
           guest_documents?: Json
           guest_name?: string
           id?: string

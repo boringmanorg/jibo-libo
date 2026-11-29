@@ -414,6 +414,13 @@
       "when": 1795954087750,
       "tag": "0058_serialize_sales_invoice_lifecycle",
       "breakpoints": true
+    },
+    {
+      "idx": 59,
+      "version": "7",
+      "when": 1795955659884,
+      "tag": "0059_guest_date_of_birth",
+      "breakpoints": true
     }
   ]
 }

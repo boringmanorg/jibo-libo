@@ -203,11 +203,23 @@ export const getGuestFolio = createServerFn({ method: 'GET' })
     const first = stays[0];
     const n = first ? names.get(first.enquiryId) : undefined;
     if (!n) throw new Error('Guest not found.');
-    const checkins = await ctx.supabase.from('be_self_check_ins').select('property_id,booking_reference,allocated_units,check_in_date,check_out_date,status').in('booking_reference', stays.map((s) => s.reference)).order('created_at', { ascending: false }).limit(2000);
-    if (checkins.error) throw new Error('Could not load room assignments.');
+    const [checkins, extra] = await Promise.all([
+      ctx.supabase.from('be_self_check_ins').select('id,property_id,booking_reference,allocated_units,check_in_date,check_out_date,status,total_guests,enquiry_reference_verified,created_at').in('booking_reference', stays.map((s) => s.reference)).order('created_at', { ascending: false }).limit(2000),
+      ctx.supabase.from('be_enquiries').select('id,guest_dob,guest_email,desk_note').in('id', ids),
+    ]);
+    if (checkins.error || extra.error) throw new Error('Could not load room assignments.');
+    const extraBy = new Map((extra.data ?? []).map((e) => [e.id, e]));
+    const contact = stays.map((s) => extraBy.get(s.enquiryId)).find((e) => e?.guest_email || e?.guest_dob);
     return {
-      summary: summarizeGuest(data.key, n.name, n.phone, stays),
-      stays: stays.map((s) => { const c = checkins.data?.find((r) => r.property_id === s.propertyId && r.booking_reference === s.reference); return { ...s, rooms: c?.allocated_units ?? [], allocationStatus: c?.status ?? 'awaiting allocation' }; }).sort((a, b) => b.checkIn.localeCompare(a.checkIn)),
+      summary: { ...summarizeGuest(data.key, n.name, n.phone, stays), email: contact?.guest_email ?? null, dob: contact?.guest_dob ?? null },
+      stays: stays.map((s) => {
+        const c = checkins.data?.find((r) => r.property_id === s.propertyId && r.booking_reference === s.reference);
+        return {
+          ...s, rooms: c?.allocated_units ?? [], allocationStatus: c?.status === 'submitted' || c?.status === 'reviewed' || !c ? (c?.allocated_units?.length ? 'allocated' : 'awaiting allocation') : c.status,
+          checkIn_: c ? { id: c.id, totalGuests: c.total_guests, verified: c.enquiry_reference_verified, at: c.created_at } : null,
+          deskNote: extraBy.get(s.enquiryId)?.desk_note ?? '',
+        };
+      }).sort((a, b) => b.checkIn.localeCompare(a.checkIn)),
       payments: ((pays ?? []) as { id: string; enquiry_id: string; amount_rupees: number; method: string; paid_on: string; note: string | null }[]).map((p) => ({ id: p.id, enquiryId: p.enquiry_id, amount: Number(p.amount_rupees), method: p.method, paidOn: p.paid_on, note: p.note ?? '' })),
     };
   });
@@ -241,3 +253,21 @@ async function loadStays(ctx: Ctx, propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CA
 
 type InvoiceBusiness = { legalName: string; gstRegistered: boolean; gstin: string; address: string; stateCode: string; sacCode: string };
 type InvoiceDoc = { reference: string; guestName: string; phone: string; email: string; address: string; guests: number; purpose: string; checkIn: string; checkOut: string; arrival: string; departure: string; rooms: string[]; lines: FolioLine[]; gst?: ReturnType<typeof gstBreakdown> };
+
+/** Last-minute group change: someone joins or drops out. Updates the head count and leaves a dated note; prices are not recalculated. */
+export const changeStayGuests = createServerFn({ method: 'POST' })
+  .middleware([requirePropertyAdmin])
+  .inputValidator(z.object({ enquiryId: z.string().uuid(), guests: z.number().int().min(1).max(60), reason: z.string().trim().min(3).max(200) }))
+  .handler(async ({ data, context }) => {
+    const ctx = context as Ctx;
+    const { data: e, error } = await ctx.supabase.from('be_enquiries').select('id,kind,guests,cancellation,desk_note').eq('id', data.enquiryId).maybeSingle();
+    if (error || !e) throw new Error('Booking not found.');
+    assertPropertyScope(ctx.isSuperAdmin, propertyForKind(e.kind));
+    if (e.cancellation) throw new Error('This booking is cancelled.');
+    if (e.guests === data.guests) return { guests: e.guests };
+    const line = `[${new Date().toISOString().slice(0, 10)}] Group ${e.guests} → ${data.guests}: ${data.reason}`;
+    const note = [e.desk_note, line].filter(Boolean).join('\n').slice(-4000);
+    const up = await ctx.supabase.from('be_enquiries').update({ guests: data.guests, desk_note: note, updated_at: new Date().toISOString() }).eq('id', e.id);
+    if (up.error) throw new Error('Could not change the group size.');
+    return { guests: data.guests };
+  });

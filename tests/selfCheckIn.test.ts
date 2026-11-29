@@ -4,7 +4,7 @@ import { CHECK_IN_POLICY_VERSION, checkInPolicies, roomPreferences, validateChec
 import { checkInTokenHash, identityFileProblem } from '@/checkin/checkIn.server';
 
 const valid = {
-  propertyId: 'XTSY-SHL-HOSTEL', bookingReference: '', guestName: 'Asha Sharma', checkInDate: '2026-12-01', checkInTime: '11:00',
+  propertyId: 'XTSY-SHL-HOSTEL', bookingReference: '', guestName: 'Asha Sharma', dob: '1994-06-15', checkInDate: '2026-12-01', checkInTime: '11:00',
   city: 'Guwahati', state: 'Assam', country: 'India', phone: '+91 98765 43210', email: 'asha@example.com', totalGuests: 1,
   purpose: 'Leisure', isInternational: false, roomTypeId: 'bed-in-8-bed-mixed-dormitory', policyAccepted: true, policyVersion: CHECK_IN_POLICY_VERSION,
   checkOutDate: '2026-12-02', checkOutTime: '10:00', emergencyName: 'Ravi Sharma', emergencyPhone: '+91 98765 00000', referralSource: 'Instagram', guests: [],

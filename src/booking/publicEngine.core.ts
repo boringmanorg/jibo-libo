@@ -382,7 +382,7 @@ export interface CheckoutInput {
   /** TAB Bistro breakfast picks, each served every morning. */
   breakfast: BreakfastPick[];
   /** The lead guest. Gender is checked against female-only dorms; nationality decides Form C. */
-  guest: { name: string; phone: string; email: string; gender: 'female' | 'male' | 'other'; nationality: string };
+  guest: { name: string; phone: string; email: string; gender: 'female' | 'male' | 'other'; nationality: string; dob?: string };
   method: PaymentMethod;
   policyAccepted: boolean;
   /** With more than one female-dorm bed: the other guests in it are female too. */
@@ -467,7 +467,7 @@ export async function startCheckout(d: EngineDeps, input: CheckoutInput, origin:
   const ins = await db.from('be_bookings').insert({
     reference, status: 'held', source: 'website', check_in: checkIn, check_out: checkOut,
     guest_name: input.guest.name.trim(), guest_email: input.guest.email.trim(), guest_phone: phone,
-    nationality: input.guest.nationality.trim(), guests,
+    nationality: input.guest.nationality.trim(), guest_dob: input.guest.dob || null, guests,
     taxable_paise: quote.taxable, gst_paise: quote.gst, total_paise: quote.total,
     advance_paise: quote.advance, balance_paise: quote.balance,
     policy_version: state.settings.policyVersion, policy_accepted_at: d.now.toISOString(),

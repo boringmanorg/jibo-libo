@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { dobSchema } from './guestDob';
 import { BOOKING_ROOM_TYPES } from '@/booking/catalogue';
 import { CAMP, CAMP_PLANS } from '@/data/shnonpedengCamp';
 import { BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
@@ -60,6 +61,8 @@ export const checkInDetailsSchema = z.object({
   propertyId: z.enum(['XTSY-SHL-HOSTEL', 'XTSY-SHN-CAMP']),
   bookingReference: z.string().trim().max(20).refine((v) => !v || /^XTSY-[A-Z0-9-]{3,16}$/i.test(v), 'Check the booking reference.').optional().default(''),
   guestName: z.string().trim().min(2, 'Enter the lead guest’s full name.').max(120),
+  dob: dobSchema,
+  lookupToken: z.string().regex(/^[0-9a-f]{64}$/).optional(),
   checkInDate: isoDate,
   checkInTime: z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, 'Enter the arrival time.'),
   checkOutDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Choose your check-out date.'),
