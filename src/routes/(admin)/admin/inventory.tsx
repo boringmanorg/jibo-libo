@@ -24,6 +24,7 @@ import { SheetRosterRefresh } from '@/admin/components/SheetRosterRefresh';
 import { PriceCells, PriceControls, usePriceContext } from '@/admin/components/InventoryPrices';
 import { BOOKING_ROOM_TYPES } from '@/booking/catalogue';
 import { Fragment } from 'react';
+import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 
 export const Route = createFileRoute('/(admin)/admin/inventory')({
   validateSearch: z.object({ start: z.string().regex(/^\d{4}-\d{2}$/).optional(), view: z.string().max(8).optional() }),
@@ -155,9 +156,15 @@ function InventoryGrid() {
                   <th scope="row" className="sticky left-0 z-10 border-b border-xt-line bg-white px-3 py-2 text-left sm:px-4">
                     <span className="block font-semibold text-xt-ink">{row.short}</span>
                     <span className="text-xs text-xt-mute">{row.total} {row.unit}{row.total === 1 ? '' : 's'}{row.source === 'catalogue' ? ' · set here' : ''}</span>
-                    {priceCtx && BOOKING_ROOM_TYPES.some((r) => r.id === row.id) && <button type="button" aria-expanded={openPrices.includes(row.id)} onClick={() => togglePrices(row.id)} className="mt-0.5 flex min-h-12 items-center gap-1 text-xs font-bold text-xt-crimson">
-                      Prices{priceCtx.rules.get(row.id)?.enabled ? ' · smart' : ''}<ChevronDown className={cn('h-4 w-4 transition-transform', openPrices.includes(row.id) && 'rotate-180')} aria-hidden />
-                    </button>}
+                    {priceCtx && BOOKING_ROOM_TYPES.some((r) => r.id === row.id) && <Popover open={openPrices.includes(row.id)} onOpenChange={() => togglePrices(row.id)}>
+                      <PopoverTrigger asChild><button type="button" className="mt-0.5 flex min-h-12 items-center gap-1 text-xs font-bold text-xt-crimson">
+                        Prices{priceCtx.rules.get(row.id)?.enabled ? ' · smart' : ''}<ChevronDown className={cn('h-4 w-4 transition-transform', openPrices.includes(row.id) && 'rotate-180')} aria-hidden />
+                      </button></PopoverTrigger>
+                      <PopoverContent side="right" align="start" className="w-[min(calc(100vw-2rem),34rem)] p-1">
+                        <p className="px-3 pt-2 text-sm font-extrabold text-xt-ink">{row.short} · prices</p>
+                        <PriceControls ctx={priceCtx} roomTypeId={row.id} cells={row.cells} today={data.today} />
+                      </PopoverContent>
+                    </Popover>}
                   </th>
                   {row.cells.map((cell) => {
                     const past = cell.night < data.today;
@@ -176,10 +183,7 @@ function InventoryGrid() {
                     );
                   })}
                 </tr>
-                {priceCtx && openPrices.includes(row.id) && <>
-                  <tr><th scope="row" className="sticky left-0 z-10 border-b border-xt-line bg-white px-3 py-1 text-left text-xs font-semibold text-xt-mute sm:px-4">Price / night</th><PriceCells ctx={priceCtx} roomTypeId={row.id} cells={row.cells} today={data.today} /></tr>
-                  <tr><td colSpan={row.cells.length + 1} className="border-b border-xt-line bg-xt-paper p-0"><div className="sticky left-0 w-[min(calc(100vw-3rem),64rem)]"><PriceControls ctx={priceCtx} roomTypeId={row.id} cells={row.cells} today={data.today} /></div></td></tr>
-                </>}
+                {priceCtx && BOOKING_ROOM_TYPES.some((r) => r.id === row.id) && <tr><th scope="row" className="sticky left-0 z-10 border-b border-xt-line bg-white px-3 py-1 text-left text-xs font-semibold text-xt-mute sm:px-4">Price / night</th><PriceCells ctx={priceCtx} roomTypeId={row.id} cells={row.cells} today={data.today} /></tr>}
                 </Fragment>
               ))}
             </tbody>
