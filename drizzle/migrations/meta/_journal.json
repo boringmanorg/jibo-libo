@@ -393,6 +393,27 @@
       "when": 1795953264310,
       "tag": "0055_guest_profiles_auth_lifecycle",
       "breakpoints": true
+    },
+    {
+      "idx": 56,
+      "version": "7",
+      "when": 1795953645207,
+      "tag": "0056_booking_lifecycle_and_refund_ledger",
+      "breakpoints": true
+    },
+    {
+      "idx": 57,
+      "version": "7",
+      "when": 1795953805887,
+      "tag": "0057_guard_booking_cancellation_history",
+      "breakpoints": true
+    },
+    {
+      "idx": 58,
+      "version": "7",
+      "when": 1795954087750,
+      "tag": "0058_serialize_sales_invoice_lifecycle",
+      "breakpoints": true
     }
   ]
 }

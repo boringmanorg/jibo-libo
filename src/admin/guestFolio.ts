@@ -12,6 +12,6 @@ export function summarizeGuest(key: string, name: string, phone: string, stays: 
   const paid = r2(stays.reduce((a, s) => a + s.paid, 0));
   return {
     key, name, phone, propertyIds: [...new Set(stays.map((s) => s.propertyId))].sort(), stays: stays.length,
-    lastStay: stays.map((s) => s.checkIn).sort().at(-1) ?? '', billed, paid, balance: r2(billed - stays.reduce((a, s) => a + (s.invoice ? s.paid : 0), 0)),
+    lastStay: stays.map((s) => s.checkIn).sort().at(-1) ?? '', billed, paid, balance: r2(stays.reduce((a, s) => a + (s.status === 'cancelled' ? 0 : s.invoice ? Math.max(0, s.invoice.total - s.paid) : 0), 0)),
   };
 }

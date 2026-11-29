@@ -5,6 +5,10 @@ export type PortalBooking = {
   checkIn: string; checkOut: string; guests: number; rooms: string[];
   roomTypes: string[]; invoiceNumber: string | null; total: number;
   isEstimate: boolean; payments: PortalPayment[];
+  cancellation: import('@/admin/bookingLifecycle').Cancellation | null;
+  paymentRequest: import('@/admin/bookingLifecycle').PaymentRequest | null;
+  refunds: { amount: number; method: string; refundedOn: string }[];
+  invoice: import('./invoice').GuestInvoice | null;
 };
 export const PORTAL_TOKEN_PATTERN = /^[a-f0-9]{64}$/;
 export function portalPaymentSummary(total: number, payments: PortalPayment[], isEstimate: boolean) {

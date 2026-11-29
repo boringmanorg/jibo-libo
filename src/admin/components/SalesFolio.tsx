@@ -8,6 +8,8 @@ import { deleteSalesPayment, getSalesFolio, issueSalesInvoice, recordSalesPaymen
 import { DEFAULT_GST_RATE, GST_RATES, SALES_METHODS, folioTotals, gstBreakdown, type FolioLine, type GstRate, type SalesMethod } from '@/admin/sales';
 import { Button } from '@/components/ui/button';
 import { GuestPortalInvite } from './GuestPortalInvite';
+import { BookingActions } from './BookingActions';
+import { bookingLifecycle } from '@/admin/bookingLifecycle';
 
 const todayIso = () => new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
 const inr = (n: number) => `₹${n.toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
@@ -30,27 +32,31 @@ export function SalesFolio({ e, portalInvitation = true }: { e: { id: string; su
   const payM = useMutation({ mutationFn: () => record({ data: { enquiryId: e.id, amount: Number(pay.amount), method: pay.method, paidOn: pay.paidOn, note: pay.note || undefined } }), onSuccess: () => { toast.success('Payment recorded'); setPay({ ...pay, amount: '', note: '' }); refresh(); }, onError: fail });
   const delM = useMutation({ mutationFn: (id: string) => remove({ data: { id, enquiryId: e.id } }), onSuccess: () => { toast.success('Payment removed'); refresh(); }, onError: fail });
   const invM = useMutation({ mutationFn: () => issue({ data: { enquiryId: e.id, lines: lines.map((l) => (q.data?.gstRegistered ? { ...l, gstRate: l.gstRate ?? DEFAULT_GST_RATE } : { description: l.description, amount: l.amount })) } }), onSuccess: (r) => { toast.success(`Invoice ${r.number} issued`); refresh(); }, onError: fail });
+  if (q.error) return <p role="alert" className="text-sm text-destructive">{q.error.message}</p>;
   if (!q.data) return <p className="text-sm text-xt-mute">Loading payments…</p>;
   const t = folioTotals(lines, q.data.payments);
   const invoiced = q.data.invoice;
   const reg = q.data.gstRegistered;
+  const paid = q.data.payments.reduce((a, p) => a + p.amount, 0);
+  const lifecycle = bookingLifecycle(q.data.status, invoiced?.total ?? e.estimate_rupees, paid, q.data.cancellation, q.data.refunds.reduce((a, r) => a + r.amount, 0));
   const gst = reg ? gstBreakdown(lines.map((l) => ({ ...l, gstRate: l.gstRate ?? DEFAULT_GST_RATE }))) : null;
   return (
     <div className="mt-4 space-y-4 border-t border-xt-line pt-4">
-      {portalInvitation && <GuestPortalInvite enquiryId={e.id} />}
+      <BookingActions enquiryId={e.id} estimate={e.estimate_rupees} />
+      {portalInvitation && <GuestPortalInvite enquiryId={e.id} invoiceAvailable={!!invoiced} />}
       <div>
         <p className="text-sm font-bold text-xt-ink">Payments</p>
         {q.data.payments.length === 0 ? <p className="text-sm text-xt-mute">No payments recorded yet.</p> : (
           <ul className="mt-1 divide-y divide-xt-line text-sm">{q.data.payments.map((p) => (
             <li key={p.id} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 py-1.5">
               <span className="min-w-0 break-words">{p.paidOn} · {SALES_METHODS.find((m) => m.id === p.method)?.label}{p.note && <span className="block text-xt-mute">{p.note}</span>}</span>
-              <span className="flex items-center gap-2 font-semibold">{inr(p.amount)}{!invoiced && <button type="button" aria-label="Remove payment" disabled={delM.isPending} onClick={() => delM.mutate(p.id)} className="flex h-11 w-11 items-center justify-center rounded-full hover:bg-white"><Trash2 className="h-4 w-4" /></button>}</span>
+              <span className="flex items-center gap-2 font-semibold">{inr(p.amount)}{!invoiced && !lifecycle.cancelled && <Button type="button" variant="ghost" aria-label="Remove payment" title="Remove payment" disabled={delM.isPending} onClick={() => { if (window.confirm('Remove this payment record? Only use this to correct an entry, not to record a refund.')) delM.mutate(p.id); }} className="h-12 w-12"><Trash2 className="h-4 w-4" /></Button>}</span>
             </li>))}</ul>
         )}
-        {invoiced && (() => { const paid = q.data.payments.reduce((a, p) => a + p.amount, 0); const due = Math.round((invoiced.total - paid) * 100) / 100; return due > 0 ? (
-          <p className="mt-2 flex flex-wrap items-center gap-2 text-sm"><span className="font-semibold text-xt-crimson">Balance due {inr(due)}</span><button type="button" onClick={() => setPay({ ...pay, amount: String(due) })} className="min-h-11 rounded-full border border-xt-line bg-white px-3 text-sm font-semibold">Fill balance</button></p>
+        {invoiced && !lifecycle.cancelled && (() => { const due = Math.round((invoiced.total - paid) * 100) / 100; return due > 0 ? (
+          <p className="mt-2 flex flex-wrap items-center gap-2 text-sm"><span className="font-semibold text-xt-crimson">Balance due {inr(due)}</span><Button type="button" variant="outline" onClick={() => setPay({ ...pay, amount: String(due) })} className="min-h-12">Fill balance</Button></p>
         ) : <p className="mt-2 text-sm font-semibold text-xt-pine">Fully paid</p>; })()}
-        {(!invoiced || q.data.payments.reduce((a, p) => a + p.amount, 0) < invoiced.total) && <div className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
+        {lifecycle.canRecordPayment && <div className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
           <input className={input} type="number" min={1} inputMode="decimal" placeholder="₹ amount" aria-label="Amount paid" value={pay.amount} onChange={(ev) => setPay({ ...pay, amount: ev.target.value })} />
           <select className={input} aria-label="Payment method" value={pay.method} onChange={(ev) => setPay({ ...pay, method: ev.target.value as SalesMethod })}>{SALES_METHODS.map((m) => <option key={m.id} value={m.id}>{m.label}</option>)}</select>
           <input className={input} type="date" max={todayIso()} aria-label="Paid on" value={pay.paidOn} onChange={(ev) => setPay({ ...pay, paidOn: ev.target.value })} />
@@ -60,8 +66,8 @@ export function SalesFolio({ e, portalInvitation = true }: { e: { id: string; su
       </div>
 
       {invoiced ? (
-        <Link to="/admin/sales-invoices/$id" params={{ id: invoiced.id }} className="inline-flex min-h-11 items-center rounded-full bg-xt-crimson px-5 text-sm font-bold text-white">Open invoice {invoiced.number}</Link>
-      ) : q.data.payments.length > 0 && (
+        <Button asChild className="min-h-12"><Link to="/admin/sales-invoices/$id" params={{ id: invoiced.id }}>Open invoice {invoiced.number}</Link></Button>
+      ) : !lifecycle.cancelled && q.data.payments.length > 0 && (
         <div>
           <div className="flex flex-wrap items-center justify-between gap-2"><p className="text-sm font-bold text-xt-ink">Invoice lines</p><Link to="/admin/invoices" className="inline-flex min-h-11 items-center text-sm font-semibold text-xt-crimson">Business &amp; GST details</Link></div>
           <p className="text-xs text-xt-mute">Pre-filled from the enquiry quote. Add late check-out, meals or other charges before issuing; an issued invoice cannot be changed.{reg ? ' Amounts include GST; pick the rate for each line.' : ''}</p>
@@ -70,12 +76,12 @@ export function SalesFolio({ e, portalInvitation = true }: { e: { id: string; su
               <input className={input} aria-label="Line description" value={l.description} onChange={(ev) => setLines(lines.map((x, j) => (j === i ? { ...x, description: ev.target.value } : x)))} />
               <input className={input} type="number" inputMode="decimal" aria-label="Line amount" value={l.amount || ''} onChange={(ev) => setLines(lines.map((x, j) => (j === i ? { ...x, amount: Number(ev.target.value) } : x)))} />
               {reg && <select className={input} aria-label="GST rate" value={l.gstRate ?? DEFAULT_GST_RATE} onChange={(ev) => setLines(lines.map((x, j) => (j === i ? { ...x, gstRate: Number(ev.target.value) as GstRate } : x)))}>{GST_RATES.map((r) => <option key={r} value={r}>{r}% GST</option>)}</select>}
-              <button type="button" aria-label="Remove line" disabled={lines.length === 1} onClick={() => setLines(lines.filter((_, j) => j !== i))} className="flex h-11 w-11 items-center justify-center rounded-full hover:bg-white disabled:opacity-30"><Trash2 className="h-4 w-4" /></button>
+              <Button type="button" variant="ghost" aria-label="Remove line" title="Remove line" disabled={lines.length === 1} onClick={() => setLines(lines.filter((_, j) => j !== i))} className="h-12 w-12"><Trash2 className="h-4 w-4" /></Button>
             </li>))}</ul>
-          <button type="button" onClick={() => setLines([...lines, { description: '', amount: 0 }])} className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-xt-crimson"><Plus className="h-4 w-4" />Add line</button>
+          <Button type="button" variant="ghost" onClick={() => setLines([...lines, { description: '', amount: 0 }])} className="mt-2 min-h-12"><Plus className="h-4 w-4" />Add line</Button>
           {gst && <p className="mt-2 text-sm text-xt-mute">Taxable {inr(gst.taxable)} · CGST {inr(gst.cgst)} · SGST {inr(gst.sgst)}</p>}
           <p className="mt-2 text-sm">Total {inr(t.total)} · Paid {inr(t.paid)} · <span className="font-semibold">Balance {inr(t.balance)}</span></p>
-          <button type="button" disabled={invM.isPending} onClick={() => invM.mutate()} className="mt-2 min-h-12 rounded-full bg-xt-crimson px-6 font-bold text-white disabled:opacity-40">Generate invoice</button>
+          <Button type="button" disabled={invM.isPending} onClick={() => invM.mutate()} className="mt-2 min-h-12">Generate invoice</Button>
         </div>
       )}
     </div>

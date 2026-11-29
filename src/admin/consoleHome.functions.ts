@@ -94,23 +94,24 @@ const STATUS = z.enum(['new', 'contacted', 'confirmed', 'lost']);
 
 export const listInbox = createServerFn({ method: 'POST' })
   .middleware([requirePropertyAdmin])
-  .inputValidator(z.object({ status: STATUS.optional(), search: z.string().trim().max(60).optional(), propertyId: z.enum(['XTSY-SHL-HOSTEL', 'XTSY-SHN-CAMP']).optional() }))
+  .inputValidator(z.object({ status: z.enum(['new', 'contacted', 'confirmed', 'lost', 'cancelled']).optional(), search: z.string().trim().max(60).optional(), propertyId: z.enum(['XTSY-SHL-HOSTEL', 'XTSY-SHN-CAMP']).optional() }))
   .handler(async ({ data, context }) => {
     const ctx = context as Ctx;
     let q = ctx.supabase.from('be_enquiries').select('*').order('created_at', { ascending: false }).limit(200);
     if (data.propertyId) q = q.eq('kind', data.propertyId === 'XTSY-SHN-CAMP' ? 'camp' : 'stay');
-    if (data.status) q = q.eq('status', data.status);
+    if (data.status === 'cancelled') q = q.not('cancellation', 'is', null);
+    else if (data.status) q = q.eq('status', data.status).is('cancellation', null);
     if (data.search) {
       const s = data.search.replace(/[%,()]/g, ' ');
       q = q.or(`guest_name.ilike.%${s}%,guest_phone.ilike.%${s}%,reference.ilike.%${s}%`);
     }
     const [enq, counts, paid] = await Promise.all([
       q,
-      data.propertyId ? ctx.supabase.from('be_enquiries').select('status').eq('kind', data.propertyId === 'XTSY-SHN-CAMP' ? 'camp' : 'stay') : ctx.supabase.from('be_enquiries').select('status'),
+      data.propertyId ? ctx.supabase.from('be_enquiries').select('status,cancellation').eq('kind', data.propertyId === 'XTSY-SHN-CAMP' ? 'camp' : 'stay') : ctx.supabase.from('be_enquiries').select('status,cancellation'),
       ctx.supabase.from('be_bookings').select('id,reference,guest_name,check_in,check_out,status,total_paise,created_at').order('created_at', { ascending: false }).limit(50),
     ]);
-    const tally = { new: 0, contacted: 0, confirmed: 0, lost: 0 } as Record<string, number>;
-    for (const r of counts.data ?? []) tally[r.status] = (tally[r.status] ?? 0) + 1;
+    const tally = { new: 0, contacted: 0, confirmed: 0, lost: 0, cancelled: 0 } as Record<string, number>;
+    for (const r of counts.data ?? []) { const status = r.cancellation ? 'cancelled' : r.status; tally[status] = (tally[status] ?? 0) + 1; }
     return { ready: !enq.error, enquiries: enq.data ?? [], counts: tally, onlineBookings: paid.error || data.propertyId === 'XTSY-SHN-CAMP' ? [] : paid.data ?? [] };
   });
 

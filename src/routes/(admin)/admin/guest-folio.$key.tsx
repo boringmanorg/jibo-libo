@@ -42,8 +42,8 @@ function GuestFolioDetail() {
           <li key={x.enquiryId} className="space-y-3 py-4 text-sm">
             <div className="flex flex-wrap items-start justify-between gap-3"><span className="min-w-0 break-words"><span className="font-semibold text-xt-ink">{x.checkIn} → {x.checkOut}</span> · {x.guests} guest{x.guests === 1 ? '' : 's'} · <span className="font-mono">{x.reference}</span><br /><span className="text-xt-mute">{PROP[x.propertyId] ?? x.propertyId} · {x.status} · paid {inr(x.paid)}</span><span className="mt-1 block font-semibold">{x.rooms.length ? `${x.rooms.join(', ')} · ${x.allocationStatus.replace(/_/g, ' ')}` : 'Awaiting staff allocation'}</span></span>
             {x.invoice && <Button asChild variant="outline" className="min-h-12"><Link to="/admin/sales-invoices/$id" params={{ id: x.invoice.id }}>{x.invoice.number}</Link></Button>}</div>
-            {x.status === 'confirmed' && <details><summary className="flex min-h-12 cursor-pointer items-center font-semibold text-xt-crimson">Record payments &amp; invoice</summary><SalesFolio portalInvitation={false} e={{ id: x.enquiryId, summary: x.reference, estimate_rupees: x.estimate, check_in: x.checkIn, check_out: x.checkOut }} /></details>}
-            <GuestPortalInvite enquiryId={x.enquiryId} />
+            {(x.status === 'confirmed' || x.status === 'cancelled') && <details><summary className="flex min-h-12 cursor-pointer items-center font-semibold text-xt-crimson">Manage booking, payments &amp; invoice</summary><SalesFolio portalInvitation={false} e={{ id: x.enquiryId, summary: x.reference, estimate_rupees: x.estimate, check_in: x.checkIn, check_out: x.checkOut }} /></details>}
+            <GuestPortalInvite enquiryId={x.enquiryId} invoiceAvailable={!!x.invoice} />
           </li>))}</ul>
       </Panel>
       <Panel>

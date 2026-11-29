@@ -6,12 +6,13 @@ import { assertPropertyScope, canManageProperty } from './consoleScope';
 import { type SalesPayment, folioTotals, gstBreakdown, invoiceBlocker, paymentProblem, propertyForKind, type FolioLine } from './sales';
 
 import type { Database, Json } from '@/integrations/supabase/types';
+import type { Cancellation, PaymentRequest } from './bookingLifecycle';
 type Ctx = { supabase: import('@supabase/supabase-js').SupabaseClient<Database>; userId: string; isSuperAdmin: boolean };
 const uuid = z.string().uuid();
 const todayIndia = () => new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
 
 async function enquiry(ctx: Ctx, id: string) {
-  const { data } = await ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,summary,estimate_rupees,status,room_selections').eq('id', id).maybeSingle();
+  const { data } = await ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,summary,estimate_rupees,status,room_selections,cancellation,payment_request').eq('id', id).maybeSingle();
   if (!data) throw new Error('Enquiry not found.');
   const propertyId = propertyForKind(data.kind);
   assertPropertyScope(ctx.isSuperAdmin, propertyId);
@@ -21,15 +22,21 @@ async function enquiry(ctx: Ctx, id: string) {
 export const getSalesFolio = createServerFn({ method: 'GET' })
   .middleware([requirePropertyAdmin])
   .inputValidator(z.object({ enquiryId: uuid }))
-  .handler(async ({ data, context }): Promise<{ payments: { id: string; amount: number; method: string; paidOn: string; note: string }[]; invoice: { id: string; number: string; total: number } | null; gstRegistered: boolean }> => {
+  .handler(async ({ data, context }): Promise<{ status: string; cancellation: Cancellation | null; paymentRequest: PaymentRequest | null; refunds: { amount: number; method: string; refundedOn: string; reference: string }[]; payments: { id: string; amount: number; method: string; paidOn: string; note: string }[]; invoice: { id: string; number: string; total: number } | null; gstRegistered: boolean }> => {
     const ctx = context as Ctx;
     const e = await enquiry(ctx, data.enquiryId);
-    const [p, inv, biz] = await Promise.all([
+    const [p, inv, biz, refunds] = await Promise.all([
       ctx.supabase.from('be_sales_payments').select('id,amount_rupees,method,paid_on,note,created_at').eq('enquiry_id', e.id).order('paid_on'),
       ctx.supabase.from('be_sales_invoices').select('id,number,total_rupees').eq('enquiry_id', e.id).maybeSingle(),
       ctx.supabase.from('be_property_invoice_profiles').select('gst_registered').eq('property_id', e.propertyId).maybeSingle(),
+      ctx.supabase.from('be_sales_refunds').select('amount_rupees,method,refunded_on,reference').eq('enquiry_id', e.id).eq('property_id', e.propertyId).order('created_at').limit(500),
     ]);
+    if (p.error || inv.error || biz.error || refunds.error) throw new Error('Could not load the payment ledger. Please retry.');
     return {
+      status: e.cancellation ? 'cancelled' : e.status,
+      cancellation: e.cancellation as unknown as Cancellation | null,
+      paymentRequest: e.payment_request as unknown as PaymentRequest | null,
+      refunds: (refunds.data ?? []).map((r) => ({ amount: Number(r.amount_rupees), method: r.method, refundedOn: r.refunded_on, reference: r.reference })),
       payments: (p.data ?? []).map((x) => ({ id: x.id as string, amount: Number(x.amount_rupees), method: x.method as string, paidOn: x.paid_on as string, note: (x.note ?? '') as string })),
       invoice: inv.data ? { id: inv.data.id as string, number: inv.data.number as string, total: Number(inv.data.total_rupees) } : null,
       gstRegistered: !!biz.data?.gst_registered,
@@ -42,7 +49,7 @@ export const recordSalesPayment = createServerFn({ method: 'POST' })
   .handler(async ({ data, context }) => {
     const ctx = context as Ctx;
     const e = await enquiry(ctx, data.enquiryId);
-    if (e.status !== 'confirmed') throw new Error('Mark the enquiry confirmed before recording a payment.');
+    if (e.status !== 'confirmed' || e.cancellation) throw new Error('Only active confirmed bookings can receive payments.');
     if (data.paidOn > todayIndia()) throw new Error('The payment date cannot be in the future.');
     const [inv, prior] = await Promise.all([
       ctx.supabase.from('be_sales_invoices').select('total_rupees').eq('enquiry_id', e.id).maybeSingle(),
@@ -62,6 +69,7 @@ export const deleteSalesPayment = createServerFn({ method: 'POST' })
   .handler(async ({ data, context }) => {
     const ctx = context as Ctx;
     const e = await enquiry(ctx, data.enquiryId);
+    if (e.cancellation) throw new Error('Cancelled bookings retain their payment history.');
     const inv = await ctx.supabase.from('be_sales_invoices').select('id').eq('enquiry_id', e.id).maybeSingle();
     if (inv.data) throw new Error('This booking is already invoiced; payments can no longer be removed.');
     const { error } = await ctx.supabase.from('be_sales_payments').delete().eq('id', data.id).eq('enquiry_id', e.id);
@@ -134,11 +142,17 @@ export const listSalesInvoices = createServerFn({ method: 'GET' })
     // Balance is worked out from the payments recorded now, not the copy frozen at issue, so balance payments show at once.
     const ids = [...new Set(mine.map((r) => r.enquiry_id as string))];
     const paidBy = new Map<string, number>();
+    const cancelledIds = new Set<string>();
     if (ids.length) {
-      const { data: pays } = await ctx.supabase.from('be_sales_payments').select('enquiry_id,amount_rupees').in('enquiry_id', ids);
+      const [{ data: pays, error: payError }, bookings] = await Promise.all([
+        ctx.supabase.from('be_sales_payments').select('enquiry_id,amount_rupees').in('enquiry_id', ids),
+        ctx.supabase.from('be_enquiries').select('id,cancellation').in('id', ids),
+      ]);
+      if (payError || bookings.error) throw new Error('Could not read current invoice balances.');
+      for (const e of bookings.data ?? []) if (e.cancellation) cancelledIds.add(e.id);
       for (const p of (pays ?? []) as { enquiry_id: string; amount_rupees: number }[]) paidBy.set(p.enquiry_id, (paidBy.get(p.enquiry_id) ?? 0) + Number(p.amount_rupees));
     }
-    return mine.map((r) => { const f = (r.folio ?? {}) as { guestName?: string; reference?: string }; const total = Number(r.total_rupees); return { id: r.id as string, number: r.number as string, total, issuedAt: r.issued_at as string, propertyId: r.property_id as string, guestName: String(f.guestName ?? ''), reference: String(f.reference ?? ''), balance: Math.round((total - (paidBy.get(r.enquiry_id as string) ?? 0)) * 100) / 100 }; });
+    return mine.map((r) => { const f = (r.folio ?? {}) as { guestName?: string; reference?: string }; const total = Number(r.total_rupees); return { id: r.id as string, number: r.number as string, total, issuedAt: r.issued_at as string, propertyId: r.property_id as string, guestName: String(f.guestName ?? ''), reference: String(f.reference ?? ''), balance: cancelledIds.has(r.enquiry_id) ? 0 : Math.max(0, Math.round((total - (paidBy.get(r.enquiry_id as string) ?? 0)) * 100) / 100) }; });
   });
 
 export const getSalesInvoice = createServerFn({ method: 'GET' })
@@ -149,12 +163,13 @@ export const getSalesInvoice = createServerFn({ method: 'GET' })
     const { data: r } = await ctx.supabase.from('be_sales_invoices').select('id,number,kind,issued_at,property_id,enquiry_id,folio,business_snapshot,total_rupees').eq('id', data.id).maybeSingle();
     if (!r) throw new Error('Invoice not found.');
     assertPropertyScope(ctx.isSuperAdmin, r.property_id);
+    const e = await enquiry(ctx, r.enquiry_id);
     // Payments are read live so balance payments recorded after issue show on every print.
     const { data: pays } = await ctx.supabase.from('be_sales_payments').select('amount_rupees,method,paid_on,note').eq('enquiry_id', r.enquiry_id).order('paid_on');
     const payments = ((pays ?? []) as { amount_rupees: number; method: string; paid_on: string; note: string | null }[]).map((p) => ({ amount: Number(p.amount_rupees), method: p.method, paidOn: p.paid_on, note: p.note ?? '' }));
     const total = Number(r.total_rupees);
     const paid = Math.round(payments.reduce((a, p) => a + p.amount, 0) * 100) / 100;
-    return { id: r.id as string, enquiryId: r.enquiry_id as string, number: r.number as string, kind: r.kind as string, issuedAt: r.issued_at as string, propertyId: r.property_id as string, folio: { ...(r.folio as unknown as InvoiceDoc), payments, total, paid, balance: Math.round((total - paid) * 100) / 100 }, business: r.business_snapshot as unknown as InvoiceBusiness };
+    return { cancelled: !!e.cancellation, id: r.id as string, enquiryId: r.enquiry_id as string, number: r.number as string, kind: r.kind as string, issuedAt: r.issued_at as string, propertyId: r.property_id as string, folio: { ...(r.folio as unknown as InvoiceDoc), payments, total, paid, balance: e.cancellation ? 0 : Math.round((total - paid) * 100) / 100 }, business: r.business_snapshot as unknown as InvoiceBusiness };
   });
 
 /** Guest Folio list: every guest with a WhatsApp enquiry, grouped by number, limited to the properties this login manages. */
@@ -202,11 +217,11 @@ async function loadStays(ctx: Ctx, propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CA
   if (propertyId) assertPropertyScope(ctx.isSuperAdmin, propertyId);
   const { guestKey } = await import('./guestFolio');
   const kinds = propertyId ? [propertyId === 'XTSY-SHN-CAMP' ? 'camp' : 'stay'] : ctx.isSuperAdmin ? ['stay', 'camp'] : ['stay'];
-  let q = ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,status,estimate_rupees').in('kind', kinds).order('check_in', { ascending: false }).limit(2000);
+  let q = ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,status,estimate_rupees,cancellation').in('kind', kinds).order('check_in', { ascending: false }).limit(2000);
   if (key) q = q.ilike('guest_phone', `%${key.slice(-4)}%`);
   const { data: rows, error } = await q;
   if (error) throw new Error('Could not load guests.');
-  type E = { id: string; reference: string; kind: string; guest_name: string; guest_phone: string; check_in: string; check_out: string; guests: number; status: string; estimate_rupees: number };
+  type E = { id: string; reference: string; kind: string; guest_name: string; guest_phone: string; check_in: string; check_out: string; guests: number; status: string; estimate_rupees: number; cancellation: Json | null };
   const list = ((rows ?? []) as E[]).filter((e) => canManageProperty(ctx.isSuperAdmin, propertyForKind(e.kind)) && (!key || guestKey(e.guest_phone) === key));
   const ids = list.map((e) => e.id);
   const [inv, pay] = ids.length ? await Promise.all([
@@ -219,7 +234,7 @@ async function loadStays(ctx: Ctx, propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CA
   const names = new Map(list.map((e) => [e.id, { key: guestKey(e.guest_phone), name: e.guest_name, phone: e.guest_phone }]));
   const stays: FolioStay[] = list.filter((e) => guestKey(e.guest_phone).length === 10).map((e) => ({
     enquiryId: e.id, reference: e.reference, propertyId: propertyForKind(e.kind), checkIn: e.check_in, checkOut: e.check_out, guests: e.guests,
-    status: e.status, estimate: Number(e.estimate_rupees), invoice: invBy.get(e.id) ?? null, paid: Math.round((paidBy.get(e.id) ?? 0) * 100) / 100,
+    status: e.cancellation ? 'cancelled' : e.status, estimate: Number(e.estimate_rupees), invoice: invBy.get(e.id) ?? null, paid: Math.round((paidBy.get(e.id) ?? 0) * 100) / 100,
   }));
   return { stays, names };
 }

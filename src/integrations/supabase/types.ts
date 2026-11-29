@@ -1157,6 +1157,7 @@ export type Database = {
       }
       be_enquiries: {
         Row: {
+          cancellation: Json | null
           check_in: string
           check_out: string
           created_at: string
@@ -1167,6 +1168,7 @@ export type Database = {
           guests: number
           id: string
           kind: string
+          payment_request: Json | null
           reference: string
           room_selections: Json
           status: string
@@ -1175,6 +1177,7 @@ export type Database = {
           visitor_hash: string | null
         }
         Insert: {
+          cancellation?: Json | null
           check_in: string
           check_out: string
           created_at?: string
@@ -1185,6 +1188,7 @@ export type Database = {
           guests: number
           id?: string
           kind: string
+          payment_request?: Json | null
           reference: string
           room_selections?: Json
           status?: string
@@ -1193,6 +1197,7 @@ export type Database = {
           visitor_hash?: string | null
         }
         Update: {
+          cancellation?: Json | null
           check_in?: string
           check_out?: string
           created_at?: string
@@ -1203,6 +1208,7 @@ export type Database = {
           guests?: number
           id?: string
           kind?: string
+          payment_request?: Json | null
           reference?: string
           room_selections?: Json
           status?: string
@@ -1921,6 +1927,50 @@ export type Database = {
         Relationships: [
           {
             foreignKeyName: "be_sales_payments_enquiry_id_fkey"
+            columns: ["enquiry_id"]
+            isOneToOne: false
+            referencedRelation: "be_enquiries"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      be_sales_refunds: {
+        Row: {
+          amount_rupees: number
+          created_at: string
+          enquiry_id: string
+          id: string
+          method: string
+          property_id: string
+          recorded_by: string
+          reference: string
+          refunded_on: string
+        }
+        Insert: {
+          amount_rupees: number
+          created_at?: string
+          enquiry_id: string
+          id?: string
+          method: string
+          property_id: string
+          recorded_by: string
+          reference: string
+          refunded_on: string
+        }
+        Update: {
+          amount_rupees?: number
+          created_at?: string
+          enquiry_id?: string
+          id?: string
+          method?: string
+          property_id?: string
+          recorded_by?: string
+          reference?: string
+          refunded_on?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "be_sales_refunds_enquiry_id_fkey"
             columns: ["enquiry_id"]
             isOneToOne: false
             referencedRelation: "be_enquiries"
@@ -7463,6 +7513,10 @@ export type Database = {
       be_can_manage_property: {
         Args: { p_property_id: string }
         Returns: boolean
+      }
+      be_cancel_sales_booking: {
+        Args: { p_by: string; p_id: string; p_reason: string }
+        Returns: Json
       }
       be_commit_checkin_allocation: {
         Args: {

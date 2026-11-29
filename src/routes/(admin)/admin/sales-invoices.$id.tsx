@@ -8,8 +8,9 @@ import { Button } from '@/components/ui/button';
 import { getSalesInvoice, recordSalesPayment } from '@/admin/sales.functions';
 import { SALES_METHODS, type SalesMethod } from '@/admin/sales';
 import xtsyLogo from '@/assets/xtsy-color-logo.webp';
+import { buildRouteHead } from '@/lib/seo-head';
 
-export const Route = createFileRoute('/(admin)/admin/sales-invoices/$id')({ component: SalesInvoiceView });
+export const Route = createFileRoute('/(admin)/admin/sales-invoices/$id')({ head: () => buildRouteHead({ path: '/admin/sales-invoices', title: 'Booking Invoice — XTSY Console', description: 'Private XTSY booking invoice and live payment record.', noIndex: true }), component: SalesInvoiceView });
 
 const inr = (n: number) => `₹${Number(n).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 const d = (iso: string) => (iso ? new Date(iso.length === 10 ? `${iso}T00:00:00` : iso).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' }) : '');
@@ -24,7 +25,7 @@ function SalesInvoiceView() {
   const qc = useQueryClient();
   const [payMethod, setPayMethod] = useState<SalesMethod>('upi');
   const settle = useMutation({
-    mutationFn: () => record({ data: { enquiryId: q.data!.enquiryId, amount: q.data!.folio.balance, method: payMethod, paidOn: new Date().toLocaleDateString('en-CA'), note: 'Balance payment' } }),
+    mutationFn: () => { if (!q.data || q.data.cancelled) throw new Error('This booking cannot receive a payment.'); return record({ data: { enquiryId: q.data.enquiryId, amount: q.data.folio.balance, method: payMethod, paidOn: new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10), note: 'Balance payment' } }); },
     onSuccess: () => { toast.success('Balance marked as paid'); qc.invalidateQueries({ queryKey: ['console'] }); },
     onError: (e: Error) => toast.error(e.message),
   });
@@ -38,7 +39,7 @@ function SalesInvoiceView() {
     <div className="console-invoice space-y-4">
       <div className="flex flex-wrap gap-2 print:hidden">
         <Link to="/admin/guest-folio" className="inline-flex min-h-11 items-center rounded-md border border-border px-4 text-sm">Back to Guest Folio</Link>
-        {f.balance > 0 ? (
+        {q.data.cancelled ? <span className="inline-flex min-h-12 items-center text-sm font-semibold text-destructive">Cancelled — invoice preserved; no further payment requested</span> : f.balance > 0 ? (
           <div className="flex flex-wrap items-center gap-2 rounded-md border border-border p-1">
             <select className="min-h-11 rounded-md border border-border bg-background px-3 text-base" aria-label="Balance payment method" value={payMethod} onChange={(e) => setPayMethod(e.target.value as SalesMethod)}>{SALES_METHODS.map((m) => <option key={m.id} value={m.id}>{m.label}</option>)}</select>
             <Button className="min-h-11" disabled={settle.isPending} onClick={() => { if (confirm(`Record ${inr(f.balance)} received by ${method(payMethod)} today?`)) settle.mutate(); }}>{settle.isPending ? 'Saving…' : `Mark balance ${inr(f.balance)} as paid`}</Button>

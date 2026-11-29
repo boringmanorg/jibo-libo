@@ -1,5 +1,11 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Booking lifecycle management — 29 November 2026
+- [x] Add payment-aware actions, cancellation reasons and retained-payment/refund status without deleting financial history; cancelled bookings have their own Sales filter and preserve issued invoices.
+- [x] Add staff-managed, amount-matched Zoho links and private guest invoice view/download links; no automatic payment collection, refunds or messages activated.
+- [x] Verified as a temporary property manager: ₹500 received → invoice/₹700 balance → private guest view/download → property cancellation/₹500 refund pending → ₹200 returned/₹300 remaining, excess refund rejected and reservation released. Console/guest layouts checked at 390/885/1440 widths without overflow or page errors. All verification records, access and temporary fixture functions removed.
+- [x] All 838 unit checks passed (four existing skips); preview is clean. Not published; existing OTA/payment activation and Sheet-install tasks remain outside this request.
+
 ## Private guest portal — 29 November 2026
 - [x] Add owner-requested guest profiles and Google/Lovable account sign-in; bind a console invitation to one verified guest account. Provider settings enabled; interactive third-party OAuth redirect was not exercised.
 - [x] Add a private, read-only booking link for each console guest stay, with staff-controlled replacement and revocation.

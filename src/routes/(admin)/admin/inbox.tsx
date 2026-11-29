@@ -12,13 +12,14 @@ import { listOtaBookings, listSheetWriteIssues } from '@/admin/channel.functions
 import { applyDateChangeRequest, declineDateChangeRequest, listDateChangeRequests } from '@/admin/bookingConsole.functions';
 import { SalesFolio } from '@/admin/components/SalesFolio';
 import { listSalesInvoices } from '@/admin/sales.functions';
+import { Button } from '@/components/ui/button';
 import { listPmsEnquiries } from '@/admin/console.functions';
 import { PageHead, Panel, STATUS_LABEL, STATUS_STYLE, ago, dayMonth, inrWhole } from '@/admin/components/ConsoleBits';
 
 export const Route = createFileRoute('/(admin)/admin/inbox')({ head: () => buildRouteHead({ path: '/admin/inbox', title: 'Sales — XTSY Console', description: 'Enquiries, payments and invoices for XTSY bookings.', noIndex: true }), component: InboxPage });
 
 type Status = 'new' | 'contacted' | 'confirmed' | 'lost';
-const TABS: (Status | 'all')[] = ['new', 'contacted', 'confirmed', 'lost', 'all'];
+const TABS: (Status | 'cancelled' | 'all')[] = ['new', 'contacted', 'confirmed', 'cancelled', 'lost', 'all'];
 
 function InboxPage() {
   const [section, setSection] = useState<'enquiries' | 'invoices'>('enquiries');
@@ -57,7 +58,7 @@ function PmsEnquiries() {
 function Enquiries() {
   const scope = useConsoleScope();
   const property = useConsoleProperty();
-  const [tab, setTab] = useState<Status | 'all'>('new');
+  const [tab, setTab] = useState<Status | 'cancelled' | 'all'>('new');
   const [q, setQ] = useState('');
   const [search, setSearch] = useState('');
   const fetchInbox = useServerFn(listInbox);
@@ -73,7 +74,7 @@ function Enquiries() {
           {TABS.map((s) => (
             <button key={s} type="button" role="tab" aria-selected={tab === s} onClick={() => setTab(s)}
               className={cn('min-h-10 shrink-0 whitespace-nowrap rounded-full px-4 text-sm font-semibold', tab === s ? 'bg-xt-ink text-xt-sand' : 'text-xt-mute hover:text-xt-ink')}>
-              {s === 'all' ? 'All' : STATUS_LABEL[s]}{data && <span className="ml-1.5 opacity-70">{s === 'all' ? total : data.counts[s] ?? 0}</span>}
+              {s === 'all' ? 'All' : s === 'cancelled' ? 'Cancelled' : STATUS_LABEL[s]}{data && <span className="ml-1.5 opacity-70">{s === 'all' ? total : data.counts[s] ?? 0}</span>}
             </button>
           ))}
         </div>
@@ -227,7 +228,7 @@ function EnquiryCard({ e }: { e: any }) {
         <div className="min-w-0">
           <p className="flex flex-wrap items-center gap-2">
             <span className="text-lg font-extrabold text-xt-ink">{e.guest_name}</span>
-            <span className={cn('rounded-full px-2.5 py-0.5 text-xs font-bold', STATUS_STYLE[e.status])}>{STATUS_LABEL[e.status]}</span>
+            <span className={cn('rounded-full px-2.5 py-0.5 text-xs font-bold', STATUS_STYLE[e.status])}>{e.cancellation ? 'Cancelled' : STATUS_LABEL[e.status]}</span>
             <span className="rounded-full bg-xt-sand px-2.5 py-0.5 text-xs font-semibold text-xt-mute">{e.kind === 'camp' ? 'Shnonpedeng camp' : 'Hostel'}</span>
           </p>
           <p className="mt-1 text-[15px] text-xt-ink">{dayMonth(e.check_in)} → {dayMonth(e.check_out)} · {e.guests} guest{e.guests === 1 ? '' : 's'} · <span className="font-semibold">{inrWhole(e.estimate_rupees)}</span></p>
@@ -248,13 +249,13 @@ function EnquiryCard({ e }: { e: any }) {
           <button type="button" disabled={m.isPending || note === (e.desk_note ?? '')} onClick={() => m.mutate({ note })} className="min-h-11 rounded-full border border-xt-ink px-4 text-sm font-bold disabled:opacity-40">Save note</button>
         </div>
       )}
-      {e.status === 'confirmed' && (e.kind === 'stay' || e.kind === 'camp') && <SalesFolio e={e} />}
+      {(e.status === 'confirmed' || e.cancellation) && (e.kind === 'stay' || e.kind === 'camp') && <SalesFolio e={e} />}
       <div className="mt-4 flex flex-wrap gap-2 border-t border-xt-line pt-4">
-        {(['contacted', 'confirmed', 'lost', 'new'] as Status[]).filter((s) => s !== e.status).map((s) => (
-          <button key={s} type="button" disabled={m.isPending} onClick={() => m.mutate({ status: s })}
-            className="min-h-10 rounded-full border border-xt-line px-4 text-sm font-semibold text-xt-ink hover:border-xt-ink disabled:opacity-40">
+        {!e.cancellation && (['contacted', 'confirmed', 'lost', 'new'] as Status[]).filter((s) => s !== e.status && (e.status !== 'confirmed' || s === 'confirmed')).map((s) => (
+          <Button key={s} type="button" variant="outline" disabled={m.isPending} onClick={() => m.mutate({ status: s })}
+            className="min-h-12">
             {s === 'new' ? 'Mark as new' : `Mark ${STATUS_LABEL[s].toLowerCase()}`}
-          </button>
+          </Button>
         ))}
       </div>
     </li>

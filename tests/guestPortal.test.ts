@@ -56,4 +56,17 @@ describe('private guest portal', () => {
     expect(portalPaymentSummary(1200, [{ amount: 500, method: 'upi', paidOn: '2026-11-29' }, { amount: 700, method: 'cash', paidOn: '2026-11-30' }], false)).toEqual({ paid: 1200, balance: 0, status: 'Paid in full' });
     expect(portalPaymentSummary(1200, [{ amount: 1200, method: 'upi', paidOn: '2026-11-29' }], true).status).toBe('Payment recorded');
   });
+  it('cancelled bookings omit payment links and staff reasons, but retain live refunds and invoice lines', async () => {
+    const db = fakeDb({
+      be_guest_portal_links: [{ ...active, enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', guest_account_id: 'guest-one' }],
+      be_enquiries: [{ id: 'one', reference: 'XTSY-ONE', kind: 'stay', guest_name: 'Guest', status: 'lost', cancellation: { by: 'property', reason: 'PRIVATE REASON', paid: 500, refundDue: 500, at: '2026-11-29' }, payment_request: { url: 'https://payments.zoho.in/payment/one', amount: 700, expiresOn: '2099-12-01' }, estimate_rupees: 1200 }],
+      be_sales_invoices: [{ enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', number: 'INV-1', total_rupees: 1200, issued_at: '2026-11-29', folio: { lines: [{ description: 'Accommodation', amount: 1200 }], note: 'PRIVATE' }, business_snapshot: { legalName: 'Property', address: 'Shillong', gstRegistered: false, gstin: 'PRIVATE INACTIVE' } }],
+      be_sales_payments: [{ enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', amount_rupees: 500, method: 'upi', paid_on: '2026-11-29' }],
+      be_sales_refunds: [{ enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', amount_rupees: 200, method: 'upi', refunded_on: '2026-11-29', reference: 'PRIVATE REF' }],
+    });
+    const rows = await readPortalBookings(db, 'guest-one');
+    expect(rows[0]).toMatchObject({ status: 'cancelled', paymentRequest: null, refunds: [{ amount: 200 }], invoice: { number: 'INV-1', lines: [{ description: 'Accommodation', amount: 1200 }], gstin: '' } });
+    expect(JSON.stringify(rows)).not.toContain('PRIVATE');
+    expect(await readPortalBookings(db, 'other-account')).toEqual([]);
+  });
 });

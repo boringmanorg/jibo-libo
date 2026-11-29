@@ -1,3 +1,4 @@
 - Keep guest account sessions isolated from console sessions; the explicit private-account requirement does not change public pages’ offline data access.
 - Claim invitations atomically by verified account ID, never match guest access by phone, and project only the owned enquiry’s property-scoped payments and allocations so staff notes and identity documents remain private.
 - Keep invitation secrets in URL fragments and essential temporary storage only; hash them at rest and check expiry/revocation on every read so copied or revoked links cannot become public booking lookups.
+- Guest invoice documents come only from minimal account-authorised projections; omit staff notes and cancellation reasons, read payments/refunds live, and hide cancelled, expired or amount-mismatched payment links.

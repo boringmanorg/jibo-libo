@@ -2,7 +2,7 @@ import { Suspense, useEffect, useState } from 'react';
 import { useMutation, useQueryClient, useSuspenseQuery } from '@tanstack/react-query';
 import { useServerFn } from '@tanstack/react-start';
 import { Link } from '@tanstack/react-router';
-import { BedDouble, CalendarDays, CheckCircle2, CreditCard, LogOut, RefreshCw, ShieldCheck, UserRound } from 'lucide-react';
+import { BedDouble, CalendarDays, CheckCircle2, CreditCard, Download, FileText, LogOut, RefreshCw, ShieldCheck, UserRound } from 'lucide-react';
 import { LovableMark } from '@lovable.dev/cloud-auth-js/react';
 import { toast } from 'sonner';
 import { Button } from '@/components/ui/button';
@@ -11,6 +11,8 @@ import { getGuestClient } from './client';
 import { guestSignIn } from './auth';
 import { acceptPortalInvitation, getGuestPortal, updateGuestProfile } from './portal.functions';
 import { PORTAL_TOKEN_PATTERN, portalPaymentSummary, type PortalBooking } from './model';
+import { bookingLifecycle } from '@/admin/bookingLifecycle';
+import { guestInvoiceHtml } from './invoice';
 
 const inr = (n: number) => `₹${n.toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
 const date = (d: string) => new Date(`${d}T12:00:00+05:30`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata' });
@@ -72,7 +74,7 @@ function GuestAccount({ userId, email }: { userId: string; email: string }) {
   const [name, setName] = useState(q.data.profile.name);
   const [phone, setPhone] = useState(q.data.profile.phone);
   const fail = (e: Error) => toast.error(e.message);
-  const claim = useMutation({ mutationFn: () => accept({ data: { token: invite } }), onSuccess: () => { sessionStorage.removeItem(INVITE_STORE); window.history.replaceState(null, '', window.location.pathname); setInvite(''); void q.refetch(); toast.success('Stay linked to your account'); }, onError: fail });
+  const claim = useMutation({ mutationFn: () => accept({ data: { token: invite } }), onSuccess: () => { sessionStorage.removeItem(INVITE_STORE); window.history.replaceState(null, '', window.location.pathname + window.location.search); setInvite(''); void q.refetch(); toast.success('Stay linked to your account'); }, onError: fail });
   const save = useMutation({ mutationFn: () => update({ data: { name, phone } }), onSuccess: () => { void q.refetch(); toast.success('Profile saved'); }, onError: fail });
   const signOut = async () => {
     await qc.cancelQueries({ queryKey: ['guest-portal'] });
@@ -93,9 +95,23 @@ function GuestAccount({ userId, email }: { userId: string; email: string }) {
 
 function BookingDetails({ booking: b }: { booking: PortalBooking }) {
   const payment = portalPaymentSummary(b.total, b.payments, b.isEstimate);
+  const lifecycle = bookingLifecycle(b.status, b.total, payment.paid, b.cancellation, b.refunds.reduce((s, r) => s + r.amount, 0));
+  const [showInvoice, setShowInvoice] = useState(() => new URLSearchParams(window.location.search).get('view') === 'invoice');
+  const download = () => {
+    const html = guestInvoiceHtml(b, new URL(logo, window.location.origin).href);
+    const url = URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' }));
+    const a = document.createElement('a'); a.href = url; a.download = `${b.invoiceNumber ?? b.reference}.html`; a.click(); URL.revokeObjectURL(url);
+  };
   return <article className="rounded-lg border border-border">
     <div className="flex flex-wrap justify-between gap-3 border-b border-border p-5"><div className="min-w-0"><h3 className="break-words text-lg font-bold">{b.propertyName}</h3><p className="mt-1 text-sm text-muted-foreground">{b.guestName} · {b.guests} guest{b.guests === 1 ? '' : 's'}</p><p className="mt-1 font-mono text-sm">{b.reference}</p></div><span className="flex items-center gap-2 self-start text-sm font-semibold capitalize text-primary"><CheckCircle2 className="h-4 w-4" aria-hidden />{b.status.replace(/_/g, ' ')}</span></div>
     <dl className="grid gap-5 p-5 sm:grid-cols-3"><div><dt className="flex items-center gap-2 text-sm text-muted-foreground"><CalendarDays className="h-4 w-4" aria-hidden />Check-in</dt><dd className="mt-2 font-semibold">{date(b.checkIn)}</dd></div><div><dt className="text-sm text-muted-foreground">Check-out</dt><dd className="mt-2 font-semibold">{date(b.checkOut)}</dd></div><div><dt className="flex items-center gap-2 text-sm text-muted-foreground"><BedDouble className="h-4 w-4" aria-hidden />Room / bed</dt><dd className="mt-2 break-words font-semibold">{b.rooms.length ? b.rooms.join(', ') : 'Awaiting staff allocation'}</dd>{b.roomTypes.length > 0 && <dd className="mt-1 text-sm text-muted-foreground">{b.roomTypes.join(' · ')}</dd>}</div></dl>
-    <section className="border-t border-border p-5"><div className="flex flex-wrap justify-between gap-3"><h4 className="flex items-center gap-2 font-semibold"><CreditCard className="h-5 w-5" aria-hidden />Payments</h4><span className="text-sm font-semibold text-primary">{payment.status}</span></div><dl className="mt-4 grid grid-cols-3 gap-3"><div><dt className="text-xs text-muted-foreground">{b.isEstimate ? 'Estimate' : 'Invoice total'}</dt><dd className="mt-1 break-words text-lg font-bold tabular-nums">{inr(b.total)}</dd></div><div><dt className="text-xs text-muted-foreground">Paid</dt><dd className="mt-1 break-words text-lg font-bold tabular-nums">{inr(payment.paid)}</dd></div><div><dt className="text-xs text-muted-foreground">{b.isEstimate ? 'Estimated balance' : 'Balance due'}</dt><dd className="mt-1 break-words text-lg font-bold tabular-nums">{inr(payment.balance)}</dd></div></dl>{b.invoiceNumber && <p className="mt-4 break-words text-sm text-muted-foreground">Invoice {b.invoiceNumber}</p>}{b.payments.length ? <ul className="mt-4 divide-y divide-border text-sm">{b.payments.map((p, i) => <li key={i} className="flex justify-between gap-3 py-3"><span>{date(p.paidOn)}<span className="block text-muted-foreground">{methods[p.method] ?? p.method}</span></span><strong className="tabular-nums">{inr(p.amount)}</strong></li>)}</ul> : <p className="mt-4 text-sm text-muted-foreground">No payments recorded.</p>}</section>
+    <section className="border-t border-border p-5"><div className="flex flex-wrap justify-between gap-3"><h4 className="flex items-center gap-2 font-semibold"><CreditCard className="h-5 w-5" aria-hidden />Payments</h4><span className="text-sm font-semibold text-primary">{lifecycle.cancelled ? lifecycle.paymentStatus : payment.status}</span></div><dl className="mt-4 grid grid-cols-3 gap-3"><div><dt className="text-xs text-muted-foreground">{b.isEstimate ? 'Estimate' : 'Invoice total'}</dt><dd className="mt-1 break-words text-lg font-bold tabular-nums">{inr(b.total)}</dd></div><div><dt className="text-xs text-muted-foreground">Paid</dt><dd className="mt-1 break-words text-lg font-bold tabular-nums">{inr(payment.paid)}</dd></div><div><dt className="text-xs text-muted-foreground">{lifecycle.cancelled ? 'Refund pending' : b.isEstimate ? 'Estimated balance' : 'Balance due'}</dt><dd className="mt-1 break-words text-lg font-bold tabular-nums">{inr(lifecycle.cancelled ? lifecycle.refundDue : payment.balance)}</dd></div></dl>{lifecycle.cancelled && <p className="mt-3 text-sm text-muted-foreground">{b.cancellation?.by === 'guest' ? 'Your booking is cancelled. The booking payment is non-refundable; no further balance is requested.' : 'Your booking was cancelled by the property. Any pending refund is handled by the desk.'}</p>}
+      {b.paymentRequest && <Button asChild className="mt-4 min-h-12"><a href={b.paymentRequest.url} target="_blank" rel="noopener noreferrer">Pay {inr(b.paymentRequest.amount)}</a></Button>}
+      {b.invoiceNumber && <p className="mt-4 break-words text-sm text-muted-foreground">Invoice {b.invoiceNumber}</p>}
+      {b.invoice && <div className="mt-3 flex flex-wrap gap-2"><Button variant="outline" className="min-h-12" onClick={() => setShowInvoice(!showInvoice)}><FileText aria-hidden />{showInvoice ? 'Hide invoice' : 'View invoice'}</Button><Button variant="outline" className="min-h-12" onClick={download}><Download aria-hidden />Download invoice</Button></div>}
+      {showInvoice && b.invoice && <section aria-label="Booking invoice" className="mt-4 space-y-3 border-y border-border py-4"><h4 className="font-semibold">{b.invoice.legalName} · {b.invoice.number}</h4><p className="whitespace-pre-line text-sm text-muted-foreground">{b.invoice.address}</p><p className="text-sm">{b.invoice.gstin ? `GSTIN: ${b.invoice.gstin}` : 'Not registered for GST; no GST charged.'}</p><ul className="divide-y divide-border text-sm">{b.invoice.lines.map((l, i) => <li key={i} className="flex justify-between gap-3 py-2"><span className="min-w-0 break-words">{l.description}{b.invoice?.gstin ? ` · includes ${l.gstRate}% GST` : ''}</span><strong className="shrink-0">{inr(l.amount)}</strong></li>)}</ul><p className="font-semibold">Invoice total {inr(b.total)}</p></section>}
+      {b.payments.length ? <ul className="mt-4 divide-y divide-border text-sm">{b.payments.map((p, i) => <li key={i} className="flex justify-between gap-3 py-3"><span>{date(p.paidOn)}<span className="block text-muted-foreground">{methods[p.method] ?? p.method}</span></span><strong className="tabular-nums">{inr(p.amount)}</strong></li>)}</ul> : <p className="mt-4 text-sm text-muted-foreground">No payments recorded.</p>}
+      {b.refunds.map((r, i) => <p key={i} className="mt-3 text-sm">{inr(r.amount)} returned · {date(r.refundedOn)} · {methods[r.method] ?? r.method}</p>)}
+    </section>
   </article>;
 }
