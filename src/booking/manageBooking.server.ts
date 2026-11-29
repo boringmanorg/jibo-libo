@@ -53,7 +53,7 @@ export interface ManagedBooking {
 type Db = NonNullable<EngineDeps['db']>;
 
 /** Checks reference + phone (throttled) and returns the booking row, or throws a guest-safe message. */
-async function open(d: EngineDeps, reference: string, phone: string, ip: string | undefined) {
+async function open(d: EngineDeps, reference: string, phone: string, ip: string | undefined, dob?: string) {
   if (!d.db) throw new EngineError('Bookings can’t be looked up right now. Please message the desk on WhatsApp.');
   const db: Db = d.db;
   const ref = reference.trim().toUpperCase();
@@ -66,9 +66,9 @@ async function open(d: EngineDeps, reference: string, phone: string, ip: string 
   if (byVisitor.error || byBooking.error) throw new EngineError('Bookings can’t be looked up right now. Please message the desk on WhatsApp.');
   if ((byVisitor.count ?? 0) >= FAILS_PER_VISITOR_HOUR || (byBooking.count ?? 0) >= FAILS_PER_BOOKING_HOUR) throw new EngineError(LOCKED);
   const b = /^XTSY-[A-Z0-9]{5,6}$/.test(ref)
-    ? await db.from('be_bookings').select('id,reference,status,check_in,check_out,guest_name,guest_phone,total_paise,advance_paise,balance_paise,date_changes_used,be_booking_lines(room_type_id,units,guests)').eq('reference', ref).maybeSingle()
+    ? await db.from('be_bookings').select('id,reference,status,check_in,check_out,guest_name,guest_phone,guest_dob,total_paise,advance_paise,balance_paise,date_changes_used,be_booking_lines(room_type_id,units,guests)').eq('reference', ref).maybeSingle()
     : { data: null };
-  const ok = !!b.data && phoneMatches(b.data.guest_phone, phone);
+  const ok = !!b.data && phoneMatches(b.data.guest_phone, phone) && (dob === undefined || (!!(b.data as any).guest_dob && String((b.data as any).guest_dob).slice(0, 10) === dob));
   await db.from('be_guest_lookups').insert({ visitor_hash: visitor, reference: ref.slice(0, 20), ok });
   if (!ok) throw new EngineError(NOT_FOUND);
   return { db, booking: b.data as any };
@@ -130,8 +130,8 @@ export async function manageLookup(d: EngineDeps, reference: string, phone: stri
  * A payment link for everything still due. An open link for the same amount is reused, so pressing
  * the button twice never creates two links. Paid through the link, it shows here and in the console.
  */
-export async function payBalance(d: EngineDeps, reference: string, phone: string, ip?: string): Promise<{ url: string; amount: Paise }> {
-  const { db, booking } = await open(d, reference, phone, ip);
+export async function payBalance(d: EngineDeps, reference: string, phone: string, dob: string, ip?: string): Promise<{ url: string; amount: Paise }> {
+  const { db, booking } = await open(d, reference, phone, ip, dob);
   const v = await view(d, db, booking);
   if (!v.canPay) throw new EngineError(v.due <= 0 ? 'Nothing is due on this booking.' : 'Online payment isn’t available for this booking. Please pay at the desk.');
   const ps = await payments(db, booking.id);
@@ -152,8 +152,8 @@ export async function payBalance(d: EngineDeps, reference: string, phone: string
  * The guest's one date change, as a request for the desk. Checked now against the policy
  * (confirmed, unused, at least 14 days ahead) and against availability for the booked rooms.
  */
-export async function requestDateChange(d: EngineDeps, reference: string, phone: string, ip: string | undefined, checkIn: string, checkOut: string, note?: string): Promise<ManagedBooking> {
-  const { db, booking } = await open(d, reference, phone, ip);
+export async function requestDateChange(d: EngineDeps, reference: string, phone: string, dob: string, ip: string | undefined, checkIn: string, checkOut: string, note?: string): Promise<ManagedBooking> {
+  const { db, booking } = await open(d, reference, phone, ip, dob);
   const v = await view(d, db, booking);
   if (!v.dateChange.allowed) throw new EngineError(v.dateChange.reason ?? 'This booking can’t change dates online.');
   const dates = validateDates(checkIn, checkOut, d.now);

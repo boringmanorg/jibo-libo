@@ -45,7 +45,7 @@ function fakeDb(seed: Record<string, Row[]>) {
 
 const NOW = new Date('2026-11-27T10:00:00Z');
 const booking = (over: Row = {}) => ({
-  id: 'b1', reference: 'XTSY-7KQ2MA', status: 'confirmed', check_in: '2027-01-10', check_out: '2027-01-12', guest_name: 'Priyanka Sharma', guest_phone: '+91 98765 43210',
+  id: 'b1', reference: 'XTSY-7KQ2MA', status: 'confirmed', check_in: '2027-01-10', check_out: '2027-01-12', guest_name: 'Priyanka Sharma', guest_phone: '+91 98765 43210', guest_dob: '1990-05-04',
   total_paise: 200000, advance_paise: 50000, balance_paise: 150000, date_changes_used: 0,
   be_booking_lines: [{ room_type_id: 'bed-in-6-bed-mixed-dormitory', units: 2, guests: 2 }], ...over,
 });
@@ -90,8 +90,8 @@ describe('Manage my booking', () => {
   it('pays the balance through one payment link, reused if pressed twice, and records it once paid', async () => {
     const db = fakeDb({ be_bookings: [booking()], be_payments: [paidAdvance] });
     const gw = gateway();
-    const first = await payBalance(deps(db, gw), 'XTSY-7KQ2MA', '9876543210');
-    const again = await payBalance(deps(db, gw), 'XTSY-7KQ2MA', '9876543210');
+    const first = await payBalance(deps(db, gw), 'XTSY-7KQ2MA', '9876543210', '1990-05-04');
+    const again = await payBalance(deps(db, gw), 'XTSY-7KQ2MA', '9876543210', '1990-05-04');
     expect(first).toEqual({ url: 'https://pay.example/L1', amount: 150000 });
     expect(again.url).toBe(first.url);
     expect(gw.links).toHaveLength(1);
@@ -108,11 +108,11 @@ describe('Manage my booking', () => {
 
   it('a date change is a request for the desk, one at a time, never within 14 days', async () => {
     const db = fakeDb({ be_bookings: [booking()], be_payments: [paidAdvance] });
-    await expect(requestDateChange(deps(db), 'XTSY-7KQ2MA', '9876543210', undefined, '2026-12-01', '2026-12-03')).rejects.toThrow(/at least 14 days from today/);
-    const b = await requestDateChange(deps(db), 'XTSY-7KQ2MA', '9876543210', undefined, '2027-01-11', '2027-01-13', 'Flight moved');
+    await expect(requestDateChange(deps(db), 'XTSY-7KQ2MA', '9876543210', '1990-05-04', undefined, '2026-12-01', '2026-12-03')).rejects.toThrow(/at least 14 days from today/);
+    const b = await requestDateChange(deps(db), 'XTSY-7KQ2MA', '9876543210', '1990-05-04', undefined, '2027-01-11', '2027-01-13', 'Flight moved');
     expect(b.request).toMatchObject({ checkIn: '2027-01-11', checkOut: '2027-01-13', status: 'pending' });
     expect(b.dateChange.allowed).toBe(false);
-    await expect(requestDateChange(deps(db), 'XTSY-7KQ2MA', '9876543210', undefined, '2027-01-12', '2027-01-14')).rejects.toThrow(/request is (already )?with the desk/);
+    await expect(requestDateChange(deps(db), 'XTSY-7KQ2MA', '9876543210', '1990-05-04', undefined, '2027-01-12', '2027-01-14')).rejects.toThrow(/request is (already )?with the desk/);
   });
 
   it('a booking inside 14 days, or one that used its change, cannot ask', async () => {
@@ -160,5 +160,15 @@ describe('OTA reservation sent twice', () => {
     const first = row({ zs_booking_id: 1, status: 'CANCELLED' });
     const again = row({ zs_booking_id: 2, duplicate_of: 1 });
     expect(otaHolds([first, again], {}, '2026-11-27')).toHaveLength(2);
+  });
+});
+
+describe('balance link and date change need the date of birth', () => {
+  it('refuses a wrong date of birth before creating a link', async () => {
+    const db = fakeDb({ be_bookings: [booking()], be_payments: [paidAdvance] });
+    const gw = gateway();
+    await expect(payBalance(deps(db, gw), 'XTSY-7KQ2MA', '9876543210', '1991-01-01')).rejects.toThrow();
+    await expect(requestDateChange(deps(db), 'XTSY-7KQ2MA', '9876543210', '1991-01-01', undefined, '2027-01-11', '2027-01-13')).rejects.toThrow();
+    expect(gw.links).toHaveLength(0);
   });
 });

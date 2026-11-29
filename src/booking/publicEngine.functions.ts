@@ -165,18 +165,19 @@ export const manageLookupFn = createServerFn({ method: 'POST' })
     return asResult(async () => m.manageLookup(await deps(), data.reference, data.phone, clientIp()));
   });
 
+const dobInput = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 export const payBalanceFn = createServerFn({ method: 'POST' })
-  .inputValidator(manageInput)
+  .inputValidator(manageInput.extend({ dob: dobInput }))
   .handler(async ({ data }) => {
     const m = await import('./manageBooking.server');
-    return asResult(async () => m.payBalance(await deps(), data.reference, data.phone, clientIp()));
+    return asResult(async () => m.payBalance(await deps(), data.reference, data.phone, data.dob, clientIp()));
   });
 
 export const requestDateChangeFn = createServerFn({ method: 'POST' })
-  .inputValidator(manageInput.extend({ checkIn: date, checkOut: date, note: z.string().max(300).optional() }))
+  .inputValidator(manageInput.extend({ dob: dobInput, checkIn: date, checkOut: date, note: z.string().max(300).optional() }))
   .handler(async ({ data }) => {
     const m = await import('./manageBooking.server');
-    return asResult(async () => m.requestDateChange(await deps(), data.reference, data.phone, clientIp(), data.checkIn, data.checkOut, data.note));
+    return asResult(async () => m.requestDateChange(await deps(), data.reference, data.phone, data.dob, clientIp(), data.checkIn, data.checkOut, data.note));
   });
 
 /** Booking-page step log for Live insights: anonymous, one row per visit and step. */

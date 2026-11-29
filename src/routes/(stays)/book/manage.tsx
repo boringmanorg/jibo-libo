@@ -35,6 +35,7 @@ function ManageBooking() {
   const { ref } = Route.useSearch();
   const [reference, setReference] = useState(ref ?? "");
   const [phone, setPhone] = useState("");
+  const [dob, setDob] = useState("");
   const [b, setB] = useState<ManagedBooking | null>(null);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState<"" | "find" | "pay" | "change">("");
@@ -49,7 +50,7 @@ function ManageBooking() {
 
   const pay = async () => {
     setBusy("pay"); setError("");
-    const r = await payBalanceFn({ data: { reference, phone } }).catch(() => ({ ok: false as const, error: "Something went wrong. Please try again." }));
+    const r = await payBalanceFn({ data: { reference, phone, dob } }).catch(() => ({ ok: false as const, error: "Something went wrong. Please try again." }));
     if (r.ok) { window.location.assign(r.data.url); return; }
     setBusy(""); setError(r.error);
   };
@@ -66,6 +67,9 @@ function ManageBooking() {
           </label>
           <label className="block text-sm font-medium">Phone number
             <input className={input} value={phone} onChange={(e) => setPhone(e.target.value)} type="tel" inputMode="tel" autoComplete="tel" placeholder="+91 98765 43210" required maxLength={20} />
+          </label>
+          <label className="block text-sm font-medium">Date of birth (needed to pay or change dates)
+            <input className={input} value={dob} onChange={(e) => setDob(e.target.value)} type="date" autoComplete="bday" required />
           </label>
           {error && <p className="text-sm text-red-500" role="alert">{error}</p>}
           <button type="submit" disabled={busy !== ""} className="min-h-12 w-full rounded-full bg-foreground px-6 font-semibold text-background disabled:opacity-50">
@@ -105,7 +109,7 @@ function ManageBooking() {
             </div>
           )}
 
-          <DateChange b={b} reference={reference} phone={phone} onDone={setB} busy={busy} setBusy={setBusy} />
+          <DateChange b={b} reference={reference} phone={phone} dob={dob} onDone={setB} busy={busy} setBusy={setBusy} />
 
           {error && <p className="text-sm text-red-500" role="alert">{error}</p>}
           <p className="border-t border-border pt-5 text-sm text-muted-foreground">{BOOKING_POLICY_TEXT.cancellation} Questions: WhatsApp +91 88373 17070 with your reference.</p>
@@ -118,8 +122,8 @@ function ManageBooking() {
   );
 }
 
-function DateChange({ b, reference, phone, onDone, busy, setBusy }: {
-  b: ManagedBooking; reference: string; phone: string; onDone: (b: ManagedBooking) => void;
+function DateChange({ b, reference, phone, dob, onDone, busy, setBusy }: {
+  b: ManagedBooking; reference: string; phone: string; dob: string; onDone: (b: ManagedBooking) => void;
   busy: string; setBusy: (v: "" | "find" | "pay" | "change") => void;
 }) {
   const earliest = addDays(todayInIndia(new Date()), HOSTEL_POLICIES.modificationCutoffDays);
@@ -132,7 +136,7 @@ function DateChange({ b, reference, phone, onDone, busy, setBusy }: {
   const send = async (e: FormEvent) => {
     e.preventDefault();
     setBusy("change"); setError("");
-    const r = await requestDateChangeFn({ data: { reference, phone, checkIn, checkOut, note: note || undefined } }).catch(() => ({ ok: false as const, error: "Something went wrong. Please try again." }));
+    const r = await requestDateChangeFn({ data: { reference, phone, dob, checkIn, checkOut, note: note || undefined } }).catch(() => ({ ok: false as const, error: "Something went wrong. Please try again." }));
     setBusy("");
     if (r.ok) onDone(r.data); else setError(r.error);
   };
