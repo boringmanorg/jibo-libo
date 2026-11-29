@@ -728,7 +728,7 @@ const guidePages: SEOPageData[] = [
     ['shillong travel guide', 'shillong tourism', 'shillong tourist guide', 'visiting shillong']
   ),
 
-  guide('cherrapunji-travel-guide', 'Cherrapunji Travel Guide 2026 — Wettest Place on Earth', 'Complete Cherrapunji (Sohra) travel guide. Top waterfalls, caves, root bridges. How to reach, where to stay, best time to visit.', 'Cherrapunji Travel Guide — The Wettest Place on Earth', 'Cherrapunji (officially Sohra) is famous as the wettest place on Earth and home to stunning waterfalls, ancient caves, and the legendary living root bridges. Here\'s your complete travel guide.',
+  guide('cherrapunji-travel-guide', 'Cherrapunji (Sohra) Guide: Places to Visit & Shillong Distance', 'Places to visit in Cherrapunji (Sohra), Meghalaya: Nohkalikai and Seven Sisters falls, Mawsmai Cave, root bridges. Distance from Shillong, how to reach, best time.', 'Cherrapunji (Sohra) Travel Guide: Places to Visit from Shillong', 'Cherrapunji, officially Sohra, is in the East Khasi Hills of Meghalaya, about 54 km (roughly 2 hours by road) south of Shillong. The main places to visit are Nohkalikai Falls, Seven Sisters Falls, Mawsmai Cave, Eco Park and the living root bridges near Nongriat. It is one of the rainiest places in India — nearby Mawsynram now holds the record — so its waterfalls are fullest from June to October.',
     [
       { heading: 'Top Attractions', content: 'Must-visit in Cherrapunji:', listItems: ['Nohkalikai Falls — India\'s tallest plunge waterfall (340m)', 'Seven Sisters Falls — Seven streams cascading down', 'Mawsmai Cave — Illuminated limestone cave walk', 'Double Decker Root Bridge — Living root bridge marvel', 'Eco Park — Stunning canyon viewpoints', 'Thangkharang Park — Cliff-edge views of Bangladesh'] },
       { heading: 'How to Reach', content: 'Getting to Cherrapunji:', listItems: ['From Shillong: 54 km, 2 hours by car', 'Shared Sumo from Shillong: ₹300/person', 'Private car rental: ₹3,500 (day trip)', 'XTSY organized day trips: ₹2,500/person all-inclusive'] },
@@ -737,7 +737,7 @@ const guidePages: SEOPageData[] = [
       { question: 'Is Cherrapunji still the wettest place?', answer: 'Mawsynram, a village near Cherrapunji, now holds the record. But Cherrapunji remains incredibly wet during monsoon and is the more accessible destination.' },
     ],
     ['shillong-travel-guide', 'dawki-river-travel-guide', 'cherrapunji-tour-package'],
-    ['cherrapunji travel guide', 'cherrapunjee guide', 'sohra travel guide', 'visiting cherrapunji']
+    ['cherrapunji', 'sohra', 'cherrapunji meghalaya', 'places to visit in cherrapunji', 'tourist places in cherrapunji', 'shillong to cherrapunji distance', 'where is cherrapunji', 'cherrapunji travel guide', 'sohra travel guide']
   ),
 
   guide('dawki-river-travel-guide', 'Dawki River Travel Guide — Crystal Clear Umngot River', 'Complete guide to Dawki and Umngot River. Boating, swimming, camping at Shnongpdeng. How to reach, best time, costs & tips.', 'Dawki & Umngot River Travel Guide', 'Dawki\'s Umngot River is famous for its crystal-clear water where boats appear to float in mid-air. This guide covers everything about visiting Dawki, from boating to camping at Shnongpdeng.',

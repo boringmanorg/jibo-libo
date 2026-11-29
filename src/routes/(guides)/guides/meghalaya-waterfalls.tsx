@@ -6,9 +6,9 @@ export const Route = createFileRoute("/(guides)/guides/meghalaya-waterfalls")({
   head: () =>
     buildRouteHead({
       path: "/guides/meghalaya-waterfalls",
-      title: "Meghalaya Waterfalls: Nohkalikai & More | XTSY",
+      title: "Waterfalls in Meghalaya: Nohkalikai, Seven Sisters & Elephant Falls",
       description:
-        "The major Meghalaya waterfalls ranked by height and access: Nohkalikai, Seven Sisters, Elephant Falls and Krang Suri, with best season and entry details.",
+        "Waterfalls in Meghalaya near Shillong and Cherrapunji: Nohkalikai, Seven Sisters, Elephant Falls, Krang Suri and Wei Sawdong, with how to reach and best season.",
     }),
   component: CategoryPage,
 });

@@ -122,13 +122,13 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Umiam Lake',
     slug: 'umiam-lake',
-    seoTitle: 'Umiam Lake (Barapani): Boating & Shillong Travel Guide',
+    seoTitle: 'Umiam Lake Shillong (Barapani): Viewpoint, Boating & How to Reach',
     seoDescription: 'Plan your Umiam Lake visit: boating, kayaking and sunset viewpoints, 15 km from Shillong. Find how to reach, activity prices and the best time to go.',
     seoKeywords: 'umiam lake, barapani, umiam lake shillong, umiam lake viewpoint, barapani lake, shillong lake, meghalaya lake, umiam lake boating',
     heroTagline: 'Barapani Reservoir · 15 km from Shillong, Meghalaya',
     bookingAnchor: `Book a bed in Shillong from ${DORM_FROM} — 20 min from Umiam Lake`,
     description: 'Umiam Lake, locally known as Barapani, is one of the most beautiful landscapes in Meghalaya and the scenic gateway to Shillong. Spread across roughly 220 square kilometres of catchment, the reservoir sits about 15 kilometres before the city when you arrive from Guwahati, making it the first breathtaking view most travellers get of the Khasi Hills. It was created in the 1960s after the construction of the Umiam Dam — North East India\'s first hydel power project — and is today ringed by emerald pine forests and rolling hills that mirror the changing colours of the sky.\n\nMost travellers stop at the lakeside viewpoints to photograph the still blue water against the pines, but Umiam rewards those who linger. Early morning is genuinely magical: mist rises gently off the surface while the surrounding hills glow in soft gold light, and the water is calm enough for reflections. By afternoon the breeze picks up and the lake turns into one of the best spots near Shillong for boating, kayaking, water scooters and other adventure water sports run from the state water-sports complex.\n\nBecause it is so close to the city, Umiam Lake works equally well as a quick half-day trip from a Shillong base or as a relaxed first or last stop on a longer Meghalaya itinerary. Sunset over Barapani — when the sky burns orange and the dam lights flicker on — is one of those quiet, unhurried experiences that defines a trip to the hills.',
-    shortDescription: 'A scenic reservoir (Barapani) surrounded by pine forests, perfect for boating, kayaking and sunset viewpoints near Shillong.',
+    shortDescription: 'Umiam Lake (Barapani) is a reservoir about 15 km north of Shillong on the Guwahati–Shillong highway, roughly a 30–40 minute drive from Police Bazar. Stop at the lakeside viewpoints for sunrise or sunset, and go boating or kayaking at the water-sports complex; October to May brings the clearest skies.',
     region: 'Near Shillong',
     category: 'lake',
     bestTimeToVisit: 'October to May for clear blue skies, pleasant weather and the best reflections. Early mornings (6–8 AM) offer misty, crowd-free views; sunset is best for photography. Monsoon (June–September) turns the surrounding hills lush green but skies can be overcast.',
@@ -888,7 +888,7 @@ export const destinationCategories: DestinationCategory[] = [
     slug: 'meghalaya-waterfalls',
     name: 'Waterfalls',
     category: 'waterfall' as const,
-    description: 'Discover the most stunning waterfalls in Meghalaya — from India\'s tallest plunge waterfall to hidden turquoise pools in the rainforest.',
+    description: 'The best-known waterfalls in Meghalaya are Nohkalikai Falls and Seven Sisters Falls near Cherrapunji (Sohra), Elephant Falls just outside Shillong, and Krang Suri and Wei Sawdong further out. Most can be reached on a day trip from Shillong, and they flow fullest from June to October.',
     seoContent: [
       {
         heading: 'Why Meghalaya has the best waterfalls in India',
