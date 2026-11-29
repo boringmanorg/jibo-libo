@@ -33,7 +33,7 @@ function Bars({ title, items, empty }: { title: string; items: Tally[]; empty: s
 
 /** Range-aware portfolio or property insights: arrivals, guest mix, forward occupancy and search demand. */
 export function TodayInsights({ arrivals, rows, propertyIds, single }: { arrivals: InsightArrival[]; rows: CalendarRow[]; propertyIds: string[]; single?: string }) {
-  const range = useConsoleRange('7d');
+  const range = useConsoleRange('today');
   const s = summarizeArrivals(arrivals.filter((a) => propertyIds.includes(a.propertyId)), range);
   const fetchDemand = useServerFn(getSearchDemand);
   const demand = useQuery({ queryKey: ['console', 'demand-latest'], queryFn: () => fetchDemand(), staleTime: 300_000 });
@@ -44,17 +44,42 @@ export function TodayInsights({ arrivals, rows, propertyIds, single }: { arrival
     return { night: c.night, occ: total ? Math.round(((total - free) / total) * 100) : 0 };
   }) ?? [];
   const peak = Math.max(1, ...s.perDay.map((d) => d.guests));
+  // Forecast: the nights of the chosen range that are today or later, from live inventory.
+  const fc = live[0]?.cells.map((c, i) => {
+    let total = 0, free = 0;
+    for (const r of live) { const cell = r.cells[i]; if (cell && !cell.sheetMissing) { total += cell.start; free += Math.max(0, cell.free); } }
+    return { night: c.night, total, taken: total - free, free, occ: total ? Math.round(((total - free) / total) * 100) : 0 };
+  }).filter((n) => n.night >= range.from && n.night <= range.to) ?? [];
+  const future = range.to >= (live[0]?.cells[0]?.night ?? range.to);
+  const fcAvg = fc.length ? Math.round(fc.reduce((n, x) => n + x.occ, 0) / fc.length) : 0;
+  const fcPeak = fc.reduce<(typeof fc)[number] | undefined>((a, x) => (!a || x.occ > a.occ ? x : a), undefined);
+  const fcFree = fc.reduce((n, x) => n + x.free, 0);
   const demandRows = (demand.data ?? []).filter((d) => propertyIds.includes(d.propertyId));
 
   return <section aria-label="Insights" className="space-y-4">
-    <DateRangeBar fallback="7d" presets={['today', 'yesterday', '7d', '30d', 'custom']} />
+    <DateRangeBar fallback="today" presets={['today', 'tomorrow', 'week', '7d', '30d', 'custom']} />
     <div className="overflow-hidden rounded-[28px] bg-[linear-gradient(135deg,var(--color-xt-ink),color-mix(in_oklab,var(--color-xt-ink)_80%,var(--color-xt-crimson)))] p-5 text-xt-paper sm:p-7">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div><p className="text-xs font-bold uppercase tracking-[0.2em] text-xt-sand/80">{single ? 'Property insights' : 'All properties · exclusive insights'}</p>
           <h2 className="xt-display mt-1 text-4xl leading-none sm:text-5xl">{range.label}</h2></div>
         <p className="text-sm text-xt-fog">{range.from === range.to ? short.format(new Date(`${range.from}T00:00:00Z`)) : `${short.format(new Date(`${range.from}T00:00:00Z`))} – ${short.format(new Date(`${range.to}T00:00:00Z`))}`}</p>
       </div>
-      <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
+      {future && fc.length > 0 && <>
+        <p className="mt-5 text-xs font-semibold uppercase tracking-wider text-xt-sand/80">Forecast · booked so far</p>
+        <div className="mt-2 grid grid-cols-2 gap-3 lg:grid-cols-4">
+          <Stat icon={<TrendingUp className="h-3.5 w-3.5" />} label={fc.length === 1 ? 'Occupancy' : 'Avg occupancy'} value={`${fcAvg}%`} note={fc.length === 1 ? `${fc[0]!.taken} of ${fc[0]!.total} units taken` : `over ${fc.length} nights`} />
+          <Stat icon={<Moon className="h-3.5 w-3.5" />} label="Still to sell" value={String(fcFree)} note={fc.length === 1 ? 'beds + rooms free' : 'bed/room-nights free'} />
+          <Stat icon={<TrendingUp className="h-3.5 w-3.5" />} label="Busiest night" value={fcPeak ? `${fcPeak.occ}%` : '—'} note={fcPeak ? short.format(new Date(`${fcPeak.night}T00:00:00Z`)) : undefined} />
+          <Stat icon={<Users className="h-3.5 w-3.5" />} label="Pre-checked-in" value={String(s.checkIns)} note={`${s.guests} guests arriving`} />
+        </div>
+        {fc.length > 1 && <div className="mt-4 flex h-24 items-end gap-1">{fc.map((n) => <div key={n.night} className="flex min-w-0 flex-1 flex-col items-center gap-1" title={`${n.night}: ${n.occ}% booked, ${n.free} free`}>
+          <span className="text-[10px] font-bold tabular-nums text-xt-fog">{n.occ}</span>
+          <span className={cn('w-full rounded-t-md', n.occ >= 90 ? 'bg-xt-crimson' : n.occ >= 60 ? 'bg-amber-400' : 'bg-emerald-400')} style={{ height: `${Math.max(4, n.occ * 0.6)}px` }} />
+          <span className="text-[10px] text-xt-fog">{wd.format(new Date(`${n.night}T00:00:00Z`))}</span>
+        </div>)}</div>}
+      </>}
+      <p className={cn('text-xs font-semibold uppercase tracking-wider text-xt-sand/80', future && fc.length > 0 ? 'mt-6' : 'mt-5')}>{future ? 'Guests & demand' : 'What happened'}</p>
+      <div className="mt-2 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Stat icon={<Users className="h-3.5 w-3.5" />} label="Check-ins" value={String(s.checkIns)} note={`${s.guests} guests`} />
         <Stat icon={<Moon className="h-3.5 w-3.5" />} label="Guest-nights" value={String(s.guestNights)} note={s.avgNights ? `${s.avgNights} nights average stay` : 'From check-out dates'} />
         <Stat icon={<Globe2 className="h-3.5 w-3.5" />} label="International" value={`${s.internationalPct}%`} note="of check-ins" />

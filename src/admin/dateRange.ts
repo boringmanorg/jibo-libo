@@ -1,6 +1,8 @@
 /** Console date ranges: shared presets for check-ins, bookings, inventory and Today. Dates are India-local YYYY-MM-DD. */
 export const RANGE_PRESETS = [
   { id: 'today', label: 'Today' },
+  { id: 'tomorrow', label: 'Tomorrow' },
+  { id: 'week', label: 'This week' },
   { id: 'yesterday', label: 'Yesterday' },
   { id: '7d', label: 'Last 7 days' },
   { id: 'next7', label: 'Next 7 days' },
@@ -18,6 +20,8 @@ export function resolveRange(preset: string | undefined, from: string | undefine
   const p = (RANGE_PRESETS.some((r) => r.id === preset) ? preset : fallback) as RangePreset;
   const label = RANGE_PRESETS.find((r) => r.id === p)!.label;
   switch (p) {
+    case 'tomorrow': { const t = addDaysIso(today, 1); return { preset: p, from: t, to: t, label }; }
+    case 'week': return { preset: p, from: today, to: addDaysIso(today, 6), label };
     case 'yesterday': { const y = addDaysIso(today, -1); return { preset: p, from: y, to: y, label }; }
     case '7d': return { preset: p, from: addDaysIso(today, -6), to: today, label };
     case 'next7': return { preset: p, from: today, to: addDaysIso(today, 6), label };
@@ -35,7 +39,7 @@ export function resolveRange(preset: string | undefined, from: string | undefine
 }
 
 /** Inventory looks ahead only: past presets fall back to next 7 days and custom ranges never start before today. */
-export const FUTURE_PRESETS: RangePreset[] = ['today', 'next7', 'custom'];
+export const FUTURE_PRESETS: RangePreset[] = ['today', 'tomorrow', 'week', 'next7', 'custom'];
 export function futureOnly(r: DateRange, today: string): DateRange {
   if (!FUTURE_PRESETS.includes(r.preset)) return resolveRange('next7', undefined, undefined, today);
   if (r.preset !== 'custom' || r.from >= today) return r;

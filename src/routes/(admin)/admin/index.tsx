@@ -1,3 +1,4 @@
+import { useConsoleRange } from '@/admin/components/DateRangeBar';
 import type { ReactNode } from 'react';
 import { createFileRoute, Link } from '@tanstack/react-router';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
@@ -34,10 +35,13 @@ function Today() {
   const checkIns = useServerFn(listCheckInsFn);
   const { data, error } = useQuery({ queryKey: ['console', 'today', scope], queryFn: () => fetchToday() });
   const arrivals = useQuery({ queryKey: ['staff', 'self-check-ins', scope], queryFn: () => checkIns() as Promise<Arrival[]> });
+  const range = useConsoleRange('today');
   const qc = useQueryClient();
   useSheetDoorbell(() => { void qc.invalidateQueries({ queryKey: ['console'] }); });
   if (error) return <p className="text-destructive">Could not load today’s summary. {(error as Error).message}</p>;
   if (!data) return <p className="text-muted-foreground">Loading…</p>;
+  // A single-day range (Today, Tomorrow, Yesterday) shows that day's arrivals, stayovers and departures.
+  const movementDay = range.from === range.to ? range.from : data.today;
   const properties = CONSOLE_PROPERTIES.filter((p) => (scope === 'super' || p.id === 'XTSY-SHL-HOSTEL') && (!selected || p.id === selected));
 
   return <div className="space-y-8">
@@ -71,7 +75,7 @@ function Today() {
       </section>;
     })()}
     <TodayInsights arrivals={arrivals.data ?? []} rows={data.rows} propertyIds={properties.map((p) => p.id)} {...(selected ? { single: selected } : {})} />
-    <section className="border-t border-xt-line pt-6"><h2 className="mb-4 text-xl font-bold">Guests today</h2><GuestMovements day={data.today} {...(selected ? { propertyId: selected } : {})} /></section>
+    <section className="border-t border-xt-line pt-6"><h2 className="mb-4 text-xl font-bold">{movementDay === data.today ? 'Guests today' : `Guests on ${longDate.format(new Date(`${movementDay}T00:00:00Z`))}`}</h2><GuestMovements day={movementDay} {...(selected ? { propertyId: selected } : {})} /></section>
     {properties.map((p) => {
       const camp = p.id === CAMP_ID;
       const inventory = propertyInventory(p.id);
