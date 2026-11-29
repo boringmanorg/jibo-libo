@@ -202,3 +202,11 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 
 ## Install and gallery pages removed — 18 November 2026
 - [x] Deleted /install and /gallery routes and pages per owner request; removed all header, footer, SafeShell, 404, search-index, llms.txt and script references. Both URLs now return 404; build OK. The http://www redirect chain is a Cloudflare-side matter — no code change, owner accepts the Ahrefs notice.
+
+## Guest portal v2 (requested 29 Nov 2026)
+- [ ] Guest directory (no sign-in accounts), super admin / property-scoped visibility
+- [ ] Passwordless portal access method (awaiting owner decision on verification)
+- [ ] DOB in enquiry, booking and self check-in forms
+- [ ] Check-in page: fetch paid booking by mobile + DOB, then selfie + Aadhaar per guest
+- [ ] Folio redesign around arrival/check-in workflow; add/remove group guests
+- [ ] Publish
