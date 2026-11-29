@@ -7,6 +7,7 @@ import { buildRouteHead } from '@/lib/seo-head';
 import { useConsoleScope } from '@/admin/consoleScope';
 import { getTodaySummary } from '@/admin/consoleHome.functions';
 import { getSearchDemand, refreshSearchDemand } from '@/admin/console.functions';
+import { SeasonForecast } from '@/admin/components/SeasonForecast';
 import { SmartPricingPanel } from '@/admin/components/SmartPricingPanel';
 import { PageHead, Panel } from '@/admin/components/ConsoleBits';
 import { propertyInventory } from '@/admin/consoleProperties';
@@ -52,6 +53,7 @@ function PricingPage() {
         <SearchTrendPanel area="Shillong & New Shillong" subtitle="XTSY Travellers Hostel" reading={hostelDemand} loading={demand.isLoading} />
         <SearchTrendPanel area="Shnonpedeng & Dawki" subtitle="Shnonpedeng Riverside Camping by XTSY" reading={demand.data?.find((d) => d.propertyId === 'XTSY-SHN-CAMP')} loading={demand.isLoading} camp />
       </div>
+      {today.data && <SeasonForecast area="Shillong & New Shillong (hostel prices)" season={hostelDemand?.season} today={today.data.today} />}
     </section>
 
     {today.data

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { smartRate } from '@/booking/smartPricing';
+import { nightDemand, smartRate } from '@/booking/smartPricing';
+import { seasonalDemand, weekOfYear } from '@/booking/demandIntent';
 import { staticSearch } from '@/booking/staticSearch';
 
 const rule = { roomTypeId: 'x', enabled: true, minRupees: 350, maxRupees: 600 };
@@ -24,5 +25,29 @@ describe('smart pricing', () => {
       { roomTypeId: 'bed-in-8-bed-mixed-dormitory', enabled: true, minRupees: 400, maxRupees: 500, demandMultiplier: 1.05 },
     ]);
     expect(result.rooms.find((r) => r.id === 'bed-in-8-bed-mixed-dormitory')?.fromRate).toBe(42000);
+  });
+});
+
+describe('seasonal search forecast', () => {
+  it('prices a night by the same week last year, ignoring clicks', () => {
+    const rows = [] as { query: string; date: string; impressions: number; clicks: number }[];
+    for (let i = 0; i < 364; i++) {
+      const date = new Date(Date.UTC(2025, 11, 2) + i * 86_400_000).toISOString().slice(0, 10);
+      const busy = weekOfYear(date) >= 50 || weekOfYear(date) <= 1; // Christmas–New Year
+      rows.push({ query: 'hostel in shillong', date, impressions: busy ? 40 : 10, clicks: 0 });
+    }
+    const season = seasonalDemand(rows, 'XTSY-SHL-HOSTEL', '2026-11-30');
+    const r = { ...rule, seasonWeeks: season.weeks };
+    expect(nightDemand(r, '2026-12-28', today).season).toBeGreaterThan(1);
+    expect(smartRate(40000, r, 8, 8, '2026-12-28', today)).toBeGreaterThan(40000);
+    expect(smartRate(40000, r, 8, 8, '2027-03-10', today)).toBeLessThanOrEqual(40000);
+  });
+  it('stays neutral with too little search history', () => {
+    expect(seasonalDemand([{ query: 'shillong hostel', date: '2026-11-01', impressions: 50, clicks: 50 }], 'XTSY-SHL-HOSTEL', '2026-11-30').weeks).toEqual({});
+  });
+  it('applies current momentum only to nights within three weeks', () => {
+    const r = { ...rule, demandMultiplier: 1.1 };
+    expect(nightDemand(r, '2026-12-10', today).momentum).toBe(1.1);
+    expect(nightDemand(r, '2027-01-30', today).momentum).toBe(1);
   });
 });

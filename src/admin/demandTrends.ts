@@ -1,4 +1,5 @@
-import { classifyQuery, type DemandPropertyId, type QueryRow } from '@/booking/demandIntent';
+import { classifyQuery, type DemandPropertyId, type QueryRow, type Season } from '@/booking/demandIntent';
+import { decodeSeason } from '@/booking/demandIntent';
 
 export interface DailyDemand { date: string; impressions: number; clicks: number }
 export interface SearchQuery { query: string; impressions: number; clicks: number }
@@ -17,11 +18,11 @@ export function dailyDemand(rows: QueryRow[], propertyId: DemandPropertyId, wind
 }
 
 /** Older snapshots stored just queries; do not manufacture a historical chart for them. */
-export function decodeDemandDetails(value: unknown): { queries: SearchQuery[]; daily: DailyDemand[] } {
+export function decodeDemandDetails(value: unknown): { queries: SearchQuery[]; daily: DailyDemand[]; season: Season | null } {
   const query = (v: unknown): v is SearchQuery => !!v && typeof v === 'object' && 'query' in v && typeof v.query === 'string' && 'impressions' in v && typeof v.impressions === 'number' && 'clicks' in v && typeof v.clicks === 'number';
-  if (Array.isArray(value)) return { queries: value.filter(query), daily: [] };
-  if (!value || typeof value !== 'object') return { queries: [], daily: [] };
+  if (Array.isArray(value)) return { queries: value.filter(query), daily: [], season: null };
+  if (!value || typeof value !== 'object') return { queries: [], daily: [], season: null };
   const queries = 'queries' in value && Array.isArray(value.queries) ? value.queries.filter(query) : [];
   const daily = 'daily' in value && Array.isArray(value.daily) ? value.daily.filter((v): v is DailyDemand => !!v && typeof v === 'object' && 'date' in v && typeof v.date === 'string' && 'impressions' in v && typeof v.impressions === 'number' && 'clicks' in v && typeof v.clicks === 'number') : [];
-  return { queries, daily };
+  return { queries, daily, season: decodeSeason(value) };
 }

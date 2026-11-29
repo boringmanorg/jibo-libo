@@ -29,6 +29,7 @@ import { financialYear, invoiceNumber } from './invoiceNumber';
 import { HOSTEL_POLICIES } from '@/data/hostelPolicies';
 import type { Paise } from './money';
 import { ruleFromRow, rulePrices, smartRate, type SmartRule } from './smartPricing';
+import { decodeSeason } from './demandIntent';
 import { isIndian } from './guestRules';
 import { nearestOpenStays, suggestionRange, type OpenStay } from './nearestDates';
 import { botCheckConfigured, verifyBotCheck } from './botCheck';
@@ -178,14 +179,17 @@ export async function loadPricing(d: EngineDeps): Promise<SmartRule[]> {
     d.db.from('be_smart_pricing').select('*'),
     d.db.from('be_rate_overrides').select('room_type_id,night,rupees').gte('night', today).limit(5000),
     // Latest hostel search-demand reading; older than 14 days counts as neutral.
-    d.db.from('be_demand_snapshots').select('multiplier,captured_at').eq('property_id', 'XTSY-SHL-HOSTEL').order('captured_at', { ascending: false }).limit(1),
+    d.db.from('be_demand_snapshots').select('multiplier,captured_at,top_queries').eq('property_id', 'XTSY-SHL-HOSTEL').order('captured_at', { ascending: false }).limit(1),
   ]);
   if (r.error) return [];
-  const snap = demand.error ? undefined : (demand.data ?? [])[0] as { multiplier: number; captured_at: string } | undefined;
-  const fresh = snap && d.now.getTime() - Date.parse(snap.captured_at) < 14 * 86_400_000;
-  const demandMultiplier = fresh ? Number(snap.multiplier) : 1;
+  const snap = demand.error ? undefined : (demand.data ?? [])[0] as { multiplier: number; captured_at: string; top_queries: unknown } | undefined;
+  const age = snap ? d.now.getTime() - Date.parse(snap.captured_at) : Infinity;
+  const demandMultiplier = age < 14 * 86_400_000 ? Number(snap!.multiplier) : 1;
+  // The seasonal forecast changes slowly, so a reading stays usable for 60 days.
+  const seasonWeeks = age < 60 * 86_400_000 ? decodeSeason(snap!.top_queries)?.weeks : undefined;
+  const hasSeason = !!seasonWeeks && Object.keys(seasonWeeks).length > 0;
   const rules: SmartRule[] = (r.data ?? []).map((row: Record<string, unknown>) => ruleFromRow(row)).filter((x: SmartRule | null): x is SmartRule => x !== null)
-    .map((rule: SmartRule) => (demandMultiplier !== 1 ? { ...rule, demandMultiplier } : rule));
+    .map((rule: SmartRule) => ({ ...rule, ...(demandMultiplier !== 1 ? { demandMultiplier } : {}), ...(hasSeason ? { seasonWeeks } : {}) }));
   // Manual night prices apply only while smart pricing is off for that room type.
   for (const o of (ov.error ? [] : ov.data ?? []) as { room_type_id: string; night: string; rupees: number }[]) {
     let rule = rules.find((x) => x.roomTypeId === o.room_type_id);

@@ -75,3 +75,59 @@ export function readDemand(rows: QueryRow[], windowEnd: string): DemandReading[]
   }
   return out;
 }
+
+/**
+ * Seasonal forecast from a year of Google search appearances (impressions only; clicks never
+ * count). Each week of the year gets an index = that week's appearances (smoothed with the weeks
+ * either side) against the year's weekly average. A future night is priced by the index of the
+ * same week last year, so demand is predicted before rooms fill, not after.
+ */
+export const MIN_SEASON = 300;
+export interface Season { index: Record<string, number>; weeks: Record<string, number>; yearImpressions: number }
+
+/** Week of the calendar year, 0–51 (the last day or two join week 51). */
+export function weekOfYear(iso: string): number {
+  const t = Date.parse(`${iso}T00:00:00Z`);
+  return Math.min(51, Math.floor((t - Date.UTC(new Date(t).getUTCFullYear(), 0, 1)) / (7 * 86_400_000)));
+}
+
+export function seasonMultiplier(index: number): number {
+  if (!Number.isFinite(index)) return 1;
+  if (index >= 1.5) return 1.12;
+  if (index >= 1.25) return 1.08;
+  if (index >= 1.1) return 1.04;
+  if (index <= 0.6) return 0.92;
+  if (index <= 0.8) return 0.96;
+  return 1;
+}
+
+/** Uses the 364 days ending `windowEnd`. Too little search history = no forecast (neutral). */
+export function seasonalDemand(rows: QueryRow[], propertyId: DemandPropertyId, windowEnd: string): Season {
+  const end = Date.parse(`${windowEnd}T00:00:00Z`);
+  const buckets = new Array<number>(52).fill(0);
+  let total = 0;
+  for (const r of rows) {
+    if (classifyQuery(r.query) !== propertyId) continue;
+    const age = Math.round((end - Date.parse(`${r.date}T00:00:00Z`)) / 86_400_000);
+    if (age < 0 || age >= 364) continue;
+    buckets[weekOfYear(r.date)]! += r.impressions; total += r.impressions;
+  }
+  if (total < MIN_SEASON) return { index: {}, weeks: {}, yearImpressions: total };
+  const mean = total / 52;
+  const index: Record<string, number> = {}, weeks: Record<string, number> = {};
+  for (let w = 0; w < 52; w++) {
+    const smooth = (buckets[(w + 51) % 52]! + 2 * buckets[w]! + buckets[(w + 1) % 52]!) / 4;
+    const i = Math.round((smooth / mean) * 100) / 100;
+    index[w] = i; weeks[w] = seasonMultiplier(i);
+  }
+  return { index, weeks, yearImpressions: total };
+}
+
+/** Reads the stored forecast back from a snapshot's details; anything malformed = no forecast. */
+export function decodeSeason(details: unknown): Season | null {
+  const s = details && typeof details === 'object' && 'season' in details ? (details as { season: unknown }).season : null;
+  if (!s || typeof s !== 'object') return null;
+  const o = s as Record<string, unknown>;
+  const nums = (v: unknown) => { const out: Record<string, number> = {}; if (v && typeof v === 'object') for (const [k, n] of Object.entries(v)) if (typeof n === 'number' && Number.isFinite(n)) out[k] = n; return out; };
+  return { index: nums(o.index), weeks: nums(o.weeks), yearImpressions: typeof o.yearImpressions === 'number' ? o.yearImpressions : 0 };
+}

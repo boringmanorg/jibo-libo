@@ -27,8 +27,8 @@ describe('local search trends', () => {
   });
   it('does not invent daily history for older query-only snapshots', () => {
     const queries = [{ query: 'shillong stay', impressions: 12, clicks: 0 }];
-    expect(decodeDemandDetails(queries)).toEqual({ queries, daily: [] });
+    expect(decodeDemandDetails(queries)).toEqual({ queries, daily: [], season: null });
     const daily = dailyDemand(rows, 'XTSY-SHL-HOSTEL', '2026-11-26');
-    expect(decodeDemandDetails({ queries, daily })).toEqual({ queries, daily });
+    expect(decodeDemandDetails({ queries, daily })).toEqual({ queries, daily, season: null });
   });
 });
