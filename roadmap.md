@@ -1,14 +1,15 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
 ## Fresh start and room-aware guest operations — 29 November 2026
-- [ ] Import private room/night guest notes from the approved Sheet without changing availability or console holds.
-- [ ] Verify real occupants from the owner-shared Room Management Sheet using a read-only connection; occupied nights exclude checkout.
-- [ ] Show room occupants and date-specific check-in/stayover/check-out records with guest details and clear payment links.
-- [ ] Verify signed-in mobile, tablet and laptop layouts; keep OTA/GDS activation unchanged.
+- [x] Import private room/night guest notes from the approved Sheet without changing availability or console holds. Manual read-only refresh imported 2,867 dated room cells; old script sends preserve the roster.
+- [x] Verify real occupants from the owner-shared Room Management Sheet using a read-only connection; occupied nights exclude checkout. Rooms 2 and 3 have blank 30 November notes; console reservation XTSY-CKKHF remains held once.
+- [x] Show room occupants and date-specific check-in/stayover/check-out records with guest details and clear payment links. Unknown Sheet identity/payment information stays unlinked rather than guessed.
+- [x] Verify signed-in mobile (360/390), tablet (885) and laptop (1440) layouts as temporary hostel property admin; no horizontal overflow or page errors. 824 tests pass, four skipped. Temporary roles removed, real payments untouched; OTA/GDS activation unchanged.
+- [ ] Owner installs updated Sheet script after publishing for edit-driven guest-note updates; until then use Refresh Sheet guests (no polling added).
 - [x] Remove existing test enquiries, sales invoices and payment records without resetting invoice numbers or property settings.
 - [ ] Recheck every selected hostel room and stay night before saving an enquiry or opening WhatsApp.
 - [ ] Reserve invoice rooms immediately and transfer to staff allocation atomically without double-counting.
-- [ ] Show arrivals, in-house guests and departures on Today and selected inventory dates, property/room scoped.
+- [x] Show arrivals, stayovers and departures on Today and selected inventory dates, property/room scoped.
 - [ ] Run rule tests and verify the guest and staff flows; remove verification records afterwards.
 
 ## Console revamp, Guest Folio and audit fixes — 28 November 2026

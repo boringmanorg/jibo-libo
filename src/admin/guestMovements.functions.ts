@@ -53,7 +53,7 @@ export const getInventoryGuests = createServerFn({ method: 'GET' })
       if ((checkins?.length ?? 0) < 500) break;
     }
     if (!property || property === HOSTEL_ID) {
-      const links = await context.supabase.from('be_sheet_links').select('guest_roster').eq('status', 'active').order('guest_roster_synced_at', { ascending: false }).limit(1);
+      const links = await context.supabase.from('be_sheet_links').select('guest_roster').eq('status', 'active').order('guest_roster_synced_at', { ascending: false, nullsFirst: false }).limit(1);
       if (links.error) throw new Error('Could not load Sheet guest notes.');
       const parsed = z.array(z.object({ roomNo: z.string(), night: z.string().refine(isIsoDate), note: z.string() })).safeParse(links.data?.[0]?.guest_roster);
       if (parsed.success) for (const guest of rosterForDay(parsed.data, data.day)) rows.set(guest.id, guest);

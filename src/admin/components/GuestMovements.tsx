@@ -22,7 +22,7 @@ export function GuestMovements({ day, propertyId, roomTypeId }: { day: string; p
         <div className="min-w-0 break-words"><strong className="block text-xt-ink">{g.name}{g.guests > 0 ? ` · ${g.guests} guest${g.guests === 1 ? '' : 's'}` : ' · count not recorded'}</strong>
           <p className="text-xt-mute">{g.source === 'sheet' ? `Sheet record${g.channel ? ` · ${g.channel}` : ''}` : `${g.reference} · ${g.phone}`}</p>
           <p className="text-xt-mute">{g.roomTypeIds.map((id) => findRoomType(id)?.name ?? id).join(', ')}{g.units.length ? ` · ${g.units.join(', ')}` : ' · awaiting staff allocation'}</p>
-          <p className="text-xs text-xt-mute">{g.checkIn} → {g.checkOut}{g.status === 'checked_out' ? ' · Checked out' : ''}</p>
+          <p className="text-xs text-xt-mute">{g.arrivalKnown === false ? `On or before ${g.checkIn}` : g.checkIn} → {g.departureKnown === false ? 'Check-out not confirmed' : g.checkOut}{g.status === 'checked_out' ? ' · Checked out' : ''}</p>
         </div>
         <div className="flex flex-wrap gap-2">
           {g.source === 'sheet' && <Button variant="outline" className="min-h-12" onClick={() => setPicked(g)}>Guest details</Button>}

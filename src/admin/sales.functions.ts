@@ -177,24 +177,29 @@ export const listGuestFolios = createServerFn({ method: 'GET' })
 
 export const getGuestFolio = createServerFn({ method: 'GET' })
   .middleware([requirePropertyAdmin])
-  .inputValidator(z.object({ key: z.string().regex(/^\d{10}$/) }))
+  .inputValidator(z.object({ key: z.string().regex(/^\d{10}$/), propertyId: z.enum(['XTSY-SHL-HOSTEL', 'XTSY-SHN-CAMP']).optional() }))
   .handler(async ({ data, context }) => {
     const ctx = context as Ctx;
-    const { stays, names } = await loadStays(ctx, undefined, data.key);
+    const { stays, names } = await loadStays(ctx, data.propertyId, data.key);
     if (!stays.length) throw new Error('Guest not found.');
     const ids = stays.map((s) => s.enquiryId);
     const { data: pays } = await ctx.supabase.from('be_sales_payments').select('id,enquiry_id,amount_rupees,method,paid_on,note').in('enquiry_id', ids).order('paid_on');
     const { summarizeGuest } = await import('./guestFolio');
-    const n = names.get(stays[0]!.enquiryId)!;
+    const first = stays[0];
+    const n = first ? names.get(first.enquiryId) : undefined;
+    if (!n) throw new Error('Guest not found.');
+    const checkins = await ctx.supabase.from('be_self_check_ins').select('property_id,booking_reference,allocated_units,check_in_date,check_out_date,status').in('booking_reference', stays.map((s) => s.reference)).order('created_at', { ascending: false }).limit(2000);
+    if (checkins.error) throw new Error('Could not load room assignments.');
     return {
       summary: summarizeGuest(data.key, n.name, n.phone, stays),
-      stays: stays.sort((a, b) => b.checkIn.localeCompare(a.checkIn)),
+      stays: stays.map((s) => { const c = checkins.data?.find((r) => r.property_id === s.propertyId && r.booking_reference === s.reference); return { ...s, rooms: c?.allocated_units ?? [], allocationStatus: c?.status ?? 'awaiting allocation' }; }).sort((a, b) => b.checkIn.localeCompare(a.checkIn)),
       payments: ((pays ?? []) as { id: string; enquiry_id: string; amount_rupees: number; method: string; paid_on: string; note: string | null }[]).map((p) => ({ id: p.id, enquiryId: p.enquiry_id, amount: Number(p.amount_rupees), method: p.method, paidOn: p.paid_on, note: p.note ?? '' })),
     };
   });
 
 type FolioStay = import('./guestFolio').FolioStay;
 async function loadStays(ctx: Ctx, propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CAMP', key?: string) {
+  if (propertyId) assertPropertyScope(ctx.isSuperAdmin, propertyId);
   const { guestKey } = await import('./guestFolio');
   const kinds = propertyId ? [propertyId === 'XTSY-SHN-CAMP' ? 'camp' : 'stay'] : ctx.isSuperAdmin ? ['stay', 'camp'] : ['stay'];
   let q = ctx.supabase.from('be_enquiries').select('id,reference,kind,guest_name,guest_phone,check_in,check_out,guests,status,estimate_rupees').in('kind', kinds).order('check_in', { ascending: false }).limit(2000);

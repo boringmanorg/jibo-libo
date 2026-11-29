@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { sheetGuestStays, rosterForDay, noteGuests, type RosterCell } from '@/admin/sheetGuestRoster';
 import { guestMovements } from '@/admin/guestMovements';
+import { parseRosterValues } from '@/admin/sheetRosterValues';
 
 const cells: RosterCell[] = [
   { roomNo: '2', night: '2026-11-28', note: '' },
@@ -41,5 +42,9 @@ describe('private Sheet room guest roster', () => {
     const gs = readFileSync('scripts/google-sheet/availability-sync.gs', 'utf8');
     const parse = new Function(`${gs}; return parseGuestRoster;`)() as (v: string[][]) => RosterCell[];
     expect(parse([['November 2026'], ['XTSY Travellers Hostel', 'Room Number', '', 'Current AVL', '11/30'], ['6 bed standard', '2', '', '7', 'Rahul 1B XTSY']])).toEqual([{ roomNo: '2', night: '2026-11-30', note: 'Rahul 1B XTSY' }]);
+  });
+  it('manual read excludes unknown rooms and incomplete years', () => {
+    const rows = [['November 2026'], ['XTSY Travellers Hostel', 'Room Number', '', 'Current AVL', '11/30'], ['6 bed standard', '2', '', '7', 'Rahul 1B XTSY'], ['Unknown', '99', '', '9', 'Do not import'], ['July 26'], ['XTSY Travellers Hostel', 'Room Number', '', 'Current AVL', '07/30'], ['Dorm', '2', '', '7', 'Old note']];
+    expect(parseRosterValues(rows)).toEqual([{ roomNo: '2', night: '2026-11-30', note: 'Rahul 1B XTSY' }]);
   });
 });

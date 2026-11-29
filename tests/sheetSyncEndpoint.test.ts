@@ -46,6 +46,21 @@ const cells = { from: '2026-11-21', cells: [{ roomNo: '2', night: '2027-02-02', 
 
 describe('Google Sheet sync: passwordless pairing approved in the console', () => {
   beforeEach(() => { for (const k of Object.keys(tables)) delete tables[k]; published.length = 0; missingColumns.clear(); });
+  it('stores notes only on the approved private connection, not in availability', async () => {
+    const pair = await (await handleSheetPair(post('sheet-pair', { label: 'S' }))).json();
+    tables.be_sheet_links[0].status = 'active';
+    const roster = [{ roomNo: '2', night: '2027-02-02', note: 'Rahul Das 1B XTSY' }];
+    expect((await handleSheetAvailability(post('sheet-availability', { ...cells, roster }, pair.token))).status).toBe(200);
+    expect(tables.be_sheet_links[0].guest_roster).toEqual(roster);
+    expect(JSON.stringify(published)).not.toContain('Rahul Das');
+  });
+  it('an older script omitting notes preserves the existing roster', async () => {
+    const pair = await (await handleSheetPair(post('sheet-pair', { label: 'S' }))).json();
+    const roster = [{ roomNo: '2', night: '2027-02-02', note: 'Rahul 1B XTSY' }];
+    Object.assign(tables.be_sheet_links[0], { status: 'active', guest_roster: roster });
+    await handleSheetAvailability(post('sheet-availability', cells, pair.token));
+    expect(tables.be_sheet_links[0].guest_roster).toEqual(roster);
+  });
 
   it('still publishes the counts before the write-back migration has run', async () => {
     const pair = await (await handleSheetPair(post('sheet-pair', { label: 'S' }))).json();

@@ -20,6 +20,7 @@ import { useRateOverrides, useSaveRates } from '@/admin/components/RateOverrides
 import { useConsoleAccess } from '@/admin/consoleScope';
 import { GuestMovements } from '@/admin/components/GuestMovements';
 import { Button } from '@/components/ui/button';
+import { SheetRosterRefresh } from '@/admin/components/SheetRosterRefresh';
 
 export const Route = createFileRoute('/(admin)/admin/inventory')({
   validateSearch: z.object({ start: z.string().regex(/^\d{4}-\d{2}$/).optional(), view: z.string().max(8).optional() }),
@@ -37,6 +38,7 @@ function Inventory() {
   const navigate = useNavigate({ from: Route.fullPath });
   const mode = view === 'grid' || view === 'bulk' ? view : 'list';
   return <div>
+    <div className="mb-3 flex justify-end"><SheetRosterRefresh /></div>
     <div role="tablist" aria-label="Inventory view" className="mb-4 flex flex-wrap gap-1 rounded-lg border border-xt-line bg-background p-1">
       {([['list', 'Day list'], ['grid', 'Month grid'], ['bulk', 'Bulk edit & rates']] as const).map(([v, label]) => <button key={v} type="button" role="tab" aria-selected={v === mode}
         onClick={() => void navigate({ search: (prev) => ({ ...prev, view: v }), replace: true })}
@@ -198,6 +200,7 @@ function NightPanel({ row, cell, onClose }: { row: CalendarRow; cell: CalendarCe
   const n = Number(count);
   const access = useConsoleAccess();
   const priceable = access === 'admin' && row.source === 'sheet';
+  const guestProperty = row.propertyId === 'XTSY-SHL-HOSTEL' || row.propertyId === 'XTSY-SHN-CAMP' ? row.propertyId : undefined;
   return (
     <div className="fixed inset-0 z-40 flex items-end justify-center bg-xt-ink/30 p-0 sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="night-title" onClick={onClose}>
       <div className="max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-lg bg-background p-4 shadow-xl sm:rounded-lg sm:p-6" onClick={(e) => e.stopPropagation()}>
@@ -213,7 +216,7 @@ function NightPanel({ row, cell, onClose }: { row: CalendarRow; cell: CalendarCe
             <div key={k} className="rounded-2xl bg-xt-sand p-3"><dt className="text-xs text-xt-mute">{k}</dt><dd className="xt-display text-3xl text-xt-ink">{v}</dd></div>
           ))}
         </dl>
-        <div className="mt-5 border-t border-xt-line pt-4"><GuestMovements day={cell.night} propertyId={row.propertyId} roomTypeId={row.id} /></div>
+        {guestProperty && <div className="mt-5 border-t border-xt-line pt-4"><GuestMovements day={cell.night} propertyId={guestProperty} roomTypeId={row.id} /></div>}
         {cell.sheetMissing && <p className="mt-3 text-sm text-xt-mute">Your sheet has no number for this night, so /book doesn’t offer it. Add the month or the number in the sheet.</p>}
         <div className="mt-5 space-y-3">
           <button type="button" disabled={m.isPending || cell.free === 0} onClick={() => m.mutate({ state: 'blocked' })} className="min-h-12 w-full rounded-full bg-xt-crimson font-bold text-white disabled:opacity-40">Block all for this night</button>
