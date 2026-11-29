@@ -6,7 +6,7 @@ import { useServerFn } from '@tanstack/react-start';
 import { useEffect, useRef, useState } from 'react';
 import { toast } from 'sonner';
 import { z } from 'zod';
-import { ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { ChevronDown, ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { useConsoleProperty } from '@/admin/consoleScope';
 import { cn } from '@/lib/utils';
 import { getInventoryCalendar } from '@/admin/consoleHome.functions';
@@ -21,6 +21,9 @@ import { useConsoleAccess } from '@/admin/consoleScope';
 import { GuestMovements } from '@/admin/components/GuestMovements';
 import { Button } from '@/components/ui/button';
 import { SheetRosterRefresh } from '@/admin/components/SheetRosterRefresh';
+import { PriceCells, PriceControls, usePriceContext } from '@/admin/components/InventoryPrices';
+import { BOOKING_ROOM_TYPES } from '@/booking/catalogue';
+import { Fragment } from 'react';
 
 export const Route = createFileRoute('/(admin)/admin/inventory')({
   validateSearch: z.object({ start: z.string().regex(/^\d{4}-\d{2}$/).optional(), view: z.string().max(8).optional() }),
@@ -99,6 +102,10 @@ function InventoryGrid() {
   const qcDoor = useQueryClient();
   useSheetDoorbell(() => { void qcDoor.invalidateQueries({ queryKey: ['console'] }); });
   const [picked, setPicked] = useState<{ row: CalendarRow; cell: CalendarCell } | null>(null);
+  const access = useConsoleAccess();
+  const priceCtx = usePriceContext(access === 'admin');
+  const [openPrices, setOpenPrices] = useState<string[]>([]);
+  const togglePrices = (id: string) => setOpenPrices((p) => p.includes(id) ? p.filter((x) => x !== id) : [...p, id]);
   // Start the grid at today (a couple of days back for context) instead of the 1st.
   const scroller = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -143,10 +150,14 @@ function InventoryGrid() {
             </thead>
             <tbody>
               {data.rows.filter((r) => !property || r.propertyId === property).map((row) => (
-                <tr key={row.id}>
+                <Fragment key={row.id}>
+                <tr>
                   <th scope="row" className="sticky left-0 z-10 border-b border-xt-line bg-white px-3 py-2 text-left sm:px-4">
                     <span className="block font-semibold text-xt-ink">{row.short}</span>
                     <span className="text-xs text-xt-mute">{row.total} {row.unit}{row.total === 1 ? '' : 's'}{row.source === 'catalogue' ? ' · set here' : ''}</span>
+                    {priceCtx && BOOKING_ROOM_TYPES.some((r) => r.id === row.id) && <button type="button" aria-expanded={openPrices.includes(row.id)} onClick={() => togglePrices(row.id)} className="mt-1 flex min-h-[44px] items-center gap-1 text-xs font-bold text-xt-crimson">
+                      Prices{priceCtx.rules.get(row.id)?.enabled ? ' · smart' : ''}<ChevronDown className={cn('h-4 w-4 transition-transform', openPrices.includes(row.id) && 'rotate-180')} aria-hidden />
+                    </button>}
                   </th>
                   {row.cells.map((cell) => {
                     const past = cell.night < data.today;
@@ -165,6 +176,11 @@ function InventoryGrid() {
                     );
                   })}
                 </tr>
+                {priceCtx && openPrices.includes(row.id) && <>
+                  <tr><th scope="row" className="sticky left-0 z-10 border-b border-xt-line bg-white px-3 py-1 text-left text-xs font-semibold text-xt-mute sm:px-4">Price / night</th><PriceCells ctx={priceCtx} roomTypeId={row.id} cells={row.cells} today={data.today} /></tr>
+                  <tr><td colSpan={row.cells.length + 1} className="border-b border-xt-line bg-xt-paper p-0"><div className="sticky left-0 w-[min(calc(100vw-3rem),56rem)]"><PriceControls ctx={priceCtx} roomTypeId={row.id} cells={row.cells} today={data.today} /></div></td></tr>
+                </>}
+                </Fragment>
               ))}
             </tbody>
           </table>

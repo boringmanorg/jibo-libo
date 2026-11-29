@@ -18,3 +18,4 @@
 - Live insights counts in the database (`be_live_funnel`, security invoker); old step rows are removed only by the super admin's clean-up button (90 days).
 - Sales cancellations use enquiry metadata with the existing lost status; database guards preserve financial history and release matching reservations atomically. Manual refunds have an append-only ledger; bookingLifecycle owns shared financial decisions, and staff-pasted payment links never activate collection or messages.
 - Guest folio stays show the arrival stage from pure `arrivalStage.ts`; group size changes go through `changeStayGuests` (property-scoped, dated desk note, prices not recalculated).
+- Inventory month grid shows each hostel room type's nightly price (super admin) through `InventoryPrices.tsx`, computed with the engine's `smartRate` from the same rules, overrides and demand reading; manual price controls are disabled while that room type's smart pricing is on (server refuses too).
