@@ -16,6 +16,34 @@ import { excludedFoodListing, serviceCoverageReason } from '@/data/seoServiceCov
 import { getWheelLinks } from '@/data/seoLinkingWheel';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { regionHubFor } from '@/data/destinationGeography';
+import { withGuideDepth } from '@/data/guideDepth';
+import { placesOf } from './programmaticSeo';
+import { CLUSTERS } from '@/lib/travel/places';
+import { travel, pointOfHub, pointOfPlace, type Point } from '@/lib/travel/routing';
+
+export interface GuideTransit {
+  placeId: string;
+  place: string;
+  visitHours: number;
+  dayTrip: boolean;
+  season: string | null;
+  state: string;
+  rows: { from: string; km: number; hours: number; flight: boolean }[];
+}
+
+const TRANSIT_ORIGINS: Point[] = [pointOfHub('xtsy'), pointOfHub('shillong'), pointOfHub('gau')];
+
+/** Planning-estimate transit table for the guide's main place (same estimates as the trip assistant). */
+function transitFor(page: Parameters<typeof placesOf>[0]): GuideTransit | null {
+  const p = placesOf(page)[0];
+  if (!p) return null;
+  const c = CLUSTERS[p.cluster];
+  const to = pointOfPlace(p);
+  return {
+    placeId: p.id, place: p.name, visitHours: p.visit, dayTrip: c.dayTripFromXtsy, season: c.season ?? null, state: c.state,
+    rows: TRANSIT_ORIGINS.map((o) => { const l = travel(o, to); return { from: o.label, km: l.km, hours: l.hours, flight: l.flight }; }),
+  };
+}
 
 // ---------- Guide pages (/$slug) ----------
 
@@ -33,6 +61,7 @@ export type ProgrammaticPayload =
       related: { slug: string; h1: string }[];
       sameCat: { slug: string; h1: string }[];
       wheel: { slug: string; label: string }[];
+      transit: GuideTransit | null;
     };
 
 export function programmaticPayload(slug: string): ProgrammaticPayload {
@@ -49,6 +78,8 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
   const { page, hero } = model;
   const questions = rankedQuestionsFor(`/guides/${slug}`);
   if (questions) model.page = { ...page, faqs: questions.map(({ q, a }) => ({ question: q, answer: a })) };
+  // Deeper sections/FAQs for the top guides, merged before the JSON-LD so both stay identical.
+  model.page = withGuideDepth(model.page);
   const head: RouteHeadInput = {
     path: `/guides/${CANONICAL_TWIN[page.slug] ?? page.slug}`,
     title: page.title,
@@ -75,6 +106,7 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     updated: SEO_CONTENT_UPDATED,
     related: getRelatedPages(page.slug).filter((p) => isIndexableSEOSlug(p.slug, p)).map((p) => ({ slug: p.slug, h1: p.h1 })),
     sameCat: getPagesByCategory(page.category).filter((p) => p.slug !== page.slug && isIndexableSEOSlug(p.slug, p)).slice(0, 9).map((p) => ({ slug: p.slug, h1: p.h1 })),
+    transit: transitFor(page),
     wheel: getWheelLinks(page.slug).filter((l) => !serviceCoverageReason({ slug: l.slug })).map((l) => ({ slug: l.slug, label: l.label })),
   };
 }

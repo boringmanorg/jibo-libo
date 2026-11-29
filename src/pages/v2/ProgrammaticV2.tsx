@@ -11,7 +11,6 @@ import { WaAnchor } from '@/components/WaAnchor';
  *     a "Go further in Northeast India" block
  *  4. Dense, relevant internal links (hub, wheel, same-category, related)
  */
-import { useState } from 'react';
 import { getRouteApi } from '@tanstack/react-router';
 import { Link } from '@/lib/router-compat';
 import NotFound from '@/pages/NotFound';
@@ -25,6 +24,7 @@ import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { PhotoCaption, waLink } from '@/components/v2/primitives';
 import { avifSrcSet } from '@/data/cdnImages';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
+import { QuickFactsBar, TransitTable, RouteCalculator } from '@/components/v2/GuideTransit';
 
 const NE_STATES = [
   { to: '/destinations/meghalaya', t: 'Meghalaya', d: 'Root bridges, Dawki, Cherrapunji — base yourself at XTSY.' },
@@ -36,15 +36,14 @@ const NE_STATES = [
 ];
 
 function Faq({ q, a }: { q: string; a: string }) {
-  const [open, setOpen] = useState(false);
+  // Native disclosure: answers stay in the HTML for crawlers and open without JavaScript.
   return (
-    <div className="rounded-[18px] bg-white">
-      <button type="button" aria-expanded={open} onClick={() => setOpen(!open)} className="flex w-full items-center justify-between gap-4 bg-transparent px-6 py-5 text-left text-[16px] font-extrabold text-xt-ink">
-        <span>{q}</span><span aria-hidden="true" className="text-xt-crimson">{open ? '−' : '+'}</span>
-      </button>
-      {/* Answers stay in the DOM (just visually hidden) so crawlers see them. */}
-      <p className={open ? 'm-0 px-6 pb-5 text-[15px] leading-relaxed text-xt-mute' : 'sr-only'}>{a}</p>
-    </div>
+    <details className="group rounded-[18px] bg-white">
+      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 text-left text-[16px] font-extrabold text-xt-ink [&::-webkit-details-marker]:hidden">
+        <span>{q}</span><span aria-hidden="true" className="text-xt-crimson group-open:hidden">+</span><span aria-hidden="true" className="hidden text-xt-crimson group-open:inline">−</span>
+      </summary>
+      <p className="m-0 px-6 pb-5 text-[15px] leading-relaxed text-xt-mute">{a}</p>
+    </details>
   );
 }
 
@@ -64,9 +63,12 @@ export default function ProgrammaticV2() {
   const data = route.useLoaderData();
   // The loader already 404s/redirects missing and thin pages; this only guards odd states.
   if (!data || data.status !== 'ok') return <NotFound />;
-  const { model, label, town, related, sameCat, wheel, beyond } = data;
+  const { model, label, town, related, sameCat, wheel, beyond, transit } = data;
   const { page, hero, hub, quickAnswer, facts } = model;
   const answer = firstWords(quickAnswer, 70);
+  // Ranked pages show their own questions elsewhere; list only the extra ones here so every FAQ in the schema is visible.
+  const ranked = new Set((rankedQuestionsFor(`/guides/${page.slug}`) ?? []).map((q) => q.q));
+  const faqs = page.faqs.filter((f) => !ranked.has(f.question));
   const updated = new Date(data.updated).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' });
 
   return (
@@ -95,6 +97,8 @@ export default function ProgrammaticV2() {
           <PhotoCaption src={hero.src} />
           </figure>
         </header>
+
+        {transit && <div className={`${PAD} pb-6`}><QuickFactsBar t={transit} /></div>}
 
         <section className={`${PAD} grid gap-6 pb-10 lg:grid-cols-12`}>
           <div className="rounded-[24px] bg-xt-blush p-6 lg:col-span-7">
@@ -127,10 +131,13 @@ export default function ProgrammaticV2() {
               </section>
             ))}
 
-            {!rankedQuestionsFor(`/guides/${page.slug}`) && page.faqs.length > 0 && (
+            {transit && <TransitTable t={transit} />}
+            {['destinations', 'attractions', 'itineraries', 'travel-guides', 'tours', 'rentals', 'transport', 'activities'].includes(page.category) && <RouteCalculator defaultPlaceId={transit?.placeId} />}
+
+            {faqs.length > 0 && (
               <section className="flex flex-col gap-3">
                 <h2 className="xt-display m-0 text-[32px] leading-none sm:text-[40px]">Frequently asked questions</h2>
-                {page.faqs.map((f) => <Faq key={f.question} q={f.question} a={f.answer} />)}
+                {faqs.map((f) => <Faq key={f.question} q={f.question} a={f.answer} />)}
               </section>
             )}
 
