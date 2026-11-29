@@ -7,6 +7,7 @@ import { propertyForKind } from './sales';
 import type { MovementGuest } from './guestMovements';
 import { isIsoDate } from '@/booking/dates';
 import { rosterForDay } from './sheetGuestRoster';
+import { sheetFolioReference } from './sheetFolio';
 
 export const getInventoryGuests = createServerFn({ method: 'GET' })
   .middleware([requirePropertyAdmin])
@@ -56,7 +57,8 @@ export const getInventoryGuests = createServerFn({ method: 'GET' })
       const links = await context.supabase.from('be_sheet_links').select('guest_roster').eq('status', 'active').order('guest_roster_synced_at', { ascending: false, nullsFirst: false }).limit(1);
       if (links.error) throw new Error('Could not load Sheet guest notes.');
       const parsed = z.array(z.object({ roomNo: z.string(), night: z.string().refine(isIsoDate), note: z.string() })).safeParse(links.data?.[0]?.guest_roster);
-      if (parsed.success) for (const guest of rosterForDay(parsed.data, data.day)) rows.set(guest.id, guest);
+      // A Sheet stay that already has a console folio is shown once, as the folio.
+      if (parsed.success) for (const guest of rosterForDay(parsed.data, data.day)) { if (!rows.has(`${HOSTEL_ID}:${sheetFolioReference(guest.id)}`)) rows.set(guest.id, guest); }
     }
     return [...rows.values()].filter((r) => !data.roomTypeId || r.roomTypeIds.includes(data.roomTypeId)).sort((a, b) => a.name.localeCompare(b.name));
   });

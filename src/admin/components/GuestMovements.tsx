@@ -8,6 +8,8 @@ import { findRoomType } from '@/booking/catalogue';
 import { Button } from '@/components/ui/button';
 import { useState } from 'react';
 import type { MovementGuest } from '../guestMovements';
+import { SheetFolioForm } from './SheetFolioForm';
+import { todayInIndiaIso } from '../dateRange';
 
 export function GuestMovements({ day, propertyId, roomTypeId }: { day: string; propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CAMP'; roomTypeId?: string }) {
   const fetchGuests = useServerFn(getInventoryGuests);
@@ -25,7 +27,7 @@ export function GuestMovements({ day, propertyId, roomTypeId }: { day: string; p
           <p className="text-xs text-xt-mute">{g.arrivalKnown === false ? `On or before ${g.checkIn}` : g.checkIn} → {g.departureKnown === false ? 'Check-out not confirmed' : g.checkOut}{g.status === 'checked_out' ? ' · Checked out' : ''}</p>
         </div>
         <div className="flex flex-wrap gap-2">
-          {g.source === 'sheet' && <Button variant="outline" className="min-h-12" onClick={() => setPicked(g)}>Guest details</Button>}
+          {g.source === 'sheet' && <Button variant="outline" className="min-h-12" onClick={() => setPicked(g)}>{g.checkOut >= todayInIndiaIso() ? 'Create guest folio' : 'Guest details'}</Button>}
           {g.invoiceId && <Button asChild variant="outline" className="min-h-12"><Link to="/admin/sales-invoices/$id" params={{ id: g.invoiceId }}>{g.invoiceNumber ?? 'Invoice'}</Link></Button>}
           {guestKey(g.phone).length === 10 && <Button asChild variant="ghost" className="min-h-12"><Link to="/admin/guest-folio/$key" params={{ key: guestKey(g.phone) }} search={{ ...(propertyId ? { property: propertyId } : {}) }}>Guest record</Link></Button>}
         </div>
@@ -42,6 +44,7 @@ export function GuestMovements({ day, propertyId, roomTypeId }: { day: string; p
         <div className="sm:col-span-2"><dt className="text-xt-mute">Original Sheet note</dt><dd className="break-words">{picked.note}</dd></div>
         <div className="sm:col-span-2"><dt className="text-xt-mute">Payments &amp; WhatsApp</dt><dd>Not recorded in this Sheet note. No payment or guest-number match has been assumed.</dd></div>
       </dl>
+      <div className="mt-4"><SheetFolioForm key={picked.id} guest={picked} today={todayInIndiaIso()} /></div>
     </div>}
   </section>;
 }
