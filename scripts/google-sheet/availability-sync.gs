@@ -13,8 +13,7 @@
  * holds a formula's count. @OnlyCurrentDoc limits Google's permission to this one file.
  *
  * Paste this whole file into the sheet: Extensions → Apps Script → Code.gs, then follow
- * scripts/google-sheet/README.md. Only room numbers, dates and counts are sent to the website; guest
- * names and notes never leave the sheet.
+ * scripts/google-sheet/README.md. Counts go to /book; room guest notes go only to the private console.
  *
  * Sheet format it understands (as kept by the owner):
  *   - a month label in column A, e.g. "December 2026";
@@ -70,6 +69,15 @@ function parseRoomManagement(values, todayIso) {
     var raw = String(values[r][col - 1] || '').trim();
     if (!/^\d+$/.test(raw) || night < todayIso) return;
     cells.push({ roomNo: roomNo, night: night, free: Number(raw) });
+  });
+  return cells;
+}
+
+/** Complete private note snapshot, including empty nights and past dates for stay boundaries. */
+function parseGuestRoster(values) {
+  var cells = [];
+  walkRoomManagement(values, function (r, col, roomNo, night) {
+    cells.push({ roomNo: roomNo, night: night, note: String(values[r][col] || '').trim().slice(0, 1000) });
   });
   return cells;
 }
@@ -284,10 +292,11 @@ function sendOnce(props) {
   var wrote = writeBookings(props, sheet);
   // The counts are read AFTER writing, so they already include the bookings just written.
   var today = todayIndia();
-  var cells = parseRoomManagement(sheet.getDataRange().getDisplayValues(), today);
+  var values = sheet.getDataRange().getDisplayValues();
+  var cells = parseRoomManagement(values, today);
   // Only send the write-back fields when there is something in them, so the counts still go through
   // to a website that has not been published with write-back yet.
-  var payload = { from: today, cells: cells };
+  var payload = { from: today, cells: cells, roster: parseGuestRoster(values) };
   if (wrote.applied.length) payload.applied = wrote.applied;
   if (wrote.waiting.length) payload.waiting = wrote.waiting;
   var res = post(props, '/api/public/hooks/sheet-availability', payload);

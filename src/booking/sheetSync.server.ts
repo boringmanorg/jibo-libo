@@ -32,6 +32,8 @@ const body = z.object({
     night: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
     free: z.number().int().min(0).max(50),
   })).max(20000),
+  // Private complete snapshot; old scripts omit this and must not erase an existing roster.
+  roster: z.array(z.object({ roomNo: z.string().trim().min(1).max(10), night: z.string().regex(/^\d{4}-\d{2}-\d{2}$/), note: z.string().max(1000) })).max(20000).optional(),
   // Write-back script only: the requests it wrote into the sheet before reading these counts.
   applied: z.array(z.object({
     id: z.number().int().positive(),
@@ -107,7 +109,10 @@ export async function handleSheetAvailability(request: Request, now = Date.now()
   // by the sheet alone. Recorded after publishing, so a booking is never counted twice as free.
   const { recordSheetAcks } = await import('./sheetWrites.server');
   const acked = applied.length || waiting.length ? await recordSheetAcks(client, applied as never, waiting, new Date(now)) : [];
-  await client.from('be_sheet_links').update({ last_sync_at: new Date(now).toISOString(), last_sync_rows: rows.length }).eq('id', link.id);
+  const sync = await client.from('be_sheet_links').update({ last_sync_at: new Date(now).toISOString(), last_sync_rows: rows.length,
+    ...(parsed.data.roster ? { guest_roster: parsed.data.roster, guest_roster_synced_at: new Date(now).toISOString() } : {}),
+  }).eq('id', link.id);
+  if (sync.error) return json({ error: 'Counts published, but guest notes could not be saved' }, 500);
   // The owner edited the sheet: send the hostel nights whose count changed to the channel manager
   // (ZimmerStack), when it is switched on. Never blocks or fails the sheet's own sync.
   const channel = await sendChangedNights(client, version, rows, parsed.data.from, now).catch(() => null);

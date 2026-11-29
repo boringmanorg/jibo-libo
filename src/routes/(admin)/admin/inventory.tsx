@@ -18,6 +18,8 @@ import { daysOf, dayHeading } from '@/admin/dateRange';
 import { InventoryBulk } from '@/admin/components/InventoryBulk';
 import { useRateOverrides, useSaveRates } from '@/admin/components/RateOverrides';
 import { useConsoleAccess } from '@/admin/consoleScope';
+import { GuestMovements } from '@/admin/components/GuestMovements';
+import { Button } from '@/components/ui/button';
 
 export const Route = createFileRoute('/(admin)/admin/inventory')({
   validateSearch: z.object({ start: z.string().regex(/^\d{4}-\d{2}$/).optional(), view: z.string().max(8).optional() }),
@@ -35,10 +37,10 @@ function Inventory() {
   const navigate = useNavigate({ from: Route.fullPath });
   const mode = view === 'grid' || view === 'bulk' ? view : 'list';
   return <div>
-    <div role="tablist" aria-label="Inventory view" className="mb-4 inline-flex rounded-full border border-xt-line bg-white p-1">
+    <div role="tablist" aria-label="Inventory view" className="mb-4 flex flex-wrap gap-1 rounded-lg border border-xt-line bg-background p-1">
       {([['list', 'Day list'], ['grid', 'Month grid'], ['bulk', 'Bulk edit & rates']] as const).map(([v, label]) => <button key={v} type="button" role="tab" aria-selected={v === mode}
         onClick={() => void navigate({ search: (prev) => ({ ...prev, view: v }), replace: true })}
-        className={cn('min-h-[44px] rounded-full px-5 text-sm font-bold', v === mode ? 'bg-xt-ink text-xt-sand' : 'text-xt-mute')}>{label}</button>)}
+        className={cn('min-h-12 rounded-lg px-3 text-sm font-bold', v === mode ? 'bg-xt-ink text-xt-sand' : 'text-xt-mute')}>{label}</button>)}
     </div>
     {mode === 'list' ? <InventoryDays /> : mode === 'grid' ? <InventoryGrid /> : <div className="space-y-4"><PageHead title="Inventory" sub="Bulk edits: close or reopen many nights or the whole property, and see each room's rate." /><InventoryBulk /></div>}
   </div>;
@@ -198,19 +200,20 @@ function NightPanel({ row, cell, onClose }: { row: CalendarRow; cell: CalendarCe
   const priceable = access === 'admin' && row.source === 'sheet';
   return (
     <div className="fixed inset-0 z-40 flex items-end justify-center bg-xt-ink/30 p-0 sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-labelledby="night-title" onClick={onClose}>
-      <div className="w-full max-w-md rounded-t-[28px] bg-white p-6 shadow-xl sm:rounded-[28px]" onClick={(e) => e.stopPropagation()}>
+      <div className="max-h-[90dvh] w-full max-w-2xl overflow-y-auto rounded-t-lg bg-background p-4 shadow-xl sm:rounded-lg sm:p-6" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-sm text-xt-mute">{weekday(cell.night)} {dayMonth(cell.night)}</p>
             <h2 id="night-title" className="xt-display text-4xl leading-none text-xt-ink">{row.short}</h2>
           </div>
-          <button type="button" onClick={onClose} aria-label="Close" className="flex h-11 w-11 items-center justify-center rounded-full hover:bg-xt-cream"><X className="h-5 w-5" /></button>
+          <Button variant="ghost" size="icon" onClick={onClose} aria-label="Close" className="h-12 w-12 shrink-0"><X className="h-5 w-5" /></Button>
         </div>
-        <dl className="mt-5 grid grid-cols-3 gap-2 text-center">
+        <dl className="mt-5 grid grid-cols-2 gap-2 text-center sm:grid-cols-4">
           {([[row.source === 'sheet' ? 'From sheet' : 'Total', cell.sheetMissing ? '–' : cell.start], ['Blocked here', cell.closed], ['OTA bookings (until the sheet is updated)', cell.ota], ['On /book', cell.free]] as const).map(([k, v]) => (
             <div key={k} className="rounded-2xl bg-xt-sand p-3"><dt className="text-xs text-xt-mute">{k}</dt><dd className="xt-display text-3xl text-xt-ink">{v}</dd></div>
           ))}
         </dl>
+        <div className="mt-5 border-t border-xt-line pt-4"><GuestMovements day={cell.night} propertyId={row.propertyId} roomTypeId={row.id} /></div>
         {cell.sheetMissing && <p className="mt-3 text-sm text-xt-mute">Your sheet has no number for this night, so /book doesn’t offer it. Add the month or the number in the sheet.</p>}
         <div className="mt-5 space-y-3">
           <button type="button" disabled={m.isPending || cell.free === 0} onClick={() => m.mutate({ state: 'blocked' })} className="min-h-12 w-full rounded-full bg-xt-crimson font-bold text-white disabled:opacity-40">Block all for this night</button>

@@ -12,6 +12,7 @@ import { getTodaySummary } from '@/admin/consoleHome.functions';
 import { listCheckInsFn } from '@/checkin/checkIn.functions';
 import { PageHead, SheetChip, inrWhole } from '@/admin/components/ConsoleBits';
 import { TodayInsights } from '@/admin/components/TodayInsights';
+import { GuestMovements } from '@/admin/components/GuestMovements';
 
 export const Route = createFileRoute('/(admin)/admin/')({
   head: () => buildRouteHead({ path: '/admin', title: 'Today — XTSY Property Console', description: 'Private property-by-property arrivals, inventory, room prices and meal selections.', noIndex: true }),
@@ -70,6 +71,7 @@ function Today() {
       </section>;
     })()}
     <TodayInsights arrivals={arrivals.data ?? []} rows={data.rows} propertyIds={properties.map((p) => p.id)} {...(selected ? { single: selected } : {})} />
+    <section className="border-t border-xt-line pt-6"><h2 className="mb-4 text-xl font-bold">Guests today</h2><GuestMovements day={data.today} {...(selected ? { propertyId: selected } : {})} /></section>
     {properties.map((p) => {
       const camp = p.id === CAMP_ID;
       const inventory = propertyInventory(p.id);

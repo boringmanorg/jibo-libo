@@ -4,7 +4,15 @@ The owner keeps live availability in the **Room Management** tab of the "Room Ma
 `availability-sync.gs` runs inside that sheet and sends the date-wise free counts to the website, which
 then shows them on /book (console blocks are taken off on top).
 
-Only room numbers, dates and counts are sent. Guest names and notes never leave the sheet.
+Counts are used on /book. Room-by-room guest notes are also sent to the **private console only**,
+with the existing approved-sheet token. Names are not included in public availability or notifications.
+Notes cover occupied nights: check-out is the day after the last named night. Missing dates at the
+edge of the Sheet are labelled as incomplete, not guessed. Names alone do not establish guest identity,
+phone numbers, payment amounts or individual dorm-bed numbers.
+
+**Guest roster update (29 November):** publish the website change first, then replace Code.gs with
+the updated `availability-sync.gs`, save, and choose **XTSY → Sync with xtsy.one now**. No new pairing
+or triggers are required. The old script continues sending counts but cannot send guest names.
 
 **One tab.** The script works only on the **Room Management** tab (never Tours, Rates or Raw Data).
 `@OnlyCurrentDoc` limits Google's permission to this one file.
@@ -72,7 +80,7 @@ saved at 10:00:20 shows for everyone a few seconds later. The console shows the 
 - A month block starts with a label in column A such as `December 2026` (a label without a full year,
   like `February ` or `July 26`, is skipped).
 - The next row has dates as `MM/DD`. The cell **left of each date** is that date's free count; the date
-  column itself is the guest note and is ignored.
+  column itself is the guest note, stored separately for authorised console staff.
 - Each room row has the room name in column A and the room number in column B. Room numbers map to
   the website's room types in `src/booking/sheetAvailability.ts` (9, 10 → 4-bed female; 4, 5, 7 →
   6-bed mixed; 2, 3 → 6-bed standard; 8 → 8-bed; 1, 6 → King; 11 → Triple; 666 → Experience by XTSY).

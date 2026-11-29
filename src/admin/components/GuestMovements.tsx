@@ -6,26 +6,42 @@ import { guestMovements } from '../guestMovements';
 import { guestKey } from '../guestFolio';
 import { findRoomType } from '@/booking/catalogue';
 import { Button } from '@/components/ui/button';
+import { useState } from 'react';
+import type { MovementGuest } from '../guestMovements';
 
 export function GuestMovements({ day, propertyId, roomTypeId }: { day: string; propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CAMP'; roomTypeId?: string }) {
   const fetchGuests = useServerFn(getInventoryGuests);
   const q = useQuery({ queryKey: ['console', 'guest-movements', day, propertyId, roomTypeId], queryFn: () => fetchGuests({ data: { day, ...(propertyId ? { propertyId } : {}), ...(roomTypeId ? { roomTypeId } : {}) } }) });
   const groups = guestMovements(q.data ?? [], day);
+  const [picked, setPicked] = useState<MovementGuest | null>(null);
   if (q.error) return <p role="alert" className="text-sm text-destructive">Could not load guest movements. Please try again.</p>;
   return <section aria-label="Guest movements" className="space-y-4">
-    {q.isLoading ? <p className="text-sm text-muted-foreground">Loading guests…</p> : ([['arrivals', 'Arriving'], ['inHouse', 'In house'], ['departures', 'Checking out']] as const).map(([key, label]) => <div key={key}>
-      <h3 className="text-base font-bold text-xt-ink">{label} · {groups[key].reduce((n, g) => n + g.guests, 0)} guests</h3>
+    {q.isLoading ? <p className="text-sm text-muted-foreground">Loading guests…</p> : ([['arrivals', 'Check-in'], ['inHouse', 'Stayover'], ['departures', 'Check-out'], ['uncertain', 'Stay dates incomplete']] as const).map(([key, label]) => <div key={key}>
+      <h3 className="text-base font-bold text-xt-ink">{label} · {groups[key].length} record{groups[key].length === 1 ? '' : 's'}</h3>
       {!groups[key].length ? <p className="mt-1 text-sm text-xt-mute">No guests recorded.</p> : <ul className="mt-2 divide-y divide-xt-line">{groups[key].map((g) => <li key={g.id} className="flex flex-wrap items-start justify-between gap-2 py-3 text-sm">
-        <div className="min-w-0"><strong className="block text-xt-ink">{g.name} · {g.guests} guest{g.guests === 1 ? '' : 's'}</strong>
-          <p className="text-xt-mute">{g.reference} · {g.phone}</p>
+        <div className="min-w-0 break-words"><strong className="block text-xt-ink">{g.name}{g.guests > 0 ? ` · ${g.guests} guest${g.guests === 1 ? '' : 's'}` : ' · count not recorded'}</strong>
+          <p className="text-xt-mute">{g.source === 'sheet' ? `Sheet record${g.channel ? ` · ${g.channel}` : ''}` : `${g.reference} · ${g.phone}`}</p>
           <p className="text-xt-mute">{g.roomTypeIds.map((id) => findRoomType(id)?.name ?? id).join(', ')}{g.units.length ? ` · ${g.units.join(', ')}` : ' · awaiting staff allocation'}</p>
           <p className="text-xs text-xt-mute">{g.checkIn} → {g.checkOut}{g.status === 'checked_out' ? ' · Checked out' : ''}</p>
         </div>
         <div className="flex flex-wrap gap-2">
+          {g.source === 'sheet' && <Button variant="outline" className="min-h-12" onClick={() => setPicked(g)}>Guest details</Button>}
           {g.invoiceId && <Button asChild variant="outline" className="min-h-12"><Link to="/admin/sales-invoices/$id" params={{ id: g.invoiceId }}>{g.invoiceNumber ?? 'Invoice'}</Link></Button>}
           {guestKey(g.phone).length === 10 && <Button asChild variant="ghost" className="min-h-12"><Link to="/admin/guest-folio/$key" params={{ key: guestKey(g.phone) }} search={{ ...(propertyId ? { property: propertyId } : {}) }}>Guest record</Link></Button>}
         </div>
       </li>)}</ul>}
     </div>)}
+    {q.data?.some((g) => g.source === 'sheet') && <p className="text-xs text-xt-mute">Sheet notes and console bookings are separate records until their booking identity is confirmed.</p>}
+    {picked && <div className="border-t border-xt-line pt-4" aria-label="Sheet guest details">
+      <div className="flex items-start justify-between gap-2"><h3 className="text-lg font-bold text-xt-ink">{picked.name}</h3><Button variant="ghost" className="min-h-12" onClick={() => setPicked(null)}>Close details</Button></div>
+      <dl className="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
+        <div><dt className="text-xt-mute">Assigned room</dt><dd className="font-semibold">{picked.units.join(', ')}</dd></div>
+        <div><dt className="text-xt-mute">Booking source</dt><dd>{picked.channel || 'Not recorded'}</dd></div>
+        <div><dt className="text-xt-mute">Check-in</dt><dd>{picked.arrivalKnown === false ? `On or before ${picked.checkIn}` : picked.checkIn}</dd></div>
+        <div><dt className="text-xt-mute">Check-out</dt><dd>{picked.departureKnown === false ? `After last recorded night; confirm with desk` : picked.checkOut}</dd></div>
+        <div className="sm:col-span-2"><dt className="text-xt-mute">Original Sheet note</dt><dd className="break-words">{picked.note}</dd></div>
+        <div className="sm:col-span-2"><dt className="text-xt-mute">Payments &amp; WhatsApp</dt><dd>Not recorded in this Sheet note. No payment or guest-number match has been assumed.</dd></div>
+      </dl>
+    </div>}
   </section>;
 }
