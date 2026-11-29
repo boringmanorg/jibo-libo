@@ -162,7 +162,11 @@ export const manageLookupFn = createServerFn({ method: 'POST' })
   .inputValidator(manageInput)
   .handler(async ({ data }) => {
     const m = await import('./manageBooking.server');
-    return asResult(async () => m.manageLookup(await deps(), data.reference, data.phone, clientIp()));
+    const t = await import('./manageToken.server');
+    return asResult(async () => {
+      const booking = await m.manageLookup(await deps(), data.reference, data.phone, clientIp());
+      return { ...booking, changeToken: t.issueChangeToken(data.reference) };
+    });
   });
 
 const dobInput = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
@@ -174,9 +178,13 @@ export const payBalanceFn = createServerFn({ method: 'POST' })
   });
 
 export const requestDateChangeFn = createServerFn({ method: 'POST' })
-  .inputValidator(manageInput.extend({ dob: dobInput, checkIn: date, checkOut: date, note: z.string().max(300).optional() }))
+  .inputValidator(manageInput.extend({ dob: dobInput, checkIn: date, checkOut: date, note: z.string().max(300).optional(), changeToken: z.string().min(20).max(500) }))
   .handler(async ({ data }) => {
     const m = await import('./manageBooking.server');
+    const t = await import('./manageToken.server');
+    if (!t.verifyChangeToken(data.changeToken, data.reference)) {
+      return { ok: false as const, error: 'Please look up your booking again before changing dates.' };
+    }
     return asResult(async () => m.requestDateChange(await deps(), data.reference, data.phone, data.dob, clientIp(), data.checkIn, data.checkOut, data.note));
   });
 

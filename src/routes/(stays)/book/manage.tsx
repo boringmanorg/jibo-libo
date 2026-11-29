@@ -37,6 +37,7 @@ function ManageBooking() {
   const [phone, setPhone] = useState("");
   const [dob, setDob] = useState("");
   const [b, setB] = useState<ManagedBooking | null>(null);
+  const [changeToken, setChangeToken] = useState("");
   const [error, setError] = useState("");
   const [busy, setBusy] = useState<"" | "find" | "pay" | "change">("");
 
@@ -45,7 +46,7 @@ function ManageBooking() {
     setBusy("find"); setError("");
     const r = await manageLookupFn({ data: { reference, phone } }).catch(() => ({ ok: false as const, error: "Something went wrong. Please try again." }));
     setBusy("");
-    if (r.ok) setB(r.data); else { setB(null); setError(r.error); }
+    if (r.ok) { const { changeToken: tok, ...rest } = r.data; setB(rest); setChangeToken(tok); } else { setB(null); setChangeToken(""); setError(r.error); }
   };
 
   const pay = async () => {
@@ -109,7 +110,7 @@ function ManageBooking() {
             </div>
           )}
 
-          <DateChange b={b} reference={reference} phone={phone} dob={dob} onDone={setB} busy={busy} setBusy={setBusy} />
+          <DateChange b={b} reference={reference} phone={phone} dob={dob} changeToken={changeToken} onDone={setB} busy={busy} setBusy={setBusy} />
 
           {error && <p className="text-sm text-red-500" role="alert">{error}</p>}
           <p className="border-t border-border pt-5 text-sm text-muted-foreground">{BOOKING_POLICY_TEXT.cancellation} Questions: WhatsApp +91 88373 17070 with your reference.</p>
@@ -122,8 +123,8 @@ function ManageBooking() {
   );
 }
 
-function DateChange({ b, reference, phone, dob, onDone, busy, setBusy }: {
-  b: ManagedBooking; reference: string; phone: string; dob: string; onDone: (b: ManagedBooking) => void;
+function DateChange({ b, reference, phone, dob, changeToken, onDone, busy, setBusy }: {
+  b: ManagedBooking; reference: string; phone: string; dob: string; changeToken: string; onDone: (b: ManagedBooking) => void;
   busy: string; setBusy: (v: "" | "find" | "pay" | "change") => void;
 }) {
   const earliest = addDays(todayInIndia(new Date()), HOSTEL_POLICIES.modificationCutoffDays);
@@ -136,7 +137,7 @@ function DateChange({ b, reference, phone, dob, onDone, busy, setBusy }: {
   const send = async (e: FormEvent) => {
     e.preventDefault();
     setBusy("change"); setError("");
-    const r = await requestDateChangeFn({ data: { reference, phone, dob, checkIn, checkOut, note: note || undefined } }).catch(() => ({ ok: false as const, error: "Something went wrong. Please try again." }));
+    const r = await requestDateChangeFn({ data: { reference, phone, dob, checkIn, checkOut, note: note || undefined, changeToken } }).catch(() => ({ ok: false as const, error: "Something went wrong. Please try again." }));
     setBusy("");
     if (r.ok) onDone(r.data); else setError(r.error);
   };

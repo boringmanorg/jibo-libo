@@ -428,6 +428,13 @@
       "when": 1795969088172,
       "tag": "0060_booking_lines_writes_super_admin_only",
       "breakpoints": true
+    },
+    {
+      "idx": 61,
+      "version": "7",
+      "when": 1795972497733,
+      "tag": "0061_migration",
+      "breakpoints": true
     }
   ]
 }
