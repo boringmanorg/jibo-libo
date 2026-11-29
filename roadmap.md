@@ -1,6 +1,9 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
 ## Fresh start and room-aware guest operations — 29 November 2026
+- [ ] Import private room/night guest notes from the approved Sheet without changing availability or console holds.
+- [ ] Show room occupants and date-specific check-in/stayover/check-out records with guest details and clear payment links.
+- [ ] Verify signed-in mobile, tablet and laptop layouts; keep OTA/GDS activation unchanged.
 - [x] Remove existing test enquiries, sales invoices and payment records without resetting invoice numbers or property settings.
 - [ ] Recheck every selected hostel room and stay night before saving an enquiry or opening WhatsApp.
 - [ ] Reserve invoice rooms immediately and transfer to staff allocation atomically without double-counting.

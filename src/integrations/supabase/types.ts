@@ -2073,6 +2073,8 @@ export type Database = {
         Row: {
           approved_at: string | null
           created_at: string
+          guest_roster: Json | null
+          guest_roster_synced_at: string | null
           id: string
           label: string
           last_sync_at: string | null
@@ -2086,6 +2088,8 @@ export type Database = {
         Insert: {
           approved_at?: string | null
           created_at?: string
+          guest_roster?: Json | null
+          guest_roster_synced_at?: string | null
           id?: string
           label: string
           last_sync_at?: string | null
@@ -2099,6 +2103,8 @@ export type Database = {
         Update: {
           approved_at?: string | null
           created_at?: string
+          guest_roster?: Json | null
+          guest_roster_synced_at?: string | null
           id?: string
           label?: string
           last_sync_at?: string | null

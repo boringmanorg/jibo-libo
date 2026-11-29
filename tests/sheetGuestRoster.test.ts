@@ -1,0 +1,45 @@
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { sheetGuestStays, rosterForDay, noteGuests, type RosterCell } from '@/admin/sheetGuestRoster';
+import { guestMovements } from '@/admin/guestMovements';
+
+const cells: RosterCell[] = [
+  { roomNo: '2', night: '2026-11-28', note: '' },
+  { roomNo: '2', night: '2026-11-29', note: 'Rahul Das 1B XTSY' },
+  { roomNo: '2', night: '2026-11-30', note: 'Rahul Das 1B XTSY + Priyanka Sharma 2B MMT' },
+  { roomNo: '2', night: '2026-12-01', note: 'Priyanka Sharma 2B MMT' },
+  { roomNo: '2', night: '2026-12-02', note: '' },
+];
+describe('private Sheet room guest roster', () => {
+  it('check-out follows the last occupied night across a month boundary', () => {
+    expect(sheetGuestStays(cells).find((s) => s.name === 'Rahul Das')).toMatchObject({ checkIn: '2026-11-29', checkOut: '2026-12-01', units: ['Room 2'] });
+  });
+  it('30 November separates arrivals from stayovers', () => {
+    const g = guestMovements(rosterForDay(cells, '2026-11-30'), '2026-11-30');
+    expect(g.arrivals.map((s) => s.name)).toEqual(['Priyanka Sharma']);
+    expect(g.inHouse.map((s) => s.name)).toEqual(['Rahul Das']);
+    expect(g.departures).toHaveLength(0);
+  });
+  it('1 December shows Rahul checking out and Priyanka staying over', () => {
+    const g = guestMovements(rosterForDay(cells, '2026-12-01'), '2026-12-01');
+    expect(g.departures.map((s) => s.name)).toEqual(['Rahul Das']);
+    expect(g.inHouse.map((s) => s.name)).toEqual(['Priyanka Sharma']);
+  });
+  it('does not claim arrival or departure at an incomplete snapshot boundary', () => {
+    const s = sheetGuestStays(cells.slice(1, 3)).find((r) => r.name === 'Rahul Das');
+    expect(s).toMatchObject({ arrivalKnown: false, departureKnown: false });
+    expect(guestMovements(s ? [s] : [], '2026-11-29').arrivals).toHaveLength(0);
+  });
+  it('skips cancellations and does not invent phone numbers or bed assignments', () => {
+    expect(noteGuests('Rahul 1B XTSY (cancelled) + Priyanka 2B MMT')).toHaveLength(1);
+    expect(sheetGuestStays(cells).every((s) => s.phone === '' && s.units.every((u) => /^Room \d+$/.test(u)))).toBe(true);
+  });
+  it('keeps different rooms separate even for identical names', () => {
+    expect(sheetGuestStays([...cells, ...cells.map((c) => ({ ...c, roomNo: '3' }))])).toHaveLength(4);
+  });
+  it('imports note cells separately from free counts, including empty boundary dates', () => {
+    const gs = readFileSync('scripts/google-sheet/availability-sync.gs', 'utf8');
+    const parse = new Function(`${gs}; return parseGuestRoster;`)() as (v: string[][]) => RosterCell[];
+    expect(parse([['November 2026'], ['XTSY Travellers Hostel', 'Room Number', '', 'Current AVL', '11/30'], ['6 bed standard', '2', '', '7', 'Rahul 1B XTSY']])).toEqual([{ roomNo: '2', night: '2026-11-30', note: 'Rahul 1B XTSY' }]);
+  });
+});
