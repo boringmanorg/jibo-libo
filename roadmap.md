@@ -205,8 +205,8 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 
 ## Guest portal v2 (requested 29 Nov 2026)
 - [ ] Guest directory (no sign-in accounts), super admin / property-scoped visibility
-- [ ] Passwordless portal access method (awaiting owner decision on verification)
+- [ ] Passwordless portal access: (booking email + DOB) or (booking reference + DOB); remove Google sign-in
 - [ ] DOB in enquiry, booking and self check-in forms
-- [ ] Check-in page: fetch paid booking by mobile + DOB, then selfie + Aadhaar per guest
+- [ ] Check-in page: fetch paid booking by mobile + DOB (no OTP), then selfie + Aadhaar per guest
 - [ ] Folio redesign around arrival/check-in workflow; add/remove group guests
 - [ ] Publish
