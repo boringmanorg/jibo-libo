@@ -160,7 +160,7 @@ function InventoryGrid() {
                       <PopoverTrigger asChild><button type="button" className="mt-0.5 flex min-h-12 items-center gap-1 text-xs font-bold text-xt-crimson">
                         Prices{priceCtx.rules.get(row.id)?.enabled ? ' · smart' : ''}<ChevronDown className={cn('h-4 w-4 transition-transform', openPrices.includes(row.id) && 'rotate-180')} aria-hidden />
                       </button></PopoverTrigger>
-                      <PopoverContent side="right" align="start" className="w-[min(calc(100vw-2rem),34rem)] p-1">
+                      <PopoverContent side="right" align="start" className="w-[min(calc(100vw-2rem),34rem)] rounded-2xl border-xt-line bg-white p-1 text-xt-ink shadow-xl">
                         <p className="px-3 pt-2 text-sm font-extrabold text-xt-ink">{row.short} · prices</p>
                         <PriceControls ctx={priceCtx} roomTypeId={row.id} cells={row.cells} today={data.today} />
                       </PopoverContent>
