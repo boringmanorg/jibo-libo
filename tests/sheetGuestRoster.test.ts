@@ -48,3 +48,9 @@ describe('private Sheet room guest roster', () => {
     expect(parseRosterValues(rows)).toEqual([{ roomNo: '2', night: '2026-11-30', note: 'Rahul 1B XTSY' }]);
   });
 });
+import { noteGuests as leadNoteGuests } from '@/admin/sheetGuestRoster';
+import { test as leadTest, expect as leadExpect } from 'vitest';
+leadTest('count written before the name ("1B Rama Krishna", "4B Chirag Oberoi")', () => {
+  leadExpect(leadNoteGuests('1B Rama Krishna')[0]).toMatchObject({ name: 'Rama Krishna', guests: 1 });
+  leadExpect(leadNoteGuests('4B Chirag Oberoi')[0]).toMatchObject({ name: 'Chirag Oberoi', guests: 4 });
+});

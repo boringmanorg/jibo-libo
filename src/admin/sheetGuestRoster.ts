@@ -11,7 +11,11 @@ const shiftDay = (day: string, by: number) => new Date(new Date(`${day}T00:00:00
 export function noteGuests(note: string) {
   return note.split(/\s*\+\s*|[\r\n]+/).map((part) => part.trim()).filter((part) => part && !/\(cancelled\)|\(canceled\)/i.test(part)).map((part) => {
     const match = part.match(/^(.*?)\s+(\d+)\s*[BG]\b\s*(.*)$/i);
-    return { name: match?.[1]?.trim() || part, guests: match ? Number(match[2]) : 0, channel: match?.[3]?.trim() ?? '', note: part };
+    if (match) return { name: match[1]!.trim() || part, guests: Number(match[2]), channel: match[3]?.trim() ?? '', note: part };
+    // Count written first, e.g. "1B Rama Krishna" = one guest.
+    const lead = part.match(/^(\d+)\s*[BG]\s+(.+)$/i);
+    if (lead) return { name: lead[2]!.trim(), guests: Number(lead[1]), channel: '', note: part };
+    return { name: part, guests: 0, channel: '', note: part };
   });
 }
 
