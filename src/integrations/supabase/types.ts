@@ -1236,6 +1236,57 @@ export type Database = {
         }
         Relationships: []
       }
+      be_guest_portal_links: {
+        Row: {
+          created_at: string
+          created_by: string
+          enquiry_id: string
+          expires_at: string
+          guest_account_id: string | null
+          guest_user_id: string | null
+          property_id: string
+          revoked_at: string | null
+          token_hash: string
+        }
+        Insert: {
+          created_at?: string
+          created_by: string
+          enquiry_id: string
+          expires_at: string
+          guest_account_id?: string | null
+          guest_user_id?: string | null
+          property_id: string
+          revoked_at?: string | null
+          token_hash: string
+        }
+        Update: {
+          created_at?: string
+          created_by?: string
+          enquiry_id?: string
+          expires_at?: string
+          guest_account_id?: string | null
+          guest_user_id?: string | null
+          property_id?: string
+          revoked_at?: string | null
+          token_hash?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "be_guest_portal_links_enquiry_id_fkey"
+            columns: ["enquiry_id"]
+            isOneToOne: true
+            referencedRelation: "be_enquiries"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "be_guest_portal_links_guest_user_id_fkey"
+            columns: ["guest_user_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       be_guests: {
         Row: {
           booking_id: string

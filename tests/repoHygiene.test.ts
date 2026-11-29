@@ -79,6 +79,10 @@ describe('database cutoff', () => {
     'src/admin/serviceClient.server.ts',
     // Notification-only broadcast listener; no database reads/writes or persisted auth.
     'src/booking/sheetDoorbell.client.ts',
+    // Explicit private guest account: isolated session + verified, minimal booking projections.
+    'src/guestPortal/client.ts',
+    'src/guestPortal/auth.ts',
+    'src/guestPortal/portal.server.ts',
   ]);
 
   const walk = (dir: string, out: string[] = []): string[] => {

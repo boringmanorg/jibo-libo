@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as adminAdminRouteRouteImport } from './routes/(admin)/admin/route'
 import { Route as staysCheckInRouteImport } from './routes/(stays)/check-in'
+import { Route as staysGuestPortalRouteImport } from './routes/(stays)/guest-portal'
 import { Route as adminAdminIndexRouteImport } from './routes/(admin)/admin/index'
 import { Route as adminAdminBookingEngineRouteImport } from './routes/(admin)/admin/booking-engine'
 import { Route as adminAdminBookingsRouteImport } from './routes/(admin)/admin/bookings'
@@ -127,6 +128,11 @@ const adminAdminRouteRoute = adminAdminRouteRouteImport.update({
 const staysCheckInRoute = staysCheckInRouteImport.update({
   id: '/(stays)/check-in',
   path: '/check-in',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const staysGuestPortalRoute = staysGuestPortalRouteImport.update({
+  id: '/(stays)/guest-portal',
+  path: '/guest-portal',
   getParentRoute: () => rootRouteImport,
 } as any)
 const adminAdminIndexRoute = adminAdminIndexRouteImport.update({
@@ -691,6 +697,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/admin': typeof adminAdminRouteRouteWithChildren
   '/check-in': typeof staysCheckInRoute
+  '/guest-portal': typeof staysGuestPortalRoute
   '/admin/booking-engine': typeof adminAdminBookingEngineRoute
   '/admin/bookings': typeof adminAdminBookingsRoute
   '/admin/check-in': typeof adminAdminCheckInRoute
@@ -796,6 +803,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/check-in': typeof staysCheckInRoute
+  '/guest-portal': typeof staysGuestPortalRoute
   '/admin/booking-engine': typeof adminAdminBookingEngineRoute
   '/admin/bookings': typeof adminAdminBookingsRoute
   '/admin/check-in': typeof adminAdminCheckInRoute
@@ -903,6 +911,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/(admin)/admin': typeof adminAdminRouteRouteWithChildren
   '/(stays)/check-in': typeof staysCheckInRoute
+  '/(stays)/guest-portal': typeof staysGuestPortalRoute
   '/(admin)/admin/booking-engine': typeof adminAdminBookingEngineRoute
   '/(admin)/admin/bookings': typeof adminAdminBookingsRoute
   '/(admin)/admin/check-in': typeof adminAdminCheckInRoute
@@ -1011,6 +1020,7 @@ export interface FileRouteTypes {
     | '/'
     | '/admin'
     | '/check-in'
+    | '/guest-portal'
     | '/admin/booking-engine'
     | '/admin/bookings'
     | '/admin/check-in'
@@ -1116,6 +1126,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/check-in'
+    | '/guest-portal'
     | '/admin/booking-engine'
     | '/admin/bookings'
     | '/admin/check-in'
@@ -1222,6 +1233,7 @@ export interface FileRouteTypes {
     | '/'
     | '/(admin)/admin'
     | '/(stays)/check-in'
+    | '/(stays)/guest-portal'
     | '/(admin)/admin/booking-engine'
     | '/(admin)/admin/bookings'
     | '/(admin)/admin/check-in'
@@ -1329,6 +1341,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   adminAdminRouteRoute: typeof adminAdminRouteRouteWithChildren
   staysCheckInRoute: typeof staysCheckInRoute
+  staysGuestPortalRoute: typeof staysGuestPortalRoute
   companyAboutContactRoute: typeof companyAboutContactRoute
   companyAboutContactUsRoute: typeof companyAboutContactUsRoute
   companyAboutFaqRoute: typeof companyAboutFaqRoute
@@ -1434,6 +1447,13 @@ declare module '@tanstack/react-router' {
       path: '/check-in'
       fullPath: '/check-in'
       preLoaderRoute: typeof staysCheckInRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/(stays)/guest-portal': {
+      id: '/(stays)/guest-portal'
+      path: '/guest-portal'
+      fullPath: '/guest-portal'
+      preLoaderRoute: typeof staysGuestPortalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(admin)/admin/': {
@@ -2207,6 +2227,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   adminAdminRouteRoute: adminAdminRouteRouteWithChildren,
   staysCheckInRoute: staysCheckInRoute,
+  staysGuestPortalRoute: staysGuestPortalRoute,
   companyAboutContactRoute: companyAboutContactRoute,
   companyAboutContactUsRoute: companyAboutContactUsRoute,
   companyAboutFaqRoute: companyAboutFaqRoute,

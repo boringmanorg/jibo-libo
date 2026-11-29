@@ -7,13 +7,14 @@ import { Plus, Trash2 } from 'lucide-react';
 import { deleteSalesPayment, getSalesFolio, issueSalesInvoice, recordSalesPayment } from '@/admin/sales.functions';
 import { DEFAULT_GST_RATE, GST_RATES, SALES_METHODS, folioTotals, gstBreakdown, type FolioLine, type GstRate, type SalesMethod } from '@/admin/sales';
 import { Button } from '@/components/ui/button';
+import { GuestPortalInvite } from './GuestPortalInvite';
 
 const todayIso = () => new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
 const inr = (n: number) => `₹${n.toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
 const input = 'h-12 w-full min-w-0 rounded-lg border border-xt-line bg-background px-3 text-base';
 
 /** Payments and invoice for one confirmed enquiry. */
-export function SalesFolio({ e }: { e: { id: string; summary: string; estimate_rupees: number; check_in: string; check_out: string } }) {
+export function SalesFolio({ e, portalInvitation = true }: { e: { id: string; summary: string; estimate_rupees: number; check_in: string; check_out: string }; portalInvitation?: boolean }) {
   const qc = useQueryClient();
   const get = useServerFn(getSalesFolio);
   const key = ['console', 'sales-folio', e.id];
@@ -36,6 +37,7 @@ export function SalesFolio({ e }: { e: { id: string; summary: string; estimate_r
   const gst = reg ? gstBreakdown(lines.map((l) => ({ ...l, gstRate: l.gstRate ?? DEFAULT_GST_RATE }))) : null;
   return (
     <div className="mt-4 space-y-4 border-t border-xt-line pt-4">
+      {portalInvitation && <GuestPortalInvite enquiryId={e.id} />}
       <div>
         <p className="text-sm font-bold text-xt-ink">Payments</p>
         {q.data.payments.length === 0 ? <p className="text-sm text-xt-mute">No payments recorded yet.</p> : (

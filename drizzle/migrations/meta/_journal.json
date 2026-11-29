@@ -358,6 +358,41 @@
       "when": 1795951176351,
       "tag": "0050_private_sheet_guest_roster",
       "breakpoints": true
+    },
+    {
+      "idx": 51,
+      "version": "7",
+      "when": 1795952354209,
+      "tag": "0051_guest_portal_profiles_and_invitations",
+      "breakpoints": true
+    },
+    {
+      "idx": 52,
+      "version": "7",
+      "when": 1795952836402,
+      "tag": "0052_guest_portal_profile_reference_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 53,
+      "version": "7",
+      "when": 1795952908791,
+      "tag": "0053_guest_portal_internal_reference_lock",
+      "breakpoints": true
+    },
+    {
+      "idx": 54,
+      "version": "7",
+      "when": 1795952968698,
+      "tag": "0054_guest_portal_verified_account_binding",
+      "breakpoints": true
+    },
+    {
+      "idx": 55,
+      "version": "7",
+      "when": 1795953264310,
+      "tag": "0055_guest_profiles_auth_lifecycle",
+      "breakpoints": true
     }
   ]
 }

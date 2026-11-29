@@ -46,6 +46,9 @@ import OptionalConsentDebugPanel from "@/components/debug/OptionalConsentDebugPa
 import { CONSENT_BOOTSTRAP_SCRIPT, GTM_CONSENT_LOADER_SCRIPT } from "@/lib/consent";
 import { BRAND } from '@/data/brandFacts';
 import { useSheetDoorbell } from "@/hooks/useSheetDoorbell";
+import { createClientOnlyFn } from '@tanstack/react-start';
+
+const portalClient = createClientOnlyFn(async () => (await import('@/guestPortal/client')).getGuestClient());
 
 // ---------------------------------------------------------------------------
 // Inline head scripts ported verbatim from index.html
@@ -280,6 +283,7 @@ function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const pathname = useLocation().pathname;
   const isSelfCheckIn = /^\/check-in\/?$/.test(pathname);
+  const isGuestPortal = /^\/guest-portal\/?$/.test(pathname);
   // Every guest-facing surface (pages, account, consent, chat) uses the light
   // 2026 palette; admin and franchise consoles keep the dark theme.
   const isGuestPage = !/^\/(admin(?:\/|$)|admin-login(?:\/|$)|franchise(?:\/|$)|\.lovable(?:\/|$)|api(?:\/|$))/.test(pathname);
@@ -300,7 +304,7 @@ function RootComponent() {
     void queryClient.invalidateQueries();
   };
   useSheetDoorbell(() => {
-    if (!isGuestPage) return;
+    if (!isGuestPage || isGuestPortal) return;
     // A change while the tab is in the background is applied the moment the guest comes back.
     if (document.visibilityState !== "visible") { missedRing.current = true; return; }
     refreshLive();
@@ -334,11 +338,12 @@ function RootComponent() {
   // Label AI-assistant referrals (ChatGPT / Perplexity / Gemini …) for the
   // GA4 "AI assistant traffic" segment. Diagnostic only — never a conversion.
   useEffect(() => {
-    trackAIReferral();
-  }, []);
+    if (!isGuestPortal) trackAIReferral();
+  }, [isGuestPortal]);
 
 
   useEffect(() => {
+    if (isGuestPortal) return;
     if (nonCriticalInitDone) return;
     nonCriticalInitDone = true;
     const run = () => requestAnimationFrame(initializeNonCritical);
@@ -347,7 +352,29 @@ function RootComponent() {
     } else {
       window.addEventListener("load", run, { once: true });
     }
-  }, []);
+  }, [isGuestPortal]);
+
+  // A single portal-only identity listener; private accounts never join public analytics.
+  useEffect(() => {
+    if (!isGuestPortal) return;
+    let stopped = false;
+    let unsubscribe: (() => void) | undefined;
+    void portalClient().then((client) => {
+      if (stopped) return;
+      const { data } = client.auth.onAuthStateChange((event) => {
+        if (!['SIGNED_IN', 'SIGNED_OUT', 'USER_UPDATED'].includes(event)) return;
+        if (event === 'SIGNED_OUT') {
+          void queryClient.cancelQueries({ queryKey: ['guest-portal'] });
+          queryClient.removeQueries({ queryKey: ['guest-portal', 'account'] });
+        }
+        void queryClient.invalidateQueries({ queryKey: ['guest-portal', 'identity'] });
+      });
+      unsubscribe = () => data.subscription.unsubscribe();
+    }).catch(() => {});
+    return () => { stopped = true; unsubscribe?.(); };
+  }, [isGuestPortal, queryClient]);
+
+  if (isGuestPortal) return <QueryClientProvider client={queryClient}><div className="dark public-design" id="main-content"><TooltipProvider><Sonner /><RouteErrorBoundary routeKey={pathname}><RouteBoundary><Outlet /></RouteBoundary></RouteErrorBoundary></TooltipProvider></div></QueryClientProvider>;
 
   return (
     <QueryClientProvider client={queryClient}>

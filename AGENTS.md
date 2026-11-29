@@ -1,5 +1,7 @@
 # Architecture rules
-
+<!-- LOVABLE:BEGIN -->
+- Private guest accounts are the explicit exception to public offline content: isolate portal auth from console sessions, verify ownership server-side, use hashed one-account invitations, and never expose staff notes/documents or run portal analytics.
+<!-- LOVABLE:END -->
 - Keep the transport reference's sources, review date and FAQ answers in one browser-safe module shared by visible content and route-owned schema; do not present static guidance as live road, fare or timetable data.
 
 - Read hosted-guest displays from the static brandFacts guest total; a single owner-updated value prevents counters and editorial references from drifting.

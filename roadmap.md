@@ -1,5 +1,11 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Private guest portal — 29 November 2026
+- [x] Add owner-requested guest profiles and Google/Lovable account sign-in; bind a console invitation to one verified guest account. Provider settings enabled; interactive third-party OAuth redirect was not exercised.
+- [x] Add a private, read-only booking link for each console guest stay, with staff-controlled replacement and revocation.
+- [x] Show that booking’s dates, staff-assigned room and current payment ledger without exposing other guests or identity documents.
+- [x] Verified console-to-guest access as a temporary test account, profile save/readback, assigned Room 3 · Bed 2, two payments, invalid/revoked links and sign-out; 390/885/1440 layouts have no overflow or page errors. 828 checks passed, four skipped. Test records/access removed; no messages, channels or publication activated.
+
 ## Fresh start and room-aware guest operations — 29 November 2026
 - [x] Import private room/night guest notes from the approved Sheet without changing availability or console holds. Manual read-only refresh imported 2,867 dated room cells; old script sends preserve the roster.
 - [x] Verify real occupants from the owner-shared Room Management Sheet using a read-only connection; occupied nights exclude checkout. Rooms 2 and 3 have blank 30 November notes; console reservation XTSY-CKKHF remains held once.

@@ -1,0 +1,1 @@
+GRANT SELECT, REFERENCES ON TABLE public.profiles TO postgres;

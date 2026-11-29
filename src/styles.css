@@ -11,6 +11,14 @@
 @import "./styles/typography.css";
 
 @custom-variant dark (&:is(.dark *));
+.guest-google-button {
+  --google-button-bg: #ffffff;
+  --google-button-border: #747775;
+  --google-button-text: #1f1f1f;
+  background: var(--google-button-bg);
+  border-color: var(--google-button-border);
+  color: var(--google-button-text);
+}
 /* v3 `fold` screen was a max-width breakpoint: { max: '320px' } */
 @custom-variant fold (@media (max-width: 320px));
 
