@@ -74,26 +74,26 @@ export function PriceControls({ ctx, roomTypeId, cells, today }: { ctx: PriceCon
   const upcoming = cells.filter((c) => c.night >= today).map((c) => nightPrice(ctx, roomTypeId, c, today)!.rupees);
   const avg = upcoming.length ? Math.round(upcoming.reduce((a, b) => a + b, 0) / upcoming.length) : 0;
   const n = Number(price);
-  return <div className="grid gap-3 p-3 text-sm md:grid-cols-2">
-    <div className="space-y-1 rounded-2xl bg-xt-cream p-3">
-      <p className="font-extrabold text-xt-ink">{smartOn ? 'Smart pricing is on' : 'Smart pricing is off'}</p>
-      <p className="text-xt-mute">Standard rate {inr(room.rate / 100)} before tax.{smartOn && rule ? ` Smart prices stay between ${inr(rule.minRupees)} and ${inr(rule.maxRupees)}.` : ''}</p>
-      {upcoming.length > 0 && <p className="text-xt-ink">This month from today: lowest {inr(Math.min(...upcoming))}, highest {inr(Math.max(...upcoming))}, average {inr(avg)}.</p>}
-      {smartOn && <p className="text-xs text-xt-mute">Price rises as the room fills (50% +5%, 75% +15%, 90% +25%), drops 10% when under 30% taken two days or less ahead{ctx.seasonal ? ', then follows the Google search season for that week (busy weeks up to +12%, quiet weeks down to −8%)' : ''}{ctx.demand !== 1 ? `, and × ${ctx.demand} for current search demand on nights within 3 weeks` : ''}.</p>}
-      <Link to="/admin/pricing" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline">Smart pricing settings</Link>
+  const why = smartOn ? `Rises as the room fills (50% +5%, 75% +15%, 90% +25%); −10% when under 30% taken 2 days or less ahead${ctx.seasonal ? '; follows the Google search season (busy weeks up to +12%, quiet down to −8%)' : ''}${ctx.demand !== 1 ? `; × ${ctx.demand} current search demand within 3 weeks` : ''}.` : '';
+  const chip = 'inline-flex items-center gap-1 rounded-full bg-xt-cream px-2.5 py-1 text-xs';
+  return <div className="space-y-2 px-3 py-2 text-sm">
+    <div className="flex flex-wrap items-center gap-1.5">
+      <span title={why || undefined} className={cn('inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-bold', smartOn ? 'bg-xt-crimson/10 text-xt-crimson-dark' : 'bg-xt-sand text-xt-ink')}>
+        <span className={cn('h-1.5 w-1.5 rounded-full', smartOn ? 'bg-xt-crimson' : 'bg-xt-mute')} aria-hidden />{smartOn ? 'Smart pricing on' : 'Smart pricing off'}
+      </span>
+      <span className={chip}><span className="text-xt-mute">Base</span><b className="tabular-nums">{inr(room.rate / 100)}</b></span>
+      {smartOn && rule && <span className={chip}><span className="text-xt-mute">Limits</span><b className="tabular-nums">{inr(rule.minRupees)}–{inr(rule.maxRupees)}</b></span>}
+      {upcoming.length > 0 && <span className={chip}><span className="text-xt-mute">Month</span><b className="tabular-nums">{inr(Math.min(...upcoming))}–{inr(Math.max(...upcoming))}</b><span className="text-xt-mute">· avg {inr(avg)}</span></span>}
+      <Link to="/admin/pricing" className="ml-auto inline-flex min-h-12 items-center px-2 text-xs font-bold text-xt-crimson hover:underline">Settings →</Link>
     </div>
-    <fieldset disabled={smartOn || m.isPending} className="space-y-2 rounded-2xl border border-xt-line p-3 disabled:opacity-60">
-      <legend className="px-1 font-extrabold text-xt-ink">Manual price</legend>
-      {smartOn ? <p className="text-xt-mute">Manual price changes are turned off while smart pricing is on for this room type.</p> : <p className="text-xt-mute">Set a nightly price (₹, before tax) for a date range.</p>}
-      <div className="grid grid-cols-2 gap-2">
-        <label className="text-xs font-semibold">From<input type="date" min={today} value={from} onChange={(e) => setFrom(e.target.value)} className="mt-1 h-12 w-full rounded-xl border border-xt-line px-2 text-base" /></label>
-        <label className="text-xs font-semibold">To<input type="date" min={from} value={to} onChange={(e) => setTo(e.target.value)} className="mt-1 h-12 w-full rounded-xl border border-xt-line px-2 text-base" /></label>
-      </div>
-      <div className="flex gap-2">
-        <input type="number" min={1} inputMode="numeric" aria-label={`${room.name} manual nightly price`} placeholder="₹ before tax" value={price} onChange={(e) => setPrice(e.target.value)} className="h-12 min-w-0 flex-1 rounded-xl border border-xt-line px-3 text-base" />
-        <button type="button" disabled={smartOn || !(n >= 1) || to < from} onClick={() => m.mutate({ roomTypeIds: [roomTypeId], from, to, rupees: n })} className="min-h-12 shrink-0 rounded-full bg-xt-ink px-5 font-bold text-xt-sand disabled:opacity-40">Set price</button>
-      </div>
-      <button type="button" disabled={smartOn || to < from} onClick={() => m.mutate({ roomTypeIds: [roomTypeId], from, to, rupees: null })} className="min-h-12 w-full rounded-full text-sm font-bold text-xt-crimson disabled:opacity-40">Clear manual prices in this range</button>
-    </fieldset>
+    {smartOn ? <p className="text-xs text-xt-mute">{why} Manual prices are off for this room type.</p> : (
+      <fieldset aria-label="Manual price" disabled={m.isPending} className="flex flex-wrap items-end gap-2">
+        <label className="text-xs font-semibold text-xt-mute">From<input type="date" min={today} value={from} onChange={(e) => setFrom(e.target.value)} className="mt-0.5 block h-12 rounded-lg border border-xt-line bg-white px-2 text-base" /></label>
+        <label className="text-xs font-semibold text-xt-mute">To<input type="date" min={from} value={to} onChange={(e) => setTo(e.target.value)} className="mt-0.5 block h-12 rounded-lg border border-xt-line bg-white px-2 text-base" /></label>
+        <input type="number" min={1} inputMode="numeric" aria-label={`${room.name} manual nightly price`} placeholder="₹ before tax" value={price} onChange={(e) => setPrice(e.target.value)} className="h-12 w-32 rounded-lg border border-xt-line bg-white px-3 text-base" />
+        <button type="button" disabled={!(n >= 1) || to < from} onClick={() => m.mutate({ roomTypeIds: [roomTypeId], from, to, rupees: n })} className="min-h-12 rounded-full bg-xt-ink px-5 text-sm font-bold text-xt-sand disabled:opacity-40">Set price</button>
+        <button type="button" disabled={to < from} onClick={() => m.mutate({ roomTypeIds: [roomTypeId], from, to, rupees: null })} className="min-h-12 rounded-full px-3 text-sm font-bold text-xt-crimson disabled:opacity-40">Clear range</button>
+      </fieldset>
+    )}
   </div>;
 }

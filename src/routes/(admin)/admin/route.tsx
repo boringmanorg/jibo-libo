@@ -153,16 +153,16 @@ function Shell({ email, access, deskProperty, onSignOut }: { email: string; acce
   const campUnsupported = property === CAMP_ID && hostelOnly.includes(path);
   const groups = NAV.map((g) => ({ ...g, items: g.items.filter((i) => (!i.superOnly || access === 'admin') && allowed(i.to)) })).filter((g) => g.items.length);
   const renderNav = (compact = false) => (
-    <nav aria-label="Console" className="space-y-6">
+    <nav aria-label="Console" className="space-y-4">
       {groups.map((g) => (
         <div key={g.group}>
-          {!compact && <p className="px-3 pb-1.5 text-xs font-semibold text-muted-foreground">{g.group}</p>}
-          <ul className="space-y-1">
+          {!compact && <p className="px-3 pb-1 text-[11px] font-bold uppercase tracking-wider text-muted-foreground">{g.group}</p>}
+          <ul className="space-y-0.5">
             {g.items.map(({ to, label, icon: Icon, exact }) => (
               <li key={to}>
                 <Link to={to} search={{ property: property ?? (['/admin', '/admin/check-in', '/admin/inbox', '/admin/guest-folio', '/admin/live'].includes(to) ? undefined : 'XTSY-SHL-HOSTEL') }} activeOptions={{ exact: !!exact }} onClick={() => setOpen(false)}
                   aria-label={compact ? label : undefined} title={compact ? label : undefined}
-                  className={`flex min-h-12 items-center rounded-xl text-[15px] font-semibold text-xt-mute transition-colors hover:bg-xt-cream hover:text-xt-ink [&.active]:bg-xt-ink [&.active]:text-xt-sand ${compact ? 'justify-center px-0' : 'gap-3 px-3'}`}>
+                  className={`flex min-h-12 items-center rounded-lg text-sm font-semibold text-xt-mute transition-colors hover:bg-xt-cream hover:text-xt-ink [&.active]:bg-xt-ink [&.active]:text-xt-sand ${compact ? 'justify-center px-0' : 'gap-3 px-3'}`}>
                   <Icon className="h-[18px] w-[18px] shrink-0" aria-hidden />{!compact && label}
                 </Link>
               </li>
@@ -178,7 +178,7 @@ function Shell({ email, access, deskProperty, onSignOut }: { email: string; acce
     </nav>
   );
   return (
-    <div className={`console-shell lg:grid lg:min-h-screen ${collapsed ? 'lg:grid-cols-[80px_1fr]' : 'lg:grid-cols-[256px_1fr]'}`}>
+    <div className={`console-shell lg:grid lg:min-h-screen ${collapsed ? 'lg:grid-cols-[80px_1fr]' : 'lg:grid-cols-[232px_1fr]'}`}>
       <aside className={`sticky top-0 hidden h-screen h-[100dvh] border-r border-xt-line bg-white/70 py-5 lg:flex lg:flex-col print:hidden ${collapsed ? 'px-2' : 'px-4'}`}>
         <div className={`flex shrink-0 ${collapsed ? 'flex-col items-center gap-3' : 'items-center justify-between gap-2'}`}>
           <Brand compact={collapsed} />
@@ -204,9 +204,9 @@ function Shell({ email, access, deskProperty, onSignOut }: { email: string; acce
           <div className="mt-4"><Account email={email} onSignOut={onSignOut} /></div>
         </div>
       )}
-      <main className="min-w-0 px-4 py-6 sm:px-6 lg:px-10 lg:py-10 print:p-0">
+      <main className="min-w-0 px-4 py-6 sm:px-6 lg:px-8 lg:py-6 print:p-0">
         <div className="mx-auto max-w-6xl">
-          <div className="mb-8 flex flex-wrap items-center justify-between gap-3 rounded-3xl border border-xt-line bg-white/80 p-2 pl-4 shadow-sm print:hidden">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-xt-line bg-white/80 p-1 pl-4 print:hidden">
             <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-xt-mute">
               <span className={`h-2 w-2 rounded-full ${access === 'admin' ? 'bg-xt-crimson' : 'bg-xt-leaf'}`} aria-hidden />
               {access === 'admin' ? 'Super admin' : access === 'property' ? 'Property admin' : 'Front desk'}
@@ -242,10 +242,10 @@ function Brand({ compact = false }: { compact?: boolean }) {
 
 function Account({ email, onSignOut, compact = false }: { email: string; onSignOut: () => void; compact?: boolean }) {
   return (
-    <div className={`flex items-center rounded-2xl bg-xt-cream ${compact ? 'justify-center p-2' : 'justify-between gap-2 p-3'}`}>
+    <div className={`flex items-center rounded-xl border border-xt-line bg-white ${compact ? 'justify-center p-1' : 'justify-between gap-1 py-1 pl-3 pr-1'}`}>
       {!compact && <p className="min-w-0 truncate text-sm text-xt-mute" title={email}>{email}</p>}
-      <button type="button" onClick={onSignOut} aria-label={compact ? 'Sign out' : undefined} title={compact ? 'Sign out' : undefined} className="flex min-h-12 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-semibold text-xt-ink hover:bg-white">
-        <LogOut className="h-4 w-4" aria-hidden />{!compact && 'Sign out'}
+      <button type="button" onClick={onSignOut} aria-label="Sign out" title="Sign out" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg text-sm font-semibold text-xt-ink hover:bg-white">
+        <LogOut className="h-4 w-4" aria-hidden />
       </button>
     </div>
   );
