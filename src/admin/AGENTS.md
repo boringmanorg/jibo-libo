@@ -24,3 +24,4 @@
 - Today's booking intelligence (`bookingSignals.ts`, pure + tested) reads only the 14-night live inventory rows: sold out, 80%+ selling fast, under 30% within 3 nights; it advises and links to pricing but never changes prices.
 - Sheet check-in colour (red text = in-house, black = awaiting) is read only on the staff "Refresh Sheet guests" press via spreadsheets.get grid data and stored as per-cell red character ranges in the roster; Apps Script word-only syncs keep the last colour for unchanged notes, because the script cannot send formatting.
 - The guest directory is a Guest Folio tab built from the same property-scoped stays (latest email/DOB per guest number); visits exclude cancelled stays and spend is money received.
+- Console queries never poll on timers; they refresh on window focus (['console'] query defaults), Realtime doorbells or staff actions, so the backend stays idle when nobody works.

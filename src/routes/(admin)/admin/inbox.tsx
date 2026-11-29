@@ -63,7 +63,7 @@ function Enquiries() {
   const [search, setSearch] = useState('');
   const fetchInbox = useServerFn(listInbox);
   const filters = { ...(property ? { propertyId: property } : {}), ...(tab !== 'all' ? { status: tab } : {}), ...(search ? { search } : {}) };
-  const { data, error } = useQuery({ queryKey: ['console', 'inbox', filters], queryFn: () => fetchInbox({ data: filters }), refetchInterval: 60_000 });
+  const { data, error } = useQuery({ queryKey: ['console', 'inbox', filters], queryFn: () => fetchInbox({ data: filters }) });
   const total = data ? Object.values(data.counts).reduce((a, b) => a + b, 0) : 0;
 
   return (
@@ -124,7 +124,7 @@ function DateChangeRequests() {
   const apply = useServerFn(applyDateChangeRequest);
   const decline = useServerFn(declineDateChangeRequest);
   const [reason, setReason] = useState<Record<string, string>>({});
-  const { data } = useQuery({ queryKey: ['console', 'date-change-requests'], queryFn: () => fetchList(), refetchInterval: 60_000 });
+  const { data } = useQuery({ queryKey: ['console', 'date-change-requests'], queryFn: () => fetchList() });
   const done = (msg: string) => { toast.success(msg); void qc.invalidateQueries({ queryKey: ['console'] }); };
   const applyM = useMutation({ mutationFn: (id: string) => apply({ data: { id } }), onSuccess: (r: any) => done(r.extra > 0 ? `Dates changed; ${inrWhole(r.extra / 100)} added to the balance` : 'Dates changed'), onError: (e) => toast.error(e.message) });
   const declineM = useMutation({ mutationFn: (v: { id: string; reason: string }) => decline({ data: v }), onSuccess: () => done('Request declined'), onError: (e) => toast.error(e.message) });
@@ -155,7 +155,7 @@ function DateChangeRequests() {
 /** Bookings the Google Sheet's script could not write (or has not collected): the owner fixes these by hand. */
 function SheetWriteIssues() {
   const fetchIssues = useServerFn(listSheetWriteIssues);
-  const { data } = useQuery({ queryKey: ['console', 'sheet-write-issues'], queryFn: () => fetchIssues(), refetchInterval: 60_000 });
+  const { data } = useQuery({ queryKey: ['console', 'sheet-write-issues'], queryFn: () => fetchIssues() });
   if (!data || data.rows.length === 0) return null;
   return (
     <Panel title="Google Sheet needs you" className="mt-8">
@@ -181,8 +181,8 @@ const SHEET_STATE: Record<string, string> = { applied: 'In the sheet', queued: '
 function OtaBookings() {
   const fetchOta = useServerFn(listOtaBookings);
   const fetchIssues = useServerFn(listSheetWriteIssues);
-  const { data } = useQuery({ queryKey: ['console', 'ota-bookings'], queryFn: () => fetchOta(), refetchInterval: 60_000 });
-  const { data: gate } = useQuery({ queryKey: ['console', 'sheet-write-issues'], queryFn: () => fetchIssues(), refetchInterval: 60_000 });
+  const { data } = useQuery({ queryKey: ['console', 'ota-bookings'], queryFn: () => fetchOta() });
+  const { data: gate } = useQuery({ queryKey: ['console', 'sheet-write-issues'], queryFn: () => fetchIssues() });
   if (!data?.ready || data.rows.length === 0) return null;
   const writing = gate?.enabled || data.rows.some((b) => b.sheet_write);
   return (

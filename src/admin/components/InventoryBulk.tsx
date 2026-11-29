@@ -127,7 +127,8 @@ function SheetLinks({ syncedAt }: { syncedAt: string | null }) {
   const qc = useQueryClient();
   const list = useServerFn(listSheetLinks);
   const set = useServerFn(setSheetLink);
-  const q = useQuery({ queryKey: ['console', 'sheet-links'], queryFn: () => list(), refetchInterval: 15_000 });
+  const q = useQuery({ queryKey: ['console', 'sheet-links'], queryFn: () => list() });
+  useSheetDoorbell(() => void qc.invalidateQueries({ queryKey: ['console', 'sheet-links'] }));
   const m = useMutation({
     mutationFn: (v: { id: string; action: 'approve' | 'revoke' }) => set({ data: v }),
     onSuccess: (_r, v) => { toast.success(v.action === 'approve' ? 'Sheet connected. Choose XTSY → Set up automatic sync in the sheet.' : 'Disconnected'); void qc.invalidateQueries({ queryKey: ['console'] }); },
