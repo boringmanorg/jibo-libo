@@ -2,7 +2,7 @@
  {
   "url": "/",
   "status": 200,
-  "words": 2446,
+  "words": 2454,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34,7 +34,11 @@
    },
    {
     "rule": "rating:value",
-    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Read guest reviews “ ★★★★★ I had \""
+    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0\""
+   },
+   {
+    "rule": "rating:value",
+    "detail": "5.0 — \"10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0 / 10 Read guest reviews “ ★★★★★ I ha\""
    },
    {
     "rule": "guests:count",
@@ -64,7 +68,7 @@
     "XTSY Travellers Hostel"
    ],
    "ogImage": true,
-   "imgs": 33,
+   "imgs": 35,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -677,16 +681,8 @@
  {
   "url": "/book",
   "status": 200,
-  "words": 476,
+  "words": 3,
   "findings": [
-   {
-    "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
-   },
-   {
-    "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \" and Experience by XTSY, with TAB Bistro on the property. Dorms from ₹400, rooms from ₹2,400, plus GST See stays Shnon\""
-   },
    {
     "rule": "schema:address",
     "detail": "XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}"
@@ -699,11 +695,9 @@
    "descLen": 132,
    "canonical": "https://xtsy.one/book",
    "robots": "noindex, follow",
-   "h1": [
-    "Where would you like to stay?"
-   ],
+   "h1": [],
    "ogImage": true,
-   "imgs": 18,
+   "imgs": 0,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -715,9 +709,9 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 0,
-   "firstParagraphWords": 18,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
+   "firstParagraphWords": 0,
+   "mentionsBrand": false,
+   "mentionsLocation": false,
    "updatedDate": false
   },
   "info": []
@@ -725,12 +719,8 @@
  {
   "url": "/book/campsite",
   "status": 200,
-  "words": 460,
+  "words": 3,
   "findings": [
-   {
-    "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
-   },
    {
     "rule": "schema:address",
     "detail": "XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}"
@@ -743,11 +733,9 @@
    "descLen": 162,
    "canonical": "https://xtsy.one/book/campsite",
    "robots": "noindex, follow",
-   "h1": [
-    "Shnonpedeng Riverside Camping by XTSY"
-   ],
+   "h1": [],
    "ogImage": true,
-   "imgs": 18,
+   "imgs": 0,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -759,9 +747,9 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 0,
-   "firstParagraphWords": 6,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
+   "firstParagraphWords": 0,
+   "mentionsBrand": false,
+   "mentionsLocation": false,
    "updatedDate": false
   },
   "info": []
@@ -769,12 +757,8 @@
  {
   "url": "/book/select",
   "status": 200,
-  "words": 571,
+  "words": 3,
   "findings": [
-   {
-    "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
-   },
    {
     "rule": "schema:address",
     "detail": "XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}"
@@ -787,11 +771,9 @@
    "descLen": 132,
    "canonical": "https://xtsy.one/book",
    "robots": "noindex, follow",
-   "h1": [
-    "XTSY Travellers Hostel"
-   ],
+   "h1": [],
    "ogImage": true,
-   "imgs": 30,
+   "imgs": 0,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -803,21 +785,12 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 0,
-   "firstParagraphWords": 6,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
+   "firstParagraphWords": 0,
+   "mentionsBrand": false,
+   "mentionsLocation": false,
    "updatedDate": false
   },
-  "info": [
-   {
-    "rule": "info:check-in time seen",
-    "detail": "11a"
-   },
-   {
-    "rule": "info:check-out time seen",
-    "detail": "10a"
-   }
-  ]
+  "info": []
  },
  {
   "url": "/destinations",
@@ -8556,7 +8529,7 @@
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
+    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night � New Shillong Township, near IIM & N\""
    },
    {
     "rule": "price:king/private room",
@@ -16556,7 +16529,7 @@
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
+    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk � Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -41063,7 +41036,7 @@
  {
   "url": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "words": 2230,
+  "words": 2238,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -41123,7 +41096,11 @@
    },
    {
     "rule": "rating:value",
-    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Read guest reviews “ ★★★★★ Had an\""
+    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0\""
+   },
+   {
+    "rule": "rating:value",
+    "detail": "5.0 — \"10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0 / 10 Read guest reviews “ ★★★★★ Had \""
    },
    {
     "rule": "rating:review count",
@@ -41173,7 +41150,7 @@
     "Hostels in Shillong"
    ],
    "ogImage": true,
-   "imgs": 25,
+   "imgs": 27,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -41225,7 +41202,7 @@
  {
   "url": "/stays/budget-hostels-shillong",
   "status": 200,
-  "words": 1836,
+  "words": 1844,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -41285,7 +41262,11 @@
    },
    {
     "rule": "rating:value",
-    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Read guest reviews “ ★★★★★ Had an\""
+    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0\""
+   },
+   {
+    "rule": "rating:value",
+    "detail": "5.0 — \"10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0 / 10 Read guest reviews “ ★★★★★ Had \""
    },
    {
     "rule": "rating:review count",
@@ -41315,7 +41296,7 @@
     "Budget-friendly hostels in Shillong"
    ],
    "ogImage": true,
-   "imgs": 25,
+   "imgs": 27,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -41914,7 +41895,7 @@
  {
   "url": "/stays/workation",
   "status": 200,
-  "words": 1251,
+  "words": 1259,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -41930,7 +41911,11 @@
    },
    {
     "rule": "rating:value",
-    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Read guest reviews “ ★★★★★ Had an\""
+    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0\""
+   },
+   {
+    "rule": "rating:value",
+    "detail": "5.0 — \"10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0 / 10 Read guest reviews “ ★★★★★ Had \""
    },
    {
     "rule": "schema:address",
@@ -41948,7 +41933,7 @@
     "Work from the pines."
    ],
    "ogImage": true,
-   "imgs": 20,
+   "imgs": 22,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -42143,7 +42128,7 @@
  {
   "url": "/tours",
   "status": 200,
-  "words": 3934,
+  "words": 3942,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -42155,7 +42140,11 @@
    },
    {
     "rule": "rating:value",
-    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Read guest reviews “ ★★★★★ Had an\""
+    "detail": "4.8 — \"king.com 9.4 / 10 Hostelworld 8.6 / 10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0\""
+   },
+   {
+    "rule": "rating:value",
+    "detail": "5.0 — \"10 Airbnb 5.0 / 5 Goibibo 4.7 / 5 MakeMyTrip 4.8 / 5 Agoda 8.4 / 10 Tripadvisor 5.0 / 5 Expedia 8.0 / 10 Read guest reviews “ ★★★★★ Had \""
    },
    {
     "rule": "schema:address",
@@ -42173,7 +42162,7 @@
     "Tour packages"
    ],
    "ogImage": true,
-   "imgs": 94,
+   "imgs": 96,
    "imgsNoAlt": 0
   },
   "aeo": {
