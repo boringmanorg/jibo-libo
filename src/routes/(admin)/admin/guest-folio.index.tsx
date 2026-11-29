@@ -27,18 +27,24 @@ function GuestFolioList() {
   const isSuper = useConsoleScope() === 'super';
   const [tab, setTab] = useState<'guests' | 'invoices'>('guests');
   const [q, setQ] = useState('');
+  const [seg, setSeg] = useState<'all' | 'due' | 'repeat' | 'uninvoiced'>('all');
   const [day, setDay] = useState(() => new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10));
   const guests = useQuery({ queryKey: ['console', 'guest-folio', property ?? 'all', q], queryFn: () => list({ data: { propertyId: property, q: q || undefined } }) });
   const inv = useQuery({ queryKey: ['console', 'sales-invoices', property ?? 'all'], queryFn: () => invoices({ data: { propertyId: property } }), enabled: tab === 'invoices' });
-  const g = guests.data ?? [];
-  const due = g.reduce((a, x) => a + Math.max(0, x.balance), 0);
+  const all = guests.data ?? [];
+  const segs = [
+    ['all', 'All', all.length], ['due', 'Balance due', all.filter((x) => x.balance > 0).length],
+    ['repeat', 'Repeat guests', all.filter((x) => x.stays > 1).length], ['uninvoiced', 'Not invoiced', all.filter((x) => x.billed === 0).length],
+  ] as const;
+  const g = all.filter((x) => seg === 'due' ? x.balance > 0 : seg === 'repeat' ? x.stays > 1 : seg === 'uninvoiced' ? x.billed === 0 : true);
+  const due = all.reduce((a, x) => a + Math.max(0, x.balance), 0);
 
   return (
     <div className="space-y-4">
       <PageHead title="Guest Folio" sub={`Every guest's stays, payments and invoices in one place${isSuper && !property ? ', across all properties' : ''}.`}><SheetRosterRefresh /></PageHead>
       <div className="grid gap-3 sm:grid-cols-3">
-        <Panel><p className="text-sm text-xt-mute">Guests</p><p className="text-3xl font-extrabold tabular-nums">{g.length}</p></Panel>
-        <Panel><p className="text-sm text-xt-mute">Collected</p><p className="text-3xl font-extrabold tabular-nums">{inr(g.reduce((a, x) => a + x.paid, 0))}</p></Panel>
+        <Panel><p className="text-sm text-xt-mute">Guests</p><p className="text-3xl font-extrabold tabular-nums">{all.length}</p></Panel>
+        <Panel><p className="text-sm text-xt-mute">Collected</p><p className="text-3xl font-extrabold tabular-nums">{inr(all.reduce((a, x) => a + x.paid, 0))}</p></Panel>
         <Panel><p className="text-sm text-xt-mute">Balance due on invoices</p><p className={`text-3xl font-extrabold tabular-nums ${due > 0 ? 'text-xt-crimson' : ''}`}>{inr(due)}</p></Panel>
       </div>
       <div className="flex flex-wrap items-center gap-2" role="tablist">
@@ -47,9 +53,10 @@ function GuestFolioList() {
         ))}
         {tab === 'guests' && <label className="relative ml-auto w-full sm:w-72"><Search className="absolute left-3 top-3.5 h-4 w-4 text-xt-mute" aria-hidden /><input aria-label="Search guests" placeholder="Name or WhatsApp number" value={q} onChange={(e) => setQ(e.target.value)} className="h-11 w-full rounded-full border border-xt-line bg-white pl-9 pr-3 text-base" /></label>}
       </div>
+      {tab === 'guests' && <div className="flex gap-2 overflow-x-auto pb-1" aria-label="Guest filters">{segs.map(([id, label, n]) => <button key={id} type="button" aria-pressed={seg === id} onClick={() => setSeg(id)} className={`inline-flex min-h-12 shrink-0 items-center gap-2 rounded-full border px-4 text-sm font-bold transition ${seg === id ? 'border-xt-ink bg-xt-ink text-xt-paper' : 'border-xt-line bg-white text-xt-ink hover:border-xt-crimson'}`}>{label}<span className={`rounded-full px-2 py-0.5 text-xs tabular-nums ${seg === id ? 'bg-white/20' : 'bg-xt-cream'}`}>{n}</span></button>)}</div>}
       {tab === 'guests' ? (
         <Panel>
-          {guests.isLoading ? <p className="text-xt-mute">Loading…</p> : g.length === 0 ? <p className="text-xt-mute">No guests yet. Guests appear here once they send a WhatsApp enquiry.</p> : (
+          {guests.isLoading ? <p className="text-xt-mute">Loading…</p> : g.length === 0 && seg !== 'all' ? <p className="text-xt-mute">No guests match this filter.</p> : g.length === 0 ? <p className="text-xt-mute">No guests yet. Guests appear here once they send a WhatsApp enquiry.</p> : (
             <ul className="divide-y divide-xt-line">{g.map((x) => (
               <li key={x.key}>
                 <Link to="/admin/guest-folio/$key" params={{ key: x.key }} search={{ ...(property ? { property } : {}) }} className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 py-3 hover:bg-xt-cream/50 lg:grid-cols-[minmax(0,1fr)_8rem_8rem_8rem]">

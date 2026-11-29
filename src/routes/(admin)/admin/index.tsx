@@ -5,7 +5,7 @@ import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useSheetDoorbell } from '@/hooks/useSheetDoorbell';
 import { buildRouteHead } from '@/lib/seo-head';
 import { useServerFn } from '@tanstack/react-start';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, BedDouble, CalendarRange, Inbox, ScanLine, Sparkles, Users } from 'lucide-react';
 import { useConsoleProperty, useConsoleScope } from '@/admin/consoleScope';
 import { CONSOLE_PROPERTIES, CAMP_ID, enquiryProperty, propertyInventory, propertyMeals, propertyRates } from '@/admin/consoleProperties';
 import { UPCOMING_PROPERTIES } from '@/data/brandFacts';
@@ -14,6 +14,7 @@ import { listCheckInsFn } from '@/checkin/checkIn.functions';
 import { PageHead, SheetChip, inrWhole } from '@/admin/components/ConsoleBits';
 import { TodayInsights } from '@/admin/components/TodayInsights';
 import { GuestMovements } from '@/admin/components/GuestMovements';
+import { BookingSignals } from '@/admin/components/BookingSignals';
 
 export const Route = createFileRoute('/(admin)/admin/')({
   head: () => buildRouteHead({ path: '/admin', title: 'Today — XTSY Property Console', description: 'Private property-by-property arrivals, inventory, room prices and meal selections.', noIndex: true }),
@@ -46,6 +47,16 @@ function Today() {
 
   return <div className="space-y-8">
     <PageHead title={selected ? (properties[0]?.name ?? 'Today') : 'Today · All properties'} sub={longDate.format(new Date(`${data.today}T00:00:00Z`))} />
+    <nav aria-label="Quick actions" className="flex gap-2 overflow-x-auto pb-1">
+      {([
+        { to: '/admin/check-in', label: 'Desk check-in', icon: ScanLine, show: true },
+        { to: '/admin/inbox', label: 'Sales', icon: Inbox, show: true },
+        { to: '/admin/guest-folio', label: 'Guest folio', icon: Users, show: true },
+        { to: '/admin/inventory', label: 'Inventory', icon: BedDouble, show: true },
+        { to: '/admin/inventory', label: 'Block beds', icon: CalendarRange, show: true, bulk: true },
+        { to: '/admin/pricing', label: 'Smart pricing', icon: Sparkles, show: scope === 'super' },
+      ] as const).filter((a) => a.show).map((a) => <Link key={a.label} to={a.to} search={{ property: selected ?? 'XTSY-SHL-HOSTEL', ...('bulk' in a ? { view: 'bulk' } : {}) } as never} className="inline-flex min-h-12 shrink-0 items-center gap-2 rounded-full border border-xt-line bg-white px-4 text-sm font-bold text-xt-ink shadow-xs transition hover:border-xt-crimson hover:text-xt-crimson active:scale-[0.98]"><a.icon className="h-4 w-4" aria-hidden />{a.label}</Link>)}
+    </nav>
     {(() => {
       // Occupancy counts every property in view that tracks live inventory. The campsite is
       // enquiry-only (no live counts), so it is listed as not tracked rather than counted as empty.
@@ -61,20 +72,21 @@ function Today() {
       const inHouse = (arrivals.data ?? []).filter((r) => properties.some((p) => p.id === r.propertyId) && r.allocatedUnits?.length && r.checkInDate <= data.today && r.checkOutDate > data.today);
       const newEnquiries = data.latestEnquiries.filter((e: { status: string; kind: string }) => e.status === 'new' && properties.some((p) => p.id === enquiryProperty(e.kind))).length;
       return <section aria-label="Portfolio at a glance" className="space-y-3">
-        <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
           {single?.id === CAMP_ID
             ? <Kpi label={occLabel} value="—" note="Enquiry-only, not tracked live" />
             : <Kpi label={occLabel} value={`${occ}%`} note={`${total - free} of ${total} units taken tonight${notTracked ? ' · camp not tracked live' : ''}`} tone={occ >= 80 ? 'green' : 'ink'} />}
           <Kpi label="Free tonight" value={single?.id === CAMP_ID ? '—' : String(free)} note={single?.id === CAMP_ID ? 'Confirmed on WhatsApp' : 'beds + rooms, console wins'} />
+          <Kpi label="In house tonight" value={String(inHouse.reduce((n, r) => n + r.totalGuests, 0))} note={`${inHouse.length} allocated stays`} />
           <Kpi label="Arrivals today" value={String(todays.length)} note={`${todays.reduce((n, r) => n + r.totalGuests, 0)} guests`} />
           <Kpi label="Awaiting room" value={String(pending.length)} note="self check-ins to allocate" tone={pending.length ? 'crimson' : 'ink'} />
           <Kpi label="New enquiries" value={String(newEnquiries)} tone={newEnquiries ? 'crimson' : 'ink'}><Link to="/admin/inbox" search={{ property: selected }} className="mt-1 inline-flex min-h-[48px] items-center gap-1 text-xs font-bold text-xt-crimson">Open inbox <ArrowRight className="h-3.5 w-3.5" /></Link></Kpi>
         </div>
-        <p className="text-xs text-xt-mute">In house tonight: {inHouse.reduce((n, r) => n + r.totalGuests, 0)} guests</p>
         {pending.length > 0 && <div className="flex flex-wrap items-center gap-2 rounded-2xl bg-xt-blush px-4 py-3 text-sm"><strong className="text-xt-crimson-dark">Allocate rooms:</strong>{pending.slice(0, 6).map((r) => <span key={r.id} className="rounded-full bg-white px-3 py-1 font-semibold">{r.guestName} · {r.totalGuests}</span>)}<Link to="/admin/check-in" search={{ property: 'XTSY-SHL-HOSTEL' }} className="ml-auto inline-flex min-h-[48px] items-center gap-1 font-bold text-xt-crimson">Open desk <ArrowRight className="h-4 w-4" /></Link></div>}
       </section>;
     })()}
     <TodayInsights arrivals={arrivals.data ?? []} rows={data.rows} propertyIds={properties.map((p) => p.id)} {...(selected ? { single: selected } : {})} />
+    {properties.some((p) => p.id !== CAMP_ID) && <BookingSignals rows={data.rows.filter((r) => properties.some((p) => p.id === r.propertyId))} superAdmin={scope === 'super'} />}
     <section className="border-t border-xt-line pt-6"><h2 className="mb-4 text-xl font-bold">{movementDay === data.today ? 'Guests today' : `Guests on ${longDate.format(new Date(`${movementDay}T00:00:00Z`))}`}</h2><GuestMovements day={movementDay} {...(selected ? { propertyId: selected } : {})} /></section>
     {properties.map((p) => {
       const camp = p.id === CAMP_ID;

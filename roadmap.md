@@ -1,5 +1,10 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Console UI & booking intelligence — 29 November 2026
+- [x] Today: quick-action bar, In-house KPI, 14-night booking intelligence (sold out / selling fast / quiet soon) with room-by-night heat map.
+- [x] Guest Folio: filter chips (balance due, repeat guests, not invoiced).
+- [ ] Guest portal by email or booking reference + date of birth (replaces Google sign-in) — next; publish only after.
+
 ## Booking lifecycle management — 29 November 2026
 - [x] Add payment-aware actions, cancellation reasons and retained-payment/refund status without deleting financial history; cancelled bookings have their own Sales filter and preserve issued invoices.
 - [x] Add staff-managed, amount-matched Zoho links and private guest invoice view/download links; no automatic payment collection, refunds or messages activated.
