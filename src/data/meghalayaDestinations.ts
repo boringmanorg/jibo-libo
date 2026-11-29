@@ -126,7 +126,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
     seoDescription: 'Plan your Umiam Lake visit: boating, kayaking and sunset viewpoints, 15 km from Shillong. Find how to reach, activity prices and the best time to go.',
     seoKeywords: 'umiam lake, barapani, umiam lake shillong, umiam lake viewpoint, barapani lake, shillong lake, meghalaya lake, umiam lake boating',
     heroTagline: 'Barapani Reservoir · 15 km from Shillong, Meghalaya',
-    bookingAnchor: 'Book a bed in Shillong from ₹400 — 20 min from Umiam Lake',
+    bookingAnchor: `Book a bed in Shillong from ${DORM_FROM} — 20 min from Umiam Lake`,
     description: 'Umiam Lake, locally known as Barapani, is one of the most beautiful landscapes in Meghalaya and the scenic gateway to Shillong. Spread across roughly 220 square kilometres of catchment, the reservoir sits about 15 kilometres before the city when you arrive from Guwahati, making it the first breathtaking view most travellers get of the Khasi Hills. It was created in the 1960s after the construction of the Umiam Dam — North East India\'s first hydel power project — and is today ringed by emerald pine forests and rolling hills that mirror the changing colours of the sky.\n\nMost travellers stop at the lakeside viewpoints to photograph the still blue water against the pines, but Umiam rewards those who linger. Early morning is genuinely magical: mist rises gently off the surface while the surrounding hills glow in soft gold light, and the water is calm enough for reflections. By afternoon the breeze picks up and the lake turns into one of the best spots near Shillong for boating, kayaking, water scooters and other adventure water sports run from the state water-sports complex.\n\nBecause it is so close to the city, Umiam Lake works equally well as a quick half-day trip from a Shillong base or as a relaxed first or last stop on a longer Meghalaya itinerary. Sunset over Barapani — when the sky burns orange and the dam lights flicker on — is one of those quiet, unhurried experiences that defines a trip to the hills.',
     shortDescription: 'A scenic reservoir (Barapani) surrounded by pine forests, perfect for boating, kayaking and sunset viewpoints near Shillong.',
     region: 'Near Shillong',
@@ -174,7 +174,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
       },
       {
         heading: 'Where to stay near Umiam Lake',
-        body: 'There is no need to find a stay right on the lake. Umiam is only 15 km from Shillong, so most travellers base themselves in the city and visit Umiam as a half-day trip. XTSY Travellers Hostel in Shillong is an affordable, well-located base — dorms from ₹400/night — with a travel desk that can arrange a cab to Umiam, Shillong Peak and Elephant Falls in a single circuit.',
+        body: `There is no need to find a stay right on the lake. Umiam is only 15 km from Shillong, so most travellers base themselves in the city and visit Umiam as a half-day trip. XTSY Travellers Hostel in Shillong is an affordable, well-located base — dorms from ${DORM_FROM}/night — with a travel desk that can arrange a cab to Umiam, Shillong Peak and Elephant Falls in a single circuit.`,
       },
     ],
     extraFaqs: [
@@ -904,7 +904,7 @@ export const destinationCategories: DestinationCategory[] = [
       },
       {
         heading: 'How to plan a waterfall trip from Shillong',
-        body: 'Shillong is the natural base — most major waterfalls are an easy day trip. Pair Elephant Falls with Shillong Peak, then dedicate a full day to the Cherrapunji circuit (Nohkalikai, Seven Sisters, Dainthlen) and another to the Jaintia Hills (Krang Suri, Wei Sawdong). XTSY Travellers Hostel offers dorms from ₹400/night plus curated Meghalaya tours that bundle transport and a local guide so you cover the best waterfalls without renting a car.',
+        body: `Shillong is the natural base — most major waterfalls are an easy day trip. Pair Elephant Falls with Shillong Peak, then dedicate a full day to the Cherrapunji circuit (Nohkalikai, Seven Sisters, Dainthlen) and another to the Jaintia Hills (Krang Suri, Wei Sawdong). XTSY Travellers Hostel offers dorms from ${DORM_FROM}/night plus curated Meghalaya tours that bundle transport and a local guide so you cover the best waterfalls without renting a car.`,
       },
     ],
     extraFaqs: [
