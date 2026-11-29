@@ -31,6 +31,8 @@ export interface MeghalayaDestination {
 
 
 import { cdnMany } from './cdnImages';
+import { publicRate } from './publicRates';
+const DORM_FROM = `₹${publicRate('8-bed-mixed-dorm').toLocaleString('en-IN')}`;
 import { reviewedPhoto, reviewedAlt } from './tourPhotos';
 import { regionalDestinationPhoto } from './relevantTravelPhotos';
 
@@ -211,7 +213,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
     seoDescription: 'Three-tiered waterfall 12 km (about 30 minutes) from Shillong. How to reach by taxi, the best season, what to wear and pairing it with Shillong Peak.',
     seoKeywords: 'elephant falls, elephant falls shillong, elephant waterfall, waterfalls in shillong, elephant falls entry fees, elephant falls distance from shillong, shillong waterfall',
     heroTagline: 'Three-Tiered Waterfall · 12 km from Shillong, Meghalaya',
-    bookingAnchor: 'Book a bed in Shillong from ₹400 — 20 min from Elephant Falls',
+    bookingAnchor: `Book a bed in Shillong from ${DORM_FROM} — 20 min from Elephant Falls`,
     description: 'Elephant Falls is the most famous waterfall near Shillong and one of the most visited natural attractions in all of Meghalaya. Tucked into the Khasi Hills about 12 kilometres from the city centre, the falls cascade through three distinct tiers, each framed by moss-covered rocks and dense, dripping forest. The name comes from a colonial-era stone beside the falls that resembled an elephant — it was later destroyed in the 1897 earthquake, but the name stuck.\n\nA well-maintained staircase and series of railed viewing platforms lead visitors down through all three tiers. The first tier is broad and partly hidden by trees, the second is the widest and most photographed, and the third — the bottom tier — is the tallest single drop, plunging dramatically into a clear pool. The short descent takes most people 15–20 minutes each way and is one of the most accessible waterfall experiences in the region.\n\nDuring the monsoon (June–September) the falls roar at full force, the spray drifting across the platforms, while in the drier winter months the flow is gentler but the surrounding light and greenery are at their clearest. Because it sits close to Shillong Peak and on the road back from the city\'s southern viewpoints, Elephant Falls is easy to combine with other sights into a single, rewarding day of sightseeing.',
     shortDescription: 'Elephant Falls is a three-tiered waterfall about 12 km (roughly 30 minutes by road) south-west of Shillong, on the road to Shillong Peak. Take a taxi from Police Bazar, go early in the morning to avoid crowds, wear shoes with grip and keep cash for the entry ticket.',
     region: 'Near Shillong',
@@ -246,7 +248,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
       },
       {
         heading: 'Where to stay when visiting Elephant Falls',
-        body: 'Elephant Falls is a short day trip, so it is best visited from a Shillong base rather than staying nearby. XTSY Travellers Hostel in Shillong is an affordable, central option — dorms from ₹400/night — and its travel desk can arrange a half-day cab circuit covering Elephant Falls, Shillong Peak and Umiam Lake in one go.',
+        body: `Elephant Falls is a short day trip, so it is best visited from a Shillong base rather than staying nearby. XTSY Travellers Hostel in Shillong is an affordable, central option — dorms from ${DORM_FROM}/night — and its travel desk can arrange a half-day cab circuit covering Elephant Falls, Shillong Peak and Umiam Lake in one go.`,
       },
     ],
     extraFaqs: [

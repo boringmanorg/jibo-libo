@@ -1,5 +1,7 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
 import { EXPANSION_SEO_PAGES } from './seoPagesExpansion';
+import { publicRate } from './publicRates';
+const inr = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
 import { PILLAR_PAGES } from './seoPillarPages';
 import { DESTINATION_PAGES } from './seoDestinationPages';
 import { LAST_MINUTE_SEO_PAGES } from './seoLastMinutePages';
@@ -149,7 +151,7 @@ const hostelPages: SEOPageData[] = [
 
   hostel('shillong-dormitory', 'Dormitory in Shillong: Mixed & Women-Only Dorm Beds | XTSY', '8-bed and 6-bed mixed dorms and a 4-bed women-only dorm in New Shillong Township. Lockers, reading lights, WiFi.', 'Dormitory Accommodation in Shillong', 'Looking for a dorm bed in Shillong? XTSY Travellers Hostel in New Shillong Township has three dorms: an 8-bed mixed dorm, a 6-bed mixed dorm and a 4-bed women-only dorm. Each bed has a personal locker, reading light, charging point and privacy curtain. Check-in is 11:00 and check-out 10:00; book on the booking page and the desk confirms on WhatsApp.',
     [
-      { heading: 'Dorm Options at XTSY', content: 'Choose from our carefully designed dormitories:', listItems: ['8-Bed Mixed Dorm — ₹400/night, ideal for budget travelers', '6-Bed Mixed Dorm — ₹500/night, more space & comfort', '4-Bed Female-Only Dorm — ₹600/night, safe & secure'] },
+      { heading: 'Dorm Options at XTSY', content: 'Choose from our carefully designed dormitories:', listItems: [`8-Bed Mixed Dorm — ${inr('8-bed-mixed-dorm')}/night, ideal for budget travelers`, `6-Bed Mixed Dorm — ${inr('6-bed-mixed-dorm')}/night, more space & comfort`, `4-Bed Female-Only Dorm — ${inr('4-bed-female-only-dorm')}/night, safe & secure`] },
       { heading: 'Dorm Amenities', content: 'Every bed comes with premium amenities for a comfortable stay.', listItems: ['Personal locker with charging point', 'Privacy curtain & reading light', 'Fresh bed linen & towel', 'Hot shower in attached bathroom', 'Free high-speed WiFi'] },
     ],
     [
