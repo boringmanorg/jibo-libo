@@ -3691,7 +3691,7 @@
  {
   "url": "/destinations/meghalaya/shillong",
   "status": 200,
-  "words": 763,
+  "words": 822,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -3805,7 +3805,7 @@
  {
   "url": "/destinations/meghalaya/shillong/elephant-falls",
   "status": 200,
-  "words": 1925,
+  "words": 2012,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -3837,10 +3837,10 @@
    }
   ],
   "seo": {
-   "title": "Elephant Falls, Shillong — Timings, Entry Fee & How to Reach",
-   "titleLen": 60,
-   "desc": "Elephant Falls, Shillong: a three-tiered waterfall 12 km from the city. Entry fee, timings, distance from Shillong, best time to visit & photo tips — updated",
-   "descLen": 157,
+   "title": "Elephant Falls Shillong: Distance, How to Reach & Best Time",
+   "titleLen": 59,
+   "desc": "Three-tiered waterfall 12 km (about 30 minutes) from Shillong. How to reach by taxi, the best season, what to wear and pairing it with Shillong Peak.",
+   "descLen": 149,
    "canonical": "https://xtsy.one/destinations/meghalaya/shillong/elephant-falls",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -4151,7 +4151,7 @@
  {
   "url": "/destinations/meghalaya/shillong/shillong-peak",
   "status": 200,
-  "words": 1212,
+  "words": 1271,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -4361,7 +4361,7 @@
  {
   "url": "/destinations/meghalaya/shillong/umiam-lake",
   "status": 200,
-  "words": 1857,
+  "words": 1916,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -4393,8 +4393,8 @@
    }
   ],
   "seo": {
-   "title": "Umiam Lake (Barapani): Boating & Shillong Travel Guide",
-   "titleLen": 54,
+   "title": "Umiam Lake, Shillong — Timings & How to Reach",
+   "titleLen": 45,
    "desc": "Plan your Umiam Lake visit: boating, kayaking and sunset viewpoints, 15 km from Shillong. Find how to reach, activity prices and the best time to go.",
    "descLen": 149,
    "canonical": "https://xtsy.one/destinations/meghalaya/shillong/umiam-lake",
@@ -5860,7 +5860,7 @@
  {
   "url": "/guides/10-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2173,
+  "words": 2312,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -5946,7 +5946,7 @@
  {
   "url": "/guides/2-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1436,
+  "words": 1579,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6019,7 +6019,7 @@
  {
   "url": "/guides/2-day-arunachal-pradesh-trip",
   "status": 200,
-  "words": 1444,
+  "words": 1587,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6092,7 +6092,7 @@
  {
   "url": "/guides/2-day-assam-itinerary",
   "status": 200,
-  "words": 1410,
+  "words": 1553,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6173,7 +6173,7 @@
  {
   "url": "/guides/2-day-assam-trip",
   "status": 200,
-  "words": 1418,
+  "words": 1561,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6254,7 +6254,7 @@
  {
   "url": "/guides/2-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1403,
+  "words": 1542,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6335,7 +6335,7 @@
  {
   "url": "/guides/2-day-meghalaya-trip",
   "status": 200,
-  "words": 1529,
+  "words": 1674,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6420,7 +6420,7 @@
  {
   "url": "/guides/2-day-mizoram-itinerary",
   "status": 200,
-  "words": 1422,
+  "words": 1628,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6493,7 +6493,7 @@
  {
   "url": "/guides/2-day-mizoram-trip",
   "status": 200,
-  "words": 1430,
+  "words": 1636,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6566,7 +6566,7 @@
  {
   "url": "/guides/2-day-nagaland-itinerary",
   "status": 200,
-  "words": 1350,
+  "words": 1489,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6639,7 +6639,7 @@
  {
   "url": "/guides/2-day-nagaland-trip",
   "status": 200,
-  "words": 1382,
+  "words": 1525,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6712,7 +6712,7 @@
  {
   "url": "/guides/2-day-shillong-itinerary",
   "status": 200,
-  "words": 1236,
+  "words": 1378,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6793,7 +6793,7 @@
  {
   "url": "/guides/2-day-sikkim-itinerary",
   "status": 200,
-  "words": 1425,
+  "words": 1634,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6866,7 +6866,7 @@
  {
   "url": "/guides/2-day-sikkim-trip",
   "status": 200,
-  "words": 1433,
+  "words": 1642,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -6939,7 +6939,7 @@
  {
   "url": "/guides/3-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1436,
+  "words": 1579,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7012,7 +7012,7 @@
  {
   "url": "/guides/3-day-arunachal-pradesh-trip",
   "status": 200,
-  "words": 1444,
+  "words": 1587,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7085,7 +7085,7 @@
  {
   "url": "/guides/3-day-assam-itinerary",
   "status": 200,
-  "words": 1410,
+  "words": 1553,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7166,7 +7166,7 @@
  {
   "url": "/guides/3-day-assam-trip",
   "status": 200,
-  "words": 1418,
+  "words": 1561,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7247,7 +7247,7 @@
  {
   "url": "/guides/3-day-meghalaya-trip",
   "status": 200,
-  "words": 1529,
+  "words": 1674,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7332,7 +7332,7 @@
  {
   "url": "/guides/3-day-mizoram-itinerary",
   "status": 200,
-  "words": 1395,
+  "words": 1597,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7405,7 +7405,7 @@
  {
   "url": "/guides/3-day-mizoram-trip",
   "status": 200,
-  "words": 1430,
+  "words": 1636,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7478,7 +7478,7 @@
  {
   "url": "/guides/3-day-nagaland-itinerary",
   "status": 200,
-  "words": 1345,
+  "words": 1484,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7551,7 +7551,7 @@
  {
   "url": "/guides/3-day-nagaland-trip",
   "status": 200,
-  "words": 1382,
+  "words": 1525,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7624,7 +7624,7 @@
  {
   "url": "/guides/3-day-sikkim-itinerary",
   "status": 200,
-  "words": 1425,
+  "words": 1634,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7697,7 +7697,7 @@
  {
   "url": "/guides/3-day-sikkim-trip",
   "status": 200,
-  "words": 1433,
+  "words": 1642,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7770,7 +7770,7 @@
  {
   "url": "/guides/4-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1436,
+  "words": 1579,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7843,7 +7843,7 @@
  {
   "url": "/guides/4-day-assam-itinerary",
   "status": 200,
-  "words": 1410,
+  "words": 1553,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -7924,7 +7924,7 @@
  {
   "url": "/guides/4-day-assam-trip",
   "status": 200,
-  "words": 1418,
+  "words": 1561,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8005,7 +8005,7 @@
  {
   "url": "/guides/4-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1225,
+  "words": 1367,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8094,7 +8094,7 @@
  {
   "url": "/guides/4-day-meghalaya-trip",
   "status": 200,
-  "words": 1529,
+  "words": 1674,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8179,7 +8179,7 @@
  {
   "url": "/guides/6-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1232,
+  "words": 1374,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8268,7 +8268,7 @@
  {
   "url": "/guides/7-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2147,
+  "words": 2292,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8349,7 +8349,7 @@
  {
   "url": "/guides/8-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1233,
+  "words": 1375,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8438,7 +8438,7 @@
  {
   "url": "/guides/accommodation-near-iim-shillong",
   "status": 200,
-  "words": 1117,
+  "words": 1121,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8525,11 +8525,11 @@
  {
   "url": "/guides/accommodation-near-nehu",
   "status": 200,
-  "words": 1104,
+  "words": 1108,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night � New Shillong Township, near IIM & N\""
+    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
    },
    {
     "rule": "price:king/private room",
@@ -8612,7 +8612,7 @@
  {
   "url": "/guides/accommodation-near-nift-shillong",
   "status": 200,
-  "words": 1116,
+  "words": 1120,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8699,7 +8699,7 @@
  {
   "url": "/guides/anniversary-dinner-shillong",
   "status": 200,
-  "words": 1047,
+  "words": 1051,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8780,7 +8780,7 @@
  {
   "url": "/guides/arunachal-pradesh-tour-packages",
   "status": 200,
-  "words": 1323,
+  "words": 1466,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8853,7 +8853,7 @@
  {
   "url": "/guides/assam-tour-packages",
   "status": 200,
-  "words": 1300,
+  "words": 1443,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -8934,7 +8934,7 @@
  {
   "url": "/guides/backpacking-northeast-india",
   "status": 200,
-  "words": 1396,
+  "words": 1535,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9015,7 +9015,7 @@
  {
   "url": "/guides/best-chinese-restaurant-in-shillong",
   "status": 200,
-  "words": 1258,
+  "words": 1263,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9096,7 +9096,7 @@
  {
   "url": "/guides/best-chinese-restaurant-shillong",
   "status": 200,
-  "words": 1092,
+  "words": 1096,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9177,7 +9177,7 @@
  {
   "url": "/guides/best-food-in-shillong",
   "status": 200,
-  "words": 991,
+  "words": 994,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9258,7 +9258,7 @@
  {
   "url": "/guides/best-food-places-in-shillong",
   "status": 200,
-  "words": 1054,
+  "words": 1058,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9339,7 +9339,7 @@
  {
   "url": "/guides/best-glamping-in-cherrapunji",
   "status": 200,
-  "words": 1131,
+  "words": 1205,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9428,7 +9428,7 @@
  {
   "url": "/guides/best-glamping-in-guwahati",
   "status": 200,
-  "words": 1129,
+  "words": 1197,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9517,7 +9517,7 @@
  {
   "url": "/guides/best-glamping-in-shillong",
   "status": 200,
-  "words": 1147,
+  "words": 1152,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9545,7 +9545,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -9624,7 +9624,7 @@
  {
   "url": "/guides/best-homestay-in-cherrapunji",
   "status": 200,
-  "words": 1125,
+  "words": 1199,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9713,7 +9713,7 @@
  {
   "url": "/guides/best-homestay-in-guwahati",
   "status": 200,
-  "words": 1123,
+  "words": 1191,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9802,7 +9802,7 @@
  {
   "url": "/guides/best-homestay-in-shillong",
   "status": 200,
-  "words": 1142,
+  "words": 1147,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9830,7 +9830,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -9909,7 +9909,7 @@
  {
   "url": "/guides/best-place-to-eat-in-shillong",
   "status": 200,
-  "words": 1080,
+  "words": 1084,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -9990,7 +9990,7 @@
  {
   "url": "/guides/best-restaurants-shillong",
   "status": 200,
-  "words": 971,
+  "words": 974,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10125,7 +10125,7 @@
  {
   "url": "/guides/best-veg-restaurants-shillong",
   "status": 200,
-  "words": 1038,
+  "words": 1041,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10206,7 +10206,7 @@
  {
   "url": "/guides/bike-trip-agartala",
   "status": 200,
-  "words": 1454,
+  "words": 1525,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10279,7 +10279,7 @@
  {
   "url": "/guides/bike-trip-aizawl",
   "status": 200,
-  "words": 1489,
+  "words": 1557,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10352,7 +10352,7 @@
  {
   "url": "/guides/bike-trip-arunachal-pradesh",
   "status": 200,
-  "words": 1522,
+  "words": 1530,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10425,7 +10425,7 @@
  {
   "url": "/guides/bike-trip-assam",
   "status": 200,
-  "words": 1477,
+  "words": 1485,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10506,7 +10506,7 @@
  {
   "url": "/guides/bike-trip-cherrapunji",
   "status": 200,
-  "words": 1495,
+  "words": 1575,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10579,7 +10579,7 @@
  {
   "url": "/guides/bike-trip-dawki",
   "status": 200,
-  "words": 1507,
+  "words": 1599,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10652,7 +10652,7 @@
  {
   "url": "/guides/bike-trip-gangtok",
   "status": 200,
-  "words": 1498,
+  "words": 1566,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10725,7 +10725,7 @@
  {
   "url": "/guides/bike-trip-guwahati",
   "status": 200,
-  "words": 1493,
+  "words": 1567,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10798,7 +10798,7 @@
  {
   "url": "/guides/bike-trip-imphal",
   "status": 200,
-  "words": 1469,
+  "words": 1537,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10871,7 +10871,7 @@
  {
   "url": "/guides/bike-trip-jowai",
   "status": 200,
-  "words": 1487,
+  "words": 1561,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -10944,7 +10944,7 @@
  {
   "url": "/guides/bike-trip-kaziranga",
   "status": 200,
-  "words": 1506,
+  "words": 1591,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11017,7 +11017,7 @@
  {
   "url": "/guides/bike-trip-kohima",
   "status": 200,
-  "words": 1477,
+  "words": 1559,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11090,7 +11090,7 @@
  {
   "url": "/guides/bike-trip-mawlynnong",
   "status": 200,
-  "words": 1504,
+  "words": 1593,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11163,7 +11163,7 @@
  {
   "url": "/guides/bike-trip-meghalaya",
   "status": 200,
-  "words": 1478,
+  "words": 1486,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11244,7 +11244,7 @@
  {
   "url": "/guides/bike-trip-nongjrong",
   "status": 200,
-  "words": 1471,
+  "words": 1479,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11325,7 +11325,7 @@
  {
   "url": "/guides/bike-trip-pelling",
   "status": 200,
-  "words": 1495,
+  "words": 1563,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11406,7 +11406,7 @@
  {
   "url": "/guides/bike-trip-shillong",
   "status": 200,
-  "words": 1478,
+  "words": 1486,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11487,7 +11487,7 @@
  {
   "url": "/guides/bike-trip-shnongpdeng",
   "status": 200,
-  "words": 1500,
+  "words": 1588,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11568,7 +11568,7 @@
  {
   "url": "/guides/bike-trip-tawang",
   "status": 200,
-  "words": 1553,
+  "words": 1640,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11641,7 +11641,7 @@
  {
   "url": "/guides/bike-trip-ziro",
   "status": 200,
-  "words": 1532,
+  "words": 1615,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11722,7 +11722,7 @@
  {
   "url": "/guides/birdwatching-meghalaya",
   "status": 200,
-  "words": 1035,
+  "words": 1177,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11803,7 +11803,7 @@
  {
   "url": "/guides/birthday-party-catering-shillong",
   "status": 200,
-  "words": 970,
+  "words": 973,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11884,7 +11884,7 @@
  {
   "url": "/guides/birthday-party-restaurant-shillong",
   "status": 200,
-  "words": 1045,
+  "words": 1049,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -11965,7 +11965,7 @@
  {
   "url": "/guides/biryani-in-shillong",
   "status": 200,
-  "words": 1084,
+  "words": 1088,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12046,7 +12046,7 @@
  {
   "url": "/guides/breakfast-in-shillong",
   "status": 200,
-  "words": 1067,
+  "words": 1071,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12127,7 +12127,7 @@
  {
   "url": "/guides/brunch-in-shillong",
   "status": 200,
-  "words": 1046,
+  "words": 1050,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12208,7 +12208,7 @@
  {
   "url": "/guides/budget-restaurants-in-shillong",
   "status": 200,
-  "words": 1044,
+  "words": 1048,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12289,7 +12289,7 @@
  {
   "url": "/guides/budget-stay-near-neigrims",
   "status": 200,
-  "words": 1092,
+  "words": 1096,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12376,7 +12376,7 @@
  {
   "url": "/guides/budget-stay-shillong",
   "status": 200,
-  "words": 1591,
+  "words": 1599,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12463,7 +12463,7 @@
  {
   "url": "/guides/budget-trip-meghalaya",
   "status": 200,
-  "words": 1364,
+  "words": 1503,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12544,7 +12544,7 @@
  {
   "url": "/guides/bulk-food-order-shillong",
   "status": 200,
-  "words": 987,
+  "words": 990,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12625,7 +12625,7 @@
  {
   "url": "/guides/cafe-and-desserts-shillong",
   "status": 200,
-  "words": 1090,
+  "words": 1094,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12706,7 +12706,7 @@
  {
   "url": "/guides/cafe-shillong",
   "status": 200,
-  "words": 1070,
+  "words": 1074,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12787,7 +12787,7 @@
  {
   "url": "/guides/cafes-in-shillong",
   "status": 200,
-  "words": 1231,
+  "words": 1235,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12872,7 +12872,7 @@
  {
   "url": "/guides/camping-in-shnongpdeng",
   "status": 200,
-  "words": 1075,
+  "words": 1297,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -12954,7 +12954,7 @@
  {
   "url": "/guides/car-booking-shillong",
   "status": 200,
-  "words": 924,
+  "words": 1066,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13035,7 +13035,7 @@
  {
   "url": "/guides/car-rental-guwahati",
   "status": 200,
-  "words": 1106,
+  "words": 1315,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13108,7 +13108,7 @@
  {
   "url": "/guides/catering-services-in-shillong",
   "status": 200,
-  "words": 1212,
+  "words": 1217,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13189,7 +13189,7 @@
  {
   "url": "/guides/cherrapunji-guide",
   "status": 200,
-  "words": 1321,
+  "words": 1535,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13263,7 +13263,7 @@
  {
   "url": "/guides/cherrapunji-tour-package",
   "status": 200,
-  "words": 2038,
+  "words": 2255,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13336,7 +13336,7 @@
  {
   "url": "/guides/cherrapunji-travel-guide",
   "status": 200,
-  "words": 1706,
+  "words": 1920,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13409,7 +13409,7 @@
  {
   "url": "/guides/chinese-food-in-shillong",
   "status": 200,
-  "words": 1088,
+  "words": 1092,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13490,7 +13490,7 @@
  {
   "url": "/guides/coffee-shop-shillong",
   "status": 200,
-  "words": 1100,
+  "words": 1104,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13571,7 +13571,7 @@
  {
   "url": "/guides/continental-restaurant-shillong",
   "status": 200,
-  "words": 1103,
+  "words": 1107,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13652,7 +13652,7 @@
  {
   "url": "/guides/corporate-catering-shillong",
   "status": 200,
-  "words": 995,
+  "words": 998,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13733,7 +13733,7 @@
  {
   "url": "/guides/corporate-event-catering-shillong",
   "status": 200,
-  "words": 1163,
+  "words": 1168,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13814,7 +13814,7 @@
  {
   "url": "/guides/corporate-retreat-agartala",
   "status": 200,
-  "words": 1476,
+  "words": 1547,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13887,7 +13887,7 @@
  {
   "url": "/guides/corporate-retreat-aizawl",
   "status": 200,
-  "words": 1497,
+  "words": 1565,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -13960,7 +13960,7 @@
  {
   "url": "/guides/corporate-retreat-arunachal-pradesh",
   "status": 200,
-  "words": 1513,
+  "words": 1521,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14033,7 +14033,7 @@
  {
   "url": "/guides/corporate-retreat-assam",
   "status": 200,
-  "words": 1389,
+  "words": 1397,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14114,7 +14114,7 @@
  {
   "url": "/guides/corporate-retreat-cherrapunji",
   "status": 200,
-  "words": 1494,
+  "words": 1574,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14187,7 +14187,7 @@
  {
   "url": "/guides/corporate-retreat-dawki",
   "status": 200,
-  "words": 1506,
+  "words": 1598,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14260,7 +14260,7 @@
  {
   "url": "/guides/corporate-retreat-gangtok",
   "status": 200,
-  "words": 1508,
+  "words": 1576,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14333,7 +14333,7 @@
  {
   "url": "/guides/corporate-retreat-guwahati",
   "status": 200,
-  "words": 1492,
+  "words": 1566,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14406,7 +14406,7 @@
  {
   "url": "/guides/corporate-retreat-imphal",
   "status": 200,
-  "words": 1496,
+  "words": 1564,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14479,7 +14479,7 @@
  {
   "url": "/guides/corporate-retreat-jowai",
   "status": 200,
-  "words": 1486,
+  "words": 1560,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14552,7 +14552,7 @@
  {
   "url": "/guides/corporate-retreat-kaziranga",
   "status": 200,
-  "words": 1505,
+  "words": 1590,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14625,7 +14625,7 @@
  {
   "url": "/guides/corporate-retreat-kohima",
   "status": 200,
-  "words": 1502,
+  "words": 1584,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14698,7 +14698,7 @@
  {
   "url": "/guides/corporate-retreat-mawlynnong",
   "status": 200,
-  "words": 1503,
+  "words": 1592,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14771,7 +14771,7 @@
  {
   "url": "/guides/corporate-retreat-meghalaya",
   "status": 200,
-  "words": 1390,
+  "words": 1398,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14852,7 +14852,7 @@
  {
   "url": "/guides/corporate-retreat-nagaland",
   "status": 200,
-  "words": 1466,
+  "words": 1474,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -14925,7 +14925,7 @@
  {
   "url": "/guides/corporate-retreat-nongjrong",
   "status": 200,
-  "words": 1383,
+  "words": 1391,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15006,7 +15006,7 @@
  {
   "url": "/guides/corporate-retreat-pelling",
   "status": 200,
-  "words": 1418,
+  "words": 1486,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15087,7 +15087,7 @@
  {
   "url": "/guides/corporate-retreat-shillong",
   "status": 200,
-  "words": 962,
+  "words": 965,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15168,7 +15168,7 @@
  {
   "url": "/guides/corporate-retreat-shnongpdeng",
   "status": 200,
-  "words": 1412,
+  "words": 1500,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15249,7 +15249,7 @@
  {
   "url": "/guides/corporate-retreat-tawang",
   "status": 200,
-  "words": 1549,
+  "words": 1636,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15322,7 +15322,7 @@
  {
   "url": "/guides/corporate-retreat-ziro",
   "status": 200,
-  "words": 1441,
+  "words": 1524,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15403,7 +15403,7 @@
  {
   "url": "/guides/couples-hostel-shillong",
   "status": 200,
-  "words": 2003,
+  "words": 2009,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -15510,7 +15510,7 @@
  {
   "url": "/guides/dawki-guide",
   "status": 200,
-  "words": 1301,
+  "words": 1527,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15584,7 +15584,7 @@
  {
   "url": "/guides/dawki-river-boating",
   "status": 200,
-  "words": 1366,
+  "words": 1763,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15646,8 +15646,8 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 2,
-   "questionHeadings": 5,
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 6,
    "firstParagraphWords": 62,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -15658,7 +15658,7 @@
  {
   "url": "/guides/dawki-river-travel-guide",
   "status": 200,
-  "words": 1373,
+  "words": 1599,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15731,7 +15731,7 @@
  {
   "url": "/guides/dawki-to-mawlynnong-guide",
   "status": 200,
-  "words": 1371,
+  "words": 1597,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15804,7 +15804,7 @@
  {
   "url": "/guides/dawki-tour-package",
   "status": 200,
-  "words": 2005,
+  "words": 2234,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15877,7 +15877,7 @@
  {
   "url": "/guides/dawki-umngot-river-guide",
   "status": 200,
-  "words": 1577,
+  "words": 1803,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -15950,7 +15950,7 @@
  {
   "url": "/guides/destination-wedding-catering-shillong",
   "status": 200,
-  "words": 990,
+  "words": 993,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16031,7 +16031,7 @@
  {
   "url": "/guides/dinner-in-shillong",
   "status": 200,
-  "words": 1057,
+  "words": 1061,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16112,7 +16112,7 @@
  {
   "url": "/guides/dorms-in-shillong",
   "status": 200,
-  "words": 1554,
+  "words": 1562,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16199,7 +16199,7 @@
  {
   "url": "/guides/elephant-falls-guide",
   "status": 200,
-  "words": 1254,
+  "words": 1460,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16281,7 +16281,7 @@
  {
   "url": "/guides/elephant-falls-shillong",
   "status": 200,
-  "words": 1424,
+  "words": 1829,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16351,8 +16351,8 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
-   "questionHeadings": 3,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 4,
    "firstParagraphWords": 61,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -16363,7 +16363,7 @@
  {
   "url": "/guides/event-catering-shillong",
   "status": 200,
-  "words": 966,
+  "words": 969,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16444,7 +16444,7 @@
  {
   "url": "/guides/family-restaurant-shillong",
   "status": 200,
-  "words": 1031,
+  "words": 1034,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16525,11 +16525,11 @@
  {
   "url": "/guides/famous-restaurants-in-shillong",
   "status": 200,
-  "words": 1048,
+  "words": 1052,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk � Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
+    "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -16606,7 +16606,7 @@
  {
   "url": "/guides/fine-dining-shillong",
   "status": 200,
-  "words": 1045,
+  "words": 1049,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16687,7 +16687,7 @@
  {
   "url": "/guides/fishing-in-dawki",
   "status": 200,
-  "words": 1048,
+  "words": 1274,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16761,7 +16761,7 @@
  {
   "url": "/guides/food-delivery-shillong",
   "status": 200,
-  "words": 1088,
+  "words": 1092,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16842,7 +16842,7 @@
  {
   "url": "/guides/glamping-in-shillong-last-minute",
   "status": 200,
-  "words": 1150,
+  "words": 1155,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16870,7 +16870,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -16949,7 +16949,7 @@
  {
   "url": "/guides/glamping-in-shillong-now",
   "status": 200,
-  "words": 1148,
+  "words": 1153,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -16977,7 +16977,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -17056,7 +17056,7 @@
  {
   "url": "/guides/glamping-in-shillong-this-weekend",
   "status": 200,
-  "words": 1150,
+  "words": 1155,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17084,7 +17084,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -17163,7 +17163,7 @@
  {
   "url": "/guides/glamping-in-shillong-today",
   "status": 200,
-  "words": 1148,
+  "words": 1153,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17191,7 +17191,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -17270,7 +17270,7 @@
  {
   "url": "/guides/glamping-in-shillong-tomorrow",
   "status": 200,
-  "words": 1148,
+  "words": 1153,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17298,7 +17298,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -17377,7 +17377,7 @@
  {
   "url": "/guides/glamping-in-shillong-tonight",
   "status": 200,
-  "words": 1148,
+  "words": 1153,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17405,7 +17405,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -17484,7 +17484,7 @@
  {
   "url": "/guides/glamping-near-cherrapunji-airport",
   "status": 200,
-  "words": 1131,
+  "words": 1205,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17573,7 +17573,7 @@
  {
   "url": "/guides/glamping-near-guwahati-airport",
   "status": 200,
-  "words": 1129,
+  "words": 1197,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17662,7 +17662,7 @@
  {
   "url": "/guides/glamping-near-shillong-airport",
   "status": 200,
-  "words": 1147,
+  "words": 1152,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17690,7 +17690,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -17769,7 +17769,7 @@
  {
   "url": "/guides/good-restaurants-in-shillong",
   "status": 200,
-  "words": 1048,
+  "words": 1051,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17850,7 +17850,7 @@
  {
   "url": "/guides/group-booking-shillong",
   "status": 200,
-  "words": 1067,
+  "words": 1071,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -17958,7 +17958,7 @@
  {
   "url": "/guides/group-dining-shillong",
   "status": 200,
-  "words": 1041,
+  "words": 1045,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18039,7 +18039,7 @@
  {
   "url": "/guides/group-stay-shillong",
   "status": 200,
-  "words": 1593,
+  "words": 1601,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18135,7 +18135,7 @@
  {
   "url": "/guides/group-tour-cherrapunji",
   "status": 200,
-  "words": 1526,
+  "words": 1606,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18208,7 +18208,7 @@
  {
   "url": "/guides/group-tour-dawki",
   "status": 200,
-  "words": 1538,
+  "words": 1630,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18281,7 +18281,7 @@
  {
   "url": "/guides/group-tour-jowai",
   "status": 200,
-  "words": 1518,
+  "words": 1592,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18354,7 +18354,7 @@
  {
   "url": "/guides/group-tour-mawlynnong",
   "status": 200,
-  "words": 1535,
+  "words": 1624,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18427,7 +18427,7 @@
  {
   "url": "/guides/group-tour-meghalaya",
   "status": 200,
-  "words": 1509,
+  "words": 1517,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18508,7 +18508,7 @@
  {
   "url": "/guides/group-tour-nongjrong",
   "status": 200,
-  "words": 1502,
+  "words": 1510,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18589,7 +18589,7 @@
  {
   "url": "/guides/group-tour-package-cherrapunji",
   "status": 200,
-  "words": 1537,
+  "words": 1617,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18662,7 +18662,7 @@
  {
   "url": "/guides/group-tour-package-dawki",
   "status": 200,
-  "words": 1549,
+  "words": 1641,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18735,7 +18735,7 @@
  {
   "url": "/guides/group-tour-package-mawlynnong",
   "status": 200,
-  "words": 1546,
+  "words": 1635,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18808,7 +18808,7 @@
  {
   "url": "/guides/group-tour-package-shillong",
   "status": 200,
-  "words": 1520,
+  "words": 1528,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18889,7 +18889,7 @@
  {
   "url": "/guides/group-tour-shillong",
   "status": 200,
-  "words": 1509,
+  "words": 1517,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -18970,7 +18970,7 @@
  {
   "url": "/guides/group-tour-shnongpdeng",
   "status": 200,
-  "words": 1531,
+  "words": 1619,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19051,7 +19051,7 @@
  {
   "url": "/guides/guest-house-shillong",
   "status": 200,
-  "words": 1056,
+  "words": 1059,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19167,7 +19167,7 @@
  {
   "url": "/guides/guwahati-to-baghmara",
   "status": 200,
-  "words": 1533,
+  "words": 1752,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19175,7 +19175,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"hmara? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"mara? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -19248,7 +19248,7 @@
  {
   "url": "/guides/guwahati-to-bomdila",
   "status": 200,
-  "words": 1564,
+  "words": 1773,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19321,7 +19321,7 @@
  {
   "url": "/guides/guwahati-to-cherrapunji",
   "status": 200,
-  "words": 1530,
+  "words": 1745,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19329,7 +19329,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"punji? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"unji? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -19402,7 +19402,7 @@
  {
   "url": "/guides/guwahati-to-dawki",
   "status": 200,
-  "words": 1542,
+  "words": 1769,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19410,7 +19410,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Dawki? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"awki? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -19483,7 +19483,7 @@
  {
   "url": "/guides/guwahati-to-dzukou-valley",
   "status": 200,
-  "words": 1497,
+  "words": 1706,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19556,7 +19556,7 @@
  {
   "url": "/guides/guwahati-to-itanagar",
   "status": 200,
-  "words": 1511,
+  "words": 1720,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19629,7 +19629,7 @@
  {
   "url": "/guides/guwahati-to-jorhat",
   "status": 200,
-  "words": 1510,
+  "words": 1719,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19702,7 +19702,7 @@
  {
   "url": "/guides/guwahati-to-jowai",
   "status": 200,
-  "words": 1522,
+  "words": 1731,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19710,7 +19710,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"Jowai? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"owai? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -19783,7 +19783,7 @@
  {
   "url": "/guides/guwahati-to-kamakhya",
   "status": 200,
-  "words": 1510,
+  "words": 1719,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19856,7 +19856,7 @@
  {
   "url": "/guides/guwahati-to-kaziranga",
   "status": 200,
-  "words": 1536,
+  "words": 1745,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -19929,7 +19929,7 @@
  {
   "url": "/guides/guwahati-to-kohima",
   "status": 200,
-  "words": 1478,
+  "words": 1687,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20002,7 +20002,7 @@
  {
   "url": "/guides/guwahati-to-majuli",
   "status": 200,
-  "words": 1522,
+  "words": 1731,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20075,7 +20075,7 @@
  {
   "url": "/guides/guwahati-to-mawlynnong",
   "status": 200,
-  "words": 1539,
+  "words": 1763,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20083,7 +20083,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"nnong? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"nong? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -20156,7 +20156,7 @@
  {
   "url": "/guides/guwahati-to-mawsynram",
   "status": 200,
-  "words": 1531,
+  "words": 1747,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20164,7 +20164,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"ynram? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"nram? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -20237,7 +20237,7 @@
  {
   "url": "/guides/guwahati-to-meghalaya-road-trip",
   "status": 200,
-  "words": 1341,
+  "words": 1549,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20310,7 +20310,7 @@
  {
   "url": "/guides/guwahati-to-mon",
   "status": 200,
-  "words": 1442,
+  "words": 1651,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20383,7 +20383,7 @@
  {
   "url": "/guides/guwahati-to-nongstoin",
   "status": 200,
-  "words": 1509,
+  "words": 1718,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20391,7 +20391,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"stoin? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"toin? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -20464,7 +20464,7 @@
  {
   "url": "/guides/guwahati-to-pasighat",
   "status": 200,
-  "words": 1511,
+  "words": 1720,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20537,7 +20537,7 @@
  {
   "url": "/guides/guwahati-to-shillong",
   "status": 200,
-  "words": 1513,
+  "words": 1983,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20545,11 +20545,11 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"llong? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"long? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"stel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsApp. X Written by the XTSY t\""
+    "detail": "₹2400 — \"stel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsApp. What is the best time o\""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -20614,19 +20614,28 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 4,
+   "faqSchemaQuestions": 7,
    "questionHeadings": 4,
    "firstParagraphWords": 30,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
   },
-  "info": []
+  "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "11a"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "10a"
+   }
+  ]
  },
  {
   "url": "/guides/guwahati-to-shillong-transport",
   "status": 200,
-  "words": 1082,
+  "words": 1291,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20707,7 +20716,7 @@
  {
   "url": "/guides/guwahati-to-sivasagar",
   "status": 200,
-  "words": 1510,
+  "words": 1719,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20780,7 +20789,7 @@
  {
   "url": "/guides/guwahati-to-tawang",
   "status": 200,
-  "words": 1564,
+  "words": 1773,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20853,7 +20862,7 @@
  {
   "url": "/guides/guwahati-to-tezpur",
   "status": 200,
-  "words": 1510,
+  "words": 1719,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20926,7 +20935,7 @@
  {
   "url": "/guides/guwahati-to-tura",
   "status": 200,
-  "words": 1536,
+  "words": 1758,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -20934,7 +20943,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \" Tura? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"Tura? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -21007,7 +21016,7 @@
  {
   "url": "/guides/guwahati-to-williamnagar",
   "status": 200,
-  "words": 1509,
+  "words": 1718,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21015,7 +21024,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"nagar? + XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
+    "detail": "₹400 — \"agar? + − XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹400 and private rooms from ₹2,400. Book on WhatsA\""
    },
    {
     "rule": "price:king/private room",
@@ -21088,7 +21097,7 @@
  {
   "url": "/guides/guwahati-to-ziro",
   "status": 200,
-  "words": 1546,
+  "words": 1755,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21161,7 +21170,7 @@
  {
   "url": "/guides/healthy-food-restaurant-shillong",
   "status": 200,
-  "words": 1089,
+  "words": 1093,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21296,7 +21305,7 @@
  {
   "url": "/guides/homestay-in-cherrapunji",
   "status": 200,
-  "words": 1145,
+  "words": 1220,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21369,7 +21378,7 @@
  {
   "url": "/guides/homestay-in-dawki",
   "status": 200,
-  "words": 1101,
+  "words": 1188,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21442,7 +21451,7 @@
  {
   "url": "/guides/homestay-in-mawlynnong",
   "status": 200,
-  "words": 1087,
+  "words": 1171,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21515,7 +21524,7 @@
  {
   "url": "/guides/homestay-in-shillong-last-minute",
   "status": 200,
-  "words": 1145,
+  "words": 1150,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21543,7 +21552,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -21622,7 +21631,7 @@
  {
   "url": "/guides/homestay-in-shillong-now",
   "status": 200,
-  "words": 1143,
+  "words": 1148,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21650,7 +21659,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -21729,7 +21738,7 @@
  {
   "url": "/guides/homestay-in-shillong-this-weekend",
   "status": 200,
-  "words": 1145,
+  "words": 1150,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21757,7 +21766,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -21836,7 +21845,7 @@
  {
   "url": "/guides/homestay-in-shillong-today",
   "status": 200,
-  "words": 1143,
+  "words": 1148,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21864,7 +21873,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -21943,7 +21952,7 @@
  {
   "url": "/guides/homestay-in-shillong-tomorrow",
   "status": 200,
-  "words": 1143,
+  "words": 1148,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -21971,7 +21980,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -22050,7 +22059,7 @@
  {
   "url": "/guides/homestay-in-shillong-tonight",
   "status": 200,
-  "words": 1143,
+  "words": 1148,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22078,7 +22087,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -22157,7 +22166,7 @@
  {
   "url": "/guides/homestay-near-cherrapunji-airport",
   "status": 200,
-  "words": 1125,
+  "words": 1199,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22246,7 +22255,7 @@
  {
   "url": "/guides/homestay-near-guwahati-airport",
   "status": 200,
-  "words": 1123,
+  "words": 1191,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22335,7 +22344,7 @@
  {
   "url": "/guides/homestay-near-shillong-airport",
   "status": 200,
-  "words": 1142,
+  "words": 1147,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22363,7 +22372,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"+ Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + Yes — our S\""
+    "detail": "₹2400 — \" − Dorm beds at XTSY start at ₹400/night plus GST. Private rooms from ₹2,400. Do you have 24/7 check-in? + − Yes — our \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -22442,7 +22451,7 @@
  {
   "url": "/guides/homestay-shillong-city",
   "status": 200,
-  "words": 1014,
+  "words": 1017,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22550,7 +22559,7 @@
  {
   "url": "/guides/honeymoon-package-cherrapunji",
   "status": 200,
-  "words": 1492,
+  "words": 1572,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22623,7 +22632,7 @@
  {
   "url": "/guides/honeymoon-package-dawki",
   "status": 200,
-  "words": 1504,
+  "words": 1596,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22696,7 +22705,7 @@
  {
   "url": "/guides/honeymoon-package-jowai",
   "status": 200,
-  "words": 1484,
+  "words": 1558,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22769,7 +22778,7 @@
  {
   "url": "/guides/honeymoon-package-mawlynnong",
   "status": 200,
-  "words": 1501,
+  "words": 1590,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22842,7 +22851,7 @@
  {
   "url": "/guides/honeymoon-package-mawsynram",
   "status": 200,
-  "words": 1490,
+  "words": 1571,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -22923,7 +22932,7 @@
  {
   "url": "/guides/honeymoon-package-meghalaya",
   "status": 200,
-  "words": 1475,
+  "words": 1483,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23004,7 +23013,7 @@
  {
   "url": "/guides/honeymoon-package-nongjrong",
   "status": 200,
-  "words": 1468,
+  "words": 1476,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23085,7 +23094,7 @@
  {
   "url": "/guides/honeymoon-package-shillong",
   "status": 200,
-  "words": 1475,
+  "words": 1483,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23166,7 +23175,7 @@
  {
   "url": "/guides/honeymoon-package-shnongpdeng",
   "status": 200,
-  "words": 1497,
+  "words": 1585,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23247,7 +23256,7 @@
  {
   "url": "/guides/honeymoon-package-tura",
   "status": 200,
-  "words": 1498,
+  "words": 1583,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23320,7 +23329,7 @@
  {
   "url": "/guides/hospital-accommodation-shillong",
   "status": 200,
-  "words": 1015,
+  "words": 1018,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23436,7 +23445,7 @@
  {
   "url": "/guides/hostel-in-shillong-last-minute",
   "status": 200,
-  "words": 1242,
+  "words": 1247,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23548,7 +23557,7 @@
  {
   "url": "/guides/hostel-in-shillong-now",
   "status": 200,
-  "words": 1240,
+  "words": 1245,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23660,7 +23669,7 @@
  {
   "url": "/guides/hostel-in-shillong-this-weekend",
   "status": 200,
-  "words": 1244,
+  "words": 1249,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23772,7 +23781,7 @@
  {
   "url": "/guides/hostel-in-shillong-tomorrow",
   "status": 200,
-  "words": 1234,
+  "words": 1239,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23884,7 +23893,7 @@
  {
   "url": "/guides/hostel-in-shillong-tonight",
   "status": 200,
-  "words": 1234,
+  "words": 1239,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -23996,7 +24005,7 @@
  {
   "url": "/guides/hostel-near-iim-shillong",
   "status": 200,
-  "words": 1117,
+  "words": 1121,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24083,7 +24092,7 @@
  {
   "url": "/guides/hostel-near-nift-shillong",
   "status": 200,
-  "words": 1116,
+  "words": 1120,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24170,7 +24179,7 @@
  {
   "url": "/guides/hostel-near-police-bazar-shillong",
   "status": 200,
-  "words": 1256,
+  "words": 1261,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24282,7 +24291,7 @@
  {
   "url": "/guides/hostel-near-shillong-airport",
   "status": 200,
-  "words": 1263,
+  "words": 1268,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24394,7 +24403,7 @@
  {
   "url": "/guides/hostels-in-shillong-today",
   "status": 200,
-  "words": 1222,
+  "words": 1227,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24514,7 +24523,7 @@
  {
   "url": "/guides/hotel-near-iim-shillong",
   "status": 200,
-  "words": 1117,
+  "words": 1121,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24601,7 +24610,7 @@
  {
   "url": "/guides/hotel-near-nehu",
   "status": 200,
-  "words": 1104,
+  "words": 1108,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24688,7 +24697,7 @@
  {
   "url": "/guides/hotel-near-nift-shillong",
   "status": 200,
-  "words": 1116,
+  "words": 1120,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24775,7 +24784,7 @@
  {
   "url": "/guides/hotel-near-police-bazar",
   "status": 200,
-  "words": 1048,
+  "words": 1051,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -24895,7 +24904,7 @@
  {
   "url": "/guides/hotels-in-shillong-available-now",
   "status": 200,
-  "words": 1105,
+  "words": 1109,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -24927,7 +24936,7 @@
    },
    {
     "rule": "price:king/private room",
-    "detail": "₹2400 — \"y private room in Shillong tonight? + Our King Double Room starts at ₹2,400/night for two guests. This includes Wi-Fi, \""
+    "detail": "₹2400 — \" private room in Shillong tonight? + − Our King Double Room starts at ₹2,400/night for two guests. This includes Wi-Fi, \""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -25015,7 +25024,7 @@
  {
   "url": "/guides/how-to-reach-cherrapunji",
   "status": 200,
-  "words": 1339,
+  "words": 1553,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25088,7 +25097,7 @@
  {
   "url": "/guides/how-to-reach-dawki",
   "status": 200,
-  "words": 1345,
+  "words": 1571,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25161,7 +25170,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-bangalore",
   "status": 200,
-  "words": 1261,
+  "words": 1403,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25242,7 +25251,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-delhi",
   "status": 200,
-  "words": 1289,
+  "words": 1431,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25323,7 +25332,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-kolkata",
   "status": 200,
-  "words": 1264,
+  "words": 1406,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25404,7 +25413,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-mumbai",
   "status": 200,
-  "words": 1297,
+  "words": 1439,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25485,7 +25494,7 @@
  {
   "url": "/guides/how-to-reach-shillong",
   "status": 200,
-  "words": 1359,
+  "words": 1502,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25566,7 +25575,7 @@
  {
   "url": "/guides/indo-chinese-restaurant-shillong",
   "status": 200,
-  "words": 1087,
+  "words": 1091,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25647,7 +25656,7 @@
  {
   "url": "/guides/isabella-hostel-vs-xtsy",
   "status": 200,
-  "words": 1634,
+  "words": 1642,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25734,7 +25743,7 @@
  {
   "url": "/guides/italian-restaurant-shillong",
   "status": 200,
-  "words": 1092,
+  "words": 1096,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25815,7 +25824,7 @@
  {
   "url": "/guides/juices-and-shakes-shillong",
   "status": 200,
-  "words": 926,
+  "words": 928,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25896,7 +25905,7 @@
  {
   "url": "/guides/kayaking-in-meghalaya",
   "status": 200,
-  "words": 1018,
+  "words": 1160,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -25977,7 +25986,7 @@
  {
   "url": "/guides/kongthong-whistling-village",
   "status": 200,
-  "words": 1397,
+  "words": 1536,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26058,7 +26067,7 @@
  {
   "url": "/guides/krang-suri-falls-guide",
   "status": 200,
-  "words": 1272,
+  "words": 1479,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26140,7 +26149,7 @@
  {
   "url": "/guides/krang-suri-falls-meghalaya",
   "status": 200,
-  "words": 1417,
+  "words": 1810,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26210,7 +26219,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 2,
+   "faqSchemaQuestions": 5,
    "questionHeadings": 4,
    "firstParagraphWords": 65,
    "mentionsBrand": true,
@@ -26222,7 +26231,7 @@
  {
   "url": "/guides/laitlum-canyons-guide",
   "status": 200,
-  "words": 1260,
+  "words": 1466,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26304,7 +26313,7 @@
  {
   "url": "/guides/laitlum-canyons-shillong",
   "status": 200,
-  "words": 1365,
+  "words": 1762,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26374,7 +26383,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 2,
+   "faqSchemaQuestions": 5,
    "questionHeadings": 4,
    "firstParagraphWords": 63,
    "mentionsBrand": true,
@@ -26386,7 +26395,7 @@
  {
   "url": "/guides/late-night-food-shillong",
   "status": 200,
-  "words": 1080,
+  "words": 1084,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26467,7 +26476,7 @@
  {
   "url": "/guides/living-root-bridge-trek",
   "status": 200,
-  "words": 1330,
+  "words": 1547,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26549,7 +26558,7 @@
  {
   "url": "/guides/living-root-bridges-meghalaya",
   "status": 200,
-  "words": 2235,
+  "words": 2380,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26630,7 +26639,7 @@
  {
   "url": "/guides/long-stay-hostel-shillong",
   "status": 200,
-  "words": 1177,
+  "words": 1181,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26738,7 +26747,7 @@
  {
   "url": "/guides/lunch-in-shillong",
   "status": 200,
-  "words": 1080,
+  "words": 1084,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26819,7 +26828,7 @@
  {
   "url": "/guides/luxury-resorts-for-couples-shillong",
   "status": 200,
-  "words": 1062,
+  "words": 1066,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -26927,7 +26936,7 @@
  {
   "url": "/guides/luxury-stays-in-india",
   "status": 200,
-  "words": 1050,
+  "words": 1053,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27035,7 +27044,7 @@
  {
   "url": "/guides/manipur-tour-packages",
   "status": 200,
-  "words": 1292,
+  "words": 1498,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27108,7 +27117,7 @@
  {
   "url": "/guides/mawlynnong-cleanest-village",
   "status": 200,
-  "words": 1425,
+  "words": 1804,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27170,7 +27179,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 2,
+   "faqSchemaQuestions": 5,
    "questionHeadings": 6,
    "firstParagraphWords": 68,
    "mentionsBrand": true,
@@ -27182,7 +27191,7 @@
  {
   "url": "/guides/mawlynnong-guide",
   "status": 200,
-  "words": 1299,
+  "words": 1522,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27256,7 +27265,7 @@
  {
   "url": "/guides/mawphlang-sacred-forest",
   "status": 200,
-  "words": 1399,
+  "words": 1605,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27338,7 +27347,7 @@
  {
   "url": "/guides/mawsmai-cave-cherrapunji",
   "status": 200,
-  "words": 1338,
+  "words": 1551,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27412,7 +27421,7 @@
  {
   "url": "/guides/meghalaya-adventure-package",
   "status": 200,
-  "words": 1153,
+  "words": 1295,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27493,7 +27502,7 @@
  {
   "url": "/guides/meghalaya-backpacking-guide",
   "status": 200,
-  "words": 1430,
+  "words": 1571,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27501,7 +27510,7 @@
    },
    {
     "rule": "price:dorm \"from\" price",
-    "detail": "₹400 — \"? + Excellent! Meghalaya offers affordable accommodation (dorms from ₹400), budget-friendly local food, shared transpor\""
+    "detail": "₹400 — \" + − Excellent! Meghalaya offers affordable accommodation (dorms from ₹400), budget-friendly local food, shared transpor\""
    },
    {
     "rule": "price:dorm \"from\" price",
@@ -27684,7 +27693,7 @@
  {
   "url": "/guides/meghalaya-honeymoon-package",
   "status": 200,
-  "words": 1199,
+  "words": 1342,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27765,7 +27774,7 @@
  {
   "url": "/guides/meghalaya-in-april",
   "status": 200,
-  "words": 1300,
+  "words": 1442,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27854,7 +27863,7 @@
  {
   "url": "/guides/meghalaya-in-august",
   "status": 200,
-  "words": 1296,
+  "words": 1438,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -27943,7 +27952,7 @@
  {
   "url": "/guides/meghalaya-in-december",
   "status": 200,
-  "words": 1297,
+  "words": 1439,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28032,7 +28041,7 @@
  {
   "url": "/guides/meghalaya-in-february",
   "status": 200,
-  "words": 1302,
+  "words": 1444,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28121,7 +28130,7 @@
  {
   "url": "/guides/meghalaya-in-january",
   "status": 200,
-  "words": 1304,
+  "words": 1446,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28210,7 +28219,7 @@
  {
   "url": "/guides/meghalaya-in-july",
   "status": 200,
-  "words": 1299,
+  "words": 1441,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28299,7 +28308,7 @@
  {
   "url": "/guides/meghalaya-in-june",
   "status": 200,
-  "words": 1300,
+  "words": 1442,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28388,7 +28397,7 @@
  {
   "url": "/guides/meghalaya-in-march",
   "status": 200,
-  "words": 1299,
+  "words": 1441,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28477,7 +28486,7 @@
  {
   "url": "/guides/meghalaya-in-may",
   "status": 200,
-  "words": 1299,
+  "words": 1441,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28566,7 +28575,7 @@
  {
   "url": "/guides/meghalaya-in-november",
   "status": 200,
-  "words": 1294,
+  "words": 1436,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28655,7 +28664,7 @@
  {
   "url": "/guides/meghalaya-in-october",
   "status": 200,
-  "words": 1299,
+  "words": 1441,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28744,7 +28753,7 @@
  {
   "url": "/guides/meghalaya-in-september",
   "status": 200,
-  "words": 1297,
+  "words": 1439,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28833,7 +28842,7 @@
  {
   "url": "/guides/meghalaya-itinerary",
   "status": 200,
-  "words": 1616,
+  "words": 1758,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28914,7 +28923,7 @@
  {
   "url": "/guides/meghalaya-itinerary-planning",
   "status": 200,
-  "words": 1421,
+  "words": 1563,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -28995,7 +29004,7 @@
  {
   "url": "/guides/meghalaya-monsoon-travel-guide",
   "status": 200,
-  "words": 1345,
+  "words": 1487,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29076,7 +29085,7 @@
  {
   "url": "/guides/meghalaya-photo-gallery",
   "status": 200,
-  "words": 1001,
+  "words": 1060,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29126,7 +29135,7 @@
  {
   "url": "/guides/meghalaya-photography-tour",
   "status": 200,
-  "words": 1133,
+  "words": 1275,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29207,7 +29216,7 @@
  {
   "url": "/guides/meghalaya-road-trip-guide",
   "status": 200,
-  "words": 1419,
+  "words": 1561,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29288,7 +29297,7 @@
  {
   "url": "/guides/meghalaya-tour-package-3-days",
   "status": 200,
-  "words": 1156,
+  "words": 1299,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29369,7 +29378,7 @@
  {
   "url": "/guides/meghalaya-tour-package-5-days",
   "status": 200,
-  "words": 1179,
+  "words": 1322,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29450,7 +29459,7 @@
  {
   "url": "/guides/meghalaya-tour-package-7-days",
   "status": 200,
-  "words": 1220,
+  "words": 1363,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29531,7 +29540,7 @@
  {
   "url": "/guides/meghalaya-tour-packages-pillar",
   "status": 200,
-  "words": 1892,
+  "words": 2039,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29612,7 +29621,7 @@
  {
   "url": "/guides/meghalaya-travel-guide",
   "status": 200,
-  "words": 2312,
+  "words": 2456,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29701,7 +29710,7 @@
  {
   "url": "/guides/meghalaya-trip-cost",
   "status": 200,
-  "words": 1332,
+  "words": 1474,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29782,7 +29791,7 @@
  {
   "url": "/guides/meghalaya-trip-today",
   "status": 200,
-  "words": 1445,
+  "words": 1588,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -29979,8 +29988,12 @@
  {
   "url": "/guides/meghalaya-waterfalls",
   "status": 200,
-  "words": 1328,
+  "words": 1381,
   "findings": [
+   {
+    "rule": "seo:title > 60 chars",
+    "detail": "67: Waterfalls in Meghalaya: Nohkalikai, Seven Sisters & Elephant Falls"
+   },
    {
     "rule": "price:dorm \"from\" price",
     "detail": "₹400 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹400 /night · New Shillong Township, near IIM & N\""
@@ -30003,10 +30016,10 @@
    }
   ],
   "seo": {
-   "title": "Meghalaya Waterfalls: Nohkalikai & More | XTSY",
-   "titleLen": 46,
-   "desc": "The major Meghalaya waterfalls ranked by height and access: Nohkalikai, Seven Sisters, Elephant Falls and Krang Suri, with best season and entry details.",
-   "descLen": 153,
+   "title": "Waterfalls in Meghalaya: Nohkalikai, Seven Sisters & Elephant Falls",
+   "titleLen": 67,
+   "desc": "Waterfalls in Meghalaya near Shillong and Cherrapunji: Nohkalikai, Seven Sisters, Elephant Falls, Krang Suri and Wei Sawdong, with how to reach and best season.",
+   "descLen": 160,
    "canonical": "https://xtsy.one/guides/meghalaya-waterfalls",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -30031,7 +30044,7 @@
    ],
    "faqSchemaQuestions": 6,
    "questionHeadings": 8,
-   "firstParagraphWords": 20,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -30041,7 +30054,7 @@
  {
   "url": "/guides/mizoram-tour-packages",
   "status": 200,
-  "words": 1312,
+  "words": 1518,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30114,7 +30127,7 @@
  {
   "url": "/guides/monsoon-in-agartala",
   "status": 200,
-  "words": 1401,
+  "words": 1472,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30187,7 +30200,7 @@
  {
   "url": "/guides/monsoon-in-aizawl",
   "status": 200,
-  "words": 1422,
+  "words": 1490,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30260,7 +30273,7 @@
  {
   "url": "/guides/monsoon-in-bomdila",
   "status": 200,
-  "words": 1471,
+  "words": 1558,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30341,7 +30354,7 @@
  {
   "url": "/guides/monsoon-in-champhai",
   "status": 200,
-  "words": 1400,
+  "words": 1408,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30422,7 +30435,7 @@
  {
   "url": "/guides/monsoon-in-cherrapunji",
   "status": 200,
-  "words": 1419,
+  "words": 1499,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30495,7 +30508,7 @@
  {
   "url": "/guides/monsoon-in-dawki",
   "status": 200,
-  "words": 1431,
+  "words": 1523,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30568,7 +30581,7 @@
  {
   "url": "/guides/monsoon-in-dzukou-valley",
   "status": 200,
-  "words": 1446,
+  "words": 1527,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30649,7 +30662,7 @@
  {
   "url": "/guides/monsoon-in-guwahati",
   "status": 200,
-  "words": 1417,
+  "words": 1491,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30722,7 +30735,7 @@
  {
   "url": "/guides/monsoon-in-haflong",
   "status": 200,
-  "words": 1401,
+  "words": 1409,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30803,7 +30816,7 @@
  {
   "url": "/guides/monsoon-in-imphal",
   "status": 200,
-  "words": 1421,
+  "words": 1489,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30876,7 +30889,7 @@
  {
   "url": "/guides/monsoon-in-itanagar",
   "status": 200,
-  "words": 1418,
+  "words": 1426,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -30957,7 +30970,7 @@
  {
   "url": "/guides/monsoon-in-jorhat",
   "status": 200,
-  "words": 1401,
+  "words": 1409,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31038,7 +31051,7 @@
  {
   "url": "/guides/monsoon-in-jowai",
   "status": 200,
-  "words": 1411,
+  "words": 1485,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31111,7 +31124,7 @@
  {
   "url": "/guides/monsoon-in-kaziranga",
   "status": 200,
-  "words": 1430,
+  "words": 1515,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31184,7 +31197,7 @@
  {
   "url": "/guides/monsoon-in-kohima",
   "status": 200,
-  "words": 1427,
+  "words": 1509,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31257,7 +31270,7 @@
  {
   "url": "/guides/monsoon-in-loktak-lake",
   "status": 200,
-  "words": 1442,
+  "words": 1511,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31338,7 +31351,7 @@
  {
   "url": "/guides/monsoon-in-majuli",
   "status": 200,
-  "words": 1413,
+  "words": 1486,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31419,7 +31432,7 @@
  {
   "url": "/guides/monsoon-in-mawlynnong",
   "status": 200,
-  "words": 1428,
+  "words": 1517,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31492,7 +31505,7 @@
  {
   "url": "/guides/monsoon-in-mawsynram",
   "status": 200,
-  "words": 1417,
+  "words": 1498,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31573,7 +31586,7 @@
  {
   "url": "/guides/monsoon-in-mokokchung",
   "status": 200,
-  "words": 1388,
+  "words": 1396,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31654,7 +31667,7 @@
  {
   "url": "/guides/monsoon-in-nongjrong",
   "status": 200,
-  "words": 1395,
+  "words": 1403,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31735,7 +31748,7 @@
  {
   "url": "/guides/monsoon-in-pasighat",
   "status": 200,
-  "words": 1418,
+  "words": 1426,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31816,7 +31829,7 @@
  {
   "url": "/guides/monsoon-in-reiek",
   "status": 200,
-  "words": 1400,
+  "words": 1408,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31897,7 +31910,7 @@
  {
   "url": "/guides/monsoon-in-shillong",
   "status": 200,
-  "words": 1402,
+  "words": 1410,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -31978,7 +31991,7 @@
  {
   "url": "/guides/monsoon-in-shnongpdeng",
   "status": 200,
-  "words": 1424,
+  "words": 1512,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32059,7 +32072,7 @@
  {
   "url": "/guides/monsoon-in-tawang",
   "status": 200,
-  "words": 1474,
+  "words": 1561,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32132,7 +32145,7 @@
  {
   "url": "/guides/monsoon-in-tezpur",
   "status": 200,
-  "words": 1401,
+  "words": 1409,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32213,7 +32226,7 @@
  {
   "url": "/guides/monsoon-in-tura",
   "status": 200,
-  "words": 1425,
+  "words": 1510,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32286,7 +32299,7 @@
  {
   "url": "/guides/monsoon-in-unakoti",
   "status": 200,
-  "words": 1397,
+  "words": 1467,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32367,7 +32380,7 @@
  {
   "url": "/guides/monsoon-in-ziro",
   "status": 200,
-  "words": 1453,
+  "words": 1536,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32448,7 +32461,7 @@
  {
   "url": "/guides/multi-cuisine-restaurant-shillong",
   "status": 200,
-  "words": 942,
+  "words": 944,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32529,7 +32542,7 @@
  {
   "url": "/guides/nagaland-tour-packages",
   "status": 200,
-  "words": 1264,
+  "words": 1407,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32602,7 +32615,7 @@
  {
   "url": "/guides/nohkalikai-falls-guide",
   "status": 200,
-  "words": 1289,
+  "words": 1676,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32672,7 +32685,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
+   "faqSchemaQuestions": 6,
    "questionHeadings": 3,
    "firstParagraphWords": 68,
    "mentionsBrand": true,
@@ -32684,7 +32697,7 @@
  {
   "url": "/guides/nohkalikai-falls-meghalaya",
   "status": 200,
-  "words": 1588,
+  "words": 1801,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32766,7 +32779,7 @@
  {
   "url": "/guides/nongjrong-tour-package",
   "status": 200,
-  "words": 1118,
+  "words": 1260,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32847,7 +32860,7 @@
  {
   "url": "/guides/noodles-in-shillong",
   "status": 200,
-  "words": 1085,
+  "words": 1089,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -32928,7 +32941,7 @@
  {
   "url": "/guides/north-east-trip-guide",
   "status": 200,
-  "words": 1386,
+  "words": 1529,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33009,7 +33022,7 @@
  {
   "url": "/guides/north-indian-restaurant-shillong",
   "status": 200,
-  "words": 1099,
+  "words": 1103,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33090,7 +33103,7 @@
  {
   "url": "/guides/offbeat-meghalaya",
   "status": 200,
-  "words": 1343,
+  "words": 1486,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33171,7 +33184,7 @@
  {
   "url": "/guides/online-food-order-shillong",
   "status": 200,
-  "words": 1086,
+  "words": 1090,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33252,7 +33265,7 @@
  {
   "url": "/guides/outdoor-venue-shillong",
   "status": 200,
-  "words": 917,
+  "words": 920,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33333,7 +33346,7 @@
  {
   "url": "/guides/parent-stay-near-iim-shillong",
   "status": 200,
-  "words": 1118,
+  "words": 1122,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33420,7 +33433,7 @@
  {
   "url": "/guides/parent-stay-near-nehu",
   "status": 200,
-  "words": 1106,
+  "words": 1110,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33507,7 +33520,7 @@
  {
   "url": "/guides/parent-stay-near-nift-shillong",
   "status": 200,
-  "words": 1118,
+  "words": 1122,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33594,7 +33607,7 @@
  {
   "url": "/guides/party-catering-shillong",
   "status": 200,
-  "words": 1191,
+  "words": 1196,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33675,7 +33688,7 @@
  {
   "url": "/guides/party-food-order-shillong",
   "status": 200,
-  "words": 1042,
+  "words": 1046,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33756,7 +33769,7 @@
  {
   "url": "/guides/patient-attendant-stay-neigrihms",
   "status": 200,
-  "words": 1004,
+  "words": 1007,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33868,7 +33881,7 @@
  {
   "url": "/guides/patient-attendant-stay-neigrims",
   "status": 200,
-  "words": 1093,
+  "words": 1097,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -33955,7 +33968,7 @@
  {
   "url": "/guides/pet-friendly-restaurant-shillong",
   "status": 200,
-  "words": 1034,
+  "words": 1038,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34036,7 +34049,7 @@
  {
   "url": "/guides/places-to-eat-in-shillong",
   "status": 200,
-  "words": 1054,
+  "words": 1057,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34117,7 +34130,7 @@
  {
   "url": "/guides/places-to-visit-in-meghalaya",
   "status": 200,
-  "words": 1170,
+  "words": 1229,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34175,7 +34188,7 @@
  {
   "url": "/guides/places-to-visit-meghalaya",
   "status": 200,
-  "words": 1851,
+  "words": 1993,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34337,7 +34350,7 @@
  {
   "url": "/guides/pre-wedding-shoot-venue-shillong",
   "status": 200,
-  "words": 1059,
+  "words": 1063,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34418,7 +34431,7 @@
  {
   "url": "/guides/pure-veg-restaurant-shillong",
   "status": 200,
-  "words": 1088,
+  "words": 1092,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34499,7 +34512,7 @@
  {
   "url": "/guides/rainbow-falls-guide",
   "status": 200,
-  "words": 1284,
+  "words": 1501,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34581,7 +34594,7 @@
  {
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
-  "words": 1290,
+  "words": 1294,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34662,7 +34675,7 @@
  {
   "url": "/guides/restaurant-near-mlcu-shillong",
   "status": 200,
-  "words": 1273,
+  "words": 1277,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34743,7 +34756,7 @@
  {
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
-  "words": 1277,
+  "words": 1281,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34824,7 +34837,7 @@
  {
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
-  "words": 1297,
+  "words": 1301,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34905,7 +34918,7 @@
  {
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
-  "words": 1284,
+  "words": 1288,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -34986,7 +34999,7 @@
  {
   "url": "/guides/restaurants-in-new-shillong-township",
   "status": 200,
-  "words": 1095,
+  "words": 1099,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35067,7 +35080,7 @@
  {
   "url": "/guides/romantic-restaurant-shillong",
   "status": 200,
-  "words": 1050,
+  "words": 1054,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35148,7 +35161,7 @@
  {
   "url": "/guides/scooty-rental-shillong",
   "status": 200,
-  "words": 987,
+  "words": 1130,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35229,7 +35242,7 @@
  {
   "url": "/guides/self-drive-car-guwahati",
   "status": 200,
-  "words": 1131,
+  "words": 1340,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35302,7 +35315,7 @@
  {
   "url": "/guides/shillong-cherry-blossom-festival",
   "status": 200,
-  "words": 1437,
+  "words": 1443,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35416,7 +35429,7 @@
  {
   "url": "/guides/shillong-dormitory",
   "status": 200,
-  "words": 1112,
+  "words": 1145,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35484,10 +35497,10 @@
    }
   ],
   "seo": {
-   "title": "Dormitory in Shillong — Mixed & Female Dorms | XTSY",
-   "titleLen": 51,
-   "desc": "Book dormitory beds in Shillong from ₹400. Mixed & female-only dorms with lockers, hot showers, free WiFi. Best rated dorm stay in Meghalaya.",
-   "descLen": 141,
+   "title": "Dormitory in Shillong: Mixed & Women-Only Dorm Beds | XTSY",
+   "titleLen": 58,
+   "desc": "Dormitory in Shillong: 8-bed and 6-bed mixed dorms and a 4-bed women-only dorm in New Shillong Township. Lockers, reading lights, WiFi.",
+   "descLen": 135,
    "canonical": "https://xtsy.one/guides/shillong-dormitory",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -35536,7 +35549,7 @@
  {
   "url": "/guides/shillong-guide",
   "status": 200,
-  "words": 1285,
+  "words": 1427,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35617,7 +35630,7 @@
  {
   "url": "/guides/shillong-last-minute-stays",
   "status": 200,
-  "words": 1150,
+  "words": 1154,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35745,7 +35758,7 @@
  {
   "url": "/guides/shillong-peak-viewpoint",
   "status": 200,
-  "words": 1435,
+  "words": 1641,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35827,7 +35840,7 @@
  {
   "url": "/guides/shillong-stay-tonight",
   "status": 200,
-  "words": 1153,
+  "words": 1157,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -35975,7 +35988,7 @@
  {
   "url": "/guides/shillong-to-cherrapunji-road-trip",
   "status": 200,
-  "words": 1349,
+  "words": 1759,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36044,7 +36057,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
+   "faqSchemaQuestions": 6,
    "questionHeadings": 3,
    "firstParagraphWords": 70,
    "mentionsBrand": true,
@@ -36056,7 +36069,7 @@
  {
   "url": "/guides/shillong-to-dawki-trip",
   "status": 200,
-  "words": 1342,
+  "words": 1568,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36137,7 +36150,7 @@
  {
   "url": "/guides/shillong-to-nongjrong",
   "status": 200,
-  "words": 1271,
+  "words": 1413,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36218,7 +36231,7 @@
  {
   "url": "/guides/shillong-tour-package-2-days",
   "status": 200,
-  "words": 1104,
+  "words": 1246,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36299,7 +36312,7 @@
  {
   "url": "/guides/shillong-travel-guide",
   "status": 200,
-  "words": 1629,
+  "words": 1771,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36380,7 +36393,7 @@
  {
   "url": "/guides/shillong-vacation-planner",
   "status": 200,
-  "words": 1334,
+  "words": 1477,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36469,7 +36482,7 @@
  {
   "url": "/guides/shillong-weekend-trip",
   "status": 200,
-  "words": 1258,
+  "words": 1400,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36550,7 +36563,7 @@
  {
   "url": "/guides/shnongpdeng-camping",
   "status": 200,
-  "words": 1307,
+  "words": 1528,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36632,7 +36645,7 @@
  {
   "url": "/guides/shnongpdeng-camping-guide",
   "status": 200,
-  "words": 1357,
+  "words": 1579,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36713,7 +36726,7 @@
  {
   "url": "/guides/sikkim-tour-packages",
   "status": 200,
-  "words": 1315,
+  "words": 1524,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36786,7 +36799,7 @@
  {
   "url": "/guides/solo-travel-hostel-shillong",
   "status": 200,
-  "words": 2046,
+  "words": 2052,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36877,7 +36890,7 @@
  {
   "url": "/guides/solo-trip-meghalaya",
   "status": 200,
-  "words": 1387,
+  "words": 1530,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -36958,7 +36971,7 @@
  {
   "url": "/guides/south-indian-restaurant-shillong",
   "status": 200,
-  "words": 952,
+  "words": 954,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37039,7 +37052,7 @@
  {
   "url": "/guides/stargaze-hostel-vs-xtsy",
   "status": 200,
-  "words": 1561,
+  "words": 1569,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37126,7 +37139,7 @@
  {
   "url": "/guides/stay-near-iim-shillong",
   "status": 200,
-  "words": 1117,
+  "words": 1121,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37213,7 +37226,7 @@
  {
   "url": "/guides/stay-near-iit-guwahati",
   "status": 200,
-  "words": 1178,
+  "words": 1248,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37286,7 +37299,7 @@
  {
   "url": "/guides/stay-near-nehu",
   "status": 200,
-  "words": 1104,
+  "words": 1108,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37373,7 +37386,7 @@
  {
   "url": "/guides/stay-near-neigrims",
   "status": 200,
-  "words": 1091,
+  "words": 1095,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37460,7 +37473,7 @@
  {
   "url": "/guides/stay-near-nift-shillong",
   "status": 200,
-  "words": 1116,
+  "words": 1120,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37547,7 +37560,7 @@
  {
   "url": "/guides/stays-in-shillong",
   "status": 200,
-  "words": 1047,
+  "words": 1050,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -37679,7 +37692,7 @@
  {
   "url": "/guides/student-accommodation-near-iim-shillong",
   "status": 200,
-  "words": 1118,
+  "words": 1122,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37766,7 +37779,7 @@
  {
   "url": "/guides/student-accommodation-near-nehu",
   "status": 200,
-  "words": 1106,
+  "words": 1110,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37853,7 +37866,7 @@
  {
   "url": "/guides/student-accommodation-near-nift-shillong",
   "status": 200,
-  "words": 1118,
+  "words": 1122,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -37940,7 +37953,7 @@
  {
   "url": "/guides/suv-rental-shillong",
   "status": 200,
-  "words": 962,
+  "words": 1104,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38021,7 +38034,7 @@
  {
   "url": "/guides/tab-bistro-by-xtsy-restaurant",
   "status": 200,
-  "words": 1269,
+  "words": 1274,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38102,7 +38115,7 @@
  {
   "url": "/guides/takeaway-food-shillong",
   "status": 200,
-  "words": 1076,
+  "words": 1080,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38183,7 +38196,7 @@
  {
   "url": "/guides/tandoor-restaurant-shillong",
   "status": 200,
-  "words": 1055,
+  "words": 1059,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38264,7 +38277,7 @@
  {
   "url": "/guides/tandoori-dishes-in-shillong",
   "status": 200,
-  "words": 1081,
+  "words": 1085,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38345,7 +38358,7 @@
  {
   "url": "/guides/things-to-do-in-meghalaya",
   "status": 200,
-  "words": 2056,
+  "words": 2174,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38399,7 +38412,7 @@
  {
   "url": "/guides/things-to-do-meghalaya",
   "status": 200,
-  "words": 1795,
+  "words": 1942,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38480,7 +38493,7 @@
  {
   "url": "/guides/top-restaurants-in-shillong",
   "status": 200,
-  "words": 979,
+  "words": 982,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38561,7 +38574,7 @@
  {
   "url": "/guides/tour-operators-meghalaya",
   "status": 200,
-  "words": 1139,
+  "words": 1282,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38642,7 +38655,7 @@
  {
   "url": "/guides/tour-operators-shillong",
   "status": 200,
-  "words": 1105,
+  "words": 1247,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38727,7 +38740,7 @@
  {
   "url": "/guides/travel-agency-shillong",
   "status": 200,
-  "words": 1155,
+  "words": 1298,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38812,7 +38825,7 @@
  {
   "url": "/guides/trekking-in-meghalaya",
   "status": 200,
-  "words": 1565,
+  "words": 1707,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38893,7 +38906,7 @@
  {
   "url": "/guides/tripura-tour-packages",
   "status": 200,
-  "words": 1277,
+  "words": 1486,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -38966,7 +38979,7 @@
  {
   "url": "/guides/umiam-lake-shillong",
   "status": 200,
-  "words": 1277,
+  "words": 1667,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39036,7 +39049,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 2,
+   "faqSchemaQuestions": 5,
    "questionHeadings": 4,
    "firstParagraphWords": 63,
    "mentionsBrand": true,
@@ -39048,7 +39061,7 @@
  {
   "url": "/guides/unique-luxury-stay-india",
   "status": 200,
-  "words": 1087,
+  "words": 1090,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39156,7 +39169,7 @@
  {
   "url": "/guides/vegetarian-food-in-shillong",
   "status": 200,
-  "words": 1056,
+  "words": 1060,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39237,7 +39250,7 @@
  {
   "url": "/guides/waterfalls-in-meghalaya",
   "status": 200,
-  "words": 1822,
+  "words": 1969,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39318,7 +39331,7 @@
  {
   "url": "/guides/wedding-catering-services-shillong",
   "status": 200,
-  "words": 1220,
+  "words": 1225,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39399,7 +39412,7 @@
  {
   "url": "/guides/wedding-catering-shillong",
   "status": 200,
-  "words": 995,
+  "words": 998,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39480,7 +39493,7 @@
  {
   "url": "/guides/weekend-meghalaya-trip",
   "status": 200,
-  "words": 1214,
+  "words": 1356,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39569,7 +39582,7 @@
  {
   "url": "/guides/wei-sawdong-falls-guide",
   "status": 200,
-  "words": 1289,
+  "words": 1504,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39651,7 +39664,7 @@
  {
   "url": "/guides/wei-sawdong-falls-meghalaya",
   "status": 200,
-  "words": 1381,
+  "words": 1874,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39721,7 +39734,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 2,
+   "faqSchemaQuestions": 5,
    "questionHeadings": 4,
    "firstParagraphWords": 67,
    "mentionsBrand": true,
@@ -39733,7 +39746,7 @@
  {
   "url": "/guides/where-to-eat-in-shillong",
   "status": 200,
-  "words": 1069,
+  "words": 1073,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39814,7 +39827,7 @@
  {
   "url": "/guides/workation-aizawl",
   "status": 200,
-  "words": 1523,
+  "words": 1591,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39887,7 +39900,7 @@
  {
   "url": "/guides/workation-cherrapunji",
   "status": 200,
-  "words": 1342,
+  "words": 1414,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -39960,7 +39973,7 @@
  {
   "url": "/guides/workation-dawki",
   "status": 200,
-  "words": 1537,
+  "words": 1629,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40033,7 +40046,7 @@
  {
   "url": "/guides/workation-gangtok",
   "status": 200,
-  "words": 1528,
+  "words": 1596,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40106,7 +40119,7 @@
  {
   "url": "/guides/workation-guwahati",
   "status": 200,
-  "words": 1518,
+  "words": 1592,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40179,7 +40192,7 @@
  {
   "url": "/guides/workation-kaziranga",
   "status": 200,
-  "words": 1531,
+  "words": 1616,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40252,7 +40265,7 @@
  {
   "url": "/guides/workation-kohima",
   "status": 200,
-  "words": 1528,
+  "words": 1610,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40325,7 +40338,7 @@
  {
   "url": "/guides/workation-mawlynnong",
   "status": 200,
-  "words": 1534,
+  "words": 1623,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40398,7 +40411,7 @@
  {
   "url": "/guides/workation-pelling",
   "status": 200,
-  "words": 1469,
+  "words": 1537,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40572,7 +40585,7 @@
  {
   "url": "/guides/workation-tawang",
   "status": 200,
-  "words": 1382,
+  "words": 1461,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40645,7 +40658,7 @@
  {
   "url": "/guides/workation-ziro",
   "status": 200,
-  "words": 1479,
+  "words": 1562,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40732,7 +40745,7 @@
  {
   "url": "/guides/zion-backpackers-vs-xtsy",
   "status": 200,
-  "words": 1668,
+  "words": 1676,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40819,7 +40832,7 @@
  {
   "url": "/guides/zip-lining-meghalaya",
   "status": 200,
-  "words": 1001,
+  "words": 1143,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -40900,7 +40913,7 @@
  {
   "url": "/guides/zostel-vs-xtsy-shillong",
   "status": 200,
-  "words": 1058,
+  "words": 1060,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
@@ -45624,7 +45637,7 @@
  {
   "url": "/tours/shillong-tour-package",
   "status": 200,
-  "words": 834,
+  "words": 893,
   "findings": [
    {
     "rule": "price:dorm \"from\" price",
