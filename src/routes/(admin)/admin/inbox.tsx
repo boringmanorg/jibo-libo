@@ -3,7 +3,7 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { useServerFn } from '@tanstack/react-start';
 import { useState } from 'react';
 import { toast } from 'sonner';
-import { MessageCircle, Phone, Search } from 'lucide-react';
+import { MessageCircle, Phone, Search, ChevronDown, ChevronUp, ContactRound } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useConsoleScope, useConsoleProperty } from '@/admin/consoleScope';
 import { buildRouteHead } from '@/lib/seo-head';
@@ -11,7 +11,8 @@ import { listInbox, updateEnquiry } from '@/admin/consoleHome.functions';
 import { listOtaBookings, listSheetWriteIssues } from '@/admin/channel.functions';
 import { applyDateChangeRequest, declineDateChangeRequest, listDateChangeRequests } from '@/admin/bookingConsole.functions';
 import { SalesFolio } from '@/admin/components/SalesFolio';
-import { listSalesInvoices } from '@/admin/sales.functions';
+import { getSalesFolio, listSalesInvoices } from '@/admin/sales.functions';
+import { bookingLifecycle } from '@/admin/bookingLifecycle';
 import { Button } from '@/components/ui/button';
 import { listPmsEnquiries } from '@/admin/console.functions';
 import { PageHead, Panel, STATUS_LABEL, STATUS_STYLE, ago, dayMonth, inrWhole } from '@/admin/components/ConsoleBits';
@@ -91,7 +92,12 @@ function Enquiries() {
       ) : data.enquiries.length === 0 ? (
         <Panel><p className="text-[15px] text-xt-mute">{search ? `Nothing matches “${search}”.` : tab === 'new' ? 'No new enquiries. You’re all caught up.' : 'Nothing here yet.'}</p></Panel>
       ) : (
-        <ul className="space-y-3">{data.enquiries.map((e: any) => <EnquiryCard key={e.id} e={e} />)}</ul>
+        <div className="overflow-hidden rounded-lg border border-xt-line bg-background">
+          <div aria-hidden="true" className="hidden grid-cols-[minmax(0,1.5fr)_minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)_9rem] gap-4 border-b border-xt-line bg-xt-sand px-4 py-3 text-xs font-semibold uppercase text-xt-mute xl:grid">
+            <span>Guest / reference</span><span>Stay / guests</span><span>Invoice / received</span><span>Payment / balance</span><span className="text-right">Actions</span>
+          </div>
+          <ul className="divide-y divide-xt-line">{data.enquiries.map((e: any) => <EnquiryCard key={e.id} e={e} />)}</ul>
+        </div>
       )}
 
       {property !== 'XTSY-SHN-CAMP' && <DateChangeRequests />}
@@ -212,7 +218,14 @@ function OtaBookings() {
 
 function EnquiryCard({ e }: { e: any }) {
   const qc = useQueryClient();
+  const property = useConsoleProperty();
   const update = useServerFn(updateEnquiry);
+  const getFolio = useServerFn(getSalesFolio);
+  const hasFolio = (e.status === 'confirmed' || !!e.cancellation) && (e.kind === 'stay' || e.kind === 'camp');
+  const folio = useQuery({ queryKey: ['console', 'sales-folio', e.id], queryFn: () => getFolio({ data: { enquiryId: e.id } }), enabled: hasFolio });
+  const f = folio.data;
+  const paid = f?.payments.reduce((sum, p) => sum + p.amount, 0) ?? 0;
+  const state = f ? bookingLifecycle(f.status, f.invoice?.total ?? e.estimate_rupees, paid, f.cancellation, f.refunds.reduce((sum, r) => sum + r.amount, 0)) : null;
   const [note, setNote] = useState<string>(e.desk_note ?? '');
   const [open, setOpen] = useState(false);
   const m = useMutation({
@@ -223,33 +236,44 @@ function EnquiryCard({ e }: { e: any }) {
   const digits = String(e.guest_phone).replace(/\D/g, '');
   const wa = `https://wa.me/${digits.length === 10 ? `91${digits}` : digits}?text=${encodeURIComponent(`Hi ${e.guest_name.split(' ')[0]}, this is the XTSY desk about your enquiry ${e.reference}.`)}`;
   return (
-    <li className="rounded-[24px] border border-xt-line bg-white p-5">
-      <div className="flex flex-wrap items-start justify-between gap-3">
+    <li className="p-4">
+      <div className="grid min-w-0 grid-cols-2 items-start gap-4 xl:grid-cols-[minmax(0,1.5fr)_minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)_9rem]">
         <div className="min-w-0">
           <p className="flex flex-wrap items-center gap-2">
-            <span className="text-lg font-extrabold text-xt-ink">{e.guest_name}</span>
+            <span className="break-words text-base font-bold text-xt-ink">{e.guest_name}</span>
             <span className={cn('rounded-full px-2.5 py-0.5 text-xs font-bold', STATUS_STYLE[e.status])}>{e.cancellation ? 'Cancelled' : STATUS_LABEL[e.status]}</span>
-            <span className="rounded-full bg-xt-sand px-2.5 py-0.5 text-xs font-semibold text-xt-mute">{e.kind === 'camp' ? 'Shnonpedeng camp' : 'Hostel'}</span>
           </p>
-          <p className="mt-1 text-[15px] text-xt-ink">{dayMonth(e.check_in)} → {dayMonth(e.check_out)} · {e.guests} guest{e.guests === 1 ? '' : 's'} · <span className="font-semibold">{inrWhole(e.estimate_rupees)}</span></p>
-          <p className="text-sm text-xt-mute">{e.reference} · {e.guest_phone} · {ago(e.created_at)}</p>
+          <p className="mt-1 break-words text-xs text-xt-mute">{e.reference}</p>
+          <p className="break-words text-xs text-xt-mute">{e.guest_phone} · {ago(e.created_at)}</p>
         </div>
-        <div className="flex gap-2">
-          <a href={wa} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-full bg-xt-leaf px-4 text-sm font-bold text-white"><MessageCircle className="h-4 w-4" aria-hidden />WhatsApp</a>
-          <a href={`tel:${digits.length === 10 ? `+91${digits}` : `+${digits}`}`} aria-label={`Call ${e.guest_name}`} className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-xt-line"><Phone className="h-4 w-4" /></a>
+        <div className="min-w-0 text-sm">
+          <p className="font-semibold">{dayMonth(e.check_in)} → {dayMonth(e.check_out)}</p>
+          <p className="mt-1 text-xs text-xt-mute">{e.guests} guest{e.guests === 1 ? '' : 's'} · {e.kind === 'camp' ? 'Shnonpedeng camp' : 'Hostel'}</p>
+          <p className="mt-1 break-words text-xs text-xt-mute">{String(e.summary).split(' | ')[0]}</p>
+        </div>
+        <dl className="min-w-0 space-y-1 text-sm tabular-nums">
+          <div><dt className="text-xs text-xt-mute">{f?.invoice ? 'Invoiced' : 'Quoted'}</dt><dd className="break-words font-semibold">{inrWhole(f?.invoice?.total ?? e.estimate_rupees)}</dd></div>
+          {hasFolio && <div><dt className="inline text-xs text-xt-mute">Received </dt><dd className="inline font-semibold">{f ? inrWhole(paid) : folio.error ? 'Unavailable' : '…'}</dd></div>}
+          {f?.invoice && <Button asChild variant="link" className="h-auto min-h-12 max-w-full justify-start whitespace-normal p-0 text-left text-xs"><Link to="/admin/sales-invoices/$id" params={{ id: f.invoice.id }}>{f.invoice.number}</Link></Button>}
+        </dl>
+        <div className="min-w-0 text-sm">
+          {hasFolio ? <><p className={cn('text-xs font-semibold', state && !state.balance && !state.refundDue ? 'text-xt-pine' : 'text-xt-crimson')}>{state?.paymentStatus ?? (folio.error ? 'Payment unavailable' : 'Loading payment…')}</p>{state && <dl className="mt-1"><dt className="text-xs text-xt-mute">{state.cancelled ? 'Refund pending' : 'Balance due'}</dt><dd className="break-words font-bold tabular-nums">{inrWhole(state.cancelled ? state.refundDue : state.balance)}</dd></dl>}</> : <p className="text-xs text-xt-mute">Not confirmed</p>}
+        </div>
+        <div className="col-span-2 flex flex-wrap items-center gap-1 xl:col-span-1 xl:justify-end">
+          <Button asChild variant="ghost" size="icon" className="h-12 w-12 text-xt-pine"><a href={wa} target="_blank" rel="noreferrer" aria-label={`WhatsApp ${e.guest_name}`} title="WhatsApp"><MessageCircle aria-hidden /></a></Button>
+          <Button asChild variant="ghost" size="icon" className="h-12 w-12"><a href={`tel:${digits.length === 10 ? `+91${digits}` : `+${digits}`}`} aria-label={`Call ${e.guest_name}`} title="Call"><Phone aria-hidden /></a></Button>
+          {hasFolio && digits.length >= 10 && <Button asChild variant="ghost" size="icon" className="h-12 w-12"><Link to="/admin/guest-folio/$key" params={{ key: digits.slice(-10) }} search={property ? { property } : {}} aria-label={`Guest folio for ${e.guest_name}`} title="Guest folio"><ContactRound aria-hidden /></Link></Button>}
+          <Button type="button" variant="outline" onClick={() => setOpen((v) => !v)} aria-expanded={open} aria-controls={`sales-details-${e.id}`} className="min-h-12 xl:w-full">{open ? <ChevronUp aria-hidden /> : <ChevronDown aria-hidden />}{open ? 'Close' : 'Manage'}</Button>
         </div>
       </div>
-      <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mt-3 text-sm font-semibold text-xt-crimson">{open ? 'Hide details' : 'Show details'}</button>
       {open && (
-        <div className="mt-3 space-y-3">
+        <div id={`sales-details-${e.id}`} className="mt-4 space-y-3 border-t border-xt-line pt-4">
           <p className="whitespace-pre-line rounded-2xl bg-xt-sand p-4 text-sm text-xt-ink">{String(e.summary).split(' | ').join('\n')}</p>
           <label className="block text-sm font-semibold text-xt-ink">Desk note
             <textarea value={note} onChange={(ev) => setNote(ev.target.value)} className="mt-1 h-20 w-full rounded-2xl border border-xt-line p-3 text-base font-normal" />
           </label>
-          <button type="button" disabled={m.isPending || note === (e.desk_note ?? '')} onClick={() => m.mutate({ note })} className="min-h-11 rounded-full border border-xt-ink px-4 text-sm font-bold disabled:opacity-40">Save note</button>
-        </div>
-      )}
-      {(e.status === 'confirmed' || e.cancellation) && (e.kind === 'stay' || e.kind === 'camp') && <SalesFolio e={e} />}
+          <Button type="button" variant="outline" disabled={m.isPending || note === (e.desk_note ?? '')} onClick={() => m.mutate({ note })} className="min-h-12">Save note</Button>
+      {hasFolio && <SalesFolio e={e} />}
       <div className="mt-4 flex flex-wrap gap-2 border-t border-xt-line pt-4">
         {!e.cancellation && (['contacted', 'confirmed', 'lost', 'new'] as Status[]).filter((s) => s !== e.status && (e.status !== 'confirmed' || s === 'confirmed')).map((s) => (
           <Button key={s} type="button" variant="outline" disabled={m.isPending} onClick={() => m.mutate({ status: s })}
@@ -258,6 +282,8 @@ function EnquiryCard({ e }: { e: any }) {
           </Button>
         ))}
       </div>
+        </div>
+      )}
     </li>
   );
 }
