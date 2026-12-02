@@ -83,7 +83,7 @@ async function approvedSheet(request: Request): Promise<{ client: any; link: { i
   if (!link.data || link.data.status === 'revoked') return json({ error: 'Unauthorized' }, 401);
   if (link.data.status !== 'active') return json({ status: 'waiting-for-approval', detail: 'Approve this sheet’s pairing code in the XTSY console (Stays).' }, 403);
   try {
-    if (await availabilityFrozen(client)) return json({ status: 'availability-frozen', detail: FROZEN_AVAILABILITY_MESSAGE }, 423);
+    if (await availabilityFrozen(client as never)) return json({ status: 'availability-frozen', detail: FROZEN_AVAILABILITY_MESSAGE }, 423);
   } catch {
     return json({ error: 'Could not verify the availability lock' }, 503);
   }

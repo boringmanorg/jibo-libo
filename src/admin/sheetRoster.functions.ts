@@ -7,7 +7,7 @@ import { assertAvailabilityWritable } from '@/booking/availabilityLock.server';
 export const refreshSheetGuestRoster = createServerFn({ method: 'POST' })
   .middleware([requirePropertyAdmin])
   .handler(async ({ context }) => {
-    await assertAvailabilityWritable(context.supabase);
+    await assertAvailabilityWritable(context.supabase as never);
     const key = process.env['GOOGLE_SHEETS_API_KEY'];
     const gatewayKey = process.env['LOVABLE_API_KEY'];
     if (!key || !gatewayKey) throw new Error('Connect Google Sheets before refreshing guest notes.');
