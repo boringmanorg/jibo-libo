@@ -1,5 +1,10 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Console reset and availability lock — 2 December 2026
+- [ ] Clean the console after the owner selects which operational records to remove; preserve Sheet availability and property configuration. Blocked on cleanup scope.
+- [ ] Lock current Sheet availability after the owner chooses frozen saved counts or continued Sheet-only updates. Blocked on lock meaning.
+- Keep the upcoming Book now flow and PMS/channel-manager activation outside this reset; do not enable external writes.
+
 ## Console UI & booking intelligence — 29 November 2026
 - [x] Today: quick-action bar, In-house KPI, 14-night booking intelligence (sold out / selling fast / quiet soon) with room-by-night heat map.
 - [x] Guest Folio: filter chips (balance due, repeat guests, not invoiced).
