@@ -12,6 +12,7 @@ import { closureFromRow, type ClosureRow } from '@/booking/consoleClosures';
 import { addDays, todayInIndia, type IsoDate } from '@/booking/dates';
 import type { SheetAvailability } from '@/booking/sheetAvailability';
 import { otaHolds } from '@/booking/channel/zimmerstackPlan';
+import { availabilityFrozen } from '@/booking/availabilityLock.server';
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 type Ctx = { supabase: any; userId: string; isSuperAdmin: boolean };
@@ -56,9 +57,9 @@ export const getInventoryCalendar = createServerFn({ method: 'POST' })
     const ctx = context as Ctx;
     const start = data.start as IsoDate;
     const end = addDays(start, data.days);
-    const [{ sheet, syncedAt }, closures] = await Promise.all([loadSheet(ctx, start, end), loadClosures(ctx, start, addDays(end, -1))]);
+    const [{ sheet, syncedAt }, closures, frozen] = await Promise.all([loadSheet(ctx, start, end), loadClosures(ctx, start, addDays(end, -1)), availabilityFrozen(ctx.supabase)]);
     const ota = await loadOtaHolds(ctx, sheet);
-    return { start, days: data.days, today: todayInIndia(new Date()), sheetSyncedAt: syncedAt, rows: buildCalendar(start, data.days, sheet, closures, undefined, ota).filter((r) => ctx.isSuperAdmin || r.propertyId === HOSTEL_ID) };
+    return { start, days: data.days, today: todayInIndia(new Date()), sheetSyncedAt: syncedAt, availabilityFrozen: frozen, rows: buildCalendar(start, data.days, sheet, closures, undefined, ota).filter((r) => ctx.isSuperAdmin || r.propertyId === HOSTEL_ID) };
   });
 
 export const getTodaySummary = createServerFn({ method: 'GET' })

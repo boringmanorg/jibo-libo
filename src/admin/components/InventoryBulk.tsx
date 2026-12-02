@@ -62,7 +62,7 @@ export function InventoryBulk() {
     <div className="space-y-6">
       <div className="flex flex-wrap items-end gap-3">
         <div className="min-w-60 flex-1"><p className="py-3 font-semibold">{property.name}</p></div>
-        <Button className="min-h-12" onClick={() => syncM.mutate()} disabled={syncM.isPending}>{syncM.isPending ? 'Syncing…' : 'Sync rooms with PMS'}</Button>
+        <Button className="min-h-12" onClick={() => syncM.mutate()} disabled={syncM.isPending || data.availabilityFrozen}>{syncM.isPending ? 'Syncing…' : 'Sync rooms with PMS'}</Button>
       </div>
 
       <Card><CardHeader><CardTitle>Room types</CardTitle></CardHeader><CardContent>
@@ -73,10 +73,11 @@ export function InventoryBulk() {
 
       {access === 'admin' && propertyId === 'XTSY-SHL-HOSTEL' && <RateOverrides />}
 
-      <SheetLinks syncedAt={data.sheetSyncedAt} />
+      <SheetLinks syncedAt={data.sheetSyncedAt} frozen={data.availabilityFrozen} />
 
       <Card><CardHeader><CardTitle>Bulk block or open dates</CardTitle></CardHeader><CardContent className="space-y-4">
-        <p className="text-sm text-muted-foreground">Blocks show on the guest booking page (/book) straight away: blocked nights read “Full”, and guests can’t pick more beds or rooms than are left.</p>
+        <p className="text-sm text-muted-foreground">{data.availabilityFrozen ? 'Saved availability is frozen. Sheet updates, room blocks and openings are paused until the new booking system is ready.' : 'Blocks show on the guest booking page (/book) straight away: blocked nights read “Full”, and guests can’t pick more beds or rooms than are left.'}</p>
+        <fieldset disabled={data.availabilityFrozen} className="space-y-4 disabled:opacity-60">
         <div className="grid gap-3 md:grid-cols-5">
           <div><Label htmlFor="unit">Room</Label><select id="unit" className={selectCls} value={chosen} onChange={(e) => { setUnit(e.target.value); setCount(''); }}>
             <option value={WHOLE_PROPERTY}>Whole property: every {property.propertyId === 'XTSY-SHL-HOSTEL' ? 'room, including Experience by XTSY,' : 'tent'} at {property.name}</option>
@@ -101,6 +102,7 @@ export function InventoryBulk() {
                 <Button variant="ghost" className="min-h-12" onClick={async () => { await remove({ data: { id: o.id } }); refresh(); }}>Remove</Button></span>
             </li>))}</ul>
         )}
+        </fieldset>
       </CardContent></Card>
 
       <Card><CardHeader><CardTitle>Check availability</CardTitle></CardHeader><CardContent className="space-y-4">
@@ -123,7 +125,7 @@ export function InventoryBulk() {
 }
 
 /** Google Sheet connection: approve the pairing code the sheet shows, see the last sync, disconnect. */
-function SheetLinks({ syncedAt }: { syncedAt: string | null }) {
+function SheetLinks({ syncedAt, frozen }: { syncedAt: string | null; frozen: boolean }) {
   const qc = useQueryClient();
   const list = useServerFn(listSheetLinks);
   const set = useServerFn(setSheetLink);
@@ -138,7 +140,7 @@ function SheetLinks({ syncedAt }: { syncedAt: string | null }) {
   const links = q.data?.links ?? [];
   return (
     <Card><CardHeader><CardTitle>Availability from your Google Sheet</CardTitle></CardHeader><CardContent className="space-y-4 text-sm">
-      <p>{syncedAt ? <>Last received <span className="font-semibold">{when(syncedAt)}</span>.</> : 'Not connected yet.'} Every change you save in the sheet is published at the next minute, when every open booking page updates together. Only room numbers, dates and counts are sent; the sheet is never written to.</p>
+      <p>{syncedAt ? <>Last received <span className="font-semibold">{when(syncedAt)}</span>.</> : 'Not connected yet.'} {frozen ? 'Saved snapshot frozen — new Sheet updates are not accepted.' : 'New Sheet counts appear when the saved snapshot updates.'}</p>
       {!q.data?.ready && q.data && <p className="text-muted-foreground">Connections appear once this update’s database change has run.</p>}
       {links.length === 0 && q.data?.ready && <p className="text-muted-foreground">In the sheet, choose XTSY → Connect to xtsy.one. A pairing code appears there and here; approve it to connect. No password is needed.</p>}
       <ul className="divide-y divide-border">

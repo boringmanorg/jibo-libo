@@ -11,6 +11,7 @@ import { assertPropertyScope, HOSTEL_ID } from './consoleScope';
 import { staticTableSlots } from './slots';
 import { closedUnits, closureFromRow, type ClosureRow } from '@/booking/consoleClosures';
 import { stayNights } from '@/booking/dates';
+import { availabilityFrozen, assertAvailabilityWritable } from '@/booking/availabilityLock.server';
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 type Ctx = { supabase: any; userId: string; isSuperAdmin: boolean; access?: { propertyId: string; role: 'super' | 'property_admin' | 'front_desk' }[] };
@@ -54,16 +55,18 @@ export const getConsoleOverview = createServerFn({ method: 'GET' })
   .handler(async ({ context }) => {
     const ctx = context as Ctx;
     const { cfg } = await endpoint();
-    const [s, inv, tables, log, sheet] = await Promise.all([
+    const [s, inv, tables, log, sheet, frozen] = await Promise.all([
       settings(ctx),
       ctx.supabase.from('console_inventory_overrides').select('*').order('start_date'),
       ctx.supabase.from('console_table_overrides').select('*').order('service_date'),
       ctx.supabase.from('console_audit_log').select('*').order('created_at', { ascending: false }).limit(25),
       // Last time the Google Sheet sent availability (the table exists once migration 0018 has run).
       ctx.supabase.from('be_sheet_availability').select('synced_at').order('synced_at', { ascending: false }).limit(1),
+      availabilityFrozen(ctx.supabase),
     ]);
     return {
       settings: s,
+      availabilityFrozen: frozen,
       secretsConfigured: Boolean(cfg),
       accessScope: ctx.isSuperAdmin ? 'super' as const : 'hostel' as const,
       properties: PMS_PROPERTIES.filter((p) => ctx.isSuperAdmin || p.propertyId === HOSTEL_ID).map((p) => ({
@@ -148,6 +151,7 @@ export const saveInventoryOverride = createServerFn({ method: 'POST' })
   .handler(async ({ data, context }) => {
     const ctx = context as Ctx;
     assertPropertyScope(ctx.isSuperAdmin, data.propertyId);
+    await assertAvailabilityWritable(ctx.supabase);
     const property = findProperty(data.propertyId);
     if (!property) throw new Error('Unknown property');
     if (data.endDate < data.startDate) throw new Error('End date is before start date');
@@ -191,6 +195,7 @@ export const deleteInventoryOverride = createServerFn({ method: 'POST' })
   .inputValidator(z.object({ id: z.string().uuid() }))
   .handler(async ({ data, context }) => {
     const ctx = context as Ctx;
+    await assertAvailabilityWritable(ctx.supabase);
     const { data: row } = await ctx.supabase.from('console_inventory_overrides').select('property_id,unit_type_id,start_date,end_date').eq('id', data.id).maybeSingle();
     await ctx.supabase.from('console_inventory_overrides').delete().eq('id', data.id);
     await audit(ctx, 'inventory.remove', data);
@@ -202,6 +207,7 @@ export const syncRoomsNow = createServerFn({ method: 'POST' })
   .middleware([requirePropertyAdmin])
   .handler(async ({ context }) => {
     const ctx = context as Ctx;
+    await assertAvailabilityWritable(ctx.supabase);
     const s = await settings(ctx);
     const { cfg, saasRequest } = await endpoint();
     if (!s.pms_enabled || !cfg) return { ok: false, message: 'PMS connection is off. Showing your current room list.' };

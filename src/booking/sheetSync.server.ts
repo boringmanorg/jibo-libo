@@ -13,6 +13,7 @@
 import { createHash, randomBytes, randomInt } from 'node:crypto';
 import { z } from 'zod';
 import { aggregateSheet } from './sheetAvailability';
+import { availabilityFrozen, FROZEN_AVAILABILITY_MESSAGE } from './availabilityLock.server';
 
 const MAX_BODY_BYTES = 1_000_000;
 const PAIR_TTL_MS = 30 * 60_000;
@@ -81,6 +82,11 @@ async function approvedSheet(request: Request): Promise<{ client: any; link: { i
   if (link.data) link.data.writes_since ??= null;
   if (!link.data || link.data.status === 'revoked') return json({ error: 'Unauthorized' }, 401);
   if (link.data.status !== 'active') return json({ status: 'waiting-for-approval', detail: 'Approve this sheet’s pairing code in the XTSY console (Stays).' }, 403);
+  try {
+    if (await availabilityFrozen(client)) return json({ status: 'availability-frozen', detail: FROZEN_AVAILABILITY_MESSAGE }, 423);
+  } catch {
+    return json({ error: 'Could not verify the availability lock' }, 503);
+  }
   return { client, link: link.data };
 }
 

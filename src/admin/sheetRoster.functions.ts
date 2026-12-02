@@ -1,11 +1,13 @@
 import { createServerFn } from '@tanstack/react-start';
 import { requirePropertyAdmin } from './adminAuth';
 import { parseRosterGrid } from './sheetRosterValues';
+import { assertAvailabilityWritable } from '@/booking/availabilityLock.server';
 
 /** Explicit staff action only: read the owner's fixed Sheet, never write to Google. */
 export const refreshSheetGuestRoster = createServerFn({ method: 'POST' })
   .middleware([requirePropertyAdmin])
   .handler(async ({ context }) => {
+    await assertAvailabilityWritable(context.supabase);
     const key = process.env['GOOGLE_SHEETS_API_KEY'];
     const gatewayKey = process.env['LOVABLE_API_KEY'];
     if (!key || !gatewayKey) throw new Error('Connect Google Sheets before refreshing guest notes.');

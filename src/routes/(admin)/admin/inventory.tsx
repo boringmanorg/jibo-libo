@@ -66,7 +66,7 @@ function InventoryDays() {
   const [picked, setPicked] = useState<{ row: CalendarRow; cell: CalendarCell } | null>(null);
   const rows = (data?.rows ?? []).filter((r) => !property || r.propertyId === property);
   return <div className="space-y-4">
-    <PageHead title="Inventory" sub="Day by day: what /book offers each night after console blocks and OTA holds.">{data && <SheetChip syncedAt={data.sheetSyncedAt} />}</PageHead>
+    <PageHead title="Inventory" sub={data?.availabilityFrozen ? 'Frozen Sheet snapshot · room blocks and openings are paused.' : 'Day by day: what /book offers each night after console blocks and OTA holds.'}>{data && <SheetChip syncedAt={data.sheetSyncedAt} />}</PageHead>
     <DateRangeBar fallback="next7" future />
     {error && <p className="text-destructive">Could not load inventory. {(error as Error).message}</p>}
     {!data ? <p className="text-muted-foreground">Loading…</p> : nights.map((night, i) => {
@@ -85,7 +85,7 @@ function InventoryDays() {
           </button></li>; })}</ul>
       </details>;
     })}
-    {picked && <NightPanel row={picked.row} cell={picked.cell} onClose={() => setPicked(null)} />}
+    {picked && <NightPanel row={picked.row} cell={picked.cell} frozen={data?.availabilityFrozen ?? true} onClose={() => setPicked(null)} />}
   </div>;
 }
 
@@ -116,7 +116,7 @@ function InventoryGrid() {
 
   return (
     <div>
-      <PageHead title="Inventory" sub="What /book offers each night: your Google Sheet’s numbers, less any blocks set here.">
+      <PageHead title="Inventory" sub={data?.availabilityFrozen ? 'Frozen Sheet snapshot · room blocks and openings are paused.' : 'What /book offers each night: your Google Sheet’s numbers, less any blocks set here.'}>
         {data && <SheetChip syncedAt={data.sheetSyncedAt} />}
       </PageHead>
 
@@ -190,9 +190,9 @@ function InventoryGrid() {
           </table>
         </div>
       )}
-      <p className="mt-3 text-sm text-xt-mute">Hostel numbers come from your Google Sheet (read only). To change how many beds a night starts with, edit the sheet; to hold some back from /book, tap a night and block it here.</p>
+      <p className="mt-3 text-sm text-xt-mute">{data?.availabilityFrozen ? 'Saved Sheet counts are locked until the new booking system is ready. New Sheet updates and console availability edits are paused.' : 'Hostel numbers come from your Google Sheet (read only). To change how many beds a night starts with, edit the sheet; to hold some back from /book, tap a night and block it here.'}</p>
 
-      {picked && <NightPanel row={picked.row} cell={picked.cell} onClose={() => setPicked(null)} />}
+      {picked && <NightPanel row={picked.row} cell={picked.cell} frozen={data?.availabilityFrozen ?? true} onClose={() => setPicked(null)} />}
     </div>
   );
 }
@@ -208,7 +208,7 @@ function Legend() {
   );
 }
 
-function NightPanel({ row, cell, onClose }: { row: CalendarRow; cell: CalendarCell; onClose: () => void }) {
+function NightPanel({ row, cell, frozen, onClose }: { row: CalendarRow; cell: CalendarCell; frozen: boolean; onClose: () => void }) {
   const qc = useQueryClient();
   const save = useServerFn(saveInventoryOverride);
   const [count, setCount] = useState('');
@@ -238,7 +238,8 @@ function NightPanel({ row, cell, onClose }: { row: CalendarRow; cell: CalendarCe
         </dl>
         {guestProperty && <div className="mt-5 border-t border-xt-line pt-4"><GuestMovements day={cell.night} propertyId={guestProperty} roomTypeId={row.id} /></div>}
         {cell.sheetMissing && <p className="mt-3 text-sm text-xt-mute">Your sheet has no number for this night, so /book doesn’t offer it. Add the month or the number in the sheet.</p>}
-        <div className="mt-5 space-y-3">
+        {frozen && <p className="mt-4 text-sm text-muted-foreground">Saved availability is frozen until the new booking system is ready.</p>}
+        <fieldset disabled={frozen} className="mt-5 space-y-3 disabled:opacity-60">
           <button type="button" disabled={m.isPending || cell.free === 0} onClick={() => m.mutate({ state: 'blocked' })} className="min-h-12 w-full rounded-full bg-xt-crimson font-bold text-white disabled:opacity-40">Block all for this night</button>
           {row.total > 1 && (
             <div className="flex gap-2">
@@ -248,7 +249,7 @@ function NightPanel({ row, cell, onClose }: { row: CalendarRow; cell: CalendarCe
             </div>
           )}
           {cell.closed > 0 && <button type="button" disabled={m.isPending} onClick={() => m.mutate({ state: 'open' })} className="min-h-12 w-full rounded-full bg-xt-ink font-bold text-xt-sand disabled:opacity-40">Reopen this night</button>}
-        </div>
+        </fieldset>
         {priceable && <NightPrice roomTypeId={row.id} night={cell.night} onDone={onClose} />}
         <p className="mt-4 text-xs text-xt-mute">For several nights or the whole property, use Bulk edit & rates.</p>
       </div>

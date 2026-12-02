@@ -1,8 +1,8 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
 ## Console reset and availability lock — 2 December 2026
-- [ ] Clean the console after the owner selects which operational records to remove; preserve Sheet availability and property configuration. Blocked on cleanup scope.
-- [ ] Lock current Sheet availability after the owner chooses frozen saved counts or continued Sheet-only updates. Blocked on lock meaning.
+- [ ] Clear all operational booking/guest records; preserve Sheet availability and property configuration. Reset executed; verify empty records.
+- [ ] Freeze currently saved Sheet availability until the new booking system is ready; reject Sheet updates and console inventory changes.
 - Keep the upcoming Book now flow and PMS/channel-manager activation outside this reset; do not enable external writes.
 
 ## Console UI & booking intelligence — 29 November 2026
