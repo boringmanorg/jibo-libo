@@ -23,8 +23,16 @@ describe('approved dorm quotes', () => {
       [{ name: 'Bed in 8-Bed Mixed Dormitory', quantity: 1, kind: 'dorm', capacity: 8 }], 1).total).toBe(400);
   });
 });
-describe('published hostel times', () => {
-  it('checks in at 11 AM', () => expect(HOSTEL_POLICIES.checkIn).toBe('11 AM'));
-  it('checks out strictly at 10 AM', () => expect(HOSTEL_POLICIES.checkOut).toBe('10 AM'));
+describe('published hostel times (owner, 3 Dec 2026: same as ZimmerStack)', () => {
+  it('checks in at 12 PM', () => expect(HOSTEL_POLICIES.checkIn).toBe('12 PM'));
+  it('checks out strictly at 11 AM', () => expect(HOSTEL_POLICIES.checkOut).toBe('11 AM'));
+  it('is adults only', () => expect(HOSTEL_POLICIES.adultsOnly).toBe(true));
   it('keeps quiet hours from 10 PM to 7 AM', () => expect(HOSTEL_POLICIES.quietHours).toBe('10 PM – 7 AM'));
+});
+describe('no old hostel times anywhere guests read them', () => {
+  it('never says check-in 11 AM or check-out 10 AM', async () => {
+    const { execSync } = await import('node:child_process');
+    const hits = execSync("git grep -niE 'check-?in( is| from| at)* 11(:00)? ?AM|check-?out( is)?( strictly)?( at| by)? 10(:00)? ?AM|11 AM check-in|10 AM check-out|checkinTime: .11:00|checkoutTime: .10:00' -- src public/llms.txt public/llms-full.txt ':!src/admin' ':!src/routes/(admin)' || true", { encoding: 'utf8' }).trim();
+    expect(hits).toBe('');
+  });
 });

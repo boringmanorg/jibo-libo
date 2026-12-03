@@ -1,5 +1,5 @@
 /**
- * Meghalaya scenes used by guides and SEO pages. All are credited photographs: XTSY Voyage's own,
+ * Meghalaya scenes used by guides and SEO pages. All are credited photographs: Voyage by XTSY's own,
  * or a reviewed Pexels photo with its photographer credited (src/data/photoCredits.ts).
  * (Until 21 Nov 2026 these were uncredited files stored on Lovable; replaced at the owner's request
  * for real, credited images only.)

@@ -219,7 +219,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/about/safety-house-rules",
     "title": "Hostel Safety & House Rules | XTSY",
-    "description": "XTSY dorm rules, women-only stays, 11 AM check-in, strict 10 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township."
+    "description": "XTSY dorm rules, women-only stays, 12 PM check-in, strict 11 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township."
   },
   {
     "path": "/tours/shillong-tour-package",

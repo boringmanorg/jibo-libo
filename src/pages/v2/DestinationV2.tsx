@@ -120,7 +120,7 @@ export default function DestinationV2() {
     description: destination.shortDescription,
     mainEntityOfPage: url,
     about: { '@id': `${url}#attraction` },
-    author: { '@type': 'Organization', name: 'XTSY Voyage', url: 'https://xtsy.one' },
+    author: { '@type': 'Organization', name: 'Voyage by XTSY', url: 'https://xtsy.one' },
     publisher: { '@id': 'https://xtsy.one/#organization' },
     ...(quick ? { dateModified: DESTINATION_GUIDE_UPDATED } : {}),
     image: realImages.flatMap((img) => { const src = schemaImage(img.src); return src ? [src] : []; }),
@@ -254,7 +254,7 @@ export default function DestinationV2() {
                     ))}
                   </tbody>
                 </table>
-                <p className="m-0 text-[13px] text-xt-mute">By the XTSY Voyage team, New Shillong · Last updated: {DESTINATION_GUIDE_UPDATED}</p>
+                <p className="m-0 text-[13px] text-xt-mute">By the Voyage by XTSY team, New Shillong · Last updated: {DESTINATION_GUIDE_UPDATED}</p>
               </section>
             )}
             <section className="xt-reveal flex flex-col gap-3">

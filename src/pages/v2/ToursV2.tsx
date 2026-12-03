@@ -1,7 +1,7 @@
 import { WaAnchor } from '@/components/WaAnchor';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 /**
- * /tours — XTSY Voyage tour packages (redesign). Signature packages (fixed
+ * /tours — Voyage by XTSY tour packages (redesign). Signature packages (fixed
  * prices) first, then every tour in the catalogue with filters.
  */
 import { useMemo, useState } from 'react';
@@ -81,7 +81,7 @@ export default function ToursV2() {
   const itemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'XTSY Voyage tour packages',
+    name: 'Voyage by XTSY tour packages',
     itemListElement: SIGNATURE_PACKAGES.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://xtsy.one/tours/${p.slug}`, name: p.title })),
   };
 
@@ -89,7 +89,7 @@ export default function ToursV2() {
     <>
       <SEOHead
         title="Meghalaya, Northeast India & Beyond Tour Packages | XTSY"
-        description="Explore Meghalaya, Northeast India and beyond with XTSY Voyage. Compare itineraries, browse signature packages and enquire about your dates and group size."
+        description="Explore Meghalaya, Northeast India and beyond with Voyage by XTSY. Compare itineraries, browse signature packages and enquire about your dates and group size."
         keywords="meghalaya tour packages, northeast india tour packages, shillong tour package, tawang tour, kaziranga tour, xtsy voyage"
         canonicalUrl="https://xtsy.one/tours"
       />
@@ -98,7 +98,7 @@ export default function ToursV2() {
         <section className={`${PAD} relative grid items-end gap-8 overflow-hidden py-14 lg:grid-cols-2 lg:gap-14 lg:py-[72px]`}>
           <SpinningMark className="-right-24 -top-36 h-[520px] w-[520px] opacity-[0.07]" />
           <div className="relative flex flex-col gap-5">
-            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">XTSY Voyage · {tours.length}+ journeys across the Northeast and beyond</div>
+            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Voyage by XTSY · {tours.length}+ journeys across the Northeast and beyond</div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[72px] leading-[0.86] sm:text-[132px]">Tour packages</h1>
           </div>
           <p className="xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[20px]">Root bridges, caves, Dawki’s clear river, Tawang’s monasteries and a three-country ride. Planned by the team that lives here, with 24/7 support on the road. Every Meghalaya trip can start from our own hostel in New Shillong Township. Beyond the Northeast we also plan Kerala, Himachal & Spiti, Tamil Nadu, Kodaikanal and South India’s temple circuits; stays, cabs and guides further out come from trusted travel partners we’ve vetted.</p>

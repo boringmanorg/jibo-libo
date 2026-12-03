@@ -108,7 +108,7 @@ export function quickAnswerFor(page: SEOPageData): string {
     if (town) {
       return `XTSY’s own hostel is in New Shillong Township, Meghalaya. For ${town}, the XTSY desk books trusted partner stays, cabs and guides and stays your single point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
     }
-    return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Double rooms at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 11 AM and check-out 10 AM.`;
+    return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Double rooms at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 12 PM and check-out 11 AM.`;
   }
   const intro = (page.intro || '').replace(/\s+/g, ' ').trim();
   const sentences = intro.match(/[^.!?]+[.!?]+/g) ?? [intro];
@@ -134,7 +134,7 @@ export function factsFor(page: SEOPageData): Fact[] {
       { k: 'Dorm beds', v: `from ${inr(lowestDormPrice())} / night` },
       { k: 'Private room', v: `King Double ${inr(roomPrice('king-double-room').now)} / night` },
       { k: 'Glass suite', v: `Experience by XTSY ${inr(PANORAMA_STAY_ONLY)}` },
-      { k: 'Check-in / out', v: '11 AM / 10 AM (strict)' },
+      { k: 'Check-in / out', v: '12 PM / 11 AM (strict)' },
       { k: 'Pets', v: 'Cats & birds welcome; dogs by breed and size' },
       { k: 'Cancellation', v: BOOKING_POLICY_TEXT.short },
     );
@@ -173,8 +173,8 @@ function mainEntity(page: SEOPageData, url: string, hero: Hero): Record<string, 
       geo: { '@type': 'GeoCoordinates', latitude: 25.6025457, longitude: 91.9448902 },
       telephone: '+91-8837317070',
       priceRange: `${inr(lowestDormPrice())} - ${inr(PANORAMA_STAY_ONLY)}`,
-      checkinTime: '11:00',
-      checkoutTime: '10:00',
+      checkinTime: '12:00',
+      checkoutTime: '11:00',
       petsAllowed: true,
       makesOffer: [
         { '@type': 'Offer', name: 'Dorm bed', price: String(lowestDormPrice()), priceCurrency: 'INR', url: `${SITE}/book` },

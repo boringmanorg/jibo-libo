@@ -37,7 +37,7 @@ const organizationSchema = {
   subOrganization: [
     { '@type': 'LodgingBusiness', name: 'XTSY Travellers Hostel', url: 'https://xtsy.one/best-hostel-in-shillong' },
     { '@type': 'Restaurant', name: 'TAB Bistro by XTSY', url: 'https://xtsy.one/tab-bistro' },
-    { '@type': 'TravelAgency', name: 'XTSY Voyage', url: 'https://xtsy.one/tours' },
+    { '@type': 'TravelAgency', name: 'Voyage by XTSY', url: 'https://xtsy.one/tours' },
   ],
 };
 

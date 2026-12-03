@@ -16,7 +16,7 @@ export const Route = createFileRoute("/(company)/about/contact-us")({
       path: "/about/contact-us",
       title: "Page removed | XTSY",
       description:
-        "This page has been permanently removed. Explore XTSY Travellers Hostel stays in New Shillong, Meghalaya tours by XTSY Voyage, and TAB Bistro dining.",
+        "This page has been permanently removed. Explore XTSY Travellers Hostel stays in New Shillong, Meghalaya tours by Voyage by XTSY, and TAB Bistro dining.",
       noIndex: true,
     }),
   component: GonePage,

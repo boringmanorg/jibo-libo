@@ -99,7 +99,7 @@ export function validateCheckInDetails(input: unknown): CheckInDetails {
 export function checkOutProblem(d: { checkInDate: string; checkInTime: string; checkOutDate: string; checkOutTime: string }): string | null {
   if (!d.checkOutDate || !d.checkOutTime) return 'Choose your check-out date and time.';
   if (`${d.checkOutDate}T${d.checkOutTime}` <= `${d.checkInDate}T${d.checkInTime}`) return 'Check-out must be after your arrival.';
-  if (d.checkOutTime > LATEST_CHECK_OUT) return 'Check-out cannot be later than 11:30 AM on any date (a late check-out after 10 AM may carry extra charges).';
+  if (d.checkOutTime > LATEST_CHECK_OUT) return 'Check-out cannot be later than 11:30 AM on any date (a late check-out after 11 AM may carry extra charges).';
   return null;
 }
 

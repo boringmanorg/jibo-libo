@@ -138,7 +138,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -162,7 +162,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -993,7 +993,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "question": "Can you arrange bulk meal plans for our group?"
       },
       {
-        "answer": "Standard check-in is at 11:00 AM and check-out is strictly at 10:00 AM. Early check-ins for groups are handled on a case-by-case basis depending on previous night occupancy.",
+        "answer": "Standard check-in is at 12:00 PM and check-out is strictly at 11:00 AM. Early check-ins for groups are handled on a case-by-case basis depending on previous night occupancy.",
         "question": "What are the check-in and check-out times for groups?"
       },
       {
@@ -1095,7 +1095,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1122,7 +1122,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1166,7 +1166,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1191,7 +1191,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1227,7 +1227,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1255,7 +1255,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1307,7 +1307,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1331,7 +1331,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1370,7 +1370,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1394,7 +1394,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1420,7 +1420,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1459,7 +1459,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1496,7 +1496,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1522,7 +1522,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1561,7 +1561,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1586,7 +1586,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",

@@ -47,7 +47,7 @@ export const FESTIVAL_SEO_PAGES: SEOPageData[] = [
           'Same township as the festival ground',
           'Dorm beds ₹400, 6-bed ₹500, women-only 4-bed ₹600, King Double ₹2,400, all',
           'TAB Bistro on site for late dinner after the music',
-          'Check-in from 11 AM, check-out strictly 10 AM',
+          'Check-in from 12 PM, check-out strictly 11 AM',
           'Book early: festival week is the busiest of the Shillong year',
         ],
       },

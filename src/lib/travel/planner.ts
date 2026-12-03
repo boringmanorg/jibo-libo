@@ -208,7 +208,7 @@ function assemble(places: Place[], camping: boolean): Assembly {
       arrivalStops.push('Umiam Lake viewpoint on the way in');
       shillong[1] = shillong[1].filter((p) => p.id !== 'umiam');
     }
-    arrivalStops.push(`Drive ~${fmtH(arrival.hours)} to New Shillong`, `Check in at ${XTSY.name} (check-in 11 AM)`, 'Dinner at TAB Bistro by XTSY');
+    arrivalStops.push(`Drive ~${fmtH(arrival.hours)} to New Shillong`, `Check in at ${XTSY.name} (check-in 12 PM)`, 'Dinner at TAB Bistro by XTSY');
     days.push({ n: 0, title: 'Arrive in the pines', stops: arrivalStops, driveHours: arrival.hours, km: arrival.km, overnight: XTSY_STAY, atXtsy: true });
     const trips = dayTrips(core.flatMap(([, ps]) => ps), camping);
     // Gentle start: shortest day trips first, camp nights last among the core days.
@@ -251,7 +251,7 @@ function assemble(places: Place[], camping: boolean): Assembly {
   if (!endsAtXtsy && exit.leg.hours > 11) {
     days.push(...transfer(cursor, pointOfHub(exit.g), '', exitName, 11).map((d, i, arr) => (i === arr.length - 1 ? { ...d, title: `Departure via ${exitName}`, overnight: '—' } : d)));
   } else {
-    days.push({ n: 0, title: 'Departure', stops: [...(endsAtXtsy ? ['Breakfast at TAB Bistro', 'Check out by 10 AM'] : ['Early breakfast and check-out']), `Drive ~${fmtH(exit.leg.hours)} to ${exitName}${exit.leg.hours > 6 ? ' — book an evening flight' : ''}`], driveHours: exit.leg.hours, km: exit.leg.km, overnight: '—', atXtsy: false });
+    days.push({ n: 0, title: 'Departure', stops: [...(endsAtXtsy ? ['Breakfast at TAB Bistro', 'Check out by 11 AM'] : ['Early breakfast and check-out']), `Drive ~${fmtH(exit.leg.hours)} to ${exitName}${exit.leg.hours > 6 ? ' — book an evening flight' : ''}`], driveHours: exit.leg.hours, km: exit.leg.km, overnight: '—', atXtsy: false });
   }
   return { days, farClusters: farIds, far: new Map(farIds.map((c) => [c, byCluster.get(c)!])) };
 }

@@ -55,7 +55,7 @@ const FAQS = [
   { q: 'How many guests can stay?', a: 'The suite is made for two: one queen bed, up to 2 guests.' },
   { q: 'Can you decorate the suite for an anniversary or proposal?', a: 'Yes. Add the decoration package when you book, ideally 48 hours ahead, and the team will set it up before you arrive.' },
   { q: 'Does the glass suite get hot in the day?', a: 'Daytime sun can warm any glass structure. The suite has climate control, blackout shades and cross ventilation to keep it comfortable.' },
-  { q: 'How do I book?', a: 'Experience by XTSY is booked direct only. Reserve on WhatsApp or through the XTSY booking page; the team confirms availability for your date.' },
+  { q: 'How do I book?', a: 'Book Experience by XTSY on the XTSY booking page, which shows live availability for your dates. It is part of XTSY Travellers Hostel, so you may also find it on the travel sites we work with.' },
 ];
 
 export default function ExperienceByXtsy() {
@@ -101,7 +101,7 @@ export default function ExperienceByXtsy() {
               <Btn to={BOOKING_URL}>Book / Enquire</Btn>
               <Btn to={wa} kind="outline-light">WhatsApp us</Btn>
             </div>
-            <div className="rounded-2xl bg-xt-paper px-5 py-3 text-[15px] font-extrabold text-xt-ink">Booked direct only · 1 suite a night</div>
+            <div className="rounded-2xl bg-xt-paper px-5 py-3 text-[15px] font-extrabold text-xt-ink">1 suite a night · Book on xtsy.one</div>
           </div>
           <TiltedGridHero
             images={IMG.suite.map((src, i) => ({ src: stripSrc(src), alt: `Experience by XTSY glass suite photo ${i + 1}` }))}
@@ -129,7 +129,7 @@ export default function ExperienceByXtsy() {
           <H2 eyebrow="Packages">Choose your night</H2>
           <PriceCards
             cards={[
-              { t: 'Stay only', price: inr(now), hot: true, text: `One night in the glass suite for two, without breakfast. Add breakfast when you book: pick dishes and drinks from the TAB Bistro menu, at menu prices.${suite.was > now ? ` Regular ${inr(suite.was)}.` : ''}`, cta: <Btn to={wa} kind="outline" className="w-full">Reserve</Btn> },
+              { t: 'Stay only', price: inr(now), hot: true, text: `One night in the glass suite for two, room only. Meals at TAB Bistro on site are paid separately.${suite.was > now ? ` Regular ${inr(suite.was)}.` : ''}`, cta: <Btn to={wa} kind="outline" className="w-full">Reserve</Btn> },
               { t: 'Decoration add-on', price: `+${inr(PANORAMA_DECORATION)}`, text: 'For anniversaries, proposals, honeymoons and birthdays. Book 48 hours ahead.', cta: <Btn to={waLink('Hi XTSY! I want to add the decoration package to my Experience by XTSY stay.', 'experience-by-xtsy')} kind="outline" className="w-full">Add to my stay</Btn> },
             ]}
           />

@@ -88,7 +88,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
             </Link>
           ))}
         </div>
-        <p className="m-0 text-[13px] text-xt-mute">Prices come from our booking engine and can change with dates; check-in 11 AM, check-out strictly 10 AM.{variant === 'hostels' && <> <Link to="/about/faq" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Hostel FAQs: booking, facilities and arrival</Link>.</>}</p>
+        <p className="m-0 text-[13px] text-xt-mute">Prices come from our booking engine and can change with dates; check-in 12 PM, check-out strictly 11 AM.{variant === 'hostels' && <> <Link to="/about/faq" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Hostel FAQs: booking, facilities and arrival</Link>.</>}</p>
       </section>
 
       <section className={`${PAD} grid gap-8 pb-14 lg:grid-cols-2`}>
@@ -156,8 +156,8 @@ const COMPARE: { label: string; xtsy: string; zostel: string }[] = [
   { label: 'Private room', xtsy: 'King Double ₹2,400', zostel: 'Private rooms; deluxe room listed around ₹2,993 plus taxes on booking sites' },
   { label: 'Women-only dorm', xtsy: 'Yes, 4 beds', zostel: 'Female dorm available' },
   { label: 'Food', xtsy: 'TAB Bistro on site', zostel: 'In-house café; breakfast extra' },
-  { label: 'Check-in / check-out', xtsy: '11 AM / 10 AM', zostel: '1 PM / 10 AM' },
-  { label: 'Who can stay', xtsy: 'Groups of 6–60 welcome; cats and birds welcome, dogs by breed and size', zostel: '18+ only, groups of up to 6, no pets' },
+  { label: 'Check-in / check-out', xtsy: '12 PM / 11 AM', zostel: '1 PM / 10 AM' },
+  { label: 'Who can stay', xtsy: 'Adults only (18+); groups of 6–60 welcome; cats and birds welcome, dogs by breed and size', zostel: '18+ only, groups of up to 6, no pets' },
   { label: 'Guest rating', xtsy: '4.7★ from 256 Google reviews', zostel: '7.3/10 on ixigo (481 reviews); 8.0/10 on Hostelworld (24)' },
 ];
 
