@@ -1,5 +1,6 @@
 import { usePublicPropertyProfile } from "@/components/booking/PropertyOverview";
-import { createFileRoute, useRouter } from "@tanstack/react-router";
+import { createFileRoute, redirect, useRouter } from "@tanstack/react-router";
+import { buildZimmerstackBookingUrl } from "@/booking/zimmerstackBooking";
 import { useEffect, useState } from "react";
 import StayEngine from "@/components/booking/engine/StayEngine";
 import { PageShell } from "@/components/v2/blocks";
@@ -21,7 +22,23 @@ export const Route = createFileRoute("/(stays)/book/")({
     location: z.enum(["new-shillong", "shnonpedeng", "dawki"]).optional().transform((l) => (l === "dawki" ? "shnonpedeng" : l)),
     checkIn: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().catch(undefined),
     checkOut: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().catch(undefined),
+    adults: z.number().int().min(1).max(20).optional().catch(undefined),
+    children: z.number().int().min(0).max(10).optional().catch(undefined),
   }),
+  // Shillong hostel bookings finish on ZimmerStack. Keep the separate Dawki/Shnonpedeng
+  // partner enquiry flow on XTSY; it is not part of this hostel property.
+  beforeLoad: ({ search }) => {
+    if (search.location === "shnonpedeng") return;
+    throw redirect({
+      href: buildZimmerstackBookingUrl({
+        checkIn: search.checkIn,
+        checkOut: search.checkOut,
+        adults: search.adults,
+        children: search.children,
+      }),
+      statusCode: 302,
+    });
+  },
   head: () =>
     buildRouteHead({
       path: "/book",
