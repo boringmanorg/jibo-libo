@@ -31,6 +31,14 @@ export function DestinationCardPhoto({ slug, name, className, sizes }: {
   slug: string; name: string; className: string; sizes?: string;
 }) {
   const { primary, fallback, caption, fallbackCaption } = destinationCardPhotos(slug, name);
+  // No photo of this place yet: a plain tile with its name, not a stand-in landscape (owner, 4 Dec 2026).
+  if (/regional scene/.test(primary.alt)) {
+    return (
+      <div className={`relative flex items-end overflow-hidden bg-xt-pine p-5 ${className}`}>
+        <span className="xt-display text-[28px] leading-[0.95] text-[#EAF0EA]">{name}</span>
+      </div>
+    );
+  }
   return <TravelCardPhoto src={primary.src} alt={primary.alt} caption={caption}
     fallbackSrc={fallback.src} fallbackAlt={fallback.alt} fallbackCaption={fallbackCaption}
     className={className} {...(sizes ? { sizes } : {})} />;

@@ -36,7 +36,7 @@ export const Route = createFileRoute("/(guides)/destinations/$state/$city/$attra
         path: `/destinations/${params.state}/${params.city}/${params.attraction}`,
         title,
         description: describePage(description, 'Plan your visit with best-season advice, directions, nearby stops and XTSY stays in New Shillong.'),
-        image: dest ? schemaImage(getDestinationImages(dest.slug, 1)[0]?.src ?? '') : undefined,
+        image: dest ? schemaImage(getDestinationImages(dest.slug, 1).find((i) => !/regional scene/.test(i.alt))?.src ?? '') || undefined : undefined,
         ogType: 'article',
         keywords: dest?.seoKeywords,
         noIndex: !dest,

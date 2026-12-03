@@ -20,6 +20,7 @@ import { withGuideDepth } from '@/data/guideDepth';
 import { placesOf } from './programmaticSeo';
 import { CLUSTERS } from '@/lib/travel/places';
 import { travel, pointOfHub, pointOfPlace, type Point } from '@/lib/travel/routing';
+import { heroPhotoFits } from '@/data/heroPhotoFit';
 
 export interface GuideTransit {
   placeId: string;
@@ -54,6 +55,8 @@ export type ProgrammaticPayload =
       status: 'ok';
       head: RouteHeadInput;
       model: NonNullable<ReturnType<typeof programmaticModel>>;
+      /** False when the page's fallback photo shows another place or subject: no photo is shown. */
+      showHero: boolean;
       label: string;
       town: string | null;
       beyond: boolean;
@@ -76,6 +79,8 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
   }
   if (isThinSEOPage(model.page)) return { status: 'thin' };
   const { page, hero } = model;
+  // A shared fallback photo that shows another place or subject is left off (owner, 4 Dec 2026).
+  const showHero = heroPhotoFits(`/guides/${page.slug}`, hero.src);
   const questions = rankedQuestionsFor(`/guides/${slug}`);
   if (questions) model.page = { ...page, faqs: questions.map(({ q, a }) => ({ question: q, answer: a })) };
   // Deeper sections/FAQs for the top guides, merged before the JSON-LD so both stay identical.
@@ -88,11 +93,11 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     // Near-duplicate "hostel in <other town> tonight" pages: visible, but not indexed.
     noIndex: model.noindex,
     noIndexFollow: model.noindex,
-    image: hero.src.startsWith('https://') ? hero.src : `https://xtsy.one${hero.src}`,
+    image: showHero ? (hero.src.startsWith('https://') ? hero.src : `https://xtsy.one${hero.src}`) : undefined,
     ogType: page.schemaType === 'Article' || page.schemaType === 'TravelGuide' ? 'article' : 'website',
-    preloadImage: hero.src,
-    preloadImageSrcSet: hero.srcSet,
-    preloadImageSizes: hero.srcSet ? '(max-width: 1024px) 100vw, 40vw' : undefined,
+    preloadImage: showHero ? hero.src : undefined,
+    preloadImageSrcSet: showHero ? hero.srcSet : undefined,
+    preloadImageSizes: showHero && hero.srcSet ? '(max-width: 1024px) 100vw, 40vw' : undefined,
     // All structured data is server-rendered so AI crawlers that don't run JS still see it.
     jsonLd: schemaFor(model.page),
   };
@@ -100,6 +105,7 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     status: 'ok',
     head,
     model,
+    showHero,
     label: CATEGORY_LABELS[page.category] ?? 'Guides',
     town: townOf(page),
     beyond: goesBeyondShillong(page),
