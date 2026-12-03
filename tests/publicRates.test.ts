@@ -27,8 +27,8 @@ describe('one source for public room rates', () => {
 
   it('the WhatsApp enquiry flow quotes the new triple room and standard dorm', () => {
     const cat = staticRoomCatalogue();
-    expect(resolveBookingQuote(cat, [{ name: 'Triple Room with Mountain View', quantity: 1, kind: 'private', capacity: 3 }], 1).total).toBe(3000);
-    expect(resolveBookingQuote(cat, [{ name: 'Bed in 6-Bed Standard Dormitory', quantity: 2, kind: 'dorm', capacity: 6 }], 1).total).toBe(900);
+    expect(resolveBookingQuote(cat, [{ name: 'Triple Room with Mountain View', quantity: 1, kind: 'private', capacity: 3 }], 1).total).toBe(3250);
+    expect(resolveBookingQuote(cat, [{ name: 'Bed in 6-Bed Standard Dormitory', quantity: 2, kind: 'dorm', capacity: 6 }], 1).total).toBe(1000);
   });
 
   it('enquiry quotes add no GST: the total is the rate (owner, 3 Dec 2026)', () => {

@@ -3,8 +3,8 @@ import { BISTRO_HOURS_META } from './tabBistroHours';
 export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/",
-    "title": "Best Hostel in Shillong | XTSY Travellers Hostel, from ₹400",
-    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹400, women-only dorm, King Room ₹2,400, glass suite ₹4,999 and TAB Bistro on site."
+    "title": "Best Hostel in Shillong | XTSY Travellers Hostel, from ₹450",
+    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, women-only dorm, King Room ₹2,600, glass suite ₹5,400 and TAB Bistro on site."
   },
   {
     "path": "/tours/3-day-meghalaya-itinerary",
@@ -43,8 +43,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/best-hostel-in-shillong",
-    "title": "Hostels in Shillong from ₹400: Women-Only Dorm, 4.7★ | XTSY",
-    "description": "Stay among the pines of New Shillong Township at XTSY (4.7★, 256 Google reviews). Dorms from ₹400, a 4-bed women-only dorm, private rooms and TAB Bistro."
+    "title": "Hostels in Shillong from ₹450: Women-Only Dorm, 4.7★ | XTSY",
+    "description": "Stay among the pines of New Shillong Township at XTSY (4.7★, 256 Google reviews). Dorms from ₹450, a 4-bed women-only dorm, private rooms and TAB Bistro."
   },
   {
     "path": "/guides/best-time-to-visit-meghalaya",
@@ -53,8 +53,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/budget-hostels-shillong",
-    "title": "Budget-Friendly Hostels in Shillong from ₹400 | XTSY",
-    "description": "XTSY dorm beds from ₹400, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up."
+    "title": "Budget-Friendly Hostels in Shillong from ₹450 | XTSY",
+    "description": "XTSY dorm beds from ₹450, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up."
   },
   {
     "path": "/tours/budget-trip-to-meghalaya",
@@ -89,7 +89,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/about/faq",
     "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
-    "description": "Shillong dorms ₹400/₹500/₹600. XTSY FAQs on solo-women safety, New Shillong Township, check-in and WhatsApp enquiries."
+    "description": "Shillong dorms ₹450/₹550/₹650. XTSY FAQs on solo-women safety, New Shillong Township, check-in and WhatsApp enquiries."
   },
   {
     "path": "/stays/female-travellers",
@@ -114,7 +114,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/hostel-near-me",
     "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",
-    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹400, 4.7★ from 256 Google reviews."
+    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 256 Google reviews."
   },
   {
     "path": "/stays/hotels-in-shillong",
