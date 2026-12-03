@@ -1,14 +1,26 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link
-/	1	307	0.474222	0.474395	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
-/	2	307	0.456997	0.457136	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
-/	3	307	0.721503	0.721640	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
-/book	1	307	0.729592	0.729736	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
-/book	2	307	0.307323	0.307501	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
-/book	3	307	0.389346	0.389657	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
-/img/o/xtsy-hostel-front-portrait-828.webp	1	307	0.338341	0.338482	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
-/img/o/xtsy-hostel-front-portrait-828.webp	2	307	0.774827	0.774971	15	public, max-age=14400, must-revalidate	MISS		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
-/img/o/xtsy-hostel-front-portrait-828.webp	3	307	0.316497	0.316659	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
-/fonts/manrope-latin.woff2	1	307	0.386608	0.386751	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
-/fonts/manrope-latin.woff2	2	307	0.740209	0.740350	15	public, max-age=14400, must-revalidate	MISS		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
-/fonts/manrope-latin.woff2	3	307	0.129492	0.129622	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
-TLS-check	1	403 
+/	1	200	0.128611	0.142317	61328	no-cache, must-revalidate, max-age=0			cloudflare		
+/	2	200	0.117746	0.131684	61318	no-cache, must-revalidate, max-age=0			cloudflare		
+/	3	200	0.144811	0.160829	61430	no-cache, must-revalidate, max-age=0			cloudflare		
+/book	1	302	1.127969	1.128073	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/
+/book	2	302	0.669111	0.669222	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/
+/book	3	302	0.583119	0.583229	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/
+/book?checkIn=2026-12-20&checkOut=2026-12-22	1	302	0.144740	0.144852	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/book?checkIn=2026-12-20&checkOut=2026-12-22&adults=2&children=0
+/book?checkIn=2026-12-20&checkOut=2026-12-22	2	302	1.132200	1.132343	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/book?checkIn=2026-12-20&checkOut=2026-12-22&adults=2&children=0
+/book?checkIn=2026-12-20&checkOut=2026-12-22	3	302	0.123677	0.123788	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/book?checkIn=2026-12-20&checkOut=2026-12-22&adults=2&children=0
+/about/terms-of-service	1	200	1.074647	1.087524	51490	public, max-age=0, must-revalidate			cloudflare	MISS	
+/about/terms-of-service	2	200	1.489262	1.497926	51482	public, max-age=0, must-revalidate			cloudflare	MISS	
+/about/terms-of-service	3	200	0.281270	0.294153	51570	public, max-age=0, must-revalidate			cloudflare	MISS	
+/assets/styles-CxWY9Dda.css	1	200	0.418837	0.419957	33963	public, max-age=31536000, immutable			cloudflare		
+/assets/styles-CxWY9Dda.css	2	200	0.110149	0.110854	33963	public, max-age=31536000, immutable			cloudflare		
+/assets/styles-CxWY9Dda.css	3	200	0.118842	0.119810	33963	public, max-age=31536000, immutable			cloudflare		
+/assets/index-CP9ECTp3.js	1	200	0.425165	0.448822	254639	public, max-age=31536000, immutable			cloudflare		
+/assets/index-CP9ECTp3.js	2	200	0.143569	0.163598	254639	public, max-age=31536000, immutable			cloudflare		
+/assets/index-CP9ECTp3.js	3	200	0.157213	0.177794	254639	public, max-age=31536000, immutable			cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	1	200	0.247997	0.256836	88500				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	2	200	0.115098	0.124643	88500				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	3	200	0.106255	0.115266	88500				cloudflare		
+/fonts/manrope-latin.woff2	1	200	0.256791	0.257940	24836				cloudflare		
+/fonts/manrope-latin.woff2	2	200	0.105721	0.106391	24836				cloudflare		
+/fonts/manrope-latin.woff2	3	200	0.084226	0.084924	24836				cloudflare		
+TLS-check	1	302 https://xtsy-travellers-hostel.zimmerstack.site/
