@@ -13,14 +13,23 @@ jobs:
   rates:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - run: npm i --no-save playwright@1.47.2 && npx playwright install --with-deps chromium
+      - name: Checkout (plain git)
+        run: |
+          set -euo pipefail
+          git init -q .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --depth=1 origin "${GITHUB_REF_NAME}"
+          git checkout -q FETCH_HEAD
+      - name: Playwright
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i playwright@1.47.2 >/dev/null
+          npx playwright install --with-deps chromium
+          ln -s /tmp/pw/node_modules "$GITHUB_WORKSPACE/node_modules"
       - run: node scripts/ci/zimmerstack-rates.mjs
       - name: Publish
-        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           set -euo pipefail
           mkdir -p /tmp/pub && cd /tmp/pub
