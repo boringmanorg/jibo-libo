@@ -108,7 +108,7 @@ export function quickAnswerFor(page: SEOPageData): string {
     if (town) {
       return `XTSY’s own hostel is in New Shillong Township, Meghalaya. For ${town}, the XTSY desk books trusted partner stays, cabs and guides and stays your single point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
     }
-    return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Double rooms at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 12 PM and check-out 11 AM.`;
+    return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 12 PM and check-out 11 AM.`;
   }
   const intro = (page.intro || '').replace(/\s+/g, ' ').trim();
   const sentences = intro.match(/[^.!?]+[.!?]+/g) ?? [intro];
@@ -132,7 +132,7 @@ export function factsFor(page: SEOPageData): Fact[] {
     facts.push(
       { k: 'Where', v: 'Mawdiangdiang Road, New Shillong Township, Shillong 793018 (near IIM & NIFT Shillong)' },
       { k: 'Dorm beds', v: `from ${inr(lowestDormPrice())} / night` },
-      { k: 'Private room', v: `King Double ${inr(roomPrice('king-double-room').now)} / night` },
+      { k: 'Private room', v: `King Room ${inr(roomPrice('king-double-room').now)} / night` },
       { k: 'Glass suite', v: `Experience by XTSY ${inr(PANORAMA_STAY_ONLY)}` },
       { k: 'Check-in / out', v: '12 PM / 11 AM (strict)' },
       { k: 'Pets', v: 'Cats & birds welcome; dogs by breed and size' },
@@ -178,7 +178,7 @@ function mainEntity(page: SEOPageData, url: string, hero: Hero): Record<string, 
       petsAllowed: true,
       makesOffer: [
         { '@type': 'Offer', name: 'Dorm bed', price: String(lowestDormPrice()), priceCurrency: 'INR', url: `${SITE}/book` },
-        { '@type': 'Offer', name: 'King Double Room', price: String(roomPrice('king-double-room').now), priceCurrency: 'INR', url: `${SITE}/book` },
+        { '@type': 'Offer', name: 'King Room with Mountain View', price: String(roomPrice('king-double-room').now), priceCurrency: 'INR', url: `${SITE}/book` },
         { '@type': 'Offer', name: 'Experience by XTSY (glass suite)', price: String(PANORAMA_STAY_ONLY), priceCurrency: 'INR', url: `${SITE}/stays/experience-by-xtsy` },
       ],
     };

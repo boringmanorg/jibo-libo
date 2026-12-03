@@ -21,7 +21,7 @@ export interface McpRoom {
 export const MCP_ROOMS: McpRoom[] = [
   {
     id: "xtsy-270",
-    name: "XTSY 270° Panorama Glass Ensuite",
+    name: "Experience by XTSY",
     category: "luxury",
     kind: "private",
     capacity: 2,
@@ -36,7 +36,7 @@ export const MCP_ROOMS: McpRoom[] = [
   },
   {
     id: "king-double-room",
-    name: "King Double Room",
+    name: "King Room with Mountain View",
     category: "hostel",
     kind: "private",
     capacity: 2,
@@ -50,7 +50,7 @@ export const MCP_ROOMS: McpRoom[] = [
   },
   {
     id: "4-bed-female-only-dorm",
-    name: "Bed in 4-Bed Female Dormitory",
+    name: "Bed in 4 Bed Female Deluxe Dormitory",
     category: "hostel",
     kind: "dorm",
     capacity: 4,
@@ -64,7 +64,7 @@ export const MCP_ROOMS: McpRoom[] = [
   },
   {
     id: "6-bed-mixed-dorm",
-    name: "Bed in 6-Bed Mixed Dormitory",
+    name: "Bed in 6 Bed Mixed Dormitory",
     category: "hostel",
     kind: "dorm",
     capacity: 6,
@@ -78,7 +78,7 @@ export const MCP_ROOMS: McpRoom[] = [
   },
   {
     id: "8-bed-mixed-dorm",
-    name: "Bed in 8-Bed Mixed Dormitory",
+    name: "Bed in 8 Bed Mixed Dormitory",
     category: "hostel",
     kind: "dorm",
     capacity: 8,

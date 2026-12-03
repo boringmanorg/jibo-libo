@@ -14,7 +14,7 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   name: "XTSY Travellers Hostel",
   alternateName: ["XTSY Hostel", "XTSY Shillong", "XTSY Traveller's Hostel"],
   description:
-    "Backpacker hostel in New Shillong Township, Shillong, Meghalaya (near IIM Shillong and NIFT Shillong): mixed and women-only dorms, King Double rooms, Experience by XTSY glass suite, TAB Bistro restaurant on site, pet-friendly (cats and birds; dogs by breed and size), 24/7 arrival support.",
+    "Backpacker hostel in New Shillong Township, Shillong, Meghalaya (near IIM Shillong and NIFT Shillong): mixed and women-only dorms, King Room with Mountain Views, Experience by XTSY glass suite, TAB Bistro restaurant on site, pet-friendly (cats and birds; dogs by breed and size), 24/7 arrival support.",
   url: "https://xtsy.one",
   image: [
     "https://xtsy.one/img/o/xtsy-hostel-front-1280.webp",

@@ -75,7 +75,7 @@ export function getSimulatedAvailability(roomId: string): number {
   const room = ROOM_INVENTORY[roomId];
   if (!room) return 0;
   if (room.totalUnits === 1) return 1; // XTSY 270 — always 1
-  if (room.kind === 'private') return 1; // Private rooms (King Double) — always show 1 left
+  if (room.kind === 'private') return 1; // Private rooms (King Room) — always show 1 left
 
   const hour = new Date().getHours();
   const seed = (roomId.charCodeAt(0) + hour) % 7;
@@ -120,14 +120,14 @@ export type { RoomTag };
  * Complete room inventory - XTSY Travellers Hostel
  * Updated prices and room order as specified
  * 
- * Order: King Double (top) → 4-Bed Female → 4-Bed Mixed → 6-Bed Female → 6-Bed Mixed → 8-Bed Mixed
+ * Order: King Room (top) → 4-Bed Female → 4-Bed Mixed → 6-Bed Female → 6-Bed Mixed → 8-Bed Mixed
  */
 export const ROOM_INVENTORY: Record<string, RoomType> = {
   // === LUXURY CATEGORY ===
   'xtsy-270': {
     id: 'xtsy-270',
     // Booking key: must match room_types.name in Supabase (see utils/bookingCatalogue.ts). Customer-facing name is shortName.
-    name: 'XTSY 270° Panorama Glass Ensuite',
+    name: 'Experience by XTSY',
     shortName: 'Experience by XTSY',
     category: 'luxury',
     kind: 'private',
@@ -160,11 +160,11 @@ export const ROOM_INVENTORY: Record<string, RoomType> = {
 
   // === HOSTEL CATEGORY (XTSY Travellers Hostel) ===
   
-  // King Double Room - Preferred by Couple
+  // King Room with Mountain View - Preferred by Couple
   'king-double-room': {
     id: 'king-double-room',
-    name: 'King Double Room',
-    shortName: 'King Double',
+    name: 'King Room with Mountain View',
+    shortName: 'King Room',
     category: 'hostel',
     kind: 'private',
     basePrice: getSeasonalPrice('king-double-room').discounted,
@@ -175,7 +175,7 @@ export const ROOM_INVENTORY: Record<string, RoomType> = {
     capacity: 2,
     totalUnits: publicUnits('king-double-room'),
     description: 'Spacious private room with king bed for two guests',
-    features: generateStandardizedFeatures('hostel', 'King Double Room', 'private'),
+    features: generateStandardizedFeatures('hostel', 'King Room with Mountain View', 'private'),
     image: ROOM_IMAGES['king-double-room'][0],
     images: ROOM_IMAGES['king-double-room'],
     isBookable: true,
@@ -211,7 +211,7 @@ export const ROOM_INVENTORY: Record<string, RoomType> = {
   // 4-Bed Female Dorm (Preferred by Female)
   '4-bed-female-only-dorm': {
     id: '4-bed-female-only-dorm',
-    name: 'Bed in 4-Bed Female Dormitory',
+    name: 'Bed in 4 Bed Female Deluxe Dormitory',
     shortName: '4-Bed Female Dorm',
     category: 'hostel',
     kind: 'dorm',
@@ -234,7 +234,7 @@ export const ROOM_INVENTORY: Record<string, RoomType> = {
 
   '6-bed-mixed-dorm': {
     id: '6-bed-mixed-dorm',
-    name: 'Bed in 6-Bed Mixed Dormitory',
+    name: 'Bed in 6 Bed Mixed Dormitory',
     shortName: '6-Bed Mixed Dorm',
     category: 'hostel',
     kind: 'dorm',
@@ -258,7 +258,7 @@ export const ROOM_INVENTORY: Record<string, RoomType> = {
   // 6-Bed Standard Dorm (no lockers)
   '6-bed-standard-dorm': {
     id: '6-bed-standard-dorm',
-    name: 'Bed in 6-Bed Standard Dormitory',
+    name: 'Bed in 6 Bed Standard Dormitory',
     shortName: '6-Bed Standard Dorm',
     category: 'hostel',
     kind: 'dorm',
@@ -282,7 +282,7 @@ export const ROOM_INVENTORY: Record<string, RoomType> = {
   // 8-Bed Mixed Dorm (Bestseller)
   '8-bed-mixed-dorm': {
     id: '8-bed-mixed-dorm',
-    name: 'Bed in 8-Bed Mixed Dormitory',
+    name: 'Bed in 8 Bed Mixed Dormitory',
     shortName: '8-Bed Mixed Dorm',
     category: 'hostel',
     kind: 'dorm',

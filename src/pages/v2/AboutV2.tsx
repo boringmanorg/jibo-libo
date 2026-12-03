@@ -38,7 +38,7 @@ export default function AboutV2() {
   ];
   const tiers = [
     { n: '1', t: 'Experience by XTSY', d: 'India’s Most Romantic Couple En-suite, a 270° panoramic glass suite for couples.' },
-    { n: '2', t: 'Private rooms', d: 'King Double rooms with a view of the pines.' },
+    { n: '2', t: 'Private rooms', d: 'King Room with Mountain Views with a view of the pines.' },
     { n: '3', t: 'Female-only dorm', d: 'A 4-bed women-only dorm with lockers and curtains.' },
     { n: '4', t: 'Mixed dorms', d: `6 and 8-bed dorms from ${inr(lowestDormPrice())} a night.` },
   ];

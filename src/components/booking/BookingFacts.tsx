@@ -10,7 +10,7 @@ const ROOMS = [
   { name: '8-bed dorm', price: inr(roomPrice('8-bed-mixed-dorm').now), note: 'per bed per night' },
   { name: '6-bed dorm', price: inr(roomPrice('6-bed-mixed-dorm').now), note: 'per bed per night' },
   { name: '4-bed women-only dorm', price: inr(roomPrice('4-bed-female-only-dorm').now), note: 'per bed per night' },
-  { name: 'King Double', price: inr(roomPrice('king-double-room').now), note: 'per room per night' },
+  { name: 'King Room', price: inr(roomPrice('king-double-room').now), note: 'per room per night' },
   { name: 'Experience by XTSY', price: inr(PANORAMA_STAY_ONLY), note: 'per night, stay only' },
 ];
 

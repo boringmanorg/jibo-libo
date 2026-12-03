@@ -31,10 +31,10 @@ export const generateStandardizedFeatures = (propertyType: string, roomName: str
     // XTSY Travellers Hostel: max 7 tags with conditional Female/Mixed
     let features: string[] = [];
     
-    // For private rooms (King Double/Triple), use specific features as per user specification
+    // For private rooms (King Room/Triple), use specific features as per user specification
     if (roomType === 'private') {
       if (roomName.includes('Double')) {
-        // King Double Room: specific feature set
+        // King Room with Mountain View: specific feature set
         features = ["King Bed", "Attached washroom", "Hot water", "Wi-Fi", "Mountain Views", "Lover's Seat"];
       } else if (roomName.includes('Triple')) {
         // King Triple Room: specific feature set with "King Bed + single bed"

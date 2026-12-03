@@ -19,13 +19,13 @@ const enquiryQuestion = { q: 'How can I request a tailored itinerary?', a: 'Shar
 export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
   '/': [
     { q: 'Where is XTSY Travellers Hostel?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018, near NIFT Shillong and IIM Shillong.' },
-    { q: 'Which stays can I enquire about at XTSY?', a: 'Choose an 8-bed or 6-bed mixed dorm, a 4-bed women-only dorm, the King Double private room or Experience by XTSY. Use the booking page to share your dates and send a WhatsApp enquiry; the desk confirms availability.' },
+    { q: 'Which stays can I enquire about at XTSY?', a: 'Choose an 8-bed or 6-bed mixed dorm, a 4-bed women-only dorm, the King Room private room or Experience by XTSY. Use the booking page to share your dates and send a WhatsApp enquiry; the desk confirms availability.' },
     { q: 'Are XTSY stays in other towns owned by XTSY?', a: partnerQuestion.a },
     { q: 'Can I eat at XTSY?', a: `TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE}` },
   ],
   '/stays/experience-by-xtsy': suiteQuestions,
   '/stays/workation': [
-    { q: 'What is included in XTSY’s Shillong workation plans?', a: 'The page lists weekly, monthly and quarterly plans with a stay, Wi-Fi, workspace access and breakfast. Laundry and other inclusions vary by plan, so confirm the selected plan with the desk.' },
+    { q: 'What is included in XTSY’s Shillong workation plans?', a: 'The page lists weekly, monthly and quarterly plans with a stay, Wi-Fi and workspace access. Weekly and monthly plans include breakfast; the quarterly plan is room only. Laundry and other inclusions vary by plan, so confirm the selected plan with the desk.' },
     { q: 'Where is the workation stay?', a: 'The XTSY workation stay is at XTSY Travellers Hostel in New Shillong Township, with TAB Bistro on site for meals and coffee.' },
     { q: 'Can I combine remote work with Meghalaya day trips?', a: 'Yes. The desk can help plan time off around Shillong, Sohra, Dawki and Mawlynnong. Keep sightseeing separate from working hours and confirm transport for your dates.' },
   ],
@@ -56,7 +56,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     enquiryQuestion,
   ],
   '/stays/best-hostel-in-shillong': [
-    { q: 'Which dorm options does XTSY offer in Shillong?', a: 'XTSY offers 8-bed and 6-bed mixed dorms and a 4-bed women-only dorm. Private options include the King Double room and Experience by XTSY. Confirm availability for your dates with the desk.' },
+    { q: 'Which dorm options does XTSY offer in Shillong?', a: 'XTSY offers 8-bed and 6-bed mixed dorms and a 4-bed women-only dorm. Private options include the King Room with Mountain View and Experience by XTSY. Confirm availability for your dates with the desk.' },
     { q: 'Is XTSY in Police Bazaar?', a: 'No. XTSY is on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong. Plan a cab journey if you want to visit Police Bazaar.' },
     { q: 'How do I enquire about a hostel bed?', a: 'Choose your room and dates on the XTSY booking page, enter your guest details and send the WhatsApp enquiry. Availability and the booking are confirmed by the desk, not by submitting the enquiry alone.' },
   ],
@@ -112,7 +112,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     enquiryQuestion,
   ],
   '/guides/workation-shillong': [
-    { q: 'Where can I work remotely with XTSY in Shillong?', a: 'XTSY Travellers Hostel in New Shillong Township offers long-stay workation options with Wi-Fi, workspace access and breakfast. Confirm the facilities and selected plan for your dates.' },
+    { q: 'Where can I work remotely with XTSY in Shillong?', a: 'XTSY Travellers Hostel in New Shillong Township offers long-stay workation options with Wi-Fi and workspace access; weekly and monthly plans include breakfast. Confirm the facilities and selected plan for your dates.' },
     { q: 'Can I request a weekly or monthly workation quote?', a: 'Yes. Share your arrival date, length of stay and workspace needs with the desk to confirm availability, the rate and plan inclusions.' },
     { q: 'Can the desk help plan time off during a Shillong workation?', a: 'Yes. Ask about local sightseeing or trips toward Sohra and Dawki, allowing enough time for travel around your working schedule.' },
   ],

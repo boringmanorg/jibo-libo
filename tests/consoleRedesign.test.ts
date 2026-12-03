@@ -30,7 +30,7 @@ describe('console inventory calendar', () => {
 describe('console activity in plain words', () => {
   it('turns block records into sentences', () => {
     expect(activitySentence('inventory.blocked', { unitTypeId: '8-bed-mixed-dorm', startDate: '2026-11-21', endDate: '2026-11-22', units: 3, reason: 'Deep clean' }))
-      .toBe('Closed 3 of Bed in 8-Bed Mixed Dormitory for 21 Nov – 22 Nov (Deep clean)');
+      .toBe('Closed 3 of Bed in 8 Bed Mixed Dormitory for 21 Nov – 22 Nov (Deep clean)');
     expect(activitySentence('inventory.blocked', { unitTypeId: '__property__', propertyId: 'XTSY-SHL-HOSTEL', startDate: '2026-11-20', endDate: '2026-11-20' }))
       .toBe('Closed all of XTSY Travellers Hostel for 20 Nov');
     expect(activitySentence('inventory.open', { unitTypeId: 'shnonpedeng-tent', startDate: '2026-12-01', endDate: '2026-12-02' })).toMatch(/^Reopened Riverside tent/);
