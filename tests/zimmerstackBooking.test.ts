@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import server from "@/server";
 import {
   ZIMMERSTACK_BOOKING_URL,
   buildZimmerstackBookingUrl,
@@ -11,6 +12,19 @@ describe("XTSY hosted Zimmerstack booking handoff", () => {
     expect(url.origin + url.pathname).toBe(ZIMMERSTACK_BOOKING_URL);
     expect(url.searchParams.get("adults")).toBe("2");
     expect(url.searchParams.get("children")).toBe("0");
+  });
+
+  it("redirects a real HTTP /book request before the legacy SSR page can render", async () => {
+    const response = await server.fetch(
+      new Request("https://xtsy.one/book?checkIn=2026-12-03&checkOut=2026-12-04&adults=3&children=1"),
+      {},
+      {},
+    );
+    expect(response.status).toBe(302);
+    const target = new URL(response.headers.get("location")!);
+    expect(target.origin + target.pathname).toBe(ZIMMERSTACK_BOOKING_URL);
+    expect(target.searchParams.get("adults")).toBe("3");
+    expect(target.searchParams.get("children")).toBe("1");
   });
 
   it("preserves valid dates and guest counts from the XTSY booking entry", () => {
