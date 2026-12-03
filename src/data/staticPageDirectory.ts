@@ -182,6 +182,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "Compare Meghalaya, Tawang and Kohima motorbike expeditions with practical advice on road conditions, permits, altitude, seasons and riding gear."
   },
   {
+    "path": "/stays",
+    "title": "XTSY Stays: Flagship Hostel in Shillong, Riverside Camping & Partner Stays",
+    "description": "XTSY Travellers Hostel, our flagship travellers hostel in New Shillong Township; Shnonpedeng Riverside Camping by XTSY on the Umngot; and partner stays coming to Cherrapunji and beyond."
+  },
+  {
     "path": "/stays/partner-stays",
     "title": "Become an XTSY Partner Stay in Meghalaya | XTSY",
     "description": "Run a homestay or guest house in Sohra, Tyrna, Dawki or elsewhere in the Northeast? Host XTSY guests and group trips. See what we look for and apply."
@@ -281,9 +286,5 @@ export const STATIC_PAGE_DIRECTORY = [
     "title": "Car & Bike Rentals in Assam & Meghalaya | XTSY",
     "description": "Explore XTSY car and bike rentals for Assam and Meghalaya, including Guwahati and Shillong. View vehicles, listed rates and enquire on WhatsApp."
   },
-  {
-    "path": "/stays/xtsy-vs-zostel",
-    "title": "XTSY vs Zostel Shillong: Honest Comparison",
-    "description": "A side-by-side look at XTSY and Zostel in Shillong on dorm price, room types, location, food and facilities, so you can pick the right hostel."
-  }
+  
 ] as const;

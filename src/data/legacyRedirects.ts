@@ -5,6 +5,9 @@ import { MOVED_PAGES } from './movedPages';
  * before rendering, so they need no page file and stay out of the editor page list.
  */
 const RETIRED: Record<string, string> = {
+  // Owner, 3 Dec 2026: no competitor comparisons on the site; these now open the XTSY stays page.
+  '/stays/xtsy-vs-zostel': '/stays',
+  '/guides/zostel-vs-xtsy-shillong': '/stays',
   '/3-day-meghalaya-itinerary': '/tours/3-day-meghalaya-itinerary',
   '/4x4-expedition-meghalaya': '/tours/4x4-expedition-meghalaya',
   '/5-day-meghalaya-itinerary': '/tours/5-day-meghalaya-itinerary',

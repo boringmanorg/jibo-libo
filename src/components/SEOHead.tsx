@@ -81,11 +81,6 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
     description: "Remote work from XTSY Shillong. High-speed WiFi, mountain views, co-working space. The digital nomad's dream workation.",
     keywords: "workation Shillong, digital nomad hostel, co-working Meghalaya, remote work India",
   },
-  'xtsy-vs-zostel': {
-    title: "XTSY vs Zostel — Honest Hostel Comparison 2026",
-    description: "How does XTSY compare to Zostel, The Hosteller, goSTOPS? Independent review of India's best hostels. Side-by-side comparison.",
-    keywords: "XTSY vs Zostel, best hostel India comparison, Zostel alternative, hostel chain comparison",
-  },
   'xtsy-270': {
     title: "Experience by XTSY — India's First Stargazing Room | XTSY",
     description: "India's first 270° panoramic glass suite in Shillong. Stargazing, mountain views, luxury glamping. Perfect for couples & anniversaries.",

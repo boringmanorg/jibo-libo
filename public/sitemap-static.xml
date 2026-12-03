@@ -31,11 +31,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xtsy.one/stays/xtsy-vs-zostel</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://xtsy.one/stays/female-travellers</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -229,6 +224,11 @@
     <loc>https://xtsy.one/guides</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/stays</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://xtsy.one/stays/partner-stays</loc>
