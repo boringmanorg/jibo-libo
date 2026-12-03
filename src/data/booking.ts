@@ -8,4 +8,4 @@
  */
 export const BOOKING_URL = 'https://xtsy-travellers-hostel.zimmerstack.site/';
 
-/** The payment terms (pay at the hotel, 25–35% advance) are BOOKING_POLICY_TEXT.payment in hostelPolicies.ts. */
+/** The payment terms are BOOKING_POLICY_TEXT.payment in hostelPolicies.ts; BookingPolicyGate shows them before a guest leaves for ZimmerStack. */

@@ -6,27 +6,31 @@ import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '../
 /**
  * Owner-approved booking policy, 19 Nov 2026:
  * no refund on guest cancellation for any reason; one date change, requested at least
- * 14 days before check-in; none within 14 days. Pay at the hotel; the property may take a 25–35%
- * non-refundable advance (owner, 3 Dec 2026).
+ * 14 days before check-in; none within 14 days. Pay at the hotel (owner, 3 Dec 2026): the booking
+ * amount is non-refundable; up to ₹2,000 the property may collect it in full, above that a 30%
+ * non-refundable advance.
  */
+const PAY_TEXT = 'Pay at the hotel. The booking amount is non-refundable. For bookings of ₹2,000 or less in total, the property may collect the full amount; above ₹2,000, it may collect a 30% non-refundable advance to confirm the booking.';
+
 describe('owner-approved booking policy', () => {
-  it('holds the 14-day cutoff, one change and the 25–35% advance', () => {
+  it('holds the 14-day cutoff, one change, and full payment up to ₹2,000 or a 30% advance above it', () => {
     expect(HOSTEL_POLICIES.modificationCutoffDays).toBe(14);
     expect(HOSTEL_POLICIES.modificationsAllowed).toBe(1);
-    expect(HOSTEL_POLICIES.advanceRange).toBe('25–35%');
+    expect(HOSTEL_POLICIES.fullPaymentUpTo).toBe(2000);
+    expect(HOSTEL_POLICIES.advanceAbove).toBe('30%');
   });
 
   it('says it in one wording', () => {
     expect(BOOKING_POLICY_TEXT.cancellation).toContain('for any reason');
     expect(BOOKING_POLICY_TEXT.dateChange).toContain('at least 14 days before check-in');
     expect(BOOKING_POLICY_TEXT.dateChange).toContain('No changes within 14 days');
-    expect(BOOKING_POLICY_ANSWER).toContain('Pay at the hotel. The property may take a 25–35% non-refundable advance payment to confirm your booking.');
+    expect(BOOKING_POLICY_ANSWER).toContain(PAY_TEXT);
   });
 
   it.each(['llms.txt', 'llms-full.txt'])('publishes the 14-day rule and pay-at-hotel terms in %s', (file) => {
     const content = readFileSync(new URL(`../public/${file}`, import.meta.url), 'utf8');
     expect(content).toContain('at least 14 days before check-in');
-    expect(content).toContain('25–35% non-refundable advance');
+    expect(content).toContain(PAY_TEXT);
     expect(content).not.toMatch(/25% advance|remaining 75%/);
   });
 
@@ -38,6 +42,7 @@ describe('owner-approved booking policy', () => {
     /at least 48 hours(?:’|')? (?:before|notice)/i,
     /free (?:cancellation )?up to 48 ?h/i,
     /no advance payment required/i,
+    /25[–-]35%/,
     /real-time availability[^.]{0,20}(?:no overbooking|instant booking)|book instantly with real-time/i,
   ];
   const files: string[] = [];

@@ -8,18 +8,33 @@ export const HOSTEL_POLICIES = {
   /** A date change must be requested at least this many days before check-in. */
   modificationCutoffDays: 14,
   modificationsAllowed: 1,
-  /** Pay at the hotel; the property may take this much as a non-refundable advance (owner, 3 Dec 2026). */
-  advanceRange: '25–35%',
+  /**
+   * Pay at the hotel (owner, 3 Dec 2026, replacing the earlier advance range): the booking amount is
+   * non-refundable; up to this total the property may collect the full amount, above it an advance.
+   */
+  fullPaymentUpTo: 2000,
+  /** Non-refundable advance the property may collect on bookings above fullPaymentUpTo. */
+  advanceAbove: '30%',
   /** Used only by the retired website booking engine and the console, both being removed. */
   advancePercent: 25,
   balancePercent: 75,
 } as const;
 
+/** "₹2,000" */
+export const FULL_PAYMENT_LIMIT = `₹${HOSTEL_POLICIES.fullPaymentUpTo.toLocaleString('en-IN')}`;
+
+/** The three points shown before a guest leaves for the ZimmerStack booking page (owner, 3 Dec 2026). */
+export const PAY_AT_HOTEL_POINTS = [
+  'The booking amount is non-refundable.',
+  `For bookings of ${FULL_PAYMENT_LIMIT} or less in total, the hotel or hostel may collect the full amount.`,
+  `For bookings above ${FULL_PAYMENT_LIMIT}, the hotel or hostel may collect a ${HOSTEL_POLICIES.advanceAbove} non-refundable advance to confirm the booking.`,
+] as const;
+
 /** One wording for the booking policy everywhere a guest reads it. */
 export const BOOKING_POLICY_TEXT = {
   cancellation: 'No refund on cancellation, for any reason. No-shows count as cancellations.',
   dateChange: `One date change per booking, requested at least ${HOSTEL_POLICIES.modificationCutoffDays} days before check-in, subject to availability and any rate difference. No changes within ${HOSTEL_POLICIES.modificationCutoffDays} days of check-in.`,
-  payment: `Pay at the hotel. The property may take a ${HOSTEL_POLICIES.advanceRange} non-refundable advance payment to confirm your booking.`,
+  payment: `Pay at the hotel. The booking amount is non-refundable. For bookings of ${FULL_PAYMENT_LIMIT} or less in total, the property may collect the full amount; above ${FULL_PAYMENT_LIMIT}, it may collect a ${HOSTEL_POLICIES.advanceAbove} non-refundable advance to confirm the booking.`,
   /** For tables and short lists. */
   short: `Non-refundable; one date change up to ${HOSTEL_POLICIES.modificationCutoffDays} days before check-in`,
 } as const;

@@ -34,6 +34,7 @@ import ErrorBoundary from "@/components/ErrorBoundary";
 import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import ConsentModal from "@/components/consent/ConsentModal";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import BookingPolicyGate from "@/components/BookingPolicyGate";
 import NotFound from "@/pages/NotFound";
 import { AppProvider } from "@/contexts/AppContext";
 import { EnhancedAnalyticsProvider } from "@/hooks/useEnhancedAnalytics";
@@ -388,6 +389,7 @@ function RootComponent() {
                           </RouteBoundary>
                         </RouteErrorBoundary>
                         {!isSelfCheckIn && <FloatingWhatsApp />}
+                        <BookingPolicyGate />
                       </TooltipProvider>
                     </EnhancedAnalyticsProvider>
                   </ConversionSignalsProvider>

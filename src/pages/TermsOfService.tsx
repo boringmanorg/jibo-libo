@@ -2,7 +2,7 @@ import React from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Helmet } from '@/lib/seo/helmet';
-import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 
 /**
  * Terms of Service page for XTSY
@@ -116,8 +116,8 @@ export const TermsOfService: React.FC = () => {
               <h3 className="text-xl font-medium mb-3 mt-4 text-foreground">4.3 Payment</h3>
               <ul className="list-disc pl-6 space-y-2">
                 <li>Bookings are made on the XTSY booking page, run for XTSY by ZimmerStack</li>
-                <li>You pay at the hotel. The property may take a {HOSTEL_POLICIES.advanceRange} advance payment to confirm a booking; the rest is paid at the hotel</li>
-                <li>All advance payments are strictly non-refundable</li>
+                <li>You pay at the hotel. For bookings of {FULL_PAYMENT_LIMIT} or less in total, the property may collect the full amount; above {FULL_PAYMENT_LIMIT}, it may collect a {HOSTEL_POLICIES.advanceAbove} advance to confirm the booking, and the rest is paid at the hotel</li>
+                <li>The booking amount and all advance payments are strictly non-refundable</li>
                 <li>We accept major credit/debit cards, UPI, and net banking</li>
               </ul>
             </section>
