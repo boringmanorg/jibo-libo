@@ -27,18 +27,23 @@ describe('top photos match the page (owner, 4 Dec 2026)', () => {
   });
 
   it('shows no hostel photo on the partner, homestay and hotel guides', () => {
-    for (const path of ['/stays/partner-stays', '/stays/homestays-in-shillong', '/stays/hotels-in-shillong', '/tours/backpacking-india']) {
-      expect(routeHero(path)).toBeNull();
-    }
+    expect(routeHero('/stays/partner-stays')).toBeNull();
+    for (const path of ['/stays/homestays-in-shillong', '/stays/hotels-in-shillong']) expect(routeHero(path)?.src).toMatch(/hero-shillong/);
+    expect(routeHero('/tours/backpacking-india')?.src).toMatch(/act-backpacking-india/);
     expect(routeHero('/stays/hostel-near-me')).not.toBeNull();
   });
 
-  it('guide pages hide the photo and its preload together', () => {
-    const off = payload('workation-gangtok');
-    expect(off.showHero).toBe(false);
-    expect(off.head.preloadImage).toBeUndefined();
-    const on = payload('workation-shillong');
-    expect(on.showHero).toBe(true);
-    expect(on.head.preloadImage).toBeTruthy();
+  it('guide pages show the place in the heading, or no photo (owner, 4 Dec 2026)', () => {
+    expect(payload('workation-gangtok').model.hero.src).toMatch(/town-gangtok/);
+    expect(payload('guwahati-to-kohima').model.hero.src).toMatch(/vx-kohima/);
+    expect(payload('bike-trip-shillong').model.hero.src).toMatch(/hero-shillong/);
+    expect(payload('workation-shillong').model.hero.src).toMatch(/xtsy-property-images-27/);
+    expect(payload('zip-lining-meghalaya').model.hero.src).toMatch(/act-zip-lining/);
+    expect(heroPhotoFits('/guides/zip-lining-meghalaya', '/img/pl/vx-khasi-hills-1280.webp')).toBe(false);
+  });
+
+  it('never shows a Voyage by XTSY library photo', async () => {
+    const { IMG } = await import('@/data/v2Images');
+    for (const src of Object.values(IMG).flat()) expect(src).not.toMatch(/xtsyvoyage/);
   });
 });

@@ -1,3 +1,4 @@
+import { SITE_PHOTOS } from './sitePhotos';
 /**
  * Real photos used by the 2026 redesign. Everything comes from the Lovable CDN
  * (src/data/cdnImageMap.ts): XTSY's own rooms, property, TAB Bistro, the Dawki
@@ -6,6 +7,8 @@
 import { cdn, cdnMany } from './cdnImages';
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { BISTRO_COVER } from './bistroCover';
+
+const sitePhoto = (key: string) => { const p = SITE_PHOTOS[key]; return p ? (p.srcs.find(([w]) => w >= 1280) ?? p.srcs[p.srcs.length - 1])?.[1] ?? '' : ''; };
 
 export const IMG = {
   suite: ROOM_IMAGES['xtsy-270'] ?? [],
@@ -38,6 +41,8 @@ export const IMG = {
   nagaland: cdn('xtsyvoyage/Nagaland Cover Image.jpeg'),
   sikkim: cdn('xtsyvoyage/Sikkim Cover Image.jpeg'),
   bumla: cdn('xtsyvoyage/Bumla Pass Bike Expedition.jpeg'),
+  /** A Royal Enfield Himalayan (reviewed Commons photo) for bike rentals. */
+  royalEnfield: sitePhoto('bike-himalayan-411'),
 };
 
 export const first = (list: string[] | string): string => (Array.isArray(list) ? list[0] ?? '' : list);

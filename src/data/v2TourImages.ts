@@ -26,12 +26,13 @@ const RULES: [RegExp, string][] = [
   [/laitlum/i, IMG.laitlum],
   [/umiam/i, IMG.umiam],
   [/elephant falls/i, IMG.elephant],
-  [/bumla|bike|motorbike|royal enfield/i, IMG.bumla],
+  [/bike rental|royal enfield|scooty|scooter/i, IMG.royalEnfield],
+  [/bumla|bike|motorbike/i, IMG.bumla],
   [/tawang|arunachal|sela|bomdila|dirang/i, IMG.arunachal],
   [/kaziranga|assam|guwahati/i, IMG.assam],
   [/nagaland|kohima|dzukou|hornbill/i, IMG.nagaland],
   [/sikkim|pelling|gangtok|kanchenjunga/i, IMG.sikkim],
-  [/waterfall|meghalaya|shillong|wari chora/i, IMG.meghalaya],
+  [/waterfall|meghalaya|shillong/i, IMG.meghalaya],
 ];
 
 const ok = (src: string | undefined): src is string => Boolean(src) && !src!.endsWith('placeholder.svg');
@@ -43,6 +44,8 @@ const ok = (src: string | undefined): src is string => Boolean(src) && !src!.end
  */
 export function photoFor(...texts: (string | undefined)[]): string {
   const [title = '', ...rest] = texts;
+  // Places with no reviewed photo of their own get none, not a Meghalaya stand-in (owner, 4 Dec 2026).
+  if (/wari chora/i.test(title)) return '';
   const specific = RULES.slice(0, -1);
   const generic = RULES[RULES.length - 1];
   for (const [re, src] of specific) if (re.test(title) && ok(src)) return src;

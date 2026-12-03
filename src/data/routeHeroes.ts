@@ -8,6 +8,7 @@ import { COVERS, IMG, first } from './v2Images';
 import { PEXELS_PHOTOS } from './pexelsPhotos';
 import { SITE_PHOTOS } from './sitePhotos';
 import { heroPhotoFits } from './heroPhotoFit';
+import { photoByKey, placePhotoFor } from './placePhotos';
 
 export interface RouteHero { src: string; alt: string; position?: string }
 
@@ -33,7 +34,11 @@ const reviewedAltOf = (src: string) =>
   Object.values(PEXELS_PHOTOS).find((p) => p.srcs.some(([, u]) => u === src))?.alt || undefined;
 
 /** [address test, photo, what the photo shows] — first match wins. */
+const pl = (key: string) => photoByKey(key)?.src ?? '';
 const RULES: [RegExp, () => string, string][] = [
+  // Pages about Shillong stays in general show the city, not the hostel (owner, 4 Dec 2026).
+  [/\/stays\/(homestays-in-shillong|hotels-in-shillong)$/, () => sp('hero-shillong'), 'Shillong, Meghalaya'],
+  [/\/tours\/backpacking-india$/, () => pl('act-backpacking-india'), 'Riverside ghats, India'],
   // Northeast states and their towns
   [/\/destinations\/arunachal-pradesh\/tawang/, () => pick(px('tour-29'), IMG.arunachal), 'Tawang, Arunachal Pradesh'],
   [/\/destinations\/arunachal-pradesh\/ziro/, () => pick(sp('hero-ziro'), IMG.arunachal), 'Ziro valley, Arunachal Pradesh'],
@@ -57,7 +62,7 @@ const RULES: [RegExp, () => string, string][] = [
   [/\/destinations\/meghalaya\/mawsynram/, () => sp('hero-mawsynram'), 'Mawsynram, East Khasi Hills'],
   [/\/destinations\/meghalaya\/nongstoin/, () => sp('hero-nongstoin'), 'West Khasi Hills, Meghalaya'],
   [/\/destinations\/meghalaya\/shillong/, () => pick(sp('hero-shillong'), IMG.umiam), 'Shillong, Meghalaya'],
-  [/\/destinations\/meghalaya\/tura/, () => sp('hero-tura'), 'Tura, Garo Hills'],
+  [/\/destinations\/meghalaya\/tura/, () => pick(sp('hero-tura'), pl('dest-tura-peak')), 'Tura, Garo Hills'],
   [/\/destinations(\/meghalaya)?$/, () => pick(px('sig-6n-7d-meghalaya-tour'), IMG.meghalaya), 'Meghalaya hills'],
   // Guides, tours and travel help
   [/best-time-to-visit|meghalaya-festivals/, () => pick(px('tour-8'), IMG.sevenSisters), 'Waterfalls of Meghalaya'],
@@ -79,6 +84,17 @@ const RULES: [RegExp, () => string, string][] = [
 export function routeHero(pathname: string): RouteHero | null {
   const path = pathname.replace(/\/+$/, '') || '/';
   if (!NEEDS_HERO.some((re) => re.test(path))) return null;
+  // A town page shows that town (owner, 4 Dec 2026): its own reviewed photo, a rule that names the
+  // town, or nothing; never the state's photo of another place.
+  const town = /^\/destinations\/[a-z0-9-]+\/([a-z0-9-]+)$/.exec(path)?.[1];
+  if (town) {
+    const own = placePhotoFor(town.replace(/-/g, ' '));
+    if (own && heroPhotoFits(path, own.src)) return { src: own.src, alt: own.alt };
+    const named = RULES.find(([re]) => re.source.includes(town));
+    if (!named) return null;
+    const src = named[1]();
+    return src && heroPhotoFits(path, src) ? { src, alt: reviewedAltOf(src) ?? named[2] } : null;
+  }
   for (const [re, photo, alt] of RULES) {
     if (!re.test(path)) continue;
     const src = photo();
