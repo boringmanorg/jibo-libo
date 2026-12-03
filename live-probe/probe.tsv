@@ -1,16 +1,20 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link
-/book	1	307	0.511863	0.512011	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
-/book	2	307	0.107809	0.107959	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
-/book	3	307	0.518778	0.518937	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
-/robots.txt	1	307	0.489268	0.489424	15	public, max-age=14400, must-revalidate	MISS		cloudflare		https://www.xtsy.one/robots.txt
-/robots.txt	2	307	0.208506	0.208659	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/robots.txt
-/robots.txt	3	307	0.136961	0.137232	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/robots.txt
-/	1	307	0.485834	0.485982	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
-/	2	307	0.493112	0.493258	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
-/	3	307	0.091053	0.091181	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
-/img/o/xtsy-hostel-front-portrait-828.webp	1	307	0.232961	0.233093	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
-/img/o/xtsy-hostel-front-portrait-828.webp	2	307	0.112606	0.112785	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
-/img/o/xtsy-hostel-front-portrait-828.webp	3	307	0.117464	0.117705	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
-/fonts/manrope-latin.woff2	1	307	0.148309	0.148582	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
-/fonts/manrope-latin.woff2	2	307	0.115729	0.115841	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
-/fonts/manrope-latin.woff2	3	307	0.109790	0.110093	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
+/book	1	000	0.000000	0.264675	0						
+/book	2	000	0.000000	0.305869	0						
+/book	3	000	0.000000	0.260674	0						
+/about/terms-of-service	1	000	0.000000	0.268246	0						
+/about/terms-of-service	2	000	0.000000	0.012947	0						
+/about/terms-of-service	3	000	0.000000	0.253080	0						
+/	1	000	0.000000	0.227079	0						
+/	2	000	0.000000	0.261019	0						
+/	3	000	0.000000	0.268965	0						
+/img/o/xtsy-hostel-front-portrait-828.webp	1	000	0.000000	0.228106	0						
+/img/o/xtsy-hostel-front-portrait-828.webp	2	000	0.000000	0.261628	0						
+/img/o/xtsy-hostel-front-portrait-828.webp	3	000	0.000000	0.018905	0						
+/fonts/manrope-latin.woff2	1	000	0.000000	0.275675	0						
+/fonts/manrope-latin.woff2	2	000	0.000000	0.014488	0						
+/fonts/manrope-latin.woff2	3	000	0.000000	0.012512	0						
+TLS-check	1	curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore c
