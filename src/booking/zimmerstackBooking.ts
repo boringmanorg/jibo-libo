@@ -15,11 +15,11 @@ export interface ZimmerstackBookingSearch {
   children?: number;
 }
 
-const ISO_DATE = /^\\d{4}-\\d{2}-\\d{2}$/;
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 function validIsoDate(value: string | null): string | undefined {
   if (!value || !ISO_DATE.test(value)) return undefined;
-  const date = new Date(`${value}T00:00:00.000Z`);
+  const date = new Date(value + "T00:00:00.000Z");
   return Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== value
     ? undefined
     : value;
@@ -33,7 +33,7 @@ function boundedInteger(
   max: number,
 ): number {
   const raw = params.get(key);
-  if (raw === null || !/^\\d+$/.test(raw)) return fallback;
+  if (raw === null || !/^\d+$/.test(raw)) return fallback;
   const value = Number(raw);
   if (!Number.isSafeInteger(value)) return fallback;
   return Math.min(max, Math.max(min, value));
@@ -77,7 +77,7 @@ export function zimmerstackBookingRedirect(request: Request): Response | null {
     return null;
   }
 
-  if (!/^\\/book\\/?$/.test(url.pathname)) return null;
+  if (!/^\/book\/?$/.test(url.pathname)) return null;
 
   const location = url.searchParams.get("location")?.toLowerCase();
   if (location === "shnonpedeng" || location === "dawki") return null;
