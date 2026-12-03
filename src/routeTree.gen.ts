@@ -65,6 +65,7 @@ import { Route as staysBookCampsiteRouteImport } from './routes/(stays)/book/cam
 import { Route as staysBookConfirmationRouteImport } from './routes/(stays)/book/confirmation'
 import { Route as staysBookManageRouteImport } from './routes/(stays)/book/manage'
 import { Route as staysBookSelectRouteImport } from './routes/(stays)/book/select'
+import { Route as staysStaysIndexRouteImport } from './routes/(stays)/stays/index'
 import { Route as staysStaysBestHostelInShillongRouteImport } from './routes/(stays)/stays/best-hostel-in-shillong'
 import { Route as staysStaysBudgetHostelsShillongRouteImport } from './routes/(stays)/stays/budget-hostels-shillong'
 import { Route as staysStaysCampsiteDawkiRouteImport } from './routes/(stays)/stays/campsite-dawki'
@@ -79,7 +80,6 @@ import { Route as staysStaysLuxuryGlampingShillongRouteImport } from './routes/(
 import { Route as staysStaysPartnerStaysRouteImport } from './routes/(stays)/stays/partner-stays'
 import { Route as staysStaysPetFriendlyRouteImport } from './routes/(stays)/stays/pet-friendly'
 import { Route as staysStaysWorkationRouteImport } from './routes/(stays)/stays/workation'
-import { Route as staysStaysXtsyVsZostelRouteImport } from './routes/(stays)/stays/xtsy-vs-zostel'
 import { Route as toursExpeditionsIndexRouteImport } from './routes/(tours)/expeditions/index'
 import { Route as toursToursIndexRouteImport } from './routes/(tours)/tours/index'
 import { Route as toursToursSlugRouteImport } from './routes/(tours)/tours/$slug'
@@ -415,6 +415,11 @@ const staysBookSelectRoute = staysBookSelectRouteImport.update({
   path: '/book/select',
   getParentRoute: () => rootRouteImport,
 } as any)
+const staysStaysIndexRoute = staysStaysIndexRouteImport.update({
+  id: '/(stays)/stays/',
+  path: '/stays/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const staysStaysBestHostelInShillongRoute =
   staysStaysBestHostelInShillongRouteImport.update({
     id: '/(stays)/stays/best-hostel-in-shillong',
@@ -491,11 +496,6 @@ const staysStaysPetFriendlyRoute = staysStaysPetFriendlyRouteImport.update({
 const staysStaysWorkationRoute = staysStaysWorkationRouteImport.update({
   id: '/(stays)/stays/workation',
   path: '/stays/workation',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const staysStaysXtsyVsZostelRoute = staysStaysXtsyVsZostelRouteImport.update({
-  id: '/(stays)/stays/xtsy-vs-zostel',
-  path: '/stays/xtsy-vs-zostel',
   getParentRoute: () => rootRouteImport,
 } as any)
 const toursExpeditionsIndexRoute = toursExpeditionsIndexRouteImport.update({
@@ -758,7 +758,6 @@ export interface FileRoutesByFullPath {
   '/stays/partner-stays': typeof staysStaysPartnerStaysRoute
   '/stays/pet-friendly': typeof staysStaysPetFriendlyRoute
   '/stays/workation': typeof staysStaysWorkationRoute
-  '/stays/xtsy-vs-zostel': typeof staysStaysXtsyVsZostelRoute
   '/tours/$slug': typeof toursToursSlugRoute
   '/tours/3-day-meghalaya-itinerary': typeof toursTours3DayMeghalayaItineraryRoute
   '/tours/4x4-expedition-meghalaya': typeof toursTours4x4ExpeditionMeghalayaRoute
@@ -782,6 +781,7 @@ export interface FileRoutesByFullPath {
   '/guides/': typeof guidesGuidesIndexRoute
   '/tab-bistro/': typeof restaurantTabBistroIndexRoute
   '/book/': typeof staysBookIndexRoute
+  '/stays/': typeof staysStaysIndexRoute
   '/expeditions/': typeof toursExpeditionsIndexRoute
   '/tours/': typeof toursToursIndexRoute
   '/admin/guest-folio/$key': typeof adminAdminGuestFolioKeyRoute
@@ -864,7 +864,6 @@ export interface FileRoutesByTo {
   '/stays/partner-stays': typeof staysStaysPartnerStaysRoute
   '/stays/pet-friendly': typeof staysStaysPetFriendlyRoute
   '/stays/workation': typeof staysStaysWorkationRoute
-  '/stays/xtsy-vs-zostel': typeof staysStaysXtsyVsZostelRoute
   '/tours/$slug': typeof toursToursSlugRoute
   '/tours/3-day-meghalaya-itinerary': typeof toursTours3DayMeghalayaItineraryRoute
   '/tours/4x4-expedition-meghalaya': typeof toursTours4x4ExpeditionMeghalayaRoute
@@ -888,6 +887,7 @@ export interface FileRoutesByTo {
   '/guides': typeof guidesGuidesIndexRoute
   '/tab-bistro': typeof restaurantTabBistroIndexRoute
   '/book': typeof staysBookIndexRoute
+  '/stays': typeof staysStaysIndexRoute
   '/expeditions': typeof toursExpeditionsIndexRoute
   '/tours': typeof toursToursIndexRoute
   '/admin/guest-folio/$key': typeof adminAdminGuestFolioKeyRoute
@@ -972,7 +972,6 @@ export interface FileRoutesById {
   '/(stays)/stays/partner-stays': typeof staysStaysPartnerStaysRoute
   '/(stays)/stays/pet-friendly': typeof staysStaysPetFriendlyRoute
   '/(stays)/stays/workation': typeof staysStaysWorkationRoute
-  '/(stays)/stays/xtsy-vs-zostel': typeof staysStaysXtsyVsZostelRoute
   '/(tours)/tours/$slug': typeof toursToursSlugRoute
   '/(tours)/tours/3-day-meghalaya-itinerary': typeof toursTours3DayMeghalayaItineraryRoute
   '/(tours)/tours/4x4-expedition-meghalaya': typeof toursTours4x4ExpeditionMeghalayaRoute
@@ -996,6 +995,7 @@ export interface FileRoutesById {
   '/(guides)/guides/': typeof guidesGuidesIndexRoute
   '/(restaurant)/tab-bistro/': typeof restaurantTabBistroIndexRoute
   '/(stays)/book/': typeof staysBookIndexRoute
+  '/(stays)/stays/': typeof staysStaysIndexRoute
   '/(tours)/expeditions/': typeof toursExpeditionsIndexRoute
   '/(tours)/tours/': typeof toursToursIndexRoute
   '/(admin)/admin/guest-folio/$key': typeof adminAdminGuestFolioKeyRoute
@@ -1081,7 +1081,6 @@ export interface FileRouteTypes {
     | '/stays/partner-stays'
     | '/stays/pet-friendly'
     | '/stays/workation'
-    | '/stays/xtsy-vs-zostel'
     | '/tours/$slug'
     | '/tours/3-day-meghalaya-itinerary'
     | '/tours/4x4-expedition-meghalaya'
@@ -1105,6 +1104,7 @@ export interface FileRouteTypes {
     | '/guides/'
     | '/tab-bistro/'
     | '/book/'
+    | '/stays/'
     | '/expeditions/'
     | '/tours/'
     | '/admin/guest-folio/$key'
@@ -1187,7 +1187,6 @@ export interface FileRouteTypes {
     | '/stays/partner-stays'
     | '/stays/pet-friendly'
     | '/stays/workation'
-    | '/stays/xtsy-vs-zostel'
     | '/tours/$slug'
     | '/tours/3-day-meghalaya-itinerary'
     | '/tours/4x4-expedition-meghalaya'
@@ -1211,6 +1210,7 @@ export interface FileRouteTypes {
     | '/guides'
     | '/tab-bistro'
     | '/book'
+    | '/stays'
     | '/expeditions'
     | '/tours'
     | '/admin/guest-folio/$key'
@@ -1294,7 +1294,6 @@ export interface FileRouteTypes {
     | '/(stays)/stays/partner-stays'
     | '/(stays)/stays/pet-friendly'
     | '/(stays)/stays/workation'
-    | '/(stays)/stays/xtsy-vs-zostel'
     | '/(tours)/tours/$slug'
     | '/(tours)/tours/3-day-meghalaya-itinerary'
     | '/(tours)/tours/4x4-expedition-meghalaya'
@@ -1318,6 +1317,7 @@ export interface FileRouteTypes {
     | '/(guides)/guides/'
     | '/(restaurant)/tab-bistro/'
     | '/(stays)/book/'
+    | '/(stays)/stays/'
     | '/(tours)/expeditions/'
     | '/(tours)/tours/'
     | '/(admin)/admin/guest-folio/$key'
@@ -1388,7 +1388,6 @@ export interface RootRouteChildren {
   staysStaysPartnerStaysRoute: typeof staysStaysPartnerStaysRoute
   staysStaysPetFriendlyRoute: typeof staysStaysPetFriendlyRoute
   staysStaysWorkationRoute: typeof staysStaysWorkationRoute
-  staysStaysXtsyVsZostelRoute: typeof staysStaysXtsyVsZostelRoute
   toursToursSlugRoute: typeof toursToursSlugRoute
   toursTours3DayMeghalayaItineraryRoute: typeof toursTours3DayMeghalayaItineraryRoute
   toursTours4x4ExpeditionMeghalayaRoute: typeof toursTours4x4ExpeditionMeghalayaRoute
@@ -1411,6 +1410,7 @@ export interface RootRouteChildren {
   guidesGuidesIndexRoute: typeof guidesGuidesIndexRoute
   restaurantTabBistroIndexRoute: typeof restaurantTabBistroIndexRoute
   staysBookIndexRoute: typeof staysBookIndexRoute
+  staysStaysIndexRoute: typeof staysStaysIndexRoute
   toursExpeditionsIndexRoute: typeof toursExpeditionsIndexRoute
   toursToursIndexRoute: typeof toursToursIndexRoute
   toursExpeditionsTypeRouteRoute: typeof toursExpeditionsTypeRouteRoute
@@ -1820,6 +1820,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof staysBookSelectRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/(stays)/stays/': {
+      id: '/(stays)/stays/'
+      path: '/stays'
+      fullPath: '/stays/'
+      preLoaderRoute: typeof staysStaysIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/(stays)/stays/best-hostel-in-shillong': {
       id: '/(stays)/stays/best-hostel-in-shillong'
       path: '/stays/best-hostel-in-shillong'
@@ -1916,13 +1923,6 @@ declare module '@tanstack/react-router' {
       path: '/stays/workation'
       fullPath: '/stays/workation'
       preLoaderRoute: typeof staysStaysWorkationRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/(stays)/stays/xtsy-vs-zostel': {
-      id: '/(stays)/stays/xtsy-vs-zostel'
-      path: '/stays/xtsy-vs-zostel'
-      fullPath: '/stays/xtsy-vs-zostel'
-      preLoaderRoute: typeof staysStaysXtsyVsZostelRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(tours)/expeditions/': {
@@ -2284,7 +2284,6 @@ const rootRouteChildren: RootRouteChildren = {
   staysStaysPartnerStaysRoute: staysStaysPartnerStaysRoute,
   staysStaysPetFriendlyRoute: staysStaysPetFriendlyRoute,
   staysStaysWorkationRoute: staysStaysWorkationRoute,
-  staysStaysXtsyVsZostelRoute: staysStaysXtsyVsZostelRoute,
   toursToursSlugRoute: toursToursSlugRoute,
   toursTours3DayMeghalayaItineraryRoute: toursTours3DayMeghalayaItineraryRoute,
   toursTours4x4ExpeditionMeghalayaRoute: toursTours4x4ExpeditionMeghalayaRoute,
@@ -2311,6 +2310,7 @@ const rootRouteChildren: RootRouteChildren = {
   guidesGuidesIndexRoute: guidesGuidesIndexRoute,
   restaurantTabBistroIndexRoute: restaurantTabBistroIndexRoute,
   staysBookIndexRoute: staysBookIndexRoute,
+  staysStaysIndexRoute: staysStaysIndexRoute,
   toursExpeditionsIndexRoute: toursExpeditionsIndexRoute,
   toursToursIndexRoute: toursToursIndexRoute,
   toursExpeditionsTypeRouteRoute: toursExpeditionsTypeRouteRoute,

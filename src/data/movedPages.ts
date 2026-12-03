@@ -32,7 +32,7 @@ export const MOVED_PAGES: Record<string, string> = {
   '/rentals': '/tours/xtsy-rentals',
   '/budget-hostels-shillong': '/stays/budget-hostels-shillong',
   '/hostel-booking': '/stays/hostel-booking',
-  '/xtsy-vs-zostel': '/stays/xtsy-vs-zostel',
+  '/xtsy-vs-zostel': '/stays',
   '/backpacking-india': '/tours/backpacking-india',
   '/plan-trip-with-ai': '/tours/plan-trip-with-ai',
   '/travel': '/tours/travel',
