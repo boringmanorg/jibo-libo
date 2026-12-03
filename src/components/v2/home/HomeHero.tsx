@@ -72,7 +72,7 @@ export default function HomeHero() {
     try {
       sessionStorage.setItem('xtsy_search_params', JSON.stringify({ location: 'shillong', checkIn, checkOut, guests: g }));
     } catch { /* storage may be blocked */ }
-    navigate(`/book?${new URLSearchParams({ location: 'new-shillong', checkIn, checkOut }).toString()}`);
+    navigate(`/book?${new URLSearchParams({ location: 'new-shillong', checkIn, checkOut, adults: String(g), children: '0' }).toString()}`);
   };
 
   const hero = responsive(HERO_IMAGE.src);
