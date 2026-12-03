@@ -22,10 +22,10 @@ export const FESTIVAL_SEO_PAGES: SEOPageData[] = [
     schemaType: 'TravelGuide',
     title: 'Shillong Cherry Blossom Festival 2026: Dates & Stay',
     metaDescription:
-      'Shillong Cherry Blossom Festival 2026 runs 20-21 November at New Shillong Highland Grounds. Dates, tickets, getting there, and where to stay nearby from ₹400.',
+      'Shillong Cherry Blossom Festival 2026 runs 20-21 November at New Shillong Highland Grounds. Dates, tickets, getting there, and where to stay nearby from ₹450.',
     h1: 'Shillong Cherry Blossom Festival 2026',
     intro:
-      'India’s only cherry blossom festival takes place on 20 and 21 November 2026 at its new permanent home, New Shillong Highland Grounds. XTSY Travellers Hostel is in the same township, New Shillong, so you are minutes from the ground rather than driving in from the city. Dorm beds start at ₹400 a night.',
+      'India’s only cherry blossom festival takes place on 20 and 21 November 2026 at its new permanent home, New Shillong Highland Grounds. XTSY Travellers Hostel is in the same township, New Shillong, so you are minutes from the ground rather than driving in from the city. Dorm beds start at ₹450 a night.',
     sections: [
       {
         heading: 'Dates, venue and tickets',
@@ -45,7 +45,7 @@ export const FESTIVAL_SEO_PAGES: SEOPageData[] = [
           'On festival nights, central Shillong traffic backs up and cabs become scarce and expensive after the last set. XTSY is in New Shillong Township, the same side of the city as the Highland Grounds, near NIFT and IIM Shillong, so getting back after the show is short and simple.',
         listItems: [
           'Same township as the festival ground',
-          'Dorm beds ₹400, 6-bed ₹500, women-only 4-bed ₹600, King Room ₹2,400, all',
+          'Dorm beds ₹450, 6-bed ₹550, women-only 4-bed ₹650, King Room ₹2,600, all',
           'TAB Bistro on site for late dinner after the music',
           'Check-in from 12 PM, check-out strictly 11 AM',
           'Book early: festival week is the busiest of the Shillong year',
@@ -88,7 +88,7 @@ export const FESTIVAL_SEO_PAGES: SEOPageData[] = [
       {
         question: 'Where should I stay for the Shillong Cherry Blossom Festival?',
         answer:
-          'Stay in New Shillong if you can, because it is the same township as the Highland Grounds venue and avoids late-night traffic back into the city. XTSY Travellers Hostel has dorm beds from ₹400 a night and a King Room at ₹2,400, with TAB Bistro on site.',
+          'Stay in New Shillong if you can, because it is the same township as the Highland Grounds venue and avoids late-night traffic back into the city. XTSY Travellers Hostel has dorm beds from ₹450 a night and a King Room at ₹2,600, with TAB Bistro on site.',
       },
       {
         question: 'Do the cherry blossoms actually bloom during the festival?',

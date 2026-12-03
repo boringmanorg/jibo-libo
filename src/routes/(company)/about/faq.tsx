@@ -10,7 +10,7 @@ export const Route = createFileRoute("/(company)/about/faq")({
       path: "/about/faq",
       title: "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
       description:
-        "Shillong dorms ₹400/₹500/₹600. XTSY FAQs on solo-women safety, New Shillong Township, check-in and WhatsApp enquiries.",
+        "Shillong dorms ₹450/₹550/₹650. XTSY FAQs on solo-women safety, New Shillong Township, check-in and WhatsApp enquiries.",
       image: new URL(COVERS.home, 'https://xtsy.one').href,
       jsonLd: [faqSchema()],
       keywords: "XTSY FAQ, hostel Shillong questions, Experience by XTSY FAQ, booking help XTSY",

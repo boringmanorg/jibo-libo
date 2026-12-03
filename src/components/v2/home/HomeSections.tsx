@@ -86,7 +86,7 @@ export function Stays() {
     { title: 'Dorm beds', price: `from ${inr(lowestDormPrice())}`, text: '6 and 8-bed mixed dorms and a 6-bed standard dorm, with curtains and charging points.', img: first(IMG.mixedDorm), to: BOOKING_URL, tone: 'sand' as const },
     { title: 'Female Dorm', price: inr(roomPrice('4-bed-female-only-dorm').now), text: '4-bed women-only dorm with female staff on call.', img: first(IMG.femaleDorm), to: '/stays/female-travellers', tone: 'crimson' as const },
     { title: 'Mountain View rooms', price: `from ${inr(roomPrice('king-double-room').now)}`, text: `King Room for two, or Triple Room for three at ${inr(roomPrice('triple-room').now)}, with a view of the pines.`, img: first(IMG.king), to: BOOKING_URL, tone: 'pine' as const },
-    { title: 'Experience by XTSY', price: `from ${inr(suite.now)}`, text: '₹4,999 a night (stay only). Decoration +₹2,500 per stay.', img: first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
+    { title: 'Experience by XTSY', price: `from ${inr(suite.now)}`, text: '₹5,400 a night (stay only). Decoration +₹2,500 per stay.', img: first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
   ];
   return (
     <section className={`${PAD} flex flex-col gap-8 py-12`}>

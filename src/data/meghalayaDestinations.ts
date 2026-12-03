@@ -287,7 +287,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
     seoDescription: 'Nohkalikai Falls, Cherrapunji: India\'s tallest plunge waterfall (340m). Viewpoint timings, entry fee, how to reach, the legend & best time to visit — updated 2026.',
     seoKeywords: 'nohkalikai falls, nohkalikai falls view point, cherrapunji falls, cherrapunji waterfalls, nohkalikai falls story, meghalaya falls, waterfalls in meghalaya, plunge waterfall',
     heroTagline: 'India\'s Tallest Plunge Waterfall · Cherrapunji (Sohra), Meghalaya',
-    bookingAnchor: 'Book a bed in Shillong from ₹400 — your base for Cherrapunji',
+    bookingAnchor: 'Book a bed in Shillong from ₹450 — your base for Cherrapunji',
     description: 'Nohkalikai Falls is the tallest plunge waterfall in India and one of the most iconic natural landmarks in Meghalaya. Located near Cherrapunji (Sohra), the waterfall plunges dramatically from a high cliff into a turquoise pool far below.\n\nThe surrounding cliffs and valleys create a breathtaking landscape that becomes even more dramatic during the monsoon season when heavy rainfall feeds the waterfall.\n\nAccording to Khasi folklore, the waterfall\'s name is linked to a tragic legend about a woman named Likai who leapt from the cliff, giving the falls its name "Noh-Ka-Likai."',
     shortDescription: 'India\'s tallest plunge waterfall near Cherrapunji, plunging into a turquoise pool below dramatic cliffs.',
     region: 'Cherrapunji & Sohra',
