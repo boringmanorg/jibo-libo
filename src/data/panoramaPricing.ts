@@ -9,7 +9,7 @@ import { publicRate } from '@/data/publicRates';
 
 export const PANORAMA_STAY_ONLY = publicRate('xtsy-270');
 /* Breakfast is no longer a fixed per-person price: guests pick items from the TAB Bistro menu
-   (src/data/breakfastMenu.ts), at menu prices. */
+   on /tab-bistro, at menu prices. */
 
 /** The name guests see for the glass suite. */
 export const PANORAMA_DISPLAY_NAME = 'Experience by XTSY';

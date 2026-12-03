@@ -73,14 +73,10 @@ describe('database cutoff', () => {
   const ALLOWED = new Set([
     'src/integrations/supabase/client.server.ts',
     'src/integrations/supabase/auth-middleware.ts',
-    // Super admin console only (admin@xtsy.one); never imported by guest pages.
-    'src/admin/adminSupabase.ts',
-    'src/admin/adminAuth.ts',
+    // Server-only service client (the staff console itself was deleted 3 Dec 2026).
     'src/admin/serviceClient.server.ts',
     // Notification-only broadcast listener; no database reads/writes or persisted auth.
     'src/booking/sheetDoorbell.client.ts',
-    // Private guest portal: verified, minimal booking projections (email/reference + date of birth sign-in).
-    'src/guestPortal/portal.server.ts',
   ]);
 
   const walk = (dir: string, out: string[] = []): string[] => {

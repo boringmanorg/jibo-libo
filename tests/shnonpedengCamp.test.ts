@@ -1,7 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { CAMP_MEALS, CAMP_PLANS, campProblem, campQuote } from '@/data/shnonpedengCamp';
-import { BREAKFAST_ITEMS, breakfastItem } from '@/data/breakfastMenu';
 
 const none = { combo: 0, breakfast: 0, dinnerVeg: 0 };
 
@@ -27,19 +26,9 @@ describe('Shnonpedeng partner camp (owner, 20 Nov 2026)', () => {
     expect(readFileSync('src/data/shnonpedengCamp.ts', 'utf8')).toMatch(/not by TAB Bistro or XTSY Travellers Hostel/);
   });
   it('no longer shows the old Dawki campsite prices on its pages', () => {
-    for (const f of ['src/pages/v2/CampsiteV2.tsx', 'src/components/v2/home/HomeSections.tsx', 'src/pages/CampsiteBookingFlow.tsx', 'src/components/booking/engine/BookExtras.tsx']) {
+    for (const f of ['src/pages/v2/CampsiteV2.tsx', 'src/components/v2/home/HomeSections.tsx']) {
       expect(readFileSync(f, 'utf8')).not.toMatch(/₹800|₹1,000|inr\(800\)|inr\(1000\)/);
     }
-  });
-});
-
-describe('TAB Bistro breakfast menu for stays', () => {
-  it('lists breakfast dishes and beverages from the printed menu', () => {
-    expect(breakfastItem('masala-dosa')?.price).toBe(180);
-    expect(breakfastItem('milk-chai')?.price).toBe(60);
-    expect(BREAKFAST_ITEMS.some((i) => i.group === 'Beverages')).toBe(true);
-    expect(BREAKFAST_ITEMS.every((i) => Number.isInteger(i.price) && i.price > 0)).toBe(true);
-    expect(new Set(BREAKFAST_ITEMS.map((i) => i.id)).size).toBe(BREAKFAST_ITEMS.length);
   });
 });
 
