@@ -3,7 +3,7 @@
 # total time, size and the caching-related response headers — shows whether pages are cached
 # at the edge (repeat requests fast) and what the host sends.
 set -uo pipefail
-BASE="${BASE_URL:-https://www.xtsy.one}"
+BASE="${BASE_URL:-https://xtsy.one}"
 OUT="${OUT_DIR:-probe}"
 mkdir -p "$OUT"
 URLS="${PROBE_URLS:-/ /stays/best-hostel-in-shillong /xtsy-270 /tours /tours/5n-6d-tawang-tour /living-root-bridges-meghalaya /about/faq /book /guides /destinations/meghalaya/shillong}"
