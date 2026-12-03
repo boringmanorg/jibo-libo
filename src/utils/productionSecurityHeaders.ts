@@ -152,14 +152,10 @@ export const secureCorsHeaders = {
   'Vary': 'Origin, Authorization'
 };
 /**
- * The super admin console (/admin) signs in against Lovable Cloud (Supabase), so its
- * pages also allow that origin in connect-src. Guest pages keep the stricter policy.
+ * Pages still read live signals from Lovable Cloud (Supabase), so connect-src allows it.
+ * (The /admin console that first needed this was deleted on 3 Dec 2026.)
  */
 export const ADMIN_CONNECT_SOURCES = ['https://*.supabase.co', 'wss://*.supabase.co'];
-
-export function isAdminPath(pathname: string): boolean {
-  return pathname === '/admin' || pathname.startsWith('/admin/');
-}
 
 export function withAdminConnectSources(csp: string): string {
   return csp.replace(/connect-src ([^;]*)/, (_m, list: string) => {
@@ -167,18 +163,4 @@ export function withAdminConnectSources(csp: string): string {
     const extra = ADMIN_CONNECT_SOURCES.filter((s) => !have.has(s));
     return `connect-src ${[list.trim(), ...extra].join(' ')}`;
   });
-}
-
-/** Cloudflare Turnstile (bot check on checkout) needs its script, frame and API on booking pages. */
-export const BOT_CHECK_ORIGIN = 'https://challenges.cloudflare.com';
-
-export function isBookingPath(pathname: string): boolean {
-  return pathname === '/book' || pathname.startsWith('/book/');
-}
-
-export function withBotCheckSources(csp: string): string {
-  const add = (directive: string, policy: string) =>
-    policy.replace(new RegExp(`${directive} ([^;]*)`), (_m, list: string) =>
-      list.split(/\s+/).includes(BOT_CHECK_ORIGIN) ? `${directive} ${list}` : `${directive} ${list.trim()} ${BOT_CHECK_ORIGIN}`);
-  return ['script-src', 'frame-src', 'connect-src'].reduce((acc, d) => add(d, acc), csp);
 }

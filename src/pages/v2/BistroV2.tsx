@@ -72,7 +72,7 @@ export default function BistroV2() {
            title="TAB Bistro by XTSY"
           text={
             <>
-              <p className="m-0">Looking for restaurants in Shillong? TAB Bistro by XTSY brings North Indian, Indo-Chinese, Thai, Continental, Italian and Northeast plates to forest dining in New Shillong Township. Browse the menu and request a table for breakfast or dinner.</p>
+              <p className="m-0">Looking for restaurants in Shillong? TAB Bistro by XTSY brings North Indian, tandoor, Indo-Chinese, biryani, South Indian and pasta to forest dining in New Shillong Township. Browse the menu and request a table for breakfast or dinner.</p>
               <p className="m-0 mt-5 flex items-center gap-2.5 text-[16px] font-bold text-[#EAF0EA]">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
                 {BISTRO_HOURS_SENTENCE}
@@ -88,7 +88,7 @@ export default function BistroV2() {
             </div>
           }
         />
-        <Marquee className="bg-xt-cream text-xt-pine" markFill="#A12444" words={['North Indian', 'Indo-Chinese', 'Thai', 'Continental', 'Italian', 'Northeast Indian', 'Tandoor', 'All-day café']} />
+        <Marquee className="bg-xt-cream text-xt-pine" markFill="#A12444" words={['North Indian', 'Tandoor', 'Indo-Chinese', 'Biryani', 'South Indian', 'Pasta', 'Breakfast', 'All-day café']} />
 
         <Section id="menu">
           <H2 eyebrow="The menu">What’s cooking</H2>
@@ -170,7 +170,7 @@ export default function BistroV2() {
             <div className="xt-reveal flex flex-col gap-4">
               <Eyebrow light>Catering &amp; events</Eyebrow>
               <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">Weddings, offices and big birthdays</h2>
-              <p className="m-0 text-[17px] leading-relaxed text-xt-fog">Multi-cuisine buffets, custom menus and live stations, cooked by the TAB kitchen and served wherever you need us.</p>
+              <p className="m-0 text-[17px] leading-relaxed text-xt-fog">Custom menus cooked by the TAB kitchen and served wherever you need us.</p>
               <div className="flex flex-wrap gap-3">
                 <Btn to="/tab-bistro/catering">Plan an event</Btn>
                 <Btn to="/tours/destination-wedding-shillong" kind="outline-light">Wedding catering</Btn>
@@ -180,7 +180,7 @@ export default function BistroV2() {
           </div>
         </section>
 
-        <ReviewShowcase bistro match={/food|tandoori|chicken|momo|dinner|breakfast|bistro|meal|tasty|delicious|cafe|restaurant|cook|chef/i} badge="Diners say" title="What diners say about TAB Bistro" description="Food reviews from TAB Bistro by XTSY and XTSY Travellers Hostel guests on Google, word for word." />
+        <ReviewShowcase bistro match={/food|tandoori|chicken|dinner|breakfast|bistro|meal|tasty|delicious|cafe|restaurant|cook|chef/i} badge="Diners say" title="What diners say about TAB Bistro" description="Food reviews from TAB Bistro by XTSY and XTSY Travellers Hostel guests on Google, word for word." />
 
         <section className={`${PAD} grid gap-6 md:grid-cols-2`}>
           <div className="xt-reveal flex flex-col gap-3.5 rounded-3xl bg-white p-8 sm:p-10">

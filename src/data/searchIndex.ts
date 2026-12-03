@@ -386,7 +386,6 @@ function buildSearchIndex(): SearchEntry[] {
   const pageEntries: Omit<SearchEntry, 'id'>[] = [
     { title: 'About XTSY', description: 'Our story, mission & team', category: 'pages', icon: '📖', url: '/about', keywords: ['about', 'story', 'team', 'mission', 'founder'] },
     { title: 'FAQs', description: 'Frequently asked questions', category: 'pages', icon: '❓', url: '/about/faq', keywords: ['faq', 'help', 'question', 'how to', 'support'] },
-    { title: 'XTSY vs Zostel', description: 'Honest comparison guide', category: 'pages', icon: '⚔️', url: '/stays/xtsy-vs-zostel', keywords: ['zostel', 'compare', 'vs', 'alternative', 'better hostel'] },
     { title: 'Pricing & Cancellation', description: 'Transparent pricing and refund policies', category: 'pages', icon: '📋', url: '/about/pricing-cancellation-policy', keywords: ['pricing', 'cancellation', 'refund', 'policy'] },
     { title: 'Privacy Policy', description: 'Your data privacy rights', category: 'pages', icon: '🔒', url: '/about/privacy-policy', keywords: ['privacy', 'data', 'gdpr', 'policy'] },
     { title: 'Travel & Tours', description: '30+ curated tour packages across India', category: 'pages', icon: '✈️', url: '/tours', keywords: ['travel', 'tours', 'packages', 'trip', 'itinerary', 'adventure'] },

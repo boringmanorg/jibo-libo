@@ -17,7 +17,7 @@ const NEEDS_HERO: RegExp[] = [
   /^\/destinations\/[a-z0-9-]+$/,
   /^\/destinations\/[a-z0-9-]+\/[a-z0-9-]+$/,
   /^\/guides\/(best-time-to-visit-meghalaya|hidden-places-in-meghalaya|meghalaya-festivals|places-to-visit-in-meghalaya)$/,
-  /^\/stays\/(homestays-in-shillong|hostel-near-me|hotels-in-shillong|partner-stays|luxury-glamping-shillong|xtsy-vs-zostel)$/,
+  /^\/stays\/(homestays-in-shillong|hostel-near-me|hotels-in-shillong|partner-stays|luxury-glamping-shillong)$/,
   /^\/tours$/,
   /^\/tours\/(3-day-meghalaya-itinerary|5-day-meghalaya-itinerary|backpacking-india|budget-trip-to-meghalaya|meghalaya-couple-tour-package|meghalaya-tour-packages|plan-trip-with-ai|shillong-tour-package)$/,
   /^\/travel-guide\/(how-to-reach-meghalaya|meghalaya-for-international-tourists)$/,
@@ -72,7 +72,6 @@ const RULES: [RegExp, () => string, string][] = [
   [/how-to-reach|international-tourists/, () => pick(px('exp-guwahati-to-shillong'), IMG.umiam), 'The road from Guwahati to Shillong'],
   // Stays and company pages: XTSY Travellers Hostel itself
   [/homestays|hotels-in-shillong|partner-stays/, () => COVERS.terrace, 'XTSY Travellers Hostel, New Shillong Township'],
-  [/xtsy-vs-zostel/, () => COVERS.commonRoom, 'Common room at XTSY Travellers Hostel'],
   [/\/about\/contact/, () => COVERS.contact, 'XTSY Travellers Hostel, New Shillong Township'],
   [/\/about\//, () => COVERS.about, 'XTSY Travellers Hostel, New Shillong Township'],
 ];

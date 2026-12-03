@@ -1,4 +1,0 @@
-- Guests sign in with booking email OR booking reference plus the booking's date of birth (`portalLogin.server.ts`); no Google/OAuth and no guest auth users, so guest emails stay in console records only.
-- A stay is visible only while the desk has published it (active, unrevoked `be_guest_portal_links` row); the signed http-only cookie (`GUEST_PORTAL_SESSION_SECRET`, 12 h) holds only the identity, and published stays are re-checked on every read so turning the portal off ends access at once.
-- Failed sign-ins are throttled per visitor and per identifier in `be_guest_lookups` with one answer for every mismatch.
-- Guest invoice documents come only from minimal projections; omit staff notes and cancellation reasons, read payments/refunds live, and hide cancelled, expired or amount-mismatched payment links.

@@ -6,7 +6,7 @@ import { consumeLastCapturedError } from "./lib/error-capture";
 import { GONE_SLUGS } from "./data/seoGoneSlugs";
 import { renderErrorPage } from "./lib/error-page";
 import { withPageCache, cacheKey } from "./lib/pageCache";
-import { isAdminPath, isBookingPath, serverOnlySecurityHeaders, withAdminConnectSources, withBotCheckSources } from "./utils/productionSecurityHeaders";
+import { serverOnlySecurityHeaders, withAdminConnectSources } from "./utils/productionSecurityHeaders";
 import { routeHeroPreload, withInlineStylesheet } from "./lib/inlineStylesheet.server";
 import { zimmerstackBookingRedirect } from "@/booking/zimmerstackBooking";
 
@@ -56,24 +56,10 @@ function isH3SwallowedErrorBody(body: string): boolean {
 const BASE_FRAME_HEADERS = serverOnlySecurityHeaders({ isDevelopment: false });
 // Every page listens for live availability signals, so the backend connection is allowed sitewide.
 const FRAME_HEADERS = { ...BASE_FRAME_HEADERS, "Content-Security-Policy": withAdminConnectSources(BASE_FRAME_HEADERS["Content-Security-Policy"]) };
-const ADMIN_FRAME_HEADERS = {
-  ...FRAME_HEADERS,
-  "Content-Security-Policy": withBotCheckSources(withAdminConnectSources(FRAME_HEADERS["Content-Security-Policy"])),
-};
-const BOOKING_FRAME_HEADERS = {
-  ...FRAME_HEADERS,
-  "Content-Security-Policy": withBotCheckSources(withAdminConnectSources(FRAME_HEADERS["Content-Security-Policy"])),
-};
 function withFrameProtection(request: Request, response: Response): Response {
   const type = response.headers.get("content-type") ?? "";
   if (!type.includes("text/html")) return response;
-  let path = "";
-  try {
-    path = new URL(request.url).pathname;
-  } catch {
-    /* keep the guest policy */
-  }
-  const headers = isAdminPath(path) ? ADMIN_FRAME_HEADERS : isBookingPath(path) ? BOOKING_FRAME_HEADERS : FRAME_HEADERS;
+  const headers = FRAME_HEADERS;
   let out = response;
   try {
     for (const [k, v] of Object.entries(headers)) out.headers.set(k, v);

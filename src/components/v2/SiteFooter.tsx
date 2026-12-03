@@ -47,7 +47,7 @@ const COLS = [
       { to: '/tab-bistro/catering', label: 'Catering' },
       { to: '/about/merch', label: 'Merch' },
       { to: '/tours/destination-wedding-shillong', label: 'Destination weddings' },
-      { to: '/stays/xtsy-vs-zostel', label: 'XTSY vs Zostel' },
+      { to: '/stays', label: 'All XTSY stays' },
       { to: '/stays/partner-stays', label: 'Become a partner stay' },
       { to: '/guides/meghalaya-festivals', label: 'Meghalaya festivals' },
       { to: '/about', label: 'About us' },

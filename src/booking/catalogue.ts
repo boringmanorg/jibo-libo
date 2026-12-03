@@ -27,7 +27,7 @@ export interface BookingRoomType {
 export { HOSTEL_ROOM_TYPES as BOOKING_ROOM_TYPES } from '@/properties/xtsyHostel';
 import { HOSTEL_ROOM_TYPES as BOOKING_ROOM_TYPES } from '@/properties/xtsyHostel';
 
-/* Breakfast is chosen item by item from the TAB Bistro menu: see src/data/breakfastMenu.ts. */
+/* Breakfast is chosen item by item from the TAB Bistro menu on /tab-bistro. */
 
 export function findRoomType(id: string): BookingRoomType | undefined {
   return BOOKING_ROOM_TYPES.find((r) => r.id === id);

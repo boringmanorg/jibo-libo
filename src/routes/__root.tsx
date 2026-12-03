@@ -281,18 +281,14 @@ RouteBoundary.displayName = "RouteBoundary";
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
   const pathname = useLocation().pathname;
-  const isSelfCheckIn = /^\/check-in\/?$/.test(pathname);
-  const isGuestPortal = /^\/guest-portal\/?$/.test(pathname);
-  // Every guest-facing surface (pages, account, consent, chat) uses the light
-  // 2026 palette; admin and franchise consoles keep the dark theme.
-  const isGuestPage = !/^\/(admin(?:\/|$)|admin-login(?:\/|$)|franchise(?:\/|$)|\.lovable(?:\/|$)|api(?:\/|$))/.test(pathname);
+  // Every guest-facing page uses the light 2026 palette (the staff console was deleted 3 Dec 2026).
+  const isGuestPage = !/^\/(\.lovable(?:\/|$)|api(?:\/|$))/.test(pathname);
   // Recover from stale hashed chunks after a deploy (blank screen +
   // "Importing a module script failed"). Must run before anything lazy-loads.
   installChunkRecovery();
 
   // Live availability on every guest page: when the sheet or console changes, the backend sends a
   // data-free signal and the open page re-runs its loaders (no timers, no browser refresh).
-  // Console pages refresh their own queries.
   const liveRouter = useRouter();
   const missedRing = useRef(false);
   const lastRefresh = useRef(0);
@@ -303,7 +299,7 @@ function RootComponent() {
     void queryClient.invalidateQueries();
   };
   useSheetDoorbell(() => {
-    if (!isGuestPage || isGuestPortal) return;
+    if (!isGuestPage) return;
     // A change while the tab is in the background is applied the moment the guest comes back.
     if (document.visibilityState !== "visible") { missedRing.current = true; return; }
     refreshLive();
@@ -317,7 +313,7 @@ function RootComponent() {
       const restored = e.type === "pageshow" && (e as PageTransitionEvent).persisted;
       if (e.type === "pageshow" && !restored) return; // a normal load already has fresh data
       const path = window.location.pathname;
-      if (/^\/(admin|admin-login|franchise|api)(\/|$)/.test(path)) return;
+      if (/^\/api(\/|$)/.test(path)) return;
       const booking = /^\/book(\/|$)/.test(path);
       if (!restored && !missedRing.current && !booking) return;
       if (!restored && Date.now() - lastRefresh.current < 3000) return; // focus + visibility fire together
@@ -337,12 +333,11 @@ function RootComponent() {
   // Label AI-assistant referrals (ChatGPT / Perplexity / Gemini …) for the
   // GA4 "AI assistant traffic" segment. Diagnostic only — never a conversion.
   useEffect(() => {
-    if (!isGuestPortal) trackAIReferral();
-  }, [isGuestPortal]);
+    trackAIReferral();
+  }, []);
 
 
   useEffect(() => {
-    if (isGuestPortal) return;
     if (nonCriticalInitDone) return;
     nonCriticalInitDone = true;
     const run = () => requestAnimationFrame(initializeNonCritical);
@@ -351,9 +346,8 @@ function RootComponent() {
     } else {
       window.addEventListener("load", run, { once: true });
     }
-  }, [isGuestPortal]);
+  }, []);
 
-  if (isGuestPortal) return <QueryClientProvider client={queryClient}><div className="dark public-design" id="main-content"><TooltipProvider><Sonner /><RouteErrorBoundary routeKey={pathname}><RouteBoundary><Outlet /></RouteBoundary></RouteErrorBoundary></TooltipProvider></div></QueryClientProvider>;
 
   return (
     <QueryClientProvider client={queryClient}>
@@ -388,7 +382,7 @@ function RootComponent() {
                              </div>
                           </RouteBoundary>
                         </RouteErrorBoundary>
-                        {!isSelfCheckIn && <FloatingWhatsApp />}
+                        <FloatingWhatsApp />
                         <BookingPolicyGate />
                       </TooltipProvider>
                     </EnhancedAnalyticsProvider>
