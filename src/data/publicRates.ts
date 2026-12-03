@@ -1,7 +1,7 @@
 /**
  * Public room rates for marketing and enquiry pages, read from the booking engine's catalogue
  * (src/booking/catalogue.ts, owner-confirmed 19 Nov 2026) so every page shows the same price.
- * Rates are per night, per bed or room, and EXCLUDE GST, breakfast and payment gateway charges.
+ * Rates are per night, per bed or room and EXCLUDE breakfast and payment gateway charges.
  */
 import { findRoomType } from '@/booking/catalogue';
 
@@ -16,7 +16,7 @@ export const ENGINE_ROOM_ID: Record<string, string> = {
   '8-bed-mixed-dorm': 'bed-in-8-bed-mixed-dormitory',
 };
 
-/** Nightly rate in whole rupees, before GST. */
+/** Nightly rate in whole rupees,. */
 export function publicRate(siteRoomId: string): number {
   const room = findRoomType(ENGINE_ROOM_ID[siteRoomId] ?? siteRoomId);
   if (!room) throw new Error(`No booking-engine rate for room ${siteRoomId}`);
@@ -29,5 +29,5 @@ export function publicUnits(siteRoomId: string): number {
 }
 
 /** One phrase for how rates are quoted, wherever a price appears. */
-export const RATE_BASIS = 'plus GST';
-export const RATE_BASIS_LONG = 'Rates exclude GST, breakfast and payment gateway charges.';
+export const RATE_BASIS = '';
+export const RATE_BASIS_LONG = 'Rates exclude breakfast and payment gateway charges.';

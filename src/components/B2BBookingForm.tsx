@@ -102,7 +102,7 @@ const B2BBookingForm = ({
   // B2B Corporate pricing - 850 INR per guest per night (higher rate than group booking)
   const corporateRate = 850;
   const totalPrice = corporateRate * formData.guests * nights;
-  const gst = Math.round((totalPrice + foodTotal) * 0.12);
+  const gst = 0;
   const finalTotal = totalPrice + foodTotal + gst;
 
   const handleInputChange = (field: string, value: any) => {

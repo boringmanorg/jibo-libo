@@ -89,7 +89,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/about/faq",
     "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
-    "description": "Shillong dorms ₹400/₹500/₹600 plus GST. XTSY FAQs on solo-women safety, New Shillong Township, check-in and WhatsApp enquiries."
+    "description": "Shillong dorms ₹400/₹500/₹600. XTSY FAQs on solo-women safety, New Shillong Township, check-in and WhatsApp enquiries."
   },
   {
     "path": "/stays/female-travellers",

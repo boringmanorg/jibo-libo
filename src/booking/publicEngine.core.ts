@@ -280,7 +280,7 @@ export interface RoomResult {
   soldAs: BookingRoomType['soldAs'];
   femaleOnly: boolean;
   maxGuestsPerUnit: number;
-  /** Lowest nightly rate across the stay, per bed or room, before GST. */
+  /** Lowest nightly rate across the stay, per bed or room,. */
   fromRate: Paise;
   /** Units free on every night of the stay; 0 means sold out for these dates. */
   freeForStay: number;

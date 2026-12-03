@@ -94,7 +94,7 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
     setMsg('');
     const reference = localEnquiryRef();
     const source = bookingPageSource();
-    const roomsText = lines.map((l) => l.room ? `${l.units}× ${l.room.name} (${formatInr(l.room.fromRate)}/night plus GST)` : '').filter(Boolean).join(', ');
+    const roomsText = lines.map((l) => l.room ? `${l.units}× ${l.room.name} (${formatInr(l.room.fromRate)}/night)` : '').filter(Boolean).join(', ');
     const extras = [
       `Lead guest: ${guest.gender}, ${nationality}`,
       breakfast.length > 0 && `TAB Bistro breakfast each morning: ${breakfast.map((b) => `${b.qty} × ${breakfastItem(b.item)?.name ?? b.item}`).join(', ')}`,

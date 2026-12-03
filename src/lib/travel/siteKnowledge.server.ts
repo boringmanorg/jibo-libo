@@ -45,7 +45,7 @@ function build(): string {
 - Address: ${PROPERTY_ADDRESS}.
 - Check-in ${HOSTEL_POLICIES.checkIn}, check-out ${HOSTEL_POLICIES.checkOut}, quiet hours ${HOSTEL_POLICIES.quietHours}.
 - Google rating ${GOOGLE_RATING.label}. WhatsApp desk ${BRAND.whatsappDisplay}.
-- Experience by XTSY™ (the premium couple en-suite with a 270° glass room) is part of XTSY Travellers Hostel. Optional decoration ${inr(PANORAMA_DECORATION)} plus GST.
+- Experience by XTSY™ (the premium couple en-suite with a 270° glass room) is part of XTSY Travellers Hostel. Optional decoration ${inr(PANORAMA_DECORATION)}.
 - Stargazing: ${STARGAZING_NOTICE}
 
 Rooms (${RATE_BASIS_LONG}):

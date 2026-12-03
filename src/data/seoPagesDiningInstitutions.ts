@@ -163,7 +163,7 @@ const institutionPage = (i: Institution): SEOPageData => ({
     {
       heading: 'What is on the menu',
       content:
-        `Everything listed here is on the current menu, with prices exclusive of 5% GST.`,
+        `Everything listed here is on the current menu.`,
       listItems: [
         'Tandoor — tandoori chicken, chicken tikka, paneer tikka, malai broccoli, tandoori prawns',
         'North Indian — butter masala, kadhai, lababdar, chicken kosha, dal makhani, fresh naan and kulcha',

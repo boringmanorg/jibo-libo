@@ -2,14 +2,14 @@
  * Breakfast add-on for stays: guests pick TAB Bistro breakfast dishes and beverages from the
  * printed menu (owner, 20 Nov 2026) instead of a fixed per-person breakfast price.
  * Derived from tabBistroMenu.ts so a menu price change reaches the booking page automatically.
- * Prices are rupees, before GST. Browser-safe; the server uses the same list to price bookings.
+ * Prices are rupees,. Browser-safe; the server uses the same list to price bookings.
  */
 import { menuSections } from './tabBistroMenu';
 
 export interface BreakfastItem {
   id: string;
   name: string;
-  /** Rupees, before GST. */
+  /** Rupees,. */
   price: number;
   group: 'Breakfast' | 'Beverages';
   category: string;

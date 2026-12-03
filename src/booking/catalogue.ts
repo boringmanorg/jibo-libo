@@ -15,7 +15,7 @@ export interface BookingRoomType {
   soldAs: SoldAs;
   /** Units sellable per night: beds for dorms, rooms otherwise. */
   units: number;
-  /** Nightly rate per unit, before GST and gateway charges. */
+  /** Nightly rate per unit, and gateway charges. */
   rate: Paise;
   /** Guests one unit can hold. */
   maxGuestsPerUnit: number;

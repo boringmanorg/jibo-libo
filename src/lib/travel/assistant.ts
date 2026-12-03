@@ -237,7 +237,7 @@ const FACTS: [RegExp, () => string, string[]][] = [
   [/how (do i|to|can i) (reach|get to|go to) (shillong|meghalaya)|nearest airport|flight to shillong|train to shillong/, () => 'Fly or take a train to **Guwahati** (GAU), then drive ~3 h to Shillong (~3.25 h to XTSY in New Shillong). Shillong’s own airport at Umroi has a few flights. The XTSY desk can arrange a pick-up from Guwahati.', ['Plan 5 days from Guwahati', 'Where should I stay in Shillong?']],
   [/\b(ilp|permit|permits|pap|rap)\b/, () => `Meghalaya and Assam need no permit. **Arunachal**, **Nagaland**, **Mizoram** and **Manipur** need an Inner Line Permit for Indian travellers (foreign nationals need a Protected Area Permit for Arunachal). **Sikkim**: Tsomgo, Nathula and North Sikkim need local permits. The XTSY desk helps with paperwork for trips we plan.`, ['Tawang in 7 days', 'Kohima & Dzukou trip']],
   [/workation|work from|wifi|wi-fi|remote work|digital nomad|coworking/, () => 'XTSY runs workation stays with fast Wi-Fi, desks and long-stay rates (weekly and monthly plans on the Workation page), with TAB Bistro downstairs.', ['Workation plans', 'Plan a slow 10-day trip']],
-  [/group|college|corporate|offsite|students|school trip/, () => 'We plan group trips for 6–60 people: whole-dorm stays at XTSY, tempo or SUV transport, guides and TAB Bistro meals, with GST invoices on request.', ['Plan a group trip for 20', 'Group bookings page']],
+  [/group|college|corporate|offsite|students|school trip/, () => 'We plan group trips for 6–60 people: whole-dorm stays at XTSY, tempo or SUV transport, guides and TAB Bistro meals.', ['Plan a group trip for 20', 'Group bookings page']],
   // Stargazing is never promised. Wording lives in src/data/stargazingPolicy.ts
   // so this answer, the suite page and the booking gate cannot drift apart.
   [/stargaz|star ?gaz|night sky|milky ?way|\bastro|see (the )?stars|star view|starry/, () => STARGAZING_NOTICE, ['Experience by XTSY', 'Talk to the desk on WhatsApp']],
@@ -247,7 +247,7 @@ const FACTS: [RegExp, () => string, string[]][] = [
 ];
 
 function priceAnswer(): string {
-  return `Current direct rates at XTSY (per night, plus GST):\n\n• Dorm beds from **${inr(lowestDormPrice())}**\n• Women-only 4-bed dorm **${inr(roomPrice('4-bed-female-only-dorm').now)}**\n• King Double **${inr(roomPrice('king-double-room').now)}**\n• Experience by XTSY: **${inr(PANORAMA_STAY_ONLY)}** (stay only); decoration +${inr(PANORAMA_DECORATION)}\n\nBooking direct gets you WhatsApp desk support, itinerary help and a GST invoice. Tour prices depend on the plan — build one and the desk will quote it.`;
+  return `Current direct rates at XTSY (per night):\n\n• Dorm beds from **${inr(lowestDormPrice())}**\n• Women-only 4-bed dorm **${inr(roomPrice('4-bed-female-only-dorm').now)}**\n• King Double **${inr(roomPrice('king-double-room').now)}**\n• Experience by XTSY: **${inr(PANORAMA_STAY_ONLY)}** (stay only); decoration +${inr(PANORAMA_DECORATION)}\n\nBooking direct gets you WhatsApp desk support, itinerary help. Tour prices depend on the plan — build one and the desk will quote it.`;
 }
 
 function distanceAnswer(places: Place[], t: string): string | null {

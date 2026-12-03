@@ -30,7 +30,7 @@ export interface PmsFeedRoomType {
   soldAs: 'bed' | 'room';
   /** Beds or rooms sold per night. */
   units: number;
-  /** Published nightly rate per unit, rupees before GST. */
+  /** Published nightly rate per unit, rupees. */
   rate: number;
   maxGuests: number;
   femaleOnly: boolean;

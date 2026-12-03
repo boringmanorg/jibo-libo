@@ -39,7 +39,7 @@ export const getSalesFolio = createServerFn({ method: 'GET' })
       refunds: (refunds.data ?? []).map((r) => ({ amount: Number(r.amount_rupees), method: r.method, refundedOn: r.refunded_on, reference: r.reference })),
       payments: (p.data ?? []).map((x) => ({ id: x.id as string, amount: Number(x.amount_rupees), method: x.method as string, paidOn: x.paid_on as string, note: (x.note ?? '') as string })),
       invoice: inv.data ? { id: inv.data.id as string, number: inv.data.number as string, total: Number(inv.data.total_rupees) } : null,
-      gstRegistered: !!biz.data?.gst_registered,
+      gstRegistered: false,
     };
   });
 
@@ -90,11 +90,11 @@ export const issueSalesInvoice = createServerFn({ method: 'POST' })
       ctx.supabase.from('be_self_check_ins').select('guest_name,phone,email,city,state,country,total_guests,purpose,check_in_date,check_in_time,check_out_date,check_out_time,allocated_units').eq('property_id', e.propertyId).eq('booking_reference', e.reference).order('created_at', { ascending: false }).limit(1),
     ]);
     if (!biz.data || String(biz.data.legal_name ?? '').trim().length < 3) throw new Error('Save this property’s legal name and address first.');
-    const registered = !!biz.data.gst_registered;
+    const registered = false; // Owner decision (3 Dec 2026): invoices carry no GST.
     if (registered && !/^[0-9]{2}[A-Z0-9]{13}$/.test(String(biz.data.gstin ?? '').trim().toUpperCase())) throw new Error('Save this property’s GSTIN first.');
     const lines: FolioLine[] = data.lines.map((l) => ({ description: l.description.trim(), amount: Math.round(l.amount * 100) / 100, ...(registered ? { gstRate: l.gstRate } : {}) }));
     const payments = (pays.data ?? []).map((p) => ({ amount: Number(p.amount_rupees), method: p.method as SalesPayment['method'], paidOn: p.paid_on, note: p.note ?? '' }));
-    const blocker = invoiceBlocker({ status: e.status, kind: e.kind, payments: payments.length, gstRegistered: !!biz.data.gst_registered, hasInvoice: !!existing.data, lines });
+    const blocker = invoiceBlocker({ status: e.status, kind: e.kind, payments: payments.length, gstRegistered: false, hasInvoice: !!existing.data, lines });
     if (blocker) throw new Error(blocker);
     const { z } = await import('zod');
     const { findRoomType } = await import('@/booking/catalogue');

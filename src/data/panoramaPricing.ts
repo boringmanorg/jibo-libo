@@ -1,17 +1,16 @@
 /**
  * Experience by XTSY and the shared enquiry quote.
  *
- * Room rates EXCLUDE GST from 20 Nov 2026 (owner): the nightly rate is the room price, and GST is
- * added on top at the hotel slab for that rate (5% up to ₹7,500 a night, 18% above). Breakfast from
- * TAB Bistro carries 5% GST; the decoration add-on stays at ₹2,500 + 18% GST, once per stay.
+ * No tax is added to any price (owner, 3 Dec 2026): the listed price is what the guest pays.
+ * The decoration add-on is ₹2,500, once per stay.
  * Rates come from the booking-engine catalogue through src/data/publicRates.ts.
  */
 import { publicRate } from '@/data/publicRates';
 
 export const PANORAMA_STAY_ONLY = publicRate('xtsy-270');
 /* Breakfast is no longer a fixed per-person price: guests pick items from the TAB Bistro menu
-   (src/data/breakfastMenu.ts), at menu prices plus 5% GST. */
-const breakfastGst = (net: number) => Math.round((net * 5) / 100);
+   (src/data/breakfastMenu.ts), at menu prices. */
+const breakfastGst = (_net: number) => 0;
 
 /** The name guests see for the glass suite. */
 export const PANORAMA_DISPLAY_NAME = 'Experience by XTSY';
@@ -30,10 +29,10 @@ export function currentRoomRate(_roomId: string, basePrice: number): number {
   return Number(basePrice);
 }
 export const PANORAMA_DECORATION = 2500;
-export const PANORAMA_DECORATION_GST = 450;
+export const PANORAMA_DECORATION_GST = 0;
 
 /** GST percentage for a room at this nightly rate (Indian hotel GST slabs used by XTSY). */
-export const gstPercentFor = (nightlyRate: number) => (nightlyRate >= 7500 ? 18 : 5);
+export const gstPercentFor = (_nightlyRate: number) => 0;
 
 /** GST added on top of a room amount at its slab (integer rupees). */
 export const gstOn = (amount: number, percent: number) => Math.round((amount * percent) / 100);
@@ -41,7 +40,7 @@ export const gstOn = (amount: number, percent: number) => Math.round((amount * p
 export interface QuoteLine { nightlyRate: number; quantity: number }
 
 /**
- * subtotal = rooms + decoration + breakfast before GST; taxes = GST on each of them;
+ * subtotal = rooms + decoration + breakfast; taxes = GST on each of them;
  * total = what the guest pays (before any payment gateway charge).
  */
 export function quoteStay(lines: QuoteLine[], nights: number, decoration = false, breakfastAmount = 0) {

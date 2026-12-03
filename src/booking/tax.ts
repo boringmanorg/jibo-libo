@@ -14,14 +14,19 @@ export const GST_SLAB_OPTIONS = [
 
 export const ACCOMMODATION_THRESHOLD: Paise = rupees(7500);
 
-export function slabBps(slab: GstSlab): number {
+/** Owner decision (3 Dec 2026): no GST is charged anywhere, so every slab resolves to 0%. */
+export function slabBps(_slab: GstSlab): number {
+  return 0;
+}
+
+export function legacySlabBps(slab: GstSlab): number {
   if (slab.kind === '5') return 500;
   if (slab.kind === '18') return 1800;
   if (!Number.isInteger(slab.bps) || slab.bps < 0 || slab.bps > 2800) throw new Error('Custom GST rate must be 0–28%');
   return slab.bps;
 }
 
-/** The slab the law suggests for an accommodation tariff (per unit per night, before GST). */
+/** The slab the law suggests for an accommodation tariff (per unit per night,. */
 export const suggestAccommodationSlab = (tariff: Paise): GstSlab =>
   tariff <= ACCOMMODATION_THRESHOLD ? { kind: '5' } : { kind: '18' };
 

@@ -371,7 +371,7 @@ const WhatsAppBookingForm = ({ isOpen, onClose }: WhatsAppBookingFormProps) => {
 
     // Build warm, branded WhatsApp message for XTSY Travellers Hostel
     const roomsText = selectedRooms.length > 0 
-      ? selectedRooms.map(room => `   • ${displayRoomName(room.roomTypeName)} × ${room.quantity}${isXtsy270Room(room.roomTypeName) ? ` — Stay only (₹${PANORAMA_STAY_ONLY.toLocaleString('en-IN')}/night plus GST)${panoramaDecoration ? '; Decoration +₹2,500 once (rose petals, scented candles, bouquet, cake)' : ''}${panoramaBreakfast ? '; Breakfast from the TAB Bistro menu (dishes and drinks to choose with the desk, plus 5% GST)' : ''}` : ` (₹${room.price.toLocaleString('en-IN')}/night)`}`).join('\n')
+      ? selectedRooms.map(room => `   • ${displayRoomName(room.roomTypeName)} × ${room.quantity}${isXtsy270Room(room.roomTypeName) ? ` — Stay only (₹${PANORAMA_STAY_ONLY.toLocaleString('en-IN')}/night)${panoramaDecoration ? '; Decoration +₹2,500 once (rose petals, scented candles, bouquet, cake)' : ''}${panoramaBreakfast ? '; Breakfast from the TAB Bistro menu (dishes and drinks to choose with the desk, plus 5% GST)' : ''}` : ` (₹${room.price.toLocaleString('en-IN')}/night)`}`).join('\n')
       : '   • To be decided';
 
     const addOnsText = [];
@@ -381,7 +381,7 @@ const WhatsAppBookingForm = ({ isOpen, onClose }: WhatsAppBookingFormProps) => {
     if (formData.itinerary) addOnsText.push(`   • Custom Itinerary Planning`);
 
     // Build pricing text with discount if applicable
-    const pricingText = finalAmount > 0 ? `\n💰 *Pricing (rates plus GST):*\n   Rooms and add-ons: ${formatPrice(subtotalAmount)}${discountAmount ? `\n   XTSY Welcome Discount (5%): -${formatPrice(discountAmount)}` : ''}${getGst() ? `\n   GST: ${formatPrice(getGst())}` : ''}\n   *Total: ${formatPrice(finalAmount)}*${currency.code !== 'INR' ? ` (${currency.code})` : ''}` : '';
+    const pricingText = finalAmount > 0 ? `\n💰 *Pricing:*\n   Rooms and add-ons: ${formatPrice(subtotalAmount)}${discountAmount ? `\n   XTSY Welcome Discount (5%): -${formatPrice(discountAmount)}` : ''}${getGst() ? `\n   GST: ${formatPrice(getGst())}` : ''}\n   *Total: ${formatPrice(finalAmount)}*${currency.code !== 'INR' ? ` (${currency.code})` : ''}` : '';
 
     const message = `🏠 *XTSY Travellers Hostel - Booking Inquiry*
 
@@ -422,7 +422,7 @@ Looking forward to hearing from you. Thank you! 🌟`;
       checkIn: formData.checkIn,
       checkOut: formData.checkOut,
       guests: formData.guests,
-      specialRequests: [`Page: ${document.title || 'XTSY booking'} — ${window.location.origin}${window.location.pathname}`, formData.specialRequests, selectedRooms.some(room => isXtsy270Room(room.roomTypeName)) ? `Panorama: Stay only; Decoration: ${panoramaDecoration ? '₹2,500 one-time' : 'none'}; Breakfast: ${panoramaBreakfast ? 'from the TAB Bistro menu, items to choose with the desk (plus 5% GST)' : 'none'}` : ''].filter(Boolean).join(' | ').slice(0, 2000),
+      specialRequests: [`Page: ${document.title || 'XTSY booking'} — ${window.location.origin}${window.location.pathname}`, formData.specialRequests, selectedRooms.some(room => isXtsy270Room(room.roomTypeName)) ? `Panorama: Stay only; Decoration: ${panoramaDecoration ? '₹2,500 one-time' : 'none'}; Breakfast: ${panoramaBreakfast ? 'from the TAB Bistro menu, items to choose with the desk' : 'none'}` : ''].filter(Boolean).join(' | ').slice(0, 2000),
       selectedRooms,
       nights: nights || 1,
       totalAmount: getQuote().total,
@@ -766,7 +766,7 @@ Looking forward to hearing from you. Thank you! 🌟`;
                 {/* Selected Rooms Display */}
                 {selectedRooms.length > 0 && (
                   <div className="space-y-2 mt-4">
-                    {selectedRooms.some(room => isXtsy270Room(room.roomTypeName)) && <fieldset className="space-y-3 border border-primary/20 p-3"><legend className="font-semibold">Panorama package</legend><p className="text-sm">Stay only · ₹{PANORAMA_STAY_ONLY.toLocaleString('en-IN')}/night plus GST, without breakfast.</p><label className="flex items-center gap-2"><Checkbox checked={panoramaDecoration} onCheckedChange={checked => setPanoramaDecoration(checked === true)} /> Decoration +₹2,500 once — rose petals, scented candles, bouquet and cake</label><label className="flex min-h-12 items-center gap-2"><Checkbox checked={panoramaBreakfast} onCheckedChange={checked => setPanoramaBreakfast(checked === true)} /> Add breakfast from the TAB Bistro menu (choose dishes and drinks with the desk; menu prices plus 5% GST)</label></fieldset>}
+                    {selectedRooms.some(room => isXtsy270Room(room.roomTypeName)) && <fieldset className="space-y-3 border border-primary/20 p-3"><legend className="font-semibold">Panorama package</legend><p className="text-sm">Stay only · ₹{PANORAMA_STAY_ONLY.toLocaleString('en-IN')}/night, without breakfast.</p><label className="flex items-center gap-2"><Checkbox checked={panoramaDecoration} onCheckedChange={checked => setPanoramaDecoration(checked === true)} /> Decoration +₹2,500 once — rose petals, scented candles, bouquet and cake</label><label className="flex min-h-12 items-center gap-2"><Checkbox checked={panoramaBreakfast} onCheckedChange={checked => setPanoramaBreakfast(checked === true)} /> Add breakfast from the TAB Bistro menu (choose dishes and drinks with the desk)</label></fieldset>}
                     <div className="flex items-center justify-between">
                       <Label className="text-sm font-medium text-muted-foreground">Selected Rooms:</Label>
                       <span className="text-xs text-muted-foreground">

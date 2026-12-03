@@ -198,7 +198,7 @@ function PropertyCard({ p, keyMode, onChange }: { p: Prop; keyMode: 'test' | 'li
             {!p.live && <button type="button" disabled={busy !== null} onClick={() => { if (confirm(`Make XTSY the source of truth for ${p.name}? From then on XTSY’s counts and prices go to every connected OTA.`)) void action('go_live'); }} className="min-h-11 rounded-full bg-xt-crimson px-5 text-sm font-bold text-white disabled:opacity-40">Go live</button>}
             <button type="button" className={btn} disabled={busy !== null} onClick={() => action('catch_up')}>Read OTA bookings now</button>
           </div>
-          <p className="text-xs text-xt-mute">“Send room counts” sends only nights whose count changed since last sent. Prices are the website’s rates before GST until room and pricing control (Stage 2).</p>
+          <p className="text-xs text-xt-mute">“Send room counts” sends only nights whose count changed since last sent. Prices are the website’s rates until room and pricing control (Stage 2).</p>
           {keyMode === 'live' && (
             <div className="flex flex-wrap items-end gap-2 rounded-2xl bg-xt-sand p-3">
               <label className="text-sm font-semibold text-xt-ink">Connect an OTA

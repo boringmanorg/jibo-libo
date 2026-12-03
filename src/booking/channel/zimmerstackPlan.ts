@@ -31,7 +31,7 @@ export interface ChannelRoomType {
   /** Room-only rate plan. */
   planRef: string;
   planName: string;
-  /** Rupees, before GST. Sent as a string with two decimals (never a float). */
+  /** Rupees,. Sent as a string with two decimals (never a float). */
   rate: string;
 }
 

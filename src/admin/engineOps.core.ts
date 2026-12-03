@@ -162,7 +162,7 @@ export function businessProblems(b: Business): string[] {
 export async function getBusiness(d: OpsDeps, propertyId: Business['propertyId'] = 'XTSY-SHL-HOSTEL'): Promise<Business> {
   const r = await d.db.from('be_property_invoice_profiles').select('property_id,legal_name,gst_registered,gstin,business_address,state_code,sac_code').eq('property_id', propertyId).maybeSingle();
   if (r.data) return {
-    propertyId, gstRegistered: !!r.data.gst_registered, legalName: r.data.legal_name ?? '', gstin: r.data.gstin ?? '',
+    propertyId, gstRegistered: false, legalName: r.data.legal_name ?? '', gstin: r.data.gstin ?? '',
     address: r.data.business_address ?? '', stateCode: r.data.state_code ?? '17', sacCode: r.data.sac_code ?? '996311',
   };
   if (r.error && r.error.code !== '42P01' && r.error.code !== 'PGRST205') throw new OpsError('Could not read this property’s invoice details.');
@@ -170,7 +170,7 @@ export async function getBusiness(d: OpsDeps, propertyId: Business['propertyId']
   // Older records and test fixtures keep their former hostel-only settings as a fallback.
   const legacy = await d.db.from('be_settings').select('legal_name,gstin,business_address,state_code,sac_code').eq('id', 1).maybeSingle();
   return {
-    propertyId, gstRegistered: !!legacy.data?.gstin, legalName: legacy.data?.legal_name ?? '', gstin: legacy.data?.gstin ?? '', address: legacy.data?.business_address ?? '',
+    propertyId, gstRegistered: false, legalName: legacy.data?.legal_name ?? '', gstin: legacy.data?.gstin ?? '', address: legacy.data?.business_address ?? '',
     stateCode: legacy.data?.state_code ?? '17', sacCode: legacy.data?.sac_code ?? '996311',
   };
 }
@@ -179,7 +179,7 @@ export async function saveBusiness(d: OpsDeps, b: Business) {
   const problems = businessProblems(b);
   if (problems.length) throw new OpsError(problems.join(' '));
   const r = await d.db.from('be_property_invoice_profiles').upsert({
-    property_id: b.propertyId, legal_name: b.legalName.trim(), gst_registered: b.gstRegistered,
+    property_id: b.propertyId, legal_name: b.legalName.trim(), gst_registered: false,
     gstin: b.gstin.trim().toUpperCase(), business_address: b.address.trim(),
     state_code: b.stateCode, sac_code: b.sacCode, updated_at: d.now.toISOString(),
   }, { onConflict: 'property_id' });
@@ -252,7 +252,7 @@ export async function getInvoiceDoc(d: OpsDeps, id: string): Promise<InvoiceDoc>
   const b = await d.db.from('be_bookings').select('reference,guest_name,guest_email,guest_phone,check_in,check_out,taxable_paise,gst_paise,total_paise,be_booking_lines(room_type_id,units,guests,taxable_paise,gst_bps,gst_paise),be_payments(kind,status,amount_paise)').eq('id', i.data.booking_id).single();
   if (!b.data) throw new OpsError('Booking not found.');
   const currentBusiness = await getBusiness(d, i.data.property_id ?? 'XTSY-SHL-HOSTEL');
-  const business: Business = i.data.business_snapshot ?? (i.data.kind === 'tax_invoice' ? { ...currentBusiness, gstRegistered: true } : currentBusiness);
+  const business: Business = i.data.business_snapshot ?? (i.data.kind === 'tax_invoice' ? { ...currentBusiness, gstRegistered: false } : currentBusiness);
   const nights = daysBetween(b.data.check_in, b.data.check_out);
   const taxable = Number(i.data.taxable_paise), gst = Number(i.data.gst_paise);
   let lines: InvoiceDoc['lines'];

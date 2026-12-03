@@ -1,6 +1,6 @@
 /**
  * TAB Bistro breakfast for a stay: dishes and beverages from the printed menu, each served every
- * morning of the stay. Prices come from src/data/breakfastMenu.ts (before GST).
+ * morning of the stay. Prices come from src/data/breakfastMenu.ts.
  */
 import { useState } from 'react';
 import { Minus, Plus } from 'lucide-react';
@@ -42,7 +42,7 @@ export default function BreakfastPicker({ picks, onChange, mornings }: { picks: 
       {chosen.length > 0 && (
         <div className="mt-3 rounded-2xl bg-xt-cream p-4 text-sm text-xt-ink">
           <p className="font-semibold">Each morning: {chosen.map((i) => `${picks[i.id]} × ${i.name}`).join(', ')}</p>
-          <p className="mt-1 text-xt-mute">{inr(perMorning)} a morning × {mornings} morning{mornings === 1 ? '' : 's'} = {inr(perMorning * mornings)}, plus GST</p>
+          <p className="mt-1 text-xt-mute">{inr(perMorning)} a morning × {mornings} morning{mornings === 1 ? '' : 's'} = {inr(perMorning * mornings)}</p>
           <button type="button" onClick={() => onChange({})} className="mt-2 min-h-[48px] text-sm font-semibold text-xt-crimson underline">Clear breakfast</button>
         </div>
       )}

@@ -52,7 +52,7 @@ export const CAMP_PHOTOS: { src: string; alt: string }[] = [
  * set the rate here and every page and quote adds it on top.
  */
 export const CAMP_GST_PERCENT = 0;
-export const CAMP_GST_NOTE = CAMP_GST_PERCENT > 0 ? `Prices exclude GST; ${CAMP_GST_PERCENT}% GST is added.` : 'Prices exclude GST. No GST is charged for now.';
+export const CAMP_GST_NOTE = "";
 
 export type CampRequest = {
   nights: number;

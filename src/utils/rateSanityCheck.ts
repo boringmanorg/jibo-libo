@@ -10,7 +10,7 @@
 import { ROOM_INVENTORY } from '@/data/roomInventory';
 import { ENGINE_ROOM_ID, publicRate } from '@/data/publicRates';
 
-// Canonical published rates for Shillong: nightly, before GST (booking-engine catalogue).
+// Canonical published rates for Shillong: nightly, (booking-engine catalogue).
 export const SHILLONG_CANONICAL_RATES: Record<string, number> = Object.fromEntries(
   Object.keys(ENGINE_ROOM_ID).map((id) => [id, publicRate(id)]),
 );

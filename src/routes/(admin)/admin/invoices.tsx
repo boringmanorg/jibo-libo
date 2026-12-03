@@ -58,12 +58,12 @@ function Invoices() {
           {q.data?.invoices.length === 0 && <p className="text-sm text-muted-foreground">No invoices yet.</p>}
           <div className="overflow-x-auto">
             <table className="w-full min-w-[640px] text-sm">
-              <thead className="text-left text-muted-foreground"><tr><th className="py-2">Number</th><th>Type</th><th>Booking</th><th>Guest</th><th className="text-right">Taxable</th><th className="text-right">GST</th><th /></tr></thead>
+              <thead className="text-left text-muted-foreground"><tr><th className="py-2">Number</th><th>Type</th><th>Booking</th><th>Guest</th><th className="text-right">Amount</th><th /></tr></thead>
               <tbody className="divide-y divide-border">
                 {q.data?.invoices.map((i) => (
                   <tr key={i.id}>
                     <td className="py-2 font-mono">{i.number}</td><td>{KIND[i.kind]}</td><td>{i.reference}</td><td>{i.guestName}</td>
-                    <td className="text-right">{inr(i.taxable)}</td><td className="text-right">{inr(i.gst)}</td>
+                    <td className="text-right">{inr(i.taxable + i.gst)}</td>
                     <td className="text-right"><Link to="/admin/invoices/$id" params={{ id: i.id }} search={{ property: propertyId }} className="inline-flex min-h-11 items-center rounded-md px-3 underline">View &amp; print</Link></td>
                   </tr>
                 ))}
@@ -86,12 +86,10 @@ function BusinessCard({ propertyId }: { propertyId: Business['propertyId'] }) {
 
   return (
     <Card>
-      <CardHeader><CardTitle className="text-lg">Property and GST status on invoices</CardTitle></CardHeader>
+      <CardHeader><CardTitle className="text-lg">Property details on invoices</CardTitle></CardHeader>
       <CardContent className="grid gap-4 md:grid-cols-2">
         <div className="space-y-1 md:col-span-2"><Label htmlFor="b-property">Property</Label><p id="b-property" className="py-3 font-semibold">{propertyId === 'XTSY-SHN-CAMP' ? 'Shnonpedeng Riverside Camping by XTSY' : 'XTSY Travellers Hostel'}</p><p className="text-xs text-muted-foreground">Each company or franchise-held property keeps its own GST registration and GSTIN. Never copy one property’s tax identity to another.</p></div>
-        <label className="flex min-h-[48px] items-center gap-3 rounded-xl bg-muted p-3 font-medium md:col-span-2"><input type="checkbox" className="h-6 w-6" checked={b.gstRegistered} onChange={(e) => setB({ ...b, gstRegistered: e.target.checked })} /><span>This property is registered for GST</span><span className="text-sm text-muted-foreground">{b.gstRegistered ? 'Issues tax invoices with GST.' : 'Issues ordinary business invoices with no GST.'}</span></label>
         <div className="space-y-1"><Label htmlFor="b-name">Legal or business name</Label><Input id="b-name" className="min-h-[48px] text-base" value={b.legalName} onChange={(e) => setB({ ...b, legalName: e.target.value })} /></div>
-        <div className="space-y-1"><Label htmlFor="b-gstin">GSTIN {b.gstRegistered ? '' : '(not shown while unregistered)'}</Label><Input id="b-gstin" disabled={!b.gstRegistered} className="min-h-[48px] font-mono text-base uppercase" maxLength={15} value={b.gstin} onChange={(e) => setB({ ...b, gstin: e.target.value.toUpperCase() })} /></div>
         <div className="space-y-1 md:col-span-2"><Label htmlFor="b-addr">Business address</Label><Textarea id="b-addr" className="min-h-20 text-base" value={b.address} onChange={(e) => setB({ ...b, address: e.target.value })} /></div>
         <div className="space-y-1"><Label htmlFor="b-state">State code</Label><Input id="b-state" className="min-h-[48px] text-base" maxLength={2} value={b.stateCode} onChange={(e) => setB({ ...b, stateCode: e.target.value })} /><p className="text-xs text-muted-foreground">Meghalaya is 17.</p></div>
         <div className="space-y-1"><Label htmlFor="b-sac">SAC code for rooms</Label><Input id="b-sac" className="min-h-[48px] text-base" maxLength={6} value={b.sacCode} onChange={(e) => setB({ ...b, sacCode: e.target.value })} /><p className="text-xs text-muted-foreground">996311 is room accommodation. Check with your CA.</p></div>

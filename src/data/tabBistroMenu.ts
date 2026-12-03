@@ -28,11 +28,11 @@ export interface MenuSection {
  * results. Update this file whenever the printed menu changes, and nowhere
  * else.
  *
- * Prices are in INR and EXCLUSIVE of GST — see MENU_GST_NOTE.
+ * Prices are in INR; the menu price is the price charged.
  */
 
 /** Printed on every page of the menu; show it wherever prices are displayed. */
-export const MENU_GST_NOTE = "5% GST is added to the bill amount. Prices are exclusive of GST.";
+export const MENU_GST_NOTE = "";
 
 export const menuSections: MenuSection[] = [
   {

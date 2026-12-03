@@ -1782,7 +1782,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "heading": "Why XTSY Travellers Hostel in Shillong Is the Smarter Base",
         "content": "Instead of gambling on a walk-in tonight in Sohra, base yourself at XTSY Travellers Hostel in Shillong — only 1.5–2 hours from Cherrapunji. You get a reliable, verified bed tonight plus everything you'd want from a backpacker hostel, and you can still cover every Sohra highlight on a day trip.",
         "listItems": [
-          "Dorms from ₹400 and private rooms from ₹2,400 plus GST",
+          "Dorms from ₹400 and private rooms from ₹2,400",
           "24/7 check-in for late-night and red-eye arrivals",
           "Instant WhatsApp confirmation — no walk-in uncertainty",
           "Free Wi-Fi, secure lockers, hot showers, female-only dorms",

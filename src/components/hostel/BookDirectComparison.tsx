@@ -17,7 +17,7 @@ const rows: Row[] = [
   { feature: 'Commission added to your rate', direct: 'None', ota: '15–18% built into the price', directWins: true },
   { feature: 'Cancellation', direct: BOOKING_POLICY_TEXT.short, ota: 'OTA policy — often non-refundable rates', directWins: false },
   { feature: 'Prepayment', direct: 'Most dorms pay on arrival', ota: 'Card hold or full prepayment', directWins: true },
-  { feature: 'Confirmation', direct: 'Instant WhatsApp + GST invoice', ota: 'Email voucher only', directWins: true },
+  { feature: 'Confirmation', direct: 'Instant WhatsApp invoice', ota: 'Email voucher only', directWins: true },
   { feature: 'Room / bed preference', direct: 'Request bunk, dorm or floor directly', ota: 'Assigned at check-in', directWins: true },
   { feature: 'Long-stay & group discounts', direct: '3+ nights, 6+ guests, monthly nomad rate', ota: 'Rarely available', directWins: true },
   { feature: 'Extras', direct: 'TAB Bistro breakfast discount, luggage storage, late checkout on request', ota: 'Not included', directWins: true },

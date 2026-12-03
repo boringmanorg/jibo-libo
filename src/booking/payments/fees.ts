@@ -19,7 +19,7 @@ export const PAYMENT_METHODS: { id: PaymentMethod; label: string }[] = [
 ];
 
 /** GST Zoho adds on a convenience fee. */
-export const GST_ON_FEE_BPS = 1800;
+export const GST_ON_FEE_BPS = 0;
 
 /**
  * Zoho Payments India online platform fees, from zoho.com/in/payments/pricing (checked 25 Nov 2026):

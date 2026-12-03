@@ -11,7 +11,7 @@ import { Photo, waLink } from '@/components/v2/primitives';
 
 const KINDS = [
   { t: 'Wedding catering', d: 'Custom menus and live stations for your big day.', cls: 'bg-xt-crimson text-white' },
-  { t: 'Corporate events', d: 'Offsites, launches and conferences, with GST invoices.', cls: 'bg-white text-xt-ink' },
+  { t: 'Corporate events', d: 'Offsites, launches and conferences.', cls: 'bg-white text-xt-ink' },
   { t: 'Buffets & set menus', d: 'Multi-cuisine buffets for groups at XTSY or anywhere in Shillong.', cls: 'bg-xt-slate text-xt-paper' },
   { t: 'Bulk orders', d: 'Meal boxes for teams, colleges and events.', cls: 'bg-xt-cream text-xt-ink' },
 ];

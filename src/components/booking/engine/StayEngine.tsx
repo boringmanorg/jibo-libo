@@ -291,7 +291,7 @@ function RoomCard({ room, enquiry, picked, onPick }: { room: RoomResult; enquiry
               <div className="flex items-center gap-4">
                 <div className="text-right">
                   <p className="leading-tight"><span className="text-2xl font-extrabold text-xt-ink">{formatInr(room.fromRate)}</span><span className="text-sm text-xt-mute"> / night</span></p>
-                  <p className="text-xs text-xt-mute">per {unitWord(room)}, plus GST</p>
+                  <p className="text-xs text-xt-mute">per {unitWord(room)}</p>
                   {showCount(room.freeForStay) && room.freeForStay <= 2 && <p className="text-xs font-bold text-xt-crimson">Only {room.freeForStay} {unitWord(room, room.freeForStay)} left</p>}
                 </div>
                 {picked ? (
@@ -404,7 +404,7 @@ function Summary({ enquiry, result, lines, quote, onRemove, onContinue, compact 
         <div className="text-sm">
           {lines.length && quote ? (
             <><span className="text-xt-fog">{enquiry ? 'Advance ' : 'Pay now '}</span><span className="text-lg font-extrabold">{formatInr(quote.quote.advance)}</span>
-              <span className="block text-xs text-xt-fog">Total {formatInr(quote.quote.total)} with GST, {nightsLabel(nights)}</span></>
+              <span className="block text-xs text-xt-fog">Total {formatInr(quote.quote.total)}, {nightsLabel(nights)}</span></>
           ) : result?.fromRate != null ? <>From <span className="text-lg font-extrabold">{formatInr(result.fromRate)}</span> a night</> : 'Nothing free for these dates'}
         </div>
         <button type="button" className="min-h-[48px] rounded-full bg-xt-crimson px-7 font-bold text-white disabled:opacity-40" disabled={!lines.length} onClick={onContinue}>Book now</button>

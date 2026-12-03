@@ -222,7 +222,7 @@ const RoomSelectionStep = ({
   };
 
   const totalAmount = selectedRooms.reduce((sum, sr) => {
-    const rate = sr.room.kind === 'dorm' ? 0 : 0.05;
+    const rate = 0;
     const roomTotal = sr.room.discountedPrice * sr.quantity * nights;
     return sum + roomTotal + Math.round(roomTotal * rate);
   }, 0);
@@ -1083,7 +1083,7 @@ export default function SimplifiedBookingFlow() {
       const saved = { enquiry_id: localEnquiryRef() };
       setBookingId(saved.enquiry_id);
       const message = generateBookingMessage({
-        roomType: rooms.map(r => `${r.quantity}× ${displayRoomName(r.name)} (₹${r.nightlyRate.toLocaleString('en-IN')}/night plus GST)`).join(', '),
+        roomType: rooms.map(r => `${r.quantity}× ${displayRoomName(r.name)} (₹${r.nightlyRate.toLocaleString('en-IN')}/night)`).join(', '),
         guests, checkIn: format(checkIn, 'yyyy-MM-dd'), checkOut: format(checkOut, 'yyyy-MM-dd'), nights,
         totalPrice: quote.total, guestName: guestDetails.name, email: guestDetails.email, phone: guestDetails.phone,
         address: guestDetails.address, city: guestDetails.city, state: guestDetails.state,
