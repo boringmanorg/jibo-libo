@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 import { Helmet } from '@/lib/seo/helmet';
 import { CreditCard, XCircle, Calendar, Shield, AlertTriangle, FileText, IndianRupee, Clock, CheckCircle, Info } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
-import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 
 /**
  * Pricing and Cancellation Policies page for XTSY
@@ -96,9 +96,9 @@ export const PricingCancellationPolicy: React.FC = () => {
                   Important: Non-Refundable Advance
                 </h4>
                 <ul className="space-y-2 text-foreground/90">
-                  <li>• All advance payments are <strong>strictly non-refundable</strong></li>
+                  <li>• The booking amount and all advance payments are <strong>strictly non-refundable</strong></li>
                   <li>• Advance payment secures your room and blocks inventory exclusively for you</li>
-                  <li>• <strong>Pay at the hotel.</strong> The property may take a <strong>{HOSTEL_POLICIES.advanceRange} advance</strong> of the booking value to confirm your booking</li>
+                  <li>• <strong>Pay at the hotel.</strong> For bookings of {FULL_PAYMENT_LIMIT} or less in total, the property may collect the <strong>full amount</strong>; above {FULL_PAYMENT_LIMIT}, it may collect a <strong>{HOSTEL_POLICIES.advanceAbove} advance</strong> to confirm your booking</li>
                   <li>• The rest is paid at the hotel</li>
                 </ul>
               </div>
