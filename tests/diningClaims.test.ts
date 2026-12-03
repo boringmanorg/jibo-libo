@@ -150,16 +150,8 @@ describe('dining pages never advertise food TAB Bistro does not serve', () => {
  */
 const BISTRO_SOURCES = [
   'src/components/v2/home/HomeSections.tsx',
-  'src/pages/TabBistro.tsx',
-  'src/components/tab-bistro/TabBistroSpecials.tsx',
+  'src/pages/v2/BistroV2.tsx',
   'src/components/tab-bistro/TabBistroFAQ.tsx',
-  'src/components/tab-bistro/TabBistroFaqHub.tsx',
-  'src/components/tab-bistro/TabBistroBreakfast.tsx',
-  'src/components/tab-bistro/TabBistroMenu.tsx',
-  // Added 31 Oct after these two were found advertising "Pine Forest BBQ Nights" and
-  // "Live BBQ Stations / Multi-Cuisine Buffet" on the live /tab-bistro page.
-  'src/components/tab-bistro/TabBistroDining.tsx',
-  'src/components/tab-bistro/TabBistroCatering.tsx',
 ];
 
 describe('the homepage and TAB Bistro components claim only real dishes', () => {

@@ -12,6 +12,8 @@ const RETIRED: Record<string, string> = {
   '/4x4-expedition-meghalaya': '/tours/4x4-expedition-meghalaya',
   '/5-day-meghalaya-itinerary': '/tours/5-day-meghalaya-itinerary',
   '/adventure-tours-northeast-india': '/tours/adventure-tours-northeast-india',
+  '/admin': '/',
+  '/admin-login': '/',
   '/auth': '/',
   '/best-hostel-in-shillong': '/stays/best-hostel-in-shillong',
   '/book-hostel-shillong': '/stays/hostel-booking',
@@ -19,12 +21,14 @@ const RETIRED: Record<string, string> = {
   '/cheap-hostel-in-shillong': '/stays/budget-hostels-shillong',
   '/cheap-hostel-shillong': '/stays/budget-hostels-shillong',
   '/cheap-hostels-shillong': '/stays/budget-hostels-shillong',
+  '/check-in': '/',
   '/destination-wedding-shillong': '/tours/destination-wedding-shillong',
   '/experience-by-xtsy': '/stays/experience-by-xtsy',
   '/female-travellers': '/stays/female-travellers',
   '/franchise': '/',
   '/franchise/install': '/',
   '/franchise/login': '/',
+  '/guest-portal': '/',
   '/group-bookings-meghalaya': '/stays/group-bookings-meghalaya',
   '/homestays-in-shillong': '/stays/homestays-in-shillong',
   '/hostel-near-me': '/stays/hostel-near-me',
@@ -51,5 +55,7 @@ export const LEGACY_REDIRECTS: Record<string, string> = { ...RETIRED, ...MOVED_P
 
 export function legacyRedirectTarget(pathname: string): string | null {
   const clean = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+  // The staff console was deleted (owner, 3 Dec 2026): every old /admin address goes home.
+  if (clean.startsWith('/admin/')) return '/';
   return LEGACY_REDIRECTS[clean] ?? null;
 }

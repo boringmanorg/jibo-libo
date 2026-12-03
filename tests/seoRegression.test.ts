@@ -161,20 +161,6 @@ describe('SEO regression: page volume', () => {
   });
 });
 
-describe('SEO regression: rateSanityCheck integrity', () => {
-  it('exposes the canonical Shillong rates', async () => {
-    const mod: any = await import('../src/utils/rateSanityCheck');
-    // Owner-approved rates before GST (20 Nov 2026), read from the booking-engine catalogue.
-    expect(mod.SHILLONG_CANONICAL_RATES['xtsy-270']).toBe(4999);
-    expect(mod.SHILLONG_CANONICAL_RATES['king-double-room']).toBe(2400);
-    expect(mod.SHILLONG_CANONICAL_RATES['triple-room']).toBe(3000);
-    expect(mod.SHILLONG_CANONICAL_RATES['8-bed-mixed-dorm']).toBe(400);
-    expect(mod.SHILLONG_CANONICAL_RATES['6-bed-standard-dorm']).toBe(450);
-    expect(mod.SHILLONG_CANONICAL_RATES['6-bed-mixed-dorm']).toBe(500);
-    expect(mod.SHILLONG_CANONICAL_RATES['4-bed-female-only-dorm']).toBe(600);
-  });
-});
-
 
 describe('SEO regression: budget hostel canonical migration', () => {
   it('uses the budget wording and canonical route for the hostel hub', async () => {

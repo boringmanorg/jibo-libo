@@ -10,24 +10,6 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as adminAdminRouteRouteImport } from './routes/(admin)/admin/route'
-import { Route as staysCheckInRouteImport } from './routes/(stays)/check-in'
-import { Route as staysGuestPortalRouteImport } from './routes/(stays)/guest-portal'
-import { Route as adminAdminIndexRouteImport } from './routes/(admin)/admin/index'
-import { Route as adminAdminBookingEngineRouteImport } from './routes/(admin)/admin/booking-engine'
-import { Route as adminAdminBookingsRouteImport } from './routes/(admin)/admin/bookings'
-import { Route as adminAdminCheckInRouteImport } from './routes/(admin)/admin/check-in'
-import { Route as adminAdminInboxRouteImport } from './routes/(admin)/admin/inbox'
-import { Route as adminAdminInventoryRouteImport } from './routes/(admin)/admin/inventory'
-import { Route as adminAdminInvoicesRouteImport } from './routes/(admin)/admin/invoices'
-import { Route as adminAdminLiveRouteImport } from './routes/(admin)/admin/live'
-import { Route as adminAdminPricingRouteImport } from './routes/(admin)/admin/pricing'
-import { Route as adminAdminPropertyRouteImport } from './routes/(admin)/admin/property'
-import { Route as adminAdminRestaurantsRouteImport } from './routes/(admin)/admin/restaurants'
-import { Route as adminAdminRoomPhotosRouteImport } from './routes/(admin)/admin/room-photos'
-import { Route as adminAdminSettingsRouteImport } from './routes/(admin)/admin/settings'
-import { Route as adminAdminStaysRouteImport } from './routes/(admin)/admin/stays'
-import { Route as adminAdminTeamRouteImport } from './routes/(admin)/admin/team'
 import { Route as companyAboutIndexRouteImport } from './routes/(company)/about.index'
 import { Route as companyAboutContactRouteImport } from './routes/(company)/about/contact'
 import { Route as companyAboutContactUsRouteImport } from './routes/(company)/about/contact-us'
@@ -98,20 +80,9 @@ import { Route as toursToursPlanTripWithAiRouteImport } from './routes/(tours)/t
 import { Route as toursToursShillongTourPackageRouteImport } from './routes/(tours)/tours/shillong-tour-package'
 import { Route as toursToursTravelRouteImport } from './routes/(tours)/tours/travel'
 import { Route as toursToursXtsyRentalsRouteImport } from './routes/(tours)/tours/xtsy-rentals'
-import { Route as ApiPublicPmsFeedRouteImport } from './routes/api/public/pms-feed'
-import { Route as adminAdminGuestFolioIndexRouteImport } from './routes/(admin)/admin/guest-folio.index'
-import { Route as adminAdminGuestFolioKeyRouteImport } from './routes/(admin)/admin/guest-folio.$key'
-import { Route as adminAdminInvoicesIdRouteImport } from './routes/(admin)/admin/invoices.$id'
-import { Route as adminAdminSalesInvoicesIdRouteImport } from './routes/(admin)/admin/sales-invoices.$id'
 import { Route as guidesDestinationsStateIndexRouteImport } from './routes/(guides)/destinations/$state/index'
 import { Route as toursExpeditionsTypeRouteRouteImport } from './routes/(tours)/expeditions/$type/$route'
 import { Route as ApiPublicHooksBistroGoogleSyncRouteImport } from './routes/api/public/hooks/bistro-google-sync'
-import { Route as ApiPublicHooksSheetAvailabilityRouteImport } from './routes/api/public/hooks/sheet-availability'
-import { Route as ApiPublicHooksSheetPairRouteImport } from './routes/api/public/hooks/sheet-pair'
-import { Route as ApiPublicHooksSheetWritesRouteImport } from './routes/api/public/hooks/sheet-writes'
-import { Route as ApiPublicHooksZimmerstackRouteImport } from './routes/api/public/hooks/zimmerstack'
-import { Route as ApiPublicHooksZohoOauthRouteImport } from './routes/api/public/hooks/zoho-oauth'
-import { Route as ApiPublicHooksZohoPaymentsRouteImport } from './routes/api/public/hooks/zoho-payments'
 import { Route as guidesDestinationsStateCityIndexRouteImport } from './routes/(guides)/destinations/$state/$city/index'
 import { Route as guidesDestinationsStateCityAttractionRouteImport } from './routes/(guides)/destinations/$state/$city/$attraction'
 
@@ -119,96 +90,6 @@ const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
-} as any)
-const adminAdminRouteRoute = adminAdminRouteRouteImport.update({
-  id: '/(admin)/admin',
-  path: '/admin',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const staysCheckInRoute = staysCheckInRouteImport.update({
-  id: '/(stays)/check-in',
-  path: '/check-in',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const staysGuestPortalRoute = staysGuestPortalRouteImport.update({
-  id: '/(stays)/guest-portal',
-  path: '/guest-portal',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const adminAdminIndexRoute = adminAdminIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminBookingEngineRoute = adminAdminBookingEngineRouteImport.update({
-  id: '/booking-engine',
-  path: '/booking-engine',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminBookingsRoute = adminAdminBookingsRouteImport.update({
-  id: '/bookings',
-  path: '/bookings',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminCheckInRoute = adminAdminCheckInRouteImport.update({
-  id: '/check-in',
-  path: '/check-in',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminInboxRoute = adminAdminInboxRouteImport.update({
-  id: '/inbox',
-  path: '/inbox',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminInventoryRoute = adminAdminInventoryRouteImport.update({
-  id: '/inventory',
-  path: '/inventory',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminInvoicesRoute = adminAdminInvoicesRouteImport.update({
-  id: '/invoices',
-  path: '/invoices',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminLiveRoute = adminAdminLiveRouteImport.update({
-  id: '/live',
-  path: '/live',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminPricingRoute = adminAdminPricingRouteImport.update({
-  id: '/pricing',
-  path: '/pricing',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminPropertyRoute = adminAdminPropertyRouteImport.update({
-  id: '/property',
-  path: '/property',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminRestaurantsRoute = adminAdminRestaurantsRouteImport.update({
-  id: '/restaurants',
-  path: '/restaurants',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminRoomPhotosRoute = adminAdminRoomPhotosRouteImport.update({
-  id: '/room-photos',
-  path: '/room-photos',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminSettingsRoute = adminAdminSettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminStaysRoute = adminAdminStaysRouteImport.update({
-  id: '/stays',
-  path: '/stays',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminTeamRoute = adminAdminTeamRouteImport.update({
-  id: '/team',
-  path: '/team',
-  getParentRoute: () => adminAdminRouteRoute,
 } as any)
 const companyAboutIndexRoute = companyAboutIndexRouteImport.update({
   id: '/(company)/about/',
@@ -601,33 +482,6 @@ const toursToursXtsyRentalsRoute = toursToursXtsyRentalsRouteImport.update({
   path: '/tours/xtsy-rentals',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiPublicPmsFeedRoute = ApiPublicPmsFeedRouteImport.update({
-  id: '/api/public/pms-feed',
-  path: '/api/public/pms-feed',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const adminAdminGuestFolioIndexRoute =
-  adminAdminGuestFolioIndexRouteImport.update({
-    id: '/guest-folio/',
-    path: '/guest-folio/',
-    getParentRoute: () => adminAdminRouteRoute,
-  } as any)
-const adminAdminGuestFolioKeyRoute = adminAdminGuestFolioKeyRouteImport.update({
-  id: '/guest-folio/$key',
-  path: '/guest-folio/$key',
-  getParentRoute: () => adminAdminRouteRoute,
-} as any)
-const adminAdminInvoicesIdRoute = adminAdminInvoicesIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => adminAdminInvoicesRoute,
-} as any)
-const adminAdminSalesInvoicesIdRoute =
-  adminAdminSalesInvoicesIdRouteImport.update({
-    id: '/sales-invoices/$id',
-    path: '/sales-invoices/$id',
-    getParentRoute: () => adminAdminRouteRoute,
-  } as any)
 const guidesDestinationsStateIndexRoute =
   guidesDestinationsStateIndexRouteImport.update({
     id: '/(guides)/destinations/$state/',
@@ -646,40 +500,6 @@ const ApiPublicHooksBistroGoogleSyncRoute =
     path: '/api/public/hooks/bistro-google-sync',
     getParentRoute: () => rootRouteImport,
   } as any)
-const ApiPublicHooksSheetAvailabilityRoute =
-  ApiPublicHooksSheetAvailabilityRouteImport.update({
-    id: '/api/public/hooks/sheet-availability',
-    path: '/api/public/hooks/sheet-availability',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicHooksSheetPairRoute = ApiPublicHooksSheetPairRouteImport.update({
-  id: '/api/public/hooks/sheet-pair',
-  path: '/api/public/hooks/sheet-pair',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicHooksSheetWritesRoute =
-  ApiPublicHooksSheetWritesRouteImport.update({
-    id: '/api/public/hooks/sheet-writes',
-    path: '/api/public/hooks/sheet-writes',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicHooksZimmerstackRoute =
-  ApiPublicHooksZimmerstackRouteImport.update({
-    id: '/api/public/hooks/zimmerstack',
-    path: '/api/public/hooks/zimmerstack',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ApiPublicHooksZohoOauthRoute = ApiPublicHooksZohoOauthRouteImport.update({
-  id: '/api/public/hooks/zoho-oauth',
-  path: '/api/public/hooks/zoho-oauth',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiPublicHooksZohoPaymentsRoute =
-  ApiPublicHooksZohoPaymentsRouteImport.update({
-    id: '/api/public/hooks/zoho-payments',
-    path: '/api/public/hooks/zoho-payments',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const guidesDestinationsStateCityIndexRoute =
   guidesDestinationsStateCityIndexRouteImport.update({
     id: '/(guides)/destinations/$state/$city/',
@@ -695,23 +515,6 @@ const guidesDestinationsStateCityAttractionRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/admin': typeof adminAdminRouteRouteWithChildren
-  '/check-in': typeof staysCheckInRoute
-  '/guest-portal': typeof staysGuestPortalRoute
-  '/admin/booking-engine': typeof adminAdminBookingEngineRoute
-  '/admin/bookings': typeof adminAdminBookingsRoute
-  '/admin/check-in': typeof adminAdminCheckInRoute
-  '/admin/inbox': typeof adminAdminInboxRoute
-  '/admin/inventory': typeof adminAdminInventoryRoute
-  '/admin/invoices': typeof adminAdminInvoicesRouteWithChildren
-  '/admin/live': typeof adminAdminLiveRoute
-  '/admin/pricing': typeof adminAdminPricingRoute
-  '/admin/property': typeof adminAdminPropertyRoute
-  '/admin/restaurants': typeof adminAdminRestaurantsRoute
-  '/admin/room-photos': typeof adminAdminRoomPhotosRoute
-  '/admin/settings': typeof adminAdminSettingsRoute
-  '/admin/stays': typeof adminAdminStaysRoute
-  '/admin/team': typeof adminAdminTeamRoute
   '/about/contact': typeof companyAboutContactRoute
   '/about/contact-us': typeof companyAboutContactUsRoute
   '/about/faq': typeof companyAboutFaqRoute
@@ -774,8 +577,6 @@ export interface FileRoutesByFullPath {
   '/tours/shillong-tour-package': typeof toursToursShillongTourPackageRoute
   '/tours/travel': typeof toursToursTravelRoute
   '/tours/xtsy-rentals': typeof toursToursXtsyRentalsRoute
-  '/api/public/pms-feed': typeof ApiPublicPmsFeedRoute
-  '/admin/': typeof adminAdminIndexRoute
   '/about/': typeof companyAboutIndexRoute
   '/destinations/': typeof guidesDestinationsIndexRoute
   '/guides/': typeof guidesGuidesIndexRoute
@@ -784,40 +585,14 @@ export interface FileRoutesByFullPath {
   '/stays/': typeof staysStaysIndexRoute
   '/expeditions/': typeof toursExpeditionsIndexRoute
   '/tours/': typeof toursToursIndexRoute
-  '/admin/guest-folio/$key': typeof adminAdminGuestFolioKeyRoute
-  '/admin/invoices/$id': typeof adminAdminInvoicesIdRoute
-  '/admin/sales-invoices/$id': typeof adminAdminSalesInvoicesIdRoute
   '/expeditions/$type/$route': typeof toursExpeditionsTypeRouteRoute
   '/api/public/hooks/bistro-google-sync': typeof ApiPublicHooksBistroGoogleSyncRoute
-  '/api/public/hooks/sheet-availability': typeof ApiPublicHooksSheetAvailabilityRoute
-  '/api/public/hooks/sheet-pair': typeof ApiPublicHooksSheetPairRoute
-  '/api/public/hooks/sheet-writes': typeof ApiPublicHooksSheetWritesRoute
-  '/api/public/hooks/zimmerstack': typeof ApiPublicHooksZimmerstackRoute
-  '/api/public/hooks/zoho-oauth': typeof ApiPublicHooksZohoOauthRoute
-  '/api/public/hooks/zoho-payments': typeof ApiPublicHooksZohoPaymentsRoute
-  '/admin/guest-folio/': typeof adminAdminGuestFolioIndexRoute
   '/destinations/$state/': typeof guidesDestinationsStateIndexRoute
   '/destinations/$state/$city/$attraction': typeof guidesDestinationsStateCityAttractionRoute
   '/destinations/$state/$city/': typeof guidesDestinationsStateCityIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/check-in': typeof staysCheckInRoute
-  '/guest-portal': typeof staysGuestPortalRoute
-  '/admin/booking-engine': typeof adminAdminBookingEngineRoute
-  '/admin/bookings': typeof adminAdminBookingsRoute
-  '/admin/check-in': typeof adminAdminCheckInRoute
-  '/admin/inbox': typeof adminAdminInboxRoute
-  '/admin/inventory': typeof adminAdminInventoryRoute
-  '/admin/invoices': typeof adminAdminInvoicesRouteWithChildren
-  '/admin/live': typeof adminAdminLiveRoute
-  '/admin/pricing': typeof adminAdminPricingRoute
-  '/admin/property': typeof adminAdminPropertyRoute
-  '/admin/restaurants': typeof adminAdminRestaurantsRoute
-  '/admin/room-photos': typeof adminAdminRoomPhotosRoute
-  '/admin/settings': typeof adminAdminSettingsRoute
-  '/admin/stays': typeof adminAdminStaysRoute
-  '/admin/team': typeof adminAdminTeamRoute
   '/about/contact': typeof companyAboutContactRoute
   '/about/contact-us': typeof companyAboutContactUsRoute
   '/about/faq': typeof companyAboutFaqRoute
@@ -880,8 +655,6 @@ export interface FileRoutesByTo {
   '/tours/shillong-tour-package': typeof toursToursShillongTourPackageRoute
   '/tours/travel': typeof toursToursTravelRoute
   '/tours/xtsy-rentals': typeof toursToursXtsyRentalsRoute
-  '/api/public/pms-feed': typeof ApiPublicPmsFeedRoute
-  '/admin': typeof adminAdminIndexRoute
   '/about': typeof companyAboutIndexRoute
   '/destinations': typeof guidesDestinationsIndexRoute
   '/guides': typeof guidesGuidesIndexRoute
@@ -890,18 +663,8 @@ export interface FileRoutesByTo {
   '/stays': typeof staysStaysIndexRoute
   '/expeditions': typeof toursExpeditionsIndexRoute
   '/tours': typeof toursToursIndexRoute
-  '/admin/guest-folio/$key': typeof adminAdminGuestFolioKeyRoute
-  '/admin/invoices/$id': typeof adminAdminInvoicesIdRoute
-  '/admin/sales-invoices/$id': typeof adminAdminSalesInvoicesIdRoute
   '/expeditions/$type/$route': typeof toursExpeditionsTypeRouteRoute
   '/api/public/hooks/bistro-google-sync': typeof ApiPublicHooksBistroGoogleSyncRoute
-  '/api/public/hooks/sheet-availability': typeof ApiPublicHooksSheetAvailabilityRoute
-  '/api/public/hooks/sheet-pair': typeof ApiPublicHooksSheetPairRoute
-  '/api/public/hooks/sheet-writes': typeof ApiPublicHooksSheetWritesRoute
-  '/api/public/hooks/zimmerstack': typeof ApiPublicHooksZimmerstackRoute
-  '/api/public/hooks/zoho-oauth': typeof ApiPublicHooksZohoOauthRoute
-  '/api/public/hooks/zoho-payments': typeof ApiPublicHooksZohoPaymentsRoute
-  '/admin/guest-folio': typeof adminAdminGuestFolioIndexRoute
   '/destinations/$state': typeof guidesDestinationsStateIndexRoute
   '/destinations/$state/$city/$attraction': typeof guidesDestinationsStateCityAttractionRoute
   '/destinations/$state/$city': typeof guidesDestinationsStateCityIndexRoute
@@ -909,23 +672,6 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/(admin)/admin': typeof adminAdminRouteRouteWithChildren
-  '/(stays)/check-in': typeof staysCheckInRoute
-  '/(stays)/guest-portal': typeof staysGuestPortalRoute
-  '/(admin)/admin/booking-engine': typeof adminAdminBookingEngineRoute
-  '/(admin)/admin/bookings': typeof adminAdminBookingsRoute
-  '/(admin)/admin/check-in': typeof adminAdminCheckInRoute
-  '/(admin)/admin/inbox': typeof adminAdminInboxRoute
-  '/(admin)/admin/inventory': typeof adminAdminInventoryRoute
-  '/(admin)/admin/invoices': typeof adminAdminInvoicesRouteWithChildren
-  '/(admin)/admin/live': typeof adminAdminLiveRoute
-  '/(admin)/admin/pricing': typeof adminAdminPricingRoute
-  '/(admin)/admin/property': typeof adminAdminPropertyRoute
-  '/(admin)/admin/restaurants': typeof adminAdminRestaurantsRoute
-  '/(admin)/admin/room-photos': typeof adminAdminRoomPhotosRoute
-  '/(admin)/admin/settings': typeof adminAdminSettingsRoute
-  '/(admin)/admin/stays': typeof adminAdminStaysRoute
-  '/(admin)/admin/team': typeof adminAdminTeamRoute
   '/(company)/about/contact': typeof companyAboutContactRoute
   '/(company)/about/contact-us': typeof companyAboutContactUsRoute
   '/(company)/about/faq': typeof companyAboutFaqRoute
@@ -988,8 +734,6 @@ export interface FileRoutesById {
   '/(tours)/tours/shillong-tour-package': typeof toursToursShillongTourPackageRoute
   '/(tours)/tours/travel': typeof toursToursTravelRoute
   '/(tours)/tours/xtsy-rentals': typeof toursToursXtsyRentalsRoute
-  '/api/public/pms-feed': typeof ApiPublicPmsFeedRoute
-  '/(admin)/admin/': typeof adminAdminIndexRoute
   '/(company)/about/': typeof companyAboutIndexRoute
   '/(guides)/destinations/': typeof guidesDestinationsIndexRoute
   '/(guides)/guides/': typeof guidesGuidesIndexRoute
@@ -998,18 +742,8 @@ export interface FileRoutesById {
   '/(stays)/stays/': typeof staysStaysIndexRoute
   '/(tours)/expeditions/': typeof toursExpeditionsIndexRoute
   '/(tours)/tours/': typeof toursToursIndexRoute
-  '/(admin)/admin/guest-folio/$key': typeof adminAdminGuestFolioKeyRoute
-  '/(admin)/admin/invoices/$id': typeof adminAdminInvoicesIdRoute
-  '/(admin)/admin/sales-invoices/$id': typeof adminAdminSalesInvoicesIdRoute
   '/(tours)/expeditions/$type/$route': typeof toursExpeditionsTypeRouteRoute
   '/api/public/hooks/bistro-google-sync': typeof ApiPublicHooksBistroGoogleSyncRoute
-  '/api/public/hooks/sheet-availability': typeof ApiPublicHooksSheetAvailabilityRoute
-  '/api/public/hooks/sheet-pair': typeof ApiPublicHooksSheetPairRoute
-  '/api/public/hooks/sheet-writes': typeof ApiPublicHooksSheetWritesRoute
-  '/api/public/hooks/zimmerstack': typeof ApiPublicHooksZimmerstackRoute
-  '/api/public/hooks/zoho-oauth': typeof ApiPublicHooksZohoOauthRoute
-  '/api/public/hooks/zoho-payments': typeof ApiPublicHooksZohoPaymentsRoute
-  '/(admin)/admin/guest-folio/': typeof adminAdminGuestFolioIndexRoute
   '/(guides)/destinations/$state/': typeof guidesDestinationsStateIndexRoute
   '/(guides)/destinations/$state/$city/$attraction': typeof guidesDestinationsStateCityAttractionRoute
   '/(guides)/destinations/$state/$city/': typeof guidesDestinationsStateCityIndexRoute
@@ -1018,23 +752,6 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/admin'
-    | '/check-in'
-    | '/guest-portal'
-    | '/admin/booking-engine'
-    | '/admin/bookings'
-    | '/admin/check-in'
-    | '/admin/inbox'
-    | '/admin/inventory'
-    | '/admin/invoices'
-    | '/admin/live'
-    | '/admin/pricing'
-    | '/admin/property'
-    | '/admin/restaurants'
-    | '/admin/room-photos'
-    | '/admin/settings'
-    | '/admin/stays'
-    | '/admin/team'
     | '/about/contact'
     | '/about/contact-us'
     | '/about/faq'
@@ -1097,8 +814,6 @@ export interface FileRouteTypes {
     | '/tours/shillong-tour-package'
     | '/tours/travel'
     | '/tours/xtsy-rentals'
-    | '/api/public/pms-feed'
-    | '/admin/'
     | '/about/'
     | '/destinations/'
     | '/guides/'
@@ -1107,40 +822,14 @@ export interface FileRouteTypes {
     | '/stays/'
     | '/expeditions/'
     | '/tours/'
-    | '/admin/guest-folio/$key'
-    | '/admin/invoices/$id'
-    | '/admin/sales-invoices/$id'
     | '/expeditions/$type/$route'
     | '/api/public/hooks/bistro-google-sync'
-    | '/api/public/hooks/sheet-availability'
-    | '/api/public/hooks/sheet-pair'
-    | '/api/public/hooks/sheet-writes'
-    | '/api/public/hooks/zimmerstack'
-    | '/api/public/hooks/zoho-oauth'
-    | '/api/public/hooks/zoho-payments'
-    | '/admin/guest-folio/'
     | '/destinations/$state/'
     | '/destinations/$state/$city/$attraction'
     | '/destinations/$state/$city/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/check-in'
-    | '/guest-portal'
-    | '/admin/booking-engine'
-    | '/admin/bookings'
-    | '/admin/check-in'
-    | '/admin/inbox'
-    | '/admin/inventory'
-    | '/admin/invoices'
-    | '/admin/live'
-    | '/admin/pricing'
-    | '/admin/property'
-    | '/admin/restaurants'
-    | '/admin/room-photos'
-    | '/admin/settings'
-    | '/admin/stays'
-    | '/admin/team'
     | '/about/contact'
     | '/about/contact-us'
     | '/about/faq'
@@ -1203,8 +892,6 @@ export interface FileRouteTypes {
     | '/tours/shillong-tour-package'
     | '/tours/travel'
     | '/tours/xtsy-rentals'
-    | '/api/public/pms-feed'
-    | '/admin'
     | '/about'
     | '/destinations'
     | '/guides'
@@ -1213,41 +900,14 @@ export interface FileRouteTypes {
     | '/stays'
     | '/expeditions'
     | '/tours'
-    | '/admin/guest-folio/$key'
-    | '/admin/invoices/$id'
-    | '/admin/sales-invoices/$id'
     | '/expeditions/$type/$route'
     | '/api/public/hooks/bistro-google-sync'
-    | '/api/public/hooks/sheet-availability'
-    | '/api/public/hooks/sheet-pair'
-    | '/api/public/hooks/sheet-writes'
-    | '/api/public/hooks/zimmerstack'
-    | '/api/public/hooks/zoho-oauth'
-    | '/api/public/hooks/zoho-payments'
-    | '/admin/guest-folio'
     | '/destinations/$state'
     | '/destinations/$state/$city/$attraction'
     | '/destinations/$state/$city'
   id:
     | '__root__'
     | '/'
-    | '/(admin)/admin'
-    | '/(stays)/check-in'
-    | '/(stays)/guest-portal'
-    | '/(admin)/admin/booking-engine'
-    | '/(admin)/admin/bookings'
-    | '/(admin)/admin/check-in'
-    | '/(admin)/admin/inbox'
-    | '/(admin)/admin/inventory'
-    | '/(admin)/admin/invoices'
-    | '/(admin)/admin/live'
-    | '/(admin)/admin/pricing'
-    | '/(admin)/admin/property'
-    | '/(admin)/admin/restaurants'
-    | '/(admin)/admin/room-photos'
-    | '/(admin)/admin/settings'
-    | '/(admin)/admin/stays'
-    | '/(admin)/admin/team'
     | '/(company)/about/contact'
     | '/(company)/about/contact-us'
     | '/(company)/about/faq'
@@ -1310,8 +970,6 @@ export interface FileRouteTypes {
     | '/(tours)/tours/shillong-tour-package'
     | '/(tours)/tours/travel'
     | '/(tours)/tours/xtsy-rentals'
-    | '/api/public/pms-feed'
-    | '/(admin)/admin/'
     | '/(company)/about/'
     | '/(guides)/destinations/'
     | '/(guides)/guides/'
@@ -1320,18 +978,8 @@ export interface FileRouteTypes {
     | '/(stays)/stays/'
     | '/(tours)/expeditions/'
     | '/(tours)/tours/'
-    | '/(admin)/admin/guest-folio/$key'
-    | '/(admin)/admin/invoices/$id'
-    | '/(admin)/admin/sales-invoices/$id'
     | '/(tours)/expeditions/$type/$route'
     | '/api/public/hooks/bistro-google-sync'
-    | '/api/public/hooks/sheet-availability'
-    | '/api/public/hooks/sheet-pair'
-    | '/api/public/hooks/sheet-writes'
-    | '/api/public/hooks/zimmerstack'
-    | '/api/public/hooks/zoho-oauth'
-    | '/api/public/hooks/zoho-payments'
-    | '/(admin)/admin/guest-folio/'
     | '/(guides)/destinations/$state/'
     | '/(guides)/destinations/$state/$city/$attraction'
     | '/(guides)/destinations/$state/$city/'
@@ -1339,9 +987,6 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  adminAdminRouteRoute: typeof adminAdminRouteRouteWithChildren
-  staysCheckInRoute: typeof staysCheckInRoute
-  staysGuestPortalRoute: typeof staysGuestPortalRoute
   companyAboutContactRoute: typeof companyAboutContactRoute
   companyAboutContactUsRoute: typeof companyAboutContactUsRoute
   companyAboutFaqRoute: typeof companyAboutFaqRoute
@@ -1404,7 +1049,6 @@ export interface RootRouteChildren {
   toursToursShillongTourPackageRoute: typeof toursToursShillongTourPackageRoute
   toursToursTravelRoute: typeof toursToursTravelRoute
   toursToursXtsyRentalsRoute: typeof toursToursXtsyRentalsRoute
-  ApiPublicPmsFeedRoute: typeof ApiPublicPmsFeedRoute
   companyAboutIndexRoute: typeof companyAboutIndexRoute
   guidesDestinationsIndexRoute: typeof guidesDestinationsIndexRoute
   guidesGuidesIndexRoute: typeof guidesGuidesIndexRoute
@@ -1415,12 +1059,6 @@ export interface RootRouteChildren {
   toursToursIndexRoute: typeof toursToursIndexRoute
   toursExpeditionsTypeRouteRoute: typeof toursExpeditionsTypeRouteRoute
   ApiPublicHooksBistroGoogleSyncRoute: typeof ApiPublicHooksBistroGoogleSyncRoute
-  ApiPublicHooksSheetAvailabilityRoute: typeof ApiPublicHooksSheetAvailabilityRoute
-  ApiPublicHooksSheetPairRoute: typeof ApiPublicHooksSheetPairRoute
-  ApiPublicHooksSheetWritesRoute: typeof ApiPublicHooksSheetWritesRoute
-  ApiPublicHooksZimmerstackRoute: typeof ApiPublicHooksZimmerstackRoute
-  ApiPublicHooksZohoOauthRoute: typeof ApiPublicHooksZohoOauthRoute
-  ApiPublicHooksZohoPaymentsRoute: typeof ApiPublicHooksZohoPaymentsRoute
   guidesDestinationsStateIndexRoute: typeof guidesDestinationsStateIndexRoute
   guidesDestinationsStateCityAttractionRoute: typeof guidesDestinationsStateCityAttractionRoute
   guidesDestinationsStateCityIndexRoute: typeof guidesDestinationsStateCityIndexRoute
@@ -1434,132 +1072,6 @@ declare module '@tanstack/react-router' {
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
-    }
-    '/(admin)/admin': {
-      id: '/(admin)/admin'
-      path: '/admin'
-      fullPath: '/admin'
-      preLoaderRoute: typeof adminAdminRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/(stays)/check-in': {
-      id: '/(stays)/check-in'
-      path: '/check-in'
-      fullPath: '/check-in'
-      preLoaderRoute: typeof staysCheckInRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/(stays)/guest-portal': {
-      id: '/(stays)/guest-portal'
-      path: '/guest-portal'
-      fullPath: '/guest-portal'
-      preLoaderRoute: typeof staysGuestPortalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/(admin)/admin/': {
-      id: '/(admin)/admin/'
-      path: '/'
-      fullPath: '/admin/'
-      preLoaderRoute: typeof adminAdminIndexRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/booking-engine': {
-      id: '/(admin)/admin/booking-engine'
-      path: '/booking-engine'
-      fullPath: '/admin/booking-engine'
-      preLoaderRoute: typeof adminAdminBookingEngineRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/bookings': {
-      id: '/(admin)/admin/bookings'
-      path: '/bookings'
-      fullPath: '/admin/bookings'
-      preLoaderRoute: typeof adminAdminBookingsRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/check-in': {
-      id: '/(admin)/admin/check-in'
-      path: '/check-in'
-      fullPath: '/admin/check-in'
-      preLoaderRoute: typeof adminAdminCheckInRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/inbox': {
-      id: '/(admin)/admin/inbox'
-      path: '/inbox'
-      fullPath: '/admin/inbox'
-      preLoaderRoute: typeof adminAdminInboxRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/inventory': {
-      id: '/(admin)/admin/inventory'
-      path: '/inventory'
-      fullPath: '/admin/inventory'
-      preLoaderRoute: typeof adminAdminInventoryRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/invoices': {
-      id: '/(admin)/admin/invoices'
-      path: '/invoices'
-      fullPath: '/admin/invoices'
-      preLoaderRoute: typeof adminAdminInvoicesRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/live': {
-      id: '/(admin)/admin/live'
-      path: '/live'
-      fullPath: '/admin/live'
-      preLoaderRoute: typeof adminAdminLiveRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/pricing': {
-      id: '/(admin)/admin/pricing'
-      path: '/pricing'
-      fullPath: '/admin/pricing'
-      preLoaderRoute: typeof adminAdminPricingRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/property': {
-      id: '/(admin)/admin/property'
-      path: '/property'
-      fullPath: '/admin/property'
-      preLoaderRoute: typeof adminAdminPropertyRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/restaurants': {
-      id: '/(admin)/admin/restaurants'
-      path: '/restaurants'
-      fullPath: '/admin/restaurants'
-      preLoaderRoute: typeof adminAdminRestaurantsRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/room-photos': {
-      id: '/(admin)/admin/room-photos'
-      path: '/room-photos'
-      fullPath: '/admin/room-photos'
-      preLoaderRoute: typeof adminAdminRoomPhotosRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/settings': {
-      id: '/(admin)/admin/settings'
-      path: '/settings'
-      fullPath: '/admin/settings'
-      preLoaderRoute: typeof adminAdminSettingsRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/stays': {
-      id: '/(admin)/admin/stays'
-      path: '/stays'
-      fullPath: '/admin/stays'
-      preLoaderRoute: typeof adminAdminStaysRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/team': {
-      id: '/(admin)/admin/team'
-      path: '/team'
-      fullPath: '/admin/team'
-      preLoaderRoute: typeof adminAdminTeamRouteImport
-      parentRoute: typeof adminAdminRouteRoute
     }
     '/(company)/about/': {
       id: '/(company)/about/'
@@ -2051,41 +1563,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof toursToursXtsyRentalsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/pms-feed': {
-      id: '/api/public/pms-feed'
-      path: '/api/public/pms-feed'
-      fullPath: '/api/public/pms-feed'
-      preLoaderRoute: typeof ApiPublicPmsFeedRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/(admin)/admin/guest-folio/': {
-      id: '/(admin)/admin/guest-folio/'
-      path: '/guest-folio'
-      fullPath: '/admin/guest-folio/'
-      preLoaderRoute: typeof adminAdminGuestFolioIndexRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/guest-folio/$key': {
-      id: '/(admin)/admin/guest-folio/$key'
-      path: '/guest-folio/$key'
-      fullPath: '/admin/guest-folio/$key'
-      preLoaderRoute: typeof adminAdminGuestFolioKeyRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
-    '/(admin)/admin/invoices/$id': {
-      id: '/(admin)/admin/invoices/$id'
-      path: '/$id'
-      fullPath: '/admin/invoices/$id'
-      preLoaderRoute: typeof adminAdminInvoicesIdRouteImport
-      parentRoute: typeof adminAdminInvoicesRoute
-    }
-    '/(admin)/admin/sales-invoices/$id': {
-      id: '/(admin)/admin/sales-invoices/$id'
-      path: '/sales-invoices/$id'
-      fullPath: '/admin/sales-invoices/$id'
-      preLoaderRoute: typeof adminAdminSalesInvoicesIdRouteImport
-      parentRoute: typeof adminAdminRouteRoute
-    }
     '/(guides)/destinations/$state/': {
       id: '/(guides)/destinations/$state/'
       path: '/destinations/$state'
@@ -2107,48 +1584,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicHooksBistroGoogleSyncRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/hooks/sheet-availability': {
-      id: '/api/public/hooks/sheet-availability'
-      path: '/api/public/hooks/sheet-availability'
-      fullPath: '/api/public/hooks/sheet-availability'
-      preLoaderRoute: typeof ApiPublicHooksSheetAvailabilityRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/hooks/sheet-pair': {
-      id: '/api/public/hooks/sheet-pair'
-      path: '/api/public/hooks/sheet-pair'
-      fullPath: '/api/public/hooks/sheet-pair'
-      preLoaderRoute: typeof ApiPublicHooksSheetPairRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/hooks/sheet-writes': {
-      id: '/api/public/hooks/sheet-writes'
-      path: '/api/public/hooks/sheet-writes'
-      fullPath: '/api/public/hooks/sheet-writes'
-      preLoaderRoute: typeof ApiPublicHooksSheetWritesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/hooks/zimmerstack': {
-      id: '/api/public/hooks/zimmerstack'
-      path: '/api/public/hooks/zimmerstack'
-      fullPath: '/api/public/hooks/zimmerstack'
-      preLoaderRoute: typeof ApiPublicHooksZimmerstackRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/hooks/zoho-oauth': {
-      id: '/api/public/hooks/zoho-oauth'
-      path: '/api/public/hooks/zoho-oauth'
-      fullPath: '/api/public/hooks/zoho-oauth'
-      preLoaderRoute: typeof ApiPublicHooksZohoOauthRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/public/hooks/zoho-payments': {
-      id: '/api/public/hooks/zoho-payments'
-      path: '/api/public/hooks/zoho-payments'
-      fullPath: '/api/public/hooks/zoho-payments'
-      preLoaderRoute: typeof ApiPublicHooksZohoPaymentsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/(guides)/destinations/$state/$city/': {
       id: '/(guides)/destinations/$state/$city/'
       path: '/destinations/$state/$city'
@@ -2166,68 +1601,8 @@ declare module '@tanstack/react-router' {
   }
 }
 
-interface adminAdminInvoicesRouteChildren {
-  adminAdminInvoicesIdRoute: typeof adminAdminInvoicesIdRoute
-}
-
-const adminAdminInvoicesRouteChildren: adminAdminInvoicesRouteChildren = {
-  adminAdminInvoicesIdRoute: adminAdminInvoicesIdRoute,
-}
-
-const adminAdminInvoicesRouteWithChildren =
-  adminAdminInvoicesRoute._addFileChildren(adminAdminInvoicesRouteChildren)
-
-interface adminAdminRouteRouteChildren {
-  adminAdminBookingEngineRoute: typeof adminAdminBookingEngineRoute
-  adminAdminBookingsRoute: typeof adminAdminBookingsRoute
-  adminAdminCheckInRoute: typeof adminAdminCheckInRoute
-  adminAdminInboxRoute: typeof adminAdminInboxRoute
-  adminAdminInventoryRoute: typeof adminAdminInventoryRoute
-  adminAdminInvoicesRoute: typeof adminAdminInvoicesRouteWithChildren
-  adminAdminLiveRoute: typeof adminAdminLiveRoute
-  adminAdminPricingRoute: typeof adminAdminPricingRoute
-  adminAdminPropertyRoute: typeof adminAdminPropertyRoute
-  adminAdminRestaurantsRoute: typeof adminAdminRestaurantsRoute
-  adminAdminRoomPhotosRoute: typeof adminAdminRoomPhotosRoute
-  adminAdminSettingsRoute: typeof adminAdminSettingsRoute
-  adminAdminStaysRoute: typeof adminAdminStaysRoute
-  adminAdminTeamRoute: typeof adminAdminTeamRoute
-  adminAdminIndexRoute: typeof adminAdminIndexRoute
-  adminAdminGuestFolioKeyRoute: typeof adminAdminGuestFolioKeyRoute
-  adminAdminSalesInvoicesIdRoute: typeof adminAdminSalesInvoicesIdRoute
-  adminAdminGuestFolioIndexRoute: typeof adminAdminGuestFolioIndexRoute
-}
-
-const adminAdminRouteRouteChildren: adminAdminRouteRouteChildren = {
-  adminAdminBookingEngineRoute: adminAdminBookingEngineRoute,
-  adminAdminBookingsRoute: adminAdminBookingsRoute,
-  adminAdminCheckInRoute: adminAdminCheckInRoute,
-  adminAdminInboxRoute: adminAdminInboxRoute,
-  adminAdminInventoryRoute: adminAdminInventoryRoute,
-  adminAdminInvoicesRoute: adminAdminInvoicesRouteWithChildren,
-  adminAdminLiveRoute: adminAdminLiveRoute,
-  adminAdminPricingRoute: adminAdminPricingRoute,
-  adminAdminPropertyRoute: adminAdminPropertyRoute,
-  adminAdminRestaurantsRoute: adminAdminRestaurantsRoute,
-  adminAdminRoomPhotosRoute: adminAdminRoomPhotosRoute,
-  adminAdminSettingsRoute: adminAdminSettingsRoute,
-  adminAdminStaysRoute: adminAdminStaysRoute,
-  adminAdminTeamRoute: adminAdminTeamRoute,
-  adminAdminIndexRoute: adminAdminIndexRoute,
-  adminAdminGuestFolioKeyRoute: adminAdminGuestFolioKeyRoute,
-  adminAdminSalesInvoicesIdRoute: adminAdminSalesInvoicesIdRoute,
-  adminAdminGuestFolioIndexRoute: adminAdminGuestFolioIndexRoute,
-}
-
-const adminAdminRouteRouteWithChildren = adminAdminRouteRoute._addFileChildren(
-  adminAdminRouteRouteChildren,
-)
-
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  adminAdminRouteRoute: adminAdminRouteRouteWithChildren,
-  staysCheckInRoute: staysCheckInRoute,
-  staysGuestPortalRoute: staysGuestPortalRoute,
   companyAboutContactRoute: companyAboutContactRoute,
   companyAboutContactUsRoute: companyAboutContactUsRoute,
   companyAboutFaqRoute: companyAboutFaqRoute,
@@ -2304,7 +1679,6 @@ const rootRouteChildren: RootRouteChildren = {
   toursToursShillongTourPackageRoute: toursToursShillongTourPackageRoute,
   toursToursTravelRoute: toursToursTravelRoute,
   toursToursXtsyRentalsRoute: toursToursXtsyRentalsRoute,
-  ApiPublicPmsFeedRoute: ApiPublicPmsFeedRoute,
   companyAboutIndexRoute: companyAboutIndexRoute,
   guidesDestinationsIndexRoute: guidesDestinationsIndexRoute,
   guidesGuidesIndexRoute: guidesGuidesIndexRoute,
@@ -2315,12 +1689,6 @@ const rootRouteChildren: RootRouteChildren = {
   toursToursIndexRoute: toursToursIndexRoute,
   toursExpeditionsTypeRouteRoute: toursExpeditionsTypeRouteRoute,
   ApiPublicHooksBistroGoogleSyncRoute: ApiPublicHooksBistroGoogleSyncRoute,
-  ApiPublicHooksSheetAvailabilityRoute: ApiPublicHooksSheetAvailabilityRoute,
-  ApiPublicHooksSheetPairRoute: ApiPublicHooksSheetPairRoute,
-  ApiPublicHooksSheetWritesRoute: ApiPublicHooksSheetWritesRoute,
-  ApiPublicHooksZimmerstackRoute: ApiPublicHooksZimmerstackRoute,
-  ApiPublicHooksZohoOauthRoute: ApiPublicHooksZohoOauthRoute,
-  ApiPublicHooksZohoPaymentsRoute: ApiPublicHooksZohoPaymentsRoute,
   guidesDestinationsStateIndexRoute: guidesDestinationsStateIndexRoute,
   guidesDestinationsStateCityAttractionRoute:
     guidesDestinationsStateCityAttractionRoute,
