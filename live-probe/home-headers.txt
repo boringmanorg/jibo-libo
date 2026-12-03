@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Thu, 03 Dec 2026 16:12:16 GMT
+content-type: text/html; charset=utf-8
+link: </img/o/xtsy-property-images-8-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-images-8-480.avif 480w, /img/o/xtsy-property-images-8-640.avif 640w, /img/o/xtsy-property-images-8-828.avif 828w, /img/o/xtsy-property-images-8-1280.avif 1280w, /img/o/xtsy-property-images-8-1920.avif 1920w"; imagesizes="100vw"; media="(min-width: 768px)"; type="image/avif", </img/o/xtsy-property-images-8-portrait-828.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-images-8-portrait-640.avif 640w, /img/o/xtsy-property-images-8-portrait-828.avif 828w, /img/o/xtsy-property-images-8-portrait-1080.avif 1080w"; imagesizes="100vw"; media="(max-width: 767px)"; type="image/avif"
+content-security-policy: frame-ancestors 'self' https://tagassistant.google.com https://tagmanager.google.com
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-xtsy-cache: HIT
+x-xtsy-edge: stored
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rstC45dqHJouWwnmZTXzePgEgBJOuJVn5b1PDXd%2F4DRgsr8zNFnLWFe%2B7fJz5NHhgK2mnYD1Ddex9vCNi%2BXwVxSRLTleHR0vt6gs742ZudO%2FvLXgNOeV40jUXQ%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+content-encoding: br
+server: cloudflare
+cf-ray: a643da1aab76ebbe-SEA
+alt-svc: h3=":443"; ma=86400
+
