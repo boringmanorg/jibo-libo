@@ -1,5 +1,5 @@
 /**
- * Picks a real XTSY / XTSY Voyage photo that matches a tour or place by
+ * Picks a real XTSY / Voyage by XTSY photo that matches a tour or place by
  * keyword. Returns '' when nothing relevant exists, so the UI shows a branded
  * placeholder instead of an unrelated or AI-generated image.
  */

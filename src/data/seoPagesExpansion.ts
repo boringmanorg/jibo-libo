@@ -398,7 +398,7 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Best Stays in Shillong 2026 — Budget to Luxury | XTSY', 'Find the best stays in Shillong. Hostels from ₹400, private rooms from ₹2,400, luxury glasshouse ₹4,999. All at XTSY Travellers Hostel.',
     'Best Stays in Shillong', 'From budget dorms to luxury glasshouse — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 256 Google reviews, in New Shillong Township with in-house dining.',
     [
-      { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹400/night', '6-Bed Mixed Dorm — ₹500/night', '4-Bed Female-Only Dorm — ₹600/night', 'King Double Room — ₹2,400/night', 'Experience by XTSY — ₹4,999/night'] },
+      { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹400/night', '6-Bed Mixed Dorm — ₹500/night', '4-Bed Female-Only Dorm — ₹600/night', 'King Room with Mountain View — ₹2,400/night', 'Experience by XTSY — ₹4,999/night'] },
       { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, lounge access, luggage storage, and 24/7 reception. In-house TAB Bistro restaurant for meals.' },
     ],
     [
@@ -456,7 +456,7 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Hotels Near Police Bazar, Shillong', 'Looking for a hotel near Police Bazar in Shillong? XTSY Travellers Hostel is a cab ride away in New Shillong Township, with options from ₹400 dorms to the ₹4,999 glasshouse suite.',
     [
       { heading: 'Where XTSY Is', content: 'XTSY is on Mawdiangdiang Road, New Shillong Township — not in Police Bazaar:', listItems: ['Near NIFT Shillong, IIM Shillong and NEIGRIHMS', 'Police Bazaar is a cab ride away', 'The XTSY desk can book cabs', 'Peaceful location away from city noise', 'Easy access to all Shillong attractions'] },
-      { heading: 'Room Options', content: 'Stay at any budget level:', listItems: ['Dorm beds from ₹400', 'Private rooms from ₹2,400', 'King Double rooms from ₹2,400', 'Experience by XTSY — ₹4,999'] },
+      { heading: 'Room Options', content: 'Stay at any budget level:', listItems: ['Dorm beds from ₹400', 'Private rooms from ₹2,400', 'King Room with Mountain Views from ₹2,400', 'Experience by XTSY — ₹4,999'] },
     ],
     [
       { question: 'How far is XTSY from Police Bazar?', answer: 'XTSY is in New Shillong Township, a cab ride from Police Bazaar. The XTSY desk can book one for you.' },

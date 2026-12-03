@@ -72,7 +72,7 @@ export default function ProgrammaticV2() {
   const updated = new Date(data.updated).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' });
 
   return (
-    <PageShell cta={{ title: town ? `Travelling to ${town}?` : 'Stay with us in the pines.', sub: town ? 'The XTSY desk books trusted partner stays, cabs and guides — and your Shillong nights at XTSY.' : `Dorm beds from ${inr(lowestDormPrice())}, King Double ${inr(roomPrice('king-double-room').now)}, TAB Bistro on site.`, bookTo: BOOKING_URL, bookLabel: 'Check availability' }}>
+    <PageShell cta={{ title: town ? `Travelling to ${town}?` : 'Stay with us in the pines.', sub: town ? 'The XTSY desk books trusted partner stays, cabs and guides — and your Shillong nights at XTSY.' : `Dorm beds from ${inr(lowestDormPrice())}, King Room ${inr(roomPrice('king-double-room').now)}, TAB Bistro on site.`, bookTo: BOOKING_URL, bookLabel: 'Check availability' }}>
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label, to: hub }, { label: page.h1 }]} />
       <article>
         <header className={`${PAD} grid items-end gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
@@ -154,7 +154,7 @@ export default function ProgrammaticV2() {
               <div className="flex flex-col gap-3 rounded-[24px] bg-xt-ink p-6 text-xt-paper">
                 <span className="xt-eyebrow text-[13px] text-[#F7C9D1]!">Where to stay</span>
                 <span className="text-[20px] font-extrabold">XTSY Travellers Hostel</span>
-                <span className="text-[14px] leading-relaxed text-xt-fog">New Shillong Township, near IIM & NIFT Shillong. Dorms from {inr(lowestDormPrice())}, women-only dorm, King Double {inr(roomPrice('king-double-room').now)}, Experience by XTSY glass suite. TAB Bistro on site.</span>
+                <span className="text-[14px] leading-relaxed text-xt-fog">New Shillong Township, near IIM & NIFT Shillong. Dorms from {inr(lowestDormPrice())}, women-only dorm, King Room {inr(roomPrice('king-double-room').now)}, Experience by XTSY glass suite. TAB Bistro on site.</span>
                 <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Check availability</Link>
                 <Link to="/stays/best-hostel-in-shillong" className="text-center text-[13px] font-bold text-xt-fog underline">Why guests pick XTSY</Link>
               </div>

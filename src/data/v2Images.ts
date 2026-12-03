@@ -1,7 +1,7 @@
 /**
  * Real photos used by the 2026 redesign. Everything comes from the Lovable CDN
  * (src/data/cdnImageMap.ts): XTSY's own rooms, property, TAB Bistro, the Dawki
- * partner campsite and XTSY Voyage destination photos. No AI or stock images.
+ * partner campsite and Voyage by XTSY destination photos. No AI or stock images.
  */
 import { cdn, cdnMany } from './cdnImages';
 import { ROOM_IMAGES } from '@/config/roomTypes';

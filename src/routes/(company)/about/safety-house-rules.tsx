@@ -7,9 +7,9 @@ import { COVERS } from '@/data/v2Images';
 export const Route = createFileRoute("/(company)/about/safety-house-rules")({
   head: () => buildRouteHead({
     path: '/about/safety-house-rules',
-      jsonLd: [articleSchema({ path: '/about/safety-house-rules', headline: 'Hostel Safety & House Rules | XTSY', description: 'XTSY dorm rules, women-only stays, 11 AM check-in, strict 10 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township.' })],
+      jsonLd: [articleSchema({ path: '/about/safety-house-rules', headline: 'Hostel Safety & House Rules | XTSY', description: 'XTSY dorm rules, women-only stays, 12 PM check-in, strict 11 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township.' })],
     title: 'Hostel Safety & House Rules | XTSY',
-    description: 'XTSY dorm rules, women-only stays, 11 AM check-in, strict 10 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township.',
+    description: 'XTSY dorm rules, women-only stays, 12 PM check-in, strict 11 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township.',
     image: new URL(COVERS.home, 'https://xtsy.one').href,
     ogType: 'article',
   }),

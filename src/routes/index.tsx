@@ -13,7 +13,7 @@ export const Route = createFileRoute("/")({
       path: "/",
       title: "XTSY Travellers Hostel, New Shillong | Dorms & Stays",
       description:
-        "XTSY in New Shillong Township: mixed and women-only dorms, King Double rooms, Experience by XTSY glass suite and TAB Bistro on site.",
+        "XTSY in New Shillong Township: mixed and women-only dorms, King Room with Mountain Views, Experience by XTSY glass suite and TAB Bistro on site.",
       keywords:
         "best hostel in Shillong, hostel in Shillong, hostels in Shillong, budget-friendly hostel Shillong, budget stay Shillong, dorm in Shillong, backpacker hostel Meghalaya",
       // Preload the real hero photo (responsive WebP) so it is the first image the browser fetches.

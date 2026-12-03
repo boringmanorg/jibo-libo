@@ -10,7 +10,7 @@ const ROOMS = [
   { name: '8-bed dorm', price: inr(roomPrice('8-bed-mixed-dorm').now), note: 'per bed per night' },
   { name: '6-bed dorm', price: inr(roomPrice('6-bed-mixed-dorm').now), note: 'per bed per night' },
   { name: '4-bed women-only dorm', price: inr(roomPrice('4-bed-female-only-dorm').now), note: 'per bed per night' },
-  { name: 'King Double', price: inr(roomPrice('king-double-room').now), note: 'per room per night' },
+  { name: 'King Room', price: inr(roomPrice('king-double-room').now), note: 'per room per night' },
   { name: 'Experience by XTSY', price: inr(PANORAMA_STAY_ONLY), note: 'per night, stay only' },
 ];
 
@@ -52,7 +52,7 @@ export default function BookingFacts() {
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-wide text-white">House policies</h3>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm">
-            <li>Check-in from 11:00 AM; check-out strictly by 10:00 AM.</li>
+            <li>Check-in from 12:00 PM; check-out strictly by 11:00 AM.</li>
             <li>There is no free cancellation: the booking amount is non-refundable.</li>
             <li>The 4-bed dorm is for women only.</li>
             <li>Cats and birds are most welcome; dogs depending on breed and size. Ask the XTSY desk about any extra charges.</li>

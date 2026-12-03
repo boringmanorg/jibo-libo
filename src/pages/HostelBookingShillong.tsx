@@ -37,8 +37,8 @@ const HostelBookingShillong = memo(() => {
       addressCountry: 'IN',
     },
     geo: { '@type': 'GeoCoordinates', latitude: 25.6025457, longitude: 91.9448902 },
-    checkinTime: '11:00',
-    checkoutTime: '10:00',
+    checkinTime: '12:00',
+    checkoutTime: '11:00',
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.7',

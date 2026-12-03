@@ -11,7 +11,7 @@ export default function HostelSafetyV2() {
   const essentials = [
     { icon: Clock, title: 'Arrive & depart', text: `Check-in ${HOSTEL_POLICIES.checkIn}. Check-out strictly ${HOSTEL_POLICIES.checkOut}. Tell the desk your arrival time if you are arriving late; arrival support does not change standard check-in time.` },
     { icon: Moon, title: 'Quiet hours', text: `${HOSTEL_POLICIES.quietHours}. Keep voices and phone calls low, use headphones and respect sleeping guests. Follow posted rules and staff instructions.` },
-    { icon: Users, title: 'Shared dorms', text: 'Book one bed for each guest. The 6-bed and 8-bed dorms are mixed; the 4-bed dorm is women-only. Do not exceed room capacity or bring unauthorised visitors. The 4-bed mixed dorm is unavailable.' },
+    { icon: Users, title: 'Shared dorms', text: 'Adults only: every guest must be 18 or older. Book one bed for each guest. The 6-bed and 8-bed dorms are mixed; the 4-bed dorm is women-only. Do not exceed room capacity or bring unauthorised visitors. The 4-bed mixed dorm is unavailable.' },
     { icon: LockKeyhole, title: 'Look after your belongings', text: 'Use your personal locker and keep valuables secure. Do not leave belongings unattended. Tell the desk promptly about missing items or a security concern.' },
   ];
   return (

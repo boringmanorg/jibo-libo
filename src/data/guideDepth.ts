@@ -39,7 +39,7 @@ export const GUIDE_DEPTH: Record<string, GuideDepth> = {
   'guwahati-to-shillong': {
     sections: [
       { heading: 'Choosing how to travel', content: 'Most travellers use one of three options: a private cab booked in advance (best with luggage or a group), a shared taxi from Guwahati (cheapest, leaves when full), or a self-drive rental. The road climbs into the hills after Jorabat, so allow extra time in rain or fog and avoid arriving late at night if you are new to hill roads.', listItems: ['Private cab: door to door, from the airport or railway station', 'Shared taxi: fixed seats, leaves when full', 'Self-drive: car or bike rentals in Assam and Meghalaya'] },
-      { heading: 'Arriving in New Shillong', content: `${STAY} is on Mawdiangdiang Road, on the Guwahati side of Shillong, so you reach it before the city traffic. Check-in is 11 AM and check-out 10 AM; message the desk on WhatsApp if your flight lands early and you need your luggage held.` },
+      { heading: 'Arriving in New Shillong', content: `${STAY} is on Mawdiangdiang Road, on the Guwahati side of Shillong, so you reach it before the city traffic. Check-in is 12 PM and check-out 11 AM; message the desk on WhatsApp if your flight lands early and you need your luggage held.` },
     ],
     faqs: [
       { question: 'What is the best time of day to drive from Guwahati to Shillong?', answer: 'Morning departures avoid the evening traffic around Jorabat and reach the hills in daylight. In the monsoon, leave extra time for slow stretches.' },

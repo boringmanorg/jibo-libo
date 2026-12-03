@@ -51,7 +51,7 @@ export const OWN_PROPERTIES = [
     tagline: "Northeast India's Best Budget Accommodation",
     city: 'New Shillong Township, Shillong',
     description:
-      "India's biggest backpacker hostel in Northeast — NEITA 2025 nominee, female-safe, with 24/7 arrival support. Standard check-in is 11 AM and check-out is strictly 10 AM.",
+      "India's biggest backpacker hostel in Northeast — NEITA 2025 nominee, female-safe, with 24/7 arrival support. Standard check-in is 12 PM and check-out is strictly 11 AM.",
   },
   {
     name: CAMP.name,

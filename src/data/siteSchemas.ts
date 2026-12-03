@@ -14,7 +14,7 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   name: "XTSY Travellers Hostel",
   alternateName: ["XTSY Hostel", "XTSY Shillong", "XTSY Traveller's Hostel"],
   description:
-    "Backpacker hostel in New Shillong Township, Shillong, Meghalaya (near IIM Shillong and NIFT Shillong): mixed and women-only dorms, King Double rooms, Experience by XTSY glass suite, TAB Bistro restaurant on site, pet-friendly (cats and birds; dogs by breed and size), 24/7 arrival support.",
+    "Backpacker hostel in New Shillong Township, Shillong, Meghalaya (near IIM Shillong and NIFT Shillong): mixed and women-only dorms, King Room with Mountain Views, Experience by XTSY glass suite, TAB Bistro restaurant on site, pet-friendly (cats and birds; dogs by breed and size), 24/7 arrival support.",
   url: "https://xtsy.one",
   image: [
     "https://xtsy.one/img/o/xtsy-hostel-front-1280.webp",
@@ -37,8 +37,8 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   logo: "https://xtsy.one/lovable-uploads/160f683c-a41c-41fd-8bdb-700d74a7e027.png",
   telephone: "+91-8837317070",
   priceRange: "₹400 - ₹4,999",
-  checkinTime: "11:00",
-  checkoutTime: "10:00",
+  checkinTime: "12:00",
+  checkoutTime: "11:00",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Mawdiangdiang Road, New Shillong Township",

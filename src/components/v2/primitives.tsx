@@ -187,7 +187,7 @@ export function Marquee({ words, className, markFill = '#BD2E30' }: { words: str
   );
 }
 
-/** "Photo: name on Pexels" / "Photo: name, CC BY-SA 4.0, via Wikimedia Commons" / "Photo: XTSY Voyage". */
+/** "Photo: name on Pexels" / "Photo: name, CC BY-SA 4.0, via Wikimedia Commons" / "Photo: Voyage by XTSY". */
 export function PhotoCaption({ src, className, color = 'text-xt-mute' }: { src?: string; className?: string; /** Text colour class. */ color?: string }) {
   const c = creditFor(src);
   if (!c) return null;

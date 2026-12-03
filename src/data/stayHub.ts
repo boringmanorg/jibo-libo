@@ -6,6 +6,7 @@
  * pages support it instead of competing with it.
  * All prices come from the live booking inventory.
  */
+import { BOOKING_URL } from '@/data/booking';
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { GOOGLE_RATING } from './brandFacts';
 import { PANORAMA_DECORATION, PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
@@ -15,11 +16,14 @@ import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/d
 export type StayHubVariant = 'hostels' | 'budget';
 const SITE = 'https://xtsy.one';
 
+/** The seven room types, named as on ZimmerStack (owner, 3 Dec 2026: the final list). */
 export const rooms = () => [
-  { id: '8-bed-mixed-dorm', name: '8-bed mixed dorm', price: roomPrice('8-bed-mixed-dorm').now, note: 'Best-value bunk with curtain, locker, reading light and charging point.' },
-  { id: '6-bed-mixed-dorm', name: '6-bed mixed dorm', price: roomPrice('6-bed-mixed-dorm').now, note: 'Smaller dorm, same in-bunk comforts — a favourite with backpackers.' },
-  { id: '4-bed-female-only-dorm', name: '4-bed women-only dorm', price: roomPrice('4-bed-female-only-dorm').now, note: 'Women-only, female staff on call, lockers — the safest budget bed.' },
-  { id: 'king-double-room', name: 'King Double room', price: roomPrice('king-double-room').now, note: 'Private room for two with a view of the pines.' },
+  { id: '8-bed-mixed-dorm', name: 'Bed in 8 Bed Mixed Dormitory', price: roomPrice('8-bed-mixed-dorm').now, note: 'Best-value bunk with curtain, locker, reading light and charging point.' },
+  { id: '6-bed-standard-dorm', name: 'Bed in 6 Bed Standard Dormitory', price: roomPrice('6-bed-standard-dorm').now, note: 'A simpler 6-bed mixed dorm, without lockers.' },
+  { id: '6-bed-mixed-dorm', name: 'Bed in 6 Bed Mixed Dormitory', price: roomPrice('6-bed-mixed-dorm').now, note: 'Smaller dorm, same in-bunk comforts — a favourite with backpackers.' },
+  { id: '4-bed-female-only-dorm', name: 'Bed in 4 Bed Female Deluxe Dormitory', price: roomPrice('4-bed-female-only-dorm').now, note: 'Women-only, female staff on call, lockers.' },
+  { id: 'king-double-room', name: 'King Room with Mountain View', price: roomPrice('king-double-room').now, note: 'Private room for two with a view of the pines.' },
+  { id: 'triple-room', name: 'Triple Room with Mountain View', price: roomPrice('triple-room').now, note: 'Private room for three with a view of the pines.' },
   { id: 'xtsy-270', name: 'Experience by XTSY (glass suite)', price: PANORAMA_STAY_ONLY, note: `India’s Most Romantic Couple En-suite. Stay only; decoration +${inr(PANORAMA_DECORATION)}.` },
 ].filter((r) => r.price > 0);
 
@@ -36,12 +40,12 @@ export function stayHubCopy(v: StayHubVariant) {
       : `Hostel in New Shillong: Dorms & Private Rooms | XTSY`,
     description: budget
       ? `XTSY dorm beds from ${dorm}, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up.`
-      : `XTSY Travellers Hostel, New Shillong Township: dorms from ${dorm}, a 4-bed women-only dorm, King Double rooms and TAB Bistro. Book direct online.`,
+      : `XTSY Travellers Hostel, New Shillong Township: dorms from ${dorm}, a 4-bed women-only dorm, King Room with Mountain Views and TAB Bistro. Book direct online.`,
     h1: budget ? 'Budget-friendly hostels in Shillong' : 'Hostels in Shillong',
     eyebrow: budget ? `Budget beds from ${dorm} · book direct` : 'The 2026 guide · by the team that runs XTSY',
     quick: budget
       ? `The best budget-friendly bed in Shillong at XTSY Travellers Hostel is an 8-bed dorm bunk at ${dorm} a night, with a curtain, locker and charging point. Women can pick the women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}. You save more by booking direct on xtsy.one or WhatsApp (+91 88373 17070), staying midweek and staying 3+ nights.`
-      : `For most travellers a top pick in Shillong is XTSY Travellers Hostel in New Shillong Township (4.7★ from 256 Google reviews): dorms from ${dorm}, a women-only dorm, King Double rooms at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite. It’s quieter and greener than central Shillong, about 30 minutes by road from Police Bazaar, with TAB Bistro on site.`,
+      : `For most travellers a top pick in Shillong is XTSY Travellers Hostel in New Shillong Township (4.7★ from 256 Google reviews): dorms from ${dorm}, a women-only dorm, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite. It’s quieter and greener than central Shillong, about 30 minutes by road from Police Bazaar, with TAB Bistro on site.`,
     keywords: budget
       ? 'budget hostel in shillong, budget hostels shillong, affordable hostel shillong, dorm bed shillong price, affordable stay shillong'
       : 'hostels in shillong, hostel in shillong, best hostels in shillong, backpacker hostel shillong, female dorm shillong, hostel near iim shillong',
@@ -51,11 +55,11 @@ export function stayHubCopy(v: StayHubVariant) {
 export function stayHubFaqs(v: StayHubVariant): { q: string; a: string }[] {
   const dorm = inr(lowestDormPrice());
   const base = [
-    { q: 'Which is the best hostel in Shillong?', a: `XTSY Travellers Hostel in New Shillong Township is one of the best-rated hostels in Shillong (4.7★ from 256 Google reviews). Dorms start at ${dorm}, there is a women-only dorm, private King Double rooms and the Experience by XTSY glass suite, and TAB Bistro is on site.` },
-    { q: 'How much is a hostel in Shillong per night?', a: `At XTSY, dorm beds are ${dorm} (8-bed) and ${inr(roomPrice('6-bed-mixed-dorm').now)} (6-bed), the women-only dorm is ${inr(roomPrice('4-bed-female-only-dorm').now)}, the King Double room ${inr(roomPrice('king-double-room').now)}, and Experience by XTSY ${inr(PANORAMA_STAY_ONLY)}, all.` },
+    { q: 'Which is the best hostel in Shillong?', a: `XTSY Travellers Hostel in New Shillong Township is one of the best-rated hostels in Shillong (4.7★ from 256 Google reviews). Dorms start at ${dorm}, there is a women-only dorm, private King Room with Mountain Views and the Experience by XTSY glass suite, and TAB Bistro is on site.` },
+    { q: 'How much is a hostel in Shillong per night?', a: `At XTSY, dorm beds are ${dorm} (8-bed) and ${inr(roomPrice('6-bed-mixed-dorm').now)} (6-bed), the women-only dorm is ${inr(roomPrice('4-bed-female-only-dorm').now)}, the King Room with Mountain View ${inr(roomPrice('king-double-room').now)}, and Experience by XTSY ${inr(PANORAMA_STAY_ONLY)}, all.` },
     { q: 'Where is XTSY Travellers Hostel?', a: 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018 — near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It is not in Police Bazaar or central Shillong; the drive to Police Bazaar takes about 30 minutes.' },
     { q: 'Is there a women-only dorm in Shillong?', a: `Yes. XTSY has a 4-bed women-only dorm (${inr(roomPrice('4-bed-female-only-dorm').now)} a night) with female staff on call, lockers and 24/7 arrival support.` },
-    { q: 'What are check-in and check-out times?', a: 'Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the desk with your arrival time.' },
+    { q: 'What are check-in and check-out times?', a: 'Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the desk with your arrival time.' },
     { q: 'What is the cancellation policy?', a: BOOKING_POLICY_ANSWER },
     { q: 'Are pets allowed?', a: 'Cats and birds are most welcome. Dogs are accepted depending on breed and size — please contact the XTSY desk about any additional charges before booking.' },
     { q: 'How do I get to XTSY from Guwahati airport?', a: `It is about ${fromXtsy('guwahati').hours + 0.25} hours by road (roughly 120 km). Shared taxis run Guwahati–Shillong all day, or the XTSY desk can send a cab.` },
@@ -83,7 +87,7 @@ export function stayHubSchema(v: StayHubVariant) {
       {
         '@type': 'ItemList',
         name: `${c.h1}: rooms at XTSY Travellers Hostel`,
-        itemListElement: rooms().map((r, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Offer', name: r.name, price: String(r.price), priceCurrency: 'INR', url: `${SITE}/book`, offeredBy: { '@id': `${SITE}/#hostel` } } })),
+        itemListElement: rooms().map((r, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Offer', name: r.name, price: String(r.price), priceCurrency: 'INR', url: BOOKING_URL, offeredBy: { '@id': `${SITE}/#hostel` } } })),
       },
       { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: c.h1, item: url }] },

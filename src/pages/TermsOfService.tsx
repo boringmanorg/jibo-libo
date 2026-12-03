@@ -101,7 +101,8 @@ export const TermsOfService: React.FC = () => {
                 <li>All bookings are subject to availability</li>
                 <li>A booking is confirmed only after payment is successfully processed</li>
                 <li>Room assignments are at our discretion unless a specific room is booked</li>
-                <li>Standard check-in is 11:00 AM and check-out is strictly 10:00 AM.</li>
+                <li>Standard check-in is 12:00 PM and check-out is strictly 11:00 AM.</li>
+                <li>XTSY Travellers Hostel is adults only: every guest must be 18 or older</li>
               </ul>
               
               <h3 className="text-xl font-medium mb-3 mt-4 text-foreground">4.2 Pricing</h3>

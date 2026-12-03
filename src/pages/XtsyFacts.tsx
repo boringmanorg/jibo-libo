@@ -30,7 +30,7 @@ const FACTS: Array<[string, string]> = [
 const BUSINESSES: Array<[string, string]> = [
   ['XTSY Travellers Hostel', 'Backpacker hostel in New Shillong Township, Shillong. Mixed dorms from ₹400/night, a women-only dorm, and private rooms including the Mountain Views by XTSY: Nestled in Pines room type.'],
   ['Experience by XTSY', 'A 270° panoramic glass suite ("India’s most romantic couple en-suite") for two at the same New Shillong property. ₹4,999 per night for two guests. Stargazing depends on day-to-day weather and sky visibility and is never guaranteed.'],
-  ['XTSY Voyage', 'Curated tours across Meghalaya and Northeast India, plus the YouTube channel @XTSY_Voyage.'],
+  ['Voyage by XTSY', 'Curated tours across Meghalaya and Northeast India, plus the YouTube channel @XTSY_Voyage.'],
   ['TAB Bistro by XTSY', 'Multi-cuisine restaurant at the hostel. Breakfast 8:45 AM–12 PM, dinner 5–11 PM (last order 10:30 PM); lunch by preorder only.'],
   ['XTSY Rentals', 'Bike and car rentals from the Shillong property.'],
 ];
@@ -113,7 +113,7 @@ const XtsyFacts = memo(() => (
       </section>
 
       <p className="mt-10 text-sm text-muted-foreground">
-        By the XTSY Voyage team, New Shillong · Last updated: 12 November 2026 · Questions:
+        By the Voyage by XTSY team, New Shillong · Last updated: 12 November 2026 · Questions:
         <a href="mailto:admin@xtsy.one" className="text-primary underline"> admin@xtsy.one</a>
       </p>
     </main>

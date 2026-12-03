@@ -49,7 +49,7 @@ export default function HomeHero() {
           <p className="xt-eyebrow mb-4 text-sm uppercase text-[#F2B8C2]!">Best hostel in Shillong · New Shillong Township</p>
           {/* Fixed two-line box: the headline never changes the hero's height while the font loads (no layout shift). */}
           <h1 className="xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl">XTSY Travellers Hostel</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed">Dorms from ₹400 · King Double ₹2,400 · Experience by XTSY ₹4,999 per night.</p>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed">Dorms from ₹400 · King Room ₹2,400 · Experience by XTSY ₹4,999 per night.</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
             <Link to="/tours" className="xt-btn flex h-14 items-center rounded-full border-[1.5px] border-xt-paper px-7 text-[16px] font-extrabold text-xt-paper hover:text-xt-paper">Explore Northeast India</Link>

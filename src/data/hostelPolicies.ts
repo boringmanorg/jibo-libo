@@ -1,8 +1,10 @@
 /** Published hostel terms shared by guest information pages. Owner-approved 19 Nov 2026. */
 export const HOSTEL_POLICIES = {
-  checkIn: '11 AM',
-  checkOut: '10 AM',
+  checkIn: '12 PM',
+  checkOut: '11 AM',
   quietHours: '10 PM – 7 AM',
+  /** Guests must be 18 or older (owner, 3 Dec 2026; matches the ZimmerStack house policy sent to every OTA). */
+  adultsOnly: true,
   /** A date change must be requested at least this many days before check-in. */
   modificationCutoffDays: 14,
   modificationsAllowed: 1,

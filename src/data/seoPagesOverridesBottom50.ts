@@ -119,7 +119,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "slug": "hostel-near-police-bazar-shillong",
     "quickAnswer": "XTSY is not in Police Bazar — it is on Mawdiangdiang Road, New Shillong Township (793018), a cab ride from the city centre, near NIFT Shillong and IIM Shillong. Dorm beds start at ₹400; WhatsApp +91 88373 17070.",
     "title": "Hostel near Police Bazar Shillong? Where XTSY Is | XTSY",
-    "intro": "Searching for a hostel near Police Bazar? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. To be clear about the location: XTSY is not in Police Bazar or central Shillong. It sits in the quieter New Shillong Township area, and Police Bazar is a cab ride away when you want the markets and street food. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed in Shillong, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Searching for a hostel near Police Bazar? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. To be clear about the location: XTSY is not in Police Bazar or central Shillong. It sits in the quieter New Shillong Township area, and Police Bazar is a cab ride away when you want the markets and street food. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed in Shillong, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "sections": [
       {
         "heading": "Where XTSY is",
@@ -131,14 +131,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -162,7 +162,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -993,7 +993,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "question": "Can you arrange bulk meal plans for our group?"
       },
       {
-        "answer": "Standard check-in is at 11:00 AM and check-out is strictly at 10:00 AM. Early check-ins for groups are handled on a case-by-case basis depending on previous night occupancy.",
+        "answer": "Standard check-in is at 12:00 PM and check-out is strictly at 11:00 AM. Early check-ins for groups are handled on a case-by-case basis depending on previous night occupancy.",
         "question": "What are the check-in and check-out times for groups?"
       },
       {
@@ -1095,7 +1095,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1103,7 +1103,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       }
     ],
     "h1": "Hostel in Shillong Today",
-    "intro": "Need a bed in Shillong today? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed for today, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Need a bed in Shillong today? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for today, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "sections": [
       {
         "heading": "Where XTSY is",
@@ -1115,14 +1115,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1145,7 +1145,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
   },
   {
     "slug": "hostels-in-shillong-today",
-"intro": "Need a bed in Shillong today? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed for today, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+"intro": "Need a bed in Shillong today? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for today, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
 "metaDescription": "Looking for hostels in Shillong with beds free today? XTSY Travellers Hostel in New Shillong Township has dorms from ₹400, a women-only dorm and private rooms. WhatsApp +91 88373 17070.",
     "quickAnswer": "XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township (793018), near NIFT Shillong and IIM Shillong. Book a bed for today at xtsy.one/book or on WhatsApp +91 88373 17070; dorm beds start at ₹400.",
     "sections": [
@@ -1159,14 +1159,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1191,7 +1191,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1227,14 +1227,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
         "answer": "No. XTSY's own property is only in New Shillong Township. In other places, XTSY arranges stays, transport and travel help through trusted travel partners."
       }
     ],
-    "intro": "Need a bed in Shillong tonight? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed for tonight, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Need a bed in Shillong tonight? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for tonight, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "h1": "Hostel in Shillong Tonight",
     "metaDescription": "Need a bed in Shillong tonight? XTSY Travellers Hostel is in New Shillong Township, near NIFT and IIM Shillong. Dorms from ₹400, female-only dorm, private rooms. WhatsApp +91 88373 17070.",
     "sections": [
@@ -1248,14 +1248,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1275,7 +1275,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
   },
   {
     "slug": "hostel-in-shillong-this-weekend",
-    "intro": "Need a bed in Shillong this weekend? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed for this weekend, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Need a bed in Shillong this weekend? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for this weekend, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "keywords": [
       "hostel in shillong",
       "shillong backpacker stay",
@@ -1300,14 +1300,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1331,7 +1331,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1351,7 +1351,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     ],
     "quickAnswer": "XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township (793018), near NIFT Shillong and IIM Shillong. Book a bed at short notice at xtsy.one/book or on WhatsApp +91 88373 17070; dorm beds start at ₹400.",
     "h1": "Hostel in Shillong Last Minute",
-    "intro": "Need a bed in Shillong at the last minute? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed at short notice, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Need a bed in Shillong at the last minute? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed at short notice, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "sections": [
       {
         "heading": "Where XTSY is",
@@ -1363,14 +1363,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1394,7 +1394,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1420,7 +1420,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1440,7 +1440,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       "police bazar hostels"
     ],
     "h1": "Hostel in Shillong Tomorrow",
-    "intro": "Need a bed in Shillong tomorrow? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed for tomorrow, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Need a bed in Shillong tomorrow? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for tomorrow, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "sections": [
       {
         "heading": "Where XTSY is",
@@ -1452,14 +1452,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1471,7 +1471,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
   {
     "slug": "hostel-in-shillong-now",
     "title": "Hostel in Shillong Right Now — XTSY, New Shillong Township",
-    "intro": "Need a bed in Shillong right now? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed for right now, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Need a bed in Shillong right now? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for right now, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "keywords": [
       "hostel in shillong",
       "shillong backpackers stay",
@@ -1496,7 +1496,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1515,14 +1515,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1536,7 +1536,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
   {
     "slug": "hostel-near-shillong-airport",
     "title": "Hostel near Shillong Airport — XTSY, New Shillong Township",
-    "intro": "Flying into Shillong Airport at Umroi? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Shillong Airport is at Umroi, outside the city; XTSY can arrange the cab from the airport, or from Guwahati if you fly in there. You can book a mixed or female-only dorm bed, a King Double room or Experience by XTSY, with TAB Bistro on site. For a bed after your flight, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
+    "intro": "Flying into Shillong Airport at Umroi? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Shillong Airport is at Umroi, outside the city; XTSY can arrange the cab from the airport, or from Guwahati if you fly in there. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed after your flight, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
     "quickAnswer": "XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township (793018), near NIFT Shillong and IIM Shillong. Book a bed after your flight at xtsy.one/book or on WhatsApp +91 88373 17070; dorm beds start at ₹400.",
     "keywords": [
       "shillong airport hostel",
@@ -1561,7 +1561,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1579,14 +1579,14 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Mixed dorm beds from ₹400 a night",
           "Female-only dorm",
-          "King Double private rooms",
+          "King Room private rooms",
           "Experience by XTSY — India's Most Romantic Couple En-suite (270° panoramic glass suite)",
           "Pet friendly: cats and birds welcome; dogs depending on breed and size (ask the desk about any extra charges)"
         ]
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 11 AM and check-out is strictly 10 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1655,7 +1655,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "quickAnswer": "XTSY's own property is only in New Shillong Township, Meghalaya. In Cherrapunji, XTSY arranges stays for today, transport and travel help through trusted travel partners — WhatsApp +91 88373 17070 with your dates for live options.",
@@ -1723,7 +1723,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ]
   },
@@ -1966,7 +1966,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Hostel in Cherrapunji Tomorrow",
@@ -2040,7 +2040,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Hostel in Cherrapunji Last Minute",
@@ -2095,7 +2095,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Hostel in Cherrapunji Right Now",
@@ -2157,7 +2157,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "metaDescription": "Looking for a budget-friendly stay in Cherrapunji? XTSY arranges partner stays, transfers and sightseeing in Cherrapunji, Meghalaya. XTSY's own hostel is in New Shillong Township. WhatsApp +91 88373 17070.",
@@ -2234,7 +2234,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "intro": "Looking for a good hostel in Cherrapunji? XTSY does not run its own hostel in Cherrapunji — our current properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY, Meghalaya. What we do in Cherrapunji (Sohra) is facilitate: the XTSY desk finds a stay through our trusted travel partners, confirms the rate with you on WhatsApp, and can add transport and sightseeing to the same booking. Sohra has small homestays and guesthouses rather than backpacker hostels, and mobile signal can be patchy, so confirm your stay before you set off.",
@@ -2319,7 +2319,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ]
   },
@@ -2361,7 +2361,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Hostels and Stays near Cherrapunji Airport",
@@ -2453,7 +2453,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ]
   },
@@ -2487,7 +2487,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "title": "Hostel in Guwahati This Weekend — Book via XTSY Partners",
@@ -2562,7 +2562,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Hostel in Guwahati Tomorrow",
@@ -2615,7 +2615,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "title": "Hostel in Guwahati Last Minute — Book via XTSY Partners",
@@ -2688,7 +2688,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "intro": "Need a stay in Guwahati right now? XTSY does not run its own hostel in Guwahati — our current properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY, Meghalaya. What we do in Guwahati is facilitate: the XTSY desk finds a stay through our trusted travel partners, confirms the rate with you on WhatsApp, and can add transport and sightseeing to the same booking. Guwahati is the main gateway to the Northeast, with Lokpriya Gopinath Bordoloi International Airport and Guwahati railway station. Most travellers spend a night here before heading on to Meghalaya.",
@@ -2744,7 +2744,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "keywords": [
@@ -2819,7 +2819,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Best Hostels and Stays in Guwahati",
@@ -2905,7 +2905,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "intro": "Arriving by air for Guwahati? XTSY does not run its own hostel in Guwahati — our current properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY, Meghalaya. What we do in Guwahati is facilitate: the XTSY desk finds a stay through our trusted travel partners, confirms the rate with you on WhatsApp, and can add transport and sightseeing to the same booking. Guwahati is the main gateway to the Northeast, with Lokpriya Gopinath Bordoloi International Airport and Guwahati railway station. Most travellers spend a night here before heading on to Meghalaya. Lokpriya Gopinath Bordoloi International Airport serves Guwahati. Tell the XTSY desk your flight time and we will suggest a partner stay close to your route and arrange the pickup.",
@@ -2958,7 +2958,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Hostel in Gangtok Today",
@@ -3035,7 +3035,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "h1": "Hostel in Gangtok This Weekend",
@@ -3092,7 +3092,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "intro": "Need a stay in Gangtok tomorrow? XTSY does not run its own hostel in Gangtok — our current properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY, Meghalaya. What we do in Gangtok is facilitate: the XTSY desk finds a stay through our trusted travel partners, confirms the rate with you on WhatsApp, and can add transport and sightseeing to the same booking. Gangtok is reached by road from Bagdogra Airport or NJP railway station, or via Pakyong Airport. Some high-altitude areas such as Tsomgo Lake and Nathu La need permits arranged in advance.",
@@ -3160,7 +3160,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "intro": "Need a stay in Gangtok tonight? XTSY does not run its own hostel in Gangtok — our current properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY, Meghalaya. What we do in Gangtok is facilitate: the XTSY desk finds a stay through our trusted travel partners, confirms the rate with you on WhatsApp, and can add transport and sightseeing to the same booking. Gangtok is reached by road from Bagdogra Airport or NJP railway station, or via Pakyong Airport. Some high-altitude areas such as Tsomgo Lake and Nathu La need permits arranged in advance.",
@@ -3235,7 +3235,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ]
   },
@@ -3269,7 +3269,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "intro": "Need a stay in Gangtok right now? XTSY does not run its own hostel in Gangtok — our current properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY, Meghalaya. What we do in Gangtok is facilitate: the XTSY desk finds a stay through our trusted travel partners, confirms the rate with you on WhatsApp, and can add transport and sightseeing to the same booking. Gangtok is reached by road from Bagdogra Airport or NJP railway station, or via Pakyong Airport. Some high-altitude areas such as Tsomgo Lake and Nathu La need permits arranged in advance.",
@@ -3356,7 +3356,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "keywords": [
@@ -3415,7 +3415,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "metaDescription": "Looking for a good hostel in Gangtok? XTSY arranges partner stays, transfers and sightseeing in Gangtok, Sikkim. XTSY's own hostel is in New Shillong Township. WhatsApp +91 88373 17070.",
@@ -3462,7 +3462,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "faqs": [
@@ -3562,7 +3562,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ]
   },
@@ -3626,7 +3626,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ]
   },
@@ -3661,7 +3661,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Where XTSY's own stay is",
-        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Double rooms, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
+        "content": "XTSY Travellers Hostel, Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018. Nearby: NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. Dorm beds, a female-only dorm, King Room with Mountain Views, Experience by XTSY (India's Most Romantic Couple En-suite) and TAB Bistro are all on site."
       }
     ],
     "title": "Hostel in Kohima Tonight — Book via XTSY Partners",

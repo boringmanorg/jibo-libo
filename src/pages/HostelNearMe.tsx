@@ -61,8 +61,8 @@ const HostelNearMe = memo(() => {
         closes: '23:59',
       },
     ],
-    checkinTime: '11:00',
-    checkoutTime: '10:00',
+    checkinTime: '12:00',
+    checkoutTime: '11:00',
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.7',

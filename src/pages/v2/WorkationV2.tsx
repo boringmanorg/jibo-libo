@@ -9,9 +9,10 @@ import { PageShell, PageHero, Btn, Section, H2, PriceCards, StatRow, FaqList, PA
 import { Photo, LiveDot, waLink } from '@/components/v2/primitives';
 
 const PLANS = [
+  // Owner, 3 Dec 2026: weekly and monthly plans keep breakfast; stays are otherwise room only.
   { t: 'Weekly', total: 5400, nights: 7, inc: ['7 nights stay', 'Unlimited Wi-Fi', 'Co-working access', 'Breakfast included'] },
   { t: 'Monthly', total: 22999, nights: 30, hot: true, inc: ['30 nights stay', 'Unlimited Wi-Fi', 'Common workspace', 'Breakfast included', 'Laundry service'] },
-  { t: 'Quarterly', total: 64999, nights: 90, inc: ['90 nights stay', 'Unlimited Wi-Fi', 'Common workspace', 'Breakfast included', 'Priority support', 'Storage space'] },
+  { t: 'Quarterly', total: 64999, nights: 90, inc: ['90 nights stay, room only', 'Unlimited Wi-Fi', 'Common workspace', 'Priority support', 'Storage space'] },
 ];
 const rupee = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
@@ -30,7 +31,7 @@ export default function WorkationV2() {
         title="Work From Shillong — Remote Work & Digital Nomad Hostel | XTSY"
         description="Work remotely from XTSY in New Shillong Township: 100+ Mbps fibre, co-working desks, weekly and monthly plans with breakfast."
         keywords="workation Shillong, work from Shillong, digital nomad hostel Meghalaya, co-working space Shillong, remote work India, work from mountain"
-        canonicalUrl="https://xtsy.one/work-from-home"
+        canonicalUrl="https://xtsy.one/stays/workation"
       />
       <PageShell cta={{ title: 'Your next sprint, from Shillong.', sub: 'Tell us your dates on WhatsApp and we’ll hold a desk and a bed for you.' }}>
         <PageHero

@@ -1,6 +1,6 @@
 /**
  * Homepage sections below the hero (v2). All prices come from the booking
- * engine / package catalogue, all photos are real XTSY or XTSY Voyage photos.
+ * engine / package catalogue, all photos are real XTSY or Voyage by XTSY photos.
  */
 import { CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
 import { useState } from 'react';
@@ -83,9 +83,9 @@ export function Trending() {
 export function Stays() {
   const suite = roomPrice('xtsy-270');
   const stays = [
-    { title: 'Dorm beds', price: `from ${inr(lowestDormPrice())}`, text: '6 and 8-bed mixed dorms with curtains, lockers and charging points.', img: first(IMG.mixedDorm), to: BOOKING_URL, tone: 'sand' as const },
+    { title: 'Dorm beds', price: `from ${inr(lowestDormPrice())}`, text: '6 and 8-bed mixed dorms and a 6-bed standard dorm, with curtains and charging points.', img: first(IMG.mixedDorm), to: BOOKING_URL, tone: 'sand' as const },
     { title: 'Female Dorm', price: inr(roomPrice('4-bed-female-only-dorm').now), text: '4-bed women-only dorm with female staff on call.', img: first(IMG.femaleDorm), to: '/stays/female-travellers', tone: 'crimson' as const },
-    { title: 'King Double', price: inr(roomPrice('king-double-room').now), text: 'A private room for two, with a view of the pines.', img: first(IMG.king), to: BOOKING_URL, tone: 'pine' as const },
+    { title: 'Mountain View rooms', price: `from ${inr(roomPrice('king-double-room').now)}`, text: `King Room for two, or Triple Room for three at ${inr(roomPrice('triple-room').now)}, with a view of the pines.`, img: first(IMG.king), to: BOOKING_URL, tone: 'pine' as const },
     { title: 'Experience by XTSY', price: `from ${inr(suite.now)}`, text: '₹4,999 a night (stay only). Decoration +₹2,500 per stay.', img: first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
   ];
   return (
@@ -216,7 +216,7 @@ export function GlampFeature() {
       <div className="xt-reveal flex flex-col gap-5">
         <Eyebrow light>India’s Most Romantic Couple En-suite</Eyebrow>
         <h2 className="xt-display m-0 text-[60px] leading-[0.92] sm:text-[84px]">Experience by XTSY</h2>
-        <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[18px]">A 270° panoramic glass suite in the pines of New Shillong. Sleep under the stars from your bed. One suite, one couple a night, booked direct only.</p>
+        <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[18px]">A 270° panoramic glass suite in the pines of New Shillong. One suite, one couple a night.</p>
         <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-3 p-0 text-[16px] font-semibold sm:grid-cols-2">
           <li>270° glass walls</li><li>Queen bed, hotel-grade linen</li><li>Private en-suite</li><li>4K QLED TV with Netflix</li>
         </ul>
@@ -268,7 +268,7 @@ export function ToursRow() {
   };
   return (
     <section className={`${PAD} flex flex-col gap-10 bg-xt-cream py-20 lg:py-24`}>
-      <SectionHead eyebrow="XTSY Voyage · 30+ packages" title="Go further than the hostel" aside={<Link to="/tours" className="text-[16px] font-extrabold hover:text-xt-crimson">All tour packages →</Link>} />
+      <SectionHead eyebrow="Voyage by XTSY · 30+ packages" title="Go further than the hostel" aside={<Link to="/tours" className="text-[16px] font-extrabold hover:text-xt-crimson">All tour packages →</Link>} />
       <div className="grid gap-6 md:grid-cols-3">
         {picks.map((p) => (
           <Link key={p.slug} to={`/tours/${p.slug}`} className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">

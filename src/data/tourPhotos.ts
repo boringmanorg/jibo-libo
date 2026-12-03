@@ -1,6 +1,6 @@
 /**
  * Reviewed photographs for tour cards, expedition routes and destination guides
- * that have no XTSY / XTSY Voyage photo of their own. Every photo was checked on
+ * that have no XTSY / Voyage by XTSY photo of their own. Every photo was checked on
  * a contact sheet to show the actual place or activity (see scripts/images/).
  */
 import { PEXELS_PHOTOS, type PexelsPhoto } from './pexelsPhotos';

@@ -85,7 +85,7 @@ const buildSchema = (page: SEOPageData) => {
         },
         {
           '@type': 'Offer',
-          name: 'King Double Room',
+          name: 'King Room with Mountain View',
           priceCurrency: 'INR',
           price: '2399',
           priceValidUntil: '2026-12-31',

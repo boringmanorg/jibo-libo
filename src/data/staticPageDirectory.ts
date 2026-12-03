@@ -4,7 +4,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/",
     "title": "Best Hostel in Shillong | XTSY Travellers Hostel, from ₹400",
-    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹400, women-only dorm, King Double ₹2,400, glass suite ₹4,999 and TAB Bistro on site."
+    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹400, women-only dorm, King Room ₹2,400, glass suite ₹4,999 and TAB Bistro on site."
   },
   {
     "path": "/tours/3-day-meghalaya-itinerary",
@@ -219,7 +219,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/about/safety-house-rules",
     "title": "Hostel Safety & House Rules | XTSY",
-    "description": "XTSY dorm rules, women-only stays, 11 AM check-in, strict 10 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township."
+    "description": "XTSY dorm rules, women-only stays, 12 PM check-in, strict 11 AM check-out and quiet hours 10 PM–7 AM in New Shillong Township."
   },
   {
     "path": "/tours/shillong-tour-package",

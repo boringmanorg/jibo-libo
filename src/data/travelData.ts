@@ -1,5 +1,5 @@
 // ============================================
-// XTSY Voyage — Travel Data Module
+// Voyage by XTSY — Travel Data Module
 // All tour packages, types, and constants
 // ============================================
 
