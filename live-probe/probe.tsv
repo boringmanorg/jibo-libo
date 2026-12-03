@@ -1,28 +1,31 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link
-/book	1	200	0.157025	0.160777	10959				cloudflare		
-/book	2	200	0.488873	0.490877	11010				cloudflare		
-/book	3	200	0.135007	0.135469	10978				cloudflare		
-/book?checkIn=2026-12-20&checkOut=2026-12-22&adults=2	1	200	0.151912	0.152095	9433				cloudflare		
-/book?checkIn=2026-12-20&checkOut=2026-12-22&adults=2	2	200	0.511577	0.513221	9426				cloudflare		
-/book?checkIn=2026-12-20&checkOut=2026-12-22&adults=2	3	200	0.454181	0.455644	9398				cloudflare		
-/book/select	1	200	0.944154	0.946721	13601				cloudflare		
-/book/select	2	200	0.315142	0.318070	13397				cloudflare		
-/book/select	3	200	0.151825	0.152254	13376				cloudflare		
-/book/manage	1	404	1.001460	1.004768	12671				cloudflare		
-/book/manage	2	404	0.255634	0.257611	12524				cloudflare		
-/book/manage	3	404	0.134847	0.135373	12519				cloudflare		
-/book/campsite	1	200	0.563016	0.564691	13549				cloudflare		
-/book/campsite	2	200	0.182466	0.185874	13516				cloudflare		
-/book/campsite	3	200	0.733636	0.736336	13576				cloudflare		
-/3-day-meghalaya-itinerary	1	200	0.244898	0.245602	13846				cloudflare	MISS	
-/3-day-meghalaya-itinerary	2	200	0.182057	0.182699	13762				cloudflare	HIT	
-/3-day-meghalaya-itinerary	3	200	0.127036	0.127708	13762				cloudflare	HIT	
-/	1	200	0.289690	0.290514	24252				cloudflare	MISS	</img/o/xtsy-property-images-8-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-
-/	2	200	0.426920	0.433574	24252				cloudflare	MISS	</img/o/xtsy-property-images-8-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-
-/	3	200	0.120516	0.121857	24298				cloudflare	HIT	</img/o/xtsy-property-images-8-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-
-/img/o/xtsy-hostel-front-portrait-828.webp	1	404	0.429631	0.430449	12433				cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	2	404	0.224038	0.226463	12425				cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	3	404	0.382466	0.382938	12503				cloudflare		
-/fonts/manrope-latin.woff2	1	200	0.347625	0.353254	24836	public, max-age=0, must-revalidate	MISS		cloudflare		
-/fonts/manrope-latin.woff2	2	200	0.149775	0.151055	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
-/fonts/manrope-latin.woff2	3	200	0.322302	0.330175	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
+/about/terms-of-service	1	404	0.383960	0.384144	12754				cloudflare		
+/about/terms-of-service	2	404	0.296500	0.298511	12737				cloudflare		
+/about/terms-of-service	3	404	0.079930	0.081858	12734				cloudflare		
+/terms-of-service	1	200	0.099335	0.099765	15850				cloudflare	MISS	
+/terms-of-service	2	200	0.285661	0.285855	15849				cloudflare	HIT	
+/terms-of-service	3	200	0.057777	0.058107	15848				cloudflare	HIT	
+/about/pricing-cancellation-policy	1	404	0.174657	0.177426	13081				cloudflare		
+/about/pricing-cancellation-policy	2	404	0.189019	0.189227	12902				cloudflare		
+/about/pricing-cancellation-policy	3	404	0.078161	0.078364	12742				cloudflare		
+/stays/experience-by-xtsy	1	404	0.083507	0.084482	12746				cloudflare		
+/stays/experience-by-xtsy	2	404	0.139358	0.139514	12863				cloudflare		
+/stays/experience-by-xtsy	3	404	0.071243	0.071701	12778				cloudflare		
+/tours/plan-trip-with-ai	1	200	0.108803	0.108980	13735				cloudflare	MISS	
+/tours/plan-trip-with-ai	2	200	0.057037	0.057248	13738				cloudflare	HIT	
+/tours/plan-trip-with-ai	3	200	0.073752	0.073991	13735				cloudflare	HIT	
+/admin	1	404	0.325196	0.325525	11304				cloudflare		
+/admin	2	404	0.571802	0.572942	11194				cloudflare		
+/admin	3	404	0.067243	0.067386	11154				cloudflare		
+/admin/login	1	404	0.053699	0.053879	11176				cloudflare		
+/admin/login	2	404	0.085873	0.086070	11215				cloudflare		
+/admin/login	3	404	0.065257	0.065435	11188				cloudflare		
+/guides	1	200	0.185987	0.210874	33344				cloudflare	MISS	
+/guides	2	200	0.081306	0.082034	33318				cloudflare	HIT	
+/guides	3	200	0.038061	0.038824	33318				cloudflare	HIT	
+/img/o/xtsy-hostel-front-portrait-828.webp	1	404	0.117850	0.119802	12327				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	2	404	0.067385	0.067895	12539				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	3	404	0.081832	0.082242	12472				cloudflare		
+/fonts/manrope-latin.woff2	1	200	0.067461	0.067938	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
+/fonts/manrope-latin.woff2	2	200	0.050059	0.050476	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
+/fonts/manrope-latin.woff2	3	200	0.052059	0.052496	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
