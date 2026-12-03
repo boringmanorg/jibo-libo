@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  addPhoto, businessProblems, deletePhoto, formCHoursLeft, formCProblems, getInvoiceDoc, issueTaxInvoice,
+  addPhoto, businessProblems, deletePhoto, formCHoursLeft, formCProblems, getInvoiceDoc, issueInvoice,
   listInvoices, listPhotos, photoPath, reorderPhotos, saveFormC, validPhotoPath, type OpsDeps,
 } from '../src/admin/engineOps.core';
 import { verifyBotCheck, botCheckSiteKey } from '../src/booking/botCheck';
@@ -116,43 +116,40 @@ describe('invoices', () => {
     be_invoices: [] as Row[],
   });
 
-  it('validates business details', () => {
-    expect(businessProblems({ propertyId: 'XTSY-SHL-HOSTEL', gstRegistered: true, legalName: 'XTSY Ventures Private Limited', gstin: '17ABCDE1234F1Z5', address: 'New Shillong Township, Meghalaya', stateCode: '17', sacCode: '996311' })).toEqual([]);
-    expect(businessProblems({ propertyId: 'XTSY-SHL-HOSTEL', gstRegistered: true, legalName: 'X', gstin: '18ABCDE1234F1Z5', address: 'x', stateCode: '17', sacCode: '99' }).length).toBeGreaterThanOrEqual(4);
-    expect(businessProblems({ propertyId: 'XTSY-SHN-CAMP', gstRegistered: false, legalName: 'Shnonpedeng Riverside Camping by XTSY', gstin: '', address: 'Shnonpedeng, Meghalaya', stateCode: '17', sacCode: '996311' })).toEqual([]);
+  it('validates business details: legal name and address only (no GST, owner 3 Dec 2026)', () => {
+    expect(businessProblems({ propertyId: 'XTSY-SHL-HOSTEL', legalName: 'XTSY Ventures Private Limited', address: 'New Shillong Township, Meghalaya' })).toEqual([]);
+    expect(businessProblems({ propertyId: 'XTSY-SHL-HOSTEL', legalName: 'X', address: 'x' })).toHaveLength(2);
+    expect(businessProblems({ propertyId: 'XTSY-SHN-CAMP', legalName: 'Shnonpedeng Riverside Camping by XTSY', address: 'Shnonpedeng, Meghalaya' })).toEqual([]);
   });
 
-  it('issues one numbered tax invoice per booking, with breakfast as its own line and CGST/SGST halves', async () => {
+  it('issues one numbered plain invoice per booking, for the booking total, with no GST', async () => {
     const t = seed();
     const service = { rpc: async () => ({ data: 7, error: null }) };
     const { d } = ops(t, { service });
-    const r = await issueTaxInvoice(d, 'b1');
-    expect(r.number).toBe('XTSY/2026-27/TI/0007');
-    await expect(issueTaxInvoice(d, 'b1')).rejects.toThrow(/already/);
+    const r = await issueInvoice(d, 'b1');
+    expect(r.number).toBe('XTSY/2026-27/BI/0007');
+    await expect(issueInvoice(d, 'b1')).rejects.toThrow(/already/);
+    expect(t.be_invoices[0]).toMatchObject({ kind: 'business_invoice', taxable_paise: 562800, gst_paise: 0 });
     const doc = await getInvoiceDoc(d, r.id);
-    expect(doc.lines.map((l) => l.description)).toEqual(['King Room with Mountain View × 1, 2 nights', 'Breakfast, TAB Bistro']);
-    expect(doc.lines[1]).toMatchObject({ taxable: 56000, gst: 2800, sac: '996331' });
-    expect(doc.cgst + doc.sgst).toBe(26800);
-    expect(doc).toMatchObject({ taxable: 536000, total: 562800, paid: 140700, balance: 422100 });
+    expect(doc.business).toEqual({ propertyId: 'XTSY-SHL-HOSTEL', legalName: biz.legal_name, address: biz.business_address });
+    expect(doc.lines).toEqual([{ description: 'Accommodation at XTSY Ventures Private Limited, 2 nights', amount: 562800 }]);
+    expect(doc).toMatchObject({ total: 562800, paid: 140700, balance: 422100 });
+    expect(doc).not.toHaveProperty('cgst');
   });
 
-  it('issues a business invoice without GST when the property is not GST registered', async () => {
-    const t = seed(); t.be_settings[0].gstin = '';
-    const { d } = ops(t, { service: { rpc: async () => ({ data: 3, error: null }) } });
-    const r = await issueTaxInvoice(d, 'b1');
-    expect(r.number).toBe('XTSY/2026-27/BI/0003');
-    const doc = await getInvoiceDoc(d, r.id);
-    expect(doc.business.gstRegistered).toBe(false);
-    expect(doc).toMatchObject({ taxable: 562800, gst: 0, total: 562800, cgst: 0, sgst: 0 });
-    expect(doc.lines).toHaveLength(1);
-    expect(doc.lines[0]).toMatchObject({ gstBps: 0, gst: 0 });
+  it('shows an older tax invoice with each line at the amount paid, breakfast as its own line', async () => {
+    const t = seed();
+    t.be_invoices = [{ id: 'old', booking_id: 'b1', kind: 'tax_invoice', number: 'XTSY/2026-27/TI/0001', issued_at: '2026-11-20T06:00:00Z', taxable_paise: 536000, gst_paise: 26800, property_id: 'XTSY-SHL-HOSTEL', business_snapshot: null }];
+    const doc = await getInvoiceDoc(ops(t).d, 'old');
+    expect(doc.lines).toEqual([{ description: 'King Room with Mountain View × 1, 2 nights', amount: 504000 }, { description: 'Breakfast, TAB Bistro', amount: 58800 }]);
+    expect(doc.total).toBe(562800);
   });
 
-  it('requires a GSTIN only in registered mode and requires invoice numbering', async () => {
-    const t = seed(); t.be_settings[0].gstin = '';
-    t.be_property_invoice_profiles = [{ property_id: 'XTSY-SHL-HOSTEL', legal_name: 'XTSY Ventures Private Limited', gst_registered: true, gstin: '', business_address: 'New Shillong Township, Meghalaya', state_code: '17', sac_code: '996311' }];
-    await expect(issueTaxInvoice(ops(t, { service: { rpc: async () => ({ data: 1, error: null }) } }).d, 'b1')).rejects.toThrow(/tax status|GSTIN/);
-    await expect(issueTaxInvoice(ops(seed()).d, 'b1')).rejects.toThrow(/numbering/);
+  it('needs the legal name and address, and invoice numbering', async () => {
+    const t = seed();
+    t.be_property_invoice_profiles = [{ property_id: 'XTSY-SHL-HOSTEL', legal_name: 'X', business_address: '' }];
+    await expect(issueInvoice(ops(t, { service: { rpc: async () => ({ data: 1, error: null }) } }).d, 'b1')).rejects.toThrow(/legal name and address/);
+    await expect(issueInvoice(ops(seed()).d, 'b1')).rejects.toThrow(/numbering/);
   });
 
   it('keeps each property invoice list separate and includes legacy hostel invoices', async () => {
@@ -169,7 +166,7 @@ describe('invoices', () => {
 
   it('does not file a hostel booking under the campsite profile', async () => {
     const { d } = ops(seed(), { service: { rpc: async () => ({ data: 1, error: null }) } });
-    await expect(issueTaxInvoice(d, 'b1', 'XTSY-SHN-CAMP')).rejects.toThrow(/not connected/);
+    await expect(issueInvoice(d, 'b1', 'XTSY-SHN-CAMP')).rejects.toThrow(/not connected/);
   });
 });
 

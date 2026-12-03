@@ -45,7 +45,24 @@ const post = (path: string, body: unknown, auth?: string, ip = '203.0.113.7') =>
 const cells = { from: '2026-11-21', cells: [{ roomNo: '2', night: '2027-02-02', free: 7 }, { roomNo: '3', night: '2027-02-02', free: 7 }, { roomNo: '99', night: '2027-02-02', free: 4 }] };
 
 describe('Google Sheet sync: passwordless pairing approved in the console', () => {
-  beforeEach(() => { for (const k of Object.keys(tables)) delete tables[k]; published.length = 0; missingColumns.clear(); });
+  // Availability unfrozen unless a test says otherwise (the owner's freeze, migration 0062).
+  beforeEach(() => { for (const k of Object.keys(tables)) delete tables[k]; tables.be_settings = [{ id: 1, availability_frozen: false }]; published.length = 0; missingColumns.clear(); });
+  it('refuses the numbers while the owner has frozen saved availability, and publishes nothing', async () => {
+    const pair = await (await handleSheetPair(post('sheet-pair', { label: 'S' }))).json();
+    tables.be_sheet_links[0].status = 'active';
+    tables.be_settings[0].availability_frozen = true;
+    const res = await handleSheetAvailability(post('sheet-availability', cells, pair.token));
+    expect(res.status).toBe(423);
+    expect((await res.json()).status).toBe('availability-frozen');
+    expect(published).toHaveLength(0);
+  });
+  it('fails closed when the freeze cannot be read', async () => {
+    const pair = await (await handleSheetPair(post('sheet-pair', { label: 'S' }))).json();
+    tables.be_sheet_links[0].status = 'active';
+    tables.be_settings = [];
+    expect((await handleSheetAvailability(post('sheet-availability', cells, pair.token))).status).toBe(503);
+    expect(published).toHaveLength(0);
+  });
   it('stores notes only on the approved private connection, not in availability', async () => {
     const pair = await (await handleSheetPair(post('sheet-pair', { label: 'S' }))).json();
     tables.be_sheet_links[0].status = 'active';

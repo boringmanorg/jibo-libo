@@ -76,7 +76,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
           `Dorm beds from ${inr('8-bed-mixed-dorm')}/night`,
           `Private rooms from ${inr('king-double-room')}/night`,
           `Luxury Experience by XTSY from ${inr('xtsy-270')}/night`,
-          'Prices exclude GST, which is added to your total',
+          'The price shown is the full price; no GST is added',
         ],
       },
       {

@@ -102,8 +102,7 @@ const B2BBookingForm = ({
   // B2B Corporate pricing - 850 INR per guest per night (higher rate than group booking)
   const corporateRate = 850;
   const totalPrice = corporateRate * formData.guests * nights;
-  const gst = 0;
-  const finalTotal = totalPrice + foodTotal + gst;
+  const finalTotal = totalPrice + foodTotal;
 
   const handleInputChange = (field: string, value: any) => {
     setFormData(prev => {
@@ -201,8 +200,7 @@ Check-out: ${formData.checkOut || 'Not selected'}
 
 💰 *Price Summary (Corporate Rate):*
 Accommodation: ${formatPrice(totalPrice)} (${formatPrice(corporateRate)}/person/night)
-${foodAddons.length > 0 ? foodAddons.join('\n') + '\n' : ''}${additionalServices.length > 0 ? additionalServices.join('\n') + '\n' : ''}GST (12%): ${formatPrice(gst)}
-*Total: ${formatPrice(finalTotal)}*
+${foodAddons.length > 0 ? foodAddons.join('\n') + '\n' : ''}${additionalServices.length > 0 ? additionalServices.join('\n') + '\n' : ''}*Total: ${formatPrice(finalTotal)}*
 
 ${formData.specialRequests ? `📝 *Special Requests:*\n${formData.specialRequests}\n\n` : ''}Looking forward to hosting a successful corporate event at XTSY! 🏔️
         `.trim();

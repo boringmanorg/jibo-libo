@@ -7,7 +7,7 @@ import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
 import { PageShell, PageHero, Btn, Section, H2, PriceCards, FaqList, PAD } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
-import { CAMP, CAMP_GST_NOTE, CAMP_MEALS, CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
+import { CAMP, CAMP_MEALS, CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
 
 const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
@@ -55,7 +55,6 @@ export default function CampsiteV2() {
 
         <Section id="packages">
           <H2 eyebrow="Per night">Pick your tent</H2>
-          <p className="m-0 text-[14px] text-xt-mute">{CAMP_GST_NOTE}</p>
           <PriceCards
             cards={[
               { t: CAMP_PLANS.tent.title, price: inr(CAMP_PLANS.tent.price), text: `${CAMP_PLANS.tent.line} Price is ${CAMP_PLANS.tent.unit}.`, hot: true, cta: <Btn to="/book/campsite" className="w-full">Book a tent</Btn> },

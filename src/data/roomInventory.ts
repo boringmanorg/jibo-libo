@@ -31,8 +31,8 @@ interface SeasonalPrice {
 }
 
 /**
- * Nightly rates come from the booking engine's catalogue (owner-confirmed 19 Nov 2026) and EXCLUDE
- * GST, breakfast and gateway charges. "Original" prices are the earlier list prices shown struck
+ * Nightly rates come from the booking engine's catalogue (owner-confirmed 19 Nov 2026). No GST is
+ * added (owner, 3 Dec 2026); breakfast and gateway charges are extra. "Original" prices are the earlier list prices shown struck
  * through; rooms without one show no strike-through.
  */
 const ORIGINAL_PRICES: Record<string, number> = {

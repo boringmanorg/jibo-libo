@@ -6,11 +6,10 @@ import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS } from '@/data/brandFacts';
 import { BOOKING_ROOM_TYPES } from '@/booking/catalogue';
 import { RATE_BASIS_LONG } from '@/data/publicRates';
 import { BOOKING_POLICY_ANSWER, HOSTEL_POLICIES } from '@/data/hostelPolicies';
-import { PANORAMA_DECORATION, gstPercentFor } from '@/data/panoramaPricing';
+import { PANORAMA_DECORATION } from '@/data/panoramaPricing';
 import { STARGAZING_NOTICE } from '@/data/stargazingPolicy';
-import { CAMP, CAMP_GST_NOTE, CAMP_MEALS, CAMP_PLANS, CAMP_TENTS } from '@/data/shnonpedengCamp';
+import { CAMP, CAMP_MEALS, CAMP_PLANS, CAMP_TENTS } from '@/data/shnonpedengCamp';
 import { BISTRO_HOURS_SENTENCE } from '@/data/tabBistroHours';
-import { MENU_GST_NOTE } from '@/data/tabBistroMenu';
 import { BREAKFAST_ITEMS } from '@/data/breakfastMenu';
 import { BIKES, CARS } from '@/data/rentalFleet';
 import { SIGNATURE_PACKAGES } from '@/data/signaturePackages';
@@ -27,7 +26,7 @@ const toSlug = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replac
 
 function build(): string {
   const rooms = BOOKING_ROOM_TYPES.map((r) =>
-    `- ${r.name}${r.descriptor ? ` (${r.descriptor})` : ''}: ${inr(r.rate / 100)} ${r.soldAs === 'bed' ? 'a bed' : 'a room'} a night, up to ${r.maxGuestsPerUnit} guest${r.maxGuestsPerUnit > 1 ? 's' : ''}${r.femaleOnly ? ', women only' : ''}; GST ${gstPercentFor(r.rate / 100)}% extra`).join('\n');
+    `- ${r.name}${r.descriptor ? ` (${r.descriptor})` : ''}: ${inr(r.rate / 100)} ${r.soldAs === 'bed' ? 'a bed' : 'a room'} a night, up to ${r.maxGuestsPerUnit} guest${r.maxGuestsPerUnit > 1 ? 's' : ''}${r.femaleOnly ? ', women only' : ''}`).join('\n');
   const breakfast = BREAKFAST_ITEMS.map((i) => `${i.name} ${inr(i.price)}`).join('; ');
   const cars = CARS.map((c) => `${c.name} ${c.price ? inr(c.price) : 'on request'}/day (${c.specs.join(', ')})`).join('; ');
   const bikes = BIKES.map((b) => `${b.name} ${b.price ? inr(b.price) : 'on request'}/day`).join('; ');
@@ -53,7 +52,7 @@ ${rooms}
 Book and see live availability at /book. Booking policy: ${BOOKING_POLICY_ANSWER}
 
 ## TAB Bistro™ (restaurant at the hostel)
-${BISTRO_HOURS_SENTENCE} ${MENU_GST_NOTE}
+${BISTRO_HOURS_SENTENCE} Menu prices are the full price; no GST is added.
 Breakfast is ordered item by item from the menu (there is no fixed breakfast price); guests can add items when booking a stay. Breakfast and beverage items: ${breakfast}. Full menu: /tab-bistro
 
 ## ${CAMP.name} (Shnonpedeng, near Dawki)
@@ -61,7 +60,7 @@ ${CAMP.partnerLine}; ${CAMP.where}. ${CAMP_TENTS} tents.
 - ${CAMP_PLANS.tent.title}: ${inr(CAMP_PLANS.tent.price)} ${CAMP_PLANS.tent.unit}. ${CAMP_PLANS.tent.line}
 - ${CAMP_PLANS.bed.title}: ${inr(CAMP_PLANS.bed.price)} ${CAMP_PLANS.bed.unit}. ${CAMP_PLANS.bed.line}
 - Meals: ${Object.values(CAMP_MEALS).map((m) => `${m.title} ${inr(m.price)} ${m.unit}`).join('; ')}. ${CAMP.mealsNote}
-- ${CAMP_GST_NOTE} Booking page: /stays/campsite-dawki (book at /book?location=shnonpedeng).
+- No GST is added to camp prices. Booking page: /stays/campsite-dawki (book at /book?location=shnonpedeng).
 
 ## XTSY Rentals (self-drive, from the hostel): /tours/xtsy-rentals
 Cars, all petrol except the Innova Crysta (diesel), 400 km a day included: ${cars}.

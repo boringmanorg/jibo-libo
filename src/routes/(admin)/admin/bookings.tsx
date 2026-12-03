@@ -89,7 +89,7 @@ function BookingDetail({ id }: { id: string }) {
         <p><span className="text-muted-foreground">Status</span><br />{STATUS_LABEL[b.status] ?? b.status}{b.cancel_reason ? ` · ${b.cancel_reason}` : ''}</p>
       </div>
       <table className="w-full"><tbody>
-        {data.lines.map((l: any) => <tr key={l.id} className="border-t border-border"><td className="py-2">{findRoomType(l.room_type_id)?.name ?? l.room_type_id} × {l.units}</td><td>{inr(l.taxable_paise)}</td><td>GST {l.gst_bps / 100}%: {inr(l.gst_paise)}</td></tr>)}
+        {data.lines.map((l: any) => <tr key={l.id} className="border-t border-border"><td className="py-2">{findRoomType(l.room_type_id)?.name ?? l.room_type_id} × {l.units}</td><td>{inr(Number(l.taxable_paise) + Number(l.gst_paise ?? 0))}</td><td /></tr>)}
         <tr className="border-t border-border font-medium"><td className="py-2">Total</td><td>{inr(b.total_paise)}</td><td>Advance {inr(b.advance_paise)} · Balance {inr(b.balance_paise)}</td></tr>
       </tbody></table>
 

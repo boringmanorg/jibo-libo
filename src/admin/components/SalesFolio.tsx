@@ -5,7 +5,7 @@ import { useState } from 'react';
 import { toast } from 'sonner';
 import { Plus, Trash2 } from 'lucide-react';
 import { deleteSalesPayment, getSalesFolio, issueSalesInvoice, recordSalesPayment } from '@/admin/sales.functions';
-import { DEFAULT_GST_RATE, GST_RATES, SALES_METHODS, folioTotals, gstBreakdown, type FolioLine, type GstRate, type SalesMethod } from '@/admin/sales';
+import { SALES_METHODS, folioTotals, type FolioLine, type SalesMethod } from '@/admin/sales';
 import { Button } from '@/components/ui/button';
 import { GuestPortalInvite } from './GuestPortalInvite';
 import { BookingActions } from './BookingActions';
@@ -31,15 +31,13 @@ export function SalesFolio({ e, portalInvitation = true }: { e: { id: string; su
   const [lines, setLines] = useState<FolioLine[]>([{ description: `${first}, ${e.check_in} to ${e.check_out}`, amount: Number(e.estimate_rupees) || 0 }]);
   const payM = useMutation({ mutationFn: () => record({ data: { enquiryId: e.id, amount: Number(pay.amount), method: pay.method, paidOn: pay.paidOn, note: pay.note || undefined } }), onSuccess: () => { toast.success('Payment recorded'); setPay({ ...pay, amount: '', note: '' }); refresh(); }, onError: fail });
   const delM = useMutation({ mutationFn: (id: string) => remove({ data: { id, enquiryId: e.id } }), onSuccess: () => { toast.success('Payment removed'); refresh(); }, onError: fail });
-  const invM = useMutation({ mutationFn: () => issue({ data: { enquiryId: e.id, lines: lines.map((l) => (q.data?.gstRegistered ? { ...l, gstRate: l.gstRate ?? DEFAULT_GST_RATE } : { description: l.description, amount: l.amount })) } }), onSuccess: (r) => { toast.success(`Invoice ${r.number} issued`); refresh(); }, onError: fail });
+  const invM = useMutation({ mutationFn: () => issue({ data: { enquiryId: e.id, lines: lines.map((l) => ({ description: l.description, amount: l.amount })) } }), onSuccess: (r) => { toast.success(`Invoice ${r.number} issued`); refresh(); }, onError: fail });
   if (q.error) return <p role="alert" className="text-sm text-destructive">{q.error.message}</p>;
   if (!q.data) return <p className="text-sm text-xt-mute">Loading payments…</p>;
   const t = folioTotals(lines, q.data.payments);
   const invoiced = q.data.invoice;
-  const reg = q.data.gstRegistered;
   const paid = q.data.payments.reduce((a, p) => a + p.amount, 0);
   const lifecycle = bookingLifecycle(q.data.status, invoiced?.total ?? e.estimate_rupees, paid, q.data.cancellation, q.data.refunds.reduce((a, r) => a + r.amount, 0));
-  const gst = reg ? gstBreakdown(lines.map((l) => ({ ...l, gstRate: l.gstRate ?? DEFAULT_GST_RATE }))) : null;
   return (
     <div className="mt-4 space-y-4 border-t border-xt-line pt-4">
       <BookingActions enquiryId={e.id} estimate={e.estimate_rupees} />
@@ -69,17 +67,15 @@ export function SalesFolio({ e, portalInvitation = true }: { e: { id: string; su
         <Button asChild className="min-h-12"><Link to="/admin/sales-invoices/$id" params={{ id: invoiced.id }}>Open invoice {invoiced.number}</Link></Button>
       ) : !lifecycle.cancelled && q.data.payments.length > 0 && (
         <div>
-          <div className="flex flex-wrap items-center justify-between gap-2"><p className="text-sm font-bold text-xt-ink">Invoice lines</p><Link to="/admin/invoices" className="inline-flex min-h-11 items-center text-sm font-semibold text-xt-crimson">Business &amp; GST details</Link></div>
-          <p className="text-xs text-xt-mute">Pre-filled from the enquiry quote. Add late check-out, meals or other charges before issuing; an issued invoice cannot be changed.{reg ? ' Amounts include GST; pick the rate for each line.' : ''}</p>
+          <div className="flex flex-wrap items-center justify-between gap-2"><p className="text-sm font-bold text-xt-ink">Invoice lines</p><Link to="/admin/invoices" className="inline-flex min-h-11 items-center text-sm font-semibold text-xt-crimson">Property details on invoices</Link></div>
+          <p className="text-xs text-xt-mute">Pre-filled from the enquiry quote. Add late check-out, meals or other charges before issuing; an issued invoice cannot be changed.</p>
           <ul className="mt-2 space-y-2">{lines.map((l, i) => (
-            <li key={i} className={reg ? 'grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1fr)_6rem_5rem_auto]' : 'grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1fr)_6rem_auto]'}>
+            <li key={i} className="grid grid-cols-1 gap-2 sm:grid-cols-[minmax(0,1fr)_6rem_auto]">
               <input className={input} aria-label="Line description" value={l.description} onChange={(ev) => setLines(lines.map((x, j) => (j === i ? { ...x, description: ev.target.value } : x)))} />
               <input className={input} type="number" inputMode="decimal" aria-label="Line amount" value={l.amount || ''} onChange={(ev) => setLines(lines.map((x, j) => (j === i ? { ...x, amount: Number(ev.target.value) } : x)))} />
-              {reg && <select className={input} aria-label="GST rate" value={l.gstRate ?? DEFAULT_GST_RATE} onChange={(ev) => setLines(lines.map((x, j) => (j === i ? { ...x, gstRate: Number(ev.target.value) as GstRate } : x)))}>{GST_RATES.map((r) => <option key={r} value={r}>{r}% GST</option>)}</select>}
               <Button type="button" variant="ghost" aria-label="Remove line" title="Remove line" disabled={lines.length === 1} onClick={() => setLines(lines.filter((_, j) => j !== i))} className="h-12 w-12"><Trash2 className="h-4 w-4" /></Button>
             </li>))}</ul>
           <Button type="button" variant="ghost" onClick={() => setLines([...lines, { description: '', amount: 0 }])} className="mt-2 min-h-12"><Plus className="h-4 w-4" />Add line</Button>
-          {gst && <p className="mt-2 text-sm text-xt-mute">Taxable {inr(gst.taxable)} · CGST {inr(gst.cgst)} · SGST {inr(gst.sgst)}</p>}
           <p className="mt-2 text-sm">Total {inr(t.total)} · Paid {inr(t.paid)} · <span className="font-semibold">Balance {inr(t.balance)}</span></p>
           <Button type="button" disabled={invM.isPending} onClick={() => invM.mutate()} className="mt-2 min-h-12">Generate invoice</Button>
         </div>

@@ -61,7 +61,7 @@ export default function ZostelV2() {
         <section className={`${PAD} grid gap-6 pb-10 md:grid-cols-3`}>
           {[
             { t: 'One team, start to finish', d: 'Stay, cabs, guides and food are arranged by the same desk, so nothing gets lost between vendors.', cls: 'bg-xt-crimson text-white' },
-            { t: 'Built for groups', d: 'Colleges, companies and families of 10 to 50+, with proper GST invoices.', cls: 'bg-white text-xt-ink' },
+            { t: 'Built for groups', d: 'Colleges, companies and families of 10 to 50+, with proper invoices.', cls: 'bg-white text-xt-ink' },
             { t: 'Your dates, your pace', d: 'Leave when you want, not when the bus does. Every itinerary can change.', cls: 'bg-xt-slate text-xt-paper' },
           ].map((w) => (
             <div key={w.t} className={`xt-reveal xt-lift flex flex-col gap-3 rounded-[26px] p-9 ${w.cls}`}>

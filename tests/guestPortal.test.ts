@@ -66,7 +66,8 @@ describe('private guest portal', () => {
       be_sales_refunds: [{ enquiry_id: 'one', property_id: 'XTSY-SHL-HOSTEL', amount_rupees: 200, method: 'upi', refunded_on: '2026-11-29', reference: 'PRIVATE REF' }],
     });
     const rows = await readPortalBookings(db, ['one']);
-    expect(rows[0]).toMatchObject({ status: 'cancelled', paymentRequest: null, refunds: [{ amount: 200 }], invoice: { number: 'INV-1', lines: [{ description: 'Accommodation', amount: 1200 }], gstin: '' } });
+    expect(rows[0]).toMatchObject({ status: 'cancelled', paymentRequest: null, refunds: [{ amount: 200 }], invoice: { number: 'INV-1', lines: [{ description: 'Accommodation', amount: 1200 }] } });
+    expect(rows[0].invoice).not.toHaveProperty('gstin');
     expect(JSON.stringify(rows)).not.toContain('PRIVATE');
     expect(await readPortalBookings(db, [])).toEqual([]);
   });

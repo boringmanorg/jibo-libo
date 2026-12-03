@@ -89,9 +89,10 @@ describe('launch switch', () => {
 });
 
 describe('settings', () => {
-  const base = { activeGateway: 'zoho' as const, holdMinutes: 15, feeTable: DEFAULT_FEE_TABLE, gstSlabs: settingsFromRow(null).gstSlabs, breakfastGst: { kind: '5' as const } };
-  it('suggests 5% GST for every room today, all under ₹7,500 a night', () => {
-    expect(Object.values(settingsFromRow(null).gstSlabs).every((s) => s.kind === '5')).toBe(true);
+  const base = { activeGateway: 'zoho' as const, holdMinutes: 15, feeTable: DEFAULT_FEE_TABLE };
+  it('keeps no GST settings (owner, 3 Dec 2026: no GST is charged)', () => {
+    expect(settingsFromRow({ gst_slabs: { x: { kind: '5' } }, breakfast_gst: { kind: '5' } })).not.toHaveProperty('gstSlabs');
+    expect(settingsFromRow(null)).not.toHaveProperty('breakfastGst');
   });
   it('saves valid settings and records who changed what', async () => {
     const t = { be_settings: [{ id: 1 }], be_audit_log: [] as any[] };
@@ -99,8 +100,12 @@ describe('settings', () => {
     expect(t.be_settings[0].hold_minutes).toBe(15);
     expect(t.be_audit_log[0].action).toBe('settings.save');
   });
-  it('warns when a room\'s GST slab does not match its rate', () => {
-    expect(reviewSettings({ ...base, gstSlabs: { ...base.gstSlabs, 'experience-by-xtsy': { kind: '18' } } }).warnings[0]).toMatch(/Experience by XTSY: .*usually takes 5%/);
+  it('saves no GST columns', async () => {
+    const t = { be_settings: [{ id: 1 }], be_audit_log: [] as any[] };
+    await core.saveSettings(deps(t), base);
+    expect(t.be_settings[0]).not.toHaveProperty('gst_slabs');
+    expect(t.be_settings[0]).not.toHaveProperty('breakfast_gst');
+    expect(reviewSettings(base)).toEqual({ problems: [], warnings: [] });
   });
   it('refuses a hold longer than Zoho\'s 15-minute checkout, a charge above Zoho\'s fee, and Razorpay before it exists', async () => {
     const t = { be_settings: [{ id: 1 }], be_audit_log: [] as any[] };
@@ -115,8 +120,8 @@ describe('booking actions', () => {
   it('records one date change when the channel manager is connected, adding any price increase to the balance', async () => {
     const t = { be_bookings: [booking()], be_booking_lines: [{ booking_id: 'b1', room_type_id: 'bed-in-6-bed-mixed-dormitory', units: 2, guests: 2 }], be_audit_log: [] as any[] };
     const r = await core.changeDates(deps(t, { channel: connected }), 'b1', '2026-12-20', '2026-12-23');
-    expect(r.extra).toBe(105000); // 3 nights instead of 2: ₹1,000 + 5% GST more
-    expect(t.be_bookings[0]).toMatchObject({ check_in: '2026-12-20', date_changes_used: 1, balance_paise: 262500, channel_status: 'pending' });
+    expect(r.extra).toBe(90000); // 3 nights, 2 beds at ₹500 (₹3,000, no GST) against the ₹2,100 booked
+    expect(t.be_bookings[0]).toMatchObject({ check_in: '2026-12-20', date_changes_used: 1, balance_paise: 247500, channel_status: 'pending' });
   });
   it('never lowers the price on a change: no refunds', async () => {
     const t = { be_bookings: [booking()], be_booking_lines: [{ booking_id: 'b1', room_type_id: 'bed-in-6-bed-mixed-dormitory', units: 2, guests: 2 }], be_audit_log: [] as any[] };

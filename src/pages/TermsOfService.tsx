@@ -104,13 +104,11 @@ export const TermsOfService: React.FC = () => {
                 <li>Standard check-in is 11:00 AM and check-out is strictly 10:00 AM.</li>
               </ul>
               
-              <h3 className="text-xl font-medium mb-3 mt-4 text-foreground">4.2 Pricing & GST</h3>
+              <h3 className="text-xl font-medium mb-3 mt-4 text-foreground">4.2 Pricing</h3>
               <ul className="list-disc pl-6 space-y-2">
                 <li>All prices are displayed in Indian Rupees (INR) unless otherwise stated</li>
-                <li>Prices are subject to applicable GST as per current Indian tax laws</li>
-                <li><strong>Accommodation up to ₹7,500/night:</strong> 5% GST (CGST 2.5% + SGST 2.5%)</li>
-                <li><strong>Accommodation above ₹7,500/night:</strong> 18% GST (CGST 9% + SGST 9%)</li>
-                <li><strong>Tourism, Travel & Restaurant Services:</strong> 18% GST (CGST 9% + SGST 9%)</li>
+                <li>The price you see is the full price. No GST is added to stays, breakfast, meals or tours booked with XTSY</li>
+                <li>Online payments may carry the payment provider's convenience fee and the provider's GST on that fee; it is shown before you pay</li>
                 <li>We reserve the right to modify pricing at any time; confirmed bookings are not affected</li>
               </ul>
               
@@ -164,7 +162,7 @@ export const TermsOfService: React.FC = () => {
               </ul>
               
               <p className="mt-4">
-                For detailed pricing, GST information, and complete cancellation terms, please see our{' '}
+                For detailed pricing, taxes, and complete cancellation terms, please see our{' '}
                 <a href="/about/pricing-cancellation-policy" className="text-primary hover:underline font-medium">
                   Pricing & Cancellation Policies
                 </a> page.

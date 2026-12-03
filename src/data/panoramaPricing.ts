@@ -10,7 +10,6 @@ import { publicRate } from '@/data/publicRates';
 export const PANORAMA_STAY_ONLY = publicRate('xtsy-270');
 /* Breakfast is no longer a fixed per-person price: guests pick items from the TAB Bistro menu
    (src/data/breakfastMenu.ts), at menu prices. */
-const breakfastGst = (_net: number) => 0;
 
 /** The name guests see for the glass suite. */
 export const PANORAMA_DISPLAY_NAME = 'Experience by XTSY';
@@ -29,41 +28,15 @@ export function currentRoomRate(_roomId: string, basePrice: number): number {
   return Number(basePrice);
 }
 export const PANORAMA_DECORATION = 2500;
-export const PANORAMA_DECORATION_GST = 0;
-
-/** GST percentage for a room at this nightly rate (Indian hotel GST slabs used by XTSY). */
-export const gstPercentFor = (_nightlyRate: number) => 0;
-
-/** GST added on top of a room amount at its slab (integer rupees). */
-export const gstOn = (amount: number, percent: number) => Math.round((amount * percent) / 100);
 
 export interface QuoteLine { nightlyRate: number; quantity: number }
 
-/**
- * subtotal = rooms + decoration + breakfast; taxes = GST on each of them;
- * total = what the guest pays (before any payment gateway charge).
- */
+/** total = rooms + decoration + breakfast: what the guest pays (before any payment gateway charge). */
 export function quoteStay(lines: QuoteLine[], nights: number, decoration = false, breakfastAmount = 0) {
-  let roomsNet = 0;
-  let roomsGst = 0;
-  for (const l of lines) {
-    const net = l.nightlyRate * l.quantity * nights;
-    roomsNet += net;
-    roomsGst += gstOn(net, gstPercentFor(l.nightlyRate));
-  }
+  const roomsNet = lines.reduce((s, l) => s + l.nightlyRate * l.quantity * nights, 0);
   const decorationNet = decoration ? PANORAMA_DECORATION : 0;
-  const decorationGst = decoration ? PANORAMA_DECORATION_GST : 0;
-  return {
-    roomsNet,
-    roomsGst,
-    decorationNet,
-    decorationGst,
-    breakfastAmount,
-    breakfastGst: breakfastGst(breakfastAmount),
-    subtotal: roomsNet + decorationNet + breakfastAmount,
-    taxes: roomsGst + decorationGst + breakfastGst(breakfastAmount),
-    total: roomsNet + roomsGst + decorationNet + decorationGst + breakfastAmount + breakfastGst(breakfastAmount),
-  };
+  const total = roomsNet + decorationNet + breakfastAmount;
+  return { roomsNet, decorationNet, breakfastAmount, subtotal: total, total };
 }
 
 /** Experience by XTSY quote (stay only; decoration optional). */

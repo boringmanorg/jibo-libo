@@ -1,7 +1,7 @@
 /**
  * Room types the booking engine sells. Owner-confirmed 19 Nov 2026.
  * IDs are the room name in lowercase with hyphens, and are the room-type refs sent to ZimmerStack.
- * Rates exclude breakfast, GST and payment gateway charges.
+ * Rates are the full price (no GST, owner 3 Dec 2026); breakfast and payment gateway charges are extra.
  */
 import type { Paise } from './money';
 

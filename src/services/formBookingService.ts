@@ -21,7 +21,6 @@ interface WhatsAppBookingData {
   nights: number;
   totalAmount: number;
   subtotal: number;
-  taxes: number;
   breakfast: boolean;
   decoration: boolean;
 }

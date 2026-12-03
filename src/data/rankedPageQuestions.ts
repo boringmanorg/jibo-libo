@@ -104,7 +104,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
   '/tab-bistro': [
     { q: 'What are TAB Bistro’s official opening hours?', a: BISTRO_HOURS_SENTENCE },
     { q: 'Can I book a table or request lunch at TAB Bistro?', a: `Use Book a table for a breakfast or dinner request and share the time and party size. ${BISTRO_LUNCH_DETAILS} Lunch requests go to the desk on WhatsApp for confirmation; they are not an extra table-service window.` },
-    { q: 'Are TAB Bistro menu prices GST-inclusive?', a: 'No. The official menu prices are exclusive of 5% GST. Check the menu and confirm the total with the desk when ordering or requesting catering.' },
+    { q: 'Is GST added to TAB Bistro menu prices?', a: 'No. The official menu prices are the full price, with no GST added. Check the menu and confirm the total with the desk when ordering or requesting catering.' },
   ],
   '/tours': [
     { q: 'What kinds of trips are in the XTSY tour catalogue?', a: 'The catalogue includes Meghalaya, Northeast India, other Indian destinations and international trips, with filters for interests such as couples, adventure and temple circuits.' },

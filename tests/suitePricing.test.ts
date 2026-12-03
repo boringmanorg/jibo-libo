@@ -13,5 +13,5 @@ describe('Experience by XTSY pricing (owner, 16 and 20 Nov 2026)', () => {
 });
 
 describe('suite quote with a breakfast amount', () => {
-  it('adds 5% GST to the stay and to breakfast', () => expect(quoteStay([{ nightlyRate: 4999, quantity: 1 }], 1, false, 560).total).toBe(4999 + 250 + 560 + 28));
+  it('adds the breakfast amount to the stay, with no GST (owner, 3 Dec 2026)', () => expect(quoteStay([{ nightlyRate: 4999, quantity: 1 }], 1, false, 560).total).toBe(4999 + 560));
 });

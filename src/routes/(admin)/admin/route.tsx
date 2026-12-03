@@ -130,7 +130,7 @@ const NAV: { group: string; items: { to: string; label: string; icon: typeof Cal
 /** Titles for the older screens that don't draw their own heading. */
 const OLD_SCREEN_TITLES: Record<string, [string, string]> = {
   '/admin/room-photos': ['Room photos', 'The photos /book shows for each room.'],
-  '/admin/booking-engine': ['Booking Config', 'Property details guests see on /book, and online payment, fees and GST.'],
+  '/admin/booking-engine': ['Booking Config', 'Property details guests see on /book, and online payment and fees.'],
   '/admin/bookings': ['Paid bookings', 'Bookings paid online through /book.'],
   '/admin/invoices': ['Invoices', 'Advance receipts and tax invoices.'],
 };

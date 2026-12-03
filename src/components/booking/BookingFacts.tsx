@@ -46,7 +46,7 @@ export default function BookingFacts() {
 
         <div>
           <h3 className="text-sm font-semibold uppercase tracking-wide text-white">Booking and arrival</h3>
-          <p className="mt-2 text-sm">Choose your property and dates, select the room or dorm beds available for that stay, review the total including applicable taxes, and submit your guest details. The XTSY Booking Desk follows up to confirm the reservation. The hostel is at Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018; it is outside Police Bazaar, so allow road-transfer time when planning arrival.</p>
+          <p className="mt-2 text-sm">Choose your property and dates, select the room or dorm beds available for that stay, review the total, and submit your guest details. The XTSY Booking Desk follows up to confirm the reservation. The hostel is at Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018; it is outside Police Bazaar, so allow road-transfer time when planning arrival.</p>
         </div>
 
         <div>

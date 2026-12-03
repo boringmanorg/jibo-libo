@@ -187,7 +187,7 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
           <details className="group py-2">
             <summary className="xt-display flex min-h-14 cursor-pointer list-none items-center justify-between text-3xl text-xt-ink">Property policy <ChevronDown className="h-6 w-6 transition-transform group-open:rotate-180" aria-hidden /></summary>
             <dl className="mb-4 divide-y divide-xt-line">
-              {[...HOUSE_RULES, { label: 'Rates', value: 'Exclude breakfast, GST and payment gateway charges.' }].map((r) => (
+              {[...HOUSE_RULES, { label: 'Rates', value: 'The full price, with no GST added. Breakfast and the online payment fee are extra.' }].map((r) => (
                 <div key={r.label} className="grid grid-cols-[110px_1fr] gap-3 py-2.5 text-[15px]"><dt className="font-bold text-xt-ink">{r.label}</dt><dd className="text-xt-mute">{r.value}</dd></div>
               ))}
             </dl>
@@ -219,10 +219,8 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
             {quote ? (
               <dl className="space-y-2 text-sm">
                 {quote.quote.lines.filter((l) => l.label.startsWith('Breakfast')).map((l) => (
-                  <div key={l.label} className="flex justify-between gap-3 text-xt-fog"><dt>{l.label.replace(/^Breakfast: /, 'Breakfast, ')}</dt><dd className="shrink-0">{formatInr(l.taxable)}</dd></div>
+                  <div key={l.label} className="flex justify-between gap-3 text-xt-fog"><dt>{l.label.replace(/^Breakfast: /, 'Breakfast, ')}</dt><dd className="shrink-0">{formatInr(l.amount)}</dd></div>
                 ))}
-                <div className="flex justify-between gap-3 text-xt-fog"><dt>Stay total</dt><dd>{formatInr(quote.quote.taxable)}</dd></div>
-                <div className="flex justify-between gap-3 text-xt-fog"><dt>GST</dt><dd>{formatInr(quote.quote.gst)}</dd></div>
                 <div className="flex justify-between gap-3 text-base font-semibold"><dt>Total</dt><dd>{formatInr(quote.quote.total)}</dd></div>
                 <div className="flex justify-between gap-3 text-xt-fog"><dt>Advance ({HOSTEL_POLICIES.advancePercent}%)</dt><dd>{formatInr(quote.quote.advance)}</dd></div>
                 {enquiry ? (
@@ -232,7 +230,7 @@ export function Details({ mode, result, cart, lines, onBack }: { mode: EngineMod
                   </div>
                 ) : (
                   <>
-                    <div className="flex justify-between gap-3 text-xt-fog"><dt>Gateway charge with GST</dt><dd>{formatInr(quote.advanceCharge.gatewayCharge + quote.advanceCharge.gstOnCharge)}</dd></div>
+                    <div className="flex justify-between gap-3 text-xt-fog"><dt>Payment fee (Zoho, incl. its GST)</dt><dd>{formatInr(quote.advanceCharge.gatewayCharge + quote.advanceCharge.gstOnCharge)}</dd></div>
                     <div className="mt-3 flex items-end justify-between rounded-2xl bg-xt-slate p-4">
                       <dt className="text-xs text-xt-fog">Pay now<span className="block">{formatInr(quote.quote.balance)} at check-in</span></dt>
                       <dd className="xt-display text-4xl leading-none">{formatInr(quote.advanceCharge.payable)}</dd>

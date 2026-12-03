@@ -8,16 +8,16 @@ import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/d
 
 /**
  * Pricing and Cancellation Policies page for XTSY
- * Comprehensive pricing, GST information, and cancellation policies for accommodation and tourism services
+ * Pricing, taxes and cancellation policies for accommodation and tourism services
  */
 export const PricingCancellationPolicy: React.FC = () => {
-  const lastUpdated = "November 19, 2026";
+  const lastUpdated = "December 3, 2026";
   
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Helmet>
         <title>Pricing & Cancellation Policies - XTSY</title>
-        <meta name="description" content="XTSY Pricing & Cancellation Policies - Understand our pricing structure, GST rates, payment terms, and cancellation policies for accommodation and travel services." />
+        <meta name="description" content="XTSY Pricing & Cancellation Policies - Understand our pricing, payment terms, and cancellation policies for accommodation and travel services." />
       </Helmet>
       
       <Header />
@@ -32,102 +32,22 @@ export const PricingCancellationPolicy: React.FC = () => {
             {/* Introduction */}
             <section>
               <p className="text-lg">
-                This document outlines our pricing structure, applicable taxes (GST), payment terms, 
+                This document outlines our pricing structure, taxes, payment terms, 
                 and cancellation policies for all services offered by XTSY Travellers Hostel, Experience by XTSY, 
                 and XTSY Travel experiences.
               </p>
             </section>
 
-            {/* GST Structure */}
+            {/* Taxes */}
             <section>
               <h2 className="text-2xl font-semibold mb-4 text-foreground flex items-center gap-2">
                 <IndianRupee className="h-6 w-6 text-primary" />
-                1. Goods and Services Tax (GST) Structure
+                1. Taxes
               </h2>
-              
-              <div className="bg-primary/10 border border-primary/20 rounded-lg p-5 my-4">
-                <p className="font-semibold text-foreground mb-3">📋 As per Current GST Laws (India)</p>
-                <p className="text-foreground/80 mb-4">
-                  GST rates for hospitality and tourism services are determined based on the tariff 
-                  per unit of accommodation per day. The following rates apply:
-                </p>
-              </div>
-
-              <h3 className="text-xl font-medium mb-3 mt-6 text-foreground">1.1 Accommodation GST Rates</h3>
-              <div className="overflow-x-auto mt-4">
-                <table className="min-w-full border border-border rounded-lg">
-                  <thead className="bg-muted">
-                    <tr>
-                      <th className="px-4 py-3 text-left text-foreground font-medium">Room Tariff (per night)</th>
-                      <th className="px-4 py-3 text-left text-foreground font-medium">GST Rate</th>
-                      <th className="px-4 py-3 text-left text-foreground font-medium">Breakdown</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-border">
-                    <tr className="bg-green-500/10">
-                      <td className="px-4 py-3 font-medium">Up to ₹7,500</td>
-                      <td className="px-4 py-3 font-semibold text-green-800">5% GST</td>
-                      <td className="px-4 py-3">CGST 2.5% + SGST 2.5%</td>
-                    </tr>
-                    <tr className="bg-amber-500/10">
-                      <td className="px-4 py-3 font-medium">Above ₹7,500</td>
-                      <td className="px-4 py-3 font-semibold text-amber-800">18% GST</td>
-                      <td className="px-4 py-3">CGST 9% + SGST 9%</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div className="bg-blue-500/10 border border-blue-500/20 rounded-lg p-4 mt-4">
-                <p className="flex items-start gap-2 text-foreground/90">
-                  <Info className="h-5 w-5 text-blue-500 flex-shrink-0 mt-0.5" />
-                  <span>
-                    <strong>Note:</strong> The GST rate is determined by the declared/published tariff, 
-                    not discounted prices. Hostel dormitory beds are typically charged at 5% GST 
-                    as they fall under the ₹7,500 threshold.
-                  </span>
-                </p>
-              </div>
-
-              <h3 className="text-xl font-medium mb-3 mt-6 text-foreground">1.2 Other Services GST Rates</h3>
-              <div className="overflow-x-auto mt-4">
-                <table className="min-w-full border border-border rounded-lg">
-                  <thead className="bg-muted">
-                    <tr>
-                      <th className="px-4 py-3 text-left text-foreground font-medium">Service Type</th>
-                      <th className="px-4 py-3 text-left text-foreground font-medium">GST Rate</th>
-                      <th className="px-4 py-3 text-left text-foreground font-medium">Breakdown</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-border">
-                    <tr>
-                      <td className="px-4 py-3">Tourism & Travel Packages</td>
-                      <td className="px-4 py-3 font-semibold">18% GST</td>
-                      <td className="px-4 py-3">CGST 9% + SGST 9%</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3">Restaurant Services (TAB Bistro)</td>
-                      <td className="px-4 py-3 font-semibold">18% GST</td>
-                      <td className="px-4 py-3">CGST 9% + SGST 9%</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3">Transport & Vehicle Rentals</td>
-                      <td className="px-4 py-3 font-semibold">18% GST</td>
-                      <td className="px-4 py-3">CGST 9% + SGST 9%</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3">Adventure Activities & Tours</td>
-                      <td className="px-4 py-3 font-semibold">18% GST</td>
-                      <td className="px-4 py-3">CGST 9% + SGST 9%</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <h3 className="text-xl font-medium mb-3 mt-6 text-foreground">1.3 Billing Enquiries</h3>
               <ul className="list-disc pl-6 space-y-2">
+                <li>The price you see is the full price. No GST is added to stays, breakfast, meals or tours booked with XTSY.</li>
+                <li>Paying online through Zoho Payments may carry Zoho's convenience fee, plus the GST Zoho charges on that fee. Both are Zoho's charges and are shown before you pay.</li>
                 <li>Contact the XTSY desk about invoice and company billing requirements before confirming a booking.</li>
-                <li>Approved prices and applicable tax calculations are unchanged.</li>
               </ul>
             </section>
 
@@ -141,8 +61,8 @@ export const PricingCancellationPolicy: React.FC = () => {
               <h3 className="text-xl font-medium mb-3 text-foreground">2.1 Display Pricing</h3>
               <ul className="list-disc pl-6 space-y-2">
                 <li>All prices on our website are displayed in Indian Rupees (INR)</li>
-                <li>Prices shown may or may not include GST – check the booking summary for breakdown</li>
-                <li>Final price with all applicable taxes is shown before payment confirmation</li>
+                <li>Prices shown are the full price; no GST is added</li>
+                <li>The final total, including any online payment fee, is shown before payment confirmation</li>
               </ul>
               
               <h3 className="text-xl font-medium mb-3 mt-6 text-foreground">2.2 Dynamic Pricing</h3>

@@ -132,13 +132,14 @@ export const recordEnquiryFn = createServerFn({ method: 'POST' })
         const { staticSearch } = await import('./staticSearch');
         const { enquiryAvailabilityProblem } = await import('./enquiryAvailability');
         const { checkIn, checkOut } = core.validateDates(data.checkIn, data.checkOut, d.now);
+        const { LIVE_AVAILABILITY_ON_BOOK } = await import('./liveAvailability');
         const [sheet, profile] = await Promise.all([
-          core.loadSheetAvailability(d),
+          LIVE_AVAILABILITY_ON_BOOK ? core.loadSheetAvailability(d) : Promise.resolve({}),
           d.db.from('be_property_profiles').select('hidden_room_types').eq('property_id', 'XTSY-SHL-HOSTEL').maybeSingle(),
         ]);
         if (profile.error) return { saved: false, reason: 'Availability could not be checked. Please try again.' };
-        const closures = await core.loadClosures(d, sheet);
-        const search = staticSearch(checkIn, checkOut, {}, closures, sheet, d.now);
+        const closures = LIVE_AVAILABILITY_ON_BOOK ? await core.loadClosures(d, sheet) : [];
+        const search = staticSearch(checkIn, checkOut, {}, closures, sheet, d.now, [], !LIVE_AVAILABILITY_ON_BOOK);
         const problem = enquiryAvailabilityProblem({ ...data, rooms: data.rooms ?? [] }, search.rooms, sheet, profile.data?.hidden_room_types ?? [], d.now);
         if (problem) return { saved: false, reason: problem };
       }

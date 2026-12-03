@@ -43,7 +43,7 @@ describe('TAB Bistro breakfast menu for stays', () => {
   });
 });
 
-describe('Shnonpedeng photos and GST (owner, 20 Nov 2026)', () => {
+describe('Shnonpedeng photos and prices (owner, 20 Nov and 3 Dec 2026)', () => {
   it('uses the partner photos, all present on disk', async () => {
     const { CAMP_PHOTOS } = await import('@/data/shnonpedengCamp');
     const { existsSync } = await import('node:fs');
@@ -51,10 +51,10 @@ describe('Shnonpedeng photos and GST (owner, 20 Nov 2026)', () => {
     for (const p of CAMP_PHOTOS) expect(existsSync(`public${p.src}`)).toBe(true);
     expect(CAMP_PHOTOS.some((p) => /Dawki Campsite/.test(p.src))).toBe(false);
   });
-  it('adds no GST for now and says prices exclude GST', async () => {
-    const { CAMP_GST_PERCENT, CAMP_GST_NOTE } = await import('@/data/shnonpedengCamp');
-    expect(CAMP_GST_PERCENT).toBe(0);
-    expect(CAMP_GST_NOTE).toMatch(/exclude GST/);
+  it('adds no GST: the listed price is the total', async () => {
+    const mod = await import('@/data/shnonpedengCamp');
+    expect('CAMP_GST_PERCENT' in mod).toBe(false);
+    expect(campQuote({ nights: 1, tents: 1, beds: 0, meals: none }).lines.some((l) => /GST/.test(l.label))).toBe(false);
     expect(campQuote({ nights: 1, tents: 1, beds: 0, meals: none }).total).toBe(1400);
   });
 });

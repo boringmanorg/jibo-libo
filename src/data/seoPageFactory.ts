@@ -615,7 +615,7 @@ const corporateInclusionsSection = (scope: string): SEOSection => ({
     `Three meals + tea/coffee, vegetarian and Jain options`,
     `Branded transport from Guwahati airport (GAU) onwards`,
     `1–2 curated team-building experiences (caving, river day, root-bridge trek)`,
-    `Dedicated trip lead + bookkeeping invoice with GST`,
+    `Dedicated trip lead + bookkeeping invoice`,
   ],
 });
 
@@ -734,7 +734,7 @@ export function buildCorporateRetreatPage(slug: string): SEOPageData {
       bestTimeSection(scope.split('-')[0]),
       travelTipsSection(),
     ],
-    faqs: eightFaqs(scopeLabel, intentLabel.toLowerCase(), 'issue the GST invoice'),
+    faqs: eightFaqs(scopeLabel, intentLabel.toLowerCase(), 'issue the invoice'),
     schemaType: 'EventVenue',
     related: ['meghalaya-tour-packages', 'shillong-tour-package', 'group-tour-shillong', 'best-hostel-in-shillong', 'meghalaya-travel-guide'],
     ctaText: 'Request Corporate Quote',

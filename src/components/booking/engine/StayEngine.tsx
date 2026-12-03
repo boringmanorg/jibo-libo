@@ -21,6 +21,7 @@ import { roomContent } from '@/booking/roomContent';
 import type { RoomResult, SearchResult } from '@/booking/publicEngine.core';
 import { quoteFn, searchStaysFn } from '@/booking/publicEngine.functions';
 import { staticDateProblem, staticQuote, staticSearch } from '@/booking/staticSearch';
+import { LIVE_AVAILABILITY_ON_BOOK } from '@/booking/liveAvailability';
 import type { ClosureRow } from '@/booking/consoleClosures';
 import type { SheetAvailability } from '@/booking/sheetAvailability';
 import { BrandStory, LocationPicker, NEW_SHILLONG_PHOTOS, PhotoStrip, Promotions, type BookLocation } from './BookExtras';
@@ -74,7 +75,7 @@ export default function StayEngine({ hiddenRooms, mode, pending = false, photos,
     if (pending) { setResult(null); return; } // counts on their way: placeholders only
     if (enquiry) {
       const problem = staticDateProblem(checkIn, checkOut);
-      if (problem) { setResult(null); setError(problem); } else setResult(staticSearch(checkIn, checkOut, photos, closures, sheet, new Date(), pricing));
+      if (problem) { setResult(null); setError(problem); } else setResult(staticSearch(checkIn, checkOut, photos, closures, sheet, new Date(), pricing, !LIVE_AVAILABILITY_ON_BOOK));
       setLoading(false);
       return;
     }
@@ -448,7 +449,6 @@ function Summary({ enquiry, result, lines, quote, onRemove, onContinue, compact 
         <div className="border-t border-dashed border-xt-steel p-6 pt-5">
           {quote ? (
             <dl className="space-y-2 text-sm">
-              <div className="flex justify-between text-xt-fog"><dt>GST</dt><dd>{formatInr(quote.quote.gst)}</dd></div>
               <div className="flex justify-between text-base font-semibold"><dt>Total</dt><dd>{formatInr(quote.quote.total)}</dd></div>
               <div className="mt-3 flex items-end justify-between rounded-2xl bg-xt-slate p-4">
                 <dt><span className="block text-xs text-xt-fog">{enquiry ? `Advance (${HOSTEL_POLICIES.advancePercent}%)` : `Pay now (${HOSTEL_POLICIES.advancePercent}%)`}</span><span className="text-xs text-xt-fog">{enquiry ? 'after the desk confirms' : 'rest at check-in'}</span></dt>

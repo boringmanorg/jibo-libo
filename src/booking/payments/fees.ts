@@ -1,5 +1,5 @@
 /**
- * Gateway charges passed on to the guest (owner, 19 Nov 2026: added after GST, by payment method).
+ * Gateway charges passed on to the guest (owner, 19 Nov 2026: added on top, by payment method).
  *
  * With Zoho Payments this uses Zoho's own convenience-fee feature: the Zoho team switches it on,
  * Zoho adds the fee at checkout as its own line with 18% GST, for cards, net banking and UPI
@@ -18,8 +18,8 @@ export const PAYMENT_METHODS: { id: PaymentMethod; label: string }[] = [
   { id: 'wallet', label: 'Wallet' },
 ];
 
-/** GST Zoho adds on a convenience fee. */
-export const GST_ON_FEE_BPS = 0;
+/** GST Zoho itself adds on its convenience fee (Zoho's tax on its own charge; XTSY charges no GST). */
+export const GST_ON_FEE_BPS = 1800;
 
 /**
  * Zoho Payments India online platform fees, from zoho.com/in/payments/pricing (checked 25 Nov 2026):
