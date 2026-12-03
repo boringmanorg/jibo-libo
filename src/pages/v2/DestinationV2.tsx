@@ -64,7 +64,8 @@ export default function DestinationV2() {
   const quick = quickFactsFor(destination);
 
   const images = getDestinationImages(destination.slug, 6);
-  const realImages = images.filter((i) => !i.src.endsWith('placeholder.svg'));
+  // Regional stand-ins ("not a photograph of the named attraction") are not shown (owner, 4 Dec 2026).
+  const realImages = images.filter((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt));
   const nearby = destination.nearbyAttractions.map((name) => meghalayaDestinations.find((d) => d.name === name)).filter(Boolean) as MeghalayaDestination[];
   const showShillongHostelLink = SHILLONG_HOSTEL_LINK_SLUGS.has(destination.slug);
 
@@ -203,7 +204,7 @@ export default function DestinationV2() {
         <meta property="og:description" content={pageDescription} />
         <meta property="og:type" content="article" />
         <meta property="og:url" content={url} />
-        <meta property="og:image" content={images[0]?.src} />
+        {realImages[0] && <meta property="og:image" content={realImages[0].src} />}
         </>}
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
         <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
@@ -214,15 +215,17 @@ export default function DestinationV2() {
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Things to do', to: '/guides/things-to-do-in-meghalaya' }, { label: destination.name }]} />
         <section className="relative mt-4 overflow-hidden bg-xt-pine text-[#EAF0EA]">
           <div className={`${PAD} relative grid items-end gap-8 py-14 lg:grid-cols-12 lg:py-20`}>
-            <div className="relative flex flex-col gap-4 lg:col-span-7">
+            <div className={`relative flex flex-col gap-4 ${realImages[0] ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
               <Link to={categoryLink.to} className="xt-in text-[15px] font-bold text-[#EAF0EA] hover:text-white">← {categoryLink.label}</Link>
               <h1 className="xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:text-[104px] lg:text-[124px]">{destination.name}</h1>
               <p className="xt-in xt-d2 m-0 max-w-[640px] font-serif text-[19px] leading-relaxed text-[#C8D6CC] sm:text-[22px]">{destination.heroTagline ?? destination.shortDescription}</p>
             </div>
-            <div className="lg:col-span-5">
-              <Photo src={realImages[0]?.src} alt={realImages[0]?.alt ?? destination.name} eager tone="pine" className="xt-in xt-d2 aspect-[520/420] rounded-[28px]" />
-              <PhotoCaption src={realImages[0]?.src} className="mt-1.5" color="text-[#C8D6CC]" />
-            </div>
+            {realImages[0] && (
+              <div className="lg:col-span-5">
+                <Photo src={realImages[0].src} alt={realImages[0].alt} eager tone="pine" className="xt-in xt-d2 aspect-[520/420] rounded-[28px]" />
+                <PhotoCaption src={realImages[0].src} className="mt-1.5" color="text-[#C8D6CC]" />
+              </div>
+            )}
           </div>
         </section>
 
@@ -273,7 +276,7 @@ export default function DestinationV2() {
             {realImages.length > 0 && (
               <section className="flex flex-col gap-4">
                 <H2>Photo gallery</H2>
-                <DestinationGallery images={images} destinationName={destination.name} />
+                <DestinationGallery images={realImages} destinationName={destination.name} />
               </section>
             )}
             <section className="xt-reveal flex flex-col gap-3">
