@@ -1,0 +1,33 @@
+name: ZimmerStack public rates (read-only)
+
+# Reads the public ZimmerStack booking page in a browser (no API key) and publishes what a guest
+# sees for a few sample nights to ci-screenshots/zimmerstack/, so the website prices can match.
+on:
+  push:
+    branches: [ci/zimmerstack-rates]
+
+permissions:
+  contents: write
+
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i --no-save playwright@1.47.2 && npx playwright install --with-deps chromium
+      - run: node scripts/ci/zimmerstack-rates.mjs
+      - name: Publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/pub && cd /tmp/pub
+          git init -q . && git config user.name xtsy-ci && git config user.email ci@xtsy.one
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch --depth=1 origin ci-screenshots 2>/dev/null; then git checkout -q FETCH_HEAD; else git checkout -q --orphan ci-screenshots; fi
+          rm -rf zimmerstack && mkdir -p zimmerstack && cp -r "$GITHUB_WORKSPACE/out/." zimmerstack/
+          git add -A && git commit -q -m "ZimmerStack public rates" || exit 0
+          for i in 1 2 3 4 5; do git push -q origin HEAD:ci-screenshots && exit 0; git fetch -q --depth=1 origin ci-screenshots && git rebase -q FETCH_HEAD || true; sleep 5; done
+          exit 1
