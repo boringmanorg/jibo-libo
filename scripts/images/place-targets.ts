@@ -28,6 +28,7 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('dest-mawthadraishan-peak', 'Mawthadraishan, West Khasi Hills', ['Mawthadraishan', 'Mawthadraishan peak'], /mawthadraishan/i),
   t('dest-ranikor', 'Ranikor, Meghalaya', ['Ranikor', 'Ranikor river Meghalaya'], /ranikor/i),
   t('dest-tura-peak', 'Tura Peak from Misimagre', ['Tura Peak', 'Tura Garo Hills'], /tura/i),
+  t('dest-wari-chora', 'Wari Chora, East Garo Hills', ['Wari Chora', 'Warichora', 'Rongdik river Garo Hills'], /wari ?chora|rongdik/i),
   t('dest-kongthong', 'Kongthong village', ['Kongthong', 'Kongthong whistling village'], /kongthong/i),
   // ── Towns and places named in guide headings ───────────────────────────
   t('town-guwahati', 'The Brahmaputra at Guwahati', ['Guwahati city Brahmaputra', 'Guwahati skyline', 'Guwahati'], /guwahati/i, ['guwahati']),
