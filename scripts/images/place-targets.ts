@@ -9,8 +9,8 @@ const t = (key: string, label: string, commons: string[], match: RegExp, pexels?
 
 export const PLACE_TARGETS: PlaceTarget[] = [
   // ── Meghalaya attractions without a photo of their own ───────────────────
-  t('dest-bishop-falls', 'Bishop Falls, Shillong', ['Bishop Falls Shillong', 'Bishop Falls Meghalaya', 'Bishop and Beadon Falls'], /bishop/i),
-  t('dest-sweet-falls', 'Sweet Falls, Shillong', ['Sweet Falls Shillong', 'Sweet Falls Meghalaya'], /sweet fall/i),
+  t('dest-bishop-falls', 'Bishop Falls, Shillong', ['Bishop Falls Shillong', 'Bishop Beadon Falls Mawpdang', 'Beadon Falls Shillong', 'Bishop falls Meghalaya waterfall'], /bishop/i),
+  t('dest-sweet-falls', 'Sweet Falls, Shillong', ['Sweet Falls Shillong', 'Sweet Falls Happy Valley Shillong', 'Sweet falls Meghalaya'], /sweet ?fall/i),
   t('dest-spread-eagle-falls', 'Spread Eagle Falls, Shillong', ['Spread Eagle Falls Shillong', 'Spread Eagle Falls', 'Sati Falls Shillong', 'Urlong Falls'], /spread eagle|urlong|sati fall/i),
   t('dest-shillong-peak', 'Shillong from Shillong Peak', ['Shillong Peak', 'Shillong Peak view', 'View from Shillong Peak'], /shillong peak/i, ['shillong peak']),
   t('dest-wah-rilang-viewpoint', 'Wah Rilang, Meghalaya', ['Wah Rilang', 'Rilang river Meghalaya'], /rilang/i),
@@ -20,10 +20,10 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('dest-krem-mawmluh', 'Krem Mawmluh cave, Sohra', ['Mawmluh cave', 'Krem Mawmluh'], /mawmluh/i),
   t('dest-eco-park-sohra', 'Eco Park, Cherrapunji', ['Eco Park Cherrapunji', 'Eco Park Sohra', 'Cherrapunji Eco Park'], /eco park/i),
   t('dest-garden-of-caves', 'Garden of Caves, Laitmawsiang', ['Garden of Caves Cherrapunji', 'Garden of Caves Meghalaya', 'Laitmawsiang'], /garden of caves|laitmawsiang/i),
-  t('dest-krem-liat-prah', 'Krem Liat Prah cave', ['Krem Liat Prah', 'Liat Prah cave'], /liat prah/i),
+  t('dest-krem-liat-prah', 'Krem Liat Prah cave', ['Krem Liat Prah', 'Liat Prah', 'Krem Liat Prah Umlawan'], /liat ?prah/i),
   t('dest-nartiang-monoliths', 'Nartiang monoliths, Jaintia Hills', ['Nartiang monoliths', 'Nartiang menhirs', 'Nartiang'], /nartiang/i),
   t('dest-langshiang-falls', 'Langshiang Falls, West Khasi Hills', ['Langshiang Falls', 'Langshiang waterfall'], /langshiang/i),
-  t('dest-jakrem-hot-springs', 'Jakrem hot springs', ['Jakrem hot spring', 'Jakrem'], /jakrem/i),
+  t('dest-jakrem-hot-springs', 'Jakrem hot springs', ['Jakrem hot spring', 'Jakrem', 'hot spring Mawsynram'], /jakrem/i),
   t('dest-nongkhnum-island', 'Weinia Falls at Nongkhnum, West Khasi Hills', ['Nongkhnum', 'Nongkhnum island'], /nongkhnum/i),
   t('dest-mawthadraishan-peak', 'Mawthadraishan, West Khasi Hills', ['Mawthadraishan', 'Mawthadraishan peak'], /mawthadraishan/i),
   t('dest-ranikor', 'Ranikor, Meghalaya', ['Ranikor', 'Ranikor river Meghalaya'], /ranikor/i),
@@ -70,8 +70,8 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('vx-kohima', 'Kohima, Nagaland', ['Kohima city', 'Kohima'], /kohima/i),
   t('vx-kanchenjunga', 'Kanchenjunga from Sikkim', ['Kanchenjunga from Pelling', 'Kangchenjunga Sikkim'], /kan[cg]h?enjunga|pelling/i),
   // ── Activities and events named in guide headings ──────────────────────
-  t('act-kayaking-meghalaya', 'Kayaking in Meghalaya', ['Kayaking Umiam', 'Kayaking Meghalaya'], /kayak/i, ['kayaking river india']),
-  t('act-zip-lining-meghalaya', 'Zip-lining in Meghalaya', ['Zipline Meghalaya', 'Zip line Mawkdok'], /zip ?line|zip-?lin/i, ['zipline forest']),
+  t('act-kayaking-meghalaya', 'Kayaking', ['Kayaking Umiam', 'Kayaking Meghalaya', 'Kayaking river India', 'Kayakers on a lake'], /kayak/i, ['kayaking river india']),
+  t('act-zip-lining-meghalaya', 'Zip-lining', ['Zip line Meghalaya', 'Zipline India', 'Zip-line canopy', 'Zip lining'], /zip ?-?lin/i, ['zipline forest']),
   t('act-birdwatching-meghalaya', 'Black-crested bulbul in the Garo Hills, Meghalaya', ['Birds of Meghalaya', 'Bird Meghalaya'], /meghalaya/i),
   t('act-cherry-blossom-shillong', 'Cherry blossom in Shillong', ['Cherry blossom Shillong', 'Shillong cherry blossom festival'], /cherry/i),
   t('act-backpacking-india', 'Riverside ghats, India', ['Backpacker India', 'Backpackers India travel'], /backpack/i, ['backpacker india travel', 'backpacking india']),
