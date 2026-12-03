@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-CTkTYr-2.js",
-      "totalBytes": 936812,
-      "mappedBytes": 936812,
+      "bundleName": ".output/public/assets/guidePageData-Dx8rAb9w.js",
+      "totalBytes": 937386,
+      "mappedBytes": 937386,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -12,7 +12,7 @@
           "size": 657
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 88429
+          "size": 88453
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 57179
@@ -21,7 +21,7 @@
           "size": 39438
         },
         "../../../src/data/seoLastMinutePages.ts": {
-          "size": 11857
+          "size": 11905
         },
         "../../../src/utils/seoDate.ts": {
           "size": 79
@@ -75,10 +75,10 @@
           "size": 1423
         },
         "../../../src/data/seoPagesFestivals.ts": {
-          "size": 4910
+          "size": 4906
         },
         "../../../src/data/seoPagesOverridesBottom50.ts": {
-          "size": 213140
+          "size": 213578
         },
         "../../../src/data/seoPagesOverrides.ts": {
           "size": 156632
@@ -93,13 +93,13 @@
           "size": 300
         },
         "../../../src/data/seoPages.ts": {
-          "size": 119862
+          "size": 119910
         },
         "../../../src/data/staticPageDirectory.ts": {
-          "size": 14726
+          "size": 14724
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
-          "size": 9659
+          "size": 9681
         },
         "../../../src/data/seoLinkingWheel.ts": {
           "size": 4781

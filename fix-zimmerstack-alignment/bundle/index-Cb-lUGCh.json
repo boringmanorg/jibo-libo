@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-CdklJ94V.js",
-      "totalBytes": 829411,
-      "mappedBytes": 813900,
+      "bundleName": ".output/public/assets/index-Cb-lUGCh.js",
+      "totalBytes": 829969,
+      "mappedBytes": 814458,
       "unmappedBytes": 15359,
       "eolBytes": 152,
       "sourceMapCommentBytes": 0,
@@ -543,10 +543,10 @@
           "size": 1747
         },
         "../../../src/data/siteSchemas.ts": {
-          "size": 3045
+          "size": 3057
         },
         "../../../src/routes/index.tsx": {
-          "size": 692
+          "size": 704
         },
         "../../../node_modules/zod/v4/core/util.js": {
           "size": 9001
@@ -672,7 +672,7 @@
           "size": 789
         },
         "../../../src/pages/v2/faqData.ts": {
-          "size": 7676
+          "size": 7840
         },
         "../../../src/routes/(company)/about/faq.tsx": {
           "size": 451
@@ -813,7 +813,7 @@
           "size": 5168
         },
         "../../../src/data/stayHub.ts": {
-          "size": 6630
+          "size": 6988
         },
         "../../../src/routes/(stays)/stays/best-hostel-in-shillong.tsx": {
           "size": 377
@@ -927,7 +927,7 @@
           "size": 113
         },
         "../../../src/pages/v2/planTripData.ts": {
-          "size": 1918
+          "size": 1930
         },
         "../../../src/routes/(tours)/tours/plan-trip-with-ai.tsx": {
           "size": 456
