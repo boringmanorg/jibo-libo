@@ -44,12 +44,12 @@ export async function readPortalBookings(db: Db, enquiryIds: string[]): Promise<
     const object = (v: unknown): Record<string, unknown> => v && typeof v === 'object' && !Array.isArray(v) ? v as Record<string, unknown> : {};
     const business = object(invoice?.business_snapshot);
     const folio = object(invoice?.folio);
-    const docLines = Array.isArray(folio['lines']) ? folio['lines'].map((value) => { const l = object(value); return { description: String(l['description'] ?? ''), amount: Number(l['amount'] ?? 0), gstRate: Number(l['gstRate'] ?? 0) }; }) : [];
+    const docLines = Array.isArray(folio['lines']) ? folio['lines'].map((value) => { const l = object(value); return { description: String(l['description'] ?? ''), amount: Number(l['amount'] ?? 0) }; }) : [];
     return { reference: e.reference, guestName: e.guest_name, propertyName: propertyId === 'XTSY-SHN-CAMP' ? 'Shnonpedeng Riverside Camping by XTSY' : 'XTSY Travellers Hostel', status: cancellation ? 'cancelled' : e.status, checkIn: e.check_in, checkOut: e.check_out, guests: e.guests, rooms: Array.isArray(checkin?.allocated_units) ? checkin.allocated_units.filter((r): r is string => typeof r === 'string') : [], roomTypes, invoiceNumber: invoice?.number ?? null, total: Number(invoice?.total_rupees ?? e.estimate_rupees), isEstimate: !invoice, payments: guestPayments, refunds: guestRefunds,
       // Cancellation reasons are staff-private; guests receive only financial outcomes.
       cancellation: cancellation ? { ...cancellation, reason: '' } : null,
       paymentRequest: request && state.canRequestPayment && validPaymentRequest(request, state.balance, today) ? request : null,
-      invoice: invoice && docLines.length ? { number: invoice.number, issuedAt: invoice.issued_at, legalName: String(business['legalName'] ?? ''), address: String(business['address'] ?? ''), gstin: business['gstRegistered'] ? String(business['gstin'] ?? '') : '', lines: docLines } : null,
+      invoice: invoice && docLines.length ? { number: invoice.number, issuedAt: invoice.issued_at, legalName: String(business['legalName'] ?? ''), address: String(business['address'] ?? ''), lines: docLines } : null,
     };
   });
 }

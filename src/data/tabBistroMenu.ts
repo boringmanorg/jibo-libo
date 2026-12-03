@@ -31,9 +31,6 @@ export interface MenuSection {
  * Prices are in INR; the menu price is the price charged.
  */
 
-/** Printed on every page of the menu; show it wherever prices are displayed. */
-export const MENU_GST_NOTE = "";
-
 export const menuSections: MenuSection[] = [
   {
     id: "beverages",

@@ -65,7 +65,7 @@ export const getBusinessFn = createServerFn({ method: 'GET' }).middleware([requi
   .handler(async ({ data, context }) => { assertPropertyScope(context.isSuperAdmin, data?.propertyId ?? HOSTEL_ID); const { core, d } = await deps(context); return run(() => core.getBusiness(d, data?.propertyId)); });
 
 export const saveBusinessFn = createServerFn({ method: 'POST' }).middleware([requirePropertyAdmin])
-  .inputValidator(z.object({ propertyId: invoicePropertyId, gstRegistered: z.boolean(), legalName: z.string().max(160), gstin: z.string().max(15), address: z.string().max(400), stateCode: z.string().max(2), sacCode: z.string().max(6) }))
+  .inputValidator(z.object({ propertyId: invoicePropertyId, legalName: z.string().max(160), address: z.string().max(400) }))
   .handler(async ({ data, context }) => { assertPropertyScope(context.isSuperAdmin, data?.propertyId ?? HOSTEL_ID); const { core, d } = await deps(context); return run(() => core.saveBusiness(d, data)); });
 
 export const listInvoicesFn = createServerFn({ method: 'GET' }).middleware([requirePropertyAdmin])
@@ -75,9 +75,9 @@ export const listInvoicesFn = createServerFn({ method: 'GET' }).middleware([requ
     return run(async () => ({ invoices: await core.listInvoices(d, data?.propertyId), pending: await core.invoiceableBookings(d, data?.propertyId) }));
   });
 
-export const issueTaxInvoiceFn = createServerFn({ method: 'POST' }).middleware([requirePropertyAdmin])
+export const issueInvoiceFn = createServerFn({ method: 'POST' }).middleware([requirePropertyAdmin])
   .inputValidator(z.object({ bookingId: uuid, propertyId: invoicePropertyId.optional() }))
-  .handler(async ({ data, context }) => { assertPropertyScope(context.isSuperAdmin, data?.propertyId ?? HOSTEL_ID); const { core, d } = await deps(context, true); return run(() => core.issueTaxInvoice(d, data.bookingId, data.propertyId)); });
+  .handler(async ({ data, context }) => { assertPropertyScope(context.isSuperAdmin, data?.propertyId ?? HOSTEL_ID); const { core, d } = await deps(context, true); return run(() => core.issueInvoice(d, data.bookingId, data.propertyId)); });
 
 export const getInvoiceDocFn = createServerFn({ method: 'GET' }).middleware([requirePropertyAdmin])
   .inputValidator(z.object({ id: uuid }))

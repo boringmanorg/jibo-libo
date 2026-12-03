@@ -198,7 +198,7 @@ const HostelBookingShillong = memo(() => {
               Rooms Available for Booking
             </h2>
             <p className="text-center text-sm text-muted-foreground mb-8">
-              Transparent nightly rates. GST is shown before you pay. Book any room in under 60 seconds.
+              Transparent nightly rates, with no GST added. The total is shown before you pay. Book any room in under 60 seconds.
             </p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {rooms.map((r) => (

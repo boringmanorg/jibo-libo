@@ -186,12 +186,13 @@ describe('checkout', () => {
     expect(r.redirectUrl).toMatch(/payments\.zoho\.in/);
     const b = db.t.be_bookings[0];
     expect(b).toMatchObject({ status: 'held', guest_phone: '+919876543210', guests: 2 });
-    // King room ₹2,400 × 2 nights = ₹4,800 + 5% GST = ₹5,040; advance 25% = ₹1,260
-    expect(b.total_paise).toBe(504000);
-    expect(b.advance_paise).toBe(126000);
+    // King room ₹2,400 × 2 nights = ₹4,800, no GST (owner, 3 Dec 2026); advance 25% = ₹1,200
+    expect(b.total_paise).toBe(480000);
+    expect(b.gst_paise).toBe(0);
+    expect(b.advance_paise).toBe(120000);
     expect(db.t.be_holds).toHaveLength(1);
-    expect(gateway.sessions[0]).toMatchObject({ amount: 126000, successUrl: `https://xtsy.one/book/confirmation?ref=${r.reference}` });
-    expect(db.t.be_payments[0]).toMatchObject({ kind: 'advance', session_id: 'ps_1', amount_paise: 126000 });
+    expect(gateway.sessions[0]).toMatchObject({ amount: 120000, successUrl: `https://xtsy.one/book/confirmation?ref=${r.reference}` });
+    expect(db.t.be_payments[0]).toMatchObject({ kind: 'advance', session_id: 'ps_1', amount_paise: 120000 });
   });
 
   it('allows another checkout for the same contact without revealing unpaid bookings, while retaining capacity checks', async () => {
@@ -258,7 +259,7 @@ describe('payment confirmation', () => {
   it('the confirmation page settles a late webhook and shows no personal data', async () => {
     const { d, reference } = await paidBooking();
     const pb = await publicBooking(d, reference);
-    expect(pb).toMatchObject({ reference, status: 'confirmed', nights: 2, advance: 126000, balance: 378000, lastChangeDate: '2026-11-17' });
+    expect(pb).toMatchObject({ reference, status: 'confirmed', nights: 2, advance: 120000, balance: 360000, lastChangeDate: '2026-11-17' });
     expect(JSON.stringify(pb)).not.toMatch(/Test Guest|98765/);
     expect(await publicBooking(d, 'not-a-ref')).toBeNull();
   });

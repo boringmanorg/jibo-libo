@@ -401,7 +401,6 @@ export function quoteCheckout(input: Pick<CheckoutInput, 'checkIn' | 'checkOut' 
   const quote = quoteStay({
     rateFor,
     checkIn: input.checkIn, checkOut: input.checkOut, rooms: input.rooms, breakfast: input.breakfast,
-    gstSlabFor: (id) => settings.gstSlabs[id], breakfastGstSlab: settings.breakfastGst,
   });
   return { quote, advanceCharge: chargeFor(quote.advance, input.method, settings.feeTable) };
 }
@@ -472,7 +471,8 @@ export async function startCheckout(d: EngineDeps, input: CheckoutInput, origin:
     reference, status: 'held', source: 'website', check_in: checkIn, check_out: checkOut,
     guest_name: input.guest.name.trim(), guest_email: input.guest.email.trim(), guest_phone: phone,
     nationality: input.guest.nationality.trim(), guest_dob: input.guest.dob || null, guests,
-    taxable_paise: quote.taxable, gst_paise: quote.gst, total_paise: quote.total,
+    // No GST (owner, 3 Dec 2026): the older tax columns hold the plain amount and 0.
+    taxable_paise: quote.total, gst_paise: 0, total_paise: quote.total,
     advance_paise: quote.advance, balance_paise: quote.balance,
     policy_version: state.settings.policyVersion, policy_accepted_at: d.now.toISOString(),
     stargazing_ack_at: input.skyViewAck ? d.now.toISOString() : null,
@@ -489,7 +489,7 @@ export async function startCheckout(d: EngineDeps, input: CheckoutInput, origin:
   const roomLines = quote.lines.filter((l) => !l.label.startsWith('Breakfast'));
   await db.from('be_booking_lines').insert(input.rooms.map((r, i) => ({
     booking_id: bookingId, room_type_id: r.roomTypeId, units: r.units, guests: r.guests,
-    taxable_paise: roomLines[i].taxable, gst_bps: roomLines[i].gstBps, gst_paise: roomLines[i].gst,
+    taxable_paise: roomLines[i].amount, gst_bps: 0, gst_paise: 0,
   })));
   await db.from('be_guests').insert({
     booking_id: bookingId, full_name: input.guest.name.trim(), gender: input.guest.gender,
@@ -566,12 +566,10 @@ export async function settleSession(d: EngineDeps, sessionId: string): Promise<'
       const fy = financialYear(todayInIndia(d.now));
       const seq = await db.rpc('be_next_invoice_seq', { p_fy: fy, p_kind: 'advance_receipt' });
       if (!seq.error && typeof seq.data === 'number') {
-        const bk = await db.from('be_bookings').select('advance_paise,gst_paise,total_paise').eq('id', b.data.id).single();
-        const share = bk.data && Number(bk.data.total_paise) > 0 ? Number(bk.data.advance_paise) / Number(bk.data.total_paise) : 0;
-        const gst = Math.round(Number(bk.data?.gst_paise ?? 0) * share);
+        const bk = await db.from('be_bookings').select('advance_paise').eq('id', b.data.id).single();
         await db.from('be_invoices').insert({
           booking_id: b.data.id, kind: 'advance_receipt', fy, seq: seq.data, number: invoiceNumber('advance_receipt', fy, seq.data),
-          taxable_paise: Number(bk.data?.advance_paise ?? 0) - gst, gst_paise: gst,
+          taxable_paise: Number(bk.data?.advance_paise ?? 0), gst_paise: 0,
         });
       }
       await pushToChannel(d, b.data.id);

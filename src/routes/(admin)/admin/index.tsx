@@ -111,7 +111,7 @@ function Today() {
           <div>
             <h3 className="mb-3 text-lg font-bold">Accommodation prices</h3>
             <ul className="divide-y divide-xt-line">{propertyRates(p.id).map((r) => <li key={r.id} className="flex items-start justify-between gap-3 py-3 text-sm"><span className="min-w-0 font-semibold">{r.name}<span className="block font-normal text-xt-mute">Up to {r.capacity} guest{r.capacity === 1 ? '' : 's'} per unit</span></span><span className="shrink-0 text-right">{inrWhole(r.rate)}<span className="block text-xs text-xt-mute">{r.unit}</span></span></li>)}</ul>
-            <p className="mt-2 text-xs text-xt-mute">Approved base prices. GST and applicable fees are separate; meals are optional.</p>
+            <p className="mt-2 text-xs text-xt-mute">Approved prices; no GST is added. Online payment fees and meals are extra.</p>
           </div>
         </div>
         <details className="border-t border-xt-line pt-3">

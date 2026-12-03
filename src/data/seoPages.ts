@@ -339,7 +339,7 @@ const hotelPages: SEOPageData[] = [
 
   hotel('oyo-rooms-shillong-alternative', 'Better Than OYO Rooms in Shillong — XTSY Hostel', 'Looking for OYO rooms in Shillong? Try XTSY instead. Better rooms, lower prices, real reviews. Private rooms from ₹2,400. No hidden fees.', 'OYO Alternative in Shillong — Why XTSY is Better', 'Searching for OYO rooms in Shillong? XTSY Travellers Hostel offers a superior experience with verified quality, no hidden charges, and real guest reviews. Private rooms from ₹2,400 with all amenities included.',
     [
-      { heading: 'XTSY vs OYO Rooms', content: 'Why travelers prefer XTSY:', listItems: ['No hidden charges — price you see is what you pay', 'Real, verified Google reviews (4.7 stars from 256)', 'In-house restaurant (TAB Bistro)', 'Community atmosphere & social events', 'Consistent quality — not a franchise model', 'Direct booking = WhatsApp desk support and GST invoice'] },
+      { heading: 'XTSY vs OYO Rooms', content: 'Why travelers prefer XTSY:', listItems: ['No hidden charges — price you see is what you pay', 'Real, verified Google reviews (4.7 stars from 256)', 'In-house restaurant (TAB Bistro)', 'Community atmosphere & social events', 'Consistent quality — not a franchise model', 'Direct booking = WhatsApp desk support and an invoice'] },
     ],
     [
       { question: 'Is XTSY better than OYO in Shillong?', answer: 'XTSY consistently outperforms OYO properties in Shillong based on Google reviews, with better amenities, transparent pricing, and an in-house restaurant.' },

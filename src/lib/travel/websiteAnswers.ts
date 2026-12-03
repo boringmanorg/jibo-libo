@@ -2,8 +2,7 @@
 import sitePages from '../../../public/search-pages.json';
 import { buildIndex, quickSearch, type SitePage } from '@/lib/search/quickSearch';
 import { BISTRO_HOURS_SENTENCE } from '@/data/tabBistroHours';
-import { MENU_GST_NOTE } from '@/data/tabBistroMenu';
-import { CAMP, CAMP_PLANS, CAMP_GST_NOTE } from '@/data/shnonpedengCamp';
+import { CAMP, CAMP_PLANS } from '@/data/shnonpedengCamp';
 import { BIKES, CARS } from '@/data/rentalFleet';
 
 let index: ReturnType<typeof buildIndex> | undefined;
@@ -19,10 +18,10 @@ const inr = (value: number) => `₹${value.toLocaleString('en-IN')}`;
 /** Canonical facts take priority over generated search descriptions. */
 export function websiteFactAnswer(question: string): string | undefined {
   if (/tab bistro|\brestaurant\b|\bmenu\b|\blunch\b|\bdinner\b|\bbreakfast\b/i.test(question)) {
-    return `**TAB Bistro at XTSY:** ${BISTRO_HOURS_SENTENCE} ${MENU_GST_NOTE} We deliberately do not serve local Khasi dishes; try local eateries for those. [Menu and table requests](/tab-bistro). The desk confirms requests on WhatsApp.`;
+    return `**TAB Bistro at XTSY:** ${BISTRO_HOURS_SENTENCE} We deliberately do not serve local Khasi dishes; try local eateries for those. [Menu and table requests](/tab-bistro). The desk confirms requests on WhatsApp.`;
   }
   if (/\b(camping|campsite|tent)\b/i.test(question)) {
-    return `**${CAMP.name}:** ${CAMP.partnerLine}, ${CAMP.where}. ${CAMP_PLANS.tent.title}: ${inr(CAMP_PLANS.tent.price)} ${CAMP_PLANS.tent.unit}; ${CAMP_PLANS.bed.title}: ${inr(CAMP_PLANS.bed.price)} ${CAMP_PLANS.bed.unit}. ${CAMP_GST_NOTE} ${CAMP.mealsNote} [Camping details](/stays/campsite-dawki). Check availability on [booking](/book?location=shnonpedeng); this is not a confirmed reservation.`;
+    return `**${CAMP.name}:** ${CAMP.partnerLine}, ${CAMP.where}. ${CAMP_PLANS.tent.title}: ${inr(CAMP_PLANS.tent.price)} ${CAMP_PLANS.tent.unit}; ${CAMP_PLANS.bed.title}: ${inr(CAMP_PLANS.bed.price)} ${CAMP_PLANS.bed.unit}. ${CAMP.mealsNote} [Camping details](/stays/campsite-dawki). Check availability on [booking](/book?location=shnonpedeng); this is not a confirmed reservation.`;
   }
   if (/\brentals?\b|rent a (?:car|bike)|self.?drive/i.test(question)) {
     const fleet = /\bbikes?\b|motorcycle/i.test(question) ? BIKES : /\bcars?\b/i.test(question) ? CARS : [...CARS, ...BIKES];

@@ -5,12 +5,12 @@ import { HOSTEL_POLICIES } from '../src/data/hostelPolicies';
 describe('approved dorm quotes', () => {
   for (const [beds, rate] of [[8, 400], [6, 500], [4, 600]]) {
     const gender = beds === 4 ? 'Female' : 'Mixed';
-    it(`${beds}-bed ${gender} stays at ₹${rate} a night plus 5% GST`, () => {
+    it(`${beds}-bed ${gender} stays at ₹${rate} a night, no GST added`, () => {
       const quote = resolveBookingQuote([{ id: `dorm-${beds}`, name: `${beds}-Bed ${gender} Dorm`, base_price: rate, is_active: true }],
         [{ name: `Bed in ${beds}-Bed ${gender} Dormitory`, quantity: 2, kind: 'dorm', capacity: beds }], 3);
       expect(quote.subtotal).toBe(rate * 6);
-      expect(quote.taxes).toBe(Math.round(rate * 6 * 5 / 100));
-      expect(quote.subtotal + quote.taxes).toBe(quote.total);
+      expect(quote.total).toBe(quote.subtotal);
+      expect(quote).not.toHaveProperty('taxes');
       expect(quote.guests).toBe(2);
     });
   }
@@ -20,7 +20,7 @@ describe('approved dorm quotes', () => {
   });
   it('uses the catalogue rate instead of a stale cached quote', () => {
     expect(resolveBookingQuote([{ id: 'eight', name: '8-Bed Mixed Dorm', base_price: 400, is_active: true }],
-      [{ name: 'Bed in 8-Bed Mixed Dormitory', quantity: 1, kind: 'dorm', capacity: 8 }], 1).total).toBe(420);
+      [{ name: 'Bed in 8-Bed Mixed Dormitory', quantity: 1, kind: 'dorm', capacity: 8 }], 1).total).toBe(400);
   });
 });
 describe('published hostel times', () => {

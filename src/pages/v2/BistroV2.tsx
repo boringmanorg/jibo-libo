@@ -6,7 +6,7 @@ import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
 import { Link } from '@/lib/router-compat';
-import { menuSections, MENU_GST_NOTE } from '@/data/tabBistroMenu';
+import { menuSections } from '@/data/tabBistroMenu';
 import { tabBistroFaqs } from '@/components/tab-bistro/TabBistroFAQ';
 import { useRestaurantReviews } from '@/hooks/useRestaurantReviews';
 import { featuredBistroReviews } from '@/data/featuredGoogleReviews';
@@ -120,7 +120,7 @@ export default function BistroV2() {
               </div>
             ))}
           </div>
-          <p className="m-0 text-[13px] text-xt-mute">Prices in INR from the official TAB Bistro menu. {MENU_GST_NOTE}</p>
+          <p className="m-0 text-[13px] text-xt-mute">Prices in INR from the official TAB Bistro menu.</p>
         </Section>
 
         <Section id="book-a-table" className="scroll-mt-24 pt-0">

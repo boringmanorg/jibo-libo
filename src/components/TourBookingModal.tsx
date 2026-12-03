@@ -313,7 +313,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
                   <span className="font-bold text-primary text-lg">{formatPrice(totalAmount)}</span>
                 </div>
                 <p className="text-[10px] text-muted-foreground">
-                  Excludes transport to base city • GST as applicable
+                  Excludes transport to base city
                 </p>
               </div>
 

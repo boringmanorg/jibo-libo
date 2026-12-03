@@ -143,51 +143,37 @@ export async function saveFormC(d: OpsDeps, i: FormCInput) {
 
 // ---------------------------------------------------------------- invoices
 
-export interface Business { propertyId: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CAMP'; gstRegistered: boolean; legalName: string; gstin: string; address: string; stateCode: string; sacCode: string }
-
-const GSTIN = /^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z][1-9A-Z]Z[0-9A-Z]$/;
+/** What a property prints on its invoices. No GST is charged (owner, 3 Dec 2026), so no tax identity is kept. */
+export interface Business { propertyId: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CAMP'; legalName: string; address: string }
 
 export function businessProblems(b: Business): string[] {
   const out: string[] = [];
   if (b.legalName.trim().length < 3) out.push('Enter the legal name printed on invoices.');
-  if (b.gstRegistered && !b.gstin) out.push('Enter the GSTIN for this GST-registered property.');
-  if (b.gstin && !GSTIN.test(b.gstin.trim().toUpperCase())) out.push('GSTIN must be 15 characters, e.g. 17ABCDE1234F1Z5.');
-  if (b.gstin && b.gstin.slice(0, 2) !== b.stateCode) out.push('The GSTIN’s first two digits should match the state code.');
-  if (!/^\d{2}$/.test(b.stateCode)) out.push('State code is two digits (Meghalaya is 17).');
-  if (!/^\d{6}$/.test(b.sacCode)) out.push('SAC code is six digits (996311 for accommodation).');
   if (b.address.trim().length < 10) out.push('Enter the full business address.');
   return out;
 }
 
 export async function getBusiness(d: OpsDeps, propertyId: Business['propertyId'] = 'XTSY-SHL-HOSTEL'): Promise<Business> {
-  const r = await d.db.from('be_property_invoice_profiles').select('property_id,legal_name,gst_registered,gstin,business_address,state_code,sac_code').eq('property_id', propertyId).maybeSingle();
-  if (r.data) return {
-    propertyId, gstRegistered: false, legalName: r.data.legal_name ?? '', gstin: r.data.gstin ?? '',
-    address: r.data.business_address ?? '', stateCode: r.data.state_code ?? '17', sacCode: r.data.sac_code ?? '996311',
-  };
+  const r = await d.db.from('be_property_invoice_profiles').select('property_id,legal_name,business_address').eq('property_id', propertyId).maybeSingle();
+  if (r.data) return { propertyId, legalName: r.data.legal_name ?? '', address: r.data.business_address ?? '' };
   if (r.error && r.error.code !== '42P01' && r.error.code !== 'PGRST205') throw new OpsError('Could not read this property’s invoice details.');
   if (propertyId !== 'XTSY-SHL-HOSTEL') throw new OpsError('Property invoice details not found.');
   // Older records and test fixtures keep their former hostel-only settings as a fallback.
-  const legacy = await d.db.from('be_settings').select('legal_name,gstin,business_address,state_code,sac_code').eq('id', 1).maybeSingle();
-  return {
-    propertyId, gstRegistered: false, legalName: legacy.data?.legal_name ?? '', gstin: legacy.data?.gstin ?? '', address: legacy.data?.business_address ?? '',
-    stateCode: legacy.data?.state_code ?? '17', sacCode: legacy.data?.sac_code ?? '996311',
-  };
+  const legacy = await d.db.from('be_settings').select('legal_name,business_address').eq('id', 1).maybeSingle();
+  return { propertyId, legalName: legacy.data?.legal_name ?? '', address: legacy.data?.business_address ?? '' };
 }
 
 export async function saveBusiness(d: OpsDeps, b: Business) {
   const problems = businessProblems(b);
   if (problems.length) throw new OpsError(problems.join(' '));
   const r = await d.db.from('be_property_invoice_profiles').upsert({
-    property_id: b.propertyId, legal_name: b.legalName.trim(), gst_registered: false,
-    gstin: b.gstin.trim().toUpperCase(), business_address: b.address.trim(),
-    state_code: b.stateCode, sac_code: b.sacCode, updated_at: d.now.toISOString(),
+    property_id: b.propertyId, legal_name: b.legalName.trim(), business_address: b.address.trim(), updated_at: d.now.toISOString(),
   }, { onConflict: 'property_id' });
   if (r.error) throw new OpsError('Could not save business details.');
   return { ok: true };
 }
 
-export interface InvoiceRow { id: string; kind: InvoiceKind; number: string; taxable: number; gst: number; issuedAt: string; reference: string; guestName: string; checkIn: string }
+export interface InvoiceRow { id: string; kind: InvoiceKind; number: string; amount: number; issuedAt: string; reference: string; guestName: string; checkIn: string }
 export interface PendingInvoice { id: string; reference: string; guestName: string; checkIn: string; checkOut: string; status: string; total: number }
 
 export async function listInvoices(d: OpsDeps, propertyId: Business['propertyId'] = 'XTSY-SHL-HOSTEL'): Promise<InvoiceRow[]> {
@@ -198,12 +184,13 @@ export async function listInvoices(d: OpsDeps, propertyId: Business['propertyId'
   const r = await query.order('issued_at', { ascending: false }).limit(300);
   if (r.error) throw new OpsError('Could not load invoices.');
   return (r.data ?? []).map((i: any) => ({
-    id: i.id, kind: i.kind as InvoiceKind, number: i.number, taxable: Number(i.taxable_paise), gst: Number(i.gst_paise),
+    // Older invoices may carry a GST amount in gst_paise: it is part of what the guest paid.
+    id: i.id, kind: i.kind as InvoiceKind, number: i.number, amount: Number(i.taxable_paise) + Number(i.gst_paise ?? 0),
     issuedAt: i.issued_at, reference: i.be_bookings?.reference ?? '', guestName: i.be_bookings?.guest_name ?? '', checkIn: i.be_bookings?.check_in ?? '',
   }));
 }
 
-/** Bookings that have stayed (or are staying) and have no tax invoice yet. */
+/** Bookings that have stayed (or are staying) and have no invoice yet. */
 export async function invoiceableBookings(d: OpsDeps, propertyId: Business['propertyId'] = 'XTSY-SHL-HOSTEL'): Promise<PendingInvoice[]> {
   // The current online booking ledger contains hostel stays only; campsite requests use their own enquiry flow.
   if (propertyId !== 'XTSY-SHL-HOSTEL') return [];
@@ -213,24 +200,23 @@ export async function invoiceableBookings(d: OpsDeps, propertyId: Business['prop
     .map((x: any) => ({ id: x.id, reference: x.reference, guestName: x.guest_name, checkIn: x.check_in, checkOut: x.check_out, status: x.status, total: Number(x.total_paise) }));
 }
 
-export async function issueTaxInvoice(d: OpsDeps, bookingId: string, propertyId: Business['propertyId'] = 'XTSY-SHL-HOSTEL') {
+export async function issueInvoice(d: OpsDeps, bookingId: string, propertyId: Business['propertyId'] = 'XTSY-SHL-HOSTEL') {
   if (!d.service) throw new OpsError('Invoice numbering is not available on this server.');
   if (propertyId !== 'XTSY-SHL-HOSTEL') throw new OpsError('Campsite bookings are not connected to this invoice ledger yet.');
   const biz = await getBusiness(d, propertyId);
-  if (businessProblems(biz).length) throw new OpsError('Save this property’s legal name, tax status and address under Business details first.');
-  const b = await d.db.from('be_bookings').select('id,status,check_in,taxable_paise,gst_paise,total_paise,be_invoices(kind)').eq('id', bookingId).maybeSingle();
+  if (businessProblems(biz).length) throw new OpsError('Save this property’s legal name and address under Property details on invoices first.');
+  const b = await d.db.from('be_bookings').select('id,status,check_in,total_paise,be_invoices(kind)').eq('id', bookingId).maybeSingle();
   if (!b.data) throw new OpsError('Booking not found.');
   if (!['confirmed', 'checked_in', 'settled'].includes(b.data.status)) throw new OpsError('Only confirmed, checked-in or settled bookings get an invoice.');
   if ((b.data.be_invoices ?? []).some((i: any) => i.kind === 'tax_invoice' || i.kind === 'business_invoice')) throw new OpsError('This booking already has an invoice.');
-  const kind: InvoiceKind = biz.gstRegistered ? 'tax_invoice' : 'business_invoice';
+  const kind: InvoiceKind = 'business_invoice';
   const fy = financialYear(todayInIndia(d.now));
   const seq = await d.service.rpc('be_next_invoice_seq', { p_fy: fy, p_kind: kind });
   if (seq.error || typeof seq.data !== 'number') throw new OpsError('Could not get the next invoice number.');
   const number = invoiceNumber(kind, fy, seq.data);
   const ins = await d.db.from('be_invoices').insert({
     booking_id: bookingId, kind, fy, seq: seq.data, number, property_id: biz.propertyId, business_snapshot: biz,
-    taxable_paise: biz.gstRegistered ? Number(b.data.taxable_paise) : Number(b.data.total_paise),
-    gst_paise: biz.gstRegistered ? Number(b.data.gst_paise) : 0,
+    taxable_paise: Number(b.data.total_paise), gst_paise: 0,
   }).select('id').single();
   if (ins.error) throw new OpsError(ins.error.code === '23505' ? 'This booking already has an invoice.' : 'Could not save the invoice.');
   return { ok: true, id: ins.data.id as string, number };
@@ -239,42 +225,39 @@ export async function issueTaxInvoice(d: OpsDeps, bookingId: string, propertyId:
 export interface InvoiceDoc {
   id: string; kind: InvoiceKind; number: string; issuedAt: string; business: Business;
   booking: { reference: string; guestName: string; guestEmail: string; guestPhone: string; checkIn: string; checkOut: string; nights: number };
-  lines: { description: string; sac: string; taxable: number; gstBps: number; gst: number }[];
-  taxable: number; gst: number; total: number;
-  /** Hotel accommodation is taxed where the property is, so GST splits into CGST and SGST. */
-  cgst: number; sgst: number;
+  lines: { description: string; amount: number }[];
+  total: number;
   paid: number; balance: number;
 }
 
 export async function getInvoiceDoc(d: OpsDeps, id: string): Promise<InvoiceDoc> {
   const i = await d.db.from('be_invoices').select('id,kind,number,issued_at,taxable_paise,gst_paise,booking_id,property_id,business_snapshot').eq('id', id).maybeSingle();
   if (!i.data) throw new OpsError('Invoice not found.');
-  const b = await d.db.from('be_bookings').select('reference,guest_name,guest_email,guest_phone,check_in,check_out,taxable_paise,gst_paise,total_paise,be_booking_lines(room_type_id,units,guests,taxable_paise,gst_bps,gst_paise),be_payments(kind,status,amount_paise)').eq('id', i.data.booking_id).single();
+  const b = await d.db.from('be_bookings').select('reference,guest_name,guest_email,guest_phone,check_in,check_out,total_paise,be_booking_lines(room_type_id,units,guests,taxable_paise,gst_paise),be_payments(kind,status,amount_paise)').eq('id', i.data.booking_id).single();
   if (!b.data) throw new OpsError('Booking not found.');
-  const currentBusiness = await getBusiness(d, i.data.property_id ?? 'XTSY-SHL-HOSTEL');
-  const business: Business = i.data.business_snapshot ?? (i.data.kind === 'tax_invoice' ? { ...currentBusiness, gstRegistered: false } : currentBusiness);
+  const snap = i.data.business_snapshot as Partial<Business> | null;
+  const business: Business = snap?.legalName ? { propertyId: snap.propertyId ?? 'XTSY-SHL-HOSTEL', legalName: snap.legalName, address: snap.address ?? '' } : await getBusiness(d, i.data.property_id ?? 'XTSY-SHL-HOSTEL');
   const nights = daysBetween(b.data.check_in, b.data.check_out);
-  const taxable = Number(i.data.taxable_paise), gst = Number(i.data.gst_paise);
+  // Older invoices may carry a GST amount in gst_paise: it is shown as part of each amount paid.
+  const total = Number(i.data.taxable_paise) + Number(i.data.gst_paise ?? 0);
   let lines: InvoiceDoc['lines'];
-  if (i.data.kind === 'business_invoice') {
-    lines = [{ description: `Accommodation at ${business.legalName}, ${nights} night${nights === 1 ? '' : 's'}`, sac: business.sacCode, taxable, gstBps: 0, gst: 0 }];
-  } else if (i.data.kind === 'advance_receipt') {
-    lines = [{ description: `Advance towards accommodation, booking ${b.data.reference}`, sac: business.sacCode, taxable, gstBps: taxable > 0 ? Math.round((gst / taxable) * 10_000) : 0, gst }];
+  if (i.data.kind === 'advance_receipt') {
+    lines = [{ description: `Advance towards accommodation, booking ${b.data.reference}`, amount: total }];
+  } else if (i.data.kind === 'business_invoice') {
+    lines = [{ description: `Accommodation at ${business.legalName}, ${nights} night${nights === 1 ? '' : 's'}`, amount: total }];
   } else {
     lines = (b.data.be_booking_lines ?? []).map((l: any) => ({
       description: `${findRoomType(l.room_type_id)?.name ?? l.room_type_id} × ${l.units}, ${nights} night${nights === 1 ? '' : 's'}`,
-      sac: business.sacCode, taxable: Number(l.taxable_paise), gstBps: Number(l.gst_bps), gst: Number(l.gst_paise),
+      amount: Number(l.taxable_paise) + Number(l.gst_paise ?? 0),
     }));
-    const restTaxable = taxable - lines.reduce((s, l) => s + l.taxable, 0);
-    const restGst = gst - lines.reduce((s, l) => s + l.gst, 0);
-    if (restTaxable > 0) lines.push({ description: 'Breakfast, TAB Bistro', sac: '996331', taxable: restTaxable, gstBps: 500, gst: restGst });
+    const rest = total - lines.reduce((s, l) => s + l.amount, 0);
+    if (rest > 0) lines.push({ description: 'Breakfast, TAB Bistro', amount: rest });
   }
   const paid = (b.data.be_payments ?? []).filter((p: any) => p.status === 'succeeded' && p.kind !== 'refund').reduce((s: number, p: any) => s + Number(p.amount_paise), 0);
-  const cgst = Math.floor(gst / 2);
   return {
     id: i.data.id, kind: i.data.kind, number: i.data.number, issuedAt: i.data.issued_at, business,
     booking: { reference: b.data.reference, guestName: b.data.guest_name, guestEmail: b.data.guest_email ?? '', guestPhone: b.data.guest_phone, checkIn: b.data.check_in, checkOut: b.data.check_out, nights },
-    lines, taxable, gst, total: taxable + gst, cgst, sgst: gst - cgst,
+    lines, total,
     paid, balance: Math.max(0, Number(b.data.total_paise) - paid),
   };
 }

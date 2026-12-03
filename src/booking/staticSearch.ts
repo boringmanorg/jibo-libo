@@ -28,23 +28,30 @@ export function staticDateProblem(checkIn: string, checkOut: string, now = new D
   return null;
 }
 
-export function staticSearch(checkIn: IsoDate, checkOut: IsoDate, photos: Record<string, { src: string; alt: string }[]> = {}, closures: ClosureRow[] = [], sheet: SheetAvailability = {}, now = new Date(), pricing: SmartRule[] = []): SearchResult {
+/**
+ * hideAvailability (owner, 3 Dec 2026: /book is enquiry only, no live availability): every room
+ * stays selectable and no count, "Full" or "Sold out" is shown; the desk confirms on WhatsApp.
+ * Prices are worked out exactly as before, from the same counts, so no displayed price changes.
+ */
+export function staticSearch(checkIn: IsoDate, checkOut: IsoDate, photos: Record<string, { src: string; alt: string }[]> = {}, closures: ClosureRow[] = [], sheet: SheetAvailability = {}, now = new Date(), pricing: SmartRule[] = [], hideAvailability = false): SearchResult {
   const today = todayInIndia(now);
   const nights = daysBetween(checkIn, checkOut);
   const rooms = BOOKING_ROOM_TYPES.map((r) => {
     // The Google Sheet's count for the night (else the full room count), less console blocks;
     // caps the +/− stepper and marks full nights.
     const free = (night: IsoDate) => freeAfterClosures(closures, r.id, night, sheetCapacity(sheet, r.id, night, r.units));
-    const stay = stayNights(checkIn, checkOut).map(free);
+    const counted = (night: IsoDate) => free(night);
+    const shownFree = (night: IsoDate) => (hideAvailability ? r.units : counted(night));
+    const stay = stayNights(checkIn, checkOut).map(counted);
     const rule = pricing.find((p) => p.roomTypeId === r.id);
     const rateOn = (night: IsoDate, f: number) => smartRate(r.rate, rule, f, r.units, night, today);
     const stayRates = stayNights(checkIn, checkOut).map((n, i) => rateOn(n, stay[i] ?? 0));
     return {
       id: r.id, name: r.name, descriptor: r.descriptor, soldAs: r.soldAs, femaleOnly: r.femaleOnly, maxGuestsPerUnit: r.maxGuestsPerUnit,
       fromRate: stayRates.length ? Math.min(...stayRates) : r.rate,
-      freeForStay: stay.length ? Math.min(...stay) : 0,
+      freeForStay: hideAvailability ? r.units : stay.length ? Math.min(...stay) : 0,
       totalUnits: r.units,
-      strip: stayNights(checkIn, addDays(checkIn, STRIP_NIGHTS)).map((night) => { const f = free(night); return { night, free: f, rate: rateOn(night, f), closed: f === 0 }; }),
+      strip: stayNights(checkIn, addDays(checkIn, STRIP_NIGHTS)).map((night) => { const f = counted(night); const s = shownFree(night); return { night, free: s, rate: rateOn(night, f), closed: s === 0 }; }),
       photos: photos[r.id] ?? [],
     };
   });
@@ -57,7 +64,7 @@ export function staticSearch(checkIn: IsoDate, checkOut: IsoDate, photos: Record
   return { live: false, inventorySynced: false, checkIn, checkOut, nights, rooms, fromRate: open.length ? Math.min(...open.map((r) => r.fromRate)) : null, ...(suggestions ? { suggestions } : {}) };
 }
 
-/** Quote with the default console settings (owner's GST slabs and Zoho fee table). */
+/** Quote with the default console settings (Zoho fee table). */
 export function staticQuote(input: { checkIn: IsoDate; checkOut: IsoDate; rooms: { roomTypeId: string; units: number; guests: number }[]; breakfast: BreakfastPick[]; method: PaymentMethod }, opts: { closures?: ClosureRow[]; sheet?: SheetAvailability; pricing?: SmartRule[]; now?: Date } = {}) {
   const settings = settingsFromRow(null);
   const today = todayInIndia(opts.now ?? new Date());
@@ -70,7 +77,6 @@ export function staticQuote(input: { checkIn: IsoDate; checkOut: IsoDate; rooms:
   const quote = quoteStay({
     rateFor: rateFor as never,
     checkIn: input.checkIn, checkOut: input.checkOut, rooms: input.rooms, breakfast: input.breakfast,
-    gstSlabFor: (id) => settings.gstSlabs[id], breakfastGstSlab: settings.breakfastGst,
   });
   return { quote, advanceCharge: chargeFor(quote.advance, input.method, settings.feeTable) };
 }

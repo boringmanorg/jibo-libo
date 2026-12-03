@@ -6,6 +6,7 @@ import { PageShell } from "@/components/v2/blocks";
 import { z } from "zod";
 import { BOOK_PAGE_PENDING, loadBookPageData, rememberBookPageData, type BookPageData } from "@/booking/bookPageLoader";
 import type { IsoDate } from "@/booking/dates";
+import { LIVE_AVAILABILITY_ON_BOOK } from "@/booking/liveAvailability";
 import { buildRouteHead } from "@/lib/seo-head";
 import { inr, roomPrice } from "@/components/v2/pricing";
 import { PANORAMA_STAY_ONLY } from "@/data/panoramaPricing";
@@ -71,7 +72,7 @@ function BookPage() {
   // Site header (logo, menu) and footer around the booking page; the page has its own bottom bar.
   return (
     <PageShell cta={false} bar={false}>
-      <StayEngine hiddenRooms={profile.data?.hiddenRoomTypes} mode={live ? "live" : "enquiry"} pending={!!data.pending} photos={photos} closures={closures} sheet={sheet} pricing={data.pricing} initialLocation={location} initialDates={checkIn && checkOut ? { checkIn: checkIn as IsoDate, checkOut: checkOut as IsoDate } : undefined} />
+      <StayEngine hiddenRooms={profile.data?.hiddenRoomTypes} mode={live && LIVE_AVAILABILITY_ON_BOOK ? "live" : "enquiry"} pending={!!data.pending} photos={photos} closures={closures} sheet={sheet} pricing={data.pricing} initialLocation={location} initialDates={checkIn && checkOut ? { checkIn: checkIn as IsoDate, checkOut: checkOut as IsoDate } : undefined} />
     </PageShell>
   );
 }

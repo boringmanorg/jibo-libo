@@ -112,7 +112,7 @@ export default function GroupsV2() {
               packageTitle="Group booking"
               category="group"
               types={['Group tour', 'Corporate offsite', 'College trip', 'Whole-dorm stay', 'Group catering', 'Other']}
-              note="GST invoices available on request."
+              note="Invoices available on request."
             />
           </div>
         </section>

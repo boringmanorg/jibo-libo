@@ -7,7 +7,7 @@ const TrustSignals = () => (
       { icon: Award, label: '4.7★ Google Rating', sub: '256 Google reviews' },
       { icon: Users, label: `${HAPPY_GUESTS.display} Guests`, sub: 'Hosted since 2024' },
       { icon: MapPin, label: 'Local Experts', sub: 'Based in Shillong' },
-      { icon: Shield, label: 'Verified Business', sub: 'GST registered' },
+      { icon: Shield, label: 'Verified Business', sub: 'Invoice for every stay' },
     ].map(({ icon: Icon, label, sub }) => (
       <div key={label} className="flex flex-col items-center text-center p-3 rounded-lg bg-muted/30 border border-border/50">
         <Icon className="h-5 w-5 text-primary mb-1.5" />

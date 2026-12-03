@@ -27,15 +27,15 @@ describe('one source for public room rates', () => {
 
   it('the WhatsApp enquiry flow quotes the new triple room and standard dorm', () => {
     const cat = staticRoomCatalogue();
-    expect(resolveBookingQuote(cat, [{ name: 'Triple Room with Mountain View', quantity: 1, kind: 'private', capacity: 3 }], 1).total).toBe(3150);
-    expect(resolveBookingQuote(cat, [{ name: 'Bed in 6-Bed Standard Dormitory', quantity: 2, kind: 'dorm', capacity: 6 }], 1).total).toBe(945);
+    expect(resolveBookingQuote(cat, [{ name: 'Triple Room with Mountain View', quantity: 1, kind: 'private', capacity: 3 }], 1).total).toBe(3000);
+    expect(resolveBookingQuote(cat, [{ name: 'Bed in 6-Bed Standard Dormitory', quantity: 2, kind: 'dorm', capacity: 6 }], 1).total).toBe(900);
   });
 
-  it('enquiry quotes add GST on top of the rate', () => {
+  it('enquiry quotes add no GST: the total is the rate (owner, 3 Dec 2026)', () => {
     const q = quoteStay([{ nightlyRate: 400, quantity: 2 }], 2);
     expect(q.subtotal).toBe(1600);
-    expect(q.taxes).toBe(80);
-    expect(q.total).toBe(1680);
+    expect(q).not.toHaveProperty('taxes');
+    expect(q.total).toBe(1600);
   });
 });
 

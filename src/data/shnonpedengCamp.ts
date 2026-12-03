@@ -47,12 +47,6 @@ export const CAMP_PHOTOS: { src: string; alt: string }[] = [
   { n: 5, alt: 'A row of tents on the Umngot riverbank, Shnonpedeng' },
 ].map(({ n, alt }) => ({ src: `/img/o/shnonpedeng-camp-${n}-1280.webp`, alt }));
 
-/**
- * Listed camp prices exclude GST. No GST is collected for now (owner, 20 Nov 2026); when it starts,
- * set the rate here and every page and quote adds it on top.
- */
-export const CAMP_GST_PERCENT = 0;
-export const CAMP_GST_NOTE = "";
 
 export type CampRequest = {
   nights: number;
@@ -87,8 +81,6 @@ export function campQuote(r: CampRequest): { lines: CampQuoteLine[]; total: numb
     const people = r.meals[m.id];
     if (people > 0) lines.push({ label: `${m.title} × ${people} guest${people === 1 ? '' : 's'} × ${n} ${m.id === 'breakfast' ? 'morning' : m.id === 'combo' ? 'day' : 'night'}${n === 1 ? '' : 's'}`, amount: people * m.price * n });
   }
-  const subtotal = lines.reduce((s, l) => s + l.amount, 0);
-  const gst = Math.round((subtotal * CAMP_GST_PERCENT) / 100);
-  if (gst > 0) lines.push({ label: `GST ${CAMP_GST_PERCENT}%`, amount: gst });
-  return { lines, total: subtotal + gst };
+  // No GST is added (owner, 3 Dec 2026): the listed prices are the full price.
+  return { lines, total: lines.reduce((s, l) => s + l.amount, 0) };
 }

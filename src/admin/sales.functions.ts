@@ -3,7 +3,7 @@ import { createServerFn } from '@tanstack/react-start';
 import { z } from 'zod';
 import { requirePropertyAdmin } from './adminAuth';
 import { assertPropertyScope, canManageProperty } from './consoleScope';
-import { type SalesPayment, folioTotals, gstBreakdown, invoiceBlocker, paymentProblem, propertyForKind, type FolioLine } from './sales';
+import { type SalesPayment, folioTotals, invoiceBlocker, paymentProblem, propertyForKind, type FolioLine } from './sales';
 
 import type { Database, Json } from '@/integrations/supabase/types';
 import type { Cancellation, PaymentRequest } from './bookingLifecycle';
@@ -22,16 +22,15 @@ async function enquiry(ctx: Ctx, id: string) {
 export const getSalesFolio = createServerFn({ method: 'GET' })
   .middleware([requirePropertyAdmin])
   .inputValidator(z.object({ enquiryId: uuid }))
-  .handler(async ({ data, context }): Promise<{ status: string; cancellation: Cancellation | null; paymentRequest: PaymentRequest | null; refunds: { amount: number; method: string; refundedOn: string; reference: string }[]; payments: { id: string; amount: number; method: string; paidOn: string; note: string }[]; invoice: { id: string; number: string; total: number } | null; gstRegistered: boolean }> => {
+  .handler(async ({ data, context }): Promise<{ status: string; cancellation: Cancellation | null; paymentRequest: PaymentRequest | null; refunds: { amount: number; method: string; refundedOn: string; reference: string }[]; payments: { id: string; amount: number; method: string; paidOn: string; note: string }[]; invoice: { id: string; number: string; total: number } | null }> => {
     const ctx = context as Ctx;
     const e = await enquiry(ctx, data.enquiryId);
-    const [p, inv, biz, refunds] = await Promise.all([
+    const [p, inv, refunds] = await Promise.all([
       ctx.supabase.from('be_sales_payments').select('id,amount_rupees,method,paid_on,note,created_at').eq('enquiry_id', e.id).order('paid_on'),
       ctx.supabase.from('be_sales_invoices').select('id,number,total_rupees').eq('enquiry_id', e.id).maybeSingle(),
-      ctx.supabase.from('be_property_invoice_profiles').select('gst_registered').eq('property_id', e.propertyId).maybeSingle(),
       ctx.supabase.from('be_sales_refunds').select('amount_rupees,method,refunded_on,reference').eq('enquiry_id', e.id).eq('property_id', e.propertyId).order('created_at').limit(500),
     ]);
-    if (p.error || inv.error || biz.error || refunds.error) throw new Error('Could not load the payment ledger. Please retry.');
+    if (p.error || inv.error || refunds.error) throw new Error('Could not load the payment ledger. Please retry.');
     return {
       status: e.cancellation ? 'cancelled' : e.status,
       cancellation: e.cancellation as unknown as Cancellation | null,
@@ -39,7 +38,6 @@ export const getSalesFolio = createServerFn({ method: 'GET' })
       refunds: (refunds.data ?? []).map((r) => ({ amount: Number(r.amount_rupees), method: r.method, refundedOn: r.refunded_on, reference: r.reference })),
       payments: (p.data ?? []).map((x) => ({ id: x.id as string, amount: Number(x.amount_rupees), method: x.method as string, paidOn: x.paid_on as string, note: (x.note ?? '') as string })),
       invoice: inv.data ? { id: inv.data.id as string, number: inv.data.number as string, total: Number(inv.data.total_rupees) } : null,
-      gstRegistered: false,
     };
   });
 
@@ -79,22 +77,21 @@ export const deleteSalesPayment = createServerFn({ method: 'POST' })
 
 export const issueSalesInvoice = createServerFn({ method: 'POST' })
   .middleware([requirePropertyAdmin])
-  .inputValidator(z.object({ enquiryId: uuid, lines: z.array(z.object({ description: z.string().max(200), amount: z.number().max(10_000_000), gstRate: z.union([z.literal(0), z.literal(5), z.literal(12), z.literal(18)]).optional() })).min(1).max(12) }))
+  .inputValidator(z.object({ enquiryId: uuid, lines: z.array(z.object({ description: z.string().max(200), amount: z.number().max(10_000_000) })).min(1).max(12) }))
   .handler(async ({ data, context }) => {
     const ctx = context as Ctx;
     const e = await enquiry(ctx, data.enquiryId);
     const [biz, pays, existing, ci] = await Promise.all([
-      ctx.supabase.from('be_property_invoice_profiles').select('legal_name,gst_registered,gstin,business_address,state_code,sac_code').eq('property_id', e.propertyId).maybeSingle(),
+      ctx.supabase.from('be_property_invoice_profiles').select('legal_name,business_address').eq('property_id', e.propertyId).maybeSingle(),
       ctx.supabase.from('be_sales_payments').select('amount_rupees,method,paid_on,note').eq('enquiry_id', e.id).order('paid_on'),
       ctx.supabase.from('be_sales_invoices').select('id').eq('enquiry_id', e.id).maybeSingle(),
       ctx.supabase.from('be_self_check_ins').select('guest_name,phone,email,city,state,country,total_guests,purpose,check_in_date,check_in_time,check_out_date,check_out_time,allocated_units').eq('property_id', e.propertyId).eq('booking_reference', e.reference).order('created_at', { ascending: false }).limit(1),
     ]);
     if (!biz.data || String(biz.data.legal_name ?? '').trim().length < 3) throw new Error('Save this property’s legal name and address first.');
-    const registered = false; // Owner decision (3 Dec 2026): invoices carry no GST.
-    if (registered && !/^[0-9]{2}[A-Z0-9]{13}$/.test(String(biz.data.gstin ?? '').trim().toUpperCase())) throw new Error('Save this property’s GSTIN first.');
-    const lines: FolioLine[] = data.lines.map((l) => ({ description: l.description.trim(), amount: Math.round(l.amount * 100) / 100, ...(registered ? { gstRate: l.gstRate } : {}) }));
+    // No GST is charged (owner, 3 Dec 2026): every invoice is a plain invoice of the amounts paid.
+    const lines: FolioLine[] = data.lines.map((l) => ({ description: l.description.trim(), amount: Math.round(l.amount * 100) / 100 }));
     const payments = (pays.data ?? []).map((p) => ({ amount: Number(p.amount_rupees), method: p.method as SalesPayment['method'], paidOn: p.paid_on, note: p.note ?? '' }));
-    const blocker = invoiceBlocker({ status: e.status, kind: e.kind, payments: payments.length, gstRegistered: false, hasInvoice: !!existing.data, lines });
+    const blocker = invoiceBlocker({ status: e.status, kind: e.kind, payments: payments.length, hasInvoice: !!existing.data, lines });
     if (blocker) throw new Error(blocker);
     const { z } = await import('zod');
     const { findRoomType } = await import('@/booking/catalogue');
@@ -109,7 +106,7 @@ export const issueSalesInvoice = createServerFn({ method: 'POST' })
     const { getServiceClient } = await import('./serviceClient.server');
     const { financialYear, invoiceNumber } = await import('@/booking/invoiceNumber');
     const fy = financialYear(todayIndia());
-    const kind = registered ? 'tax_invoice' as const : 'business_invoice' as const;
+    const kind = 'business_invoice' as const;
     const service = getServiceClient();
     if (!service) throw new Error('Invoice numbering is not available on this server.');
     const seq = await service.rpc('be_next_invoice_seq', { p_fy: fy, p_kind: kind });
@@ -121,9 +118,9 @@ export const issueSalesInvoice = createServerFn({ method: 'POST' })
       address: c ? [c.city, c.state, c.country].filter(Boolean).join(', ') : '', guests: c?.total_guests ?? e.guests, purpose: c?.purpose ?? '',
       checkIn: e.check_in, checkOut: e.check_out, arrival: c ? `${c.check_in_date} ${String(c.check_in_time ?? '').slice(0, 5)}` : '',
       departure: c?.check_out_date ? `${c.check_out_date} ${String(c.check_out_time ?? '').slice(0, 5)}` : '', rooms: (c?.allocated_units ?? []) as string[],
-      lines, payments, roomSelections, ...folioTotals(lines, payments), ...(registered ? { gst: gstBreakdown(lines) } : {}),
+      lines, payments, roomSelections, ...folioTotals(lines, payments),
     };
-    const business = { legalName: biz.data.legal_name, gstRegistered: registered, gstin: registered ? String(biz.data.gstin).trim().toUpperCase() : '', address: biz.data.business_address ?? '', stateCode: biz.data.state_code ?? '17', sacCode: biz.data.sac_code ?? '996311' };
+    const business = { legalName: biz.data.legal_name, address: biz.data.business_address ?? '' };
     const ins = await ctx.supabase.from('be_sales_invoices').insert({ enquiry_id: e.id, property_id: e.propertyId, kind, fy, seq: seq.data, number, folio: folio as unknown as NonNullable<Json>, business_snapshot: business as unknown as NonNullable<Json>, total_rupees: folio.total, issued_by: ctx.userId }).select('id').single();
     if (ins.error) throw new Error(ins.error.code === '23505' ? 'This booking already has an invoice.' : ins.error.code === 'P0001' ? 'The selected room type is no longer available for every booked night. Check Inventory before invoicing.' : 'Could not save the invoice.');
     return { id: ins.data.id as string, number };
@@ -254,8 +251,8 @@ async function loadStays(ctx: Ctx, propertyId?: 'XTSY-SHL-HOSTEL' | 'XTSY-SHN-CA
   return { stays, names };
 }
 
-type InvoiceBusiness = { legalName: string; gstRegistered: boolean; gstin: string; address: string; stateCode: string; sacCode: string };
-type InvoiceDoc = { reference: string; guestName: string; phone: string; email: string; address: string; guests: number; purpose: string; checkIn: string; checkOut: string; arrival: string; departure: string; rooms: string[]; lines: FolioLine[]; gst?: ReturnType<typeof gstBreakdown> };
+type InvoiceBusiness = { legalName: string; address: string };
+type InvoiceDoc = { reference: string; guestName: string; phone: string; email: string; address: string; guests: number; purpose: string; checkIn: string; checkOut: string; arrival: string; departure: string; rooms: string[]; lines: FolioLine[] };
 
 /** Last-minute group change: someone joins or drops out. Updates the head count and leaves a dated note; prices are not recalculated. */
 export const changeStayGuests = createServerFn({ method: 'POST' })

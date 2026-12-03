@@ -1,13 +1,12 @@
 /**
- * Price build-up, in this order (owner, 19 Nov 2026):
- * room rates and add-ons → GST per line → gateway charge on the amount being paid now.
+ * Price build-up, in this order (owner, 19 Nov 2026; no GST from 3 Dec 2026):
+ * room rates and add-ons → gateway charge on the amount being paid now.
  */
 import { findRoomType } from './catalogue';
 import { breakfastItem, MAX_BREAKFAST_QTY, type BreakfastPick } from '@/data/breakfastMenu';
 import { stayNights, type IsoDate } from './dates';
 import { applyBps, rupees, type Paise } from './money';
 import { splitPayment } from './policy';
-import { slabBps, suggestAccommodationSlab, type GstSlab } from './tax';
 import { GST_ON_FEE_BPS, type FeeTable, type PaymentMethod } from './payments/fees';
 
 export interface QuoteRequest {
@@ -18,18 +17,14 @@ export interface QuoteRequest {
   breakfast: BreakfastPick[];
   /** Nightly rate per unit (the catalogue rate until Stage 2 pricing control). */
   rateFor?: (roomTypeId: string, night: IsoDate) => Paise;
-  gstSlabFor?: (roomTypeId: string) => GstSlab;
-  breakfastGstSlab?: GstSlab;
 }
 
-export interface QuoteLine { label: string; taxable: Paise; gstBps: number; gst: Paise }
+export interface QuoteLine { label: string; amount: Paise }
 
 export interface Quote {
   nights: number;
   lines: QuoteLine[];
-  taxable: Paise;
-  gst: Paise;
-  /** Rooms and add-ons with GST: the booking total before any gateway charge. */
+  /** Rooms and add-ons: the booking total before any gateway charge. */
   total: Paise;
   advance: Paise;
   balance: Paise;
@@ -49,11 +44,8 @@ export function quoteStay(req: QuoteRequest): Quote {
       throw new Error(`${room.name}: ${r.units} ${room.soldAs === 'bed' ? 'bed' : 'room'}(s) hold up to ${r.units * room.maxGuestsPerUnit} guest(s).`);
     }
     const nightly = nights.map((n) => req.rateFor?.(room.id, n) ?? room.rate);
-    const taxable = nightly.reduce((s, rate) => s + rate * r.units, 0);
-    // The slab follows the tariff per unit per night; the highest night decides when rates vary.
-    const slab = req.gstSlabFor?.(room.id) ?? suggestAccommodationSlab(Math.max(...nightly));
-    const gstBps = slabBps(slab);
-    lines.push({ label: `${room.name} × ${r.units} × ${nights.length} night(s)`, taxable, gstBps, gst: applyBps(taxable, gstBps) });
+    const amount = nightly.reduce((s, rate) => s + rate * r.units, 0);
+    lines.push({ label: `${room.name} × ${r.units} × ${nights.length} night(s)`, amount });
   }
 
   const mornings = nights.length;
@@ -64,22 +56,20 @@ export function quoteStay(req: QuoteRequest): Quote {
     if (seen.has(item.id)) throw new Error(`${item.name} is listed twice.`);
     seen.add(item.id);
     if (!Number.isInteger(pick.qty) || pick.qty < 1 || pick.qty > MAX_BREAKFAST_QTY) throw new Error(`Choose 1 to ${MAX_BREAKFAST_QTY} of ${item.name}.`);
-    const taxable = rupees(item.price) * pick.qty * mornings;
-    const gstBps = slabBps(req.breakfastGstSlab ?? { kind: '5' });
+    const amount = rupees(item.price) * pick.qty * mornings;
     // Labels start with "Breakfast" so invoices and the summary group them as breakfast.
-    lines.push({ label: `Breakfast: ${item.name} × ${pick.qty} × ${mornings} morning(s)`, taxable, gstBps, gst: applyBps(taxable, gstBps) });
+    lines.push({ label: `Breakfast: ${item.name} × ${pick.qty} × ${mornings} morning(s)`, amount });
   }
 
-  const taxable = lines.reduce((s, l) => s + l.taxable, 0);
-  const gst = lines.reduce((s, l) => s + l.gst, 0);
-  const total = taxable + gst;
-  return { nights: nights.length, lines, taxable, gst, total, ...splitPayment(total) };
+  const total = lines.reduce((s, l) => s + l.amount, 0);
+  return { nights: nights.length, lines, total, ...splitPayment(total) };
 }
 
 /**
- * What the guest pays for one payment (advance or balance): the amount, the gateway charge for
- * the chosen method, and 18% GST on that charge. With Zoho's convenience fee switched on, Zoho
- * adds the charge at its checkout; this figure is what the guest is shown beforehand.
+ * What the guest pays for one payment (advance or balance): the amount, Zoho's charge for the
+ * chosen method, and the 18% GST Zoho itself adds on that charge (Zoho's tax on its own fee; XTSY
+ * charges no GST). With Zoho's convenience fee switched on, Zoho adds both at its checkout; this
+ * figure is what the guest is shown beforehand.
  */
 export function chargeFor(amount: Paise, method: PaymentMethod, fees: FeeTable): { amount: Paise; gatewayCharge: Paise; gstOnCharge: Paise; payable: Paise } {
   const gatewayCharge = applyBps(amount, fees[method]?.bps ?? 0);

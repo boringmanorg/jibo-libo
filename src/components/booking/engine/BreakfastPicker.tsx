@@ -22,7 +22,7 @@ export default function BreakfastPicker({ picks, onChange, mornings }: { picks: 
 
   return (
     <div>
-      <p className="mb-3 text-sm text-xt-mute">Pick dishes and drinks from the TAB Bistro menu. Each is served every morning of your stay, 8:45 AM to 12 PM. Prices are before 5% GST.</p>
+      <p className="mb-3 text-sm text-xt-mute">Pick dishes and drinks from the TAB Bistro menu. Each is served every morning of your stay, 8:45 AM to 12 PM.</p>
       <div className="inline-flex rounded-full border border-xt-line bg-white/60 p-1" role="tablist" aria-label="Breakfast menu">
         {GROUPS.map((g) => (
           <button key={g} type="button" role="tab" aria-selected={group === g} onClick={() => setGroup(g)}

@@ -4,14 +4,13 @@ import { isIsoDate, stayNights, todayInIndia } from '@/booking/dates';
 import { rupees } from '@/booking/money';
 import { canChangeDates, lastChangeDate, refundOnCancel, splitPayment } from '@/booking/policy';
 import { chargeFor, quoteStay } from '@/booking/pricing';
-import { slabMismatch, suggestAccommodationSlab } from '@/booking/tax';
 import { DEFAULT_FEE_TABLE, validateFeeTable, type FeeTable } from '@/booking/payments/fees';
 import { freeUnitsForStay, freeUnitsPerNight } from '@/booking/availability';
 
 const at = (iso: string) => new Date(iso);
 
 describe('room catalogue (owner, 19 Nov 2026)', () => {
-  it('sells exactly the seven confirmed room types, with their units and rates before GST', () => {
+  it('sells exactly the seven confirmed room types, with their units and rates (no GST added)', () => {
     expect(BOOKING_ROOM_TYPES.map((r) => [r.id, r.units, r.rate / 100])).toEqual([
       ['bed-in-8-bed-mixed-dormitory', 8, 400],
       ['bed-in-6-bed-standard-dormitory', 14, 450],
@@ -97,21 +96,21 @@ describe('cancellation and payment split', () => {
   });
 });
 
-describe('pricing: rates, then GST, then the gateway charge', () => {
-  it('prices two dorm beds for two nights at 5% GST', () => {
+describe('pricing: rates, then the gateway charge (no GST, owner 3 Dec 2026)', () => {
+  it('prices two dorm beds for two nights with no GST added', () => {
     const q = quoteStay({ checkIn: '2026-12-01', checkOut: '2026-12-03', rooms: [{ roomTypeId: 'bed-in-6-bed-mixed-dormitory', units: 2, guests: 2 }], breakfast: [] });
-    expect([q.taxable, q.gst, q.total, q.advance, q.balance]).toEqual([rupees(2000), rupees(100), rupees(2100), rupees(525), rupees(1575)]);
+    expect([q.total, q.advance, q.balance]).toEqual([rupees(2000), rupees(500), rupees(1500)]);
+    expect(q).not.toHaveProperty('gst');
   });
   it('prices the suite to the paisa', () => {
     const q = quoteStay({ checkIn: '2026-12-01', checkOut: '2026-12-02', rooms: [{ roomTypeId: 'experience-by-xtsy', units: 1, guests: 2 }], breakfast: [] });
-    expect([q.taxable, q.gst, q.total]).toEqual([499900, 24995, 524895]);
+    expect(q.total).toBe(499900);
   });
-  it('prices breakfast item by item from the TAB Bistro menu, every morning, plus 5% GST', () => {
+  it('prices breakfast item by item from the TAB Bistro menu, every morning, at menu prices', () => {
     // 2 × Masala Dosa (₹180) + 2 × Milk Chai (₹60) each morning, two mornings.
     const q = quoteStay({ checkIn: '2026-12-01', checkOut: '2026-12-03', rooms: [{ roomTypeId: 'king-room-with-mountain-view', units: 1, guests: 2 }], breakfast: [{ item: 'masala-dosa', qty: 2 }, { item: 'milk-chai', qty: 2 }] });
     const bf = q.lines.filter((l) => l.label.startsWith('Breakfast'));
-    expect(bf.map((l) => l.taxable)).toEqual([rupees(720), rupees(240)]);
-    expect(bf.map((l) => l.gst)).toEqual([rupees(36), rupees(12)]);
+    expect(bf.map((l) => l.amount)).toEqual([rupees(720), rupees(240)]);
   });
   it('refuses breakfast items that are not on the menu, or odd quantities', () => {
     const base = { checkIn: '2026-12-01' as const, checkOut: '2026-12-02' as const, rooms: [{ roomTypeId: 'king-room-with-mountain-view', units: 1, guests: 2 }] };
@@ -127,7 +126,7 @@ describe('pricing: rates, then GST, then the gateway charge', () => {
     expect(() => quoteStay({ checkIn: '2026-12-02', checkOut: '2026-12-02', rooms, breakfast: [] })).toThrow();
     expect(() => quoteStay({ checkIn: '2026-12-01', checkOut: '2027-01-15', rooms, breakfast: [] })).toThrow(/30 nights/);
   });
-  it('adds the charge for the method the guest picks, plus 18% GST on that charge', () => {
+  it("adds the charge for the method the guest picks, plus Zoho's own 18% GST on that charge", () => {
     // ₹525 advance by credit card at Zoho's 2% online rate: ₹10.50 charge, ₹1.89 GST on it.
     expect(chargeFor(rupees(525), 'credit_card', DEFAULT_FEE_TABLE)).toEqual({ amount: 52500, gatewayCharge: 1050, gstOnCharge: 189, payable: 53739 });
     // UPI at 0.5%: ₹2.63 charge, ₹0.47 GST.
@@ -136,14 +135,11 @@ describe('pricing: rates, then GST, then the gateway charge', () => {
   });
 });
 
-describe('GST slab selection', () => {
-  it('suggests 5% up to ₹7,500 a night and 18% above', () => {
-    expect(suggestAccommodationSlab(rupees(7500)).kind).toBe('5');
-    expect(suggestAccommodationSlab(rupees(7501)).kind).toBe('18');
-  });
-  it('warns when an admin picks a slab that does not match the tariff', () => {
-    expect(slabMismatch(rupees(4999), { kind: '18' })).toMatch(/usually takes 5%/);
-    expect(slabMismatch(rupees(4999), { kind: '5' })).toBeNull();
+describe('no GST anywhere (owner, 3 Dec 2026)', () => {
+  it('has no GST slab module and no GST on quote lines', async () => {
+    await expect(import('@/booking/tax' as string)).rejects.toThrow();
+    const q = quoteStay({ checkIn: '2026-12-01', checkOut: '2026-12-02', rooms: [{ roomTypeId: 'king-room-with-mountain-view', units: 1, guests: 2 }], breakfast: [] });
+    expect(q.lines.every((l) => Object.keys(l).sort().join() === 'amount,label')).toBe(true);
   });
 });
 

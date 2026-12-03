@@ -53,17 +53,17 @@ describe('Booking engine page', () => {
     expect(html).toContain('Switch live booking on');
     for (const b of ready.blockers) expect(html).toContain(b);
   });
-  it('lists a GST slab picker for all seven rooms and breakfast', async () => {
+  it('has no GST settings (owner, 3 Dec 2026: no GST is charged)', async () => {
     const html = await render('booking-engine', { '["engine","status"]': ready });
-    for (const r of BOOKING_ROOM_TYPES) expect(html).toContain(r.name);
-    expect(html).toContain('Breakfast (TAB Bistro)');
-    expect(html.match(/5% — tariff up to ₹7,500/g)?.length).toBe(8);
+    expect(html).not.toContain('GST slab');
+    expect(html).not.toMatch(/tariff up to ₹7,500/);
+    expect(html).toContain('XTSY adds no GST');
   });
   it('shows each payment method with Zoho\'s fee and a worked example', async () => {
     const html = await render('booking-engine', { '["engine","status"]': ready });
     expect(html).toContain('Credit card');
-    expect(html).toContain('₹20 + ₹3.60 GST'); // Zoho's 2% online card rate on ₹1,000, plus 18% GST
-    expect(html).toContain('₹5 + ₹0.90 GST'); // UPI 0.5%
+    expect(html).toContain('₹20 + ₹3.60 Zoho&#x27;s GST'); // Zoho's 2% online card rate on ₹1,000, plus Zoho's 18% GST on it
+    expect(html).toContain('₹5 + ₹0.90 Zoho&#x27;s GST'); // UPI 0.5%
   });
 });
 

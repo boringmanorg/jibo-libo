@@ -27,7 +27,7 @@ const base = {
   currency: 'INR',
   locale: 'en-IN',
   timezone: 'Asia/Kolkata',
-  tax: { type: 'GST' as const, inclusive: false },
+  tax: { type: 'NONE' as const, inclusive: true },
   deskWhatsapp: DESK_WHATSAPP,
   checkIn: PROPERTY_CHECK_IN,
   checkOut: PROPERTY_CHECK_OUT,
@@ -58,7 +58,7 @@ export const PMS_PROPERTIES: PmsProperty[] = [
     brand: 'xtsy-partner-camp',
     path: '/stays/campsite-dawki',
     location: { ...NEW_SHILLONG, citySlug: 'shnonpedeng', city: 'Shnonpedeng', address: CAMP.where },
-    tax: { type: 'GST', inclusive: false },
+    tax: { type: 'NONE', inclusive: true },
     franchise: { franchiseId: 'shnonpedeng-camp', ownership: 'franchise' },
     unitTypeIds: [CAMP_UNIT_ID],
   },
@@ -68,7 +68,7 @@ export const PMS_PROPERTIES: PmsProperty[] = [
 const LEGACY_PROPERTY: Record<string, string> = { 'XTSY-SHL-SUITE': 'XTSY-SHL-HOSTEL' };
 export const canonicalPropertyId = (id: string) => LEGACY_PROPERTY[id] ?? id;
 
-/** Name, nightly rate (₹, before GST) and units for any room type in the console, hostel or camp. */
+/** Name, nightly rate (₹, no GST added) and units for any room type in the console, hostel or camp. */
 export function unitInfo(id: string): { name: string; rate: number; totalUnits: number } | undefined {
   if (id === CAMP_UNIT_ID) return { name: 'Riverside tent (sleeps 2; bed spaces share a tent)', rate: CAMP_PLANS.tent.price, totalUnits: CAMP_TENTS };
   const r = ROOM_TYPES[id];
@@ -86,7 +86,7 @@ export const POS_OUTLETS: PosOutlet[] = [
     location: NEW_SHILLONG,
     currency: 'INR',
     timezone: 'Asia/Kolkata',
-    tax: { type: 'GST', inclusive: false },
+    tax: { type: 'NONE', inclusive: true },
     deskWhatsapp: DESK_WHATSAPP,
     serviceWindows: {
       breakfast: { opens: BISTRO_BREAKFAST.opens, closes: BISTRO_BREAKFAST.closes },

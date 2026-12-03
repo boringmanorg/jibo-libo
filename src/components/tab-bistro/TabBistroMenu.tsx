@@ -1,5 +1,5 @@
 import { memo, useState } from "react";
-import { menuSections, MENU_GST_NOTE } from "@/data/tabBistroMenu";
+import { menuSections } from "@/data/tabBistroMenu";
 
 const TabBistroMenu = memo(() => {
   const [activeTab, setActiveTab] = useState(menuSections[0].id);
@@ -61,7 +61,6 @@ const TabBistroMenu = memo(() => {
         })}
       </div>
 
-      <p className="mt-4 text-xs text-muted-foreground">{MENU_GST_NOTE}</p>
     </section>
   );
 });

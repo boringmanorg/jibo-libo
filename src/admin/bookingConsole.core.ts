@@ -74,10 +74,10 @@ export async function saveSettings(d: ConsoleDeps, input: SettingsInput) {
   if (problems.length) throw new ConsoleError(problems.join(' '));
   const { error } = await d.db.from('be_settings').update({
     active_gateway: input.activeGateway, hold_minutes: input.holdMinutes, fee_table: input.feeTable,
-    gst_slabs: input.gstSlabs, breakfast_gst: input.breakfastGst, updated_at: d.now.toISOString(),
+    updated_at: d.now.toISOString(),
   }).eq('id', 1);
   if (error) throw new ConsoleError(isMissingTable(error) ? 'Booking database is not set up yet.' : 'Could not save settings');
-  await audit(d, 'settings.save', { holdMinutes: input.holdMinutes, gateway: input.activeGateway, feeTable: input.feeTable, gstSlabs: input.gstSlabs });
+  await audit(d, 'settings.save', { holdMinutes: input.holdMinutes, gateway: input.activeGateway, feeTable: input.feeTable });
   return { ok: true, warnings };
 }
 
