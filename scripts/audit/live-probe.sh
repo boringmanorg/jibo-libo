@@ -15,7 +15,7 @@ for u in $URLS $ASSETS; do
     h=$(mktemp)
     m=$(curl -s -o /dev/null -D "$h" -H 'User-Agent: Mozilla/5.0 (Linux; Android 11) xtsy-live-probe' -H 'Accept-Encoding: br, gzip' -w '%{http_code}\t%{time_starttransfer}\t%{time_total}\t%{size_download}' "$BASE$u")
     g() { grep -i "^$1:" "$h" | head -1 | cut -d' ' -f2- | tr -d '\r' | cut -c1-120; }
-    echo -e "$u\t$t\t$m\t$(g cache-control)\t$(g cf-cache-status)\t$(g age)\t$(g server)\t$(g x-xtsy-cache)\t$(g link)" >> "$OUT/probe.tsv"
+    echo -e "$u\t$t\t$m\t$(g cache-control)\t$(g cf-cache-status)\t$(g age)\t$(g server)\t$(g x-xtsy-cache)\t$(g location)" >> "$OUT/probe.tsv"
     [ "$u" = "/" ] && [ "$t" = 1 ] && cp "$h" "$OUT/home-headers.txt"
     rm -f "$h"
   done
