@@ -2439,5 +2439,189 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Zip-line_over_rainforest_canopy_4_January_2005,_Costa_Rica.jpg",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "town-dirang": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/town-dirang-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/town-dirang-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/town-dirang-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/town-dirang-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/town-dirang-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/town-dirang-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/town-dirang-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/town-dirang-1280.avif"
+   ]
+  ],
+  "alt": "Dirang, Arunachal Pradesh",
+  "by": "Itrajib",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Dirang_Valley.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "town-dimapur": {
+  "w": 1280,
+  "h": 1280,
+  "srcs": [
+   [
+    480,
+    "/img/pl/town-dimapur-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/town-dimapur-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/town-dimapur-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/town-dimapur-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/town-dimapur-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/town-dimapur-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/town-dimapur-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/town-dimapur-1280.avif"
+   ]
+  ],
+  "alt": "Kachari ruins, Dimapur",
+  "by": "Shyamal",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Dimapur_Ruins_8.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "town-ukhrul": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/town-ukhrul-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/town-ukhrul-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/town-ukhrul-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/town-ukhrul-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/town-ukhrul-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/town-ukhrul-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/town-ukhrul-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/town-ukhrul-1280.avif"
+   ]
+  ],
+  "alt": "Ukhrul, Manipur",
+  "by": "Ac apam",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Partial_View_of_North-Eastern_Ukhrul_Town_01.JPG",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "town-phawngpui": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/town-phawngpui-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/town-phawngpui-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/town-phawngpui-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/town-phawngpui-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/town-phawngpui-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/town-phawngpui-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/town-phawngpui-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/town-phawngpui-1280.avif"
+   ]
+  ],
+  "alt": "Phawngpui (Blue Mountain), Mizoram",
+  "by": "Garima Singh",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Phawngpui_national_park.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };
