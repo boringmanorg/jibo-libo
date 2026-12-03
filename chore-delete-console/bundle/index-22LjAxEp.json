@@ -1,24 +1,24 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-VKTSdJt9.js",
-      "totalBytes": 727349,
-      "mappedBytes": 714367,
-      "unmappedBytes": 12830,
+      "bundleName": ".output/public/assets/index-22LjAxEp.js",
+      "totalBytes": 727266,
+      "mappedBytes": 714257,
+      "unmappedBytes": 12857,
       "eolBytes": 152,
       "sourceMapCommentBytes": 0,
       "files": {
         "../../../node_modules/scheduler/cjs/scheduler.production.js": {
-          "size": 3471
+          "size": 3467
         },
         "[no source]": {
-          "size": 10395
+          "size": 10399
         },
         "../../../node_modules/scheduler/index.js": {
           "size": 14
         },
         "../../../node_modules/react-dom/cjs/react-dom-client.production.js": {
-          "size": 203266
+          "size": 203291
         },
         "../../../node_modules/react-dom/client.js": {
           "size": 210
@@ -60,10 +60,10 @@
           "size": 4536
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/router.js": {
-          "size": 16382
+          "size": 16370
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/load-client.js": {
-          "size": 19459
+          "size": 19456
         },
         "../../../node_modules/seroval/dist/index.js": {
           "size": 24796
@@ -183,7 +183,7 @@
           "size": 324
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/Asset.js": {
-          "size": 1976
+          "size": 1975
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/headContentUtils.js": {
           "size": 1604
@@ -285,7 +285,7 @@
           "size": 360
         },
         "../../../node_modules/@radix-ui/react-toast/dist/index.mjs": {
-          "size": 11158
+          "size": 11156
         },
         "../../../node_modules/class-variance-authority/dist/index.mjs": {
           "size": 591
@@ -345,7 +345,7 @@
           "size": 1373
         },
         "../../../node_modules/sonner/dist/index.mjs": {
-          "size": 33601
+          "size": 33599
         },
         "../../../src/components/ui/sonner.tsx": {
           "size": 480
@@ -354,7 +354,7 @@
           "size": 1518
         },
         "../../../node_modules/@floating-ui/core/dist/floating-ui.core.mjs": {
-          "size": 7718
+          "size": 7715
         },
         "../../../node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs": {
           "size": 2243
@@ -363,13 +363,13 @@
           "size": 7105
         },
         "../../../node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs": {
-          "size": 3159
+          "size": 3155
         },
         "../../../node_modules/@radix-ui/react-use-size/dist/index.mjs": {
           "size": 634
         },
         "../../../node_modules/@radix-ui/react-popper/dist/index.mjs": {
-          "size": 3972
+          "size": 3969
         },
         "../../../node_modules/@radix-ui/react-tooltip/dist/index.mjs": {
           "size": 5506
@@ -543,7 +543,7 @@
           "size": 614
         },
         "../../../src/data/legacyRedirects.ts": {
-          "size": 2021
+          "size": 2097
         },
         "../../../src/lib/guidePath.ts": {
           "size": 323
@@ -686,6 +686,9 @@
         "../../../src/routes/(stays)/book/select.tsx": {
           "size": 83
         },
+        "../../../src/routes/(stays)/stays/index.tsx": {
+          "size": 430
+        },
         "../../../src/data/stayHub.ts": {
           "size": 6988
         },
@@ -751,9 +754,6 @@
         },
         "../../../src/routes/(stays)/stays/workation.tsx": {
           "size": 579
-        },
-        "../../../src/routes/(stays)/stays/xtsy-vs-zostel.tsx": {
-          "size": 576
         },
         "../../../src/routes/(tours)/expeditions/index.tsx": {
           "size": 708
@@ -837,7 +837,7 @@
           "size": 1343
         },
         "../../../src/routeTree.gen.ts": {
-          "size": 10723
+          "size": 10688
         },
         "../../../src/router.tsx": {
           "size": 624
@@ -858,7 +858,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 12830
+          "size": 12857
         },
         "[EOLs]": {
           "size": 152

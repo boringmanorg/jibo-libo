@@ -25,20 +25,7 @@
   "status": 200,
   "title": "Hostel in New Shillong: Dorms & Private Rooms | XTSY",
   "design": "v2",
-  "axe": [
-   {
-    "id": "scrollable-region-focusable",
-    "impact": "serious",
-    "help": "Scrollable region must have keyboard access",
-    "count": 1,
-    "examples": [
-     ".rounded-xl"
-    ],
-    "detail": [
-     "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
-    ]
-   }
-  ],
+  "axe": [],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,

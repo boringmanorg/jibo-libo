@@ -34,7 +34,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 196,
+   "t": 264,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-portrait-640.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -50,25 +50,27 @@
   "W": 360,
   "overflow": false,
   "overflowers": [],
-  "smallTargets": 6,
+  "smallTargets": 5,
   "smallEx": [
    "a.inline-block.py-2.hover:text-xt-crimson 37x48 \"Home\"",
    "a.inline-flex.min-h-12.items-center 267x42 \"Hostel FAQs: booking, fa\"",
-   "a.inline-flex.min-h-12.items-center 227x42 \"Browse Meghalaya tour op\"",
    "a.inline-block.py-1.5.text-xt-paper 104x39 \"+91 88373 17070\"",
    "a.inline-block.py-1.5.text-xt-paper 117x39 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x39 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 4,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\""
   ],
   "tinyText": 2,
   "tinyEx": [
    "10.5px \"Follow us\"",
    "10.5px \"Find us on\""
   ],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -77,7 +79,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 144,
+   "t": 228,
    "tag": "P",
    "url": "",
    "cls": "m-0 text-[16px] leading-relaxed"
@@ -100,16 +102,19 @@
    "a.inline-block.py-1.5.text-xt-paper 117x39 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x39 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 4,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\""
   ],
   "tinyText": 2,
   "tinyEx": [
    "10.5px \"Follow us\"",
    "10.5px \"Find us on\""
   ],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -118,7 +123,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 192,
    "tag": "P",
    "url": "",
    "cls": "m-0 text-[16px] leading-relaxed"
@@ -158,7 +163,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 216,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34"
@@ -200,7 +205,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 160,
+   "t": 216,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-4-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -246,7 +251,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 148,
+   "t": 208,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-29-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -290,7 +295,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 112,
+   "t": 164,
    "tag": "P",
    "url": "",
    "cls": "xt-in xt-d2 m-0 max-w-[560px] text-[17px] leading-relaxed sm"
@@ -335,7 +340,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 168,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-nohkalikai-falls-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -376,7 +381,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 124,
+   "t": 180,
    "tag": "P",
    "url": "",
    "cls": "m-0 max-w-[720px] text-[18px] leading-relaxed text-xt-ink"
@@ -419,7 +424,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 108,
+   "t": 156,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/exp-meghalaya-loop-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -468,7 +473,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 204,
    "tag": "P",
    "url": "",
    "cls": "m-0"
@@ -514,7 +519,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 112,
+   "t": 176,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -550,7 +555,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 212,
+   "t": 244,
    "tag": "IMG",
    "url": "https://xtsy-travellers-hostel.zimmerstack.site/_next/image?url=https%3A%2F%2Fzimmerstack-tenant-media.s3.ap-south-1.amazonaws.com%2Fsites%2Fproperty-media%2F295%2Fproperty%2F139c997f-a9ed-4334-9de7-6dc16e5628bd.jpg&w=360&q=75",
    "cls": ""
@@ -591,7 +596,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-portrait-640.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -632,7 +637,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 132,
+   "t": 200,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-portrait-640.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -648,25 +653,28 @@
   "W": 390,
   "overflow": false,
   "overflowers": [],
-  "smallTargets": 6,
+  "smallTargets": 5,
   "smallEx": [
    "a.inline-block.py-2.hover:text-xt-crimson 37x48 \"Home\"",
    "a.inline-flex.min-h-12.items-center 267x42 \"Hostel FAQs: booking, fa\"",
-   "a.inline-flex.min-h-12.items-center 227x42 \"Browse Meghalaya tour op\"",
    "a.inline-block.py-1.5.text-xt-paper 104x39 \"+91 88373 17070\"",
    "a.inline-block.py-1.5.text-xt-paper 117x39 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x39 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 5,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\"",
+   "a.font-bold.text-xt-crimson 110x19 \"group bookings\""
   ],
   "tinyText": 2,
   "tinyEx": [
    "10.5px \"Follow us\"",
    "10.5px \"Find us on\""
   ],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -675,7 +683,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 232,
    "tag": "P",
    "url": "",
    "cls": "m-0 text-[16px] leading-relaxed"
@@ -698,16 +706,20 @@
    "a.inline-block.py-1.5.text-xt-paper 117x39 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x39 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 5,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 86x18 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\"",
+   "a.font-bold.text-xt-crimson 110x19 \"group bookings\""
   ],
   "tinyText": 2,
   "tinyEx": [
    "10.5px \"Follow us\"",
    "10.5px \"Find us on\""
   ],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -716,7 +728,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 164,
    "tag": "P",
    "url": "",
    "cls": "m-0 text-[16px] leading-relaxed"
@@ -756,7 +768,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 144,
+   "t": 216,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34"
@@ -798,7 +810,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 132,
+   "t": 208,
    "tag": "P",
    "url": "",
    "cls": "xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt"
@@ -843,7 +855,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 136,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-29-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -888,7 +900,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 100,
+   "t": 156,
    "tag": "P",
    "url": "",
    "cls": "xt-in xt-d2 m-0 max-w-[560px] text-[17px] leading-relaxed sm"
@@ -933,7 +945,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 172,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-nohkalikai-falls-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -974,7 +986,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 124,
+   "t": 188,
    "tag": "P",
    "url": "",
    "cls": "m-0 max-w-[720px] text-[18px] leading-relaxed text-xt-ink"
@@ -1018,7 +1030,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 104,
+   "t": 160,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/exp-meghalaya-loop-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1067,7 +1079,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 196,
    "tag": "P",
    "url": "",
    "cls": "m-0"
@@ -1113,7 +1125,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 108,
+   "t": 168,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-480.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1149,7 +1161,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 220,
+   "t": 216,
    "tag": "IMG",
    "url": "https://xtsy-travellers-hostel.zimmerstack.site/_next/image?url=https%3A%2F%2Fzimmerstack-tenant-media.s3.ap-south-1.amazonaws.com%2Fsites%2Fproperty-media%2F295%2Fproperty%2F139c997f-a9ed-4334-9de7-6dc16e5628bd.jpg&w=640&q=75",
    "cls": ""
@@ -1190,7 +1202,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 224,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-portrait-640.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -1227,7 +1239,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 144,
+   "t": 264,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -1250,13 +1262,18 @@
    "a.inline-block.py-1.5.text-xt-paper 117x40 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x40 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 6,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 126x19 \"women-safe stays\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\"",
+   "a.font-bold.text-xt-crimson 110x19 \"group bookings\""
   ],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -1265,7 +1282,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 252,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1288,13 +1305,18 @@
    "a.inline-block.py-1.5.text-xt-paper 117x40 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x40 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 6,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 126x19 \"women-safe stays\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\"",
+   "a.font-bold.text-xt-crimson 110x19 \"group bookings\""
   ],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -1303,7 +1325,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 124,
+   "t": 188,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1340,7 +1362,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 156,
+   "t": 236,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-900.avif",
    "cls": "h-full w-full object-cover"
@@ -1379,7 +1401,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 148,
+   "t": 256,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-4-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1422,7 +1444,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 124,
+   "t": 192,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-29-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1462,7 +1484,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 168,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-bumla-pass-bike-expedition-736.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1502,7 +1524,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 168,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-nohkalikai-falls-736.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1540,7 +1562,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 172,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "aspect-[16/11] h-auto w-full object-cover"
@@ -1581,7 +1603,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 112,
+   "t": 168,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/exp-meghalaya-loop-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1623,7 +1645,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 176,
+   "t": 208,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-tab-bistro-by-xtsy-1-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1669,7 +1691,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 172,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1705,7 +1727,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 208,
+   "t": 264,
    "tag": "IMG",
    "url": "https://xtsy-travellers-hostel.zimmerstack.site/_next/image?url=https%3A%2F%2Fzimmerstack-tenant-media.s3.ap-south-1.amazonaws.com%2Fsites%2Fproperty-media%2F295%2Fproperty%2F139c997f-a9ed-4334-9de7-6dc16e5628bd.jpg&w=828&q=75",
    "cls": ""
@@ -1742,7 +1764,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 136,
+   "t": 252,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -1779,7 +1801,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 244,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -1802,13 +1824,18 @@
    "a.inline-block.py-1.5.text-xt-paper 117x40 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x40 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 6,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 126x19 \"women-safe stays\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\"",
+   "a.font-bold.text-xt-crimson 110x19 \"group bookings\""
   ],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -1817,7 +1844,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 188,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1840,13 +1867,18 @@
    "a.inline-block.py-1.5.text-xt-paper 117x40 \"booking@xtsy.one\"",
    "a.inline-block.py-1.5.text-xt-paper 91x40 \"Get directions\""
   ],
-  "under24": 1,
+  "under24": 6,
   "under24Ex": [
-   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\""
+   "a.font-bold.text-xt-crimson.underline 96x19 \"Privacy Policy\"",
+   "a.font-bold.text-xt-crimson 134x19 \"Experience by XTSY\"",
+   "a.font-bold.text-xt-crimson 126x19 \"women-safe stays\"",
+   "a.font-bold.text-xt-crimson 82x19 \"pet-friendly\"",
+   "a.font-bold.text-xt-crimson 70x19 \"workation\"",
+   "a.font-bold.text-xt-crimson 110x19 \"group bookings\""
   ],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -1855,7 +1887,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 132,
+   "t": 240,
    "tag": "H1",
    "url": "",
    "cls": "xt-display m-0 text-[56px] leading-[0.9] sm:text-[88px]"
@@ -1892,7 +1924,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 144,
+   "t": 216,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34"
@@ -1929,9 +1961,9 @@
   "h1": 1,
   "jsonLd": 3,
   "quickAnswer": false,
-  "cls": 0,
+  "cls": 0.004,
   "lcp": {
-   "t": 148,
+   "t": 244,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-4-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -1973,7 +2005,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 192,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-[52px] leading-[0.9] sm:text"
@@ -2014,7 +2046,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 108,
+   "t": 180,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-[68px] sm:text-[104px] lg:te"
@@ -2054,7 +2086,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 172,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:tex"
@@ -2092,7 +2124,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 180,
    "tag": "H1",
    "url": "",
    "cls": "xt-display m-0 text-[44px] leading-[0.92] sm:text-[68px]"
@@ -2133,7 +2165,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 188,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/exp-meghalaya-loop-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2173,7 +2205,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-tab-bistro-by-xtsy-1-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2210,7 +2242,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 100,
+   "t": 152,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2248,7 +2280,7 @@
   "quickAnswer": false,
   "cls": 0.003,
   "lcp": {
-   "t": 216,
+   "t": 256,
    "tag": "IMG",
    "url": "https://xtsy-travellers-hostel.zimmerstack.site/_next/image?url=https%3A%2F%2Fzimmerstack-tenant-media.s3.ap-south-1.amazonaws.com%2Fsites%2Fproperty-media%2F295%2Fproperty%2F139c997f-a9ed-4334-9de7-6dc16e5628bd.jpg&w=640&q=75",
    "cls": ""
@@ -2285,7 +2317,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 164,
+   "t": 228,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -2316,7 +2348,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 168,
+   "t": 232,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -2338,7 +2370,7 @@
   "under24Ex": [],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -2347,7 +2379,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 132,
+   "t": 232,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2369,7 +2401,7 @@
   "under24Ex": [],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -2378,7 +2410,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 200,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2409,7 +2441,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 164,
+   "t": 220,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34"
@@ -2440,7 +2472,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 164,
+   "t": 224,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-4-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2471,7 +2503,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 136,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-29-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2502,7 +2534,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 164,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-bumla-pass-bike-expedition-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2533,7 +2565,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 192,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-nohkalikai-falls-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2564,7 +2596,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 192,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-640.avif",
    "cls": "aspect-[16/11] h-auto w-full object-cover"
@@ -2595,7 +2627,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 160,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/exp-meghalaya-loop-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2626,7 +2658,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 152,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-tab-bistro-by-xtsy-1-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2657,7 +2689,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 180,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2688,7 +2720,7 @@
   "quickAnswer": false,
   "cls": 0.002,
   "lcp": {
-   "t": 556,
+   "t": 260,
    "tag": "IMG",
    "url": "https://xtsy-travellers-hostel.zimmerstack.site/_next/image?url=https%3A%2F%2Fzimmerstack-tenant-media.s3.ap-south-1.amazonaws.com%2Fsites%2Fproperty-media%2F295%2Fproperty%2F139c997f-a9ed-4334-9de7-6dc16e5628bd.jpg&w=640&q=75",
    "cls": ""
@@ -2719,7 +2751,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 148,
+   "t": 216,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -2750,7 +2782,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 168,
+   "t": 232,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -2772,7 +2804,7 @@
   "under24Ex": [],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -2781,7 +2813,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 196,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2803,7 +2835,7 @@
   "under24Ex": [],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -2812,7 +2844,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 136,
+   "t": 208,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-640.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2843,7 +2875,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 148,
+   "t": 228,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34"
@@ -2874,7 +2906,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 152,
+   "t": 228,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-4-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2905,7 +2937,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 196,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-29-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2936,7 +2968,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 160,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-bumla-pass-bike-expedition-736.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2967,7 +2999,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-nohkalikai-falls-736.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -2998,7 +3030,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 176,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-640.avif",
    "cls": "aspect-[16/11] h-auto w-full object-cover"
@@ -3029,7 +3061,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 116,
+   "t": 172,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/exp-meghalaya-loop-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3060,7 +3092,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 136,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-tab-bistro-by-xtsy-1-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3091,7 +3123,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 180,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3122,7 +3154,7 @@
   "quickAnswer": false,
   "cls": 0.001,
   "lcp": {
-   "t": 228,
+   "t": 288,
    "tag": "IMG",
    "url": "https://xtsy-travellers-hostel.zimmerstack.site/_next/image?url=https%3A%2F%2Fzimmerstack-tenant-media.s3.ap-south-1.amazonaws.com%2Fsites%2Fproperty-media%2F295%2Fproperty%2F139c997f-a9ed-4334-9de7-6dc16e5628bd.jpg&w=640&q=75",
    "cls": ""
@@ -3153,7 +3185,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 164,
+   "t": 220,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -3184,7 +3216,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 144,
+   "t": 256,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"
@@ -3206,7 +3238,7 @@
   "under24Ex": [],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -3215,7 +3247,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 196,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3237,7 +3269,7 @@
   "under24Ex": [],
   "tinyText": 0,
   "tinyEx": [],
-  "images": 27,
+  "images": 30,
   "broken": [],
   "noAlt": [],
   "stretched": [],
@@ -3246,7 +3278,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3277,7 +3309,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 140,
+   "t": 228,
    "tag": "H1",
    "url": "",
    "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34"
@@ -3308,7 +3340,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 152,
+   "t": 240,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-4-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3339,7 +3371,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 228,
+   "t": 300,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/tour-29-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3370,7 +3402,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 144,
+   "t": 204,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-bumla-pass-bike-expedition-736.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3401,7 +3433,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 124,
+   "t": 188,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsyvoyage-nohkalikai-falls-736.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3432,7 +3464,7 @@
   "quickAnswer": true,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 192,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "cls": "aspect-[16/11] h-auto w-full object-cover"
@@ -3463,7 +3495,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 128,
+   "t": 196,
    "tag": "IMG",
    "url": "http://localhost:4174/img/px/exp-meghalaya-loop-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3494,7 +3526,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 180,
+   "t": 228,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-tab-bistro-by-xtsy-1-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3525,7 +3557,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 120,
+   "t": 176,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 h-full w-full object-cover"
@@ -3554,9 +3586,9 @@
   "h1": 2,
   "jsonLd": 2,
   "quickAnswer": false,
-  "cls": 0,
+  "cls": 0.001,
   "lcp": {
-   "t": 244,
+   "t": 264,
    "tag": "IMG",
    "url": "https://xtsy-travellers-hostel.zimmerstack.site/_next/image?url=https%3A%2F%2Fzimmerstack-tenant-media.s3.ap-south-1.amazonaws.com%2Fsites%2Fproperty-media%2F295%2Fproperty%2F139c997f-a9ed-4334-9de7-6dc16e5628bd.jpg&w=640&q=75",
    "cls": ""
@@ -3587,7 +3619,7 @@
   "quickAnswer": false,
   "cls": 0,
   "lcp": {
-   "t": 160,
+   "t": 248,
    "tag": "IMG",
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-1280.avif",
    "cls": "absolute inset-0 -z-20 h-full w-full object-cover"

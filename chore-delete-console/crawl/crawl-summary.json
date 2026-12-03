@@ -1,8 +1,8 @@
 {
  "site": "http://localhost:4174",
- "crawled": 659,
- "ok": 636,
- "sitemapUrls": 633,
+ "crawled": 658,
+ "ok": 635,
+ "sitemapUrls": 632,
  "broken": 0,
  "internalRedirects": 23,
  "orphans": 0,
@@ -10,7 +10,7 @@
   "0": 1,
   "1": 61,
   "2": 159,
-  "3": 415
+  "3": 414
  },
  "deepPages": [],
  "unreachableFromHome": 0,
@@ -35,7 +35,7 @@
   }
  ],
  "navLinks": [
-  "/stays/best-hostel-in-shillong",
+  "/stays",
   "/stays/experience-by-xtsy",
   "/tours",
   "/tab-bistro",
@@ -64,7 +64,7 @@
   "/tab-bistro/catering",
   "/about/merch",
   "/tours/destination-wedding-shillong",
-  "/stays/xtsy-vs-zostel",
+  "/stays",
   "/stays/partner-stays",
   "/guides/meghalaya-festivals",
   "/about",
@@ -100,7 +100,7 @@
   {
    "url": "/guides/backpacker-hostel-shillong",
    "to": "/stays/best-hostel-in-shillong",
-   "fromCount": 404,
+   "fromCount": 403,
    "from": [
     "/guides/meghalaya-travel-guide",
     "/guides/10-day-meghalaya-itinerary",
@@ -112,7 +112,7 @@
   {
    "url": "/guides/meghalaya-3-day-itinerary",
    "to": "/tours/3-day-meghalaya-itinerary",
-   "fromCount": 417,
+   "fromCount": 416,
    "from": [
     "/guides/meghalaya-travel-guide",
     "/guides/dawki-umngot-river-guide",
