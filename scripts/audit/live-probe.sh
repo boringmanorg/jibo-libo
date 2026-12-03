@@ -3,7 +3,7 @@
 # total time, size and the caching-related response headers — shows whether pages are cached
 # at the edge (repeat requests fast) and what the host sends.
 set -uo pipefail
-BASE="${BASE_URL:-https://www.xtsy.one}"
+BASE="${BASE_URL:-https://xtsy.one}"
 OUT="${OUT_DIR:-probe}"
 mkdir -p "$OUT"
 URLS="${PROBE_URLS:-/ /stays/best-hostel-in-shillong /xtsy-270 /tours /tours/5n-6d-tawang-tour /living-root-bridges-meghalaya /about/faq /book /guides /destinations/meghalaya/shillong}"
@@ -22,3 +22,12 @@ for u in $URLS $ASSETS; do
 done
 echo -e "TLS-check\t1\t$(curl -sS -o /dev/null -w "%{http_code} %{redirect_url}" "$BASE/book" 2>&1 | head -c 200)" >> "$OUT/probe.tsv"
 column -t -s $'\t' "$OUT/probe.tsv" | cut -c1-260
+# Diagnostic: which owner wording is live (counts of each phrase per page).
+for u in /stays/best-hostel-in-shillong /about/terms-of-service /stays/experience-by-xtsy /stays/workation /; do
+  body=$(curl -s --compressed -A 'Mozilla/5.0 xtsy-live-probe' "$BASE$u")
+  line="$u"
+  for p in "12 PM" "11 AM" "10 AM" "Triple Room with Mountain View" "Bed in 6 Bed Standard Dormitory" "King Double" "Voyage by XTSY" "XTSY Voyage" "Adults only" "Booked direct only" "zimmerstack.site" "8128622"; do
+    line="$line\t$p=$(printf '%s' "$body" | grep -o "$p" | wc -l)"
+  done
+  echo -e "$line" >> "$OUT/content.tsv"
+done
