@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "bundleName": ".output/public/assets/HomeReviews-Cq3SyZLe.js",
+      "totalBytes": 161176,
+      "mappedBytes": 119802,
+      "unmappedBytes": 40922,
+      "eolBytes": 452,
+      "sourceMapCommentBytes": 0,
+      "files": {
+        "[no source]": {
+          "size": 420
+        },
+        "../../../src/data/featuredGoogleReviews.ts": {
+          "size": 2366
+        },
+        "../../../src/data/hostelGoogleReviewSnapshot.ts": {
+          "size": 100018
+        },
+        "../../../src/data/bistroGoogleReviews.ts": {
+          "size": 7149
+        },
+        "../../../src/data/hostelOtaReviews.ts": {
+          "size": 3116
+        },
+        "../../../src/components/v2/home/HomeReviews.tsx": {
+          "size": 6733
+        },
+        "[sourceMappingURL]": {
+          "size": 0
+        },
+        "[unmapped]": {
+          "size": 40922
+        },
+        "[EOLs]": {
+          "size": 452
+        }
+      }
+    }
+  ]
+}
