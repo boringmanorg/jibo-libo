@@ -1,15 +1,15 @@
 HTTP/2 307 
-date: Thu, 03 Dec 2026 17:23:20 GMT
+date: Thu, 03 Dec 2026 17:25:50 GMT
 content-type: text/plain
 location: https://www.xtsy.one/
 cache-control: public, max-age=0, must-revalidate
 server: cloudflare
 strict-transport-security: max-age=63072000
-x-vercel-id: sfo1::wtg8d-1796318600655-93aeba6d5809
+x-vercel-id: iad1::7krml-1796318750721-552f7b843c11
 cf-cache-status: DYNAMIC
 speculation-rules: "/cdn-cgi/speculation"
-report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=TrHxnmnHRXoDdnpi80UTkzBDJwoXy9apyF0ZAkpzurfN5Jjq%2BaFU1hSnvcoeq9lE9hTsnJI0zx0DpvHEofhBj084evL9bBlyffvze7SMWdQFuS%2BvnJROkCYGCw%3D%3D"}]}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=F2GaD9Jq5wMrEjoI8%2FHS3bUElMaxVmZRcO95YR6ehugLojEm6QY2cRsYWz9a1Vmf8z3ukkwCJRPNfVF1ATCf5VZMotrWc61mcMm9L7zr4TAWEAAMFO4c6KlLBQ%3D%3D"}]}
 nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-cf-ray: a644423329ed2b9c-LAX
+cf-ray: a64445ddb96a5f9b-ATL
 alt-svc: h3=":443"; ma=86400
 
