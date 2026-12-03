@@ -98,8 +98,8 @@ export const PricingCancellationPolicy: React.FC = () => {
                 <ul className="space-y-2 text-foreground/90">
                   <li>• All advance payments are <strong>strictly non-refundable</strong></li>
                   <li>• Advance payment secures your room and blocks inventory exclusively for you</li>
-                  <li>• A <strong>{HOSTEL_POLICIES.advancePercent}% advance</strong> of the booking value confirms your booking</li>
-                  <li>• The remaining <strong>{HOSTEL_POLICIES.balancePercent}%</strong> is paid at check-in, by payment link or QR</li>
+                  <li>• <strong>Pay at the hotel.</strong> The property may take a <strong>{HOSTEL_POLICIES.advanceRange} advance</strong> of the booking value to confirm your booking</li>
+                  <li>• The rest is paid at the hotel</li>
                 </ul>
               </div>
             </section>

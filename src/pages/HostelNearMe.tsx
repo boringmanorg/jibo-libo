@@ -12,6 +12,7 @@ import {
   MapPin, Navigation, Clock, Phone, MessageCircle, Star,
   Plane, Bus, Car, Footprints, Compass, Check, Wifi, Shield,
 } from 'lucide-react';
+import { BOOKING_URL } from '@/data/booking';
 
 /**
  * /stays/hostel-near-me — geo-intent landing page.
@@ -184,7 +185,7 @@ const HostelNearMe = memo(() => {
                 </a>
               </Button>
               <Button size="lg" variant="secondary" asChild>
-                <Link to="/book">Check availability</Link>
+                <Link to={BOOKING_URL}>Check availability</Link>
               </Button>
               <Button size="lg" variant="outline" asChild>
                 <a href="tel:+918837317070">
@@ -338,7 +339,7 @@ const HostelNearMe = memo(() => {
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Button size="lg" asChild>
-                <Link to="/book">Check availability</Link>
+                <Link to={BOOKING_URL}>Check availability</Link>
               </Button>
               <Button size="lg" variant="outline" onClick={() => openWhatsApp("Hi XTSY, I'm nearby — is there a bed available tonight?")}>
                 <MessageCircle className="mr-2 h-4 w-4" /> WhatsApp us

@@ -11,22 +11,12 @@ export function planTripFaqs() {
     { q: 'Can I visit Wari Chora as a day trip from Shillong?', a: `No. Wari Chora is near Baghmara in the South Garo Hills, about ${fmtH(fromXtsy('wari-chora').hours)} by road from Shillong. Plan at least three extra days with nights at a partner guesthouse in Baghmara; the XTSY desk arranges it.` },
     { q: 'Is Dawki a day trip from Shillong?', a: `Yes. Dawki is about ${fmtH(fromXtsy('dawki').hours)} from XTSY in New Shillong, so you can combine it with Mawlynnong and be back for dinner. For a slower trip, add a night at the partner riverside camp.` },
     { q: 'Does XTSY arrange stays outside Shillong?', a: 'XTSY’s own property is only in New Shillong Township. Everywhere else in Northeast India (Garo Hills, Kaziranga, Tawang, Kohima, Sikkim and more), XTSY books trusted partner stays, cabs and guides and stays your single point of contact.' },
-    { q: 'Is the trip assistant free?', a: 'Yes. Plans are free and instant. When you’re happy, send the plan to the XTSY desk and we confirm stays, transport and prices on WhatsApp before you pay anything.' },
+    { q: 'Is trip planning free?', a: 'Yes. Message the XTSY desk on WhatsApp with your dates and interests; we plan the days with you and confirm stays, transport and prices before you pay anything.' },
   ];
 }
 
 /** JSON-LD rendered server-side by the /tours/plan-trip-with-ai route head. */
 export function planTripSchema() {
-  const app = {
-    '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: 'XTSY trip assistant — Plan a trip with AI',
-    url: 'https://xtsy.one/tours/plan-trip-with-ai',
-    applicationCategory: 'TravelApplication',
-    operatingSystem: 'Web',
-    provider: { '@id': 'https://xtsy.one/#organization' },
-    about: { '@id': 'https://xtsy.one/#hostel' },
-  };
   const faq = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: planTripFaqs().map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-  return [app, faq];
+  return [faq];
 }

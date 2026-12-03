@@ -9,6 +9,7 @@ import { IMG } from '@/data/v2Images';
 import { responsiveImage } from '@/data/cdnImages';
 import { BRAND, PROPERTY_ADDRESS } from '@/data/brandFacts';
 import { PhotoCaption } from '@/components/v2/primitives';
+import { BOOKING_URL } from '@/data/booking';
 
 const choices = [
   { title: 'Shared taxi', icon: Users, fit: 'Flexible solo arrivals', check: 'Agree the pickup, waiting time, seat fare, luggage allowance and final stop. Do not assume a shared vehicle departs immediately or includes a hotel transfer.' },
@@ -123,7 +124,7 @@ export default function GuwahatiToShillongTransport() {
         <section className="pt-9">
           <h2 className="text-2xl font-bold">Choose the stay after the route</h2>
           <p className="my-4 max-w-3xl text-base leading-8 text-muted-foreground">If New Shillong and the available room types fit your needs, share your dates with the desk. An enquiry does not confirm availability or a transfer; confirm those details before travelling.</p>
-          <Button asChild className="min-h-12 h-auto whitespace-normal px-6 py-3"><Link to="/book">Enquire about a New Shillong stay<ArrowRight aria-hidden /></Link></Button>
+          <Button asChild className="min-h-12 h-auto whitespace-normal px-6 py-3"><Link to={BOOKING_URL}>Enquire about a New Shillong stay<ArrowRight aria-hidden /></Link></Button>
         </section>
       </main>
       <Footer />

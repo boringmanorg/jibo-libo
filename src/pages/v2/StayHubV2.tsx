@@ -11,11 +11,11 @@ import { ROOM_IMAGES } from '@/config/roomTypes';
 import { inr } from '@/components/v2/pricing';
 import { rooms, stayHubCopy, stayHubFaqs, type StayHubVariant } from '@/data/stayHub';
 import { fromXtsy } from '@/lib/travel/routing';
-import { openTripChat } from '@/components/v2/tripChatEvents';
 import { XTSY_MAPS_URL } from '@/data/siteSchemas';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { Photo, waLink, PhotoCaption } from '@/components/v2/primitives';
 import { Reviews } from '@/components/v2/home/HomeReviews';
+import { BOOKING_URL } from '@/data/booking';
 
 function Faq({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false);
@@ -53,7 +53,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
   ];
 
   return (
-    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'We confirm availability on WhatsApp for dorms, private rooms and Experience by XTSY — book direct for the base rate.', bookTo: '/book', bookLabel: 'Check availability' }}>
+    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'We confirm availability on WhatsApp for dorms, private rooms and Experience by XTSY — book direct for the base rate.', bookTo: BOOKING_URL, bookLabel: 'Check availability' }}>
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: c.h1 }]} />
       <section className={`${PAD} grid items-center gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
         <div className="flex flex-col gap-5 lg:col-span-7">
@@ -64,7 +64,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
             <p className="m-0 text-[16px] leading-relaxed">{c.quick}</p>
           </div>
           <div className="flex flex-wrap gap-2">
-            <Link to="/book" className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Book a stay</Link>
+            <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Book a stay</Link>
             <WaAnchor href={waLink('Hi XTSY! I want to book a bed in Shillong. Dates: … Guests: …', 'stay')} className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-ink px-6 text-[15px] font-extrabold text-xt-ink hover:text-xt-ink">Book on WhatsApp</WaAnchor>
           </div>
         </div>
@@ -78,7 +78,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Rooms and today’s direct prices</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {list.map((r) => (
-            <Link key={r.id} to={r.id === 'xtsy-270' ? '/stays/experience-by-xtsy' : '/book'} className="xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
+            <Link key={r.id} to={r.id === 'xtsy-270' ? '/stays/experience-by-xtsy' : BOOKING_URL} className="xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
               <Photo src={ROOM_IMG[r.id]} alt={r.id === '8-bed-mixed-dorm' ? 'Bunks with curtains in an XTSY mixed dorm' : r.name} tone="sand" sizes="(max-width: 640px) 100vw, 20vw" className="aspect-[4/3]" />
               <div className="flex flex-col gap-1.5 p-5">
                 <span className="text-[16px] font-extrabold">{r.name}</span>
@@ -139,7 +139,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Shillong first. Then all of Northeast India.</h2>
         <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-fog">Use XTSY as your base for Cherrapunji, Dawki and the root bridges — then go further to Kaziranga, Tawang, Kohima or Sikkim with our desk and trusted partners arranging stays and transport.</p>
         <div className="flex flex-wrap gap-2">
-          <button type="button" onClick={() => openTripChat('Plan 5 days in Meghalaya staying at XTSY')} className="xt-btn h-12 rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white">✦ Plan a trip with AI</button>
+          <Link to="/tours/plan-trip-with-ai" className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Plan a trip</Link>
           <Link to="/tours" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">Tour packages</Link>
           <Link to={variant === 'budget' ? '/stays/best-hostel-in-shillong' : '/stays/budget-hostels-shillong'} className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper/50 px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">{variant === 'budget' ? 'Hostels in Shillong guide' : 'Best budget-friendly beds in Shillong'}</Link>
           <Link to="/stays/female-travellers" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper/50 px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">Women-safe stays</Link>

@@ -36,7 +36,7 @@ export function stayHubCopy(v: StayHubVariant) {
       : `Hostel in New Shillong: Dorms & Private Rooms | XTSY`,
     description: budget
       ? `XTSY dorm beds from ${dorm}, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up.`
-      : `XTSY Travellers Hostel, New Shillong Township: dorms from ${dorm}, a 4-bed women-only dorm, King Double rooms and TAB Bistro. Enquire on WhatsApp.`,
+      : `XTSY Travellers Hostel, New Shillong Township: dorms from ${dorm}, a 4-bed women-only dorm, King Double rooms and TAB Bistro. Book direct online.`,
     h1: budget ? 'Budget-friendly hostels in Shillong' : 'Hostels in Shillong',
     eyebrow: budget ? `Budget beds from ${dorm} · book direct` : 'The 2026 guide · by the team that runs XTSY',
     quick: budget

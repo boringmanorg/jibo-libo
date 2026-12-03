@@ -1,24 +1,11 @@
-import { createFileRoute } from "@tanstack/react-router";
-import CampsiteBookingFlow from "@/pages/CampsiteBookingFlow";
-import { buildRouteHead } from "@/lib/seo-head";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
+/**
+ * Shnonpedeng camping is booked on WhatsApp from its own page (owner, 3 Dec 2026). This address
+ * stays so old links still work.
+ */
 export const Route = createFileRoute("/(stays)/book/campsite")({
-  head: () =>
-    buildRouteHead({
-      path: "/book/campsite",
-      noIndex: true,
-      noIndexFollow: true,
-      title: "Book Shnonpedeng Riverside Camping by XTSY",
-      description:
-        "Book riverside tents at Shnonpedeng on the Umngot, an XTSY franchise partner camp: full tent for two ₹1,400 a night, ₹700 a person, meals on request via WhatsApp.",
-    }),
-  component: CampsitePage,
+  beforeLoad: () => {
+    throw redirect({ to: "/stays/campsite-dawki", statusCode: 301 });
+  },
 });
-
-function CampsitePage() {
-  return (
-    <>
-      <CampsiteBookingFlow />
-    </>
-  );
-}

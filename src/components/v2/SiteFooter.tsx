@@ -6,12 +6,13 @@ import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
 import { LISTING_LOGOS, SOCIAL_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
 import { Marquee, XtsyMark, WHATSAPP_DISPLAY } from './primitives';
+import { BOOKING_URL } from '@/data/booking';
 
 const COLS = [
   {
     title: 'Stay',
     links: [
-      { to: '/book', label: 'Book a room' },
+      { to: BOOKING_URL, label: 'Book a room' },
       { to: '/stays/experience-by-xtsy', label: 'Experience by XTSY' },
       { to: '/stays/campsite-dawki', label: 'Shnonpedeng Riverside Camping by XTSY' },
       { to: '/stays/pet-friendly', label: 'Pet-friendly stays' },
@@ -27,7 +28,7 @@ const COLS = [
       { to: '/expeditions', label: 'Expeditions' },
       { to: '/stays/group-bookings-meghalaya', label: 'Group bookings' },
       { to: '/tours/xtsy-rentals', label: 'Bike & car rentals' },
-      { to: '/tours/plan-trip-with-ai', label: 'Plan a trip with AI' },
+      { to: '/tours/plan-trip-with-ai', label: 'Plan a trip' },
     ],
   },
   {
@@ -114,7 +115,7 @@ export default function SiteFooter() {
           ))}
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-[#383D52] pt-5 text-[13px] text-[#A3ABC2] md:flex-row md:items-center md:justify-between">
-          <span>© {new Date().getFullYear()} XTSY™ is a trademark of, and is owned and operated by, XTSY Ventures Private Limited (trademark applications 8128622, 8128623 and 8128624 filed 18 Nov 2026), including XTSY Travellers Hostel · Experience by XTSY · TAB Bistro by XTSY · XTSY Voyage · Travel by XTSY</span>
+          <span>© {new Date().getFullYear()} XTSY™ is a trademark of, and is owned and operated by, XTSY Ventures Private Limited, including XTSY Travellers Hostel · Experience by XTSY · TAB Bistro by XTSY · XTSY Voyage · Travel by XTSY</span>
           <span className="font-display text-[20px] tracking-[0.25em] text-xt-rose">Travel.Sleep.Binge</span>
         </div>
       </footer>

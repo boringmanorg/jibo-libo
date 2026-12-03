@@ -1,27 +1,15 @@
 /**
- * Homepage hero (v2): photographic headline, live booking search, the
- * "Plan a trip with AI" assistant (embedded) and the pet-friendly promo.
+ * Homepage hero (v2): photographic headline with one booking button (ZimmerStack, owner 3 Dec
+ * 2026: no date search on the homepage) and the pet-friendly promo.
  */
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
 import { LISTING_LOGOS } from '@/data/platformLogos';
-import { lazy, Suspense, useEffect, useState, type FormEvent, type MouseEvent as ReactMouseEvent } from 'react';
-import { Link, useNavigate } from '@/lib/router-compat';
-import { formatLocalDateString } from '@/lib/date-utils';
+import { Link } from '@/lib/router-compat';
 import { useComponentTracking } from '@/hooks/useComponentTracking';
-import { Button } from '@/components/ui/button';
 import { HERO_IMAGE } from '@/data/v2Images';
+import { BOOKING_URL } from '@/data/booking';
 import { responsive } from '../primitives';
 import { avifSrcSet } from '@/data/cdnImages';
-
-// The trip planner sits below the fold: its code (assistant, places, routes) loads in its own
-// chunk instead of competing with the hero photo. It is still server-rendered.
-const TripChat = lazy(() => import('../TripChat'));
-
-const addDays = (iso: string, n: number) => {
-  const d = new Date(`${iso}T00:00:00`);
-  d.setDate(d.getDate() + n);
-  return formatLocalDateString(d);
-};
 
 function PeekingCat() {
   return (
@@ -44,47 +32,8 @@ function PeekingCat() {
 }
 
 export default function HomeHero() {
-  const navigate = useNavigate();
   const { trackCTA } = useComponentTracking({ section: 'hero_v2' });
-  const [checkIn, setCheckIn] = useState('');
-  const [checkOut, setCheckOut] = useState('');
-  const [guests, setGuests] = useState('2');
-  const [error, setError] = useState('');
-  const [today, setToday] = useState('');
-
-  // Dates are filled after hydration so server and browser render the same HTML.
-  useEffect(() => {
-    const t = formatLocalDateString(new Date());
-    setToday(t);
-    setCheckIn(t);
-    setCheckOut(addDays(t, 1));
-  }, []);
-
-  const search = (e: FormEvent) => {
-    e.preventDefault();
-    if (!checkIn || !checkOut || checkOut <= checkIn) {
-      setError('Pick a check-out date after your check-in date.');
-      return;
-    }
-    setError('');
-    const g = Math.max(1, parseInt(guests, 10) || 1);
-    trackCTA('check_availability', { location: 'shillong', guests: g });
-    try {
-      sessionStorage.setItem('xtsy_search_params', JSON.stringify({ location: 'shillong', checkIn, checkOut, guests: g }));
-    } catch { /* storage may be blocked */ }
-    navigate(`/book?${new URLSearchParams({ location: 'new-shillong', checkIn, checkOut, adults: String(g), children: '0' }).toString()}`);
-  };
-
   const hero = responsive(HERO_IMAGE.src);
-  const goPlanner = (e: ReactMouseEvent) => {
-    e.preventDefault();
-    trackCTA('plan_trip_ai', {});
-    document.getElementById('planner')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    window.setTimeout(() => document.getElementById('trip-chat-input-embedded')?.focus({ preventScroll: true }), 500);
-  };
-
-  const inputCls = 'h-12 w-full rounded border border-xt-line bg-background px-3 text-base text-foreground focus:border-primary focus:outline-none';
-
   return (
     <>
       <section className="relative isolate flex h-[640px] flex-col justify-end overflow-hidden bg-xt-ink px-5 py-12 text-xt-paper sm:h-[max(600px,68vh)] sm:px-8 lg:px-14">
@@ -102,45 +51,20 @@ export default function HomeHero() {
           <h1 className="xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl">XTSY Travellers Hostel</h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed">Dorms from ₹400 · King Double ₹2,400 · Experience by XTSY ₹4,999 per night.</p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link to="/book" className="xt-btn flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book a stay</Link>
-            <a href="#planner" onClick={goPlanner} className="xt-btn flex h-14 items-center gap-2.5 rounded-full bg-xt-paper pl-4 pr-6 text-[16px] font-extrabold text-xt-ink hover:text-xt-ink">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="#A12444" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z" /><circle cx="19.5" cy="18.5" r="1.8" /></svg>
-              Plan a trip with AI
-            </a>
+            <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
             <Link to="/tours" className="xt-btn flex h-14 items-center rounded-full border-[1.5px] border-xt-paper px-7 text-[16px] font-extrabold text-xt-paper hover:text-xt-paper">Explore Northeast India</Link>
           </div>
           <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Reviewed on" className="mt-5 gap-x-3 text-xt-paper" />
         </div>
       </section>
-      <section className="border-b border-xt-line bg-xt-paper px-5 py-8 sm:px-8 lg:px-14">
-        <div className="mx-auto max-w-6xl">
-          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2"><h2 className="xt-display m-0 text-3xl text-xt-ink">Find your stay</h2><p className="m-0 text-sm text-xt-mute">Check-in 11 AM · Check-out strictly 10 AM</p></div>
-          <form onSubmit={search} className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_auto] lg:items-end">
-            <label className="flex flex-col gap-1 text-sm font-bold text-xt-ink">Check-in<input type="date" required value={checkIn} min={today || undefined} onChange={(e) => { setCheckIn(e.target.value); if (checkOut && e.target.value >= checkOut) setCheckOut(addDays(e.target.value, 1)); }} className={inputCls} /></label>
-            <label className="flex flex-col gap-1 text-sm font-bold text-xt-ink">Check-out<input type="date" required value={checkOut} min={checkIn || undefined} onChange={(e) => setCheckOut(e.target.value)} className={inputCls} /></label>
-            <label className="flex flex-col gap-1 text-sm font-bold text-xt-ink">Guests<select value={guests} onChange={(e) => setGuests(e.target.value)} className={inputCls}>{Array.from({ length: 20 }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{n} {n === 1 ? 'guest' : 'guests'}</option>)}</select></label>
-            <Button type="submit" className="h-12">Check availability</Button>
-            {error && <p role="alert" className="text-sm text-destructive sm:col-span-2 lg:col-span-4">{error}</p>}
-          </form>
-          <p className="mt-3 text-sm text-xt-mute">More than 20 guests? <Link to="/stays/group-bookings-meghalaya" className="font-bold text-primary underline">Group bookings</Link></p>
-        </div>
-      </section>
-      <section id="planner" className="grid scroll-mt-28 gap-6 bg-xt-sand px-5 py-12 sm:px-8 lg:grid-cols-12 lg:px-14 lg:py-16">
-        <div className="flex flex-col gap-4 lg:col-span-4">
-          <p className="xt-eyebrow m-0 text-[15px]">Your trip, planned in seconds</p>
-          <h2 className="xt-display m-0 text-[48px] leading-[0.92] text-xt-ink sm:text-[64px]">Plan a trip with AI</h2>
-          <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Tell the XTSY trip assistant where you want to go in Meghalaya or anywhere in Northeast India. It plans day by day with real drive times, keeps far-off places like Wari Chora or Tawang realistic, and books your Shillong nights at XTSY.</p>
-          <Link to="/stays/pet-friendly" className="xt-lift relative mt-2 flex flex-col gap-2 overflow-hidden rounded-[22px] bg-xt-cream py-5 pl-[22px] pr-[140px] text-xt-ink hover:text-xt-ink">
-            <span className="xt-eyebrow text-[13px]">India’s first pet-friendly travellers hostel</span>
-            <span className="xt-display text-[28px] leading-none">Cats &amp; birds most welcome</span>
-            <span className="text-[14px] leading-normal text-xt-mute">Dogs too, depending on breed and size. Please contact the XTSY desk about any additional charges.</span>
-            <span className="text-[14px] font-extrabold">Plan a stay with your pet →</span>
-            <PeekingCat />
-          </Link>
-        </div>
-        <Suspense fallback={<div className="min-h-[560px] lg:col-span-8" />}>
-          <TripChat className="lg:col-span-8" />
-        </Suspense>
+      <section className="bg-xt-sand px-5 py-12 sm:px-8 lg:px-14">
+        <Link to="/stays/pet-friendly" className="xt-lift relative mx-auto flex max-w-3xl flex-col gap-2 overflow-hidden rounded-[22px] bg-xt-cream py-5 pl-[22px] pr-[140px] text-xt-ink hover:text-xt-ink">
+          <span className="xt-eyebrow text-[13px]">India’s first pet-friendly travellers hostel</span>
+          <span className="xt-display text-[28px] leading-none">Cats &amp; birds most welcome</span>
+          <span className="text-[14px] leading-normal text-xt-mute">Dogs too, depending on breed and size. Please contact the XTSY desk about any additional charges.</span>
+          <span className="text-[14px] font-extrabold">Plan a stay with your pet →</span>
+          <PeekingCat />
+        </Link>
       </section>
     </>
   );

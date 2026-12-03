@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { BOOKING_URL } from '@/data/booking';
 import fs from 'node:fs';
 import path from 'node:path';
 import { getSearchIndex } from '@/data/searchIndex';
@@ -23,7 +24,7 @@ describe('instant site search', () => {
   });
 
   it('every curated result points at a real page', () => {
-    const have = new Set([...pages.map((p) => p.u), '/book']);
+    const have = new Set([...pages.map((p) => p.u), BOOKING_URL]);
     const broken = getSearchIndex().map((e) => e.url).filter((u) => !have.has(u.split(/[?#]/)[0]));
     expect([...new Set(broken)]).toEqual([]);
   });

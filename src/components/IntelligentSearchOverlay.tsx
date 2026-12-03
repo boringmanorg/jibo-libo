@@ -92,7 +92,9 @@ export default function IntelligentSearchOverlay({ isOpen, onClose }: Intelligen
 
       clearSearch();
       onClose();
-      navigate(entry.url);
+      // Booking lives on ZimmerStack (an outside site): open it as a normal page load.
+      if (/^https?:/.test(entry.url)) window.location.assign(entry.url);
+      else navigate(entry.url);
     },
     [navigate, onClose, clearSearch, query],
   );

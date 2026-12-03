@@ -4,6 +4,7 @@
  * Facts here are deliberately conservative (no pricing, no ratings) because
  * hub pages are informational, not bookable.
  */
+import { BOOKING_URL } from '@/data/booking';
 
 export interface StateFaq {
   q: string;
@@ -46,7 +47,7 @@ const XTSY_STAYS: StayLink[] = [
   },
   {
     label: 'Check availability & book direct',
-    href: '/book',
+    href: BOOKING_URL,
     note: 'Direct booking — no OTA commission, instant confirmation on WhatsApp.',
   },
 ];
@@ -64,7 +65,7 @@ const REGIONAL_STAYS: StayLink[] = [
   },
   {
     label: 'Talk to XTSY about logistics',
-    href: '/book',
+    href: BOOKING_URL,
     note: 'Transport, driver and stay planning for onward states from Meghalaya.',
   },
 ];

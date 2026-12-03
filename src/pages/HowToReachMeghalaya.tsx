@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Plane, Train, Bus, Car, Clock, MapPin } from "lucide-react";
 
 import { howToReachFaqs } from './howToReachFaqs';
+import { BOOKING_URL } from '@/data/booking';
 
 export default function HowToReachMeghalaya() {
   return (
@@ -168,7 +169,7 @@ export default function HowToReachMeghalaya() {
             private rooms, TAB Bistro on site, and front-desk help with onward Dawki and Cherrapunji transport.
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button asChild><Link to="/book">Check availability</Link></Button>
+            <Button asChild><Link to={BOOKING_URL}>Check availability</Link></Button>
             <Button asChild variant="outline"><Link to="/stays/best-hostel-in-shillong">See dorms &amp; rooms</Link></Button>
           </div>
         </section>

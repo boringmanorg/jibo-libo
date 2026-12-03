@@ -6,6 +6,7 @@ import type { SEOPageData } from './seoPages';
 import { publicRate } from './publicRates';
 const inr = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_URL } from '@/data/booking';
 
 const today = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -54,7 +55,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
     schemaType: 'Hostel',
     relatedSlugs: ['shillong-last-minute-stays', 'shillong-stay-tonight', 'best-hostel-in-shillong', 'budget-hostel-shillong'],
     ctaText: 'Book Now for Tonight',
-    ctaLink: '/book',
+    ctaLink: BOOKING_URL,
     keywords: ['hostels in shillong today', 'shillong hostel available now', 'hostel booking shillong tonight', 'last minute hostel shillong'],
   },
   {
@@ -85,13 +86,13 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
     ],
     faqs: [
-      { question: 'Can I get a room in Shillong at the last minute?', answer: 'Yes, XTSY accepts same-day bookings. Send your dates on WhatsApp and the desk confirms what is free before you pay.' },
-      { question: 'Do I need to pay in advance for last-minute booking?', answer: `Yes. ${BOOKING_POLICY_TEXT.payment} Last-minute bookings (within ${HOSTEL_POLICIES.modificationCutoffDays} days of check-in) are non-refundable and cannot be changed.` },
+      { question: 'Can I get a room in Shillong at the last minute?', answer: 'Yes, XTSY accepts same-day bookings. Pick your dates on the XTSY booking page to see what is free right now.' },
+      { question: 'Do I need to pay in advance for last-minute booking?', answer: `${BOOKING_POLICY_TEXT.payment} Last-minute bookings (within ${HOSTEL_POLICIES.modificationCutoffDays} days of check-in) are non-refundable and cannot be changed.` },
     ],
     schemaType: 'LodgingBusiness',
     relatedSlugs: ['hostels-in-shillong-today', 'shillong-stay-tonight', 'hotels-in-shillong-available-now', 'meghalaya-trip-today'],
     ctaText: 'Check Availability Now',
-    ctaLink: '/book',
+    ctaLink: BOOKING_URL,
     keywords: ['last minute stays shillong', 'shillong accommodation tonight', 'emergency stay shillong', 'same day hotel shillong'],
   },
   {
@@ -127,7 +128,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
     schemaType: 'TouristTrip',
     relatedSlugs: ['hostels-in-shillong-today', 'shillong-last-minute-stays', '3-day-meghalaya-itinerary', 'meghalaya-tour-packages'],
     ctaText: 'Book Stay & Start Exploring',
-    ctaLink: '/book',
+    ctaLink: BOOKING_URL,
     keywords: ['meghalaya trip today', 'spontaneous meghalaya trip', 'start meghalaya trip now', 'quick meghalaya getaway'],
   },
   {
@@ -162,7 +163,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
     schemaType: 'Hotel',
     relatedSlugs: ['shillong-last-minute-stays', 'hostels-in-shillong-today', 'shillong-stay-tonight', 'hotels-in-shillong'],
     ctaText: 'Book a Room Now',
-    ctaLink: '/book',
+    ctaLink: BOOKING_URL,
     keywords: ['hotels in shillong available now', 'shillong hotel tonight', 'shillong room available today', 'instant hotel booking shillong'],
   },
   {
@@ -200,7 +201,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
     schemaType: 'LodgingBusiness',
     relatedSlugs: ['hostels-in-shillong-today', 'shillong-last-minute-stays', 'hotels-in-shillong-available-now', 'meghalaya-trip-today'],
     ctaText: 'Book Tonight',
-    ctaLink: '/book',
+    ctaLink: BOOKING_URL,
     keywords: ['stay in shillong tonight', 'shillong tonight accommodation', 'where to stay shillong today', 'shillong bed tonight'],
   },
 ];

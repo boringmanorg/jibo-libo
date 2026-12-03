@@ -16,6 +16,7 @@ import { Photo, waLink } from '@/components/v2/primitives';
 import { inr, roomPrice } from '@/components/v2/pricing';
 import { PANORAMA_DECORATION } from '@/data/panoramaPricing';
 import { TiltedGridHero } from '@/components/ui/tilted-grid-hero';
+import { BOOKING_URL } from '@/data/booking';
 
 // Smaller AVIF copies for the moving strip (~900 px instead of 1280 px WebP), so slow connections load it faster.
 function stripSrc(src: string): string {
@@ -97,7 +98,7 @@ export default function ExperienceByXtsy() {
               </span>
             </div>
             <div className="xt-in xt-d3 flex flex-wrap justify-center gap-3">
-              <Btn to="/book?property=xtsy-experience">Book / Enquire</Btn>
+              <Btn to={BOOKING_URL}>Book / Enquire</Btn>
               <Btn to={wa} kind="outline-light">WhatsApp us</Btn>
             </div>
             <div className="rounded-2xl bg-xt-paper px-5 py-3 text-[15px] font-extrabold text-xt-ink">Booked direct only · 1 suite a night</div>

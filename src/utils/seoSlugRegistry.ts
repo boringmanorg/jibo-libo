@@ -30,7 +30,6 @@ export const STATIC_ROUTES: ReadonlyArray<string> = [
   '/about/privacy-policy',
   '/about/terms-of-service',
   '/about/pricing-cancellation-policy',
-  '/book',
   
   '/guides/things-to-do-in-meghalaya',
   '/guides/meghalaya-waterfalls',

@@ -1,12 +1,12 @@
 import { createFileRoute, redirect } from "@tanstack/react-router";
+import { BOOKING_URL } from "@/data/booking";
 
-// The old property chooser. Every "Check availability" now opens the new booking page; this address
-// is kept so old links and bookmarks land there with their location and dates.
+/**
+ * Bookings moved to ZimmerStack (owner, 3 Dec 2026): it runs the booking engine, enquiries, PMS
+ * and channel manager. This address stays so old links, ads and search results still work.
+ */
 export const Route = createFileRoute("/(stays)/book/select")({
-  beforeLoad: ({ search }) => {
-    const s = search as Record<string, unknown>;
-    const date = (v: unknown) => (typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : undefined);
-    const loc = s.location === "dawki" || s.location === "shnonpedeng" ? "shnonpedeng" : "new-shillong";
-    throw redirect({ to: "/book", search: { location: loc, checkIn: date(s.checkIn), checkOut: date(s.checkOut) }, replace: true });
+  beforeLoad: () => {
+    throw redirect({ href: BOOKING_URL, statusCode: 302 });
   },
 });

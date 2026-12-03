@@ -24,6 +24,7 @@ import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
 import { quickFactsFor, DESTINATION_GUIDE_UPDATED } from '@/data/destinationQuickFacts';
 import { schemaImage } from '@/lib/seo/metadataText';
+import { BOOKING_URL } from '@/data/booking';
 
 const SHILLONG_HOSTEL_LINK_SLUGS = new Set(['dawki-umngot-river', 'nohkalikai-falls', 'umiam-lake']);
 /** Older copy hard-codes the 2025 dorm rate; show the live one from the booking engine. */
@@ -45,7 +46,7 @@ function BookingCTA({ destination, placement }: { destination: MeghalayaDestinat
         <p className="m-0 max-w-2xl text-[15px] leading-relaxed text-xt-fog">{anchor}. Dorm beds, private rooms and Experience by XTSY — a well-rated base for exploring {destination.name} and the rest of {destination.region}. For nights away, we book trusted partner stays and transport.</p>
       </div>
       <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row">
-        <Link to="/book" onClick={() => handleClick('availability_check')} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Book a bed at XTSY</Link>
+        <Link to={BOOKING_URL} onClick={() => handleClick('availability_check')} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Book a bed at XTSY</Link>
         <Link to="/stays/best-hostel-in-shillong" onClick={() => handleClick('book_now')} className="xt-btn flex h-12 items-center justify-center rounded-full border-[1.5px] border-xt-paper px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">Compare hostel rooms</Link>
       </div>
     </section>
@@ -209,7 +210,7 @@ export default function DestinationV2() {
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
-      <PageShell cta={{ title: 'Explore from the pines.', sub: `Stay at XTSY and our travel desk will line up a ${destination.region} day with a local driver.`, bookTo: '/book', bookLabel: 'Book a stay' }}>
+      <PageShell cta={{ title: 'Explore from the pines.', sub: `Stay at XTSY and our travel desk will line up a ${destination.region} day with a local driver.`, bookTo: BOOKING_URL, bookLabel: 'Book a stay' }}>
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Things to do', to: '/guides/things-to-do-in-meghalaya' }, { label: destination.name }]} />
         <section className="relative mt-4 overflow-hidden bg-xt-pine text-[#EAF0EA]">
           <div className={`${PAD} relative grid items-end gap-8 py-14 lg:grid-cols-12 lg:py-20`}>
@@ -320,7 +321,7 @@ export default function DestinationV2() {
               <div className="flex flex-col gap-3 rounded-[24px] bg-white p-7">
                 <h3 className="m-0 text-[20px] font-extrabold">Stay nearby</h3>
                 <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Base yourself at XTSY in New Shillong (dorm beds from {inr(lowestDormPrice())}). For nights away, we book trusted partner stays and transport.</p>
-                <Link to="/book" className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Book your XTSY stay</Link>
+                <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Book your XTSY stay</Link>
               </div>
             </div>
           </aside>
@@ -369,7 +370,7 @@ export default function DestinationV2() {
                 { to: '/guides/best-time-to-visit-meghalaya', label: 'Best Time to Visit' },
                 { to: '/guides/meghalaya-travel-guide', label: 'Meghalaya Travel Guide' },
                 { to: '/stays/best-hostel-in-shillong', label: 'Hostels in Shillong', hot: true },
-                { to: '/book', label: 'Book XTSY in Shillong', hot: true },
+                { to: BOOKING_URL, label: 'Book XTSY in Shillong', hot: true },
                 { to: '/tours', label: 'Northeast India Tours' },
                 { to: '/guides/meghalaya-photo-gallery', label: 'Photo Gallery' },
               ].filter((l, i, arr) => arr.findIndex((x) => x.to === l.to) === i).map((l) => (

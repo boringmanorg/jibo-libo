@@ -13,6 +13,7 @@ import {
   Bed, CalendarCheck, IndianRupee, Clock, CreditCard, BadgeCheck,
 } from 'lucide-react';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_URL } from '@/data/booking';
 
 const HostelBookingShillong = memo(() => {
   const hostelSchema = {
@@ -154,7 +155,7 @@ const HostelBookingShillong = memo(() => {
             </div>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
-                <Link to="/book"><CalendarCheck className="w-5 h-5 mr-2" /> Check Availability & Book</Link>
+                <Link to={BOOKING_URL}><CalendarCheck className="w-5 h-5 mr-2" /> Check Availability & Book</Link>
               </Button>
               <Button size="lg" variant="outline" onClick={() => openWhatsApp("Hi XTSY, I'd like to book a hostel bed in Shillong")}>
                 <MessageCircle className="w-5 h-5 mr-2" /> WhatsApp to Book
@@ -214,7 +215,7 @@ const HostelBookingShillong = memo(() => {
                     <p className="text-2xl font-bold text-primary">{r.price}</p>
                     <p className="text-xs text-muted-foreground mb-4">{r.per}</p>
                     <Button asChild size="sm" className="w-full">
-                      <Link to="/book">Book Now</Link>
+                      <Link to={BOOKING_URL}>Book Now</Link>
                     </Button>
                   </CardContent>
                 </Card>
@@ -287,7 +288,7 @@ const HostelBookingShillong = memo(() => {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
-                <Link to="/book">Send a Booking Enquiry</Link>
+                <Link to={BOOKING_URL}>Send a Booking Enquiry</Link>
               </Button>
               <Button asChild size="lg" variant="outline">
                 <a href="tel:+918837317070"><Phone className="w-4 h-4 mr-2" /> +91 88373 17070</a>

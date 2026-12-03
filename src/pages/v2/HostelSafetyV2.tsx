@@ -5,6 +5,7 @@ import { COVERS } from '@/data/v2Images';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 import { PROPERTY_ADDRESS, BRAND } from '@/data/brandFacts';
 import { roomPrice, inr } from '@/components/v2/pricing';
+import { BOOKING_URL } from '@/data/booking';
 
 export default function HostelSafetyV2() {
   const essentials = [
@@ -22,7 +23,7 @@ export default function HostelSafetyV2() {
           <div className="xt-eyebrow text-[15px]">Stay with respect</div>
           <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel<br />Safety & house rules</h1>
           <p className="max-w-xl text-[17px] leading-relaxed">A shared home for travellers in New Shillong Township. Rest well, respect your roommates, and reach out whenever you need help.</p>
-          <div className="flex flex-wrap gap-3"><Btn to="/book">Book a stay</Btn><Btn to="/about/faq" kind="light">Hostel FAQs</Btn></div>
+          <div className="flex flex-wrap gap-3"><Btn to={BOOKING_URL}>Book a stay</Btn><Btn to="/about/faq" kind="light">Hostel FAQs</Btn></div>
         </div>
       </section>
       <section className={`${PAD} py-14`}>

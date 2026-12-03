@@ -4,6 +4,7 @@ import { Check, X, MessageCircle, IndianRupee } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_URL } from '@/data/booking';
 
 interface Row {
   feature: string;
@@ -83,7 +84,7 @@ const BookDirectComparison = memo(({ className = '' }: { className?: string }) =
         </p>
         <div className="mt-4 flex flex-col sm:flex-row gap-3 justify-center">
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
-            <Link to="/book">Book Direct &amp; Save</Link>
+            <Link to={BOOKING_URL}>Book Direct &amp; Save</Link>
           </Button>
           <Button size="lg" variant="outline" onClick={() => openWhatsApp('Hi XTSY, I found a lower rate on an OTA — can you match it?')}>
             <MessageCircle className="w-4 h-4 mr-2" aria-hidden="true" /> Ask for a price match

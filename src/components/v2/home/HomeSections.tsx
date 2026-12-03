@@ -13,12 +13,13 @@ import { Eyebrow, LiveDot, Marquee, Photo, SectionHead, SpinningMark } from '../
 import { inr, lowestDormPrice, roomPrice } from '../pricing';
 import { HAPPY_GUESTS } from '@/data/brandFacts';
 import { TOUR_CATALOGUE_TOTAL } from '@/data/tourCatalogueCount';
+import { BOOKING_URL } from '@/data/booking';
 
 const PAD = 'px-4 sm:px-8 lg:px-14';
 
 export function LastMinuteBar() {
   return (
-    <Link to="/book" className="flex h-[60px] items-center justify-center gap-3 overflow-hidden bg-xt-blush px-4 text-center text-[13px] font-bold leading-snug text-xt-crimson-dark hover:text-xt-crimson sm:h-12 sm:text-[15px]">
+    <Link to={BOOKING_URL} className="flex h-[60px] items-center justify-center gap-3 overflow-hidden bg-xt-blush px-4 text-center text-[13px] font-bold leading-snug text-xt-crimson-dark hover:text-xt-crimson sm:h-12 sm:text-[15px]">
       <LiveDot />
       Last-minute stay tonight? Check availability for dorms, private rooms and Experience by XTSY →
     </Link>
@@ -82,9 +83,9 @@ export function Trending() {
 export function Stays() {
   const suite = roomPrice('xtsy-270');
   const stays = [
-    { title: 'Dorm beds', price: `from ${inr(lowestDormPrice())}`, text: '6 and 8-bed mixed dorms with curtains, lockers and charging points.', img: first(IMG.mixedDorm), to: '/book', tone: 'sand' as const },
+    { title: 'Dorm beds', price: `from ${inr(lowestDormPrice())}`, text: '6 and 8-bed mixed dorms with curtains, lockers and charging points.', img: first(IMG.mixedDorm), to: BOOKING_URL, tone: 'sand' as const },
     { title: 'Female Dorm', price: inr(roomPrice('4-bed-female-only-dorm').now), text: '4-bed women-only dorm with female staff on call.', img: first(IMG.femaleDorm), to: '/stays/female-travellers', tone: 'crimson' as const },
-    { title: 'King Double', price: inr(roomPrice('king-double-room').now), text: 'A private room for two, with a view of the pines.', img: first(IMG.king), to: '/book', tone: 'pine' as const },
+    { title: 'King Double', price: inr(roomPrice('king-double-room').now), text: 'A private room for two, with a view of the pines.', img: first(IMG.king), to: BOOKING_URL, tone: 'pine' as const },
     { title: 'Experience by XTSY', price: `from ${inr(suite.now)}`, text: '₹4,999 a night (stay only). Decoration +₹2,500 per stay.', img: first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
   ];
   return (
@@ -92,7 +93,7 @@ export function Stays() {
       <SectionHead
         eyebrow={<span className="flex items-center gap-2.5"><LiveDot />Available stays now</span>}
         title="Pick your bed in the pines"
-        aside={<Link to="/book" className="text-[16px] font-extrabold hover:text-xt-crimson">See all rooms →</Link>}
+        aside={<Link to={BOOKING_URL} className="text-[16px] font-extrabold hover:text-xt-crimson">See all rooms →</Link>}
       />
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {stays.map((s) => (
@@ -310,7 +311,7 @@ export function TonightDeals() {
               <span className="text-[17px] font-extrabold">{d.n}</span>
               <span className="text-[20px] font-extrabold text-xt-crimson">{d.price} <span className="text-[13px] font-semibold text-xt-mute">{d.was}</span></span>
             </div>
-            <Link to="/book" className="xt-btn flex h-[44px] shrink-0 items-center rounded-full bg-xt-crimson px-4 text-[14px] font-extrabold text-white hover:text-white">Book</Link>
+            <Link to={BOOKING_URL} className="xt-btn flex h-[44px] shrink-0 items-center rounded-full bg-xt-crimson px-4 text-[14px] font-extrabold text-white hover:text-white">Book</Link>
           </div>
         ))}
       </div>

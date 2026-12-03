@@ -1,11 +1,12 @@
 import { Link } from '@/lib/router-compat';
+import { BOOKING_URL } from '@/data/booking';
 
 const ConversionLinks = () => (
   <div className="mt-6 p-4 bg-primary/5 rounded-lg border border-primary/10">
     <p className="text-xs font-semibold text-foreground mb-2">🔗 Quick Links</p>
     <div className="flex flex-wrap gap-2">
       {[
-        { to: '/book', label: '🏨 Book Your Stay' },
+        { to: BOOKING_URL, label: '🏨 Book Your Stay' },
         { to: '/tours', label: '🗺️ Tour Packages' },
         { to: '/stays/experience-by-xtsy', label: '🏔️ Experience by XTSY' },
         { to: '/tab-bistro', label: '🍴 TAB Bistro' },

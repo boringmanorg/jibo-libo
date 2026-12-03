@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Plane, ShieldCheck, Smartphone, Wallet, Users, Car } from "lucide-react";
 
 import { internationalFaqs } from './internationalFaqs';
+import { BOOKING_URL } from '@/data/booking';
 
 export default function MeghalayaForInternationalTourists() {
   return (
@@ -149,7 +150,7 @@ export default function MeghalayaForInternationalTourists() {
             arranges Dawki and Cherrapunji transport.
           </p>
           <div className="flex flex-wrap gap-3">
-            <Button asChild><Link to="/book">Check availability</Link></Button>
+            <Button asChild><Link to={BOOKING_URL}>Check availability</Link></Button>
             <Button asChild variant="outline"><Link to="/stays/best-hostel-in-shillong">See dorms &amp; rooms</Link></Button>
           </div>
         </section>

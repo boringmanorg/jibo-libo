@@ -198,7 +198,7 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/tours/plan-trip-with-ai",
-    "title": "Plan a Meghalaya & Northeast India Trip with AI | XTSY",
+    "title": "Plan a Meghalaya & Northeast India Trip | XTSY",
     "description": "Free trip planner for Shillong, Meghalaya and Northeast India: day-by-day plans with real drive times and XTSY Travellers Hostel in New Shillong as your base."
   },
   {

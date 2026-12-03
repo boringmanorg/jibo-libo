@@ -2,6 +2,7 @@ import { WaAnchor } from '@/components/WaAnchor';
 /**
  * Page-building blocks for inner pages of the 2026 redesign.
  */
+import { BOOKING_URL } from '@/data/booking';
 import { isValidElement, useEffect, useState, type CSSProperties, type ReactNode } from 'react';
 import { Helmet } from '@/lib/seo/helmet';
 import { Link } from '@/lib/router-compat';
@@ -62,7 +63,7 @@ export function PageShell({
   /** Sticky phone booking bar; defaults to "Book a stay". Pass false to hide it. */
   bar?: BarAction | false;
 }) {
-  const action = bar === false ? null : bar ?? { label: 'Book a stay', to: '/book', note: `Dorms from ${inr(lowestDormPrice())} a night` };
+  const action = bar === false ? null : bar ?? { label: 'Book a stay', to: BOOKING_URL, note: `Dorms from ${inr(lowestDormPrice())} a night` };
   return (
     <div className={cn('xt min-h-screen', action && 'pb-[72px] md:pb-0')}>
       <SiteHeader />
@@ -89,7 +90,8 @@ export function Btn({ to, kind = 'primary', children, className, onClick }: { to
   if (!to) return <button type="button" onClick={onClick} className={cls}>{children}</button>;
   if (/^https:\/\/wa\.me\//.test(to)) return <WaAnchor href={to} onClick={onClick} className={cls}>{children}</WaAnchor>;
   if (/^(https?:|tel:|mailto:|#)/.test(to)) {
-    const ext = /^https?:/.test(to);
+    // Booking (ZimmerStack) opens in the same tab: it is where the guest is going, not a side link.
+    const ext = /^https?:/.test(to) && to !== BOOKING_URL;
     return <a href={to} onClick={onClick} className={cls} {...(ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{children}</a>;
   }
   return <Link to={to} onClick={onClick} className={cls}>{children}</Link>;

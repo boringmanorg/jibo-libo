@@ -4,13 +4,11 @@
  * size; guests contact the XTSY desk for any additional charges.
  */
 import type { CSSProperties } from 'react';
-import { useState } from 'react';
 import SEOHead from '@/components/SEOHead';
-import WhatsAppBookingForm from '@/components/WhatsAppBookingForm';
-import { Button } from '@/components/ui/button';
 import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, FaqList, PAD } from '@/components/v2/blocks';
-import { Photo, Eyebrow } from '@/components/v2/primitives';
+import { Photo, Eyebrow, waLink } from '@/components/v2/primitives';
+import { BOOKING_URL } from '@/data/booking';
 
 const PAWS = [
   { x: '3%', y: '78%', r: -20, d: 0 }, { x: '8%', y: '70%', r: -10, d: 0.6 }, { x: '13%', y: '64%', r: 0, d: 1.2 },
@@ -33,7 +31,6 @@ const FAQS = [
 ];
 
 export default function PetFriendlyV2() {
-  const [bookingOpen, setBookingOpen] = useState(false);
   return (
     <>
       <SEOHead
@@ -54,7 +51,7 @@ export default function PetFriendlyV2() {
             </div>
           }
           text="Cats and birds are most welcome. Dogs too, depending on breed and size. Please contact the XTSY desk about any additional charges. Our team can also sort the paperwork for pet travel in India or abroad."
-          actions={<><Button onClick={() => setBookingOpen(true)}>Book via WhatsApp</Button><Btn to="/book" kind="outline">See rooms</Btn></>}
+          actions={<><Btn to={BOOKING_URL}>Book now</Btn><Btn to={waLink('Hi XTSY! I would like to stay with my pet. Pet: … Dates: …')} kind="outline">Ask about your pet</Btn></>}
           media={<Photo src={COVERS.pet} alt="The terrace and pines at XTSY Travellers Hostel, where pets are welcome" eager tone="pine" className="aspect-[628/560] rounded-[32px]" />}
         />
 
@@ -100,7 +97,6 @@ export default function PetFriendlyV2() {
 
         <FaqList faqs={FAQS} />
       </PageShell>
-      <WhatsAppBookingForm isOpen={bookingOpen} onClose={() => setBookingOpen(false)} />
     </>
   );
 }

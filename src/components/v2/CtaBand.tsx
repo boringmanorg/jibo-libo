@@ -1,11 +1,12 @@
 import { WaAnchor } from '@/components/WaAnchor';
 import { Link } from '@/lib/router-compat';
 import { SpinningMark, WHATSAPP_DISPLAY, waLink } from './primitives';
+import { BOOKING_URL } from '@/data/booking';
 
 export default function CtaBand({
   title = 'Your bed in the pines is waiting.',
   sub = 'Book direct with the XTSY desk. Our team answers on WhatsApp, 24/7.',
-  bookTo = '/book',
+  bookTo = BOOKING_URL,
   bookLabel = 'Book a stay',
 }: {
   title?: string;

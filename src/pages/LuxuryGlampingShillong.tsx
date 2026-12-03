@@ -8,6 +8,7 @@ import { Button } from '@/components/ui/button';
 import { PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
+import { BOOKING_URL } from '@/data/booking';
 const GLAMP_NIGHT = `₹${PANORAMA_STAY_ONLY.toLocaleString('en-IN')}`;
 
 const LuxuryGlampingShillong = memo(() => {
@@ -188,7 +189,7 @@ const LuxuryGlampingShillong = memo(() => {
             <p className="mt-2 text-muted-foreground">Limited to 1 suite — book early to secure your dates.</p>
             <div className="mt-6 flex flex-wrap gap-4 justify-center">
               <Button onClick={handleWhatsApp} className="gap-2"><MessageCircle className="h-4 w-4" /> WhatsApp Booking</Button>
-              <Link to="/book"><Button variant="outline">Book Online</Button></Link>
+              <Link to={BOOKING_URL}><Button variant="outline">Book Online</Button></Link>
             </div>
           </section>
 

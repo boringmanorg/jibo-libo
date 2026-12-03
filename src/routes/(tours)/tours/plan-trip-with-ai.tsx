@@ -8,10 +8,10 @@ export const Route = createFileRoute("/(tours)/tours/plan-trip-with-ai")({
     buildRouteHead({
       path: "/tours/plan-trip-with-ai",
       jsonLd: planTripSchema(),
-      title: "Plan a Meghalaya & Northeast India Trip with AI | XTSY",
+      title: "Plan a Meghalaya & Northeast India Trip | XTSY",
       description:
-        "Free trip planner for Shillong, Meghalaya and Northeast India: day-by-day plans with real drive times and XTSY Travellers Hostel in New Shillong as your base.",
-      keywords: "meghalaya trip planner, shillong itinerary, northeast india itinerary, ai trip planner",
+        "Plan a trip to Shillong, Meghalaya and Northeast India with the XTSY desk: day-by-day plans with real drive times and XTSY Travellers Hostel in New Shillong as your base.",
+      keywords: "meghalaya trip planner, shillong itinerary, northeast india itinerary",
     }),
   component: PlanTripV2,
 });
