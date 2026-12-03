@@ -1,22 +1,22 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link
-/book	1	200	0.072904	0.073047	10896				cloudflare		
-/book	2	200	0.075074	0.076794	10962				cloudflare		
-/book	3	200	0.063203	0.064214	11145				cloudflare		
-/about/terms-of-service	1	404	0.082113	0.083462	12733				cloudflare		
-/about/terms-of-service	2	404	0.121322	0.122305	12913				cloudflare		
-/about/terms-of-service	3	404	0.223966	0.226035	12746				cloudflare		
-/stays/experience-by-xtsy	1	404	0.085365	0.085606	12906				cloudflare		
-/stays/experience-by-xtsy	2	404	0.069923	0.070057	12758				cloudflare		
-/stays/experience-by-xtsy	3	404	0.091723	0.092679	12768				cloudflare		
-/3-day-meghalaya-itinerary	1	200	0.090089	0.090272	13762				cloudflare	MISS	
-/3-day-meghalaya-itinerary	2	200	0.067491	0.067654	13762				cloudflare	HIT	
-/3-day-meghalaya-itinerary	3	200	0.056542	0.056704	13762				cloudflare	HIT	
-/	1	200	0.057851	0.058284	24250				cloudflare	HIT	</img/o/xtsy-property-images-8-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-
-/	2	200	0.086017	0.086339	24253				cloudflare	HIT	</img/o/xtsy-property-images-8-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-
-/	3	200	0.073087	0.073476	24252				cloudflare	HIT	</img/o/xtsy-property-images-8-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-
-/img/o/xtsy-hostel-front-portrait-828.webp	1	404	0.079675	0.080652	12327				cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	2	404	0.085030	0.085192	12364				cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	3	404	0.071386	0.071572	12471				cloudflare		
-/fonts/manrope-latin.woff2	1	200	0.064580	0.064838	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
-/fonts/manrope-latin.woff2	2	200	0.059018	0.059573	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
-/fonts/manrope-latin.woff2	3	200	0.066868	0.067241	24836	public, max-age=0, must-revalidate	HIT		cloudflare		
+/book	1	307	0.694746	0.696601	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/book	2	307	0.894086	0.894194	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/book	3	307	0.902442	0.902545	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/book?checkIn=2026-12-20&checkOut=2026-12-22	1	307	0.422422	0.422519	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/book?checkIn=2026-12-20&checkOut=2026-12-22	2	307	0.970070	0.970215	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/book?checkIn=2026-12-20&checkOut=2026-12-22	3	307	0.426106	0.426241	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/about/terms-of-service	1	307	0.661094	0.661243	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/about/terms-of-service	2	307	0.464534	0.464706	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/about/terms-of-service	3	307	0.431298	0.431393	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/stays/experience-by-xtsy	1	307	0.774979	0.775087	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/stays/experience-by-xtsy	2	307	0.212434	0.212522	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/stays/experience-by-xtsy	3	307	0.858012	0.858125	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/	1	307	0.381282	0.381417	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/	2	307	0.403954	0.404046	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/	3	307	0.389532	0.389614	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	1	307	0.868330	0.868431	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	2	307	0.928030	0.928251	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	3	307	0.387536	0.387707	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		
+/fonts/manrope-latin.woff2	1	307	0.943780	0.944527	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
+/fonts/manrope-latin.woff2	2	307	0.768057	0.768158	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
+/fonts/manrope-latin.woff2	3	307	0.267234	0.267330	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		
