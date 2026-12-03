@@ -1,0 +1,947 @@
+{
+  "results": [
+    {
+      "bundleName": ".output/public/assets/index-DU0xA57f.js",
+      "totalBytes": 792829,
+      "mappedBytes": 775734,
+      "unmappedBytes": 16926,
+      "eolBytes": 169,
+      "sourceMapCommentBytes": 0,
+      "files": {
+        "../../../node_modules/scheduler/cjs/scheduler.production.js": {
+          "size": 3463
+        },
+        "[no source]": {
+          "size": 20915
+        },
+        "../../../node_modules/scheduler/index.js": {
+          "size": 14
+        },
+        "../../../node_modules/react-dom/cjs/react-dom-client.production.js": {
+          "size": 203323
+        },
+        "../../../node_modules/react-dom/client.js": {
+          "size": 210
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/ssr/ssr-match-id.js": {
+          "size": 124
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/sieve-cache.js": {
+          "size": 365
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/new-process-route-tree.js": {
+          "size": 8293
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/scroll-restoration.js": {
+          "size": 2447
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/searchParams.js": {
+          "size": 526
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/rewrite.js": {
+          "size": 635
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/stores.js": {
+          "size": 656
+        },
+        "../../../node_modules/@tanstack/history/dist/esm/index.js": {
+          "size": 4536
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/router.js": {
+          "size": 16368
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/load-client.js": {
+          "size": 19453
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/defer.js": {
+          "size": 257
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/manifest.js": {
+          "size": 583
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/ssr/bodyScripts.js": {
+          "size": 433
+        },
+        "../../../node_modules/@tanstack/router-core/dist/esm/ssr/serializer/transformer.js": {
+          "size": 24
+        },
+        "../../../node_modules/@tanstack/start-client-core/dist/esm/client/ServerFunctionSerializationAdapter.js": {
+          "size": 178
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/awaited.js": {
+          "size": 319
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/CatchBoundary.js": {
+          "size": 1271
+        },
+        "../../../node_modules/@tanstack/store/dist/alien.js": {
+          "size": 1880
+        },
+        "../../../node_modules/@tanstack/store/dist/atom.js": {
+          "size": 1859
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/fileRoute.js": {
+          "size": 59
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/lazyRouteComponent.js": {
+          "size": 440
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/not-found.js": {
+          "size": 342
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/renderRouteNotFound.js": {
+          "size": 205
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/Match.js": {
+          "size": 2429
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/Transitioner.js": {
+          "size": 729
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/Matches.js": {
+          "size": 555
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/routerStores.js": {
+          "size": 68
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/router.js": {
+          "size": 65
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/RouterProvider.js": {
+          "size": 324
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/Asset.js": {
+          "size": 1976
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/headContentUtils.js": {
+          "size": 1602
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/HeadContent.js": {
+          "size": 194
+        },
+        "../../../node_modules/@tanstack/react-router/dist/esm/Scripts.js": {
+          "size": 399
+        },
+        "../../../node_modules/@tanstack/start-client-core/dist/esm/createMiddleware.js": {
+          "size": 297
+        },
+        "../../../node_modules/@tanstack/start-client-core/dist/esm/createStart.js": {
+          "size": 300
+        },
+        "../../../src/start.ts": {
+          "size": 59
+        },
+        "../../../node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js": {
+          "size": 282
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/timeoutManager.js": {
+          "size": 403
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/utils.js": {
+          "size": 3143
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/environmentManager.js": {
+          "size": 26
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/subscribable.js": {
+          "size": 278
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/focusManager.js": {
+          "size": 697
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/notifyManager.js": {
+          "size": 375
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/onlineManager.js": {
+          "size": 617
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/retryer.js": {
+          "size": 1234
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/removable.js": {
+          "size": 314
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/infiniteQueryBehavior.js": {
+          "size": 1240
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/query.js": {
+          "size": 6429
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/mutation.js": {
+          "size": 3410
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/mutationCache.js": {
+          "size": 1442
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/queryCache.js": {
+          "size": 1001
+        },
+        "../../../node_modules/@tanstack/query-core/build/modern/queryClient.js": {
+          "size": 4328
+        },
+        "../../../src/lib/analytics/isSynthetic.ts": {
+          "size": 439
+        },
+        "../../../src/lib/consent.ts": {
+          "size": 484
+        },
+        "../../../src/utils/aiReferralTracking.ts": {
+          "size": 1714
+        },
+        "../../../src/utils/chunkRecovery.ts": {
+          "size": 1079
+        },
+        "../../../src/styles.css?url": {
+          "size": 37
+        },
+        "../../../src/assets/fonts/staatliches-latin.woff2?url": {
+          "size": 46
+        },
+        "../../../src/assets/fonts/manrope-latin.woff2?url": {
+          "size": 42
+        },
+        "../../../src/assets/fonts/manrope-latin-ext.woff2?url": {
+          "size": 46
+        },
+        "../../../src/hooks/use-toast.ts": {
+          "size": 1153
+        },
+        "../../../node_modules/@radix-ui/react-collection/dist/index.mjs": {
+          "size": 8333
+        },
+        "../../../node_modules/@radix-ui/react-use-callback-ref/dist/index.mjs": {
+          "size": 278
+        },
+        "../../../node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs": {
+          "size": 5509
+        },
+        "../../../node_modules/@radix-ui/react-portal/dist/index.mjs": {
+          "size": 280
+        },
+        "../../../node_modules/@radix-ui/react-presence/dist/index.mjs": {
+          "size": 2653
+        },
+        "../../../node_modules/@radix-ui/react-visually-hidden/dist/index.mjs": {
+          "size": 360
+        },
+        "../../../node_modules/@radix-ui/react-toast/dist/index.mjs": {
+          "size": 11183
+        },
+        "../../../node_modules/class-variance-authority/dist/index.mjs": {
+          "size": 594
+        },
+        "../../../node_modules/lucide-react/dist/esm/shared/src/utils/mergeClasses.js": {
+          "size": 84
+        },
+        "../../../node_modules/lucide-react/dist/esm/shared/src/utils/toKebabCase.js": {
+          "size": 60
+        },
+        "../../../node_modules/lucide-react/dist/esm/shared/src/utils/toCamelCase.js": {
+          "size": 84
+        },
+        "../../../node_modules/lucide-react/dist/esm/shared/src/utils/toPascalCase.js": {
+          "size": 64
+        },
+        "../../../node_modules/lucide-react/dist/esm/defaultAttributes.js": {
+          "size": 172
+        },
+        "../../../node_modules/lucide-react/dist/esm/shared/src/utils/hasA11yProp.js": {
+          "size": 91
+        },
+        "../../../node_modules/lucide-react/dist/esm/Icon.js": {
+          "size": 387
+        },
+        "../../../node_modules/lucide-react/dist/esm/createLucideIcon.js": {
+          "size": 188
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/bath.js": {
+          "size": 267
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/bed.js": {
+          "size": 175
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/camera.js": {
+          "size": 272
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/eye.js": {
+          "size": 192
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/house.js": {
+          "size": 217
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/lock.js": {
+          "size": 142
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/map-pin.js": {
+          "size": 195
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/message-circle.js": {
+          "size": 177
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/refresh-cw.js": {
+          "size": 257
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/shield.js": {
+          "size": 208
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/triangle-alert.js": {
+          "size": 201
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/tv.js": {
+          "size": 121
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/wifi.js": {
+          "size": 216
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/wind.js": {
+          "size": 182
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/x.js": {
+          "size": 90
+        },
+        "../../../src/components/ui/toast.tsx": {
+          "size": 2651
+        },
+        "../../../src/components/ui/toaster.tsx": {
+          "size": 316
+        },
+        "../../../node_modules/next-themes/dist/index.mjs": {
+          "size": 1373
+        },
+        "../../../node_modules/sonner/dist/index.mjs": {
+          "size": 33601
+        },
+        "../../../src/components/ui/sonner.tsx": {
+          "size": 480
+        },
+        "../../../node_modules/@radix-ui/react-focus-scope/dist/index.mjs": {
+          "size": 4299
+        },
+        "../../../node_modules/@floating-ui/utils/dist/floating-ui.utils.mjs": {
+          "size": 1522
+        },
+        "../../../node_modules/@floating-ui/core/dist/floating-ui.core.mjs": {
+          "size": 7709
+        },
+        "../../../node_modules/@floating-ui/utils/dist/floating-ui.utils.dom.mjs": {
+          "size": 2235
+        },
+        "../../../node_modules/@floating-ui/dom/dist/floating-ui.dom.mjs": {
+          "size": 7083
+        },
+        "../../../node_modules/@floating-ui/react-dom/dist/floating-ui.react-dom.mjs": {
+          "size": 3158
+        },
+        "../../../node_modules/@radix-ui/react-use-size/dist/index.mjs": {
+          "size": 634
+        },
+        "../../../node_modules/@radix-ui/react-popper/dist/index.mjs": {
+          "size": 3967
+        },
+        "../../../node_modules/@radix-ui/react-tooltip/dist/index.mjs": {
+          "size": 5502
+        },
+        "../../../src/components/ui/tooltip.tsx": {
+          "size": 541
+        },
+        "../../../src/components/PerformanceMonitor.tsx": {
+          "size": 45
+        },
+        "../../../src/components/ErrorBoundary.tsx": {
+          "size": 3586
+        },
+        "../../../src/data/routeHeroes.ts": {
+          "size": 4981
+        },
+        "../../../src/components/v2/RouteHeroBand.tsx": {
+          "size": 792
+        },
+        "../../../src/components/WaAnchor.tsx": {
+          "size": 216
+        },
+        "../../../src/assets/xtsy-color-logo.webp": {
+          "size": 47
+        },
+        "../../../src/components/v2/pricing.ts": {
+          "size": 248
+        },
+        "../../../src/components/v2/SiteHeader.tsx": {
+          "size": 7249
+        },
+        "../../../src/components/v2/PlatformLogoStrip.tsx": {
+          "size": 1121
+        },
+        "../../../src/data/platformLogos.ts": {
+          "size": 646
+        },
+        "../../../src/components/v2/SiteFooter.tsx": {
+          "size": 4841
+        },
+        "../../../src/components/ui/button.tsx": {
+          "size": 1180
+        },
+        "../../../src/utils/privacyCompliantWhatsApp.ts": {
+          "size": 830
+        },
+        "../../../src/components/SafeShell.tsx": {
+          "size": 3108
+        },
+        "../../../src/components/RouteErrorBoundary.tsx": {
+          "size": 1045
+        },
+        "../../../node_modules/@radix-ui/react-switch/dist/index.mjs": {
+          "size": 3503
+        },
+        "../../../src/components/ui/switch.tsx": {
+          "size": 705
+        },
+        "../../../src/services/consentManagementService.ts": {
+          "size": 2544
+        },
+        "../../../src/components/consent/ConsentModal.tsx": {
+          "size": 4121
+        },
+        "../../../src/assets/whatsapp-icon.svg": {
+          "size": 2986
+        },
+        "../../../src/utils/conversionPolicy.ts": {
+          "size": 915
+        },
+        "../../../src/utils/analyticsFilters.ts": {
+          "size": 1007
+        },
+        "../../../src/utils/dataLayerService.ts": {
+          "size": 3359
+        },
+        "../../../src/utils/gtmEventRouter.ts": {
+          "size": 8682
+        },
+        "../../../src/components/FloatingWhatsApp.tsx": {
+          "size": 1700
+        },
+        "../../../src/components/v2/ChatLauncher.tsx": {
+          "size": 2150
+        },
+        "../../../src/data/neTaxonomy.ts": {
+          "size": 13473
+        },
+        "../../../src/components/SEOHead.tsx": {
+          "size": 8628
+        },
+        "../../../src/data/seoGoneSlugs.ts": {
+          "size": 75
+        },
+        "../../../src/hooks/useGoneStatus.ts": {
+          "size": 132
+        },
+        "../../../src/pages/NotFound.tsx": {
+          "size": 7501
+        },
+        "../../../src/utils/deferUntilIdle.ts": {
+          "size": 231
+        },
+        "../../../src/contexts/AppContext.tsx": {
+          "size": 3232
+        },
+        "../../../src/lib/analyticsSessionToken.ts": {
+          "size": 776
+        },
+        "../../../src/hooks/useEnhancedAnalytics.tsx": {
+          "size": 4103
+        },
+        "../../../src/services/trafficAnalyticsService.ts": {
+          "size": 275
+        },
+        "../../../src/services/trafficDefenseService.ts": {
+          "size": 7954
+        },
+        "../../../src/utils/ga4Integration.ts": {
+          "size": 537
+        },
+        "../../../src/hooks/useTrafficAnalytics.tsx": {
+          "size": 4381
+        },
+        "../../../src/hooks/useConversionSignals.ts": {
+          "size": 4789
+        },
+        "../../../src/providers/ConversionSignalsProvider.tsx": {
+          "size": 111
+        },
+        "../../../src/hooks/useWebVitalsReporter.tsx": {
+          "size": 1510
+        },
+        "../../../src/lib/lovable-error-reporting.ts": {
+          "size": 486
+        },
+        "../../../src/components/debug/OptionalConsentDebugPanel.tsx": {
+          "size": 558
+        },
+        "../../../src/data/brandFacts.ts": {
+          "size": 2575
+        },
+        "../../../src/hooks/useSheetDoorbell.ts": {
+          "size": 360
+        },
+        "../../../src/routes/__root.tsx": {
+          "size": 10594
+        },
+        "../../../src/lib/seo-head.ts": {
+          "size": 1747
+        },
+        "../../../src/data/siteSchemas.ts": {
+          "size": 3045
+        },
+        "../../../src/routes/index.tsx": {
+          "size": 692
+        },
+        "../../../node_modules/zod/v4/core/util.js": {
+          "size": 9001
+        },
+        "../../../node_modules/zod/v4/core/core.js": {
+          "size": 1710
+        },
+        "../../../node_modules/zod/v4/core/errors.js": {
+          "size": 1770
+        },
+        "../../../node_modules/zod/v4/core/parse.js": {
+          "size": 2423
+        },
+        "../../../node_modules/zod/v4/core/regexes.js": {
+          "size": 3096
+        },
+        "../../../node_modules/zod/v4/core/checks.js": {
+          "size": 4860
+        },
+        "../../../node_modules/zod/v4/core/doc.js": {
+          "size": 612
+        },
+        "../../../node_modules/zod/v4/core/versions.js": {
+          "size": 29
+        },
+        "../../../node_modules/zod/v4/core/schemas.js": {
+          "size": 20873
+        },
+        "../../../node_modules/zod/v4/core/memoizer.js": {
+          "size": 3265
+        },
+        "../../../node_modules/zod/v4/locales/en.js": {
+          "size": 2671
+        },
+        "../../../node_modules/zod/v4/core/registries.js": {
+          "size": 704
+        },
+        "../../../node_modules/zod/v4/core/api.js": {
+          "size": 5021
+        },
+        "../../../node_modules/zod/v4/core/to-json-schema.js": {
+          "size": 8626
+        },
+        "../../../node_modules/zod/v4/core/json-schema-processors.js": {
+          "size": 6924
+        },
+        "../../../node_modules/zod/v4/classic/errors.js": {
+          "size": 797
+        },
+        "../../../node_modules/zod/v4/classic/parse.js": {
+          "size": 120
+        },
+        "../../../node_modules/zod/v4/classic/schemas.js": {
+          "size": 12353
+        },
+        "../../../src/routes/(admin)/admin/route.tsx": {
+          "size": 648
+        },
+        "../../../src/routes/(stays)/check-in.tsx": {
+          "size": 338
+        },
+        "../../../src/routes/(stays)/guest-portal.tsx": {
+          "size": 404
+        },
+        "../../../src/routes/(admin)/admin/index.tsx": {
+          "size": 232
+        },
+        "../../../src/routes/(admin)/admin/booking-engine.tsx": {
+          "size": 119
+        },
+        "../../../src/routes/(admin)/admin/bookings.tsx": {
+          "size": 64
+        },
+        "../../../src/routes/(admin)/admin/check-in.tsx": {
+          "size": 233
+        },
+        "../../../src/routes/(admin)/admin/inbox.tsx": {
+          "size": 203
+        },
+        "../../../src/routes/(admin)/admin/inventory.tsx": {
+          "size": 302
+        },
+        "../../../src/routes/(admin)/admin/invoices.tsx": {
+          "size": 191
+        },
+        "../../../src/routes/(admin)/admin/live.tsx": {
+          "size": 206
+        },
+        "../../../src/routes/(admin)/admin/pricing.tsx": {
+          "size": 238
+        },
+        "../../../src/routes/(admin)/admin/property.tsx": {
+          "size": 140
+        },
+        "../../../src/routes/(admin)/admin/restaurants.tsx": {
+          "size": 208
+        },
+        "../../../src/routes/(admin)/admin/room-photos.tsx": {
+          "size": 67
+        },
+        "../../../src/routes/(admin)/admin/settings.tsx": {
+          "size": 234
+        },
+        "../../../src/routes/(admin)/admin/stays.tsx": {
+          "size": 129
+        },
+        "../../../src/routes/(admin)/admin/team.tsx": {
+          "size": 209
+        },
+        "../../../src/routes/(company)/about.index.tsx": {
+          "size": 396
+        },
+        "../../../src/routes/(company)/about/contact.tsx": {
+          "size": 326
+        },
+        "../../../src/routes/(company)/about/contact-us.tsx": {
+          "size": 309
+        },
+        "../../../src/data/hostelPolicies.ts": {
+          "size": 745
+        },
+        "../../../src/pages/v2/faqData.ts": {
+          "size": 7588
+        },
+        "../../../src/routes/(company)/about/faq.tsx": {
+          "size": 451
+        },
+        "../../../src/lib/seo/contentUpdated.ts": {
+          "size": 16
+        },
+        "../../../src/lib/seo/pageEntitySchema.ts": {
+          "size": 1118
+        },
+        "../../../src/routes/(company)/about/merch.tsx": {
+          "size": 657
+        },
+        "../../../src/routes/(company)/about/pricing-cancellation-policy.tsx": {
+          "size": 607
+        },
+        "../../../src/routes/(company)/about/privacy.tsx": {
+          "size": 303
+        },
+        "../../../src/routes/(company)/about/privacy-policy.tsx": {
+          "size": 664
+        },
+        "../../../src/routes/(company)/about/refund-cancellation-policy.tsx": {
+          "size": 341
+        },
+        "../../../src/routes/(company)/about/safety-house-rules.tsx": {
+          "size": 610
+        },
+        "../../../src/routes/(company)/about/terms-of-service.tsx": {
+          "size": 701
+        },
+        "../../../src/routes/(company)/about/unsubscribe.tsx": {
+          "size": 265
+        },
+        "../../../src/routes/(company)/about/xtsy-facts.tsx": {
+          "size": 2015
+        },
+        "../../../src/routes/(guides)/destinations/index.tsx": {
+          "size": 614
+        },
+        "../../../src/data/movedPages.ts": {
+          "size": 2838
+        },
+        "../../../src/data/legacyRedirects.ts": {
+          "size": 1917
+        },
+        "../../../src/lib/guidePath.ts": {
+          "size": 323
+        },
+        "../../../src/routes/(guides)/guides/index.tsx": {
+          "size": 954
+        },
+        "../../../src/routes/(guides)/guides/$slug.tsx": {
+          "size": 558
+        },
+        "../../../src/routes/(guides)/guides/best-time-to-visit-meghalaya.tsx": {
+          "size": 652
+        },
+        "../../../src/routes/(guides)/guides/hidden-places-in-meghalaya.tsx": {
+          "size": 650
+        },
+        "../../../src/routes/(guides)/guides/meghalaya-caves.tsx": {
+          "size": 348
+        },
+        "../../../src/routes/(guides)/guides/meghalaya-festivals.tsx": {
+          "size": 656
+        },
+        "../../../src/routes/(guides)/guides/meghalaya-photo-gallery.tsx": {
+          "size": 623
+        },
+        "../../../src/routes/(guides)/guides/meghalaya-viewpoints.tsx": {
+          "size": 347
+        },
+        "../../../src/routes/(guides)/guides/meghalaya-villages.tsx": {
+          "size": 344
+        },
+        "../../../src/routes/(guides)/guides/meghalaya-waterfalls.tsx": {
+          "size": 379
+        },
+        "../../../src/routes/(guides)/guides/places-to-visit-in-meghalaya.tsx": {
+          "size": 359
+        },
+        "../../../src/routes/(guides)/guides/things-to-do-in-meghalaya.tsx": {
+          "size": 493
+        },
+        "../../../src/routes/(guides)/places-to-visit/$slug.tsx": {
+          "size": 494
+        },
+        "../../../src/data/meghalayaTransportReference.ts": {
+          "size": 3401
+        },
+        "../../../src/routes/(guides)/travel-guide/guwahati-to-shillong-transport.tsx": {
+          "size": 196
+        },
+        "../../../src/pages/howToReachFaqs.ts": {
+          "size": 1704
+        },
+        "../../../src/routes/(guides)/travel-guide/how-to-reach-meghalaya.tsx": {
+          "size": 1493
+        },
+        "../../../src/pages/internationalFaqs.ts": {
+          "size": 2278
+        },
+        "../../../src/routes/(guides)/travel-guide/meghalaya-for-international-tourists.tsx": {
+          "size": 1591
+        },
+        "../../../src/routes/(restaurant)/tab-bistro/index.tsx": {
+          "size": 570
+        },
+        "../../../src/routes/(restaurant)/tab-bistro/catering.tsx": {
+          "size": 632
+        },
+        "../../../src/booking/publicEngine.functions.ts": {
+          "size": 1208
+        },
+        "../../../src/booking/bookPageLoader.ts": {
+          "size": 358
+        },
+        "../../../src/data/panoramaPricing.ts": {
+          "size": 351
+        },
+        "../../../src/routes/(stays)/book/index.tsx": {
+          "size": 913
+        },
+        "../../../src/routes/(stays)/book/campsite.tsx": {
+          "size": 359
+        },
+        "../../../src/routes/(stays)/book/confirmation.tsx": {
+          "size": 260
+        },
+        "../../../src/routes/(stays)/book/manage.tsx": {
+          "size": 270
+        },
+        "../../../src/routes/(stays)/book/select.tsx": {
+          "size": 308
+        },
+        "../../../src/data/stayHub.ts": {
+          "size": 6631
+        },
+        "../../../src/routes/(stays)/stays/best-hostel-in-shillong.tsx": {
+          "size": 377
+        },
+        "../../../src/routes/(stays)/stays/budget-hostels-shillong.tsx": {
+          "size": 375
+        },
+        "../../../src/routes/(stays)/stays/campsite-dawki.tsx": {
+          "size": 349
+        },
+        "../../../src/assets/xtsy-270-stargazing.jpeg": {
+          "size": 47
+        },
+        "../../../src/assets/xtsy-270-aerial.jpeg": {
+          "size": 43
+        },
+        "../../../src/assets/xtsy-270-milkyway.jpeg": {
+          "size": 45
+        },
+        "../../../src/assets/xtsy-270-milkyway2.jpeg": {
+          "size": 45
+        },
+        "../../../src/assets/xtsy-270-interior.jpeg": {
+          "size": 45
+        },
+        "../../../src/data/rooms/xtsy270.ts": {
+          "size": 2334
+        },
+        "../../../src/pages/v2/experienceData.ts": {
+          "size": 1125
+        },
+        "../../../src/routes/(stays)/stays/experience-by-xtsy.tsx": {
+          "size": 391
+        },
+        "../../../src/routes/(stays)/stays/female-travellers.tsx": {
+          "size": 623
+        },
+        "../../../src/routes/(stays)/stays/group-bookings-meghalaya.tsx": {
+          "size": 359
+        },
+        "../../../src/routes/(stays)/stays/homestays-in-shillong.tsx": {
+          "size": 352
+        },
+        "../../../src/routes/(stays)/stays/hostel-booking.tsx": {
+          "size": 477
+        },
+        "../../../src/routes/(stays)/stays/hostel-near-me.tsx": {
+          "size": 449
+        },
+        "../../../src/routes/(stays)/stays/hotels-in-shillong.tsx": {
+          "size": 343
+        },
+        "../../../src/routes/(stays)/stays/luxury-glamping-shillong.tsx": {
+          "size": 363
+        },
+        "../../../src/routes/(stays)/stays/partner-stays.tsx": {
+          "size": 593
+        },
+        "../../../src/routes/(stays)/stays/pet-friendly.tsx": {
+          "size": 594
+        },
+        "../../../src/routes/(stays)/stays/workation.tsx": {
+          "size": 579
+        },
+        "../../../src/routes/(stays)/stays/xtsy-vs-zostel.tsx": {
+          "size": 576
+        },
+        "../../../src/routes/(tours)/expeditions/index.tsx": {
+          "size": 708
+        },
+        "../../../src/routes/(tours)/tours/index.tsx": {
+          "size": 446
+        },
+        "../../../src/routes/(tours)/tours/$slug.tsx": {
+          "size": 596
+        },
+        "../../../src/routes/(tours)/tours/3-day-meghalaya-itinerary.tsx": {
+          "size": 631
+        },
+        "../../../src/routes/(tours)/tours/4x4-expedition-meghalaya.tsx": {
+          "size": 688
+        },
+        "../../../src/routes/(tours)/tours/5-day-meghalaya-itinerary.tsx": {
+          "size": 657
+        },
+        "../../../src/routes/(tours)/tours/adventure-tours-northeast-india.tsx": {
+          "size": 709
+        },
+        "../../../src/routes/(tours)/tours/backpacking-india.tsx": {
+          "size": 346
+        },
+        "../../../src/routes/(tours)/tours/budget-trip-to-meghalaya.tsx": {
+          "size": 618
+        },
+        "../../../src/routes/(tours)/tours/destination-wedding-shillong.tsx": {
+          "size": 488
+        },
+        "../../../src/routes/(tours)/tours/meghalaya-adventure-tour.tsx": {
+          "size": 717
+        },
+        "../../../src/routes/(tours)/tours/meghalaya-couple-tour-package.tsx": {
+          "size": 645
+        },
+        "../../../src/routes/(tours)/tours/meghalaya-tour-packages.tsx": {
+          "size": 841
+        },
+        "../../../src/routes/(tours)/tours/motorbike-expedition-northeast-india.tsx": {
+          "size": 734
+        },
+        "../../../src/lib/travel/planner.ts": {
+          "size": 11347
+        },
+        "../../../src/pages/v2/planTripData.ts": {
+          "size": 2237
+        },
+        "../../../src/routes/(tours)/tours/plan-trip-with-ai.tsx": {
+          "size": 469
+        },
+        "../../../src/routes/(tours)/tours/shillong-tour-package.tsx": {
+          "size": 621
+        },
+        "../../../src/routes/(tours)/tours/travel.tsx": {
+          "size": 299
+        },
+        "../../../src/routes/(tours)/tours/xtsy-rentals.tsx": {
+          "size": 447
+        },
+        "../../../src/routes/(admin)/admin/guest-folio.index.tsx": {
+          "size": 229
+        },
+        "../../../src/routes/(admin)/admin/guest-folio.$key.tsx": {
+          "size": 246
+        },
+        "../../../src/routes/(admin)/admin/invoices.$id.tsx": {
+          "size": 68
+        },
+        "../../../src/routes/(admin)/admin/sales-invoices.$id.tsx": {
+          "size": 237
+        },
+        "../../../src/lib/seo/fitTitle.ts": {
+          "size": 265
+        },
+        "../../../src/lib/seo/metadataText.ts": {
+          "size": 356
+        },
+        "../../../src/routes/(guides)/destinations/$state/index.tsx": {
+          "size": 546
+        },
+        "../../../src/routes/(tours)/expeditions/$type/$route.tsx": {
+          "size": 1775
+        },
+        "../../../src/data/nearbyAdventures.ts": {
+          "size": 3507
+        },
+        "../../../src/routes/(guides)/destinations/$state/$city/index.tsx": {
+          "size": 800
+        },
+        "../../../src/routes/(guides)/destinations/$state/$city/$attraction.tsx": {
+          "size": 1343
+        },
+        "../../../src/routeTree.gen.ts": {
+          "size": 12954
+        },
+        "../../../src/router.tsx": {
+          "size": 624
+        },
+        "../../../node_modules/@tanstack/start-client-core/dist/esm/client/hydrateStart.js": {
+          "size": 475
+        },
+        "../../../node_modules/@tanstack/react-start-client/dist/esm/hydrateStart.js": {
+          "size": 57
+        },
+        "../../../node_modules/@tanstack/react-start-client/dist/esm/StartClient.js": {
+          "size": 102
+        },
+        "../../../node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx": {
+          "size": 109
+        },
+        "[sourceMappingURL]": {
+          "size": 0
+        },
+        "[unmapped]": {
+          "size": 16926
+        },
+        "[EOLs]": {
+          "size": 169
+        }
+      }
+    }
+  ]
+}

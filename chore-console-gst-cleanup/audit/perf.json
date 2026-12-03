@@ -1,0 +1,950 @@
+[
+ {
+  "route": "/",
+  "status": 200,
+  "wallMs": 9630,
+  "ttfb": 156,
+  "fcp": 672,
+  "lcp": {
+   "t": 868,
+   "size": 249600,
+   "url": "http://localhost:4174/img/o/xtsy-hostel-front-portrait-828.avif",
+   "tag": "IMG",
+   "cls": "absolute inset-0 -z-20 h-full w-full object-cover",
+   "text": ""
+  },
+  "lcpCandidates": [
+   {
+    "t": 672,
+    "size": 38556,
+    "url": "",
+    "tag": "H1",
+    "cls": "xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
+    "text": "XTSY Travellers Hostel"
+   },
+   {
+    "t": 868,
+    "size": 249600,
+    "url": "http://localhost:4174/img/o/xtsy-hostel-front-portrait-828.avif",
+    "tag": "IMG",
+    "cls": "absolute inset-0 -z-20 h-full w-full object-cover",
+    "text": ""
+   }
+  ],
+  "cls": 0.01,
+  "shifts": [
+   {
+    "v": 0.0098,
+    "t": 2548,
+    "nodes": [
+     "DIV.max-w-5xl"
+    ],
+    "rects": [
+     "18,318 355x440 -> 18,336 355x422"
+    ],
+    "text": [
+     "Best hostel in Shillong · New Shillong T"
+    ]
+   }
+  ],
+  "requests": 83,
+  "byType": {
+   "image": {
+    "n": 11,
+    "kb": 70
+   },
+   "script": {
+    "n": 63,
+    "kb": 1671
+   },
+   "document": {
+    "n": 1,
+    "kb": 364
+   },
+   "font": {
+    "n": 5,
+    "kb": 92
+   },
+   "stylesheet": {
+    "n": 2,
+    "kb": 221
+   },
+   "fetch": {
+    "n": 1,
+    "kb": 0
+   }
+  },
+  "biggest": [
+   {
+    "url": "http://localhost:4174/assets/index-DU0xA57f.js",
+    "type": "script",
+    "bytes": 792829,
+    "kb": 774
+   },
+   {
+    "url": "http://localhost:4174/",
+    "type": "document",
+    "bytes": 372628,
+    "kb": 364
+   },
+   {
+    "url": "http://localhost:4174/assets/styles-DtHmmF66.css",
+    "type": "stylesheet",
+    "bytes": 215771,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/adminAuthConfig.functions-BCVxQg0d.js",
+    "type": "script",
+    "bytes": 215586,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/TripChat-BrTdp-Zl.js",
+    "type": "script",
+    "bytes": 195985,
+    "kb": 191
+   },
+   {
+    "url": "http://localhost:4174/assets/cdnImages-B4fyiHCU.js",
+    "type": "script",
+    "bytes": 119749,
+    "kb": 117
+   },
+   {
+    "url": "http://localhost:4174/assets/meghalayaDestinations-DpNl6pHr.js",
+    "type": "script",
+    "bytes": 69507,
+    "kb": 68
+   },
+   {
+    "url": "http://localhost:4174/assets/routes-CriLeCfX.js",
+    "type": "script",
+    "bytes": 45524,
+    "kb": 44
+   },
+   {
+    "url": "http://localhost:4174/assets/createServerFn-BCO2Xlzw.js",
+    "type": "script",
+    "bytes": 37969,
+    "kb": 37
+   },
+   {
+    "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4.woff2",
+    "type": "font",
+    "bytes": 28528,
+    "kb": 28
+   },
+   {
+    "url": "http://localhost:4174/assets/utils-D0T3A-kS.js",
+    "type": "script",
+    "bytes": 27564,
+    "kb": 27
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-hostel-front-portrait-828.avif",
+    "type": "image",
+    "bytes": 26629,
+    "kb": 26
+   }
+  ]
+ },
+ {
+  "route": "/best-hostel-in-shillong",
+  "status": 200,
+  "wallMs": 9626,
+  "ttfb": 308,
+  "fcp": 732,
+  "lcp": {
+   "t": 732,
+   "size": 72910,
+   "url": "",
+   "tag": "P",
+   "cls": "m-0 text-[16px] leading-relaxed",
+   "text": "For most travellers a top pick in Shillong is XTSY Traveller"
+  },
+  "lcpCandidates": [
+   {
+    "t": 732,
+    "size": 72910,
+    "url": "",
+    "tag": "P",
+    "cls": "m-0 text-[16px] leading-relaxed",
+    "text": "For most travellers a top pick in Shillong is XTSY Traveller"
+   }
+  ],
+  "cls": 0.017,
+  "shifts": [
+   {
+    "v": 0.0168,
+    "t": 2270,
+    "nodes": [
+     "DIV.rounded-[22px] bg-xt-blush p-5",
+     "H1.xt-display m-0 text-[56px] leading-[0.9] sm:text-[88px]",
+     "IMG.absolute inset-0 h-full w-full object-cover",
+     "DIV.flex flex-wrap gap-2",
+     "svg.[object SVGAnimatedString]"
+    ],
+    "rects": [
+     "14,371 362x296 -> 14,350 362x296",
+     "14,243 362x120 -> 14,222 362x120",
+     "14,760 362x84 -> 14,739 362x105",
+     "14,684 362x48 -> 14,663 362x48",
+     "166,739 210x105 -> 166,739 210x105"
+    ],
+    "text": [
+     "Quick answerFor most travellers a top pi",
+     "Hostels in Shillong",
+     "",
+     "Book a stayBook on WhatsApp",
+     ""
+    ]
+   },
+   {
+    "v": 0,
+    "t": 2509,
+    "nodes": [
+     "LI.flex items-center gap-1.5"
+    ],
+    "rects": [
+     "65,131 119x20 -> 68,131 120x20"
+    ],
+    "text": [
+     "Hostels in Shillong"
+    ]
+   }
+  ],
+  "requests": 69,
+  "byType": {
+   "document": {
+    "n": 2,
+    "kb": 315
+   },
+   "image": {
+    "n": 4,
+    "kb": 39
+   },
+   "script": {
+    "n": 56,
+    "kb": 1573
+   },
+   "font": {
+    "n": 4,
+    "kb": 83
+   },
+   "stylesheet": {
+    "n": 2,
+    "kb": 221
+   },
+   "fetch": {
+    "n": 1,
+    "kb": 0
+   }
+  },
+  "biggest": [
+   {
+    "url": "http://localhost:4174/assets/index-DU0xA57f.js",
+    "type": "script",
+    "bytes": 792829,
+    "kb": 774
+   },
+   {
+    "url": "http://localhost:4174/stays/best-hostel-in-shillong",
+    "type": "document",
+    "bytes": 322283,
+    "kb": 315
+   },
+   {
+    "url": "http://localhost:4174/assets/styles-DtHmmF66.css",
+    "type": "stylesheet",
+    "bytes": 215771,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/adminAuthConfig.functions-BCVxQg0d.js",
+    "type": "script",
+    "bytes": 215586,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/HomeReviews-BKR5kHHv.js",
+    "type": "script",
+    "bytes": 161223,
+    "kb": 157
+   },
+   {
+    "url": "http://localhost:4174/assets/cdnImages-B4fyiHCU.js",
+    "type": "script",
+    "bytes": 119749,
+    "kb": 117
+   },
+   {
+    "url": "http://localhost:4174/assets/meghalayaDestinations-DpNl6pHr.js",
+    "type": "script",
+    "bytes": 69507,
+    "kb": 68
+   },
+   {
+    "url": "http://localhost:4174/assets/createServerFn-BCO2Xlzw.js",
+    "type": "script",
+    "bytes": 37969,
+    "kb": 37
+   },
+   {
+    "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4.woff2",
+    "type": "font",
+    "bytes": 28528,
+    "kb": 28
+   },
+   {
+    "url": "http://localhost:4174/assets/utils-D0T3A-kS.js",
+    "type": "script",
+    "bytes": 27564,
+    "kb": 27
+   },
+   {
+    "url": "http://localhost:4174/assets/manrope-latin-DHIcAJRg.woff2",
+    "type": "font",
+    "bytes": 24836,
+    "kb": 24
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
+    "type": "image",
+    "bytes": 18074,
+    "kb": 18
+   }
+  ]
+ },
+ {
+  "route": "/cheap-hostels-shillong",
+  "status": 200,
+  "wallMs": 9571,
+  "ttfb": 307,
+  "fcp": 756,
+  "lcp": {
+   "t": 756,
+   "size": 65892,
+   "url": "",
+   "tag": "P",
+   "cls": "m-0 text-[16px] leading-relaxed",
+   "text": "The best budget-friendly bed in Shillong at XTSY Travellers "
+  },
+  "lcpCandidates": [
+   {
+    "t": 756,
+    "size": 65892,
+    "url": "",
+    "tag": "P",
+    "cls": "m-0 text-[16px] leading-relaxed",
+    "text": "The best budget-friendly bed in Shillong at XTSY Travellers "
+   }
+  ],
+  "cls": 0,
+  "shifts": [
+   {
+    "v": 0,
+    "t": 2552,
+    "nodes": [
+     "LI.flex items-center gap-1.5"
+    ],
+    "rects": [
+     "65,131 217x20 -> 68,131 222x20"
+    ],
+    "text": [
+     "Budget-friendly hostels in Shillong"
+    ]
+   }
+  ],
+  "requests": 70,
+  "byType": {
+   "document": {
+    "n": 2,
+    "kb": 309
+   },
+   "image": {
+    "n": 4,
+    "kb": 39
+   },
+   "script": {
+    "n": 56,
+    "kb": 1573
+   },
+   "font": {
+    "n": 5,
+    "kb": 92
+   },
+   "stylesheet": {
+    "n": 2,
+    "kb": 221
+   },
+   "fetch": {
+    "n": 1,
+    "kb": 0
+   }
+  },
+  "biggest": [
+   {
+    "url": "http://localhost:4174/assets/index-DU0xA57f.js",
+    "type": "script",
+    "bytes": 792829,
+    "kb": 774
+   },
+   {
+    "url": "http://localhost:4174/stays/budget-hostels-shillong",
+    "type": "document",
+    "bytes": 316530,
+    "kb": 309
+   },
+   {
+    "url": "http://localhost:4174/assets/styles-DtHmmF66.css",
+    "type": "stylesheet",
+    "bytes": 215771,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/adminAuthConfig.functions-BCVxQg0d.js",
+    "type": "script",
+    "bytes": 215586,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/HomeReviews-BKR5kHHv.js",
+    "type": "script",
+    "bytes": 161223,
+    "kb": 157
+   },
+   {
+    "url": "http://localhost:4174/assets/cdnImages-B4fyiHCU.js",
+    "type": "script",
+    "bytes": 119749,
+    "kb": 117
+   },
+   {
+    "url": "http://localhost:4174/assets/meghalayaDestinations-DpNl6pHr.js",
+    "type": "script",
+    "bytes": 69507,
+    "kb": 68
+   },
+   {
+    "url": "http://localhost:4174/assets/createServerFn-BCO2Xlzw.js",
+    "type": "script",
+    "bytes": 37969,
+    "kb": 37
+   },
+   {
+    "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4.woff2",
+    "type": "font",
+    "bytes": 28528,
+    "kb": 28
+   },
+   {
+    "url": "http://localhost:4174/assets/utils-D0T3A-kS.js",
+    "type": "script",
+    "bytes": 27564,
+    "kb": 27
+   },
+   {
+    "url": "http://localhost:4174/assets/manrope-latin-DHIcAJRg.woff2",
+    "type": "font",
+    "bytes": 24836,
+    "kb": 24
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
+    "type": "image",
+    "bytes": 18074,
+    "kb": 18
+   }
+  ]
+ },
+ {
+  "route": "/shillong-dormitory",
+  "status": 200,
+  "wallMs": 9489,
+  "ttfb": 308,
+  "fcp": 740,
+  "lcp": {
+   "t": 740,
+   "size": 81295,
+   "url": "",
+   "tag": "P",
+   "cls": "m-0 max-w-[720px] text-[18px] leading-relaxed text-xt-ink",
+   "text": "XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong T"
+  },
+  "lcpCandidates": [
+   {
+    "t": 740,
+    "size": 81295,
+    "url": "",
+    "tag": "P",
+    "cls": "m-0 max-w-[720px] text-[18px] leading-relaxed text-xt-ink",
+    "text": "XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong T"
+   }
+  ],
+  "cls": 0,
+  "shifts": [
+   {
+    "v": 0.0001,
+    "t": 2351,
+    "nodes": [
+     "#text."
+    ],
+    "rects": [
+     "14,195 362x17 -> 14,195 362x17"
+    ],
+    "text": [
+     "October 2026"
+    ]
+   },
+   {
+    "v": 0.0002,
+    "t": 2500,
+    "nodes": [
+     "LI.flex items-center gap-1.5",
+     "LI.flex items-center gap-1.5"
+    ],
+    "rects": [
+     "125,131 241x20 -> 133,131 242x20",
+     "65,117 55x48 -> 68,117 60x48"
+    ],
+    "text": [
+     "Dormitory Accommodation in Shillong",
+     "Hostels/"
+    ]
+   }
+  ],
+  "requests": 65,
+  "byType": {
+   "document": {
+    "n": 2,
+    "kb": 294
+   },
+   "image": {
+    "n": 2,
+    "kb": 23
+   },
+   "script": {
+    "n": 54,
+    "kb": 1402
+   },
+   "font": {
+    "n": 4,
+    "kb": 83
+   },
+   "stylesheet": {
+    "n": 2,
+    "kb": 221
+   },
+   "fetch": {
+    "n": 1,
+    "kb": 0
+   }
+  },
+  "biggest": [
+   {
+    "url": "http://localhost:4174/assets/index-DU0xA57f.js",
+    "type": "script",
+    "bytes": 792829,
+    "kb": 774
+   },
+   {
+    "url": "http://localhost:4174/guides/shillong-dormitory",
+    "type": "document",
+    "bytes": 300771,
+    "kb": 294
+   },
+   {
+    "url": "http://localhost:4174/assets/styles-DtHmmF66.css",
+    "type": "stylesheet",
+    "bytes": 215771,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/adminAuthConfig.functions-BCVxQg0d.js",
+    "type": "script",
+    "bytes": 215586,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/cdnImages-B4fyiHCU.js",
+    "type": "script",
+    "bytes": 119749,
+    "kb": 117
+   },
+   {
+    "url": "http://localhost:4174/assets/meghalayaDestinations-DpNl6pHr.js",
+    "type": "script",
+    "bytes": 69507,
+    "kb": 68
+   },
+   {
+    "url": "http://localhost:4174/assets/createServerFn-BCO2Xlzw.js",
+    "type": "script",
+    "bytes": 37969,
+    "kb": 37
+   },
+   {
+    "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4.woff2",
+    "type": "font",
+    "bytes": 28528,
+    "kb": 28
+   },
+   {
+    "url": "http://localhost:4174/assets/utils-D0T3A-kS.js",
+    "type": "script",
+    "bytes": 27564,
+    "kb": 27
+   },
+   {
+    "url": "http://localhost:4174/assets/manrope-latin-DHIcAJRg.woff2",
+    "type": "font",
+    "bytes": 24836,
+    "kb": 24
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
+    "type": "image",
+    "bytes": 18074,
+    "kb": 18
+   },
+   {
+    "url": "http://localhost:4174/assets/_slug-DUszbWwO.js",
+    "type": "script",
+    "bytes": 17752,
+    "kb": 17
+   }
+  ]
+ },
+ {
+  "route": "/xtsy-270",
+  "status": 200,
+  "wallMs": 11166,
+  "ttfb": 308,
+  "fcp": 792,
+  "lcp": {
+   "t": 792,
+   "size": 46170,
+   "url": "",
+   "tag": "H1",
+   "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34px] leading-[0.95] sm:text-[52px] lg:text-[64px]",
+   "text": "Experience by XTSY: The Romantic Couple Stay in India is now"
+  },
+  "lcpCandidates": [
+   {
+    "t": 792,
+    "size": 46170,
+    "url": "",
+    "tag": "H1",
+    "cls": "xt-in xt-d1 xt-display m-0 text-balance break-words text-[34px] leading-[0.95] sm:text-[52px] lg:text-[64px]",
+    "text": "Experience by XTSY: The Romantic Couple Stay in India is now"
+   }
+  ],
+  "cls": 0.234,
+  "shifts": [
+   {
+    "v": 0.2284,
+    "t": 3041,
+    "nodes": [
+     "DIV.overflow-hidden relative mt-4 h-[280px] w-full sm:h-[580px]",
+     "#text.",
+     "P.xt-in xt-d2 m-0 max-w-[620px] text-[17px] leading-relaxed sm:text-[20px]",
+     "DIV.xt-in xt-d2 flex items-end gap-4",
+     "DIV.xt-in xt-d3 flex flex-wrap justify-center gap-3"
+    ],
+    "rects": [
+     "0,700 390x144 -> 0,668 390x176",
+     "35,210 320x139 -> 35,210 320x139",
+     "14,397 362x83 -> 14,365 362x83",
+     "24,491 343x70 -> 28,459 336x70",
+     "32,573 327x49 -> 32,540 327x49"
+    ],
+    "text": [
+     "",
+     "Experience by XTSY: The Romantic Couple ",
+     "A 270° panoramic glass suite in the pine",
+     "₹4,999per night, without breakfastregula",
+     "Book / EnquireWhatsApp us"
+    ]
+   },
+   {
+    "v": 0.006,
+    "t": 3293,
+    "nodes": [
+     "#text.",
+     "DIV.xt-in xt-d2 flex items-end gap-4",
+     "DIV.rounded-2xl bg-xt-paper px-5 py-3 text-[15px] font-extrabold text-xt-ink"
+    ],
+    "rects": [
+     "14,367 362x78 -> 14,367 362x78",
+     "28,459 336x70 -> 19,459 353x70",
+     "56,610 278x44 -> 53,610 284x44"
+    ],
+    "text": [
+     "A 270° panoramic glass suite in the pine",
+     "₹4,999per night, without breakfastregula",
+     "Booked direct only · 1 suite a night"
+    ]
+   }
+  ],
+  "requests": 93,
+  "byType": {
+   "document": {
+    "n": 2,
+    "kb": 331
+   },
+   "image": {
+    "n": 14,
+    "kb": 460
+   },
+   "script": {
+    "n": 69,
+    "kb": 1643
+   },
+   "font": {
+    "n": 5,
+    "kb": 92
+   },
+   "stylesheet": {
+    "n": 2,
+    "kb": 221
+   },
+   "fetch": {
+    "n": 1,
+    "kb": 0
+   }
+  },
+  "biggest": [
+   {
+    "url": "http://localhost:4174/assets/index-DU0xA57f.js",
+    "type": "script",
+    "bytes": 792829,
+    "kb": 774
+   },
+   {
+    "url": "http://localhost:4174/stays/experience-by-xtsy",
+    "type": "document",
+    "bytes": 338920,
+    "kb": 331
+   },
+   {
+    "url": "http://localhost:4174/assets/styles-DtHmmF66.css",
+    "type": "stylesheet",
+    "bytes": 215771,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/adminAuthConfig.functions-BCVxQg0d.js",
+    "type": "script",
+    "bytes": 215586,
+    "kb": 211
+   },
+   {
+    "url": "http://localhost:4174/assets/HomeReviews-BKR5kHHv.js",
+    "type": "script",
+    "bytes": 161223,
+    "kb": 157
+   },
+   {
+    "url": "http://localhost:4174/assets/cdnImages-B4fyiHCU.js",
+    "type": "script",
+    "bytes": 119749,
+    "kb": 117
+   },
+   {
+    "url": "http://localhost:4174/assets/meghalayaDestinations-DpNl6pHr.js",
+    "type": "script",
+    "bytes": 69507,
+    "kb": 68
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-900.avif",
+    "type": "image",
+    "bytes": 55069,
+    "kb": 54
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-7-910.avif",
+    "type": "image",
+    "bytes": 48023,
+    "kb": 47
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-3-1280.avif",
+    "type": "image",
+    "bytes": 45332,
+    "kb": 44
+   },
+   {
+    "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-6-1280.avif",
+    "type": "image",
+    "bytes": 42520,
+    "kb": 42
+   },
+   {
+    "url": "http://localhost:4174/img/emoji/shooting_star_3d.png",
+    "type": "image",
+    "bytes": 40888,
+    "kb": 40
+   }
+  ]
+ },
+ {
+  "route": "https://xtsy.one/",
+  "status": 200,
+  "wallMs": 10104,
+  "ttfb": 284,
+  "fcp": 880,
+  "lcp": {
+   "t": 2412,
+   "size": 249600,
+   "url": "https://xtsy.one/img/o/xtsy-hostel-front-portrait-828.avif",
+   "tag": "IMG",
+   "cls": "absolute inset-0 -z-20 h-full w-full object-cover",
+   "text": ""
+  },
+  "lcpCandidates": [
+   {
+    "t": 880,
+    "size": 12276,
+    "url": "",
+    "tag": "A",
+    "cls": "flex h-[60px] items-center justify-center gap-3 overflow-hidden bg-xt-blush px-4 text-center text-[13px] font-bold leadi",
+    "text": "Last-minute stay tonight? Check availability for dorms, priv"
+   },
+   {
+    "t": 1044,
+    "size": 38556,
+    "url": "",
+    "tag": "H1",
+    "cls": "xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
+    "text": "XTSY Travellers Hostel"
+   },
+   {
+    "t": 2412,
+    "size": 249600,
+    "url": "https://xtsy.one/img/o/xtsy-hostel-front-portrait-828.avif",
+    "tag": "IMG",
+    "cls": "absolute inset-0 -z-20 h-full w-full object-cover",
+    "text": ""
+   }
+  ],
+  "cls": 0.01,
+  "shifts": [
+   {
+    "v": 0.0098,
+    "t": 2138,
+    "nodes": [
+     "DIV.max-w-5xl"
+    ],
+    "rects": [
+     "18,318 355x440 -> 18,336 355x422"
+    ],
+    "text": [
+     "Best hostel in Shillong · New Shillong T"
+    ]
+   }
+  ],
+  "requests": 84,
+  "byType": {
+   "script": {
+    "n": 63,
+    "kb": 1703
+   },
+   "image": {
+    "n": 11,
+    "kb": 70
+   },
+   "font": {
+    "n": 5,
+    "kb": 92
+   },
+   "document": {
+    "n": 1,
+    "kb": 371
+   },
+   "fetch": {
+    "n": 2,
+    "kb": 0
+   },
+   "stylesheet": {
+    "n": 2,
+    "kb": 226
+   }
+  },
+  "biggest": [
+   {
+    "url": "https://xtsy.one/assets/index-CFRK5gg8.js",
+    "type": "script",
+    "bytes": 797655,
+    "kb": 779
+   },
+   {
+    "url": "https://xtsy.one/",
+    "type": "document",
+    "bytes": 379955,
+    "kb": 371
+   },
+   {
+    "url": "https://xtsy.one/assets/styles-D94vt5Lx.css",
+    "type": "stylesheet",
+    "bytes": 221038,
+    "kb": 216
+   },
+   {
+    "url": "https://xtsy.one/assets/adminAuthConfig.functions-BCVxQg0d.js",
+    "type": "script",
+    "bytes": 215586,
+    "kb": 211
+   },
+   {
+    "url": "https://xtsy.one/assets/TripChat-CL3O2YAl.js",
+    "type": "script",
+    "bytes": 195987,
+    "kb": 191
+   },
+   {
+    "url": "https://xtsy.one/assets/cdnImages-B4fyiHCU.js",
+    "type": "script",
+    "bytes": 119749,
+    "kb": 117
+   },
+   {
+    "url": "https://xtsy.one/assets/meghalayaDestinations-V9AaWpzz.js",
+    "type": "script",
+    "bytes": 69507,
+    "kb": 68
+   },
+   {
+    "url": "https://xtsy.one/assets/routes-P5lfp2HI.js",
+    "type": "script",
+    "bytes": 45524,
+    "kb": 44
+   },
+   {
+    "url": "https://xtsy.one/assets/createServerFn-BCO2Xlzw.js",
+    "type": "script",
+    "bytes": 37969,
+    "kb": 37
+   },
+   {
+    "url": "https://xtsy.one/__l5e/events.1851fa895e86309c.js",
+    "type": "script",
+    "bytes": 29818,
+    "kb": 29
+   },
+   {
+    "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4.woff2",
+    "type": "font",
+    "bytes": 28528,
+    "kb": 28
+   },
+   {
+    "url": "https://xtsy.one/assets/utils-D0T3A-kS.js",
+    "type": "script",
+    "bytes": 27564,
+    "kb": 27
+   }
+  ]
+ }
+]

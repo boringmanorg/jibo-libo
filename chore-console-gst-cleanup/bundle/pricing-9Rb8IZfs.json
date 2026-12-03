@@ -1,0 +1,950 @@
+{
+  "results": [
+    {
+      "bundleName": ".output/public/assets/pricing-9Rb8IZfs.js",
+      "totalBytes": 404828,
+      "mappedBytes": 402430,
+      "unmappedBytes": 2342,
+      "eolBytes": 56,
+      "sourceMapCommentBytes": 0,
+      "files": {
+        "[no source]": {
+          "size": 5508
+        },
+        "../../../node_modules/lucide-react/dist/esm/icons/save.js": {
+          "size": 266
+        },
+        "../../../src/admin/components/SeasonForecast.tsx": {
+          "size": 1701
+        },
+        "../../../src/admin/components/SmartPricingPanel.tsx": {
+          "size": 3615
+        },
+        "../../../node_modules/lodash/isArray.js": {
+          "size": 23
+        },
+        "../../../node_modules/lodash/_freeGlobal.js": {
+          "size": 73
+        },
+        "../../../node_modules/lodash/_root.js": {
+          "size": 110
+        },
+        "../../../node_modules/lodash/_Symbol.js": {
+          "size": 21
+        },
+        "../../../node_modules/lodash/_getRawTag.js": {
+          "size": 220
+        },
+        "../../../node_modules/lodash/_objectToString.js": {
+          "size": 74
+        },
+        "../../../node_modules/lodash/_baseGetTag.js": {
+          "size": 174
+        },
+        "../../../node_modules/lodash/isObjectLike.js": {
+          "size": 56
+        },
+        "../../../node_modules/lodash/isSymbol.js": {
+          "size": 104
+        },
+        "../../../node_modules/lodash/_isKey.js": {
+          "size": 251
+        },
+        "../../../node_modules/lodash/isObject.js": {
+          "size": 85
+        },
+        "../../../node_modules/lodash/isFunction.js": {
+          "size": 201
+        },
+        "../../../node_modules/lodash/_coreJsData.js": {
+          "size": 36
+        },
+        "../../../node_modules/lodash/_isMasked.js": {
+          "size": 153
+        },
+        "../../../node_modules/lodash/_toSource.js": {
+          "size": 132
+        },
+        "../../../node_modules/lodash/_baseIsNative.js": {
+          "size": 348
+        },
+        "../../../node_modules/lodash/_getValue.js": {
+          "size": 41
+        },
+        "../../../node_modules/lodash/_getNative.js": {
+          "size": 79
+        },
+        "../../../node_modules/lodash/_nativeCreate.js": {
+          "size": 31
+        },
+        "../../../node_modules/lodash/_hashClear.js": {
+          "size": 74
+        },
+        "../../../node_modules/lodash/_hashDelete.js": {
+          "size": 93
+        },
+        "../../../node_modules/lodash/_hashGet.js": {
+          "size": 190
+        },
+        "../../../node_modules/lodash/_hashHas.js": {
+          "size": 125
+        },
+        "../../../node_modules/lodash/_hashSet.js": {
+          "size": 148
+        },
+        "../../../node_modules/lodash/_Hash.js": {
+          "size": 246
+        },
+        "../../../node_modules/lodash/_listCacheClear.js": {
+          "size": 53
+        },
+        "../../../node_modules/lodash/eq.js": {
+          "size": 54
+        },
+        "../../../node_modules/lodash/_assocIndexOf.js": {
+          "size": 96
+        },
+        "../../../node_modules/lodash/_listCacheDelete.js": {
+          "size": 157
+        },
+        "../../../node_modules/lodash/_listCacheGet.js": {
+          "size": 91
+        },
+        "../../../node_modules/lodash/_listCacheHas.js": {
+          "size": 65
+        },
+        "../../../node_modules/lodash/_listCacheSet.js": {
+          "size": 121
+        },
+        "../../../node_modules/lodash/_ListCache.js": {
+          "size": 246
+        },
+        "../../../node_modules/lodash/_Map.js": {
+          "size": 26
+        },
+        "../../../node_modules/lodash/_mapCacheClear.js": {
+          "size": 115
+        },
+        "../../../node_modules/lodash/_isKeyable.js": {
+          "size": 124
+        },
+        "../../../node_modules/lodash/_getMapData.js": {
+          "size": 111
+        },
+        "../../../node_modules/lodash/_mapCacheDelete.js": {
+          "size": 87
+        },
+        "../../../node_modules/lodash/_mapCacheGet.js": {
+          "size": 60
+        },
+        "../../../node_modules/lodash/_mapCacheHas.js": {
+          "size": 60
+        },
+        "../../../node_modules/lodash/_mapCacheSet.js": {
+          "size": 111
+        },
+        "../../../node_modules/lodash/_MapCache.js": {
+          "size": 246
+        },
+        "../../../node_modules/lodash/memoize.js": {
+          "size": 329
+        },
+        "../../../node_modules/lodash/_memoizeCapped.js": {
+          "size": 116
+        },
+        "../../../node_modules/lodash/_stringToPath.js": {
+          "size": 266
+        },
+        "../../../node_modules/lodash/_arrayMap.js": {
+          "size": 105
+        },
+        "../../../node_modules/lodash/_baseToString.js": {
+          "size": 235
+        },
+        "../../../node_modules/lodash/toString.js": {
+          "size": 59
+        },
+        "../../../node_modules/lodash/_castPath.js": {
+          "size": 92
+        },
+        "../../../node_modules/lodash/_toKey.js": {
+          "size": 120
+        },
+        "../../../node_modules/lodash/_baseGet.js": {
+          "size": 130
+        },
+        "../../../node_modules/lodash/get.js": {
+          "size": 90
+        },
+        "../../../node_modules/lodash/isNil.js": {
+          "size": 40
+        },
+        "../../../node_modules/lodash/isString.js": {
+          "size": 118
+        },
+        "../../../node_modules/react-is/cjs/react-is.production.min.js": {
+          "size": 710
+        },
+        "../../../node_modules/react-is/index.js": {
+          "size": 14
+        },
+        "../../../node_modules/lodash/isNumber.js": {
+          "size": 104
+        },
+        "../../../node_modules/lodash/isNaN.js": {
+          "size": 55
+        },
+        "../../../node_modules/recharts/es6/util/DataUtils.js": {
+          "size": 1235
+        },
+        "../../../node_modules/recharts/es6/util/ShallowEqual.js": {
+          "size": 211
+        },
+        "../../../node_modules/recharts/es6/util/types.js": {
+          "size": 6612
+        },
+        "../../../node_modules/recharts/es6/util/ReactUtils.js": {
+          "size": 3871
+        },
+        "../../../node_modules/recharts/es6/container/Surface.js": {
+          "size": 1085
+        },
+        "../../../node_modules/recharts/es6/container/Layer.js": {
+          "size": 825
+        },
+        "../../../node_modules/lodash/_baseSlice.js": {
+          "size": 161
+        },
+        "../../../node_modules/lodash/_castSlice.js": {
+          "size": 99
+        },
+        "../../../node_modules/lodash/_hasUnicode.js": {
+          "size": 142
+        },
+        "../../../node_modules/lodash/_asciiToArray.js": {
+          "size": 44
+        },
+        "../../../node_modules/lodash/_unicodeToArray.js": {
+          "size": 462
+        },
+        "../../../node_modules/lodash/_stringToArray.js": {
+          "size": 72
+        },
+        "../../../node_modules/lodash/_createCaseFirst.js": {
+          "size": 175
+        },
+        "../../../node_modules/lodash/upperFirst.js": {
+          "size": 29
+        },
+        "../../../node_modules/d3-path/dist/d3-path.mjs": {
+          "size": 2423
+        },
+        "../../../node_modules/d3-shape/dist/d3-shape.mjs": {
+          "size": 21337
+        },
+        "../../../node_modules/recharts/es6/shape/Symbols.js": {
+          "size": 2962
+        },
+        "../../../node_modules/recharts/es6/component/DefaultLegendContent.js": {
+          "size": 5147
+        },
+        "../../../node_modules/lodash/_stackClear.js": {
+          "size": 67
+        },
+        "../../../node_modules/lodash/_stackDelete.js": {
+          "size": 85
+        },
+        "../../../node_modules/lodash/_stackGet.js": {
+          "size": 53
+        },
+        "../../../node_modules/lodash/_stackHas.js": {
+          "size": 53
+        },
+        "../../../node_modules/lodash/_stackSet.js": {
+          "size": 244
+        },
+        "../../../node_modules/lodash/_Stack.js": {
+          "size": 212
+        },
+        "../../../node_modules/lodash/_setCacheAdd.js": {
+          "size": 86
+        },
+        "../../../node_modules/lodash/_setCacheHas.js": {
+          "size": 53
+        },
+        "../../../node_modules/lodash/_SetCache.js": {
+          "size": 179
+        },
+        "../../../node_modules/lodash/_arraySome.js": {
+          "size": 101
+        },
+        "../../../node_modules/lodash/_cacheHas.js": {
+          "size": 43
+        },
+        "../../../node_modules/lodash/_equalArrays.js": {
+          "size": 519
+        },
+        "../../../node_modules/lodash/_Uint8Array.js": {
+          "size": 25
+        },
+        "../../../node_modules/lodash/_mapToArray.js": {
+          "size": 98
+        },
+        "../../../node_modules/lodash/_setToArray.js": {
+          "size": 92
+        },
+        "../../../node_modules/lodash/_equalByTag.js": {
+          "size": 857
+        },
+        "../../../node_modules/lodash/_arrayPush.js": {
+          "size": 90
+        },
+        "../../../node_modules/lodash/_baseGetAllKeys.js": {
+          "size": 82
+        },
+        "../../../node_modules/lodash/_arrayFilter.js": {
+          "size": 119
+        },
+        "../../../node_modules/lodash/stubArray.js": {
+          "size": 33
+        },
+        "../../../node_modules/lodash/_getSymbols.js": {
+          "size": 187
+        },
+        "../../../node_modules/lodash/_baseTimes.js": {
+          "size": 77
+        },
+        "../../../node_modules/lodash/_baseIsArguments.js": {
+          "size": 87
+        },
+        "../../../node_modules/lodash/isArguments.js": {
+          "size": 192
+        },
+        "../../../node_modules/lodash/stubFalse.js": {
+          "size": 33
+        },
+        "../../../node_modules/lodash/isBuffer.js": {
+          "size": 170
+        },
+        "../../../node_modules/lodash/_isIndex.js": {
+          "size": 157
+        },
+        "../../../node_modules/lodash/isLength.js": {
+          "size": 86
+        },
+        "../../../node_modules/lodash/_baseIsTypedArray.js": {
+          "size": 749
+        },
+        "../../../node_modules/lodash/_baseUnary.js": {
+          "size": 57
+        },
+        "../../../node_modules/lodash/_nodeUtil.js": {
+          "size": 237
+        },
+        "../../../node_modules/lodash/isTypedArray.js": {
+          "size": 63
+        },
+        "../../../node_modules/lodash/_arrayLikeKeys.js": {
+          "size": 377
+        },
+        "../../../node_modules/lodash/_isPrototype.js": {
+          "size": 121
+        },
+        "../../../node_modules/lodash/_overArg.js": {
+          "size": 62
+        },
+        "../../../node_modules/lodash/_nativeKeys.js": {
+          "size": 34
+        },
+        "../../../node_modules/lodash/_baseKeys.js": {
+          "size": 180
+        },
+        "../../../node_modules/lodash/isArrayLike.js": {
+          "size": 78
+        },
+        "../../../node_modules/lodash/keys.js": {
+          "size": 72
+        },
+        "../../../node_modules/lodash/_getAllKeys.js": {
+          "size": 66
+        },
+        "../../../node_modules/lodash/_equalObjects.js": {
+          "size": 660
+        },
+        "../../../node_modules/lodash/_DataView.js": {
+          "size": 31
+        },
+        "../../../node_modules/lodash/_Promise.js": {
+          "size": 30
+        },
+        "../../../node_modules/lodash/_Set.js": {
+          "size": 26
+        },
+        "../../../node_modules/lodash/_WeakMap.js": {
+          "size": 30
+        },
+        "../../../node_modules/lodash/_getTag.js": {
+          "size": 501
+        },
+        "../../../node_modules/lodash/_baseIsEqualDeep.js": {
+          "size": 576
+        },
+        "../../../node_modules/lodash/_baseIsEqual.js": {
+          "size": 126
+        },
+        "../../../node_modules/lodash/_baseIsMatch.js": {
+          "size": 368
+        },
+        "../../../node_modules/lodash/_isStrictComparable.js": {
+          "size": 56
+        },
+        "../../../node_modules/lodash/_getMatchData.js": {
+          "size": 118
+        },
+        "../../../node_modules/lodash/_matchesStrictComparable.js": {
+          "size": 102
+        },
+        "../../../node_modules/lodash/_baseMatches.js": {
+          "size": 144
+        },
+        "../../../node_modules/lodash/_baseHasIn.js": {
+          "size": 58
+        },
+        "../../../node_modules/lodash/_hasPath.js": {
+          "size": 246
+        },
+        "../../../node_modules/lodash/hasIn.js": {
+          "size": 70
+        },
+        "../../../node_modules/lodash/_baseMatchesProperty.js": {
+          "size": 185
+        },
+        "../../../node_modules/lodash/identity.js": {
+          "size": 34
+        },
+        "../../../node_modules/lodash/_baseProperty.js": {
+          "size": 59
+        },
+        "../../../node_modules/lodash/_basePropertyDeep.js": {
+          "size": 70
+        },
+        "../../../node_modules/lodash/property.js": {
+          "size": 82
+        },
+        "../../../node_modules/lodash/_baseIteratee.js": {
+          "size": 151
+        },
+        "../../../node_modules/lodash/_baseFindIndex.js": {
+          "size": 109
+        },
+        "../../../node_modules/lodash/_baseIsNaN.js": {
+          "size": 38
+        },
+        "../../../node_modules/lodash/_strictIndexOf.js": {
+          "size": 91
+        },
+        "../../../node_modules/lodash/_baseIndexOf.js": {
+          "size": 85
+        },
+        "../../../node_modules/lodash/_arrayIncludes.js": {
+          "size": 79
+        },
+        "../../../node_modules/lodash/_arrayIncludesWith.js": {
+          "size": 101
+        },
+        "../../../node_modules/lodash/noop.js": {
+          "size": 25
+        },
+        "../../../node_modules/lodash/_createSet.js": {
+          "size": 94
+        },
+        "../../../node_modules/lodash/_baseUniq.js": {
+          "size": 409
+        },
+        "../../../node_modules/lodash/uniqBy.js": {
+          "size": 79
+        },
+        "../../../node_modules/recharts/es6/util/payload/getUniqPayload.js": {
+          "size": 92
+        },
+        "../../../node_modules/recharts/es6/component/Legend.js": {
+          "size": 5810
+        },
+        "../../../node_modules/lodash/_isFlattenable.js": {
+          "size": 116
+        },
+        "../../../node_modules/lodash/_baseFlatten.js": {
+          "size": 171
+        },
+        "../../../node_modules/lodash/_createBaseFor.js": {
+          "size": 150
+        },
+        "../../../node_modules/lodash/_baseFor.js": {
+          "size": 16
+        },
+        "../../../node_modules/lodash/_baseForOwn.js": {
+          "size": 64
+        },
+        "../../../node_modules/lodash/_createBaseEach.js": {
+          "size": 186
+        },
+        "../../../node_modules/lodash/_baseEach.js": {
+          "size": 28
+        },
+        "../../../node_modules/lodash/_baseMap.js": {
+          "size": 127
+        },
+        "../../../node_modules/lodash/_baseSortBy.js": {
+          "size": 86
+        },
+        "../../../node_modules/lodash/_compareAscending.js": {
+          "size": 269
+        },
+        "../../../node_modules/lodash/_compareMultiple.js": {
+          "size": 192
+        },
+        "../../../node_modules/lodash/_baseOrderBy.js": {
+          "size": 337
+        },
+        "../../../node_modules/lodash/_apply.js": {
+          "size": 192
+        },
+        "../../../node_modules/lodash/_overRest.js": {
+          "size": 246
+        },
+        "../../../node_modules/lodash/constant.js": {
+          "size": 53
+        },
+        "../../../node_modules/lodash/_defineProperty.js": {
+          "size": 100
+        },
+        "../../../node_modules/lodash/_baseSetToString.js": {
+          "size": 131
+        },
+        "../../../node_modules/lodash/_shortOut.js": {
+          "size": 178
+        },
+        "../../../node_modules/lodash/_setToString.js": {
+          "size": 28
+        },
+        "../../../node_modules/lodash/_baseRest.js": {
+          "size": 76
+        },
+        "../../../node_modules/lodash/_isIterateeCall.js": {
+          "size": 167
+        },
+        "../../../node_modules/lodash/sortBy.js": {
+          "size": 176
+        },
+        "../../../node_modules/recharts/es6/component/DefaultTooltipContent.js": {
+          "size": 4142
+        },
+        "../../../node_modules/recharts/es6/util/tooltip/translate.js": {
+          "size": 2125
+        },
+        "../../../node_modules/recharts/es6/component/TooltipBoundingBox.js": {
+          "size": 4842
+        },
+        "../../../node_modules/recharts/es6/util/Global.js": {
+          "size": 273
+        },
+        "../../../node_modules/recharts/es6/component/Tooltip.js": {
+          "size": 4150
+        },
+        "../../../node_modules/lodash/now.js": {
+          "size": 52
+        },
+        "../../../node_modules/lodash/_trimmedEndIndex.js": {
+          "size": 91
+        },
+        "../../../node_modules/lodash/_baseTrim.js": {
+          "size": 87
+        },
+        "../../../node_modules/lodash/toNumber.js": {
+          "size": 359
+        },
+        "../../../node_modules/lodash/debounce.js": {
+          "size": 952
+        },
+        "../../../node_modules/lodash/throttle.js": {
+          "size": 245
+        },
+        "../../../node_modules/recharts/es6/component/ResponsiveContainer.js": {
+          "size": 4127
+        },
+        "../../../node_modules/recharts/es6/component/Cell.js": {
+          "size": 50
+        },
+        "../../../node_modules/recharts/es6/util/DOMUtils.js": {
+          "size": 2331
+        },
+        "../../../node_modules/recharts/es6/util/ReduceCSSCalc.js": {
+          "size": 4040
+        },
+        "../../../node_modules/recharts/es6/component/Text.js": {
+          "size": 4416
+        },
+        "../../../node_modules/d3-array/src/ascending.js": {
+          "size": 48
+        },
+        "../../../node_modules/d3-array/src/bisector.js": {
+          "size": 425
+        },
+        "../../../node_modules/d3-array/src/number.js": {
+          "size": 187
+        },
+        "../../../node_modules/d3-array/src/bisect.js": {
+          "size": 48
+        },
+        "../../../node_modules/internmap/src/index.js": {
+          "size": 626
+        },
+        "../../../node_modules/d3-array/src/ticks.js": {
+          "size": 773
+        },
+        "../../../node_modules/d3-array/src/max.js": {
+          "size": 183
+        },
+        "../../../node_modules/d3-array/src/min.js": {
+          "size": 183
+        },
+        "../../../node_modules/d3-array/src/quickselect.js": {
+          "size": 489
+        },
+        "../../../node_modules/d3-array/src/quantile.js": {
+          "size": 406
+        },
+        "../../../node_modules/d3-array/src/range.js": {
+          "size": 161
+        },
+        "../../../node_modules/d3-color/dist/d3-color.mjs": {
+          "size": 10111
+        },
+        "../../../node_modules/d3-interpolate/src/constant.js": {
+          "size": 16
+        },
+        "../../../node_modules/d3-interpolate/src/color.js": {
+          "size": 278
+        },
+        "../../../node_modules/d3-interpolate/src/rgb.js": {
+          "size": 233
+        },
+        "../../../node_modules/d3-interpolate/src/numberArray.js": {
+          "size": 214
+        },
+        "../../../node_modules/d3-interpolate/src/array.js": {
+          "size": 201
+        },
+        "../../../node_modules/d3-interpolate/src/date.js": {
+          "size": 94
+        },
+        "../../../node_modules/d3-interpolate/src/number.js": {
+          "size": 66
+        },
+        "../../../node_modules/d3-interpolate/src/object.js": {
+          "size": 193
+        },
+        "../../../node_modules/d3-interpolate/src/string.js": {
+          "size": 620
+        },
+        "../../../node_modules/d3-interpolate/src/value.js": {
+          "size": 273
+        },
+        "../../../node_modules/d3-interpolate/src/round.js": {
+          "size": 78
+        },
+        "../../../node_modules/d3-interpolate/src/piecewise.js": {
+          "size": 199
+        },
+        "../../../node_modules/d3-format/dist/d3-format.mjs": {
+          "size": 4888
+        },
+        "../../../node_modules/d3-time/dist/d3-time.mjs": {
+          "size": 4536
+        },
+        "../../../node_modules/d3-time-format/dist/d3-time-format.mjs": {
+          "size": 9060
+        },
+        "../../../node_modules/d3-scale/dist/d3-scale.mjs": {
+          "size": 14295
+        },
+        "../../../node_modules/lodash/_baseExtremum.js": {
+          "size": 156
+        },
+        "../../../node_modules/lodash/_baseGt.js": {
+          "size": 38
+        },
+        "../../../node_modules/lodash/max.js": {
+          "size": 85
+        },
+        "../../../node_modules/lodash/_baseLt.js": {
+          "size": 38
+        },
+        "../../../node_modules/lodash/min.js": {
+          "size": 85
+        },
+        "../../../node_modules/lodash/map.js": {
+          "size": 86
+        },
+        "../../../node_modules/lodash/flatMap.js": {
+          "size": 64
+        },
+        "../../../node_modules/lodash/isEqual.js": {
+          "size": 52
+        },
+        "../../../node_modules/decimal.js-light/decimal.js": {
+          "size": 12914
+        },
+        "../../../node_modules/recharts-scale/es6/util/utils.js": {
+          "size": 1821
+        },
+        "../../../node_modules/recharts-scale/es6/util/arithmetic.js": {
+          "size": 485
+        },
+        "../../../node_modules/recharts-scale/es6/getNiceTickValues.js": {
+          "size": 3427
+        },
+        "../../../node_modules/tiny-invariant/dist/esm/tiny-invariant.js": {
+          "size": 61
+        },
+        "../../../node_modules/recharts/es6/cartesian/ErrorBar.js": {
+          "size": 5090
+        },
+        "../../../node_modules/recharts/es6/util/getLegendProps.js": {
+          "size": 2035
+        },
+        "../../../node_modules/recharts/es6/util/ChartUtils.js": {
+          "size": 14051
+        },
+        "../../../node_modules/recharts/es6/util/PolarUtils.js": {
+          "size": 2304
+        },
+        "../../../node_modules/recharts/es6/component/Label.js": {
+          "size": 7649
+        },
+        "../../../node_modules/lodash/last.js": {
+          "size": 73
+        },
+        "../../../node_modules/recharts/es6/component/LabelList.js": {
+          "size": 3877
+        },
+        "../../../node_modules/recharts/es6/shape/Sector.js": {
+          "size": 4162
+        },
+        "../../../node_modules/recharts/es6/shape/Curve.js": {
+          "size": 2836
+        },
+        "../../../node_modules/prop-types/lib/ReactPropTypesSecret.js": {
+          "size": 56
+        },
+        "../../../node_modules/prop-types/factoryWithThrowingShims.js": {
+          "size": 624
+        },
+        "../../../node_modules/prop-types/index.js": {
+          "size": 16
+        },
+        "../../../node_modules/fast-equals/dist/es/index.mjs": {
+          "size": 7271
+        },
+        "../../../node_modules/react-smooth/es6/setRafTimeout.js": {
+          "size": 230
+        },
+        "../../../node_modules/react-smooth/es6/AnimateManager.js": {
+          "size": 1360
+        },
+        "../../../node_modules/react-smooth/es6/util.js": {
+          "size": 1732
+        },
+        "../../../node_modules/react-smooth/es6/easing.js": {
+          "size": 2962
+        },
+        "../../../node_modules/react-smooth/es6/configUpdate.js": {
+          "size": 3761
+        },
+        "../../../node_modules/react-smooth/es6/Animate.js": {
+          "size": 8768
+        },
+        "../../../node_modules/react-smooth/es6/index.js": {
+          "size": 10
+        },
+        "../../../node_modules/recharts/es6/shape/Rectangle.js": {
+          "size": 4691
+        },
+        "../../../node_modules/recharts/es6/shape/Dot.js": {
+          "size": 419
+        },
+        "../../../node_modules/recharts/es6/shape/Cross.js": {
+          "size": 2423
+        },
+        "../../../node_modules/lodash/_getPrototype.js": {
+          "size": 44
+        },
+        "../../../node_modules/lodash/isPlainObject.js": {
+          "size": 321
+        },
+        "../../../node_modules/lodash/isBoolean.js": {
+          "size": 101
+        },
+        "../../../node_modules/recharts/es6/shape/Trapezoid.js": {
+          "size": 3826
+        },
+        "../../../node_modules/recharts/es6/util/ActiveShapeUtils.js": {
+          "size": 3844
+        },
+        "../../../node_modules/lodash/_baseRange.js": {
+          "size": 137
+        },
+        "../../../node_modules/lodash/toFinite.js": {
+          "size": 131
+        },
+        "../../../node_modules/lodash/_createRange.js": {
+          "size": 200
+        },
+        "../../../node_modules/lodash/range.js": {
+          "size": 16
+        },
+        "../../../node_modules/recharts/es6/util/CssPrefixUtils.js": {
+          "size": 1491
+        },
+        "../../../node_modules/recharts/es6/cartesian/Brush.js": {
+          "size": 11819
+        },
+        "../../../node_modules/lodash/_baseSome.js": {
+          "size": 98
+        },
+        "../../../node_modules/lodash/some.js": {
+          "size": 126
+        },
+        "../../../node_modules/recharts/es6/util/IfOverflowMatches.js": {
+          "size": 87
+        },
+        "../../../node_modules/lodash/_baseAssignValue.js": {
+          "size": 124
+        },
+        "../../../node_modules/lodash/mapValues.js": {
+          "size": 117
+        },
+        "../../../node_modules/lodash/_arrayEvery.js": {
+          "size": 102
+        },
+        "../../../node_modules/lodash/_baseEvery.js": {
+          "size": 100
+        },
+        "../../../node_modules/lodash/every.js": {
+          "size": 126
+        },
+        "../../../node_modules/recharts/es6/util/BarUtils.js": {
+          "size": 2520
+        },
+        "../../../node_modules/recharts/es6/cartesian/Bar.js": {
+          "size": 9121
+        },
+        "../../../node_modules/recharts/es6/util/CartesianUtils.js": {
+          "size": 5066
+        },
+        "../../../node_modules/lodash/_createFind.js": {
+          "size": 200
+        },
+        "../../../node_modules/lodash/toInteger.js": {
+          "size": 76
+        },
+        "../../../node_modules/lodash/findIndex.js": {
+          "size": 165
+        },
+        "../../../node_modules/lodash/find.js": {
+          "size": 20
+        },
+        "../../../node_modules/recharts/es6/util/calculateViewBox.js": {
+          "size": 162
+        },
+        "../../../node_modules/recharts/es6/context/chartLayoutContext.js": {
+          "size": 1165
+        },
+        "../../../node_modules/recharts/es6/cartesian/ReferenceLine.js": {
+          "size": 5566
+        },
+        "../../../node_modules/recharts/es6/cartesian/ReferenceDot.js": {
+          "size": 4075
+        },
+        "../../../node_modules/recharts/es6/cartesian/ReferenceArea.js": {
+          "size": 4291
+        },
+        "../../../node_modules/recharts/es6/util/getEveryNthWithCondition.js": {
+          "size": 160
+        },
+        "../../../node_modules/recharts/es6/util/TickUtils.js": {
+          "size": 358
+        },
+        "../../../node_modules/recharts/es6/cartesian/getEquidistantTicks.js": {
+          "size": 322
+        },
+        "../../../node_modules/recharts/es6/cartesian/getTicks.js": {
+          "size": 3154
+        },
+        "../../../node_modules/recharts/es6/cartesian/CartesianAxis.js": {
+          "size": 7456
+        },
+        "../../../node_modules/recharts/es6/cartesian/CartesianGrid.js": {
+          "size": 6308
+        },
+        "../../../node_modules/recharts/es6/cartesian/Line.js": {
+          "size": 10542
+        },
+        "../../../node_modules/recharts/es6/cartesian/XAxis.js": {
+          "size": 3080
+        },
+        "../../../node_modules/recharts/es6/cartesian/YAxis.js": {
+          "size": 3077
+        },
+        "../../../node_modules/recharts/es6/util/DetectReferenceElementsDomain.js": {
+          "size": 1296
+        },
+        "../../../node_modules/recharts/es6/util/Events.js": {
+          "size": 48
+        },
+        "../../../node_modules/eventemitter3/index.js": {
+          "size": 2722
+        },
+        "../../../node_modules/recharts/es6/chart/AccessibilityManager.js": {
+          "size": 2527
+        },
+        "../../../node_modules/recharts/es6/util/isDomainSpecifiedByUser.js": {
+          "size": 122
+        },
+        "../../../node_modules/recharts/es6/util/cursor/getCursorRectangle.js": {
+          "size": 206
+        },
+        "../../../node_modules/recharts/es6/util/cursor/getRadialCursorPoints.js": {
+          "size": 156
+        },
+        "../../../node_modules/recharts/es6/util/cursor/getCursorPoints.js": {
+          "size": 353
+        },
+        "../../../node_modules/recharts/es6/component/Cursor.js": {
+          "size": 2070
+        },
+        "../../../node_modules/recharts/es6/chart/generateCategoricalChart.js": {
+          "size": 32088
+        },
+        "../../../node_modules/recharts/es6/chart/LineChart.js": {
+          "size": 151
+        },
+        "../../../src/admin/components/SearchTrendPanel.tsx": {
+          "size": 5954
+        },
+        "../../../src/routes/(admin)/admin/pricing.tsx?tsr-split=component": {
+          "size": 2689
+        },
+        "[sourceMappingURL]": {
+          "size": 0
+        },
+        "[unmapped]": {
+          "size": 2342
+        },
+        "[EOLs]": {
+          "size": 56
+        }
+      }
+    }
+  ]
+}
