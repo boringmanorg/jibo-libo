@@ -1,20 +1,26 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link
-/book	1	000	0.000000	0.264675	0						
-/book	2	000	0.000000	0.305869	0						
-/book	3	000	0.000000	0.260674	0						
-/about/terms-of-service	1	000	0.000000	0.268246	0						
-/about/terms-of-service	2	000	0.000000	0.012947	0						
-/about/terms-of-service	3	000	0.000000	0.253080	0						
-/	1	000	0.000000	0.227079	0						
-/	2	000	0.000000	0.261019	0						
-/	3	000	0.000000	0.268965	0						
-/img/o/xtsy-hostel-front-portrait-828.webp	1	000	0.000000	0.228106	0						
-/img/o/xtsy-hostel-front-portrait-828.webp	2	000	0.000000	0.261628	0						
-/img/o/xtsy-hostel-front-portrait-828.webp	3	000	0.000000	0.018905	0						
-/fonts/manrope-latin.woff2	1	000	0.000000	0.275675	0						
-/fonts/manrope-latin.woff2	2	000	0.000000	0.014488	0						
-/fonts/manrope-latin.woff2	3	000	0.000000	0.012512	0						
-TLS-check	1	curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)
-More details here: https://curl.se/docs/sslcerts.html
-
-curl failed to verify the legitimacy of the server and therefore c
+/book	1	301	0.109144	0.109262	0	public, max-age=3600			cloudflare		https://xtsy.one/book
+/book	2	301	1.057597	1.057718	0	public, max-age=3600			cloudflare		https://xtsy.one/book
+/book	3	301	0.587403	0.587522	0	public, max-age=3600			cloudflare		https://xtsy.one/book
+/book?checkIn=2026-12-20&checkOut=2026-12-22	1	301	0.130539	0.130649	0	public, max-age=3600			cloudflare		https://xtsy.one/book?checkIn=2026-12-20&checkOut=2026-12-22
+/book?checkIn=2026-12-20&checkOut=2026-12-22	2	301	0.495821	0.495976	0	public, max-age=3600			cloudflare		https://xtsy.one/book?checkIn=2026-12-20&checkOut=2026-12-22
+/book?checkIn=2026-12-20&checkOut=2026-12-22	3	301	0.115497	0.115618	0	public, max-age=3600			cloudflare		https://xtsy.one/book?checkIn=2026-12-20&checkOut=2026-12-22
+/about/terms-of-service	1	301	1.475391	1.475522	0	public, max-age=3600			cloudflare		https://xtsy.one/about/terms-of-service
+/about/terms-of-service	2	301	0.669354	0.669476	0	public, max-age=3600			cloudflare		https://xtsy.one/about/terms-of-service
+/about/terms-of-service	3	301	0.118184	0.118314	0	public, max-age=3600			cloudflare		https://xtsy.one/about/terms-of-service
+/	1	200	0.077758	0.088765	61390	no-cache, must-revalidate, max-age=0			cloudflare		
+/	2	200	0.095146	0.107617	61376	no-cache, must-revalidate, max-age=0			cloudflare		
+/	3	200	0.109911	0.122191	61349	no-cache, must-revalidate, max-age=0			cloudflare		
+/assets/styles-CxWY9Dda.css	1	200	0.468516	0.469573	33963	public, max-age=31536000, immutable			cloudflare		
+/assets/styles-CxWY9Dda.css	2	200	0.340386	0.340723	33963	public, max-age=31536000, immutable			cloudflare		
+/assets/styles-CxWY9Dda.css	3	200	0.080707	0.081375	33963	public, max-age=31536000, immutable			cloudflare		
+/assets/index-CP9ECTp3.js	1	200	0.634050	0.645499	254639	public, max-age=31536000, immutable			cloudflare		
+/assets/index-CP9ECTp3.js	2	200	0.343970	0.387196	254664	public, max-age=31536000, immutable			cloudflare		
+/assets/index-CP9ECTp3.js	3	200	0.279345	0.291104	254639	public, max-age=31536000, immutable			cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	1	200	0.695576	0.701033	88500				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	2	200	0.361432	0.367270	88500				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	3	200	0.089854	0.095466	88500				cloudflare		
+/fonts/manrope-latin.woff2	1	200	0.429034	0.429684	24836				cloudflare		
+/fonts/manrope-latin.woff2	2	200	0.203336	0.203825	24836				cloudflare		
+/fonts/manrope-latin.woff2	3	200	0.117451	0.117946	24836				cloudflare		
+TLS-check	1	301 https://xtsy.one/book
