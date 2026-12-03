@@ -1,28 +1,17 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link
-/book	1	307	0.931597	0.931741	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book	2	307	0.922757	0.922902	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book	3	307	0.150731	0.150907	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book?checkIn=2026-12-20&checkOut=2026-12-22	1	307	0.436714	0.436872	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book?checkIn=2026-12-20&checkOut=2026-12-22	2	307	0.897697	0.897884	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book?checkIn=2026-12-20&checkOut=2026-12-22	3	307	0.910772	0.910937	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book/campsite	1	307	0.424939	0.425101	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book/campsite	2	307	0.468202	0.468363	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/book/campsite	3	307	0.396827	0.397010	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/about/terms-of-service	1	307	0.985108	0.985278	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/about/terms-of-service	2	307	0.476253	0.476458	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/about/terms-of-service	3	307	0.907700	0.907889	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/stays/experience-by-xtsy	1	307	1.371947	1.372111	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/stays/experience-by-xtsy	2	307	0.121638	0.121800	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/stays/experience-by-xtsy	3	307	0.402710	0.402908	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/3-day-meghalaya-itinerary	1	307	0.379009	0.379160	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/3-day-meghalaya-itinerary	2	307	0.389614	0.389788	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/3-day-meghalaya-itinerary	3	307	0.894094	0.894241	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/	1	307	0.399355	0.399490	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/	2	307	0.413590	0.413724	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/	3	307	0.874038	0.874191	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	1	307	0.432965	0.433104	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	2	307	0.843067	0.843217	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	3	307	0.397550	0.397695	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		
-/fonts/manrope-latin.woff2	1	307	0.945121	0.945276	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
-/fonts/manrope-latin.woff2	2	307	0.407242	0.407381	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		
-/fonts/manrope-latin.woff2	3	307	0.402311	0.402483	15	public, max-age=14400, must-revalidate	MISS		cloudflare		
+/book	1	307	0.838026	0.838188	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
+/book	2	307	0.896445	0.896699	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
+/book	3	307	0.382813	0.382985	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book
+/book?checkIn=2026-12-20&checkOut=2026-12-22	1	307	1.000672	1.000843	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book?checkIn=2026-12-20&checkOut=2026-12-22
+/book?checkIn=2026-12-20&checkOut=2026-12-22	2	307	0.435235	0.435408	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book?checkIn=2026-12-20&checkOut=2026-12-22
+/book?checkIn=2026-12-20&checkOut=2026-12-22	3	307	0.764899	0.765064	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/book?checkIn=2026-12-20&checkOut=2026-12-22
+/	1	307	0.906005	0.906166	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
+/	2	307	0.380014	0.380146	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
+/	3	307	0.656429	0.656594	15	public, max-age=0, must-revalidate	DYNAMIC		cloudflare		https://www.xtsy.one/
+/img/o/xtsy-hostel-front-portrait-828.webp	1	307	1.049855	1.050012	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
+/img/o/xtsy-hostel-front-portrait-828.webp	2	307	0.392706	0.392853	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
+/img/o/xtsy-hostel-front-portrait-828.webp	3	307	0.889643	0.889829	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/img/o/xtsy-hostel-front-portrait-828.webp
+/fonts/manrope-latin.woff2	1	307	0.781496	0.781662	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
+/fonts/manrope-latin.woff2	2	307	0.123218	0.123423	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
+/fonts/manrope-latin.woff2	3	307	0.869953	0.870110	15	public, max-age=14400, must-revalidate	EXPIRED		cloudflare		https://www.xtsy.one/fonts/manrope-latin.woff2
+TLS-check	1	403 
