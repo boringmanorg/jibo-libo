@@ -8,6 +8,7 @@ import { renderErrorPage } from "./lib/error-page";
 import { withPageCache, cacheKey } from "./lib/pageCache";
 import { isAdminPath, isBookingPath, serverOnlySecurityHeaders, withAdminConnectSources, withBotCheckSources } from "./utils/productionSecurityHeaders";
 import { routeHeroPreload, withInlineStylesheet } from "./lib/inlineStylesheet.server";
+import { zimmerstackBookingRedirect } from "@/booking/zimmerstackBooking";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -237,6 +238,10 @@ export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     const hostRedirect = canonicalHostRedirect(request);
     if (hostRedirect) return hostRedirect;
+    // Enforce the hosted hostel booking destination before the legacy in-site
+    // booking route can render. The partner campsite flow remains on XTSY.
+    const bookingRedirect = zimmerstackBookingRedirect(request);
+    if (bookingRedirect) return bookingRedirect;
     const legacy = legacyRedirect(request);
     if (legacy) return legacy;
     const guide = await guideRedirect(request);
