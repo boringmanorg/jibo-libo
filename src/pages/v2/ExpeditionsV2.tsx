@@ -11,6 +11,7 @@ import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { PageShell, PageHero, Btn, Section, H2, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
 import { TravelCardPhoto } from '@/components/v2/TravelCardPhoto';
+import { BOOKING_URL } from '@/data/booking';
 
 const typeLabel = (t: string) => (t === '4x4' ? '4x4' : 'Motorbike');
 const PARTNER_NOTE = 'XTSY’s own stay is in New Shillong Township. Vehicles, stays and support further along each route are arranged through trusted travel partners, with the XTSY desk as your single point of contact.';
@@ -108,7 +109,7 @@ export function ExpeditionRouteV2() {
         eyebrow={`${label} expedition · ${expedition.name.split(' — ')[1] ?? `${expedition.distanceKm} km`}`}
         title={expedition.name.split(' — ')[0]}
         text={intro}
-        actions={<><Btn to={wa}>Ask on WhatsApp</Btn><Btn to="/book" kind="outline">Check availability</Btn></>}
+        actions={<><Btn to={wa}>Ask on WhatsApp</Btn><Btn to={BOOKING_URL} kind="outline">Check availability</Btn></>}
         media={<Photo src={reviewedPhoto(`exp-${expedition.slug}`) || photoFor(expedition.name, expedition.highlights.join(' '))} alt={expedition.name} eager tone="slate" className="aspect-[628/480] rounded-[32px]" />}
       />
 
@@ -164,7 +165,7 @@ export function ExpeditionRouteV2() {
           <h2 className="xt-display m-0 text-[44px] leading-none">Ride it with XTSY</h2>
           <p className="m-0 max-w-[760px] text-[16px] leading-relaxed">XTSY arranges the vehicle, permits, fuel planning, backup contacts and your stay in New Shillong for this route. Beds at XTSY Travellers Hostel start at {inr(lowestDormPrice())} per person per night between legs. {PARTNER_NOTE}</p>
           <div className="flex flex-wrap gap-3">
-            <Btn to="/book" kind="light">Check availability</Btn>
+            <Btn to={BOOKING_URL} kind="light">Check availability</Btn>
             <Btn to="/tours" kind="outline-light">See guided tours</Btn>
             <Btn to={wa} kind="outline-light">Ask on WhatsApp</Btn>
           </div>

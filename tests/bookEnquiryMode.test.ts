@@ -33,16 +33,10 @@ describe('/book before online booking is live', () => {
     expect(staticDateProblem('2026-11-21', '2026-11-22', NOW)).toBeNull();
   });
 
-  it('/book always renders the new page: payment only when live and the live calendar is on, WhatsApp enquiry otherwise', () => {
+  it('/book no longer renders the website booking page: it hands over to ZimmerStack (owner, 3 Dec 2026)', () => {
     const route = readFileSync('src/routes/(stays)/book/index.tsx', 'utf8');
-    expect(route).toMatch(/<StayEngine [^>]*mode=\{live && LIVE_AVAILABILITY_ON_BOOK \? "live" : "enquiry"\}/);
-    expect(route).not.toMatch(/SimplifiedBookingFlow/);
-    // The server sends the page at once (no database wait); the browser fetches the live counts.
-    expect(route).toMatch(/loader: \(\) => \(import\.meta\.env\.SSR \? BOOK_PAGE_PENDING : loadBookPageData\(\)\)/);
-    expect(route).toMatch(/if \(!routeData\.pending\) return;[\s\S]*loadBookPageData\(\)/);
-    expect(readFileSync('src/components/booking/engine/StayEngine.tsx', 'utf8')).toMatch(/if \(pending\) \{ setResult\(null\); return; \}/);
-    // A paused database must not hold the page.
-    expect(readFileSync('src/booking/bookPageLoader.ts', 'utf8')).toMatch(/setTimeout\(\(\) => resolve\(null\), 4500\)/);
+    expect(route).not.toMatch(/StayEngine|loader:/);
+    expect(route).toMatch(/throw redirect\(\{ href: buildZimmerstackBookingUrl\(search\)/);
   });
 
   it('shows no live availability while it is switched off (owner, 3 Dec 2026)', async () => {

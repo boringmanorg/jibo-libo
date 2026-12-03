@@ -7,6 +7,7 @@ import { IMG, first } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, CheckPanel, FaqList, SplitFeature, PAD } from '@/components/v2/blocks';
 import { Photo, Eyebrow, waLink } from '@/components/v2/primitives';
 import { inr, roomPrice } from '@/components/v2/pricing';
+import { BOOKING_URL } from '@/data/booking';
 
 const FAQS = [
   { q: 'Do you have a women-only dorm?', a: 'Yes. The 4-bed female-only dorm has secure access, individual bed curtains and personal lockers.' },
@@ -26,7 +27,7 @@ export default function WomenSafeV2() {
         keywords="female hostel Shillong, women solo travel India, safe hostel women, girls dorm Meghalaya, female traveller hostel northeast India"
         canonicalUrl="https://xtsy.one/female-travellers"
       />
-      <PageShell bar={{ label: 'Book a stay', to: '/book', note: `Women-only dorm · ${price} a night` }} cta={{ title: 'A safe base for your solo trip.', sub: `Book the 4-bed female dorm for ${price} a night, or message our team with any questions first.` }}>
+      <PageShell bar={{ label: 'Book a stay', to: BOOKING_URL, note: `Women-only dorm · ${price} a night` }} cta={{ title: 'A safe base for your solo trip.', sub: `Book the 4-bed female dorm for ${price} a night, or message our team with any questions first.` }}>
         <PageHero
           bg="#8A1D3A"
           fg="#FBEFF1"
@@ -35,7 +36,7 @@ export default function WomenSafeV2() {
           eyebrow="Women safe stays · Female-only dorm"
           title="Travel safe. Travel bold."
           text="Women-only dorm and spaces, female staff any time of day, and a community of women exploring the Northeast together."
-          actions={<><Btn to="/book" kind="light">Book the female dorm · {price}</Btn><Btn to={waLink()} kind="outline-light">Speak to our team</Btn></>}
+          actions={<><Btn to={BOOKING_URL} kind="light">Book the female dorm · {price}</Btn><Btn to={waLink()} kind="outline-light">Speak to our team</Btn></>}
           media={
             <div className="relative flex aspect-square items-center justify-center">
               <span aria-hidden="true" className="xt-live absolute h-[80%] w-[80%] rounded-full border-2 border-[#F7C9D1]" />

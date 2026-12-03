@@ -63,17 +63,17 @@ export interface SEOPageData {
 // Helper to generate page data efficiently
 const hostel = (slug: string, title: string, metaDesc: string, h1: string, intro: string, sections: SEOSection[], faqs: SEOFaq[], related: string[], keywords: string[]): SEOPageData => ({
   slug, category: 'hostels', title, metaDescription: metaDesc, h1, intro, sections, faqs,
-  schemaType: 'Hostel', relatedSlugs: related, ctaText: 'Book Your Stay', ctaLink: '/book', keywords
+  schemaType: 'Hostel', relatedSlugs: related, ctaText: 'Book Your Stay', ctaLink: BOOKING_URL, keywords
 });
 
 const hotel = (slug: string, title: string, metaDesc: string, h1: string, intro: string, sections: SEOSection[], faqs: SEOFaq[], related: string[], keywords: string[]): SEOPageData => ({
   slug, category: 'hotels', title, metaDescription: metaDesc, h1, intro, sections, faqs,
-  schemaType: 'Hotel', relatedSlugs: related, ctaText: 'Check Availability', ctaLink: '/book', keywords
+  schemaType: 'Hotel', relatedSlugs: related, ctaText: 'Check Availability', ctaLink: BOOKING_URL, keywords
 });
 
 const homestay = (slug: string, title: string, metaDesc: string, h1: string, intro: string, sections: SEOSection[], faqs: SEOFaq[], related: string[], keywords: string[]): SEOPageData => ({
   slug, category: 'homestays', title, metaDescription: metaDesc, h1, intro, sections, faqs,
-  schemaType: 'LodgingBusiness', relatedSlugs: related, ctaText: 'Book Homestay', ctaLink: '/book', keywords
+  schemaType: 'LodgingBusiness', relatedSlugs: related, ctaText: 'Book Homestay', ctaLink: BOOKING_URL, keywords
 });
 
 const rental = (slug: string, title: string, metaDesc: string, h1: string, intro: string, sections: SEOSection[], faqs: SEOFaq[], related: string[], keywords: string[]): SEOPageData => ({
@@ -1146,6 +1146,7 @@ import { BRAND_OPENER, whyXTSYSection } from './brandFacts';
 import { normalizeSEOPage } from './seoNormalize';
 import { excludedFoodListing, removeExcludedCuisine } from './seoServiceCoverage';
 import { isIndexableSEOSlug } from './seoIndexPolicy';
+import { BOOKING_URL } from '@/data/booking';
 
 // SERP-safe title clamp. Google truncates titles past ~60 chars, so any
 // over-length title is intelligently shortened: keep the brand suffix

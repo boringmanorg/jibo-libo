@@ -10,7 +10,6 @@ import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { IMG } from '@/data/v2Images';
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { SATURDAY_GROUP_TOUR } from '@/data/saturdayGroupTour';
-import { openTripChat } from '@/components/v2/tripChatEvents';
 import { cn } from '@/lib/utils';
 import { BIKE_FROM, CAR_FROM } from '@/data/rentalFleet';
 import { CAMP, CAMP_FROM, CAMP_PHOTOS } from '@/data/shnonpedengCamp';
@@ -179,8 +178,8 @@ const STEP_TWO_PROMOS: Promo[] = [
   },
   {
     kicker: 'Custom trip', title: 'Plan the days around your stay', img: IMG.rootBridge,
-    line: 'Tell our AI planner your dates and interests; XTSY Voyage turns it into a tour with transport.',
-    price: 'Free to plan', cta: 'Plan with AI', onClick: () => openTripChat('Plan my days in Meghalaya around my XTSY stay'),
+    line: 'Tell the XTSY desk your dates and interests; XTSY Voyage turns it into a tour with transport.',
+    price: 'Free to plan', cta: 'Plan a trip', to: '/tours/plan-trip-with-ai',
   },
 ];
 

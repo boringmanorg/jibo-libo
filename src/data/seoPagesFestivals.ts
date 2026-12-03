@@ -11,6 +11,7 @@
  * than inventing precision.
  */
 import type { SEOPageData } from './seoPages';
+import { BOOKING_URL } from '@/data/booking';
 
 const CHERRY_VENUE = 'New Shillong Highland Grounds, New Shillong';
 
@@ -102,7 +103,7 @@ export const FESTIVAL_SEO_PAGES: SEOPageData[] = [
     ],
     relatedSlugs: ['weekend-meghalaya-trip', '4-day-meghalaya-itinerary', 'xtsy-travellers-hostel'],
     ctaText: 'Book a bed for festival week',
-    ctaLink: '/book',
+    ctaLink: BOOKING_URL,
     keywords: [
       'shillong cherry blossom festival',
       'cherry blossom festival 2026',

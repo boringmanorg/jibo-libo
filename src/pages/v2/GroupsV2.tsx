@@ -7,13 +7,14 @@ import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, FaqList, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { EnquiryForm } from '@/components/v2/EnquiryForm';
 import { Photo, waLink } from '@/components/v2/primitives';
+import { BOOKING_URL } from '@/data/booking';
 
 const GROUP_WA = waLink('Hi XTSY! Group enquiry. Group size: __, dates: __, trip type: __.');
 
 const BRANCHES = [
   { t: 'Group tour packages', d: 'Custom Meghalaya trips for 6–60 travellers: Shillong, Cherrapunji, Dawki, Mawlynnong and the living root bridges. Stays, transport, permits and guides handled end to end.', pts: ['Per-person group rates', 'Dedicated tempo or SUV transport', 'XTSY desk in New Shillong; trusted partners on the road'], cta: 'View tour packages', to: '/tours/meghalaya-tour-packages', cls: 'bg-xt-crimson text-white', kind: 'light' as const },
   { t: 'Corporate offsites', d: 'Team retreats with conference space, AV, twin-share stays, food and curated activities. Ask the desk about billing requirements.', pts: ['Conference + AV setup', 'Company billing enquiries', 'Caving, river days and treks'], cta: 'Request a corporate quote', to: waLink("Hi XTSY, I'd like a corporate offsite quote in Meghalaya. Team size: __, dates: __."), cls: 'bg-white text-xt-ink', kind: 'primary' as const },
-  { t: 'Whole-dorm stays', d: 'Book entire dorms or a block of rooms at XTSY Travellers Hostel, New Shillong Township, so college trips and friend groups stay together at direct rates.', pts: ['Whole-dorm buy-outs', 'Direct rates, no OTA mark-ups', 'Common areas for your crew'], cta: 'Book a group stay', to: '/book', cls: 'bg-xt-slate text-xt-paper', kind: 'light' as const },
+  { t: 'Whole-dorm stays', d: 'Book entire dorms or a block of rooms at XTSY Travellers Hostel, New Shillong Township, so college trips and friend groups stay together at direct rates.', pts: ['Whole-dorm buy-outs', 'Direct rates, no OTA mark-ups', 'Common areas for your crew'], cta: 'Book a group stay', to: BOOKING_URL, cls: 'bg-xt-slate text-xt-paper', kind: 'light' as const },
   { t: 'Group catering', d: 'Set menus, buffets and on-site catering by TAB Bistro by XTSY for offsites, college trips and celebrations.', pts: ['Set menus & buffets', 'Veg, non-veg and Jain options', 'On-site & event catering'], cta: 'Plan group catering', to: '/tab-bistro/catering', cls: 'bg-xt-cream text-xt-ink', kind: 'primary' as const },
   { t: 'Shillong weekend tours', d: 'A 2–3 day group tour around Umiam Lake, Laitlum Canyons, Elephant Falls and Mawphlang sacred forest, shaped around your group’s size, pace and budget.', pts: ['2–3 day weekend formats', 'Flexible pickup points', 'Quote within an hour'], cta: 'Build a custom itinerary', to: '/tours/shillong-tour-package', cls: 'bg-xt-ink text-xt-paper', kind: 'light' as const },
 ];
@@ -69,7 +70,7 @@ export default function GroupsV2() {
           eyebrow="Groups of 6–60 · Friends · Colleges · Corporates"
           title="One team for the whole group."
           text="Custom group tour packages, corporate offsites, whole-dorm stays at XTSY Travellers Hostel and group catering by TAB Bistro. Quote within ~1 hour · per-person group rates · direct desk coordination."
-          actions={<><Btn to={GROUP_WA}>Get a group quote</Btn><Btn to="/book" kind="outline">Book a group stay</Btn></>}
+          actions={<><Btn to={GROUP_WA}>Get a group quote</Btn><Btn to={BOOKING_URL} kind="outline">Book a group stay</Btn></>}
           media={<Photo src={COVERS.groups} alt="The games room at XTSY Travellers Hostel, New Shillong Township" eager tone="sand" className="aspect-[628/520] rounded-[32px]" />}
         />
 

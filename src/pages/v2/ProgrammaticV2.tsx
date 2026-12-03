@@ -7,7 +7,7 @@ import { WaAnchor } from '@/components/WaAnchor';
  *  1. H1 + answer-first "Quick answer" (speakable) + key facts table
  *  2. The page's own sections and FAQs (same text as the JSON-LD, which the
  *     route head() renders server-side)
- *  3. XTSY-first stay block, "Plan this with AI", and — for travel pages —
+ *  3. XTSY-first stay block, "Plan it on WhatsApp", and — for travel pages —
  *     a "Go further in Northeast India" block
  *  4. Dense, relevant internal links (hub, wheel, same-category, related)
  */
@@ -18,13 +18,13 @@ import StayEatExplore from '@/components/seo/StayEatExplore';
 import TopicalClusterNav from '@/components/seo/TopicalClusterNav';
 // Page data arrives from the route loader (server function), so no guide text is bundled here.
 const route = getRouteApi('/(guides)/guides/$slug');
-import { openTripChat } from '@/components/v2/tripChatEvents';
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { PhotoCaption, waLink } from '@/components/v2/primitives';
 import { avifSrcSet } from '@/data/cdnImages';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { QuickFactsBar, TransitTable, RouteCalculator } from '@/components/v2/GuideTransit';
+import { BOOKING_URL } from '@/data/booking';
 
 const NE_STATES = [
   { to: '/destinations/meghalaya', t: 'Meghalaya', d: 'Root bridges, Dawki, Cherrapunji — base yourself at XTSY.' },
@@ -72,7 +72,7 @@ export default function ProgrammaticV2() {
   const updated = new Date(data.updated).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' });
 
   return (
-    <PageShell cta={{ title: town ? `Travelling to ${town}?` : 'Stay with us in the pines.', sub: town ? 'The XTSY desk books trusted partner stays, cabs and guides — and your Shillong nights at XTSY.' : `Dorm beds from ${inr(lowestDormPrice())}, King Double ${inr(roomPrice('king-double-room').now)}, TAB Bistro on site.`, bookTo: '/book', bookLabel: 'Check availability' }}>
+    <PageShell cta={{ title: town ? `Travelling to ${town}?` : 'Stay with us in the pines.', sub: town ? 'The XTSY desk books trusted partner stays, cabs and guides — and your Shillong nights at XTSY.' : `Dorm beds from ${inr(lowestDormPrice())}, King Double ${inr(roomPrice('king-double-room').now)}, TAB Bistro on site.`, bookTo: BOOKING_URL, bookLabel: 'Check availability' }}>
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label, to: hub }, { label: page.h1 }]} />
       <article>
         <header className={`${PAD} grid items-end gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
@@ -82,9 +82,8 @@ export default function ProgrammaticV2() {
             {/* Answer first: a short paragraph right under the H1 that answer engines can quote. */}
             <p data-quick-answer className="m-0 max-w-[720px] text-[18px] leading-relaxed text-xt-ink">{answer}</p>
             <div className="flex flex-wrap gap-2">
-              <Link to="/book" className="xt-btn flex h-11 items-center rounded-full bg-xt-crimson px-5 text-[14px] font-extrabold text-white hover:text-white">Book a stay</Link>
+              <Link to={BOOKING_URL} className="xt-btn flex h-11 items-center rounded-full bg-xt-crimson px-5 text-[14px] font-extrabold text-white hover:text-white">Book a stay</Link>
               <WaAnchor href={waLink(`Hi XTSY! I'm looking at: ${page.h1}`)} className="xt-btn flex h-11 items-center rounded-full border-[1.5px] border-xt-ink px-5 text-[14px] font-extrabold text-xt-ink hover:text-xt-ink">Ask on WhatsApp</WaAnchor>
-              <button type="button" onClick={() => openTripChat(`Plan a trip: ${page.h1}`)} className="xt-btn flex h-11 items-center gap-2 rounded-full bg-xt-ink px-5 text-[14px] font-extrabold text-xt-paper">✦ Plan this with AI</button>
             </div>
           </div>
           <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
@@ -156,13 +155,13 @@ export default function ProgrammaticV2() {
                 <span className="xt-eyebrow text-[13px] text-[#F7C9D1]!">Where to stay</span>
                 <span className="text-[20px] font-extrabold">XTSY Travellers Hostel</span>
                 <span className="text-[14px] leading-relaxed text-xt-fog">New Shillong Township, near IIM & NIFT Shillong. Dorms from {inr(lowestDormPrice())}, women-only dorm, King Double {inr(roomPrice('king-double-room').now)}, Experience by XTSY glass suite. TAB Bistro on site.</span>
-                <Link to="/book" className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Check availability</Link>
+                <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Check availability</Link>
                 <Link to="/stays/best-hostel-in-shillong" className="text-center text-[13px] font-bold text-xt-fog underline">Why guests pick XTSY</Link>
               </div>
               <div className="flex flex-col gap-2 rounded-[24px] bg-white p-6">
                 <span className="text-[16px] font-extrabold">Plan it in a minute</span>
-                <span className="text-[14px] text-xt-mute">Our trip assistant plans day by day with real drive times across Meghalaya and the Northeast.</span>
-                <button type="button" onClick={() => openTripChat(`Plan a trip: ${page.h1}`)} className="xt-btn mt-1 h-11 rounded-full bg-xt-ink text-[14px] font-extrabold text-xt-paper">✦ Plan a trip with AI</button>
+                <span className="text-[14px] text-xt-mute">The XTSY desk plans day by day with real drive times across Meghalaya and the Northeast.</span>
+                <WaAnchor href={waLink(`Hi XTSY! Please help me plan a trip: ${page.h1}`)} className="xt-btn mt-1 flex h-11 items-center justify-center rounded-full bg-xt-ink text-[14px] font-extrabold text-xt-paper hover:text-xt-paper">Plan it on WhatsApp</WaAnchor>
               </div>
             </div>
           </aside>

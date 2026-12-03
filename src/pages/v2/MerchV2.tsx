@@ -8,6 +8,7 @@ import SEOHead from '@/components/SEOHead';
 import { MERCH_MOCKUPS } from '@/data/merchMockups';
 import { PageShell, PAD } from '@/components/v2/blocks';
 import { Marquee, SpinningMark, waLink } from '@/components/v2/primitives';
+import { BOOKING_URL } from '@/data/booking';
 
 type Cat = 'travel' | 'wfh';
 const PRODUCTS: { id: string; cat: Cat; name: string; detail: string }[] = [
@@ -62,7 +63,7 @@ export default function MerchV2() {
         keywords="xtsy merch, travel merchandise, backpacker gear india, digital nomad kit, xtsy backpack"
         canonicalUrl="https://xtsy.one/about/merch"
       />
-      <PageShell cta={{ title: 'Stay a while.', sub: 'The best way to get the kit early: stay with us in New Shillong and pick it up at the desk.', bookTo: '/book', bookLabel: 'Book a stay' }}>
+      <PageShell cta={{ title: 'Stay a while.', sub: 'The best way to get the kit early: stay with us in New Shillong and pick it up at the desk.', bookTo: BOOKING_URL, bookLabel: 'Book a stay' }}>
         <section className={`${PAD} grid items-center gap-10 py-12 lg:grid-cols-2 lg:gap-14 lg:py-16`}>
           <div className="flex flex-col gap-6">
             <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">XTSY Merch · India’s &amp; Asia’s most loved travel brand</div>

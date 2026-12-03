@@ -1,10 +1,12 @@
 /**
  * Public Zimmerstack-hosted booking destination.
  *
- * XTSY keeps /book as the single guest-facing entry point. The server redirects
- * hostel bookings to this verified Zimmerstack hostname; the custom booking
- * subdomain is deliberately not part of the SSL dependency chain.
+ * Every stay CTA links straight to the ZimmerStack property page (BOOKING_URL, owner 3 Dec 2026).
+ * /book and /book/* stay as redirects for old links: with valid dates they open ZimmerStack's
+ * booking page for those dates, otherwise the property page.
  */
+import { BOOKING_URL } from "@/data/booking";
+
 export const ZIMMERSTACK_BOOKING_URL =
   "https://xtsy-travellers-hostel.zimmerstack.site/book";
 
@@ -42,14 +44,13 @@ function boundedInteger(
 export function buildZimmerstackBookingUrl(
   search: ZimmerstackBookingSearch = {},
 ): string {
+  const checkIn = search.checkIn ? validIsoDate(search.checkIn) : undefined;
+  const checkOut = search.checkOut ? validIsoDate(search.checkOut) : undefined;
+  // No usable stay dates: the property page, where the guest picks them (the owner's choice).
+  if (!checkIn || !checkOut || checkOut <= checkIn) return BOOKING_URL;
   const url = new URL(ZIMMERSTACK_BOOKING_URL);
-
-  if (search.checkIn && validIsoDate(search.checkIn)) {
-    url.searchParams.set("checkIn", search.checkIn);
-  }
-  if (search.checkOut && validIsoDate(search.checkOut)) {
-    url.searchParams.set("checkOut", search.checkOut);
-  }
+  url.searchParams.set("checkIn", checkIn);
+  url.searchParams.set("checkOut", checkOut);
 
   const adults = Number.isInteger(search.adults)
     ? Math.min(20, Math.max(1, search.adults as number))
@@ -64,10 +65,12 @@ export function buildZimmerstackBookingUrl(
   return url.toString();
 }
 
+const CAMP_PAGE = "/stays/campsite-dawki";
+
 /**
- * Enforce the hosted booking destination at the HTTP boundary, before React
- * renders the legacy in-site booking engine. Partner campsite enquiries remain
- * on XTSY and are intentionally excluded.
+ * Enforce the hosted booking destination at the HTTP boundary, before anything renders:
+ * /book, /book/select, /book/manage and /book/confirmation go to ZimmerStack; camping
+ * (/book/campsite, /book?location=shnonpedeng or dawki) goes to the camp page, booked on WhatsApp.
  */
 export function zimmerstackBookingRedirect(request: Request): Response | null {
   let url: URL;
@@ -76,25 +79,28 @@ export function zimmerstackBookingRedirect(request: Request): Response | null {
   } catch {
     return null;
   }
-
-  if (!/^\/book\/?$/.test(url.pathname)) return null;
+  const path = url.pathname.replace(/\/+$/, "") || "/";
+  if (!/^\/book(\/(select|manage|confirmation|campsite))?$/.test(path)) return null;
 
   const location = url.searchParams.get("location")?.toLowerCase();
-  if (location === "shnonpedeng" || location === "dawki") return null;
+  if (path === "/book/campsite" || location === "shnonpedeng" || location === "dawki") {
+    return new Response(null, {
+      status: 301,
+      headers: { location: CAMP_PAGE, "cache-control": "public, max-age=3600", "x-redirect-source": "camp-whatsapp" },
+    });
+  }
 
-  const destination = new URL(
-    buildZimmerstackBookingUrl({
-      checkIn: validIsoDate(url.searchParams.get("checkIn")),
-      checkOut: validIsoDate(url.searchParams.get("checkOut")),
-      adults: boundedInteger(url.searchParams, "adults", 2, 1, 20),
-      children: boundedInteger(url.searchParams, "children", 0, 0, 10),
-    }),
-  );
+  const destination = buildZimmerstackBookingUrl({
+    checkIn: validIsoDate(url.searchParams.get("checkIn")),
+    checkOut: validIsoDate(url.searchParams.get("checkOut")),
+    adults: boundedInteger(url.searchParams, "adults", 2, 1, 20),
+    children: boundedInteger(url.searchParams, "children", 0, 0, 10),
+  });
 
   return new Response(null, {
     status: 302,
     headers: {
-      location: destination.toString(),
+      location: destination,
       "cache-control": "no-store, max-age=0",
       "x-redirect-source": "zimmerstack-hosted-booking",
     },

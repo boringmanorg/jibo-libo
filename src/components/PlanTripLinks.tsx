@@ -3,6 +3,7 @@ import { Link } from '@/lib/router-compat';
 import { MapPin, BedDouble, CalendarCheck } from 'lucide-react';
 import { getDestinationBySlug } from '@/data/meghalayaDestinations';
 import { useAnalytics } from '@/hooks/useAnalytics';
+import { BOOKING_URL } from '@/data/booking';
 
 /**
  * PlanTripLinks — the internal-linking bridge from blog/planning pages to the
@@ -10,7 +11,7 @@ import { useAnalytics } from '@/hooks/useAnalytics';
  *
  * SEO: closes the "planning content → destination → booking" crawl gap. Every
  * planning page now links to the exact `/places-to-visit/:slug` pages it talks
- * about plus the `/book` entry point with keyword-rich anchors.
+ * about plus the BOOKING_URL entry point with keyword-rich anchors.
  *
  * Analytics: the booking CTA fires the SAME funnel stage names used by the
  * destination pages (`destination_to_booking` → `availability_check`) so blog
@@ -85,7 +86,7 @@ const PlanTripLinks = ({ slugs, bookingAnchor, heading, source }: PlanTripLinksP
         </div>
         <div className="flex flex-shrink-0 flex-col gap-3 sm:flex-row">
           <Link
-            to="/book"
+            to={BOOKING_URL}
             onClick={handleBookingClick}
             className="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3 font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >

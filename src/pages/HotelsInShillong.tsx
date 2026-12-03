@@ -7,6 +7,7 @@ import { Hotel, Star, Check, ArrowRight, MapPin, Shield, Wifi, Car } from 'lucid
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
+import { BOOKING_URL } from '@/data/booking';
 const GLAMP_NIGHT = `₹${PANORAMA_STAY_ONLY.toLocaleString('en-IN')}`;
 
 const HotelsInShillong = memo(() => {
@@ -194,7 +195,7 @@ const HotelsInShillong = memo(() => {
             <div className="mt-6 flex flex-wrap gap-4 justify-center">
               <Link to="/stays/best-hostel-in-shillong"><Button className="gap-2">Budget Stays</Button></Link>
               <Link to="/stays/luxury-glamping-shillong"><Button variant="outline">Luxury Glamping</Button></Link>
-              <Link to="/book"><Button variant="outline">Book Now</Button></Link>
+              <Link to={BOOKING_URL}><Button variant="outline">Book Now</Button></Link>
             </div>
           </section>
 

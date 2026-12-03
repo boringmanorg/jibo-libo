@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 import { Home, Star, Check, ArrowRight, MapPin, Users, Coffee, Utensils } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
+import { BOOKING_URL } from '@/data/booking';
 
 const HomestaysInShillong = memo(() => {
   const structuredData = {
@@ -191,7 +192,7 @@ const HomestaysInShillong = memo(() => {
             <div className="mt-6 flex flex-wrap gap-4 justify-center">
               <Link to="/stays/best-hostel-in-shillong"><Button className="gap-2">Community Hostel</Button></Link>
               <Link to="/stays/luxury-glamping-shillong"><Button variant="outline">Luxury Glamping</Button></Link>
-              <Link to="/book"><Button variant="outline">Book Now</Button></Link>
+              <Link to={BOOKING_URL}><Button variant="outline">Book Now</Button></Link>
             </div>
           </section>
 

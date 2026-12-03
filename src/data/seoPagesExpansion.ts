@@ -2,6 +2,7 @@
 // Competitor capture, transport, travel agency, experience, accommodation, long-tail tourism
 
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
+import { BOOKING_URL } from '@/data/booking';
 
 // Extended categories
 export type ExtendedCategory = SEOPageCategory | 'transport' | 'competitor-capture' | 'food-dining' | 'seasonal' | 'events' | 'travel-agency';
@@ -13,7 +14,7 @@ const mkPage = (
   sections: { heading: string; content: string; listItems?: string[] }[],
   faqs: { question: string; answer: string }[],
   related: string[], keywords: string[],
-  ctaText = 'Book Now', ctaLink = '/book'
+  ctaText = 'Book Now', ctaLink = BOOKING_URL
 ): SEOPageData => ({
   slug, category, title, metaDescription: metaDesc, h1, intro, sections, faqs,
   schemaType, relatedSlugs: related, ctaText, ctaLink, keywords,
@@ -277,7 +278,7 @@ const experiencePages: SEOPageData[] = [
     ],
     ['backpacker-hostel-shillong', 'meghalaya-backpacking-guide', 'budget-stay-shillong'],
     ['solo trip meghalaya', 'solo travel meghalaya', 'meghalaya solo trip', 'solo trip shillong', 'is meghalaya safe for solo travel'],
-    'Book Solo Stay', '/book'
+    'Book Solo Stay', BOOKING_URL
   ),
 
   mkPage('north-east-trip-guide', 'travel-guides', 'TravelGuide',
@@ -371,7 +372,7 @@ const experiencePages: SEOPageData[] = [
     ],
     ['luxury-glamping-shillong', 'luxury-resorts-for-couples-shillong'],
     ['unique luxury stay india', 'glasshouse stay india', 'unique hotel india', 'glass room hotel india'],
-    'Book Experience by XTSY', '/book'
+    'Book Experience by XTSY', BOOKING_URL
   ),
 
   mkPage('luxury-stays-in-india', 'glamping', 'LodgingBusiness',

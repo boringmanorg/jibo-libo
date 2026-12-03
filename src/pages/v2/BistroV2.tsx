@@ -17,6 +17,7 @@ import { Photo, Marquee, Eyebrow, waLink, PhotoCaption } from '@/components/v2/p
 import { TableBookingForm } from '@/components/v2/TableBookingForm';
 import { LiveTables } from '@/components/v2/LiveTables';
 import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_HOURS_SENTENCE, BISTRO_LUNCH_DETAILS } from '@/data/tabBistroHours';
+import { BOOKING_URL } from '@/data/booking';
 
 const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=TAB+Bistro+by+XTSY+Mawdiangdiang+New+Shillong+Township';
 
@@ -60,7 +61,7 @@ export default function BistroV2() {
         <script type="application/ld+json">{JSON.stringify(restaurantSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(buildMenuSchema())}</script>
       </Helmet>
-      <PageShell bar={{ label: 'Book a table', to: '#book-a-table', note: 'TAB Bistro · Breakfast 8:45 AM–12 PM · Dinner 5–11 PM' }} cta={{ title: 'Hungry? Dinner runs till 11 PM.', sub: 'Book a table online or order on WhatsApp. Staying at XTSY? Breakfast is a short walk away.', bookTo: '/book', bookLabel: 'Stay at XTSY' }}>
+      <PageShell bar={{ label: 'Book a table', to: '#book-a-table', note: 'TAB Bistro · Breakfast 8:45 AM–12 PM · Dinner 5–11 PM' }} cta={{ title: 'Hungry? Dinner runs till 11 PM.', sub: 'Book a table online or order on WhatsApp. Staying at XTSY? Breakfast is a short walk away.', bookTo: BOOKING_URL, bookLabel: 'Stay at XTSY' }}>
         <PageHero
           size="md"
           bg="#2F4A3F"

@@ -20,6 +20,7 @@ import { BISTRO_COVER } from '@/data/bistroCover';
 import { SEO_UPDATED_DATE, SEO_YEAR } from '@/utils/seoDate';
 import { Check, ChevronDown, ChevronUp, MessageCircle, Sparkles } from 'lucide-react';
 import { useState, memo, useEffect } from 'react';
+import { BOOKING_URL } from '@/data/booking';
 
 const categoryLabels: Record<string, string> = {
   hostels: 'Hostels', hotels: 'Hotels', homestays: 'Homestays', glamping: 'Glamping',
@@ -467,7 +468,7 @@ const ProgrammaticSEOPage = () => {
                 Check live dorm and private-room availability at XTSY Travellers Hostel, with TAB Bistro on site and easy access to Laitumkhrah and Police Bazar.
               </p>
               <Link
-                to="/book"
+                to={BOOKING_URL}
                 className="mt-4 inline-flex min-h-12 items-center rounded-lg bg-primary px-5 py-3 font-medium text-primary-foreground hover:bg-primary/90"
               >
                 Check Hostel Availability

@@ -92,4 +92,5 @@ export const MCP_ROOMS: McpRoom[] = [
   },
 ];
 
-export const BOOKING_URL = "https://xtsy.one/book";
+// Owner, 3 Dec 2026: bookings go to the ZimmerStack property page (same as src/data/booking.ts).
+export const BOOKING_URL = "https://xtsy-travellers-hostel.zimmerstack.site/";

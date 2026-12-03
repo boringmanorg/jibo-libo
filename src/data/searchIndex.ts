@@ -6,6 +6,7 @@ import { CAMP_PLANS } from './shnonpedengCamp';
 
 import { ROOM_INVENTORY } from '@/data/roomInventory';
 import { PROPERTIES, LOCATIONS } from '@/data/properties';
+import { BOOKING_URL } from '@/data/booking';
 
 export type SearchCategory = 'stays' | 'experiences' | 'locations' | 'tours' | 'pages';
 
@@ -73,7 +74,7 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'stays',
       icon: room.kind === 'dorm' ? '🛏️' : room.category === 'luxury' ? '✨' : '👫',
       image: room.image,
-      url: room.id === 'xtsy-270' ? '/stays/experience-by-xtsy' : '/book?location=new-shillong',
+      url: room.id === 'xtsy-270' ? '/stays/experience-by-xtsy' : BOOKING_URL,
       price: `₹${room.discountedPrice}`,
       location: 'Shillong, Meghalaya',
       keywords: [
@@ -103,7 +104,7 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'stays',
       icon: prop.category === 'luxury' ? '💎' : '🏠',
       image: prop.heroImage,
-      url: prop.slug === 'xtsy-luxury' ? '/stays/experience-by-xtsy' : '/book?location=new-shillong',
+      url: prop.slug === 'xtsy-luxury' ? '/stays/experience-by-xtsy' : BOOKING_URL,
       price: `₹${prop.priceRange.min}–₹${prop.priceRange.max}`,
       location: 'Shillong, Meghalaya',
       keywords: [
@@ -205,7 +206,7 @@ function buildSearchIndex(): SearchEntry[] {
       description: `${loc.state}, ${loc.country} — Explore stays & tours`,
       category: 'locations',
       icon: '📍',
-      url: loc.id === 'dawki' ? '/stays/campsite-dawki' : '/book?location=new-shillong',
+      url: loc.id === 'dawki' ? '/stays/campsite-dawki' : BOOKING_URL,
       location: `${loc.state}, ${loc.country}`,
       keywords: [
         loc.name, loc.state, loc.country,
@@ -390,7 +391,7 @@ function buildSearchIndex(): SearchEntry[] {
     { title: 'Privacy Policy', description: 'Your data privacy rights', category: 'pages', icon: '🔒', url: '/about/privacy-policy', keywords: ['privacy', 'data', 'gdpr', 'policy'] },
     { title: 'Travel & Tours', description: '30+ curated tour packages across India', category: 'pages', icon: '✈️', url: '/tours', keywords: ['travel', 'tours', 'packages', 'trip', 'itinerary', 'adventure'] },
     { title: 'Blog — Discover Meghalaya', description: 'Travel guides and destination stories', category: 'pages', icon: '📝', url: '/guides', keywords: ['blog', 'meghalaya guide', 'travel blog', 'things to do shillong'] },
-    { title: 'Offers & Deals', description: 'Latest offers on stays and tours', category: 'pages', icon: '🎁', url: '/book', keywords: ['offers', 'deals', 'discount', 'coupon', 'promo'] },
+    { title: 'Offers & Deals', description: 'Latest offers on stays and tours', category: 'pages', icon: '🎁', url: BOOKING_URL, keywords: ['offers', 'deals', 'discount', 'coupon', 'promo'] },
     { title: 'Destinations — Meghalaya Guide', description: 'Top 10 places to visit in Meghalaya', category: 'pages', icon: '🗺️', url: '/destinations', keywords: ['destinations', 'meghalaya tourist places', 'places to visit meghalaya', 'meghalaya tourism', 'top 10 meghalaya'] },
   ];
 

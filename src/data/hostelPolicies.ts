@@ -6,6 +6,9 @@ export const HOSTEL_POLICIES = {
   /** A date change must be requested at least this many days before check-in. */
   modificationCutoffDays: 14,
   modificationsAllowed: 1,
+  /** Pay at the hotel; the property may take this much as a non-refundable advance (owner, 3 Dec 2026). */
+  advanceRange: '25–35%',
+  /** Used only by the retired website booking engine and the console, both being removed. */
   advancePercent: 25,
   balancePercent: 75,
 } as const;
@@ -14,7 +17,7 @@ export const HOSTEL_POLICIES = {
 export const BOOKING_POLICY_TEXT = {
   cancellation: 'No refund on cancellation, for any reason. No-shows count as cancellations.',
   dateChange: `One date change per booking, requested at least ${HOSTEL_POLICIES.modificationCutoffDays} days before check-in, subject to availability and any rate difference. No changes within ${HOSTEL_POLICIES.modificationCutoffDays} days of check-in.`,
-  payment: `A ${HOSTEL_POLICIES.advancePercent}% advance confirms the booking; the remaining ${HOSTEL_POLICIES.balancePercent}% is paid at check-in.`,
+  payment: `Pay at the hotel. The property may take a ${HOSTEL_POLICIES.advanceRange} non-refundable advance payment to confirm your booking.`,
   /** For tables and short lists. */
   short: `Non-refundable; one date change up to ${HOSTEL_POLICIES.modificationCutoffDays} days before check-in`,
 } as const;

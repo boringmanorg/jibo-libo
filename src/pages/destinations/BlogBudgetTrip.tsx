@@ -6,6 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import { IndianRupee, Bed, Car, UtensilsCrossed } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
+import { BOOKING_URL } from '@/data/booking';
 
 const BlogBudgetTrip = () => (
   <div className="min-h-screen bg-background">
@@ -57,7 +58,7 @@ const BlogBudgetTrip = () => (
         <section className="mt-10 bg-primary/10 rounded-2xl p-8 text-center">
           <h2 className="text-xl font-bold text-foreground">Stay at XTSY — Shillong's Best Budget Hostel</h2>
           <p className="mt-2 text-sm text-muted-foreground">Dorms from ₹400/night. Breakfast, WiFi, and community included.</p>
-          <Link to="/book" className="mt-4 inline-block px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium">Book Now</Link>
+          <Link to={BOOKING_URL} className="mt-4 inline-block px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium">Book Now</Link>
         </section>
         <nav className="mt-8 border-t border-border pt-8">
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">

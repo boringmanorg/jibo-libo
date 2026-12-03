@@ -9,6 +9,7 @@ import { SpinningMark } from "@/components/v2/primitives";
 import { GONE_SLUGS } from "@/data/seoGoneSlugs";
 import { useGoneStatus } from "@/hooks/useGoneStatus";
 import { meghalayaDestinations, getDestinationImages } from "@/data/meghalayaDestinations";
+import { BOOKING_URL } from '@/data/booking';
 
 interface NotFoundProps {
   /** Override the status code (default 404). Pass 410 for permanently removed slugs. */
@@ -96,7 +97,7 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
   const handleSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (results.length > 0) {
-      navigate(results[0].to);
+      if (/^https?:/.test(results[0].to)) window.location.assign(results[0].to); else navigate(results[0].to);
     } else {
       navigate("/");
     }
@@ -162,7 +163,7 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
 
             <div className="xt-in xt-d3 flex flex-wrap justify-center gap-3">
               <Link to="/" className="xt-btn flex h-12 items-center rounded-full bg-xt-paper px-6 font-extrabold text-xt-ink">Home</Link>
-              <Link to="/book" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper px-6 font-extrabold text-xt-paper">Book a room</Link>
+              <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper px-6 font-extrabold text-xt-paper">Book a room</Link>
               <Link to="/tours" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper px-6 font-extrabold text-xt-paper">Tours</Link>
               {!isGone && (
                 <button type="button" onClick={() => window.location.reload()} className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper/40 px-6 font-extrabold text-xt-paper">Try again</button>

@@ -6,27 +6,28 @@ import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '../
 /**
  * Owner-approved booking policy, 19 Nov 2026:
  * no refund on guest cancellation for any reason; one date change, requested at least
- * 14 days before check-in; none within 14 days; 25% advance, 75% at check-in.
+ * 14 days before check-in; none within 14 days. Pay at the hotel; the property may take a 25–35%
+ * non-refundable advance (owner, 3 Dec 2026).
  */
 describe('owner-approved booking policy', () => {
-  it('holds the 14-day cutoff, one change and the 25/75 split', () => {
+  it('holds the 14-day cutoff, one change and the 25–35% advance', () => {
     expect(HOSTEL_POLICIES.modificationCutoffDays).toBe(14);
     expect(HOSTEL_POLICIES.modificationsAllowed).toBe(1);
-    expect(HOSTEL_POLICIES.advancePercent).toBe(25);
-    expect(HOSTEL_POLICIES.balancePercent).toBe(75);
+    expect(HOSTEL_POLICIES.advanceRange).toBe('25–35%');
   });
 
   it('says it in one wording', () => {
     expect(BOOKING_POLICY_TEXT.cancellation).toContain('for any reason');
     expect(BOOKING_POLICY_TEXT.dateChange).toContain('at least 14 days before check-in');
     expect(BOOKING_POLICY_TEXT.dateChange).toContain('No changes within 14 days');
-    expect(BOOKING_POLICY_ANSWER).toContain('25% advance');
+    expect(BOOKING_POLICY_ANSWER).toContain('Pay at the hotel. The property may take a 25–35% non-refundable advance payment to confirm your booking.');
   });
 
-  it.each(['llms.txt', 'llms-full.txt'])('publishes the 14-day rule and 25%% advance in %s', (file) => {
+  it.each(['llms.txt', 'llms-full.txt'])('publishes the 14-day rule and pay-at-hotel terms in %s', (file) => {
     const content = readFileSync(new URL(`../public/${file}`, import.meta.url), 'utf8');
     expect(content).toContain('at least 14 days before check-in');
-    expect(content).toContain('25% advance');
+    expect(content).toContain('25–35% non-refundable advance');
+    expect(content).not.toMatch(/25% advance|remaining 75%/);
   });
 
   // The superseded wording must not come back on any page, FAQ, schema or AI file.

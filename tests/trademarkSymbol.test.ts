@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-// XTSY trademark applications 8128622 (class 43), 8128623 (39) and 8128624 (35) were filed on
-// 18 Nov 2026 and are not registered yet. Until the certificates issue, the site uses ™; showing ®
+// The XTSY trademark applications (filed 18 Nov 2026) are not registered yet; the owner asked on
+// 3 Dec 2026 that their numbers are not shown anywhere on the site. Until the certificates issue, the site uses ™; showing ®
 // or "registered trademark" for an unregistered mark is an offence (Trade Marks Act 1999, s.107).
 describe('XTSY trademark marking', () => {
   const files: string[] = [];
@@ -24,8 +24,10 @@ describe('XTSY trademark marking', () => {
     expect(hits).toEqual([]);
   });
 
-  it('the footer credits XTSY Ventures Private Limited with the application numbers', () => {
+  it('the footer credits XTSY Ventures Private Limited, with no application numbers anywhere', () => {
     const footer = readFileSync('src/components/v2/SiteFooter.tsx', 'utf8');
-    expect(footer).toMatch(/XTSY™ is a trademark of, and is owned and operated by, XTSY Ventures Private Limited \(trademark applications 8128622, 8128623 and 8128624/);
+    expect(footer).toMatch(/XTSY™ is a trademark of, and is owned and operated by, XTSY Ventures Private Limited, including/);
+    const hits = files.filter((f) => /812862[234]|trademark applications? \d/i.test(readFileSync(f, 'utf8')));
+    expect(hits).toEqual([]);
   });
 });

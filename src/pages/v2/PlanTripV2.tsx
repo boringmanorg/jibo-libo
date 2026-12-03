@@ -1,11 +1,12 @@
 /**
- * /tours/plan-trip-with-ai — the XTSY trip assistant as a full page, with the facts
- * answer engines need (how far places are, where to stay) in plain HTML.
+ * /tours/plan-trip-with-ai — trip planning with the XTSY desk on WhatsApp (the AI assistant was
+ * removed on 3 Dec 2026; the address stays for existing links), with the facts answer engines need
+ * (how far places are, where to stay) in plain HTML.
  */
 import SEOHead from '@/components/SEOHead';
 import { Link } from '@/lib/router-compat';
-import TripChat from '@/components/v2/TripChat';
-import { PageShell, FaqList, PAD } from '@/components/v2/blocks';
+import { PageShell, FaqList, PAD, Btn } from '@/components/v2/blocks';
+import { waLink } from '@/components/v2/primitives';
 import { PLACE_BY_ID } from '@/lib/travel/places';
 import { fromXtsy } from '@/lib/travel/routing';
 import { fmtH } from '@/lib/travel/planner';
@@ -20,24 +21,29 @@ export default function PlanTripV2() {
   return (
     <>
       <SEOHead
-        title="Plan a Meghalaya & Northeast India Trip with AI | XTSY"
-        description="Free trip planner for Shillong, Meghalaya and Northeast India: day-by-day plans with real drive times, realistic overnight stays and XTSY Travellers Hostel in New Shillong as your base."
-        keywords="meghalaya trip planner, shillong itinerary, northeast india itinerary planner, ai trip planner meghalaya, wari chora how to reach, dawki day trip"
+        title="Plan a Meghalaya & Northeast India Trip | XTSY"
+        description="Plan a trip to Shillong, Meghalaya and Northeast India with the XTSY desk: day-by-day plans with real drive times, realistic overnight stays and XTSY Travellers Hostel in New Shillong as your base."
+        keywords="meghalaya trip planner, shillong itinerary, northeast india itinerary planner, wari chora how to reach, dawki day trip"
         canonicalUrl="https://xtsy.one/tours/plan-trip-with-ai"
       />
-      <PageShell bar={false} cta={{ title: 'Rather talk to a person?', sub: 'The XTSY desk plans trips on WhatsApp every day, 24/7.' }}>
+      <PageShell bar={false} cta={{ title: 'Ready to plan?', sub: 'The XTSY desk plans trips on WhatsApp every day, 24/7.' }}>
         <section className={`${PAD} grid gap-8 py-10 lg:grid-cols-12 lg:py-14`}>
           <div className="flex flex-col gap-5 lg:col-span-4">
-            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Free · instant · real drive times</div>
-            <h1 className="xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:text-[88px]">Plan a trip with AI</h1>
-            <p className="xt-in xt-d2 m-0 text-[17px] leading-relaxed text-xt-mute">Type the way you’d text a friend: “6 days, Dawki and Cherrapunji, 4 of us in March”. The XTSY trip assistant builds a day-by-day plan, keeps far-off places realistic and books your Shillong nights at XTSY Travellers Hostel.</p>
-            <ul className="xt-in xt-d3 m-0 flex list-none flex-col gap-2 p-0 text-[15px] font-bold">
+            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Free · real drive times · one contact</div>
+            <h1 className="xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:text-[88px]">Plan a trip</h1>
+            <p className="xt-in xt-d2 m-0 text-[17px] leading-relaxed text-xt-mute">Text the XTSY desk the way you’d text a friend: “6 days, Dawki and Cherrapunji, 4 of us in March”. We build a day-by-day plan, keep far-off places realistic and arrange stays, transport and guides.</p>
+          </div>
+          <div className="flex flex-col justify-center gap-4 rounded-[28px] bg-xt-ink p-8 text-xt-paper lg:col-span-8">
+            <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[16px] font-bold">
               <li>✓ Knows Meghalaya and all eight Northeast states</li>
               <li>✓ Never squeezes a 10-hour drive into a day trip</li>
-              <li>✓ Send the plan to the XTSY desk in one tap</li>
+              <li>✓ One contact for stays, cabs and guides</li>
             </ul>
+            <div className="flex flex-wrap gap-3">
+              <Btn to={waLink('Hi XTSY! Please help me plan a trip. Dates: … Travellers: … Places: …')}>Plan on WhatsApp</Btn>
+              <Btn to="/tours" kind="outline-light">Tour packages</Btn>
+            </div>
           </div>
-          <TripChat className="lg:col-span-8" title="XTSY trip assistant" />
         </section>
 
         <section className={`${PAD} flex flex-col gap-6 pb-14`}>

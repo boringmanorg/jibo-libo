@@ -10,6 +10,7 @@ import type { SEOPageData, SEOPageCategory, SchemaType, SEOSection, SEOFaq } fro
 import { BRAND_OPENER, whyXTSYSection } from './brandFacts';
 import { SEO_YEAR } from '@/utils/seoDate';
 import { regionFor } from './destinationGeography';
+import { BOOKING_URL } from '@/data/booking';
 
 // =============================================================
 // Display label helpers
@@ -297,7 +298,7 @@ export function buildRoutePage(slug: string): SEOPageData {
     schemaType: 'TravelGuide',
     related: ['meghalaya-travel-guide', 'shillong-travel-guide', 'cherrapunji-travel-guide', 'best-hostel-in-shillong', 'meghalaya-tour-packages'],
     ctaText: 'Book Stay on Arrival',
-    ctaLink: '/book',
+    ctaLink: BOOKING_URL,
     keywords: [`${fromLabel} to ${toLabel}`, `how to reach ${toLabel}`, `${toLabel} travel`, 'northeast india travel'],
     quickAnswer: regionFor(to) ? `${toLabel} is in ${regionFor(to)!.state}. ${regionFor(to)!.reach.list[0]}. The XTSY desk can book partner stays and cabs on WhatsApp.` : `Fastest route: Fly to Guwahati (GAU), then drive 3–4 hrs to ${toLabel}. Total time ~5–8 hrs. Book your ${toLabel} stay at XTSY and share your arrival time with the desk.`,
   });

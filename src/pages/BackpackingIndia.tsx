@@ -13,6 +13,7 @@ import {
   Backpack, IndianRupee, Train, MapPin, CalendarCheck, MessageCircle,
   Bed, Check, Compass, Sun, Wallet, Shield,
 } from 'lucide-react';
+import { BOOKING_URL } from '@/data/booking';
 
 const CANONICAL = 'https://xtsy.one/tours/backpacking-india';
 
@@ -186,7 +187,7 @@ const BackpackingIndia = memo(() => {
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
-                <Link to="/book"><CalendarCheck className="w-5 h-5 mr-2" aria-hidden="true" /> Book a Dorm Bed from ₹400</Link>
+                <Link to={BOOKING_URL}><CalendarCheck className="w-5 h-5 mr-2" aria-hidden="true" /> Book a Dorm Bed from ₹400</Link>
               </Button>
               <Button asChild size="lg" variant="outline">
                 <Link to="/stays/best-hostel-in-shillong">See the Shillong Hostel</Link>
@@ -341,7 +342,7 @@ const BackpackingIndia = memo(() => {
             </ul>
             <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
-                <Link to="/book"><CalendarCheck className="w-5 h-5 mr-2" aria-hidden="true" /> Check Availability &amp; Book</Link>
+                <Link to={BOOKING_URL}><CalendarCheck className="w-5 h-5 mr-2" aria-hidden="true" /> Check Availability &amp; Book</Link>
               </Button>
               <Button size="lg" variant="outline" onClick={() => openWhatsApp("Hi XTSY, I'm backpacking India and want to stay in Shillong")}>
                 <MessageCircle className="w-5 h-5 mr-2" aria-hidden="true" /> WhatsApp us
