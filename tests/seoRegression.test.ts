@@ -17,8 +17,9 @@ const ROOT = path.resolve(__dirname, '..');
 // occurs legitimately in Guwahati–Shillong bus fares and third-party homestay ranges. A bare
 // amount cannot tell those apart from a stale room rate, so matching on it only produced noise.
 // Room rates are guarded properly below, by comparing the live sources against each other.
-const STALE_PRICE_TOKENS = ['₹269', '₹2,099', '₹8,500', '499 - ₹4,999', '450 - ₹8,500'];
-const CANONICAL_PRICE_RANGE = '₹400 - ₹4,999';
+const STALE_PRICE_TOKENS = ['₹269', '₹2,099', '₹8,500', '499 - ₹4,999', '450 - ₹8,500', '₹400 - ₹4,999'];
+// ZimmerStack direct rates (owner, 4 Dec 2026).
+const CANONICAL_PRICE_RANGE = '₹450 - ₹5,400';
 
 function readSrcFiles(): { file: string; content: string }[] {
   const out: { file: string; content: string }[] = [];

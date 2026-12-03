@@ -98,7 +98,7 @@ export const PROPERTIES: Record<string, Property> = {
     ],
     // Note: New local images (stargazing, aerial, milkyway, interior) used on /xtsy-270 page
     amenities: ['270° Mountain Views', 'Decoration Package Available', 'Luxury Ensuite', 'Air Conditioning', '4K QLED TV'],
-    priceRange: { min: 4999, max: 4999 },
+    priceRange: { min: 5400, max: 5400 },
     rating: 4.8,
     reviewCount: 86,
     category: 'luxury',
@@ -115,7 +115,7 @@ export const PROPERTIES: Record<string, Property> = {
     heroImage: hostelHero,
     images: cdnMany(PROPERTY_IMAGE_KEYS),
     amenities: ['Free WiFi', 'Common Area', 'Games Room', 'Hot Water', 'Lockers'],
-    priceRange: { min: 400, max: 2399 },
+    priceRange: { min: 450, max: 3250 },
     rating: 4.7,
     reviewCount: 256,
     category: 'hostel',

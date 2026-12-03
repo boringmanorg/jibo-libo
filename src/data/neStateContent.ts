@@ -33,7 +33,7 @@ const XTSY_STAYS: StayLink[] = [
   {
     label: 'XTSY Travellers Hostel, Shillong',
     href: '/stays/best-hostel-in-shillong',
-    note: 'Mixed dorms from ₹400 per bed/night plus private rooms, in New Shillong Township.',
+    note: 'Mixed dorms from ₹450 per bed/night plus private rooms, in New Shillong Township.',
   },
   {
     label: 'XTSY 270 — glamping & private stays',
