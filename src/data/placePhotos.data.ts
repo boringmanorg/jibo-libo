@@ -2347,5 +2347,97 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Never_Ending_(165840817).jpeg",
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "act-kayaking-meghalaya": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/act-kayaking-meghalaya-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/act-kayaking-meghalaya-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/act-kayaking-meghalaya-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/act-kayaking-meghalaya-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/act-kayaking-meghalaya-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/act-kayaking-meghalaya-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/act-kayaking-meghalaya-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/act-kayaking-meghalaya-1280.avif"
+   ]
+  ],
+  "alt": "Kayaking on a river in India",
+  "by": "Deeps2200",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Kayaking_nachani.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "act-zip-lining-meghalaya": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/act-zip-lining-meghalaya-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/act-zip-lining-meghalaya-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/act-zip-lining-meghalaya-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/act-zip-lining-meghalaya-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/act-zip-lining-meghalaya-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/act-zip-lining-meghalaya-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/act-zip-lining-meghalaya-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/act-zip-lining-meghalaya-1280.avif"
+   ]
+  ],
+  "alt": "Zip-line over a forest canopy",
+  "by": "Khaufle at English Wikipedia",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Zip-line_over_rainforest_canopy_4_January_2005,_Costa_Rica.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
  }
 };
