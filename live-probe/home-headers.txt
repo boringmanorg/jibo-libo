@@ -1,13 +1,12 @@
-HTTP/2 200 
-date: Thu, 03 Dec 2026 17:31:50 GMT
-content-type: text/html; charset=utf-8
-cache-control: no-cache, must-revalidate, max-age=0
+HTTP/2 301 
+date: Thu, 03 Dec 2026 17:33:14 GMT
+content-length: 0
+location: https://xtsy.one/
+cache-control: no-cache
 strict-transport-security: max-age=31536000; includeSubDomains
 referrer-policy: strict-origin-when-cross-origin
 x-content-type-options: nosniff
-x-deployment-id: psr2.d60c1ebd-616b-4e07-98c8-82d45a88f650.1796923910.9d6Vl7qaGZ1cv8a_ADoZZEI3CFB6iTsJ-L3ihwIouzw
-set-cookie: __cf_bm=noDc4X00oOmJ6QzcKjA.gBkuKbcbcLf5jpjURcuD6Qg-1796319110.614648-1.0.1.1-TmUMssQzKMSvYhmBC21XTLTeyMHZv8fC67GBBBkUfXNwLp3MXYq2WWBUuew9BdYPE7RPEUzswYVTi3pZ8tpyUhbsvHGey6FQPpBZCj2EJXHQjZD8S7EV6zaWEFILvqON; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=xtsy.one; Expires=Thu, 03 Dec 2026 18:01:50 GMT
-content-encoding: gzip
+set-cookie: __cf_bm=nRnyxGXfeK4.u9qFUuRYQnoPQf3I6RHooeE4R3PgU4M-1796319194.7711337-1.0.1.1-vGwjMBmIeIw5FutXdnBTTFJjEgbO05PL2aHP_AQ5kDqLwQXzm8fn7WtNmWlngqxYtWZKYyf5E_XHfev_KlfMOMjcVjhNPX.U1yCPsUCWtX5jn4XWxxYfoxrP716uqAqo; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.xtsy.one; Expires=Thu, 03 Dec 2026 18:03:14 GMT
 server: cloudflare
-cf-ray: a6444ea95a466e22-LAX
+cf-ray: a64450b749379312-IAD
 
