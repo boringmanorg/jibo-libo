@@ -51,6 +51,10 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('town-tura', 'Tura, Garo Hills', ['Tura Meghalaya', 'Tura town Garo Hills'], /tura/i),
   t('town-williamnagar', 'Simsang festival, Williamnagar', ['Williamnagar', 'Simsang river Williamnagar'], /williamnagar|simsang/i),
   t('town-baghmara', 'Baghmara, Garo Hills', ['Baghmara Meghalaya', 'Baghmara'], /baghmara/i),
+  t('town-dirang', 'Dirang, Arunachal Pradesh', ['Dirang valley', 'Dirang Dzong', 'Dirang'], /dirang/i),
+  t('town-dimapur', 'Kachari ruins, Dimapur', ['Kachari ruins Dimapur', 'Dimapur'], /dimapur|kachari/i),
+  t('town-ukhrul', 'Ukhrul, Manipur', ['Ukhrul', 'Shirui Lily Ukhrul', 'Shirui hills'], /ukhrul|shirui/i),
+  t('town-phawngpui', 'Phawngpui (Blue Mountain), Mizoram', ['Phawngpui', 'Blue Mountain Mizoram'], /phawngpui|blue mountain/i),
   t('town-bomdila', 'Bomdila Monastery', ['Bomdila', 'Bomdila monastery'], /bomdila/i),
   // ── Replacements for the "Voyage by XTSY" photos, which are not the owner's own ─────────
   t('vx-dawki', 'Umngot river at Dawki', ['Umngot river Dawki', 'Dawki river boat', 'Umngot river'], /umngot|dawki/i),
@@ -70,8 +74,8 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('vx-kohima', 'Kohima, Nagaland', ['Kohima city', 'Kohima'], /kohima/i),
   t('vx-kanchenjunga', 'Kanchenjunga from Sikkim', ['Kanchenjunga from Pelling', 'Kangchenjunga Sikkim'], /kan[cg]h?enjunga|pelling/i),
   // ── Activities and events named in guide headings ──────────────────────
-  t('act-kayaking-meghalaya', 'Kayaking', ['Kayaking Umiam', 'Kayaking Meghalaya', 'Kayaking river India', 'Kayakers on a lake'], /kayak/i, ['kayaking river india']),
-  t('act-zip-lining-meghalaya', 'Zip-lining', ['Zip line Meghalaya', 'Zipline India', 'Zip-line canopy', 'Zip lining'], /zip ?-?lin/i, ['zipline forest']),
+  t('act-kayaking-meghalaya', 'Kayaking on a river in India', ['Kayaking Umiam', 'Kayaking Meghalaya', 'Kayaking river India', 'Kayakers on a lake'], /kayak/i, ['kayaking river india']),
+  t('act-zip-lining-meghalaya', 'Zip-line over a forest canopy', ['Zip line Meghalaya', 'Zipline India', 'Zip-line canopy', 'Zip lining'], /zip ?-?lin/i, ['zipline forest']),
   t('act-birdwatching-meghalaya', 'Black-crested bulbul in the Garo Hills, Meghalaya', ['Birds of Meghalaya', 'Bird Meghalaya'], /meghalaya/i),
   t('act-cherry-blossom-shillong', 'Cherry blossom in Shillong', ['Cherry blossom Shillong', 'Shillong cherry blossom festival'], /cherry/i),
   t('act-backpacking-india', 'Riverside ghats, India', ['Backpacker India', 'Backpackers India travel'], /backpack/i, ['backpacker india travel', 'backpacking india']),
