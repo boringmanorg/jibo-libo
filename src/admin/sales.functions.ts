@@ -124,7 +124,7 @@ export const issueSalesInvoice = createServerFn({ method: 'POST' })
       lines, payments, roomSelections, ...folioTotals(lines, payments), ...(registered ? { gst: gstBreakdown(lines) } : {}),
     };
     const business = { legalName: biz.data.legal_name, gstRegistered: registered, gstin: registered ? String(biz.data.gstin).trim().toUpperCase() : '', address: biz.data.business_address ?? '', stateCode: biz.data.state_code ?? '17', sacCode: biz.data.sac_code ?? '996311' };
-    const ins = await ctx.supabase.from('be_sales_invoices').insert({ enquiry_id: e.id, property_id: e.propertyId, kind, fy, seq: seq.data, number, folio: folio as unknown as Json, business_snapshot: business as unknown as Json, total_rupees: folio.total, issued_by: ctx.userId }).select('id').single();
+    const ins = await ctx.supabase.from('be_sales_invoices').insert({ enquiry_id: e.id, property_id: e.propertyId, kind, fy, seq: seq.data, number, folio: folio as unknown as NonNullable<Json>, business_snapshot: business as unknown as NonNullable<Json>, total_rupees: folio.total, issued_by: ctx.userId }).select('id').single();
     if (ins.error) throw new Error(ins.error.code === '23505' ? 'This booking already has an invoice.' : ins.error.code === 'P0001' ? 'The selected room type is no longer available for every booked night. Check Inventory before invoicing.' : 'Could not save the invoice.');
     return { id: ins.data.id as string, number };
   });
