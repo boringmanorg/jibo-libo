@@ -85,13 +85,6 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'Does XTSY arrange trips outside Meghalaya?', a: 'Yes. XTSY\'s own stay is in New Shillong Township; elsewhere in the Northeast, stays, transport and guides come from trusted travel partners, with XTSY as your single contact.' },
     { q: 'Do I need permits?', a: 'Indian citizens need an Inner Line Permit for Arunachal Pradesh, Nagaland, Mizoram and Manipur. Meghalaya, Assam and Sikkim\'s main areas do not need one, though some border areas in Sikkim do.' },
   ],
-  '/stays/xtsy-vs-zostel': [
-    { q: 'Where is each hostel in Shillong?', a: 'XTSY Travellers Hostel is in New Shillong Township, near IIM and NIFT, about 30 minutes by road from Police Bazaar. Zostel Shillong is in the Golf Club area, about 2 km from the city centre.' },
-    { q: 'Which is cheaper?', a: 'XTSY publishes its dorm prices: from ₹400 a night. Zostel does not publish its Shillong dorm prices on its own website, so check its listing for your dates.' },
-    { q: 'Which has a women-only dorm?', a: 'XTSY has a 4-bed women-only dorm at ₹600 a night.' },
-    { q: 'Which is better for groups and pets?', a: 'XTSY takes groups of 6 to 60 (adults only, 18+) and welcomes cats and birds (dogs depending on breed and size). Zostel Shillong lists groups of up to 6 and no pets.' },
-    { q: 'Does XTSY arrange trips for groups?', a: 'Yes. XTSY offers private itineraries for your group. Check each package for its minimum group size and ask the desk to confirm availability for your dates.' },
-  ],
   '/guides/meghalaya-festivals': [
     { q: 'What is the most famous festival in Meghalaya?', a: 'Wangala, the Garo 100 Drums Festival near Tura, and Shad Suk Mynsiem, the Khasi spring dance in Shillong, are the best known. Behdienkhlam in Jowai is the biggest Pnar festival.' },
     { q: 'Which festival can I see from Shillong?', a: 'Shad Suk Mynsiem (usually April) is held in Shillong, the Nongkrem Dance (usually October or November) is at Smit nearby, and the Cherry Blossom Festival (usually November) takes place across the city.' },

@@ -1,4 +1,3 @@
-import { WaAnchor } from '@/components/WaAnchor';
 /**
  * /stays/best-hostel-in-shillong and /stays/budget-hostels-shillong — the Shillong stay hubs.
  * JSON-LD is rendered by the route head (server-side); this page shows the same
@@ -13,9 +12,10 @@ import { rooms, stayHubCopy, stayHubFaqs, type StayHubVariant } from '@/data/sta
 import { fromXtsy } from '@/lib/travel/routing';
 import { XTSY_MAPS_URL } from '@/data/siteSchemas';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { Photo, waLink, PhotoCaption } from '@/components/v2/primitives';
+import { Photo, PhotoCaption } from '@/components/v2/primitives';
 import { Reviews } from '@/components/v2/home/HomeReviews';
 import { BOOKING_URL } from '@/data/booking';
+import { StaysPortfolio } from '@/components/v2/StaysPortfolio';
 
 function Faq({ q, a }: { q: string; a: string }) {
   const [open, setOpen] = useState(false);
@@ -53,7 +53,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
   ];
 
   return (
-    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'We confirm availability on WhatsApp for dorms, private rooms and Experience by XTSY — book direct for the base rate.', bookTo: BOOKING_URL, bookLabel: 'Check availability' }}>
+    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'See live availability for dorms, private rooms and Experience by XTSY, and book direct.', bookTo: BOOKING_URL, bookLabel: 'Book now' }}>
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: c.h1 }]} />
       <section className={`${PAD} grid items-center gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
         <div className="flex flex-col gap-5 lg:col-span-7">
@@ -65,7 +65,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
           </div>
           <div className="flex flex-wrap gap-2">
             <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Book a stay</Link>
-            <WaAnchor href={waLink('Hi XTSY! I want to book a bed in Shillong. Dates: … Guests: …', 'stay')} className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-ink px-6 text-[15px] font-extrabold text-xt-ink hover:text-xt-ink">Book on WhatsApp</WaAnchor>
+            <Link to="/stays" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-ink px-6 text-[15px] font-extrabold text-xt-ink hover:text-xt-ink">All XTSY stays</Link>
           </div>
         </div>
         <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
@@ -114,7 +114,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         </div>
       </section>
 
-      {variant === 'hostels' && <HostelComparison />}
+      <StaysPortfolio heading="Stay with XTSY" />
 
       <Reviews hostel match={/./} badge="Hostel guest reviews" description="Guest experiences at XTSY Travellers Hostel, from Google, Airbnb and Agoda." />
 
@@ -148,53 +148,3 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
     </PageShell>
   );
 }
-
-/** Side-by-side of the two branded hostels in Shillong. Facts as publicly listed, October 2026. */
-const COMPARE: { label: string; xtsy: string; zostel: string }[] = [
-  { label: 'Area', xtsy: 'New Shillong Township, in the pines near IIM and NIFT; about 30 minutes by road from Police Bazaar', zostel: 'Golf Club area (Pine Villa, LumShyiap), about 2 km from the city centre' },
-  { label: 'Dorm beds', xtsy: '₹400 (8-bed), ₹500 (6-bed), ₹600 (4-bed women-only)', zostel: 'Mixed dorms; prices not published on its own website' },
-  { label: 'Private room', xtsy: 'King Room ₹2,400', zostel: 'Private rooms; deluxe room listed around ₹2,993 plus taxes on booking sites' },
-  { label: 'Women-only dorm', xtsy: 'Yes, 4 beds', zostel: 'Female dorm available' },
-  { label: 'Food', xtsy: 'TAB Bistro on site', zostel: 'In-house café; breakfast extra' },
-  { label: 'Check-in / check-out', xtsy: '12 PM / 11 AM', zostel: '1 PM / 10 AM' },
-  { label: 'Who can stay', xtsy: 'Adults only (18+); groups of 6–60 welcome; cats and birds welcome, dogs by breed and size', zostel: '18+ only, groups of up to 6, no pets' },
-  { label: 'Guest rating', xtsy: '4.7★ from 256 Google reviews', zostel: '7.3/10 on ixigo (481 reviews); 8.0/10 on Hostelworld (24)' },
-];
-
-function HostelComparison() {
-  return (
-    <section className={`${PAD} flex flex-col gap-5 pb-14`} aria-labelledby="compare-hostels">
-      <h2 id="compare-hostels" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">XTSY or Zostel Shillong? An honest comparison</h2>
-      <p className="m-0 max-w-3xl text-[15px] leading-relaxed text-xt-mute">
-        Shillong has two branded backpacker hostels. Both are good places to meet other travellers; they suit different trips.
-        We run XTSY, so we have kept this to facts each hostel lists publicly (checked October 2026). Check current prices before you book.
-      </p>
-      <div className="overflow-x-auto rounded-xl border border-xt-line">
-        <table className="w-full min-w-[560px] border-collapse text-left text-[14px]">
-          <thead>
-            <tr className="bg-xt-cream text-xt-ink">
-              <th scope="col" className="p-3 font-extrabold"> </th>
-              <th scope="col" className="p-3 font-extrabold">XTSY Travellers Hostel</th>
-              <th scope="col" className="p-3 font-extrabold">Zostel Shillong</th>
-            </tr>
-          </thead>
-          <tbody>
-            {COMPARE.map((r) => (
-              <tr key={r.label} className="border-t border-xt-line align-top">
-                <th scope="row" className="p-3 font-bold text-xt-ink">{r.label}</th>
-                <td className="p-3 text-xt-mute">{r.xtsy}</td>
-                <td className="p-3 text-xt-mute">{r.zostel}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <ul className="m-0 flex list-disc flex-col gap-2 pl-5 text-[15px] leading-relaxed text-xt-mute">
-        <li><strong className="text-xt-ink">Pick Zostel Shillong</strong> if you want to be closer to the city centre, need flexible cancellation, or already collect stays across Zostel's network.</li>
-        <li><strong className="text-xt-ink">Pick XTSY</strong> if you want the lowest published dorm price, a women-only dorm, a restaurant downstairs, an earlier check-in, quieter nights in the pines, or you are travelling as a bigger group or with a pet.</li>
-      </ul>
-      <p className="m-0 text-[15px] text-xt-mute">Planning to explore? <Link to="/tours" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Browse Meghalaya tour options</Link>.</p>
-    </section>
-  );
-}
-

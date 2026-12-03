@@ -15,7 +15,7 @@ import { BOOKING_URL } from '@/data/booking';
 const IntelligentSearchOverlay = lazy(() => import('@/components/IntelligentSearchOverlay'));
 
 export const MAIN_NAV = [
-  { to: '/stays/best-hostel-in-shillong', label: 'Stays' },
+  { to: '/stays', label: 'Stays' },
   { to: '/stays/experience-by-xtsy', label: 'Experience by XTSY' },
   { to: '/tours', label: 'Tours' },
   { to: '/tab-bistro', label: 'TAB Bistro' },

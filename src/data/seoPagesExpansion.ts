@@ -26,23 +26,6 @@ const waLink = (msg: string) => `https://wa.me/918837317070?text=${encodeURIComp
 // COMPETITOR CAPTURE PAGES (5)
 // ============================================================================
 const competitorPages: SEOPageData[] = [
-  mkPage('zostel-vs-xtsy-shillong', 'hostels', 'Hostel',
-    'Zostel vs XTSY Shillong — Honest Comparison 2026', 'Comparing Zostel Shillong with XTSY Travellers Hostel. See pricing, amenities, location & reviews. Find the best hostel in Shillong for your trip.',
-    'Zostel vs XTSY — Best Hostel in Shillong?', 'Searching for Zostel in Shillong? Compare it with XTSY Travellers Hostel — a Shillong backpacker stay rated 4.7★ from 256 Google reviews, dorms from ₹400, and an in-house restaurant.',
-    [
-      { heading: 'Price Comparison', content: 'XTSY offers competitive pricing with dorms starting at ₹400/night — among the lowest in Shillong. Our rates include free WiFi, hot water, kitchen access, and locker usage with zero hidden fees.', listItems: ['8-Bed Mixed Dorm: ₹400/night', '6-Bed Mixed Dorm: ₹500/night', 'Private Double Room: ₹2,400/night', 'Experience by XTSY: ₹4,999/night'] },
-      { heading: 'Location & Accessibility', content: 'XTSY is on Mawdiangdiang Road in New Shillong Township, near NIFT and IIM Shillong, a cab ride from Police Bazaar. Our location offers easy access to all major day trips — Cherrapunji (2hr), Dawki (3hr), Mawlynnong (2.5hr).' },
-      { heading: 'Guest Reviews Speak', content: 'XTSY maintains a 4.7★ rating on Google with 256 Google reviews. Guests consistently praise the hospitality, cleanliness, food at TAB Bistro, and the vibrant travel community.' },
-      { heading: 'Unique to XTSY', content: 'What sets XTSY apart:', listItems: ['In-house restaurant — TAB Bistro', '270° panoramic glasshouse room', 'Curated Meghalaya tour packages', 'Car & bike rental desk', 'Bonfire & community events'] },
-    ],
-    [
-      { question: 'Is XTSY better than Zostel in Shillong?', answer: 'XTSY is independently rated 4.7★ on Google with 256 Google reviews. We offer comparable dorm pricing, an in-house restaurant, and unique experiences like Experience by XTSY stay.' },
-      { question: 'Does XTSY have a female-only dorm?', answer: 'Yes, we have a dedicated 4-bed female-only dormitory with enhanced security, personal lockers, and attached bathroom.' },
-    ],
-    ['backpacker-hostel-shillong', 'budget-hostels-shillong', 'hostels-in-meghalaya'],
-    ['zostel shillong', 'zostel vs xtsy', 'zostel meghalaya', 'zostel prices shillong', 'best hostel shillong']
-  ),
-
   mkPage('isabella-hostel-vs-xtsy', 'hostels', 'Hostel',
     'Isabella Hostel vs XTSY Shillong — Compare 2026', 'Isabella Hostel vs XTSY Travellers Hostel Shillong. Compare price, location, amenities & reviews. Book the best backpacker hostel.',
     'Isabella Hostel vs XTSY — Which Is Better?', 'Deciding between Isabella Hostel and XTSY in Shillong? Here\'s an honest comparison to help you pick the right stay for your Meghalaya trip.',
@@ -53,7 +36,7 @@ const competitorPages: SEOPageData[] = [
     [
       { question: 'Which hostel is more affordable — Isabella or XTSY?', answer: 'XTSY dorms start at ₹400/night, making it one of the most affordable options in Shillong with premium amenities included.' },
     ],
-    ['zostel-vs-xtsy-shillong', 'backpacker-hostel-shillong', 'budget-hostels-shillong'],
+    ['backpacker-hostel-shillong', 'budget-hostels-shillong'],
     ['isabella hostel shillong', 'isabella vs xtsy', 'hostels in shillong comparison']
   ),
 
@@ -66,7 +49,7 @@ const competitorPages: SEOPageData[] = [
     [
       { question: 'Which is better — Stargaze or XTSY?', answer: 'XTSY is rated 4.7★ on Google and offers a more complete travel experience with in-house dining, tour packages, and rental services alongside great accommodation.' },
     ],
-    ['zostel-vs-xtsy-shillong', 'backpacker-hostel-shillong'],
+    ['backpacker-hostel-shillong'],
     ['stargaze hostel shillong', 'stargaze vs xtsy', 'best hostels shillong']
   ),
 
@@ -79,7 +62,7 @@ const competitorPages: SEOPageData[] = [
     [
       { question: 'Is XTSY better than Zion Backpackers?', answer: 'XTSY is rated 4.7★ on Google and offers additional services like an in-house restaurant, tour packages, and car rentals alongside great hostel accommodation.' },
     ],
-    ['zostel-vs-xtsy-shillong', 'backpacker-hostel-shillong'],
+    ['backpacker-hostel-shillong'],
     ['zion backpackers shillong', 'zion vs xtsy', 'shillong hostel comparison']
   ),
 ];
