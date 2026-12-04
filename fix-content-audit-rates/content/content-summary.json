@@ -1,0 +1,107 @@
+{
+ "site": "http://localhost:4174",
+ "pages": 666,
+ "pagesWithFindings": 12,
+ "siteFiles": {
+  "/robots.txt": {
+   "status": 200,
+   "bytes": 2938,
+   "blocksAIBots": false
+  },
+  "/llms.txt": {
+   "status": 200,
+   "bytes": 8265
+  },
+  "/llms-full.txt": {
+   "status": 200,
+   "bytes": 12816
+  }
+ },
+ "info": {
+  "info:check-in time seen": {
+   "12p": 49
+  },
+  "info:check-out time seen": {
+   "11a": 49,
+   "10p": 1,
+   "10a": 1
+  }
+ },
+ "rules": {
+  "seo:duplicate description": {
+   "pages": 6,
+   "examples": [
+    "/stays/campsite-dawki — 2 pages: riverside tents on the umngot at shnonpedeng, an xtsy franchise partner camp: fu",
+    "/stays/experience-by-xtsy — 2 pages: stay in a 270° panoramic glass suite for two in new shillong township, meghalaya",
+    "/book/campsite — 2 pages: riverside tents on the umngot at shnonpedeng, an xtsy franchise partner camp: fu",
+    "/xtsy-270 — 2 pages: stay in a 270° panoramic glass suite for two in new shillong township, meghalaya",
+    "/book/select — 2 pages: shillong, meghalaya",
+    "/book — 2 pages: shillong, meghalaya"
+   ]
+  },
+  "price:dorm \"from\" price": {
+   "pages": 6,
+   "examples": [
+    "/book/select — ₹650 — \",250 night Bed in 4 Bed Female Deluxe Dormitory One guest a bed From ₹650 night Bed in 6 Bed Mixed Dormitory One guest\"",
+    "/book/select — ₹550 — \"ed From ₹650 night Bed in 6 Bed Mixed Dormitory One guest a bed From ₹550 night Bed in 6 Bed Standard Dormitory One gu\"",
+    "/book/select — ₹500 — \"From ₹550 night Bed in 6 Bed Standard Dormitory One guest a bed From ₹500 night Bed in 8 Bed Mixed Dormitory One guest\"",
+    "/book — ₹650 — \",250 night Bed in 4 Bed Female Deluxe Dormitory One guest a bed From ₹650 night Bed in 6 Bed Mixed Dormitory One guest\"",
+    "/book — ₹550 — \"ed From ₹650 night Bed in 6 Bed Mixed Dormitory One guest a bed From ₹550 night Bed in 6 Bed Standard Dormitory One gu\"",
+    "/book — ₹500 — \"From ₹550 night Bed in 6 Bed Standard Dormitory One guest a bed From ₹500 night Bed in 8 Bed Mixed Dormitory One guest\""
+   ]
+  },
+  "rating:review count": {
+   "pages": 6,
+   "examples": [
+    "/book/select — 261 (expected 256) — \"XTSY Travellers Hostel 1 / 19 XTSY Travellers Hostel 4.7 Rated 4.7 out of 5 on Google, 261 Google reviews Shillong, Meghalaya \"",
+    "/book/select — 261 (expected 256) — \"way nestled in the pine-covered hills of New Shillong. 4.7 Rated 4.7 out of 5 on Google, 261 Google reviews Pay at the hotel Re\"",
+    "/book/select — 261 (expected 256) — \"ater Rooftop Garden Show all 9 amenities What guests say 4.7 Rated 4.7 out of 5 from 261 reviews on Google Read all reviews \"",
+    "/book — 261 (expected 256) — \"XTSY Travellers Hostel 1 / 19 XTSY Travellers Hostel 4.7 Rated 4.7 out of 5 on Google, 261 Google reviews Shillong, Meghalaya \"",
+    "/book — 261 (expected 256) — \"way nestled in the pine-covered hills of New Shillong. 4.7 Rated 4.7 out of 5 on Google, 261 Google reviews Pay at the hotel Re\"",
+    "/book — 261 (expected 256) — \"ater Rooftop Garden Show all 9 amenities What guests say 4.7 Rated 4.7 out of 5 from 261 reviews on Google Read all reviews \""
+   ]
+  },
+  "aeo:no FAQ or question headings": {
+   "pages": 3,
+   "examples": [
+    "/about/privacy-policy — ",
+    "/about/terms-of-service — ",
+    "/expeditions — "
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+   ]
+  },
+  "seo:description < 70 chars": {
+   "pages": 2,
+   "examples": [
+    "/book/select — Shillong, Meghalaya",
+    "/book — Shillong, Meghalaya"
+   ]
+  },
+  "seo:h1 count": {
+   "pages": 2,
+   "examples": [
+    "/book/select — 2: XTSY Travellers Hostel | XTSY Travellers Hostel",
+    "/book — 2: XTSY Travellers Hostel | XTSY Travellers Hostel"
+   ]
+  },
+  "schema:address": {
+   "pages": 2,
+   "examples": [
+    "/book/select — XTSY Travellers Hostel: {\"@type\":\"PostalAddress\",\"streetAddress\":\"Mawdiangdiang Road, Left from New Meghalaya Assembly, New Shillong Township, Shillong, Meghalaya\",\"addressLocality\":\"S",
+    "/book — XTSY Travellers Hostel: {\"@type\":\"PostalAddress\",\"streetAddress\":\"Mawdiangdiang Road, Left from New Meghalaya Assembly, New Shillong Township, Shillong, Meghalaya\",\"addressLocality\":\"S"
+   ]
+  },
+  "aeo:no concise answer paragraph under H1": {
+   "pages": 1,
+   "examples": [
+    "/about/xtsy-facts — 102"
+   ]
+  }
+ }
+}
