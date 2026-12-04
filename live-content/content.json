@@ -127,7 +127,7 @@
  {
   "url": "/about/faq",
   "status": 200,
-  "words": 1559,
+  "words": 1563,
   "findings": [],
   "seo": {
    "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
@@ -303,7 +303,7 @@
  {
   "url": "/about/safety-house-rules",
   "status": 200,
-  "words": 680,
+  "words": 684,
   "findings": [],
   "seo": {
    "title": "Hostel Safety & House Rules | XTSY",
@@ -407,12 +407,7 @@
   "url": "/about/xtsy-facts",
   "status": 200,
   "words": 949,
-  "findings": [
-   {
-    "rule": "aeo:no concise answer paragraph under H1",
-    "detail": "102"
-   }
-  ],
+  "findings": [],
   "seo": {
    "title": "XTSY Facts: Legal Name, Founder, Address & Policies | XTSY",
    "titleLen": 58,
@@ -444,7 +439,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 1,
-   "firstParagraphWords": 102,
+   "firstParagraphWords": 4,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
