@@ -178,7 +178,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
       },
       {
         heading: 'Where to stay near Umiam Lake',
-        body: `There is no need to find a stay right on the lake. Umiam is only 15 km from Shillong, so most travellers base themselves in the city and visit Umiam as a half-day trip. XTSY Travellers Hostel in Shillong is an affordable, well-located base — dorms from ${DORM_FROM}/night — with a travel desk that can arrange a cab to Umiam, Shillong Peak and Elephant Falls in a single circuit.`,
+        body: `There is no need to find a stay right on the lake. Umiam is only 15 km from Shillong, so most travellers base themselves in the city and visit Umiam as a half-day trip. XTSY Travellers Hostel in Shillong is a well-located base — dorms from ${DORM_FROM}/night — with a travel desk that can arrange a cab to Umiam, Shillong Peak and Elephant Falls in a single circuit.`,
       },
     ],
     extraFaqs: [
@@ -252,7 +252,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
       },
       {
         heading: 'Where to stay when visiting Elephant Falls',
-        body: `Elephant Falls is a short day trip, so it is best visited from a Shillong base rather than staying nearby. XTSY Travellers Hostel in Shillong is an affordable, central option — dorms from ${DORM_FROM}/night — and its travel desk can arrange a half-day cab circuit covering Elephant Falls, Shillong Peak and Umiam Lake in one go.`,
+        body: `Elephant Falls is a short day trip, so it is best visited from a Shillong base rather than staying nearby. XTSY Travellers Hostel in Shillong is a convenient base — dorms from ${DORM_FROM}/night — and its travel desk can arrange a half-day cab circuit covering Elephant Falls, Shillong Peak and Umiam Lake in one go.`,
       },
     ],
     extraFaqs: [

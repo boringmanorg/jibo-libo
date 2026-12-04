@@ -53,7 +53,7 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/budget-hostels-shillong",
-    "title": "Budget-Friendly Hostels in Shillong from ₹450 | XTSY",
+    "title": "Hostel Beds in Shillong from ₹450 | XTSY",
     "description": "XTSY dorm beds from ₹450, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up."
   },
   {
