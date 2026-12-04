@@ -7,8 +7,8 @@
 const MISFITS: { photo: RegExp; shows: string; notOn: RegExp; except?: RegExp }[] = [
   {
     // Sunset over a sea of clouds in the Khasi Hills.
-    photo: /xtsyvoyage-meghalaya-cover-image/,
-    shows: 'a general Meghalaya hill landscape',
+    photo: /xtsyvoyage-meghalaya-cover-image|vx-khasi-hills/,
+    shows: 'a general Meghalaya landscape',
     // Named attractions, other states and towns outside Meghalaya, and single activities.
     notOn: /^\/destinations\/.+\/.+|mizoram|manipur|tripura|agartala|aizawl|champhai|haflong|imphal|itanagar|jorhat|loktak|majuli|mokokchung|pasighat|reiek|tezpur|unakoti|ziro|kongthong|mawphlang|rainbow-falls|wei-sawdong|shillong-peak|cherry-blossom|kayaking|zip-lining|birdwatching|wari-chora|tura/,
   },
@@ -20,10 +20,10 @@ const MISFITS: { photo: RegExp; shows: string; notOn: RegExp; except?: RegExp }[
   },
   {
     // Tiger beside a safari jeep in Kaziranga.
-    photo: /xtsyvoyage-assam-cover-image/,
+    photo: /xtsyvoyage-assam-cover-image|sig-7n-guwahati-shillong-kaziranga-tour/,
     shows: 'a Kaziranga safari',
     notOn: /.*/,
-    except: /assam-(itinerary|trip|tour-packages)|kaziranga/,
+    except: /assam-(itinerary|trip|tour-packages)|kaziranga|guwahati-shillong-kaziranga/,
   },
   {
     // Games room at XTSY Travellers Hostel.
@@ -58,7 +58,7 @@ const MISFITS: { photo: RegExp; shows: string; notOn: RegExp; except?: RegExp }[
   },
   {
     // Motorbike in the snow at Bumla Pass, Arunachal Pradesh.
-    photo: /xtsyvoyage-bumla-pass-bike-expedition/,
+    photo: /xtsyvoyage-bumla-pass-bike-expedition|vx-bumla/,
     shows: 'Bumla Pass in Arunachal Pradesh',
     notOn: /^\/guides\/bike-trip-/,
     except: /arunachal|tawang|ziro/,

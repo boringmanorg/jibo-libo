@@ -172,7 +172,7 @@ const STEP_ONE_PROMOS: Promo[] = [
 
 const STEP_TWO_PROMOS: Promo[] = [
   {
-    kicker: 'Bike rental', title: 'Ride a Royal Enfield', img: IMG.bumla,
+    kicker: 'Bike rental', title: 'Ride a Royal Enfield', img: IMG.royalEnfield,
     line: 'Pick up a Royal Enfield for Meghalaya’s hill roads, with roadside support across Assam and Meghalaya.',
     price: `From ${inr(BIKE_FROM)} a day`, cta: 'See bikes', to: '/tours/xtsy-rentals',
   },

@@ -21,6 +21,7 @@ import { placesOf } from './programmaticSeo';
 import { CLUSTERS } from '@/lib/travel/places';
 import { travel, pointOfHub, pointOfPlace, type Point } from '@/lib/travel/routing';
 import { heroPhotoFits } from '@/data/heroPhotoFit';
+import { placePhotoFor } from '@/data/placePhotos';
 
 export interface GuideTransit {
   placeId: string;
@@ -78,9 +79,21 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     return to ? { status: 'redirect', to } : { status: 'missing' };
   }
   if (isThinSEOPage(model.page)) return { status: 'thin' };
-  const { page, hero } = model;
-  // A shared fallback photo that shows another place or subject is left off (owner, 4 Dec 2026).
-  const showHero = heroPhotoFits(`/guides/${page.slug}`, hero.src);
+  const { page } = model;
+  // The top photo shows what the heading names (owner, 4 Dec 2026). The owner's own photos (hostel,
+  // suite, TAB Bistro, Shnonpedeng camp) stay where they fit; otherwise the reviewed photo of the
+  // place or activity in the heading is used; a stand-in that shows something else is left off.
+  let hero = model.hero;
+  const own = /\/img\/o\/(xtsy-|shnonpedeng-)/.test(hero.src);
+  let showHero = heroPhotoFits(`/guides/${page.slug}`, hero.src);
+  if (!(own && showHero) && page.category !== 'rentals') {
+    const place = placePhotoFor(page.h1);
+    if (place && heroPhotoFits(`/guides/${page.slug}`, place.src)) {
+      hero = { src: place.src, srcSet: place.srcSet, w: place.w, h: place.h, alt: place.alt };
+      model.hero = hero;
+      showHero = true;
+    }
+  }
   const questions = rankedQuestionsFor(`/guides/${slug}`);
   if (questions) model.page = { ...page, faqs: questions.map(({ q, a }) => ({ question: q, answer: a })) };
   // Deeper sections/FAQs for the top guides, merged before the JSON-LD so both stay identical.

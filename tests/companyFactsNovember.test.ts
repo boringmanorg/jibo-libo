@@ -24,11 +24,10 @@ describe('Owner company corrections, 14 November 2026', () => {
 });
 
 describe('Missing photo coverage', () => {
-  it('returns a regional Meghalaya photo for Kynrem instead of a placeholder', () => {
+  it('shows a reviewed photo of Kynrem Falls itself (owner, 4 Dec 2026)', () => {
     const images = getDestinationImages('kynrem-falls');
-    expect(images.length).toBeGreaterThan(0);
-    expect(images[0].src).not.toContain('placeholder');
-    expect(images[0].alt).toContain('regional scene');
+    expect(images[0].src).toMatch(/\/img\/pl\/dest-kynrem-falls-/);
+    expect(images[0].alt).not.toContain('regional scene');
   });
   it('covers every named destination without claiming regional photos show the landmark', () => {
     expect(meghalayaDestinations.length).toBeGreaterThan(40);

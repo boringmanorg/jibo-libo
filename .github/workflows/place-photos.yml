@@ -1,0 +1,69 @@
+name: Place photos (reviewed, credited)
+
+# On a push to a photos/* or fix/place-photos branch: search Wikimedia Commons and Pexels for any
+# target in scripts/images/place-targets.ts not searched yet (plus ONLY_KEYS in
+# scripts/images/place-research.txt), publish numbered contact sheets to ci-screenshots/place/,
+# then download the reviewed picks in scripts/images/place-picks.json into public/img/pl.
+on:
+  push:
+    branches: [fix/place-photos]
+    paths: ['scripts/images/place-*', '.github/workflows/place-photos.yml']
+
+permissions:
+  contents: write
+
+concurrency: { group: place-photos, cancel-in-progress: false }
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout (plain git)
+        run: |
+          set -euo pipefail
+          git init -q .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --depth=1 origin "${GITHUB_REF_NAME}"
+          git checkout -q -B "${GITHUB_REF_NAME}" FETCH_HEAD
+      - name: Key
+        run: |
+          KEY="${{ secrets.PEXELS_API_KEY }}"
+          if [ -n "$KEY" ]; then echo "::add-mask::$KEY"; echo "PEXELS_API_KEY=$KEY" >> "$GITHUB_ENV"; fi
+      - name: Install Bun + sharp
+        run: |
+          curl -fsSL https://bun.sh/install | bash
+          echo "$HOME/.bun/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.bun/bin:$PATH"
+          mkdir -p /tmp/deps && cd /tmp/deps && bun init -y >/dev/null && bun add sharp@0.33.5 >/dev/null
+          ln -s /tmp/deps/node_modules "$GITHUB_WORKSPACE/node_modules"
+      - name: Candidates
+        run: |
+          set -euo pipefail
+          ONLY=""; [ -f scripts/images/place-research.txt ] && ONLY=$(tr '\n' ',' < scripts/images/place-research.txt)
+          ONLY_KEYS="$ONLY" bun scripts/images/place-photos.ts
+      - name: Apply picks
+        run: MODE=apply bun scripts/images/place-photos.ts
+      - name: Commit
+        run: |
+          set -euo pipefail
+          git config user.name xtsy-ci; git config user.email ci@xtsy.one
+          rm -f scripts/images/place-research.txt
+          git add -A scripts/images public/img/pl src/data/placePhotos.data.ts 2>/dev/null || true
+          git commit -q -m "Place photos: candidates and reviewed picks" || exit 0
+          git push -q origin "HEAD:${{ github.ref_name }}"
+      - name: Publish contact sheets
+        if: always()
+        run: |
+          set -euo pipefail
+          [ -d shots/place ] || exit 0
+          mkdir -p /tmp/pub && cd /tmp/pub
+          git init -q . && git config user.name xtsy-ci && git config user.email ci@xtsy.one
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch --depth=1 origin ci-screenshots 2>/dev/null; then git checkout -q FETCH_HEAD; else git checkout -q --orphan ci-screenshots; fi
+          rm -rf place && mkdir -p place && cp -r "$GITHUB_WORKSPACE/shots/place/." place/
+          git add -A && git commit -q -m "Place photo contact sheets" || exit 0
+          for i in 1 2 3 4 5; do git push -q origin HEAD:ci-screenshots && exit 0; git fetch -q --depth=1 origin ci-screenshots && git rebase -q FETCH_HEAD || true; sleep 5; done
+          exit 1

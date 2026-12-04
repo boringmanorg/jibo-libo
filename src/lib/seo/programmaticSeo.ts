@@ -87,7 +87,7 @@ export function heroFor(page: SEOPageData): Hero {
   else if (c === 'group-tours' || c === 'corporate') src = COVERS.groups;
   else if (c === 'weddings') src = COVERS.wedding;
   else if (c === 'workation') src = COVERS.workation;
-  else if (c === 'rentals') src = /bike|scooter|motorcycle/i.test(page.h1) ? IMG.bumla : RENTAL_VEHICLE_PHOTO.src || IMG.bumla;
+  else if (c === 'rentals') src = /bike|scooter|motorcycle/i.test(page.h1) ? IMG.royalEnfield : RENTAL_VEHICLE_PHOTO.src || IMG.bumla;
   else if (c === 'road-bike-trips') src = photoFor(page.h1, page.slug.replace(/-/g, ' ')) || IMG.bumla;
   else if (STAY_CATS.has(c)) {
     const town = townOf(page);

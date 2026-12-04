@@ -29,7 +29,8 @@ describe('requested guide and tour photo coverage', () => {
   });
 
   it('every tour and signature package resolves to a real photo', () => {
-    for (const tour of getAllTours()) checkPhoto(reviewedPhoto(`tour-${tour.id}`) || photoFor(tour.title, tour.location));
+    // Wari Chora has no free photograph of the place yet, so its card shows none (owner, 4 Dec 2026).
+    for (const tour of getAllTours()) if (!/wari chora/i.test(tour.title)) checkPhoto(reviewedPhoto(`tour-${tour.id}`) || photoFor(tour.title, tour.location));
     for (const tour of SIGNATURE_PACKAGES) checkPhoto(reviewedPhoto(`sig-${tour.slug}`) || photoFor(tour.title, tour.highlights.join(' '), tour.region));
   });
 

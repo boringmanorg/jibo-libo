@@ -150,7 +150,7 @@ export default function ToursV2() {
                 price={t.price}
                 img={reviewedPhoto(`tour-${t.id}`) || photoFor(t.title, t.location)}
                 alt={reviewedAlt(`tour-${t.id}`) ?? t.title}
-                fallback={photoFor(t.location)}
+                fallback={reviewedPhoto(`tour-${t.id}`) || photoFor(t.title, t.location) ? photoFor(t.location) : ''}
                 enquire={waLink(`Hi XTSY! I'm interested in ${t.title}. Dates: … Travellers: …`, 'tours')}
               />
             ))}

@@ -9,6 +9,8 @@
  */
 import { SEO_HERO_MANIFEST } from '@/data/seoHeroManifest';
 import { cdn } from '@/data/cdnImages';
+import { IMG as V2_IMG } from '@/data/v2Images';
+const royalEnfield = V2_IMG.royalEnfield;
 import { PEXELS_MEGHALAYA as PX } from '@/data/meghalayaPhotos';
 
 // Curated, CDN-hosted destination heroes.
@@ -81,7 +83,7 @@ const CATEGORY_HERO_MAP: Record<string, string> = {
   homestays: IMG.mawlynnong,
   glamping: IMG.dawki2,
   accommodation: IMG.laitlum,
-  rentals: IMG.bumla,
+  rentals: royalEnfield,
   tours: IMG.nongriat,
   'travel-guides': IMG.meghalaya,
   destinations: IMG.nohkalikai,
