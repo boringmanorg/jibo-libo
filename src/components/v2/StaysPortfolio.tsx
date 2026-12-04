@@ -31,7 +31,7 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
         <div className="flex flex-col gap-4 p-7 sm:p-10 lg:col-span-5">
           <span className="self-start rounded-full bg-xt-crimson px-3 py-1 text-[13px] font-extrabold text-white">Flagship travellers hostel</span>
           <h3 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">XTSY Travellers Hostel</h3>
-          <p className="m-0 text-[16px] leading-relaxed text-xt-fog">Mawdiangdiang Road, New Shillong Township, in the pines near IIM and NIFT Shillong. Rated 4.7★ from 256 Google reviews.</p>
+          <p className="m-0 text-[16px] leading-relaxed text-xt-fog">Mawdiangdiang Road, New Shillong Township, in the pines near IIM and NIFT Shillong. Rated 4.7★ from 261 Google reviews.</p>
           <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[15px]">
             <li>Dorm beds from {inr(lowestDormPrice())}, including a 4-bed female deluxe dorm</li>
             <li>King and Triple Rooms with Mountain View from {inr(roomPrice('king-double-room').now)}</li>

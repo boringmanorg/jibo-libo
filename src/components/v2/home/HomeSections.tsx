@@ -179,7 +179,7 @@ export function PrimeRail() {
     { t: 'Pet Friendly Stays', cat: 'PET TRAVEL', d: 'Cats and birds most welcome; dogs depending on breed and size.', price: 'Ask the desk', note: 'about any extra charges', img: COVERS.pet, to: '/stays/pet-friendly', tone: 'pine' as const },
     { t: 'Group Trips', cat: 'GROUPS OF 6–60', d: 'Whole-dorm stays, colleges, families and company offsites, with transport and TAB Bistro meals.', price: 'Per-person rates', note: 'quote in ~1 hour', img: COVERS.groups, to: '/stays/group-bookings-meghalaya', tone: 'sand' as const },
     { t: 'Female Travellers', cat: 'WOMEN SAFETY', d: 'Women-only dorm, secure lockers and female staff on call.', price: inr(roomPrice('4-bed-female-only-dorm').now), note: 'per bed / night', img: COVERS.women, to: '/stays/female-travellers', tone: 'crimson' as const },
-    { t: 'Work From Home', cat: 'DIGITAL NOMAD', d: 'Fibre Wi-Fi, a desk with a view and TAB Bistro downstairs.', price: 'Weekly plans', note: 'ask the desk', img: COVERS.workation, to: '/stays/workation', tone: 'slate' as const },
+    { t: 'Work From Home', cat: 'DIGITAL NOMAD', d: 'Stable business internet, a desk with a view and TAB Bistro downstairs.', price: 'Weekly plans', note: 'ask the desk', img: COVERS.workation, to: '/stays/workation', tone: 'slate' as const },
     { t: 'XTSY Rentals', cat: 'VEHICLE RENTAL', d: 'Cars and Royal Enfields, booked through trusted rental partners.', price: '₹1,300', note: 'per day onwards', img: IMG.royalEnfield, to: '/tours/xtsy-rentals', tone: 'crimson' as const },
   ];
   return (

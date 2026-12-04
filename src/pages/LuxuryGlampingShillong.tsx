@@ -151,7 +151,7 @@ const LuxuryGlampingShillong = memo(() => {
                 '270° panoramic glass walls',
                 'Queen-size bed with premium linens',
                 'Private ensuite bathroom with hot shower',
-                'Climate control (heating + cooling)',
+                'Air conditioning',
                 'Stable business internet',
                 'Blackout curtains for privacy',
                 'Welcome drink on arrival',

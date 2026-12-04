@@ -33,8 +33,12 @@ function Faq({ q, a }: { q: string; a: string }) {
 const ROOM_IMG: Record<string, string> = {
   '8-bed-mixed-dorm': first(ROOM_IMAGES['8-bed-mixed-dorm'] ?? IMG.mixedDorm),
   '6-bed-mixed-dorm': first(IMG.mixedDorm),
+  // Same bunks as the 6-bed mixed dorm; same photo until its own are uploaded (owner, 4 Dec 2026).
+  '6-bed-standard-dorm': first(IMG.mixedDorm),
   '4-bed-female-only-dorm': COVERS.women,
   'king-double-room': first(IMG.king),
+  // Same mountain-view room style as the King room; its cover photo (owner, 4 Dec 2026).
+  'triple-room': first(IMG.king),
   'xtsy-270': first(IMG.suite),
 };
 
@@ -95,7 +99,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <div className="flex flex-col gap-4">
           <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Why guests pick XTSY</h2>
           <ul className="m-0 grid list-none gap-2.5 p-0 sm:grid-cols-2">
-            {['4.7★ on Google (256 reviews)', 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Privacy curtain, locker and charging point at every bunk', 'TAB Bistro restaurant downstairs (breakfast 8:45 AM–12 PM, dinner 5–11 PM)', 'Pet-friendly: cats & birds; dogs by breed and size', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
+            {['4.7★ on Google (261 reviews)', 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Privacy curtain, locker and charging point at every bunk', 'TAB Bistro restaurant downstairs (breakfast 8:45 AM–12 PM, dinner 5–11 PM)', 'Pet-friendly: cats & birds; dogs by breed and size', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
               <li key={x} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {x}</li>
             ))}
           </ul>

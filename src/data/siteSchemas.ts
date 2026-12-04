@@ -54,8 +54,8 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.7",
-    ratingCount: "256",
-    reviewCount: "256",
+    ratingCount: "261",
+    reviewCount: "261",
     bestRating: "5",
   },
 };

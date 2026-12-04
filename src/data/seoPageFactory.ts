@@ -651,7 +651,7 @@ const workationLifeSection = (scope: string): SEOSection => ({
 });
 
 const workationFaqs = (scope: string, intentLabel: string): SEOFaq[] => [
-  { question: `Is ${scope} good for a workation?`, answer: `Yes — ${scope} offers cool weather, low cost of living and calm surroundings that suit remote work. XTSY adds verified fibre WiFi, ergonomic desks and quiet hours so you can work reliably. WhatsApp ${WA}.` },
+  { question: `Is ${scope} good for a workation?`, answer: `Yes — ${scope} offers cool weather, low cost of living and calm surroundings that suit remote work. XTSY adds stable business internet, desks and quiet hours so you can work reliably. WhatsApp ${WA}.` },
   { question: `Is the internet good enough for remote work in ${scope}?`, answer: `XTSY Travellers Hostel in New Shillong Township has stable business internet, so video calls and uploads stay steady through the day.` },
   { question: `What are the monthly workation rates in ${scope}?`, answer: `Long-stay rates are billed weekly or monthly with no hidden fees and drop the longer you stay. Share your dates on WhatsApp ${WA} for live monthly pricing.` },
   { question: `What is the minimum stay for a ${intentLabel} in ${scope}?`, answer: `Workation stays start from 7 nights, with discounted weekly and monthly rates for stays of a month or more. Flexible check-in and check-out on request.` },
@@ -756,8 +756,8 @@ export function buildWorkationPage(slug: string): SEOPageData {
   const scopeLabel = slugToLabel(scope);
   const intentLabel = slugToLabel(intent);
   const title = clamp(`${intentLabel} in ${scopeLabel} ${YEAR} – Long-Stay by XTSY`, 35, 60);
-  const metaDescription = clamp(`${intentLabel} stays in ${scopeLabel} for remote workers and digital nomads. Fast fibre WiFi, weekly housekeeping, monthly rates. WhatsApp ${WA}.`, 130, 160);
-  const quickAnswer = clamp(`XTSY offers ${intentLabel.toLowerCase()} stays in ${scopeLabel} with stable business internet, daily breakfast, weekly housekeeping and monthly rates for remote workers. WhatsApp ${WA} and we confirm availability.`, 40, 240);
+  const metaDescription = clamp(`${intentLabel} stays in ${scopeLabel} for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates. WhatsApp ${WA}.`, 130, 160);
+  const quickAnswer = clamp(`XTSY offers ${intentLabel.toLowerCase()} stays in ${scopeLabel} with stable business internet, breakfast from the TAB Bistro menu on weekly and monthly plans, and monthly rates for remote workers. WhatsApp ${WA} and we confirm availability.`, 40, 240);
 
   return buildPage({
     slug,
@@ -765,7 +765,7 @@ export function buildWorkationPage(slug: string): SEOPageData {
     title,
     metaDescription,
     h1: `${intentLabel} in ${scopeLabel}`,
-    intro: `XTSY runs purpose-built ${intentLabel.toLowerCase()} stays in ${scopeLabel} for remote workers, founders and digital nomads. Verified fibre WiFi, ergonomic desks, quiet hours and a community of long-stay guests — billed weekly or monthly with no hidden fees.`,
+    intro: `XTSY runs purpose-built ${intentLabel.toLowerCase()} stays in ${scopeLabel} for remote workers, founders and digital nomads. Stable business internet, desks, quiet hours and a community of long-stay guests — billed weekly or monthly with no hidden fees.`,
     sections: [
       workationInclusionsSection(scopeLabel),
       workationLifeSection(scopeLabel),
