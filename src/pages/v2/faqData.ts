@@ -30,7 +30,7 @@ export function buildTopics(): Topic[] {
       ['How much is it?', `${inr(suite.now)} a night (stay only, breakfast not included). Decoration for special occasions is ₹2,500, once per stay: ₹8,949 total for one night with decoration.`],
       ['Is it private?', 'Yes. The glass faces natural landscapes, not buildings, and there are blackout shades for total seclusion.'],
       ['Can I book it on OTAs?', 'Yes. Experience by XTSY is part of XTSY Travellers Hostel, so it is listed with our travel partners too. Booking on xtsy.one shows live availability. Book 2–3 weeks ahead in peak season, and at least 48 hours ahead for decoration.'],
-      ['Does it get hot in the day?', 'Daytime sun can warm any glass structure. The suite has climate control, blackout shades and cross ventilation.'],
+      ['Does it get hot in the day?', 'Daytime sun can warm any glass structure. The suite has air conditioning, blackout shades and cross ventilation.'],
     ] },
     { id: 'tours', n: 'Tours & rentals', q: [
       ['What are the must-see spots?', 'Living root bridges, Dawki’s clear Umngot river, Nohkalikai Falls and Mawlynnong village. We arrange guided trips to all of them.'],

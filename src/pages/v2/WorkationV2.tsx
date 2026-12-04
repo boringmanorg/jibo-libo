@@ -7,14 +7,19 @@ import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, PriceCards, StatRow, FaqList, PAD } from '@/components/v2/blocks';
 import { Photo, LiveDot, waLink } from '@/components/v2/primitives';
+import { menuSections } from '@/data/tabBistroMenu';
+import { BISTRO_BREAKFAST } from '@/data/tabBistroHours';
 
 const PLANS = [
-  // Owner, 3 Dec 2026: weekly and monthly plans keep breakfast; stays are otherwise room only.
-  { t: 'Weekly', total: 5400, nights: 7, inc: ['7 nights stay', 'Unlimited Wi-Fi', 'Co-working access', 'Breakfast included'] },
-  { t: 'Monthly', total: 22999, nights: 30, hot: true, inc: ['30 nights stay', 'Unlimited Wi-Fi', 'Common workspace', 'Breakfast included', 'Laundry service'] },
+  // Owner, 3 and 4 Dec 2026: weekly and monthly plans include breakfast, chosen from the TAB Bistro
+  // breakfast menu (shown below with its menu prices); stays are otherwise room only.
+  { t: 'Weekly', total: 5400, nights: 7, inc: ['7 nights stay', 'Unlimited Wi-Fi', 'Co-working access', 'Breakfast from the TAB Bistro menu'] },
+  { t: 'Monthly', total: 22999, nights: 30, hot: true, inc: ['30 nights stay', 'Unlimited Wi-Fi', 'Common workspace', 'Breakfast from the TAB Bistro menu', 'Laundry service'] },
   { t: 'Quarterly', total: 64999, nights: 90, inc: ['90 nights stay, room only', 'Unlimited Wi-Fi', 'Common workspace', 'Priority support', 'Storage space'] },
 ];
 const rupee = (n: number) => `₹${n.toLocaleString('en-IN')}`;
+/** The TAB Bistro breakfast menu, straight from the menu data so prices never drift. */
+const BREAKFAST_MENU = menuSections.find((s) => s.id === 'breakfast')?.categories ?? [];
 
 const FAQS = [
   { q: 'What is the internet like?', a: 'Stable business internet across the property, with power backup for cuts, so calls don’t drop.' },
@@ -60,6 +65,28 @@ export default function WorkationV2() {
               cta: <Btn to={wa(p.t.toLowerCase())} kind={p.hot ? 'primary' : 'outline'} className="w-full">Book {p.t}</Btn>,
             }))}
           />
+        </Section>
+
+        <Section id="breakfast">
+          <H2 eyebrow="Breakfast at TAB Bistro">Breakfast is on the plan.</H2>
+          <p className="m-0 mb-8 max-w-[720px] text-[17px] leading-relaxed text-xt-mute">
+            Weekly and monthly plans include breakfast every morning at TAB Bistro, served {BISTRO_BREAKFAST.label}. You choose from the bistro’s breakfast menu; the prices shown are its menu prices. The quarterly plan is room only, and breakfast there is ordered from the same menu.
+          </p>
+          <div className="grid gap-6 md:grid-cols-2">
+            {BREAKFAST_MENU.map((c) => (
+              <div key={c.title} className="rounded-[28px] bg-white p-7 sm:p-8">
+                <h3 className="m-0 mb-4 text-[20px] font-extrabold">{c.title}</h3>
+                <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
+                  {c.items.map((i) => (
+                    <li key={i.name} className="flex items-baseline justify-between gap-4 text-[16px]">
+                      <span>{i.name}</span>
+                      <span className="shrink-0 font-bold tabular-nums">{i.price}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
         </Section>
 
         <section className={`${PAD} grid gap-6 pb-16 md:grid-cols-2`}>

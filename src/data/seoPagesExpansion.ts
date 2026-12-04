@@ -30,7 +30,7 @@ const competitorPages: SEOPageData[] = [
     'Isabella Hostel vs XTSY Shillong — Compare 2026', 'Isabella Hostel vs XTSY Travellers Hostel Shillong. Compare price, location, amenities & reviews. Book the best backpacker hostel.',
     'Isabella Hostel vs XTSY — Which Is Better?', 'Deciding between Isabella Hostel and XTSY in Shillong? Here\'s an honest comparison to help you pick the right stay for your Meghalaya trip.',
     [
-      { heading: 'Why Choose XTSY', content: 'XTSY offers a complete travel ecosystem:', listItems: ['Dorms from ₹450 with privacy curtains', 'In-house TAB Bistro restaurant', 'Tour packages & rental desk', 'Experience by XTSY luxury option', '4.7★ Google rating, 256 Google reviews'] },
+      { heading: 'Why Choose XTSY', content: 'XTSY offers a complete travel ecosystem:', listItems: ['Dorms from ₹450 with privacy curtains', 'In-house TAB Bistro restaurant', 'Tour packages & rental desk', 'Experience by XTSY luxury option', '4.7★ Google rating, 261 Google reviews'] },
       { heading: 'Amenities Comparison', content: 'XTSY provides free WiFi, hot showers, common kitchen, luggage storage, and a social lounge — all included in the base price. Our in-house restaurant means you never need to go far for meals.' },
     ],
     [
@@ -44,7 +44,7 @@ const competitorPages: SEOPageData[] = [
     'Stargaze Hostel vs XTSY Shillong — Compare', 'Stargaze Hostel vs XTSY Shillong. Compare prices, reviews, amenities. Find the best hostel for your Meghalaya trip.',
     'Stargaze Hostel vs XTSY Shillong', 'Comparing Stargaze Hostel with XTSY Travellers Hostel in Shillong? Both offer unique experiences — here\'s what makes XTSY stand out.',
     [
-      { heading: 'XTSY Advantages', content: 'XTSY combines affordable stays with a complete travel platform:', listItems: ['Dorms from ₹450, private rooms from ₹2,600', 'TAB Bistro — in-house restaurant', 'Integrated tour & rental booking', 'Social events, bonfires & treks', '4.7★ on Google with 256 Google reviews'] },
+      { heading: 'XTSY Advantages', content: 'XTSY combines affordable stays with a complete travel platform:', listItems: ['Dorms from ₹450, private rooms from ₹2,600', 'TAB Bistro — in-house restaurant', 'Integrated tour & rental booking', 'Social events, bonfires & treks', '4.7★ on Google with 261 Google reviews'] },
     ],
     [
       { question: 'Which is better — Stargaze or XTSY?', answer: 'XTSY is rated 4.7★ on Google and offers a more complete travel experience with in-house dining, tour packages, and rental services alongside great accommodation.' },
@@ -57,7 +57,7 @@ const competitorPages: SEOPageData[] = [
     'Zion Backpackers vs XTSY Shillong — Compare', 'Zion Backpackers vs XTSY Travellers Hostel. Honest comparison of prices, amenities, and reviews for Shillong hostels.',
     'Zion Backpackers vs XTSY Shillong', 'Deciding between Zion Backpackers and XTSY? Compare the two most popular hostels in Shillong and make the right choice for your Meghalaya adventure.',
     [
-      { heading: 'Why Travelers Choose XTSY', content: 'XTSY is Shillong\'s top-rated backpacker hub:', listItems: ['4.7★ Google rating, 256 Google reviews', 'Dorms from ₹450/night', 'In-house restaurant & common kitchen', '270° panoramic glasshouse room', 'Integrated travel services'] },
+      { heading: 'Why Travelers Choose XTSY', content: 'XTSY is Shillong\'s top-rated backpacker hub:', listItems: ['4.7★ Google rating, 261 Google reviews', 'Dorms from ₹450/night', 'In-house restaurant & common kitchen', '270° panoramic glasshouse room', 'Integrated travel services'] },
     ],
     [
       { question: 'Is XTSY better than Zion Backpackers?', answer: 'XTSY is rated 4.7★ on Google and offers additional services like an in-house restaurant, tour packages, and car rentals alongside great hostel accommodation.' },
@@ -199,7 +199,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Best Travel Agency in Shillong', 'XTSY is Shillong\'s most trusted travel agency, offering end-to-end trip planning — from accommodation and transport to guided tours and curated experiences across Meghalaya.',
     [
       { heading: 'Our Services', content: 'Complete travel solutions:', listItems: ['Customized Meghalaya tour packages', 'Hotel & hostel bookings', 'Car & bike rentals', 'Airport/station transfers', 'Guided treks & adventure activities', 'Group & corporate travel planning'] },
-      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 256 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with our own hostel, restaurant, and transport fleet. Local expertise you can trust.' },
+      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 261 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with our own hostel, restaurant, and transport fleet. Local expertise you can trust.' },
       { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: ['3-Day Shillong Explorer — ₹8,999/person', '5-Day Meghalaya Circuit — ₹14,999/person', '7-Day Complete Meghalaya — ₹19,999/person', 'Custom packages available on request'] },
     ],
     [
@@ -231,7 +231,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Tour Operators in Shillong 2026 — Best Rated | XTSY', 'Find the best tour operators in Shillong. Customized packages, local expertise, 4.7★ rated. Book your Meghalaya tour with XTSY.',
     'Tour Operators in Shillong', 'XTSY is among Shillong\'s highest-rated tour operators, offering customized Meghalaya experiences. From budget backpacker tours to luxury getaways, we plan it all.',
     [
-      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['4.7★ Google rating with 256 Google reviews', 'Own hostel & restaurant in Shillong', 'Fleet of well-maintained vehicles', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
+      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['4.7★ Google rating with 261 Google reviews', 'Own hostel & restaurant in Shillong', 'Fleet of well-maintained vehicles', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
       { heading: 'Day Trips from Shillong', content: 'Popular day tours we organize:', listItems: ['Cherrapunji Day Trip — ₹2,500/person', 'Dawki & Mawlynnong — ₹2,800/person', 'Laitlum Canyon Trek — ₹1,500/person', 'Shillong City Tour — ₹1,200/person', 'Nongjrong Sunrise Trip — ₹3,000/person'] },
     ],
     [
@@ -379,7 +379,7 @@ const experiencePages: SEOPageData[] = [
 const accommodationExpansionPages: SEOPageData[] = [
   mkPage('stays-in-shillong', 'accommodation', 'LodgingBusiness',
     'Best Stays in Shillong 2026 — Budget to Luxury | XTSY', 'Find the best stays in Shillong. Hostels from ₹450, private rooms from ₹2,600, luxury glasshouse ₹5,400. All at XTSY Travellers Hostel.',
-    'Best Stays in Shillong', 'From budget dorms to luxury glasshouse — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 256 Google reviews, in New Shillong Township with in-house dining.',
+    'Best Stays in Shillong', 'From budget dorms to luxury glasshouse — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 261 Google reviews, in New Shillong Township with in-house dining.',
     [
       { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹450/night', '6-Bed Mixed Dorm — ₹550/night', '4-Bed Female-Only Dorm — ₹650/night', 'King Room with Mountain View — ₹2,600/night', 'Experience by XTSY — ₹5,400/night'] },
       { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, lounge access, luggage storage, and 24/7 reception. In-house TAB Bistro restaurant for meals.' },

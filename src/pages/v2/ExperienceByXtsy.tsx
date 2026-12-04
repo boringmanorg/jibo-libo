@@ -54,7 +54,7 @@ const FAQS = [
   { q: 'Where is Experience by XTSY?', a: 'At XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018, near NIFT Shillong and IIM Shillong.' },
   { q: 'How many guests can stay?', a: 'The suite is made for two: one queen bed, up to 2 guests.' },
   { q: 'Can you decorate the suite for an anniversary or proposal?', a: 'Yes. Add the decoration package when you book, ideally 48 hours ahead, and the team will set it up before you arrive.' },
-  { q: 'Does the glass suite get hot in the day?', a: 'Daytime sun can warm any glass structure. The suite has climate control, blackout shades and cross ventilation to keep it comfortable.' },
+  { q: 'Does the glass suite get hot in the day?', a: 'Daytime sun can warm any glass structure. The suite has air conditioning, blackout shades and cross ventilation to keep it comfortable.' },
   { q: 'How do I book?', a: 'Book Experience by XTSY on the XTSY booking page, which shows live availability for your dates. It is part of XTSY Travellers Hostel, so you may also find it on the travel sites we work with.' },
 ];
 
