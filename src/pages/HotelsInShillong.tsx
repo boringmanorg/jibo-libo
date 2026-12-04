@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -108,12 +109,14 @@ const HotelsInShillong = memo(() => {
       <main className="pt-20">
         <section className="py-16 md:py-20">
           <div className="container mx-auto px-4 max-w-5xl">
+            <HeroSplit>
             <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight">
               Best Hotels in Shillong — Budget to Luxury
             </h1>
             <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
               Looking for a hotel in Shillong? Compare budget, mid-range, and luxury options — with honest pricing and tips to get the best deal in Meghalaya's capital.
             </p>
+            </HeroSplit>
           </div>
         </section>
 

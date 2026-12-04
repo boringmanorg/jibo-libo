@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -14,11 +15,13 @@ const DestinationsIndex = () => (
         <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground mb-4">
           <Link to="/" className="hover:text-foreground">Home</Link> <span>/</span> <span>Destinations</span>
         </nav>
+        <HeroSplit>
         <h1 className="text-3xl md:text-5xl font-bold mb-4">Northeast India Destinations</h1>
         <p className="text-muted-foreground max-w-3xl mb-10">
           Explore all seven Northeast Indian states covered by XTSY — state guides, base towns and
           individual attractions, organised so you can plan a route rather than a single stop.
         </p>
+        </HeroSplit>
 
         <div className="grid gap-5 md:grid-cols-2">
           {NE_STATES.map(state => (

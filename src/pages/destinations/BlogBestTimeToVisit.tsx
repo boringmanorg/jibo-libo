@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -18,10 +19,12 @@ const BlogBestTimeToVisit = () => (
     <main className="pt-20">
       <div className="container mx-auto px-4 max-w-4xl py-12">
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' }, { label: 'Best Time to Visit' }]} />
+        <HeroSplit>
         <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">Best Time to Visit Meghalaya — Complete Month-by-Month Guide</h1>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Meghalaya's weather varies dramatically by season. The right timing can transform your trip — from crystal-clear rivers in winter to thundering waterfalls during monsoon. Here's everything you need to know to plan the perfect Meghalaya trip.
         </p>
+        </HeroSplit>
 
         <div className="mt-10 space-y-8">
           {[

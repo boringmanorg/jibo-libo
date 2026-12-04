@@ -49,7 +49,7 @@ function imagePreload(src: string, sizes: string): string {
  * A head preload for the largest photo of pages whose photo sits in the body with no preload of
  * its own, so it starts before the inline stylesheet's bytes. Same AVIF set and sizes as the <img>,
  * so the browser fetches it once.
- * - The photo band at the top of many guide pages (src/data/routeHeroes.ts).
+ * - The photo card beside the heading on many guide pages (src/data/routeHeroes.ts, RouteHeroCard).
  * - The first topic card on /guides (the largest thing on a phone's first screen).
  */
 export function routeHeroPreload(pathname: string): string {
@@ -59,7 +59,7 @@ export function routeHeroPreload(pathname: string): string {
     return first ? imagePreload(guideTopicPhoto(first.label).src, '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw') : '';
   }
   const hero = routeHero(path);
-  return hero ? imagePreload(hero.src, '100vw') : '';
+  return hero ? imagePreload(hero.src, '(max-width: 768px) 100vw, 45vw') : '';
 }
 
 /**

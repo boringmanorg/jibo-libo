@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -28,10 +29,12 @@ const ShillongTourPackage = () => {
             { label: 'Tour Packages', href: '/tours/meghalaya-tour-packages' },
             { label: 'Shillong Tour' },
           ]} />
+          <HeroSplit>
           <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">Shillong Tour Package 2026</h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
             The perfect 3-day introduction to Meghalaya's capital. Explore viewpoints, waterfalls, sacred forests, and canyons — all from the comfort of XTSY Hostel in Shillong.
           </p>
+          </HeroSplit>
 
           <div className="mt-8 bg-muted/30 rounded-2xl p-6 md:p-8">
             <h2 className="text-xl font-bold text-foreground flex items-center gap-2">

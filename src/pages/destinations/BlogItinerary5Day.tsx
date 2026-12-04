@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -19,8 +20,10 @@ const BlogItinerary5Day = () => (
     <main className="pt-20">
       <div className="container mx-auto px-4 max-w-4xl py-12">
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' }, { label: '5-Day Itinerary' }]} />
+        <HeroSplit>
         <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">5-Day Meghalaya Itinerary — The Complete Trip</h1>
         <p className="mt-4 text-muted-foreground">Covering Shillong, Cherrapunji, the Living Root Bridge trek, and Dawki — this is the definitive Meghalaya travel plan.</p>
+        </HeroSplit>
 
         <div className="mt-8 space-y-6">
           {[

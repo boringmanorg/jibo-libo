@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -163,18 +164,19 @@ const HostelNearMe = memo(() => {
         {/* Hero */}
         <section className="relative pt-28 pb-16 px-4 bg-gradient-to-br from-primary/10 via-background to-brand-ember/10">
           <div className="container mx-auto max-w-5xl text-center">
+            <HeroSplit className="md:text-left">
             <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary mb-4">
               <MapPin className="h-4 w-4" /> Mawdiangdiang Road, New Shillong Township
             </div>
             <h1 className="text-4xl md:text-6xl font-bold tracking-tight mb-4">
               Hostel Near Me in Shillong
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-6">
+            <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-6 md:mx-0">
               XTSY Travellers Hostel is on <strong>Mawdiangdiang Road, New Shillong Township</strong>, near
               NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University —
               a quiet, green base with TAB Bistro on site. Dorm beds from <strong>₹450</strong>, 4.7★ from 256 Google reviews.
             </p>
-            <div className="flex flex-wrap items-center justify-center gap-3">
+            <div className="flex flex-wrap items-center justify-center gap-3 md:justify-start">
               <Button size="lg" asChild>
                 <a
                   href="https://maps.google.com/maps?cid=8608608996389917352"
@@ -193,10 +195,11 @@ const HostelNearMe = memo(() => {
                 </a>
               </Button>
             </div>
-            <div className="mt-6 flex items-center justify-center gap-2 text-sm text-muted-foreground">
+            <div className="mt-6 flex items-center justify-center gap-2 text-sm md:justify-start text-muted-foreground">
               <Star className="h-4 w-4 fill-yellow-500 text-yellow-500" />
               <span>4.7 / 5 · 256 Google reviews</span>
             </div>
+            </HeroSplit>
           </div>
         </section>
 

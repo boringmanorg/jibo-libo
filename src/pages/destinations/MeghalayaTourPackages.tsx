@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -53,12 +54,14 @@ const MeghalayaTourPackages = () => {
             { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' },
             { label: 'Tour Packages' },
           ]} />
+          <HeroSplit>
           <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">
             Meghalaya Tour Packages 2026
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
             Curated tour packages combining stays at XTSY Hostel Shillong, guided tours to Meghalaya's best destinations, and dining at TAB Bistro. Everything included — just pack your bags.
           </p>
+          </HeroSplit>
           <p className="mt-4 text-muted-foreground max-w-3xl">
             Planning a Meghalaya adventure tour? Compare root bridge treks, Dawki river outings
             and Cherrapunji routes below. For longer adventure tours in Northeast India, browse{' '}

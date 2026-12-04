@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -106,12 +107,14 @@ const HomestaysInShillong = memo(() => {
       <main className="pt-20">
         <section className="py-16 md:py-20">
           <div className="container mx-auto px-4 max-w-5xl">
+            <HeroSplit>
             <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight">
               Best Homestays & Guest Houses in Shillong
             </h1>
             <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
               Experience Shillong like a local — stay in authentic Khasi homestays, cozy guest houses, or community hostels with home-cooked meals and cultural warmth.
             </p>
+            </HeroSplit>
           </div>
         </section>
 

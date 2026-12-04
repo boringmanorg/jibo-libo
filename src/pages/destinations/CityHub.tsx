@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -50,10 +51,12 @@ const CityHub = () => {
             <span>/</span> <span>{city.name}</span>
           </nav>
 
+          <HeroSplit>
           <h1 className="text-3xl md:text-5xl font-bold mb-4">
             Places to Visit in {city.name}, {state.name}
           </h1>
           <p className="text-muted-foreground max-w-3xl mb-10">{city.blurb}</p>
+          </HeroSplit>
 
           {nearby && (
             <section className="mb-12" aria-labelledby="nearby-adventures">

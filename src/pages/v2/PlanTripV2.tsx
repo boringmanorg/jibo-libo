@@ -4,6 +4,7 @@
  * (how far places are, where to stay) in plain HTML.
  */
 import SEOHead from '@/components/SEOHead';
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { PageShell, FaqList, PAD, Btn } from '@/components/v2/blocks';
 import { waLink } from '@/components/v2/primitives';
@@ -27,13 +28,15 @@ export default function PlanTripV2() {
         canonicalUrl="https://xtsy.one/tours/plan-trip-with-ai"
       />
       <PageShell bar={false} cta={{ title: 'Ready to plan?', sub: 'The XTSY desk plans trips on WhatsApp every day, 24/7.' }}>
-        <section className={`${PAD} grid gap-8 py-10 lg:grid-cols-12 lg:py-14`}>
-          <div className="flex flex-col gap-5 lg:col-span-4">
+        <section className={`${PAD} flex flex-col gap-8 py-10 lg:py-14`}>
+          <HeroSplit>
+          <div className="flex flex-col gap-5">
             <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Free · real drive times · one contact</div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:text-[88px]">Plan a trip</h1>
-            <p className="xt-in xt-d2 m-0 text-[17px] leading-relaxed text-xt-mute">Text the XTSY desk the way you’d text a friend: “6 days, Dawki and Cherrapunji, 4 of us in March”. We build a day-by-day plan, keep far-off places realistic and arrange stays, transport and guides.</p>
+            <p className="xt-in xt-d2 m-0 max-w-[560px] text-[17px] leading-relaxed text-xt-mute">Text the XTSY desk the way you’d text a friend: “6 days, Dawki and Cherrapunji, 4 of us in March”. We build a day-by-day plan, keep far-off places realistic and arrange stays, transport and guides.</p>
           </div>
-          <div className="flex flex-col justify-center gap-4 rounded-[28px] bg-xt-ink p-8 text-xt-paper lg:col-span-8">
+          </HeroSplit>
+          <div className="flex flex-col justify-center gap-4 rounded-[28px] bg-xt-ink p-8 text-xt-paper">
             <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[16px] font-bold">
               <li>✓ Knows Meghalaya and all eight Northeast states</li>
               <li>✓ Never squeezes a 10-hour drive into a day trip</li>
