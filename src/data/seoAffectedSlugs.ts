@@ -28,7 +28,6 @@ export const RECOVERY_FILTERED_OUT: ReadonlyArray<string> = [
   'guwahati-to-shillong-transport',
   'hospital-accommodation-shillong',
   // 'hostels-in-shillong' — MERGED → 301 to /stays/best-hostel-in-shillong (see RECOVERY_REDIRECTS)
-  'hotel-near-police-bazar',
   'hotels-in-shillong-available-now',
   'how-to-reach-cherrapunji',
   'how-to-reach-dawki',

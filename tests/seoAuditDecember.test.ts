@@ -134,3 +134,27 @@ describe('pages the owner removed on 4 Dec 2026', () => {
     for (const p of ALL_SEO_PAGES) for (const r of p.relatedSlugs) expect(REMOVED_GUIDES[r], `${p.slug} → ${r}`).toBeUndefined();
   });
 });
+
+describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 2026)', () => {
+  it('301s each merged page to a live page and keeps it out of sitemaps and page lists', async () => {
+    const { MERGED_GUIDES } = await import('@/data/removedPages');
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
+    const sitemaps = ['hostel', 'programmatic', 'guides'].map((n) => readFileSync(`public/sitemap-${n}.xml`, 'utf8')).join('');
+    for (const [slug, target] of Object.entries(MERGED_GUIDES)) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(target);
+      expect(live.has(slug), slug).toBe(false);
+      expect(sitemaps.includes(`/guides/${slug}<`), slug).toBe(false);
+      if (target.startsWith('/guides/')) expect(live.has(target.slice(8)), `${slug} → ${target}`).toBe(true);
+    }
+    expect(legacyRedirectTarget('/guides/hostel-in-kohima-tonight')).toBe('/destinations/nagaland/kohima');
+  });
+
+  it('keeps the Shillong last-minute pages and the merge targets (owner kept them)', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    for (const slug of ['homestay-in-shillong-last-minute', 'hostel-in-shillong-tonight', 'shillong-last-minute-stays', 'meghalaya-monsoon-travel-guide', 'stay-near-iim-shillong', 'stay-near-nehu', 'restaurant-near-iim-shillong']) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBeNull();
+    }
+  });
+});

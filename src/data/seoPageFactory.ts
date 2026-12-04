@@ -374,15 +374,15 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
   const away = !!inst.city && inst.city !== 'shillong';
   const intent = slug.replace(`-${inst.slug}`, '').replace(/-near$/, '');
   const intentLabel = slugToLabel(intent);
-  const title = seoTitle(`${intentLabel} ${inst.name}`);
-  const metaDescription = `${intentLabel} ${inst.name} — verified, budget-friendly with 24/7 check-in. Ideal for ${inst.type === 'medical' ? 'patient attendants and visitors' : 'students, parents and visitors'}. Instant WhatsApp booking.`;
+  const title = seoTitle(`${intentLabel} near ${inst.name}`);
+  const metaDescription = `${intentLabel} near ${inst.name}, with 24/7 check-in. Ideal for ${inst.type === 'medical' ? 'patient attendants and visitors' : 'students, parents and visitors'}. Instant WhatsApp booking.`;
 
   return buildPage({
     slug,
     category: inst.type === 'medical' ? 'hospitals' : 'accommodation',
     title,
     metaDescription,
-    h1: `${intentLabel} ${inst.name}`,
+    h1: `${intentLabel} near ${inst.name}`,
     intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY does not have its own stay there — our currently held properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. The XTSY desk can book a trusted partner stay near ${inst.name} on WhatsApp.` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted stay nearby — with 24/7 check-in, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
     sections: [
       {
