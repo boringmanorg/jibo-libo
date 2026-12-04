@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
- "pages": 636,
- "pagesWithFindings": 636,
+ "pages": 666,
+ "pagesWithFindings": 666,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -29,67 +29,67 @@
  },
  "rules": {
   "price:dorm \"from\" price": {
-   "pages": 2078,
+   "pages": 2207,
    "examples": [
     "/ — ₹450 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹450 /night · New Shillong Township, near IIM & N\"",
     "/ — ₹450 — \" Shillong · New Shillong Township XTSY Travellers Hostel Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,40\"",
     "/ — ₹450 — \" 4.7 Google rating 74 Tour packages 24/7 Travel support Dorms from ₹450 Experience by XTSY TAB Bistro Partner stays a\"",
     "/ — ₹450 — \"ortheast Workation Pet-friendly Women safe stays 30+ tours Dorms from ₹450 Experience by XTSY TAB Bistro Partner stays a\"",
-    "/tours — ₹450 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹450 /night · New Shillong Township, near IIM & N\"",
     "/stays/experience-by-xtsy — ₹450 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹450 /night · New Shillong Township, near IIM & N\"",
     "/about/faq — ₹450 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹450 /night · New Shillong Township, near IIM & N\"",
     "/about/faq — ₹450 — \"ook now Your stay, answered XTSY Travellers Hostel FAQs Dorms from ₹450. New Shillong Township. Check-in 12 PM · chec\"",
     "/about/faq — ₹450 — \"gle contact. What rooms do you have? + 6 and 8-bed mixed dorms from ₹450, a 4-bed female-only dorm (₹650), King Room p\"",
     "/about/faq — ₹450 — \"XTSY · Voyage by XTSY · Travel by XTSY Travel.Sleep.Binge Dorms from ₹450 a night Book a stay\"",
+    "/tours — ₹450 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹450 /night · New Shillong Township, near IIM & N\"",
     "/stays/workation — ₹450 — \"Skip to content Book direct with the XTSY desk · Dorm beds from ₹450 /night · New Shillong Township, near IIM & N\"",
     "/stays/workation — ₹450 — \"XTSY · Voyage by XTSY · Travel by XTSY Travel.Sleep.Binge Dorms from ₹450 a night Book a stay\""
    ]
   },
   "price:king/private room": {
-   "pages": 911,
+   "pages": 984,
    "examples": [
     "/ — ₹2600 — \"hillong Township XTSY Travellers Hostel Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,400 per night. Boo\"",
     "/ — ₹3250 — \"ew rooms from ₹2,600 King Room for two, or Triple Room for three at ₹3,250, with a view of the pines. Availability on\"",
     "/about/faq — ₹2600 — \"e dorm ₹650 per person per night. The King Room with Mountain View is ₹2,600 per night for up to two guests, and the Tri\"",
     "/about/pricing-cancellation-policy — ₹2600 — \"full nightly price, with no GST added: dorm beds from ₹450, King Room ₹2,600 and Experience by XTSY ₹5,400 (stay only). \"",
+    "/stays — ₹2600 — \"bed female deluxe dorm King and Triple Rooms with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,40\"",
+    "/stays — ₹2600 — \" ₹450 a night and there is a female-only dorm. Private rooms start at ₹2,600, and Experience by XTSY, the glass couple s\"",
     "/tours/plan-trip-with-ai — ₹2600 — \"m beds from ₹450, a women-only dorm, King Room with Mountain Views at ₹2,600 and Experience by XTSY, India’s Most Romant\"",
     "/tours/meghalaya-couple-tour-package — ₹2600 — \"e stay for couples at XTSY? Yes. The King Room with Mountain View is ₹2,600 a night. Experience by XTSY, a glass sky ro\"",
     "/guides/best-time-to-visit-meghalaya — ₹2600 — \"a night all year, with a women-only dorm at ₹650 and the King Room at ₹2,600. How many days do you need for Meghalaya? \"",
     "/tours/budget-trip-to-meghalaya — ₹2600 — \" XTSY dorm beds from ₹450. Private King Room with Mountain Views from ₹2,600. Budget homestays in villages from ₹500. F\"",
     "/tours/budget-trip-to-meghalaya — ₹2600 — \"omfortable base in Shillong — dorm beds from ₹450, private rooms from ₹2,600 . Book Hostel Online All Places to Visit \"",
-    "/stays/budget-hostels-shillong — ₹2600 — \"en-only, female staff on call, lockers. King Room with Mountain View ₹2,600 / night Private room for two with a view of\"",
-    "/stays/budget-hostels-shillong — ₹2600 — \"bed female deluxe dorm King and Triple Rooms with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,40\"",
-    "/stays/budget-hostels-shillong — ₹2600 — \"6-bed), the women-only dorm is ₹650, the King Room with Mountain View ₹2,600, and Experience by XTSY ₹5,400, all. Where\""
+    "/stays/budget-hostels-shillong — ₹2600 — \"en-only, female staff on call, lockers. King Room with Mountain View ₹2,600 / night Private room for two with a view of\""
    ]
   },
   "schema:address": {
-   "pages": 639,
+   "pages": 669,
    "examples": [
     "/ — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
-    "/tours — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
     "/stays/experience-by-xtsy — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
     "/about/faq — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
+    "/tours — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
     "/stays/workation — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
+    "/tab-bistro — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
     "/tours/xtsy-rentals — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
-    "/about — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
-    "/about/safety-house-rules — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
+    "/stays/campsite-dawki — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
+    "/stays/campsite-dawki — Shnonpedeng Riverside Camping by XTSY: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Shnonpedeng\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}",
     "/about/xtsy-facts — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
     "/about/xtsy-facts — XTSY: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
-    "/stays/female-travellers — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}",
-    "/about/privacy-policy — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}"
+    "/about/terms-of-service — XTSY Ventures Private Limited: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Coimbatore\",\"addressRegion\":\"Tamil Nadu\",\"addressCountry\":\"IN\"}"
    ]
   },
   "rating:review count": {
-   "pages": 510,
+   "pages": 546,
    "examples": [
-    "/about — 256 (expected 252) — \" travel partners. How highly rated is XTSY? + XTSY Travellers Hostel is rated 4.7★ from 256 Google reviews and has hosted 11,116\"",
-    "/about/xtsy-facts — 256 (expected 252) — \"ings email booking@xtsy.one Policy & admin email admin@xtsy.one Google rating 4.7★ from 256 reviews Check-in / check-out 11:00 \"",
     "/tab-bistro — 34 (expected 142) — \"o by XTSY and XTSY Travellers Hostel guests on Google, word for word. 4.7 on Google from 34 reviews · TAB Bistro by XTSY Read gu\"",
+    "/about/xtsy-facts — 256 (expected 252) — \"ings email booking@xtsy.one Policy & admin email admin@xtsy.one Google rating 4.7★ from 256 reviews Check-in / check-out 12:00 \"",
+    "/about — 256 (expected 252) — \" travel partners. How highly rated is XTSY? + XTSY Travellers Hostel is rated 4.7★ from 256 Google reviews and has hosted 11,116\"",
+    "/stays — 256 (expected 252) — \"ang Road, New Shillong Township, in the pines near IIM and NIFT Shillong. Rated 4.7★ from 256 Google reviews. Dorm beds from ₹450\"",
     "/stays/budget-hostels-shillong — 256 (expected 252) — \"dates; check-in 12 PM, check-out strictly 11 AM. Why guests pick XTSY ✓ 4.7★ on Google (256 reviews) ✓ NEITA 2025 nominee — Bes\"",
     "/stays/budget-hostels-shillong — 256 (expected 252) — \"ang Road, New Shillong Township, in the pines near IIM and NIFT Shillong. Rated 4.7★ from 256 Google reviews. Dorm beds from ₹450\"",
     "/stays/budget-hostels-shillong — 256 (expected 252) — \"s · pet-friendly · workation · group bookings Hostel guest reviews 4.7 on Google from 256 reviews Guest experiences at XTSY T\"",
     "/stays/budget-hostels-shillong — 256 (expected 252) — \"s Hostel in New Shillong Township is one of the best-rated hostels in Shillong (4.7★ from 256 Google reviews). Dorms start at ₹450\"",
-    "/stays — 256 (expected 252) — \"ang Road, New Shillong Township, in the pines near IIM and NIFT Shillong. Rated 4.7★ from 256 Google reviews. Dorm beds from ₹450\"",
     "/stays/best-hostel-in-shillong — 256 (expected 252) — \"lers a top pick in Shillong is XTSY Travellers Hostel in New Shillong Township (4.7★ from 256 Google reviews): dorms from ₹450, a \"",
     "/stays/best-hostel-in-shillong — 256 (expected 252) — \" Hostel FAQs: booking, facilities and arrival . Why guests pick XTSY ✓ 4.7★ on Google (256 reviews) ✓ NEITA 2025 nominee — Bes\"",
     "/stays/best-hostel-in-shillong — 256 (expected 252) — \"ang Road, New Shillong Township, in the pines near IIM and NIFT Shillong. Rated 4.7★ from 256 Google reviews. Dorm beds from ₹450\"",
@@ -97,41 +97,41 @@
    ]
   },
   "guests:count": {
-   "pages": 419,
+   "pages": 449,
    "examples": [
     "/ — 11,116 — \" XTSY desk about any additional charges. Plan a stay with your pet → 11,116 Happy guests 4.7 Google rating 74 Tour pa\"",
     "/about — 11,116 — \"ell designed and worth talking about. Photo: XTSY Travellers Hostel 11,116 Happy guests 4.7 Google rating (256) 9.4 \"",
     "/about — 11,116 — \"ravellers Hostel is rated 4.7★ from 256 Google reviews and has hosted 11,116 guests. TAB Bistro by XTSY has its own Goog\"",
+    "/guides/budget-stay-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
     "/guides/shillong-dormitory — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
     "/guides/hostel-near-police-bazar-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
-    "/guides/budget-stay-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
-    "/guides/couples-hostel-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
-    "/guides/solo-travel-hostel-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
     "/guides/group-stay-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
     "/guides/long-stay-hostel-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
+    "/guides/couples-hostel-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
     "/guides/homestay-in-cherrapunji — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
-    "/guides/homestay-in-dawki — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+    "/guides/solo-travel-hostel-shillong — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\"",
+    "/guides/homestay-shillong-city — 11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
    ]
   },
   "price:Experience by XTSY": {
-   "pages": 103,
+   "pages": 115,
    "examples": [
     "/ — ₹5400 — \"llers Hostel Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,400 per night. Book now Explore Northeast Ind\"",
     "/ — ₹5400 — \"t from ₹450 Book Female dorm tonight ₹650 Book Experience by XTSY ₹5,400 was ₹9,999 Book Expeditions · motorbike &\"",
     "/stays/experience-by-xtsy — ₹5400 — \"age by XTSY · Travel by XTSY Travel.Sleep.Binge Experience by XTSY · ₹5,400 a night Book a stay\"",
     "/about/faq — ₹5400 — \"250 for up to three. Breakfast is not included. Experience by XTSY is ₹5,400 per night, stay only. Where is New Shillon\"",
     "/about/pricing-cancellation-policy — ₹5400 — \"T added: dorm beds from ₹450, King Room ₹2,600 and Experience by XTSY ₹5,400 (stay only). Breakfast and the online payme\"",
+    "/stays — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\"",
+    "/stays — ₹5400 — \"s start at ₹2,600, and Experience by XTSY, the glass couple suite, is ₹5,400 a night. Staying by the river at Dawki Sh\"",
     "/stays/budget-hostels-shillong — ₹5400 — \"for three with a view of the pines. Experience by XTSY (glass suite) ₹5,400 / night India’s Most Romantic Couple En-sui\"",
     "/stays/budget-hostels-shillong — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\"",
     "/stays/budget-hostels-shillong — ₹5400 — \"₹650, the King Room with Mountain View ₹2,600, and Experience by XTSY ₹5,400, all. Where is XTSY Travellers Hostel? + \"",
-    "/stays — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\"",
     "/stays/best-hostel-in-shillong — ₹5400 — \"for three with a view of the pines. Experience by XTSY (glass suite) ₹5,400 / night India’s Most Romantic Couple En-sui\"",
-    "/stays/best-hostel-in-shillong — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\"",
-    "/stays/best-hostel-in-shillong — ₹5400 — \"₹650, the King Room with Mountain View ₹2,600, and Experience by XTSY ₹5,400, all. Where is XTSY Travellers Hostel? + \""
+    "/stays/best-hostel-in-shillong — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\""
    ]
   },
   "price:female dorm": {
-   "pages": 36,
+   "pages": 37,
    "examples": [
     "/ — ₹650 — \"ooking engine. Dorm bed tonight from ₹450 Book Female dorm tonight ₹650 Book Experience by XTSY ₹5,400 was ₹9,999 \"",
     "/about/faq — ₹650 — \"500, in the 6-bed mixed dorm ₹550 and in the 4-bed female deluxe dorm ₹650 per person per night. The King Room with Moun\"",
@@ -139,12 +139,12 @@
     "/about/faq — ₹650 — \" Is it safe for solo women? + XTSY offers a 4-bed women-only dorm at ₹650 per bed per night, with secure access, person\"",
     "/about/safety-house-rules — ₹650 — \"y concern. Travelling solo as a woman? Our 4-bed women-only dorm is ₹650 per bed per night. Secure dorm access, person\"",
     "/stays/female-travellers — ₹650 — \"ty of women exploring the Northeast together. Book the female dorm · ₹650 Speak to our team Your safety, our priority\"",
+    "/stays/female-travellers — ₹650 — \" the airport. Booking the female dorm The 4-bed female-only dorm is ₹650 a night. Book it online like any other room; \"",
     "/stays/female-travellers — ₹650 — \"ity. A safe base for your solo trip. Book the 4-bed female dorm for ₹650 a night, or message our team with any questio\"",
     "/stays/female-travellers — ₹650 — \"Voyage by XTSY · Travel by XTSY Travel.Sleep.Binge Women-only dorm · ₹650 a night Book a stay\"",
     "/guides/best-time-to-visit-meghalaya — ₹650 — \", dorm beds start at ₹450 a night all year, with a women-only dorm at ₹650 and the King Room at ₹2,600. How many days d\"",
     "/tours/budget-trip-to-meghalaya — ₹650 — \" costs ₹450 a night and a 6-bed dorm ₹550. A 4-bed women-only dorm is ₹650. How can I save on transport? Use shared ta\"",
-    "/stays/budget-hostels-shillong — ₹650 — \"ain, locker and charging point. Women can pick the women-only dorm at ₹650. You save more by booking direct on xtsy.one \"",
-    "/stays/budget-hostels-shillong — ₹650 — \"— a favourite with backpackers. Bed in 4 Bed Female Deluxe Dormitory ₹650 / night Women-only, female staff on call, loc\""
+    "/stays/budget-hostels-shillong — ₹650 — \"ain, locker and charging point. Women can pick the women-only dorm at ₹650. You save more by booking direct on xtsy.one \""
    ]
   },
   "rating:value": {
@@ -199,19 +199,18 @@
    "examples": [
     "/stays/experience-by-xtsy — 2 pages: stay in a 270° panoramic glass suite for two in new shillong township, meghalaya",
     "/stays/campsite-dawki — 2 pages: riverside tents on the umngot at shnonpedeng, an xtsy franchise partner camp: fu",
-    "/xtsy-270 — 2 pages: stay in a 270° panoramic glass suite for two in new shillong township, meghalaya",
     "/book/campsite — 2 pages: riverside tents on the umngot at shnonpedeng, an xtsy franchise partner camp: fu",
-    "/book/select — 2 pages: shillong, meghalaya",
-    "/book — 2 pages: shillong, meghalaya"
+    "/xtsy-270 — 2 pages: stay in a 270° panoramic glass suite for two in new shillong township, meghalaya",
+    "/book — 2 pages: shillong, meghalaya",
+    "/book/select — 2 pages: shillong, meghalaya"
    ]
   },
   "aeo:no FAQ or question headings": {
-   "pages": 4,
+   "pages": 3,
    "examples": [
-    "/about/privacy-policy — ",
-    "/expeditions — ",
     "/about/terms-of-service — ",
-    "/stays — "
+    "/expeditions — ",
+    "/about/privacy-policy — "
    ]
   },
   "schema:aggregateRating": {
@@ -228,32 +227,18 @@
     "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
-  "seo:title > 60 chars": {
-   "pages": 2,
-   "examples": [
-    "/guides/meghalaya-waterfalls — 67: Waterfalls in Meghalaya: Nohkalikai, Seven Sisters & Elephant Falls",
-    "/stays — 74: XTSY Stays: Flagship Hostel in Shillong, Riverside Camping & Partner Stays"
-   ]
-  },
-  "seo:description > 160 chars": {
-   "pages": 2,
-   "examples": [
-    "/tours/plan-trip-with-ai — 170: Plan a trip to Shillong, Meghalaya and Northeast India with the XTSY desk: day-by-day plan…",
-    "/stays — 185: XTSY Travellers Hostel, our flagship travellers hostel in New Shillong Township; Shnonpede…"
-   ]
-  },
   "seo:description < 70 chars": {
    "pages": 2,
    "examples": [
-    "/book/select — Shillong, Meghalaya",
-    "/book — Shillong, Meghalaya"
+    "/book — Shillong, Meghalaya",
+    "/book/select — Shillong, Meghalaya"
    ]
   },
   "seo:h1 count": {
    "pages": 2,
    "examples": [
-    "/book/select — 2: XTSY Travellers Hostel | XTSY Travellers Hostel",
-    "/book — 2: XTSY Travellers Hostel | XTSY Travellers Hostel"
+    "/book — 2: XTSY Travellers Hostel | XTSY Travellers Hostel",
+    "/book/select — 2: XTSY Travellers Hostel | XTSY Travellers Hostel"
    ]
   },
   "aeo:no concise answer paragraph under H1": {
