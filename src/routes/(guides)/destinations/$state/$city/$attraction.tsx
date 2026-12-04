@@ -21,8 +21,10 @@ export const Route = createFileRoute("/(guides)/destinations/$state/$city/$attra
       const cityShort = (city?.name ?? '').replace(/\s*\(.*?\)\s*/g, '').trim();
       const title = fitTitle([
         dest?.seoTitle ?? '',
-        `${place}, ${cityShort || 'Meghalaya'} — Timings & How to Reach`,
-        `${place}, ${cityShort || 'Meghalaya'}: How to Reach & Timings`,
+        // Promise only what the page gives: distance, best time and tips (not timings it lacks).
+        `${place}, ${cityShort || 'Meghalaya'}: Distance, Best Time & Tips`,
+        `${place}: Distance, Best Time & How to Reach`,
+        `${place}, ${cityShort || 'Meghalaya'}: Best Time & How to Reach`,
         `${place}, ${cityShort || 'Meghalaya'} — Travel Guide`,
         `${place}, Meghalaya — Travel Guide`,
         `${place} — Travel Guide`,
@@ -30,7 +32,7 @@ export const Route = createFileRoute("/(guides)/destinations/$state/$city/$attra
       const description =
         dest?.seoDescription ??
         dest?.shortDescription ??
-        `Visit ${place} near ${where}: best time to go, how to reach, entry details and nearby stops, plus budget stays from XTSY.`;
+        `Visit ${place} near ${where}: best time to go, how to reach, nearby stops and where to stay with XTSY in New Shillong.`;
   
       return buildRouteHead({
         path: `/destinations/${params.state}/${params.city}/${params.attraction}`,
