@@ -2623,5 +2623,51 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Phawngpui_national_park.jpg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "couple-meghalaya-1": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/couple-meghalaya-1-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/couple-meghalaya-1-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/couple-meghalaya-1-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/couple-meghalaya-1-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/couple-meghalaya-1-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/couple-meghalaya-1-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/couple-meghalaya-1-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/couple-meghalaya-1-1280.avif"
+   ]
+  ],
+  "alt": "A couple setting off for the double-decker root bridge, Meghalaya",
+  "by": "Wann Majaw",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Village_Vibes.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
  }
 };
