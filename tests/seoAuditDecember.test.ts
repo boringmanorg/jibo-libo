@@ -64,3 +64,10 @@ describe('check-in times match ZimmerStack', () => {
     }
   });
 });
+
+describe('no page text gives the old check-in or check-out time', () => {
+  it('has no 11:00 check-in or 10 AM check-out in guide copy', () => {
+    const s = readFileSync('src/data/seoPages.ts', 'utf8');
+    expect(s).not.toMatch(/check-in is 11:00|check-out 10:00|check out[^.]{0,30}by 10 ?AM/i);
+  });
+});
