@@ -51,6 +51,60 @@ export const REMOVED_GUIDES: Record<string, string> = {
   'group-tour-package-mawlynnong': TOURS,
 };
 
+/**
+ * SEO plan step 3 (owner approved, 5 Dec 2026): near-identical pages merged into one strong page.
+ * Each 301s to the page that covers the same search; nothing else changes on the target.
+ */
+const MONSOON = '/guides/meghalaya-monsoon-travel-guide';
+const hub = (state: string, city?: string) => `/destinations/${state}${city ? `/${city}` : ''}`;
+export const MERGED_GUIDES: Record<string, string> = {
+  // Monsoon pages were 80–90% the same text. Meghalaya towns go to the Meghalaya monsoon guide,
+  // other Northeast towns to their own town page (which carries the best-season notes).
+  ...Object.fromEntries(['shillong', 'cherrapunji', 'mawlynnong', 'dawki', 'mawsynram', 'jowai', 'tura', 'shnongpdeng', 'nongjrong'].map((t) => [`monsoon-in-${t}`, MONSOON])),
+  'monsoon-in-guwahati': hub('assam', 'guwahati'),
+  'monsoon-in-kaziranga': hub('assam', 'kaziranga'),
+  'monsoon-in-majuli': hub('assam', 'majuli'),
+  'monsoon-in-jorhat': hub('assam', 'jorhat'),
+  'monsoon-in-tezpur': hub('assam'),
+  'monsoon-in-haflong': hub('assam'),
+  'monsoon-in-tawang': hub('arunachal-pradesh', 'tawang'),
+  'monsoon-in-ziro': hub('arunachal-pradesh', 'ziro'),
+  'monsoon-in-itanagar': hub('arunachal-pradesh', 'itanagar'),
+  'monsoon-in-bomdila': hub('arunachal-pradesh'),
+  'monsoon-in-pasighat': hub('arunachal-pradesh'),
+  'monsoon-in-kohima': hub('nagaland', 'kohima'),
+  'monsoon-in-dzukou-valley': hub('nagaland', 'kohima'),
+  'monsoon-in-mokokchung': hub('nagaland', 'mokokchung'),
+  'monsoon-in-imphal': hub('manipur', 'imphal'),
+  'monsoon-in-loktak-lake': hub('manipur', 'loktak'),
+  'monsoon-in-aizawl': hub('mizoram', 'aizawl'),
+  'monsoon-in-reiek': hub('mizoram', 'reiek'),
+  'monsoon-in-champhai': hub('mizoram'),
+  'monsoon-in-agartala': hub('tripura', 'agartala'),
+  'monsoon-in-unakoti': hub('tripura', 'unakoti'),
+  // Near-institution pages: the same page under six names.
+  ...Object.fromEntries(['hostel', 'hotel', 'accommodation', 'student-accommodation', 'parent-stay'].flatMap((k) => [
+    [`${k}-near-iim-shillong`, '/guides/stay-near-iim-shillong'],
+    [`${k}-near-nehu`, '/guides/stay-near-nehu'],
+    [`${k}-near-nift-shillong`, '/guides/stay-near-nift-shillong'],
+  ])),
+  'budget-stay-near-neigrims': '/guides/stay-near-neigrims',
+  // No Guwahati stay pages for now (owner, 5 Dec 2026): XTSY has no beds there.
+  ...Object.fromEntries([
+    'hostel-near-iit-guwahati', 'accommodation-near-iit-guwahati', 'student-accommodation-near-iit-guwahati', 'parent-stay-near-iit-guwahati',
+    'best-hostel-in-guwahati', 'hostel-near-guwahati-airport', 'best-guesthouse-in-guwahati', 'guesthouse-near-guwahati-airport',
+  ].map((s) => [s, STAYS])),
+  'hotel-near-police-bazar': '/guides/hostel-near-police-bazar-shillong',
+};
+
+/**
+ * "Hostel/homestay/glamping/hotel in <town> today / tonight / … / last minute" for towns where XTSY
+ * has no beds were already noindex; they now 301 to the town page. Shillong ones stay (owner kept them).
+ */
+const TIME_VARIANT_ELSEWHERE = /^(hostel|homestay|glamping|hotel|guesthouse)s?-in-(cherrapunji|guwahati|kohima|imphal)-(today|tonight|this-weekend|tomorrow|last-minute|now)$/;
+const TOWN_HUB: Record<string, string> = { cherrapunji: hub('meghalaya', 'cherrapunji'), guwahati: STAYS, kohima: hub('nagaland', 'kohima'), imphal: hub('manipur', 'imphal') };
+const timeVariantTarget = (slug: string) => { const m = slug.match(TIME_VARIANT_ELSEWHERE); return m ? TOWN_HUB[m[2]] : null; };
+
 /** Other removed addresses: XTSY takes no partner-stay listing enquiries (owner, 4 Dec 2026). */
 export const REMOVED_PATHS: Record<string, string> = {
   '/stays/partner-stays': STAYS,
@@ -59,7 +113,8 @@ export const REMOVED_PATHS: Record<string, string> = {
 /** All group-tour guides are retired, including variants not listed above. */
 const GROUP_TOUR = /^(large-)?group-tour(-package)?(-|$)/;
 
-export const isRemovedGuide = (slug: string) => slug in REMOVED_GUIDES || GROUP_TOUR.test(slug);
+export const isRemovedGuide = (slug: string) => slug in REMOVED_GUIDES || slug in MERGED_GUIDES || GROUP_TOUR.test(slug) || TIME_VARIANT_ELSEWHERE.test(slug);
 
 /** Where a removed guide's address now goes, or null. */
-export const removedGuideTarget = (slug: string): string | null => REMOVED_GUIDES[slug] ?? (GROUP_TOUR.test(slug) ? TOURS : null);
+export const removedGuideTarget = (slug: string): string | null =>
+  REMOVED_GUIDES[slug] ?? MERGED_GUIDES[slug] ?? (GROUP_TOUR.test(slug) ? TOURS : null) ?? timeVariantTarget(slug);

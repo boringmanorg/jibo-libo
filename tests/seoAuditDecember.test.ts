@@ -145,5 +145,40 @@ describe('best hostel page carries quotable facts (SEO plan, 5 Dec 2026)', () =>
     expect(facts['Check-in / check-out']).toBe('12 PM / 11 AM');
     const graph = (stayHubSchema('hostels')[0] as { '@graph': { '@type': string }[] })['@graph'];
     expect(graph.map((n) => n['@type'])).toContain('Hostel');
+
+describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 2026)', () => {
+  it('301s each merged page to a live page and keeps it out of sitemaps and page lists', async () => {
+    const { MERGED_GUIDES } = await import('@/data/removedPages');
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
+    const sitemaps = ['hostel', 'programmatic', 'guides'].map((n) => readFileSync(`public/sitemap-${n}.xml`, 'utf8')).join('');
+    for (const [slug, target] of Object.entries(MERGED_GUIDES)) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(target);
+      expect(live.has(slug), slug).toBe(false);
+      expect(sitemaps.includes(`/guides/${slug}<`), slug).toBe(false);
+      if (target.startsWith('/guides/')) expect(live.has(target.slice(8)), `${slug} → ${target}`).toBe(true);
+    }
+    expect(legacyRedirectTarget('/guides/hostel-in-kohima-tonight')).toBe('/destinations/nagaland/kohima');
+  });
+
+  it('keeps the Shillong last-minute pages and the merge targets (owner kept them)', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    for (const slug of ['homestay-in-shillong-last-minute', 'hostel-in-shillong-tonight', 'shillong-last-minute-stays', 'meghalaya-monsoon-travel-guide', 'stay-near-iim-shillong', 'stay-near-nehu', 'restaurant-near-iim-shillong']) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBeNull();
+    }
+  });
+});
+
+describe('no Guwahati stay pages for now (owner, 5 Dec 2026)', () => {
+  it('sends every Guwahati stay page to /stays and the Guwahati town guide names no stay there', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const stayWord = /(hostel|hotel|homestay|guesthouse|glamping|stay|accommodation)/;
+    expect(ALL_SEO_PAGES.filter((p) => /guwahati/.test(p.slug) && stayWord.test(p.slug) && !/guwahati-to-/.test(p.slug)).map((p) => p.slug)).toEqual([]);
+    for (const slug of ['hostel-near-iit-guwahati', 'best-hostel-in-guwahati', 'guesthouse-in-guwahati-tonight', 'hostel-in-guwahati-today']) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe('/stays');
+    }
+    expect(CITY_GUIDES['assam/guwahati'].stay).not.toMatch(/partner|hotel in Guwahati/i);
   });
 });

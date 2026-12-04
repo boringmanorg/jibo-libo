@@ -74,7 +74,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     gettingThere: 'Guwahati has the Northeast\'s busiest airport and its main railway station. Shillong is about 3 hours away by road, so most Meghalaya trips start here.',
     bestTime: 'October to April is dry and pleasant. The Kamakhya temple shuts for the three days of the Ambubachi Mela each June, when crowds are at their largest.',
     howLong: 'One day covers Kamakhya temple on Nilachal Hill, the ferry to Umananda island and an evening on the Brahmaputra.',
-    stay: PARTNER('hotel in Guwahati') + ' Or continue to Shillong the same day and stay at ' + HOSTEL + '.',
+    stay: 'Most travellers continue to Shillong the same day, about 3 hours by road, and stay at ' + HOSTEL + '.',
   },
   'assam/kaziranga': {
     gettingThere: 'Kohora, the main gate of Kaziranga, is about 200 km east of Guwahati, roughly 4 to 5 hours by road. Jorhat airport is about 2 hours away on the other side.',
