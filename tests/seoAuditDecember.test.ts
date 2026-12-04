@@ -191,7 +191,7 @@ describe('XTSY has no stays or stay partners outside New Shillong and the Shnonp
   it('no page offers a partner stay', async () => {
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     expect(ALL_SEO_PAGES.filter((p) => PARTNER_STAY.test(JSON.stringify(p))).map((p) => p.slug)).toEqual([]);
-    for (const f of ['src/components/v2/SiteFooter.tsx', 'src/components/v2/home/HomeSections.tsx', 'src/components/v2/StaysPortfolio.tsx', 'src/pages/v2/StaysV2.tsx', 'src/pages/v2/AboutV2.tsx', 'src/pages/v2/TourDetailV2.tsx', 'src/pages/v2/DestinationV2.tsx', 'src/pages/destinations/CityHub.tsx', 'src/lib/travel/places.ts', 'src/lib/travel/planner.ts', 'src/data/cityGuides.ts', 'src/data/brandFacts.ts']) {
+    for (const f of ['src/components/v2/SiteFooter.tsx', 'src/components/v2/home/HomeSections.tsx', 'src/components/v2/StaysPortfolio.tsx', 'src/pages/v2/StaysV2.tsx', 'src/pages/v2/AboutV2.tsx', 'src/pages/v2/TourDetailV2.tsx', 'src/pages/v2/DestinationV2.tsx', 'src/pages/destinations/CityHub.tsx', 'src/lib/travel/places.ts', 'src/lib/travel/planner.ts', 'src/data/cityGuides.ts', 'src/data/brandFacts.ts', 'public/llms.txt', 'public/llms-full.txt']) {
       expect(readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, ''), f).not.toMatch(PARTNER_STAY);
     }
   });
