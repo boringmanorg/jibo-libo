@@ -24,6 +24,8 @@ export const REMOVED_GUIDES: Record<string, string> = {
   'homestay-in-mawlynnong': STAYS,
   'homestay-shillong-city': STAYS,
   'stay-near-iit-guwahati': STAYS,
+  'hotel-near-iit-guwahati': STAYS,
+  'homestay-near-guwahati-airport': STAYS,
   'best-glamping-in-cherrapunji': STAYS,
   'best-glamping-in-guwahati': STAYS,
   'glamping-near-guwahati-airport': STAYS,
