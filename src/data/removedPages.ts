@@ -89,9 +89,11 @@ export const MERGED_GUIDES: Record<string, string> = {
     [`${k}-near-nift-shillong`, '/guides/stay-near-nift-shillong'],
   ])),
   'budget-stay-near-neigrims': '/guides/stay-near-neigrims',
-  'accommodation-near-iit-guwahati': '/guides/hostel-near-iit-guwahati',
-  'student-accommodation-near-iit-guwahati': '/guides/hostel-near-iit-guwahati',
-  'parent-stay-near-iit-guwahati': '/guides/hostel-near-iit-guwahati',
+  // No Guwahati stay pages for now (owner, 5 Dec 2026): XTSY has no beds there.
+  ...Object.fromEntries([
+    'hostel-near-iit-guwahati', 'accommodation-near-iit-guwahati', 'student-accommodation-near-iit-guwahati', 'parent-stay-near-iit-guwahati',
+    'best-hostel-in-guwahati', 'hostel-near-guwahati-airport', 'best-guesthouse-in-guwahati', 'guesthouse-near-guwahati-airport',
+  ].map((s) => [s, STAYS])),
   'hotel-near-police-bazar': '/guides/hostel-near-police-bazar-shillong',
 };
 
@@ -99,8 +101,8 @@ export const MERGED_GUIDES: Record<string, string> = {
  * "Hostel/homestay/glamping/hotel in <town> today / tonight / … / last minute" for towns where XTSY
  * has no beds were already noindex; they now 301 to the town page. Shillong ones stay (owner kept them).
  */
-const TIME_VARIANT_ELSEWHERE = /^(hostel|homestay|glamping|hotel)s?-in-(cherrapunji|guwahati|kohima|imphal)-(today|tonight|this-weekend|tomorrow|last-minute|now)$/;
-const TOWN_HUB: Record<string, string> = { cherrapunji: hub('meghalaya', 'cherrapunji'), guwahati: hub('assam', 'guwahati'), kohima: hub('nagaland', 'kohima'), imphal: hub('manipur', 'imphal') };
+const TIME_VARIANT_ELSEWHERE = /^(hostel|homestay|glamping|hotel|guesthouse)s?-in-(cherrapunji|guwahati|kohima|imphal)-(today|tonight|this-weekend|tomorrow|last-minute|now)$/;
+const TOWN_HUB: Record<string, string> = { cherrapunji: hub('meghalaya', 'cherrapunji'), guwahati: STAYS, kohima: hub('nagaland', 'kohima'), imphal: hub('manipur', 'imphal') };
 const timeVariantTarget = (slug: string) => { const m = slug.match(TIME_VARIANT_ELSEWHERE); return m ? TOWN_HUB[m[2]] : null; };
 
 /** Other removed addresses: XTSY takes no partner-stay listing enquiries (owner, 4 Dec 2026). */

@@ -158,3 +158,16 @@ describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 202
     }
   });
 });
+
+describe('no Guwahati stay pages for now (owner, 5 Dec 2026)', () => {
+  it('sends every Guwahati stay page to /stays and the Guwahati town guide names no stay there', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const stayWord = /(hostel|hotel|homestay|guesthouse|glamping|stay|accommodation)/;
+    expect(ALL_SEO_PAGES.filter((p) => /guwahati/.test(p.slug) && stayWord.test(p.slug) && !/guwahati-to-/.test(p.slug)).map((p) => p.slug)).toEqual([]);
+    for (const slug of ['hostel-near-iit-guwahati', 'best-hostel-in-guwahati', 'guesthouse-in-guwahati-tonight', 'hostel-in-guwahati-today']) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe('/stays');
+    }
+    expect(CITY_GUIDES['assam/guwahati'].stay).not.toMatch(/partner|hotel in Guwahati/i);
+  });
+});
