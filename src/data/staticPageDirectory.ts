@@ -168,7 +168,7 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/guides/meghalaya-waterfalls",
-    "title": "Meghalaya Waterfalls: Nohkalikai & More | XTSY",
+    "title": "Waterfalls in Meghalaya: Nohkalikai, Seven Sisters & More",
     "description": "The major Meghalaya waterfalls ranked by height and access: Nohkalikai, Seven Sisters, Elephant Falls and Krang Suri, with best season and entry details."
   },
   {
@@ -183,8 +183,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays",
-    "title": "XTSY Stays: Flagship Hostel in Shillong, Riverside Camping & Partner Stays",
-    "description": "XTSY Travellers Hostel, our flagship travellers hostel in New Shillong Township; Shnonpedeng Riverside Camping by XTSY on the Umngot; and partner stays coming to Cherrapunji and beyond."
+    "title": "XTSY Stays: Shillong Hostel, Riverside Camp & Partner Stays",
+    "description": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY on the Umngot, and partner stays coming to Cherrapunji and beyond."
   },
   {
     "path": "/stays/partner-stays",
