@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-BObnk1md.js",
-      "totalBytes": 728342,
-      "mappedBytes": 715018,
-      "unmappedBytes": 13172,
+      "bundleName": ".output/public/assets/index-VHAIR2y3.js",
+      "totalBytes": 729744,
+      "mappedBytes": 716396,
+      "unmappedBytes": 13196,
       "eolBytes": 152,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -12,13 +12,13 @@
           "size": 3463
         },
         "[no source]": {
-          "size": 10820
+          "size": 10829
         },
         "../../../node_modules/scheduler/index.js": {
           "size": 14
         },
         "../../../node_modules/react-dom/cjs/react-dom-client.production.js": {
-          "size": 203295
+          "size": 203280
         },
         "../../../node_modules/react-dom/client.js": {
           "size": 210
@@ -66,7 +66,7 @@
           "size": 19453
         },
         "../../../node_modules/seroval/dist/index.js": {
-          "size": 24815
+          "size": 24810
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/ssr/serializer/makeSerovalPlugin.js": {
           "size": 314
@@ -177,10 +177,10 @@
           "size": 68
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/router.js": {
-          "size": 65
+          "size": 64
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/RouterProvider.js": {
-          "size": 323
+          "size": 324
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/Asset.js": {
           "size": 1976
@@ -210,10 +210,10 @@
           "size": 403
         },
         "../../../node_modules/@tanstack/query-core/build/modern/utils.js": {
-          "size": 3145
+          "size": 3144
         },
         "../../../node_modules/@tanstack/query-core/build/modern/environmentManager.js": {
-          "size": 26
+          "size": 25
         },
         "../../../node_modules/@tanstack/query-core/build/modern/subscribable.js": {
           "size": 277
@@ -222,34 +222,34 @@
           "size": 695
         },
         "../../../node_modules/@tanstack/query-core/build/modern/notifyManager.js": {
-          "size": 370
+          "size": 375
         },
         "../../../node_modules/@tanstack/query-core/build/modern/onlineManager.js": {
           "size": 616
         },
         "../../../node_modules/@tanstack/query-core/build/modern/retryer.js": {
-          "size": 1234
+          "size": 1233
         },
         "../../../node_modules/@tanstack/query-core/build/modern/removable.js": {
-          "size": 315
+          "size": 314
         },
         "../../../node_modules/@tanstack/query-core/build/modern/infiniteQueryBehavior.js": {
-          "size": 1240
+          "size": 1239
         },
         "../../../node_modules/@tanstack/query-core/build/modern/query.js": {
-          "size": 6430
+          "size": 6431
         },
         "../../../node_modules/@tanstack/query-core/build/modern/mutation.js": {
-          "size": 3409
+          "size": 3410
         },
         "../../../node_modules/@tanstack/query-core/build/modern/mutationCache.js": {
-          "size": 1439
+          "size": 1442
         },
         "../../../node_modules/@tanstack/query-core/build/modern/queryCache.js": {
-          "size": 996
+          "size": 1000
         },
         "../../../node_modules/@tanstack/query-core/build/modern/queryClient.js": {
-          "size": 4329
+          "size": 4335
         },
         "../../../src/lib/analytics/isSynthetic.ts": {
           "size": 439
@@ -279,13 +279,13 @@
           "size": 1153
         },
         "../../../node_modules/@radix-ui/react-collection/dist/index.mjs": {
-          "size": 8346
+          "size": 8341
         },
         "../../../node_modules/@radix-ui/react-visually-hidden/dist/index.mjs": {
           "size": 359
         },
         "../../../node_modules/@radix-ui/react-toast/dist/index.mjs": {
-          "size": 11145
+          "size": 11175
         },
         "../../../node_modules/class-variance-authority/dist/index.mjs": {
           "size": 594
@@ -333,7 +333,7 @@
           "size": 183
         },
         "../../../src/components/ui/toast.tsx": {
-          "size": 2649
+          "size": 2651
         },
         "../../../src/components/ui/toaster.tsx": {
           "size": 316
@@ -489,7 +489,7 @@
           "size": 1857
         },
         "../../../src/data/siteSchemas.ts": {
-          "size": 3094
+          "size": 3116
         },
         "../../../src/routes/index.tsx": {
           "size": 704
@@ -687,7 +687,7 @@
           "size": 383
         },
         "../../../src/data/stayHub.ts": {
-          "size": 6919
+          "size": 8201
         },
         "../../../src/routes/(stays)/stays/best-hostel-in-shillong.tsx": {
           "size": 377
@@ -828,13 +828,13 @@
           "size": 800
         },
         "../../../src/routes/(guides)/destinations/$state/$city/$attraction.tsx": {
-          "size": 1381
+          "size": 1424
         },
         "../../../src/routeTree.gen.ts": {
           "size": 10558
         },
         "../../../src/router.tsx": {
-          "size": 624
+          "size": 623
         },
         "../../../node_modules/@tanstack/start-client-core/dist/esm/client/hydrateStart.js": {
           "size": 475
@@ -843,7 +843,7 @@
           "size": 57
         },
         "../../../node_modules/@tanstack/react-start-client/dist/esm/StartClient.js": {
-          "size": 101
+          "size": 102
         },
         "../../../node_modules/@tanstack/react-start/dist/plugin/default-entry/client.tsx": {
           "size": 109
@@ -852,7 +852,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 13172
+          "size": 13196
         },
         "[EOLs]": {
           "size": 152

@@ -22,27 +22,27 @@
    "12p": 41
   },
   "info:check-out time seen": {
-   "11a": 43,
-   "10p": 1
+   "10p": 1,
+   "11a": 43
   }
  },
  "rules": {
   "seo:duplicate description": {
    "pages": 6,
    "examples": [
-    "/guides/budget-stay-in-shillong-tomorrow — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes",
     "/guides/budget-stay-in-shillong-today — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes",
+    "/guides/budget-stay-in-shillong-tomorrow — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes",
     "/guides/budget-stay-in-shillong-tonight — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes",
     "/guides/budget-stay-in-shillong-this-weekend — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes",
-    "/guides/budget-stay-in-shillong-last-minute — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes",
-    "/guides/budget-stay-in-shillong-now — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes"
+    "/guides/budget-stay-in-shillong-now — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes",
+    "/guides/budget-stay-in-shillong-last-minute — 6 pages: book a budget-friendly stay in shillong. availability confirmed on whatsapp, bes"
    ]
   },
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/privacy-policy — ",
     "/about/terms-of-service — ",
+    "/about/privacy-policy — ",
     "/expeditions — "
    ]
   },

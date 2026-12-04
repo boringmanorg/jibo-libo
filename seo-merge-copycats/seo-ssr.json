@@ -27,8 +27,8 @@
  {
   "route": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "title": "Hostel in New Shillong: Dorms &amp; Private Rooms | XTSY",
-  "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, a 4-bed women-only dorm, King Room with Mountain Views and TAB Bistro. Book direct online.",
+  "title": "Hostel in Shillong: Dorms from ₹450, 4.7★ Google | XTSY",
+  "description": "XTSY Travellers Hostel, New Shillong Township: dormitory beds from ₹450, a women-only dorm, private rooms with mountain views and TAB Bistro. Book direct.",
   "canonical": "https://xtsy.one/stays/best-hostel-in-shillong",
   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
   "h1": "Hostels in Shillong",
@@ -43,12 +43,16 @@
    "ItemList",
    "ListItem",
    "Offer",
+   "Hostel",
+   "LocationFeatureSpecification",
+   "GeoCoordinates",
+   "AggregateRating",
    "FAQPage",
    "Question",
    "Answer",
    "BreadcrumbList"
   ],
-  "words": 2235,
+  "words": 2522,
   "preload": 2
  },
  {
