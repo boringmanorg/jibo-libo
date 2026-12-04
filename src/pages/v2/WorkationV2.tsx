@@ -91,8 +91,8 @@ export default function WorkationV2() {
 
         <section className={`${PAD} grid gap-6 pb-16 md:grid-cols-2`}>
           {[
-            { t: 'The workspace', bg: '#EFE6DA', items: ['Dedicated co-working', 'Private meeting rooms', 'Ergonomic workstations', 'Mountain-view desks', 'Quiet and team zones', 'Printing and scanning'] },
-            { t: 'Life around work', bg: '#E4E7EE', items: ['Coffee and tea all day', 'Weekly networking nights', 'Daily housekeeping', 'Laundry service', 'Secure lockers', 'Flexible check-in and out'] },
+            { t: 'The workspace', bg: '#EFE6DA', items: ['Dedicated co-working', 'Mountain-view desks', 'Quiet and team zones', 'Printing and scanning'] },
+            { t: 'Life around work', bg: '#E4E7EE', items: ['Daily housekeeping', 'Laundry service', 'Secure lockers', 'Flexible check-in and out'] },
           ].map((b) => (
             <div key={b.t} className="xt-reveal flex flex-col gap-5 rounded-[28px] p-8 sm:p-10" style={{ background: b.bg }}>
               <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[48px]">{b.t}</h2>

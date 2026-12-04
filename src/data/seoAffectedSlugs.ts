@@ -92,7 +92,6 @@ export const RECOVERY_LIVE_PAGES: ReadonlyArray<string> = [
   'hostel-near-police-bazar-shillong',
   'hostels-in-meghalaya',
   'hostels-in-shillong-today',
-  'isabella-hostel-vs-xtsy',
   'khasi-food-guide',
   'long-stay-hostel-shillong',
   'luxury-resorts-for-couples-shillong',
@@ -111,7 +110,6 @@ export const RECOVERY_LIVE_PAGES: ReadonlyArray<string> = [
   'shillong-tour-package-2-days',
   'shillong-weekend-trip',
   'solo-travel-hostel-shillong',
-  'stargaze-hostel-vs-xtsy',
   'stays-in-shillong',
   'street-food-police-bazar',
   'tour-operators-meghalaya',
@@ -120,7 +118,6 @@ export const RECOVERY_LIVE_PAGES: ReadonlyArray<string> = [
   'unique-luxury-stay-india',
   'weekend-meghalaya-trip',
   // 'youth-hostel-shillong' — MERGED → 301 to /stays/best-hostel-in-shillong (see RECOVERY_REDIRECTS)
-  'zion-backpackers-vs-xtsy',
 ];
 
 /**

@@ -53,7 +53,6 @@ const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = 
   { path: '/stays/female-travellers', priority: '0.7', changefreq: 'monthly' },
   { path: '/stays/pet-friendly', priority: '0.7', changefreq: 'monthly' },
   { path: '/tab-bistro', priority: '0.7', changefreq: 'weekly' },
-  { path: '/stays/xtsy-vs-zostel', priority: '0.7', changefreq: 'monthly' },
   { path: '/book', priority: '0.9', changefreq: 'daily' },
   { path: '/stays/best-hostel-in-shillong', priority: '0.8', changefreq: 'weekly' },
   { path: '/stays/budget-hostels-shillong', priority: '0.9', changefreq: 'weekly' },

@@ -16,7 +16,6 @@ export const STATIC_ROUTES = [
   '/stays/female-travellers',
   '/stays/pet-friendly',
   '/tab-bistro',
-  '/stays/xtsy-vs-zostel',
   '/best-hostel-shillong',
   '/stays/hotels-in-shillong',
   '/stays/homestays-in-shillong',
