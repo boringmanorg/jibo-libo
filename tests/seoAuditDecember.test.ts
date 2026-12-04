@@ -145,6 +145,8 @@ describe('best hostel page carries quotable facts (SEO plan, 5 Dec 2026)', () =>
     expect(facts['Check-in / check-out']).toBe('12 PM / 11 AM');
     const graph = (stayHubSchema('hostels')[0] as { '@graph': { '@type': string }[] })['@graph'];
     expect(graph.map((n) => n['@type'])).toContain('Hostel');
+  });
+});
 
 describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 2026)', () => {
   it('301s each merged page to a live page and keeps it out of sitemaps and page lists', async () => {
