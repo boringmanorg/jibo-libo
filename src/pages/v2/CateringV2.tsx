@@ -8,6 +8,7 @@ import SEOHead from '@/components/SEOHead';
 import { IMG, first } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, PAD } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
+import PageNotes from '@/components/PageNotes';
 
 const KINDS = [
   { t: 'Wedding catering', d: 'Custom menus and live stations for your big day.', cls: 'bg-xt-crimson text-white' },
@@ -87,6 +88,17 @@ export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/ca
             )}
           </form>
         </section>
+        <PageNotes
+          id="catering-how"
+          title="How a catering order works"
+          notes={[
+            { h: 'Tell us about the event', p: 'Send the date, the number of guests, the venue and the kind of event. Use the quick quote form or message TAB Bistro on WhatsApp.' },
+            { h: 'Say how people eat', p: 'Tell us how many guests are vegetarian, non-vegetarian or Jain, and whether you want a buffet, set plates, live stations or packed meal boxes.' },
+            { h: 'Get a menu and a quote', p: 'The TAB Bistro team replies on WhatsApp with a suggested menu and a price for your headcount, and adjusts it until it suits you.' },
+            { h: 'Try the kitchen first', p: 'Catering comes from the same kitchen as TAB Bistro at XTSY Travellers Hostel. Come in for a meal before you order, or ask us to include your favourite dishes from the bistro menu.' },
+            { h: 'At XTSY or at your venue', p: 'We serve at XTSY Travellers Hostel in New Shillong Township or bring the food to your venue in Shillong. Barbecue and grill can be added to a catering order on request.' },
+          ]}
+        />
       </PageShell>
     </>
   );

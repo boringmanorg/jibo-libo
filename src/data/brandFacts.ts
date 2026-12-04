@@ -42,8 +42,9 @@ export const HAPPY_GUESTS = { count: 11116, display: '11,116', updateMode: 'owne
 export const BISTRO_GOOGLE_RATING = { value: '4.7', count: 34, label: '4.7★ · 34 Google reviews' } as const;
 
 export const PROPERTY_ADDRESS = 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018';
-export const PROPERTY_CHECK_IN = '11:00';
-export const PROPERTY_CHECK_OUT = '10:00';
+/** As shown on the ZimmerStack booking site (checked 4 Dec 2026): check-in from 12 PM, check-out by 11 AM. */
+export const PROPERTY_CHECK_IN = '12:00';
+export const PROPERTY_CHECK_OUT = '11:00';
 
 export const OWN_PROPERTIES = [
   {

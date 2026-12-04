@@ -5,6 +5,7 @@ import NotFound from '@/pages/NotFound';
 import DestinationCard from '@/components/destinations/DestinationCard';
 import { getStateBySlug, getCityBySlug, getDestinationsForCity } from '@/data/neTaxonomy';
 import { NEARBY_ADVENTURES } from '@/data/nearbyAdventures';
+import { cityGuide } from '@/data/cityGuides';
 
 /** States where Indian nationals need an Inner Line Permit. */
 const ILP_STATES: Record<string, string> = {
@@ -33,6 +34,8 @@ const CityHub = () => {
   if (!state || !city) return <NotFound />;
 
   const destinations = getDestinationsForCity(state.slug, city.slug);
+  const guide = cityGuide(state.slug, city.slug);
+  const short = city.name.replace(/\s*\(.*?\)\s*/g, '').trim();
   const nearby = (state.slug === 'assam' || state.slug === 'meghalaya') ? NEARBY_ADVENTURES[city.slug] : undefined;
 
   return (
@@ -88,6 +91,26 @@ const CityHub = () => {
               <Link to={`/destinations/${state.slug}`} className="underline">places to visit across {state.name}</Link>, or{' '}
               <Link to="/tours?group=northeast" className="underline">compare Northeast tours</Link> that include {city.name}.
             </p>
+          )}
+
+          {guide && (
+            <section className="mt-14 max-w-3xl" aria-labelledby="city-guide">
+              <h2 id="city-guide" className="text-2xl font-semibold mb-5">Getting there, when to go and where to stay</h2>
+              <div className="flex flex-col gap-5">
+                {[
+                  { h: `How to reach ${short}`, t: guide.gettingThere },
+                  { h: `Best time to visit ${short}`, t: guide.bestTime },
+                  { h: `How long to spend in ${short}`, t: guide.howLong },
+                  { h: `Where to stay for ${short}`, t: guide.stay },
+                  ...(guide.note ? [{ h: `Good to know about ${short}`, t: guide.note }] : []),
+                ].map((x) => (
+                  <div key={x.h}>
+                    <h3 className="font-semibold mb-1.5">{x.h}</h3>
+                    <p className="text-muted-foreground">{x.t}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
           )}
 
           <section className="mt-14 max-w-3xl" aria-labelledby="city-faq">

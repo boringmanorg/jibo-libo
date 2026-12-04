@@ -4,6 +4,8 @@ import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import { Calendar } from 'lucide-react';
+import PageNotes from '@/components/PageNotes';
+import { inr, lowestDormPrice } from '@/components/v2/pricing';
 
 const BlogItinerary3Day = () => (
   <div className="min-h-screen bg-background">
@@ -16,7 +18,7 @@ const BlogItinerary3Day = () => (
 
         <div className="mt-8 space-y-6">
           {[
-            { day: 'Day 1', title: 'Arrive in Shillong', places: ['Arrive at Guwahati Airport → Drive to Shillong (2.5 hrs)', 'Stop at Umiam Lake for photos', 'Check in at XTSY Hostel', 'Evening walk at Police Bazaar', 'Dinner at TAB Bistro'] },
+            { day: 'Day 1', title: 'Arrive in Shillong', places: ['Arrive at Guwahati Airport → Drive to Shillong (about 3 hrs)', 'Stop at Umiam Lake for photos', 'Check in at XTSY Hostel', 'Evening walk at Police Bazaar', 'Dinner at TAB Bistro'] },
             { day: 'Day 2', title: 'Waterfalls & Canyons', places: ['Sunrise at Shillong Peak', 'Elephant Falls (3 tiers)', 'Laitlum Canyons (cloud views)', 'Mawphlang Sacred Forest', 'Evening bonfire at XTSY'] },
             { day: 'Day 3', title: 'Hidden Gems & Departure', places: ['Sweet Falls & Bishop Falls', 'Spread Eagle Falls', 'Local market shopping', 'Departure to Guwahati Airport'] },
           ].map(item => (
@@ -35,6 +37,18 @@ const BlogItinerary3Day = () => (
             </div>
           ))}
         </div>
+
+        <PageNotes
+          variant="plain"
+          id="three-day-notes"
+          title="Making the most of three days"
+          notes={[
+            { h: 'Getting to Shillong', p: 'Fly or take a train to Guwahati and drive up to Shillong in about 3 hours, or fly into Shillong Airport at Umroi. Land by midday so you reach Umiam Lake in daylight.' },
+            { h: 'Adding Cherrapunji or Dawki', p: 'To see more of Meghalaya, swap Day 3 for a day trip. Cherrapunji is about 2 hours away for Nohkalikai Falls, Seven Sisters Falls and Mawsmai Cave. Dawki is about 3 hours away for the Umngot river, and Mawlynnong is on the way.' },
+            { h: 'When to go', p: 'October to May gives clear mornings for Shillong Peak and Laitlum. In the monsoon, June to September, the waterfalls are at their fullest but views can be lost in cloud.' },
+            { h: 'Where to stay', p: `Stay all three nights at XTSY Travellers Hostel in New Shillong Township, with dorm beds from ${inr(lowestDormPrice())} a night, so you do not have to pack up between days.` },
+          ]}
+        />
 
         <section className="mt-10 bg-primary/10 rounded-2xl p-8 text-center">
           <h2 className="text-xl font-bold text-foreground">Want this trip planned for you?</h2>

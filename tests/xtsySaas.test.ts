@@ -18,8 +18,8 @@ describe('PMS/POS seed catalogue', () => {
   it('keeps the approved desk number, check-in 11:00 and check-out 10:00', () => {
     for (const p of PMS_PROPERTIES) {
       expect(p.deskWhatsapp).toBe('+918837317070');
-      expect(p.checkIn).toBe('11:00');
-      expect(p.checkOut).toBe('10:00');
+      expect(p.checkIn).toBe('12:00');
+      expect(p.checkOut).toBe('11:00');
     }
   });
   it('TAB Bistro has no regular lunch window and last order 22:30', () => {
