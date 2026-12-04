@@ -102,7 +102,7 @@ export default function TourDetailV2() {
     mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
-  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Stays, vehicles and guides are arranged through trusted travel partners, with XTSY as your single point of contact.' : 'Booking direct with XTSY includes transport, permits and a local expert guide.'}`;
+  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booking direct with XTSY includes transport, permits and a local expert guide.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
     { label: 'Duration', value: tour.duration },
@@ -254,7 +254,7 @@ export default function TourDetailV2() {
               </div>
             </div>
 
-            <p className="m-0 text-[13px] text-xt-mute">XTSY’s own stay is in New Shillong Township. Stays, vehicles and guides elsewhere on this tour are arranged through trusted travel partners, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
+            <p className="m-0 text-[13px] text-xt-mute">XTSY’s own stay is in New Shillong Township. Hotels, vehicles and guides elsewhere on this tour are included, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
           </div>
 
           <aside className="lg:col-span-4">
@@ -326,7 +326,7 @@ function Departures({ pkg, onBook }: { pkg: SignaturePackage; onBook: () => void
   );
 }
 
-/** Where guests sleep on a fixed-departure trip: XTSY's own hostel, then local partner stays. */
+/** Where guests sleep on a fixed-departure trip: XTSY's own hostel, then hotels included in the tour. */
 function WhereYouStay({ slug }: { slug: string }) {
   const partners = partnerStaysFor(slug);
   return (

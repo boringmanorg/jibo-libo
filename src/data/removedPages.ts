@@ -94,6 +94,16 @@ export const MERGED_GUIDES: Record<string, string> = {
     'hostel-near-iit-guwahati', 'accommodation-near-iit-guwahati', 'student-accommodation-near-iit-guwahati', 'parent-stay-near-iit-guwahati',
     'best-hostel-in-guwahati', 'hostel-near-guwahati-airport', 'best-guesthouse-in-guwahati', 'guesthouse-near-guwahati-airport',
   ].map((s) => [s, STAYS])),
+  // XTSY has no stays or stay partners outside New Shillong and its Shnonpedeng franchise camp (owner, 5 Dec 2026).
+  ...Object.fromEntries(['cherrapunji', 'kohima', 'imphal', 'guwahati'].flatMap((t) => [
+    `best-hostel-in-${t}`, `hostel-near-${t}-airport`, `best-homestay-in-${t}`, `homestay-near-${t}-airport`,
+    `best-guesthouse-in-${t}`, `guesthouse-near-${t}-airport`, `best-glamping-in-${t}`, `glamping-near-${t}-airport`,
+    `best-budget-stay-in-${t}`, `budget-stay-near-${t}-airport`,
+  ]).map((s) => [s, STAYS])),
+  // TAB Bistro is only in New Shillong Township; these titles placed it in Police Bazar or Laitumkhrah.
+  'restaurant-in-police-bazar': BISTRO,
+  'tandoor-restaurant-in-police-bazar-shillong': BISTRO,
+  'tandoor-restaurant-in-laitumkhrah': BISTRO,
   'hotel-near-police-bazar': '/guides/hostel-near-police-bazar-shillong',
 };
 
@@ -101,7 +111,7 @@ export const MERGED_GUIDES: Record<string, string> = {
  * "Hostel/homestay/glamping/hotel in <town> today / tonight / … / last minute" for towns where XTSY
  * has no beds were already noindex; they now 301 to the town page. Shillong ones stay (owner kept them).
  */
-const TIME_VARIANT_ELSEWHERE = /^(hostel|homestay|glamping|hotel|guesthouse)s?-in-(cherrapunji|guwahati|kohima|imphal)-(today|tonight|this-weekend|tomorrow|last-minute|now)$/;
+const TIME_VARIANT_ELSEWHERE = /^(hostel|homestay|glamping|hotel|guesthouse|budget-stay)s?-in-(cherrapunji|guwahati|kohima|imphal)-(today|tonight|this-weekend|tomorrow|last-minute|now)$/;
 const TOWN_HUB: Record<string, string> = { cherrapunji: hub('meghalaya', 'cherrapunji'), guwahati: STAYS, kohima: hub('nagaland', 'kohima'), imphal: hub('manipur', 'imphal') };
 const timeVariantTarget = (slug: string) => { const m = slug.match(TIME_VARIANT_ELSEWHERE); return m ? TOWN_HUB[m[2]] : null; };
 
@@ -112,6 +122,13 @@ export const REMOVED_PATHS: Record<string, string> = {
 
 /** All group-tour guides are retired, including variants not listed above. */
 const GROUP_TOUR = /^(large-)?group-tour(-package)?(-|$)/;
+
+/**
+ * Pages removed on 4 Dec 2026 are dropped before the per-category caps in seoQualityFilter (as they
+ * were then). Later removals and merges are dropped after the caps, so they never free a slot that
+ * would let another near-duplicate page (a winter-in-<town> guide, say) go live in their place.
+ */
+export const isRemovedBeforeCaps = (slug: string) => slug in REMOVED_GUIDES || GROUP_TOUR.test(slug);
 
 export const isRemovedGuide = (slug: string) => slug in REMOVED_GUIDES || slug in MERGED_GUIDES || GROUP_TOUR.test(slug) || TIME_VARIANT_ELSEWHERE.test(slug);
 

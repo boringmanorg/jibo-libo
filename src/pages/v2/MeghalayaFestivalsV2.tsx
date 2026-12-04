@@ -56,7 +56,7 @@ const MEGHALAYA: Festival[] = [
 
 const NEARBY: Festival[] = [
   { name: 'Rongali (Bohag) Bihu', when: 'Mid-April', where: 'Across Assam', who: 'Assamese', what: 'The Assamese new year and spring festival, with Bihu dance, music and feasts.', plan: 'Guwahati is about 3 hours from XTSY by road.' },
-  { name: 'Ziro Festival of Music', when: 'Usually late September', where: 'Ziro Valley, Arunachal Pradesh', who: 'Everyone', what: 'An outdoor independent-music festival in the rice fields of the Apatani plateau.', plan: 'Needs an Inner Line Permit for Arunachal Pradesh and a long road trip; XTSY arranges it through trusted partners.' },
+  { name: 'Ziro Festival of Music', when: 'Usually late September', where: 'Ziro Valley, Arunachal Pradesh', who: 'Everyone', what: 'An outdoor independent-music festival in the rice fields of the Apatani plateau.', plan: 'Needs an Inner Line Permit for Arunachal Pradesh and a long road trip; XTSY can plan it as a tour.' },
   { name: 'Hornbill Festival', when: '1–10 December every year', where: 'Kisama Heritage Village, near Kohima, Nagaland', who: 'Naga tribes', what: 'Nagaland\'s biggest festival, showcasing the dances, food and crafts of all its tribes.', plan: 'Needs an Inner Line Permit for Nagaland; book stays in Kohima months ahead.' },
 ];
 

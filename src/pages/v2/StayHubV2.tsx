@@ -188,7 +188,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
 
       <section className={`${PAD} flex flex-col items-start gap-4 bg-xt-ink py-12 text-xt-paper`}>
         <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Shillong first. Then all of Northeast India.</h2>
-        <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-fog">Use XTSY as your base for Cherrapunji, Dawki and the root bridges — then go further to Kaziranga, Tawang, Kohima or Sikkim with our desk and trusted partners arranging stays and transport.</p>
+        <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-fog">Use XTSY as your base for Cherrapunji, Dawki and the root bridges — then go further to Kaziranga, Tawang, Kohima or Sikkim on an XTSY tour with hotels and transport included.</p>
         <div className="flex flex-wrap gap-2">
           <Link to="/tours/plan-trip-with-ai" className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Plan a trip</Link>
           <Link to="/tours" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">Tour packages</Link>

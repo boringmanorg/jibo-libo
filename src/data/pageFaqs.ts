@@ -41,7 +41,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'How do I reach offbeat places in Meghalaya?', a: 'Most hidden spots have little or no public transport. Hire a cab or a scooter for the day, start early, and ask locally about road and trail conditions.' },
     { q: 'Do I need a guide?', a: 'For village treks, caves and sacred forests a local guide is strongly recommended. They know the trails and the customs, and many places expect visitors to come with one.' },
     { q: 'Is there mobile network at remote spots?', a: 'Often not. Download offline maps, carry cash, and tell your stay where you are heading.' },
-    { q: 'Can XTSY plan an offbeat trip?', a: 'Yes. The XTSY desk builds custom itineraries from New Shillong, with stays and transport outside Shillong arranged through trusted local partners.' },
+    { q: 'Can XTSY plan an offbeat trip?', a: 'Yes. The XTSY desk builds custom itineraries from New Shillong, with hotels outside Shillong included in the package.' },
     { q: 'Which offbeat places in Meghalaya are worth the detour?', a: 'Laitlum Canyons for the cliff views, Wei Sawdong for its three-tier falls down a steep bamboo ladder, Mawphlang Sacred Forest for Khasi monoliths and old-growth trees, Phe Phe Falls in the Jaintia Hills, and Krang Suri for its turquoise pool. All are day trips from Shillong.' },
     { q: 'Are these places reachable without a car?', a: 'Most are not reachable by regular public transport. Shared taxis serve the main towns, but the last stretch to viewpoints and falls usually needs a hired vehicle. The XTSY desk arranges cabs and can group travellers heading the same way.' },
     { q: 'Do offbeat spots in Meghalaya charge entry fees?', a: 'Many are run by the village community and charge a small entry or parking fee, typically ₹20-100 per person, often collected in cash. Carry small notes, as mobile networks and UPI are unreliable away from the main roads.' },
@@ -82,14 +82,14 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
   ],
   '/destinations': [
     { q: 'Which places should I visit first in Meghalaya?', a: 'Start with Shillong, Sohra (Cherrapunjee) and Dawki. Together they cover waterfalls, caves, living root bridges and the clear Umngot River.' },
-    { q: 'Does XTSY arrange trips outside Meghalaya?', a: 'Yes. XTSY\'s own stay is in New Shillong Township; elsewhere in the Northeast, stays, transport and guides come from trusted travel partners, with XTSY as your single contact.' },
+    { q: 'Does XTSY arrange trips outside Meghalaya?', a: 'Yes. XTSY\'s own stay is in New Shillong Township; elsewhere in the Northeast, XTSY tours include hotels, transport and guides, with XTSY as your single contact.' },
     { q: 'Do I need permits?', a: 'Indian citizens need an Inner Line Permit for Arunachal Pradesh, Nagaland, Mizoram and Manipur. Meghalaya, Assam and Sikkim\'s main areas do not need one, though some border areas in Sikkim do.' },
   ],
   '/guides/meghalaya-festivals': [
     { q: 'What is the most famous festival in Meghalaya?', a: 'Wangala, the Garo 100 Drums Festival near Tura, and Shad Suk Mynsiem, the Khasi spring dance in Shillong, are the best known. Behdienkhlam in Jowai is the biggest Pnar festival.' },
     { q: 'Which festival can I see from Shillong?', a: 'Shad Suk Mynsiem (usually April) is held in Shillong, the Nongkrem Dance (usually October or November) is at Smit nearby, and the Cherry Blossom Festival (usually November) takes place across the city.' },
     { q: 'Are festival dates the same every year?', a: 'No. Most follow traditional or agricultural calendars, so confirm the dates for your year before booking. The Hornbill Festival in Nagaland is the exception: it runs 1–10 December every year.' },
-    { q: 'Can XTSY plan a festival trip?', a: 'Yes. XTSY arranges stays, transport and timing from New Shillong, and works with trusted partners for festivals elsewhere in the Northeast.' },
+    { q: 'Can XTSY plan a festival trip?', a: 'Yes. XTSY arranges stays, transport and timing from New Shillong, and plans tours to festivals elsewhere in the Northeast, hotels included.' },
   ],
   '/about/pricing-cancellation-policy': [
     { q: 'Can I cancel and get a refund?', a: 'No. There is no free cancellation: the booking amount is non-refundable, and no-shows are treated as cancellations.' },

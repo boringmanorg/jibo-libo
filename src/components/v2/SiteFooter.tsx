@@ -90,7 +90,7 @@ export default function SiteFooter() {
               Near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University
             </address>
             <p className="m-0 text-[13px] leading-relaxed text-[#9EA6B8]">
-              XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Everywhere else, XTSY arranges stays, transport and travel help through trusted travel partners.
+              XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.
             </p>
             <p className="m-0 text-[14px] leading-loose">
               <a href="tel:+918837317070" className="inline-block py-1.5 text-xt-paper hover:text-xt-rose">{WHATSAPP_DISPLAY}</a>

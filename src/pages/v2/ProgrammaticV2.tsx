@@ -32,7 +32,7 @@ const NE_STATES = [
   { to: '/destinations/arunachal-pradesh', t: 'Arunachal', d: 'Tawang monastery, Sela Pass, Ziro valley.' },
   { to: '/destinations/nagaland', t: 'Nagaland', d: 'Hornbill Festival, Kohima, Dzukou valley.' },
   { to: '/tours?group=northeast', t: 'Sikkim', d: 'Gangtok, Tsomgo lake, Kanchenjunga views.' },
-  { to: '/tours', t: 'Beyond', d: 'Bhutan, Nepal and pan-India trips with trusted partners.' },
+  { to: '/tours', t: 'Beyond', d: 'Bhutan, Nepal and pan-India trips.' },
 ];
 
 function Faq({ q, a }: { q: string; a: string }) {
@@ -72,7 +72,7 @@ export default function ProgrammaticV2() {
   const updated = new Date(data.updated).toLocaleDateString('en-IN', { month: 'long', year: 'numeric' });
 
   return (
-    <PageShell cta={{ title: town ? `Travelling to ${town}?` : 'Stay with us in the pines.', sub: town ? 'The XTSY desk books trusted partner stays, cabs and guides — and your Shillong nights at XTSY.' : `Dorm beds from ${inr(lowestDormPrice())}, King Room ${inr(roomPrice('king-double-room').now)}, TAB Bistro on site.`, bookTo: BOOKING_URL, bookLabel: 'Check availability' }}>
+    <PageShell cta={{ title: town ? `Travelling to ${town}?` : 'Stay with us in the pines.', sub: town ? 'XTSY tours there include hotels, cabs and guides — and your Shillong nights at XTSY.' : `Dorm beds from ${inr(lowestDormPrice())}, King Room ${inr(roomPrice('king-double-room').now)}, TAB Bistro on site.`, bookTo: BOOKING_URL, bookLabel: 'Check availability' }}>
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label, to: hub }, { label: page.h1 }]} />
       <article>
         <header className={`${PAD} grid items-end gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
@@ -170,7 +170,7 @@ export default function ProgrammaticV2() {
         {beyond && (
           <section className={`${PAD} flex flex-col gap-5 bg-xt-cream py-12`}>
             <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Go further in Northeast India</h2>
-            <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-mute">Eight states, living root bridges, rhinos, Himalayan passes and some of India’s warmest hosts. Start in Shillong with XTSY, then let our desk and trusted partners take you further — one team, one WhatsApp, the whole journey.</p>
+            <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-mute">Eight states, living root bridges, rhinos, Himalayan passes and some of India’s warmest hosts. Start in Shillong with XTSY, then let XTSY tours take you further — one team, one WhatsApp, the whole journey.</p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {NE_STATES.map((s) => (
                 <Link key={s.t} to={s.to} className="xt-lift flex flex-col gap-1 rounded-2xl bg-white p-5 text-xt-ink hover:text-xt-crimson">

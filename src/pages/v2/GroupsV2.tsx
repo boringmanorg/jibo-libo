@@ -12,7 +12,7 @@ import { BOOKING_URL } from '@/data/booking';
 const GROUP_WA = waLink('Hi XTSY! Group enquiry. Group size: __, dates: __, trip type: __.');
 
 const BRANCHES = [
-  { t: 'Group tour packages', d: 'Custom Meghalaya trips for 6–60 travellers: Shillong, Cherrapunji, Dawki, Mawlynnong and the living root bridges. Stays, transport, permits and guides handled end to end.', pts: ['Per-person group rates', 'Dedicated tempo or SUV transport', 'XTSY desk in New Shillong; trusted partners on the road'], cta: 'View tour packages', to: '/tours/meghalaya-tour-packages', cls: 'bg-xt-crimson text-white', kind: 'light' as const },
+  { t: 'Group tour packages', d: 'Custom Meghalaya trips for 6–60 travellers: Shillong, Cherrapunji, Dawki, Mawlynnong and the living root bridges. Stays, transport, permits and guides handled end to end.', pts: ['Per-person group rates', 'Dedicated tempo or SUV transport', 'XTSY desk in New Shillong; hotels on the road included'], cta: 'View tour packages', to: '/tours/meghalaya-tour-packages', cls: 'bg-xt-crimson text-white', kind: 'light' as const },
   { t: 'Corporate offsites', d: 'Team retreats with conference space, AV, twin-share stays, food and curated activities. Ask the desk about billing requirements.', pts: ['Conference + AV setup', 'Company billing enquiries', 'Caving, river days and treks'], cta: 'Request a corporate quote', to: waLink("Hi XTSY, I'd like a corporate offsite quote in Meghalaya. Team size: __, dates: __."), cls: 'bg-white text-xt-ink', kind: 'primary' as const },
   { t: 'Whole-dorm stays', d: 'Book entire dorms or a block of rooms at XTSY Travellers Hostel, New Shillong Township, so college trips and friend groups stay together at direct rates.', pts: ['Whole-dorm buy-outs', 'Direct rates, no OTA mark-ups', 'Common areas for your crew'], cta: 'Book a group stay', to: BOOKING_URL, cls: 'bg-xt-slate text-xt-paper', kind: 'light' as const },
   { t: 'Group catering', d: 'Set menus, buffets and on-site catering by TAB Bistro by XTSY for offsites, college trips and celebrations.', pts: ['Set menus & buffets', 'Veg, non-veg and Jain options', 'On-site & event catering'], cta: 'Plan group catering', to: '/tab-bistro/catering', cls: 'bg-xt-cream text-xt-ink', kind: 'primary' as const },
@@ -105,7 +105,7 @@ export default function GroupsV2() {
         <section className={`${PAD} grid items-start gap-10 pb-16 lg:grid-cols-12`}>
           <div className="xt-reveal flex flex-col gap-4 lg:col-span-5">
             <h2 className="xt-display m-0 text-[48px] leading-[0.9] sm:text-[64px]">Tell us about your group</h2>
-            <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Your enquiry goes straight to the XTSY desk. Our own stay is in New Shillong Township; outside New Shillong we arrange stays, transport and guides through trusted travel partners, with XTSY as your single point of contact.</p>
+            <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Your enquiry goes straight to the XTSY desk. Our own stay is in New Shillong Township; outside New Shillong, group tours include hotels, transport and guides, with XTSY as your single point of contact.</p>
           </div>
           <div className="lg:col-span-7">
             <EnquiryForm

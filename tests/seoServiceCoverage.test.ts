@@ -41,7 +41,7 @@ describe('owner-defined SEO service coverage', () => {
     const listed = new Set(guideDirectory().flatMap(group => group.pages.map(page => page.slug)));
     const excluded = ALL_SEO_PAGES.filter(page => serviceCoverageReason(page));
     // Fewer now: many out-of-scope pages were merged or removed outright with a 301 (Dec 2026).
-    expect(excluded.length).toBeGreaterThan(30);
+    expect(excluded.length).toBeGreaterThan(15);
     expect(excluded.filter(page => listed.has(page.slug)).map(page => page.slug)).toEqual([]);
     expect(programmaticPayload('honeymoon-package-tawang')).toEqual({ status: 'redirect', to: '/destinations/arunachal-pradesh' });
   });

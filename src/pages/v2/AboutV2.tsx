@@ -24,7 +24,7 @@ const ADDRESS = {
 const ABOUT_FAQS = [
   { q: 'Where is XTSY Travellers Hostel?', a: 'On Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018 — near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It is not in Police Bazar or central Shillong.' },
   { q: 'What is Experience by XTSY?', a: "India's Most Romantic Couple En-suite: a 270° panoramic glass suite at the same New Shillong Township property. It is booked directly with XTSY, at ₹5,400 a night." },
-  { q: 'Does XTSY have properties outside Shillong?', a: "XTSY's own property is only in New Shillong Township. Elsewhere in Meghalaya and Northeast India, XTSY arranges stays, transport and travel help through trusted travel partners." },
+  { q: 'Does XTSY have properties outside Shillong?', a: "XTSY's own property is only in New Shillong Township. Across the rest of Meghalaya and Northeast India, XTSY plans tours, transport and rentals." },
   { q: 'How highly rated is XTSY?', a: `XTSY Travellers Hostel is rated 4.7★ from 261 Google reviews and has hosted ${HAPPY_GUESTS.display} guests. TAB Bistro by XTSY has its own Google profile.` },
 ];
 
@@ -34,7 +34,7 @@ export default function AboutV2() {
     { t: 'XTSY Travellers Hostel', d: 'Dorms and private rooms in New Shillong Township.', to: BOOKING_URL, bg: '#A12444', fg: '#FFFFFF', mark: '#F4EFE8' },
     { t: 'Experience by XTSY', d: 'India’s Most Romantic Couple En-suite.', to: '/stays/experience-by-xtsy', bg: '#1F2438', fg: '#F4EFE8', mark: '#BD2E30' },
     { t: 'TAB Bistro by XTSY', d: 'Forest dining — breakfast 8:45 AM–12 PM, dinner 5–11 PM.', to: '/tab-bistro', bg: '#2F4A3F', fg: '#EAF0EA', mark: '#F2B8C2' },
-    { t: 'Voyage by XTSY', d: 'Tours, rentals and travel films, with trusted partners.', to: '/tours', bg: '#FFFFFF', fg: '#1F2230', mark: '#A12444' },
+    { t: 'Voyage by XTSY', d: 'Tours, rentals and travel films.', to: '/tours', bg: '#FFFFFF', fg: '#1F2230', mark: '#A12444' },
   ];
   const tiers = [
     { n: '1', t: 'Experience by XTSY', d: 'India’s Most Romantic Couple En-suite, a 270° panoramic glass suite for couples.' },
@@ -55,7 +55,7 @@ export default function AboutV2() {
           title="Where innovation meets exploration."
           size="md"
           decoration={<SpinningMark className="-right-40 -top-32 h-[620px] w-[620px] opacity-[0.06]" />}
-          text="XTSY is one home in the pines of New Shillong, with food and journeys that reach across the Northeast through trusted travel partners. We want Indian travel to feel personal, well designed and worth talking about."
+          text="XTSY is one home in the pines of New Shillong, with food and journeys that reach across the Northeast. We want Indian travel to feel personal, well designed and worth talking about."
           media={<Photo src={COVERS.about} alt="XTSY Travellers Hostel, New Shillong Township" eager tone="pine" className="aspect-[628/520] rounded-[32px]" />}
         />
 
@@ -114,7 +114,7 @@ export default function AboutV2() {
                 <br />Near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University
                 <br />+91 88373 17070 · booking@xtsy.one · Reception 24/7
               </address>
-              <p className="m-0 text-[14px] text-[#9EA6B8]">XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Everywhere else, XTSY arranges stays, transport and travel help through trusted travel partners.</p>
+              <p className="m-0 text-[14px] text-[#9EA6B8]">XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
             </div>
             <ul className="m-0 flex list-none flex-col gap-3 p-0 text-[15px] leading-relaxed text-xt-fog">
               <li><strong className="text-xt-paper">By air:</strong> Fly to Guwahati (GAU), about 100 km / 2.5–3 hours by road. Shillong Airport (Umroi) also has limited flights. We arrange airport transfers.</li>

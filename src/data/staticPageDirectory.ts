@@ -183,8 +183,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays",
-    "title": "XTSY Stays: Shillong Hostel, Riverside Camp & Partner Stays",
-    "description": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY on the Umngot, and partner stays coming to Cherrapunji and beyond."
+    "title": "XTSY Stays: Shillong Hostel & Riverside Camp",
+    "description": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY on the Umngot."
   },
   {
     "path": "/stays/pet-friendly",
@@ -274,7 +274,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/campsite-dawki",
     "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
-    "description": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise partner camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request."
+    "description": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request."
   },
   {
     "path": "/tours/xtsy-rentals",

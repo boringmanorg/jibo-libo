@@ -3,7 +3,7 @@
  * there, when to go, how long to spend and where to stay. Added after the SEO audit of 4 Dec 2026
  * found the city pages thin. Browser-safe, hand-written; travel times are rounded road estimates,
  * never live timetables. XTSY's own stays are only the hostel in New Shillong Township and the
- * Shnonpedeng riverside camp; everywhere else is a partner stay booked by the XTSY desk.
+ * Shnonpedeng riverside camp; XTSY has no stays or stay partners anywhere else (owner, 5 Dec 2026).
  */
 import { CAMP } from './shnonpedengCamp';
 
@@ -17,7 +17,7 @@ export interface CityGuide {
 }
 
 const HOSTEL = 'XTSY Travellers Hostel in New Shillong Township, our own stay';
-const PARTNER = (where: string) => `XTSY books a partner ${where} for you and stays your single point of contact on WhatsApp.`;
+const PARTNER = (where: string) => `XTSY has no stay here. On an XTSY tour, a ${where.replace(/^(guesthouse|homestay|hotel) in /, 'hotel in ')} is included; otherwise book a ${where} directly.`;
 
 export const CITY_GUIDES: Record<string, CityGuide> = {
   // Meghalaya

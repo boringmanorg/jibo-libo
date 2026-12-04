@@ -120,7 +120,7 @@ export const GUIDE_DEPTH: Record<string, GuideDepth> = {
     ],
     faqs: [
       { question: 'How much time do I need in Mawlynnong?', answer: 'About two hours covers the village walk, the sky platform and the nearby root bridge.' },
-      { question: 'Can I stay overnight in Mawlynnong?', answer: 'The village has a few homestays. The XTSY desk can book a trusted partner stay, or you can return to Shillong the same evening.' },
+      { question: 'Can I stay overnight in Mawlynnong?', answer: 'The village has a few homestays. Book one directly with the village, or return to Shillong the same evening.' },
       { question: 'Is Mawlynnong good for families?', answer: 'Yes. Paths are easy, the village is calm, and the root bridge walk is short.' },
     ],
   },

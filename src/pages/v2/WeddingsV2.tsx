@@ -14,7 +14,7 @@ const FAQS = [
   { q: 'What is the best time for a destination wedding in Meghalaya?', a: 'October to April is the ideal season for a Meghalaya destination wedding — clear skies, golden light, and pleasant 15-22°C weather perfect for open-air ceremonies and photography. We recommend avoiding the June-September monsoon for outdoor events, though our covered spaces can host year-round.' },
   { q: 'How many guests can XTSY host for a wedding?', a: 'XTSY specialises in intimate weddings of 20-100 guests. With on-site dorms, private rooms, and Experience by XTSY for the couple, most of your guests can stay on-property — making it a true multi-day wedding experience rather than a single-day event.' },
   { q: 'Does XTSY offer event catering in Shillong?', a: 'Yes. TAB Bistro by XTSY provides full-service catering for weddings, corporate events, birthday parties, and private gatherings. Multi-cuisine menu including Indian, Continental, Chinese, and Northeast specialties.' },
-  { q: 'Can we combine the wedding with a honeymoon in Meghalaya?', a: "Absolutely. Many couples extend their stay into a honeymoon, exploring Dawki's crystal-clear Umngot River, the living root bridges of Cherrapunji, and Mawlynnong — Asia's cleanest village. XTSY can arrange a curated post-wedding tour for the couple through trusted travel partners." },
+  { q: 'Can we combine the wedding with a honeymoon in Meghalaya?', a: "Absolutely. Many couples extend their stay into a honeymoon, exploring Dawki's crystal-clear Umngot River, the living root bridges of Cherrapunji, and Mawlynnong — Asia's cleanest village. XTSY can arrange a curated post-wedding tour for the couple." },
 ];
 
 const STEPS = [

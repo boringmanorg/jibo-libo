@@ -10,7 +10,7 @@
  *    Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY.
  *  - Experience by XTSY is a suite within the hostel, not a separate property.
  *  - Anywhere else, XTSY facilitates stays, transport and travel help
- *    through trusted travel partners — do NOT claim a property.
+ *    XTSY has no stay partners anywhere (owner, 5 Dec 2026) — do NOT claim a property or a partner stay.
  *  - Always credit XTSY Ventures Private Limited as parent company.
  *  - Pluxee partner badge + NEITA award line must be eligible to surface
  *    on every page (length-permitting).
@@ -77,13 +77,12 @@ export const AWARDS = [
 export const PARTNERS = [
   'Pluxee India (formerly Sodexo) — official hospitality partner for employee benefits',
   'Meghalaya Tourism Department — verified accommodation partner',
-  'Trusted accommodation partner network across Meghalaya, NE India and Sikkim',
-] as const;
+  ] as const;
 
 export const GROUP_VENTURES = [
   {
     name: 'XTSY Tourism',
-    summary: 'Curated tours across Northeast India, Sikkim & beyond — planned by XTSY, delivered with trusted travel partners outside New Shillong.',
+    summary: 'Curated tours across Northeast India, Sikkim & beyond — planned and run by XTSY from New Shillong, with hotels included on multi-day tours.',
   },
   {
     name: 'XTSY Destination Weddings',
@@ -113,7 +112,7 @@ export const BRAND_OPENER =
 
 /** Property-scope disclaimer. Used wherever a non-Shillong stay is mentioned. */
 export const PARTNER_NETWORK_NOTE =
-  "Outside Shillong, XTSY arranges stays through our vetted accommodation partner network across Meghalaya, Northeast India and Sikkim. Our own properties are in Shillong.";
+  "XTSY's only stay is in New Shillong Township. We plan tours, transport and rentals across Northeast India.";
 
 export const whyXTSYSection = (): SEOSection => ({
   heading: 'Why Travellers Pick XTSY',
@@ -125,7 +124,7 @@ export const whyXTSYSection = (): SEOSection => ({
     'Rated 4.7★ on Google from 261 reviews',
     'Pluxee India partner — corporate stays via employee-benefit vouchers accepted',
     `24/7 WhatsApp booking & on-trip support — ${BRAND.whatsappDisplay}`,
-    'Owned operations in Shillong + vetted partner network across NE India and Sikkim',
+    'Own stay in New Shillong Township; tours, transport and rentals across Northeast India',
   ],
 });
 

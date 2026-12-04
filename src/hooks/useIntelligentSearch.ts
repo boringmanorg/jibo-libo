@@ -16,7 +16,7 @@ const INTENT_ROUTES: Array<{ match: RegExp; entry: Omit<SearchEntry, 'id'> }> = 
     match: /\b(stay|hostel|hotel|room)\b.*\bdawki\b.*\b(today|tonight|now)\b/i,
     entry: {
       title: 'Riverside camping near Dawki',
-      description: 'Shnonpedeng Riverside Camping by XTSY, an XTSY partner camp: ask the desk about tonight',
+      description: 'Shnonpedeng Riverside Camping by XTSY, an XTSY franchise camp: ask the desk about tonight',
       category: 'stays',
       icon: '⛺',
       url: '/stays/campsite-dawki',
@@ -42,7 +42,7 @@ const INTENT_ROUTES: Array<{ match: RegExp; entry: Omit<SearchEntry, 'id'> }> = 
     match: /\bbest\b.*\bcamping\b.*\bdawki\b/i,
     entry: {
       title: 'Riverside camping near Dawki',
-      description: 'Shnonpedeng Riverside Camping by XTSY, an XTSY franchise partner camp',
+      description: 'Shnonpedeng Riverside Camping by XTSY, an XTSY franchise camp',
       category: 'stays',
       icon: '🏕️',
       url: '/stays/campsite-dawki',

@@ -13,7 +13,7 @@ const suiteQuestions: RankedQuestion[] = [
   { q: 'What does an Experience by XTSY stay include?', a: `The ${suitePrice} nightly rate is for the stay only. The suite has a queen bed for two, a private en-suite bathroom, air conditioning and stable business internet. Breakfast is not included.` },
   { q: 'Is stargazing guaranteed from the glass suite?', a: 'No, and we do not promote it. The suite glass is UV-treated, which reduces visibility by around 30%, and what you can see depends strictly on day-to-day sky conditions — clouds, rain and mist. Please do not book or enquire specifically for stargazing. Bookings are not cancelled or refunded for weather or poor sky visibility.' },
 ];
-const partnerQuestion = { q: 'Does XTSY own accommodation here?', a: 'XTSY’s own property is only in New Shillong Township. For nights outside Shillong, the desk arranges accommodation through trusted local partners; confirm the property, facilities and availability before booking.' };
+const partnerQuestion = { q: 'Does XTSY own accommodation here?', a: 'XTSY’s own property is only in New Shillong Township. For nights outside Shillong, XTSY tours include hotels; confirm the hotel and facilities before booking.' };
 const enquiryQuestion = { q: 'How can I request a tailored itinerary?', a: 'Share your dates, group size, preferred stops and budget with the XTSY desk on WhatsApp. Ask the desk to confirm the itinerary, transport, stays, inclusions and quote before booking.' };
 
 export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
@@ -88,7 +88,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
   ],
   '/guides/kongthong-whistling-village': [
     { q: 'Why is Kongthong called the whistling village?', a: 'Kongthong is known for Jingrwai Lawbei, the tradition in which a mother gives her child a personal melody used to call them, alongside their regular name.' },
-    { q: 'Can I stay overnight in Kongthong?', a: 'The guide describes basic, community-run homestay options. Confirm availability and facilities locally or ask the XTSY desk to arrange a partner stay; XTSY does not own a property there.' },
+    { q: 'Can I stay overnight in Kongthong?', a: 'The guide describes basic, community-run homestay options. Confirm availability and facilities locally; XTSY has no stay there.' },
     { q: 'What should I plan before visiting Kongthong?', a: 'Allow time for the road journey from Shillong and village exploration. Arrange transport and confirm accommodation if staying overnight, and respect residents’ privacy when photographing or recording.' },
   ],
   '/about/merch': [

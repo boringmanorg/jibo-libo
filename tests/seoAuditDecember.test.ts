@@ -184,3 +184,28 @@ describe('no Guwahati stay pages for now (owner, 5 Dec 2026)', () => {
     expect(CITY_GUIDES['assam/guwahati'].stay).not.toMatch(/partner|hotel in Guwahati/i);
   });
 });
+
+describe('XTSY has no stays or stay partners outside New Shillong and the Shnonpedeng camp (owner, 5 Dec 2026)', () => {
+  const PARTNER_STAY = /partner (stay|hotel|homestay|guesthouse|guest house|lodge|cottage|propert|accommodation|network)|trusted (travel |local )?partners?|vetted (accommodation )?partner|via XTSY Partners|booked by XTSY/i;
+
+  it('no page offers a partner stay', async () => {
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    expect(ALL_SEO_PAGES.filter((p) => PARTNER_STAY.test(JSON.stringify(p))).map((p) => p.slug)).toEqual([]);
+    for (const f of ['src/components/v2/SiteFooter.tsx', 'src/components/v2/home/HomeSections.tsx', 'src/components/v2/StaysPortfolio.tsx', 'src/pages/v2/StaysV2.tsx', 'src/pages/v2/AboutV2.tsx', 'src/pages/v2/TourDetailV2.tsx', 'src/pages/v2/DestinationV2.tsx', 'src/pages/destinations/CityHub.tsx', 'src/lib/travel/places.ts', 'src/lib/travel/planner.ts', 'src/data/cityGuides.ts', 'src/data/brandFacts.ts']) {
+      expect(readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, ''), f).not.toMatch(PARTNER_STAY);
+    }
+  });
+
+  it('sends stay pages for other towns to /stays and TAB Bistro pages for other areas to /tab-bistro', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    for (const s of ['best-hostel-in-cherrapunji', 'best-homestay-in-kohima', 'glamping-near-imphal-airport', 'best-budget-stay-in-guwahati']) expect(legacyRedirectTarget(`/guides/${s}`), s).toBe('/stays');
+    for (const s of ['restaurant-in-police-bazar', 'tandoor-restaurant-in-laitumkhrah']) expect(legacyRedirectTarget(`/guides/${s}`), s).toBe('/tab-bistro');
+    expect(legacyRedirectTarget('/stays/campsite-dawki')).toBeNull();
+  });
+
+  it('removing or merging a page never lets another page in through the category caps', async () => {
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
+    for (const s of ['winter-in-kohima', 'monsoon-in-gangtok', 'budget-stay-in-shillong-today', 'guesthouse-in-shillong-tonight']) expect(live.has(s), s).toBe(false);
+  });
+});

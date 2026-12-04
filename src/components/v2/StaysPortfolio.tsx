@@ -1,7 +1,7 @@
 /**
  * XTSY stays at a glance (owner, 3 Dec 2026): the flagship travellers hostel, the Shnonpedeng
- * riverside camp (a franchise partner) and the partner stays coming next in Cherrapunji (Sohra)
- * and elsewhere. Shown on /stays and on the Shillong hostel pages, in place of the old
+ * riverside camp (an XTSY franchise). XTSY has no other stays or stay partners (owner, 5 Dec 2026);
+ * the third card points to tours, which include hotels. Shown on /stays and on the Shillong hostel pages, in place of the old
  * competitor comparison.
  */
 import { Link } from '@/lib/router-compat';
@@ -21,7 +21,7 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
       <div className="flex max-w-3xl flex-col gap-3">
         <Heading id="xtsy-stays" className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">{heading}</Heading>
         <p className="m-0 text-[17px] leading-relaxed text-xt-mute">
-          One flagship hostel in New Shillong, a riverside camp at Shnonpedeng, and partner stays on the way across Meghalaya. Book the hostel online; the camp and partner stays through the XTSY desk.
+          One flagship hostel in New Shillong and a riverside camp at Shnonpedeng. Book the hostel online and the camp through the XTSY desk.
         </p>
       </div>
 
@@ -62,11 +62,11 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
         <article className="flex flex-col overflow-hidden rounded-[24px] bg-white">
           <Photo src={IMG.nohkalikai} alt="Nohkalikai Falls near Cherrapunji (Sohra)" className="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 50vw" />
           <div className="flex flex-1 flex-col gap-3 p-7">
-            <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Through the XTSY desk</span>
+            <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Voyage by XTSY</span>
             <h3 className="m-0 text-[26px] font-extrabold leading-tight">Cherrapunji and beyond</h3>
-            <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Travelling beyond Shillong? For Cherrapunji (Sohra) and the rest of Meghalaya and the Northeast, the XTSY desk arranges your stay through trusted travel partners, so you keep one point of contact for the whole trip.</p>
+            <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Travelling beyond Shillong? Cherrapunji (Sohra) is a day trip from the hostel. For longer routes across Meghalaya and the Northeast, multi-day XTSY tours include hotels, so you keep one point of contact for the whole trip.</p>
             <div className="mt-auto flex flex-wrap gap-3 pt-2">
-              <Btn to={waLink('Hi XTSY! I need a stay in Cherrapunji. Dates: … Guests: …')}>Ask the desk</Btn>
+              <Btn to="/tours">See tours</Btn>
             </div>
           </div>
         </article>
