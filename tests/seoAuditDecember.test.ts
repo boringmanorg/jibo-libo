@@ -101,5 +101,12 @@ describe('workation amenities are the confirmed ones', () => {
     expect(s).toMatch(/Daily housekeeping/);
     expect(s).not.toMatch(/meeting rooms|ergonomic|networking nights|coffee and tea all day/i);
     expect(readFileSync('src/data/seoPageFactory.ts', 'utf8')).not.toMatch(/ergonomic|weekly housekeeping/i);
+describe('Zion Backpackers is not on the site', () => {
+  it('has no Zion page, mention or sitemap entry, and the old address redirects (owner, 4 Dec 2026)', async () => {
+    for (const f of ['src/data/seoPagesExpansion.ts', 'src/data/seoPagesOverridesBottom50.ts', 'public/sitemap-hostel.xml', 'public/search-pages.json']) {
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/zion/i);
+    }
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    expect(legacyRedirectTarget('/guides/zion-backpackers-vs-xtsy')).toBe('/stays/best-hostel-in-shillong');
   });
 });

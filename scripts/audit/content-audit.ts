@@ -81,7 +81,7 @@ function factChecks(url: string, text: string, f: Finding[]) {
     const around = ctx(text, m.index!, 90, 60);
     const bistro = /bistro|restaurant|tab\b|café|cafe/i.test(around);
     const want = bistro ? RATING.bistro[0] : RATING.hostel[0];
-    if (m[1] !== want && !(bistro && m[1] === RATING.hostel[0]) && !/zostel|hosteller|oyo|competitor|vs\b|other hostels|madpackers|stargaze hostel|zion|booking\.com|hostelworld|airbnb|goibibo|makemytrip|agoda|\/\s?10\b/i.test(around))
+    if (m[1] !== want && !(bistro && m[1] === RATING.hostel[0]) && !/zostel|hosteller|oyo|competitor|vs\b|other hostels|madpackers|stargaze hostel|booking\.com|hostelworld|airbnb|goibibo|makemytrip|agoda|\/\s?10\b/i.test(around))
       f.push({ rule: 'rating:value', detail: `${m[1]} — "${around}"` });
   }
   for (const m of text.matchAll(/([\d,]{2,6})\+?\s*(?:google\s+|verified\s+|guest\s+|5-star\s+)?reviews/gi)) {

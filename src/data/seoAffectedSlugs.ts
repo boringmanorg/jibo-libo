@@ -120,7 +120,6 @@ export const RECOVERY_LIVE_PAGES: ReadonlyArray<string> = [
   'unique-luxury-stay-india',
   'weekend-meghalaya-trip',
   // 'youth-hostel-shillong' — MERGED → 301 to /stays/best-hostel-in-shillong (see RECOVERY_REDIRECTS)
-  'zion-backpackers-vs-xtsy',
 ];
 
 /**

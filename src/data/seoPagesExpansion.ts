@@ -52,19 +52,6 @@ const competitorPages: SEOPageData[] = [
     ['backpacker-hostel-shillong'],
     ['stargaze hostel shillong', 'stargaze vs xtsy', 'best hostels shillong']
   ),
-
-  mkPage('zion-backpackers-vs-xtsy', 'hostels', 'Hostel',
-    'Zion Backpackers vs XTSY Shillong — Compare', 'Zion Backpackers vs XTSY Travellers Hostel. Honest comparison of prices, amenities, and reviews for Shillong hostels.',
-    'Zion Backpackers vs XTSY Shillong', 'Deciding between Zion Backpackers and XTSY? Compare the two most popular hostels in Shillong and make the right choice for your Meghalaya adventure.',
-    [
-      { heading: 'Why Travelers Choose XTSY', content: 'XTSY is Shillong\'s top-rated backpacker hub:', listItems: ['4.7★ Google rating, 261 Google reviews', 'Dorms from ₹450/night', 'In-house restaurant & common kitchen', '270° panoramic glasshouse room', 'Integrated travel services'] },
-    ],
-    [
-      { question: 'Is XTSY better than Zion Backpackers?', answer: 'XTSY is rated 4.7★ on Google and offers additional services like an in-house restaurant, tour packages, and car rentals alongside great hostel accommodation.' },
-    ],
-    ['backpacker-hostel-shillong'],
-    ['zion backpackers shillong', 'zion vs xtsy', 'shillong hostel comparison']
-  ),
 ];
 
 // ============================================================================
@@ -799,7 +786,6 @@ const foodPages: SEOPageData[] = [
     ['best-restaurants-shillong', 'restaurant-in-shillong', 'best-hostel-in-shillong'],
     ['cafes in shillong', 'best cafe shillong', 'coffee shillong', 'shillong cafe culture']
   ),
-
 ];
 
 // ============================================================================

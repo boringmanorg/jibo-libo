@@ -8,6 +8,9 @@ const RETIRED: Record<string, string> = {
   // Owner, 3 Dec 2026: no competitor comparisons on the site; these now open the XTSY stays page.
   '/stays/xtsy-vs-zostel': '/stays',
   '/guides/zostel-vs-xtsy-shillong': '/stays',
+  // Owner, 4 Dec 2026: Zion Backpackers is not a competitor; the comparison page is removed.
+  '/guides/zion-backpackers-vs-xtsy': '/stays/best-hostel-in-shillong',
+  '/zion-backpackers-vs-xtsy': '/stays/best-hostel-in-shillong',
   '/3-day-meghalaya-itinerary': '/tours/3-day-meghalaya-itinerary',
   '/4x4-expedition-meghalaya': '/tours/4x4-expedition-meghalaya',
   '/5-day-meghalaya-itinerary': '/tours/5-day-meghalaya-itinerary',

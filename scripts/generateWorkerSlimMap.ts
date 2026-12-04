@@ -18,7 +18,10 @@ import path from 'path';
 
 async function main() {
   const { generateSlimMap } = await import('./generateSEOInlineScript');
-  const slim = generateSlimMap();
+  const { legacyRedirectTarget } = await import('../src/data/legacyRedirects');
+  // Retired pages (e.g. competitor comparisons the owner removed) redirect elsewhere; leave them out.
+  const all = generateSlimMap();
+  const slim = Object.fromEntries(Object.entries(all).filter(([slug]) => !['/', '/guides/', '/stays/'].some((pre) => legacyRedirectTarget(pre + slug))));
   const out = path.resolve(process.cwd(), 'public', 'seo-slim-map.json');
   fs.writeFileSync(out, JSON.stringify(slim));
   console.log(`✅ seo-slim-map.json: ${Object.keys(slim).length} entries → ${(JSON.stringify(slim).length / 1024).toFixed(1)} KB`);
