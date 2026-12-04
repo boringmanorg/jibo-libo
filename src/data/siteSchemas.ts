@@ -1,4 +1,7 @@
 
+import { BISTRO_GOOGLE_RATING } from './brandFacts';
+import { BISTRO_BREAKFAST, BISTRO_EVENING } from './tabBistroHours';
+
 /** Owner-confirmed Google Maps pin for the gate of XTSY Travellers Hostel. */
 export const XTSY_MAPS_URL = 'https://maps.google.com/maps?cid=8608608996389917352';
 /**
@@ -76,19 +79,19 @@ export const RESTAURANT_SCHEMA: Record<string, unknown> = {
     addressCountry: "IN",
   },
   geo: { "@type": "GeoCoordinates", latitude: 25.6025457, longitude: 91.9448902 },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      opens: "07:00",
-      closes: "22:30",
-    },
-  ],
+  // TAB Bistro's two daily service windows (tabBistroHours.ts); closed for walk-in lunch.
+  openingHoursSpecification: [BISTRO_BREAKFAST, BISTRO_EVENING].map(({ opens, closes }) => ({
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens,
+    closes,
+  })),
   acceptsReservations: true,
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.7",
-    reviewCount: "142",
+    // TAB Bistro's own Google listing, never the hostel's (brandFacts.ts).
+    ratingValue: BISTRO_GOOGLE_RATING.value,
+    reviewCount: String(BISTRO_GOOGLE_RATING.count),
     bestRating: "5",
   },
 };

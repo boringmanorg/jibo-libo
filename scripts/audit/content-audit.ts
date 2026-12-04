@@ -2,32 +2,40 @@
  * Content + facts audit over every page's server HTML (what Google and AI crawlers read).
  *
  * Checks each page against the owner-confirmed facts:
- *  - prices (per room type), rating 4.7 / 252 reviews (TAB Bistro 4.7 / 142), 10,786+ guests
+ *  - prices (per room type), Google ratings and review counts, guests hosted. These are read from
+ *    the site's own data (room inventory = ZimmerStack rates, brandFacts), so the audit never falls
+ *    behind an approved change (it had been failing daily on old figures until 4 Dec 2026).
  *  - location (New Shillong Township, Mawdiangdiang Road, 793018), phone, email
  *  - no free cancellation / booking amount non-refundable, pet policy, check-in/out
  * plus placeholders, stale years, JSON-LD validity and facts, SEO and AEO signals.
  * Writes <OUT>/content.json (per page) and <OUT>/content-summary.json (per rule, with examples).
  */
 import fs from 'fs';
+import { getRoomById } from '../../src/data/roomInventory';
+import { GOOGLE_RATING, BISTRO_GOOGLE_RATING, HAPPY_GUESTS } from '../../src/data/brandFacts';
 
 const SITE = process.env.SITE_URL || 'http://localhost:4174';
 const OUT = process.env.OUT_DIR || 'shots/content';
 const HOST_RE = /^https?:\/\/(www\.)?xtsy\.one/;
 
 // ---------- facts ----------
+/** Current rate and the crossed-out "was" rate shown beside it, for each site room id. */
+const rates = (...ids: string[]) => [...new Set(ids.flatMap((id) => { const r = getRoomById(id); if (!r) throw new Error(`No room ${id}`); return [r.discountedPrice, r.originalPrice]; }))];
 const PRICES: { key: string; re: RegExp; ok: number[] }[] = [
-  { key: '8-bed dorm', re: /8[- ]?bed/i, ok: [399, 550] },
-  { key: '6-bed mixed dorm', re: /6[- ]?bed(?![^.]{0,20}female)/i, ok: [499, 699] },
-  { key: 'female dorm', re: /female|women/i, ok: [599, 679] },
-  { key: 'king/private room', re: /\bking\b|double room|private room/i, ok: [2399, 3499] },
-  { key: 'Experience by XTSY', re: /270|panorama|glass (suite|room|ensuite|house)|experience by xtsy|stargaze/i, ok: [4999, 2500, 9999] },
-  { key: 'dorm "from" price', re: /(dorm|bed)s?\s*(beds?\s*)?(from|starting|start at|at just|for just|only)/i, ok: [399] },
+  { key: '8-bed dorm', re: /8[- ]?bed/i, ok: rates('8-bed-mixed-dorm') },
+  { key: '6-bed dorm', re: /6[- ]?bed(?![^.]{0,20}female)/i, ok: rates('6-bed-standard-dorm', '6-bed-mixed-dorm') },
+  { key: 'female dorm', re: /female|women/i, ok: rates('4-bed-female-only-dorm') },
+  { key: 'king/private room', re: /\bking\b|double room|private room/i, ok: rates('king-double-room') },
+  // "King and Triple Rooms from ₹2,600" quotes the lower of the two.
+  { key: 'triple room', re: /\btriple\b/i, ok: rates('triple-room', 'king-double-room') },
+  { key: 'Experience by XTSY', re: /270|panorama|glass (suite|room|ensuite|house)|experience by xtsy|stargaze/i, ok: rates('xtsy-270') },
+  { key: 'dorm "from" price', re: /(dorm|bed)s?\s*(beds?\s*)?(from|starting|start at|at just|for just|only)/i, ok: [getRoomById('8-bed-mixed-dorm')!.discountedPrice] },
 ];
-const RATING = { hostel: ['4.7', '252'], bistro: ['4.7', '142'] };
+const RATING = { hostel: [GOOGLE_RATING.value, String(GOOGLE_RATING.count)], bistro: [BISTRO_GOOGLE_RATING.value, String(BISTRO_GOOGLE_RATING.count)] };
 const PHONE_OK = /8837317070/;
 const EMAIL_OK = /^(admin|info|hello|bookings?|support)@xtsy\.one$/i;
 /** Own properties only: partner stays (e.g. the Dawki campsite) have their own address. */
-const OWN = (name: unknown) => /xtsy|tab bistro/i.test(String(name ?? '')) && !/dawki|partner|via xtsy/i.test(String(name ?? ''));
+const OWN = (name: unknown) => /xtsy|tab bistro/i.test(String(name ?? '')) && !/dawki|shnon|camping|partner|via xtsy/i.test(String(name ?? ''));
 
 type Finding = { rule: string; detail: string };
 type PageOut = { url: string; status: number; words: number; findings: Finding[]; seo: Record<string, unknown>; aeo: Record<string, unknown> };
@@ -73,19 +81,22 @@ function factChecks(url: string, text: string, f: Finding[]) {
     const around = ctx(text, m.index!, 90, 60);
     const bistro = /bistro|restaurant|tab\b|café|cafe/i.test(around);
     const want = bistro ? RATING.bistro[0] : RATING.hostel[0];
-    if (m[1] !== want && !(bistro && m[1] === RATING.hostel[0]) && !/zostel|hosteller|oyo|competitor|vs\b|other hostels|madpackers|stargaze hostel|zion/i.test(around))
+    if (m[1] !== want && !(bistro && m[1] === RATING.hostel[0]) && !/zostel|hosteller|oyo|competitor|vs\b|other hostels|madpackers|stargaze hostel|zion|booking\.com|hostelworld|airbnb|goibibo|makemytrip|agoda|\/\s?10\b/i.test(around))
       f.push({ rule: 'rating:value', detail: `${m[1]} — "${around}"` });
   }
   for (const m of text.matchAll(/([\d,]{2,6})\+?\s*(?:google\s+|verified\s+|guest\s+|5-star\s+)?reviews/gi)) {
     const v = m[1].replace(/,/g, '');
     const around = ctx(text, m.index!, 90, 40);
-    const bistro = /bistro|restaurant|tab\b/i.test(around);
+    // Only the words right around the count say whose reviews they are: "TAB Bistro on site. … 256 Google reviews" is the
+    // hostel, "4.7 from 34 reviews · TAB Bistro by XTSY" is the bistro.
+    const near = (text.slice(Math.max(0, m.index! - 40), m.index!).split(/[.\n]/).pop() ?? '') + ' ' + (text.slice(m.index!, m.index! + 40).split(/[.\n]/)[0] ?? '');
+    const bistro = /bistro|restaurant|tab\b/i.test(near);
     const expected = bistro ? RATING.bistro[1] : RATING.hostel[1];
     if (v !== expected && !/zostel|hosteller|oyo|vs\b|other/i.test(around)) f.push({ rule: 'rating:review count', detail: `${v} (expected ${expected}) — "${around}"` });
   }
   for (const m of text.matchAll(/([\d,]{3,7})\+?\s*(?:happy\s+|global\s+|satisfied\s+)?(?:guests|travell?ers|backpackers|visitors)\b/gi)) {
     const v = num(m[1]);
-    if (v >= 500 && v !== 10786) f.push({ rule: 'guests:count', detail: `${m[1]} — "${ctx(text, m.index!)}"` });
+    if (v >= 500 && v !== HAPPY_GUESTS.count) f.push({ rule: 'guests:count', detail: `${m[1]} — "${ctx(text, m.index!)}"` });
   }
   // Location: only flag a wrong-area claim when the same sentence explicitly places
   // XTSY/our property there. General descriptions of Shillong neighbourhoods are valid.
@@ -165,7 +176,9 @@ function jsonLdChecks(html: string, text: string, f: Finding[], aeo: Record<stri
     if (n.address && typeof n.address === 'object') {
       const a = n.address as Record<string, unknown>;
       const s = JSON.stringify(a);
-      if (OWN(n.name) && (!/793018/.test(s) || /mawkhar|police baza/i.test(s))) f.push({ rule: 'schema:address', detail: `${n.name}: ${s.slice(0, 160)}` });
+      // The company itself (Organization / Corporation) has its head office in Coimbatore; only places guests visit must be in New Shillong.
+      const corporate = t.some((x) => /^(Organization|Corporation)$/.test(x)) && !t.some((x) => /Hostel|Hotel|Lodging|Restaurant|LocalBusiness|Campground/.test(x));
+      if (!corporate && OWN(n.name) && (!/793018/.test(s) || /mawkhar|police baza/i.test(s))) f.push({ rule: 'schema:address', detail: `${n.name}: ${s.slice(0, 160)}` });
     }
     if (n.geo && typeof n.geo === 'object') {
       const g = n.geo as Record<string, unknown>;
