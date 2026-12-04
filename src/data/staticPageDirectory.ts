@@ -187,11 +187,6 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY on the Umngot, and partner stays coming to Cherrapunji and beyond."
   },
   {
-    "path": "/stays/partner-stays",
-    "title": "Become an XTSY Partner Stay in Meghalaya | XTSY",
-    "description": "Run a homestay or guest house in Sohra, Tyrna, Dawki or elsewhere in the Northeast? Host XTSY guests and group trips. See what we look for and apply."
-  },
-  {
     "path": "/stays/pet-friendly",
     "title": "Pet Friendly Stay in Shillong, Meghalaya | XTSY",
     "description": "Travelling with a pet in Meghalaya? See XTSY's pet policy, which room types allow pets, nearby vets, and walking routes around New Shillong Township."

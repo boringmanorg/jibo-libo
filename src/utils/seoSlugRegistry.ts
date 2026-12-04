@@ -64,7 +64,6 @@ export const STATIC_ROUTES: ReadonlyArray<string> = [
   '/about/contact',
   '/guides',
   '/guides/meghalaya-festivals',
-  '/stays/partner-stays',
   '/tours/backpacking-india',
   '/guides/places-to-visit-in-meghalaya',
   '/tab-bistro/catering',

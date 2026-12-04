@@ -82,7 +82,6 @@ const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = 
   { path: '/about/contact', priority: '0.6', changefreq: 'monthly' },
   { path: '/tab-bistro/catering', priority: '0.7', changefreq: 'weekly' },
   { path: '/guides/meghalaya-festivals', priority: '0.8', changefreq: 'monthly' },
-  { path: '/stays/partner-stays', priority: '0.6', changefreq: 'monthly' },
   { path: '/tours/backpacking-india', priority: '0.7', changefreq: 'monthly' },
   { path: '/guides/places-to-visit-in-meghalaya', priority: '0.8', changefreq: 'weekly' },
   { path: '/travel-guide/guwahati-to-shillong-transport', priority: '0.8', changefreq: 'monthly' },
