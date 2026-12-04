@@ -141,7 +141,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
     sections: [
       {
         heading: 'Private Rooms Available Today',
-        content: `Our private rooms offer hotel-grade comfort at hostel-friendly prices. Every room includes high-speed Wi-Fi, hot water, daily housekeeping, and mountain views.`,
+        content: `Our private rooms offer hotel-grade comfort at hostel-friendly prices. Every room includes stable business internet, hot water, daily housekeeping, and mountain views.`,
         listItems: [
           `King Room with Mountain View — ${inr('king-double-room')}/night (fits 2 guests)`,
           `Experience by XTSY — ${inr('xtsy-270')}/night (luxury experience)`,

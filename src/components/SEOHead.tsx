@@ -78,12 +78,12 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
   },
   'work-from-home': {
     title: "Workation in Shillong — Co-Working Hostel | XTSY",
-    description: "Remote work from XTSY Shillong. High-speed WiFi, mountain views, co-working space. The digital nomad's dream workation.",
+    description: "Remote work from XTSY Shillong. Stable business internet, mountain views, co-working space. The digital nomad's dream workation.",
     keywords: "workation Shillong, digital nomad hostel, co-working Meghalaya, remote work India",
   },
   'xtsy-270': {
-    title: "Experience by XTSY — India's First Stargazing Room | XTSY",
-    description: "India's first 270° panoramic glass suite in Shillong. Stargazing, mountain views, luxury glamping. Perfect for couples & anniversaries.",
+    title: "Experience by XTSY — Glass Suite in New Shillong | XTSY",
+    description: "India's first 270° panoramic glass suite in Shillong. Mountain views, luxury glamping. Perfect for couples & anniversaries.",
     keywords: "glass suite Shillong, stargazing room India, luxury glamping Meghalaya, romantic stay Shillong",
   },
   'xtsy-rentals': {

@@ -77,3 +77,11 @@ describe('no full-width photo band at the top of pages', () => {
     expect(readFileSync('src/components/v2/SiteHeader.tsx', 'utf8')).not.toMatch(/RouteHeroBand/);
   });
 });
+
+describe('internet is described as stable business internet', () => {
+  it('makes no speed claim (owner, 4 Dec 2026)', () => {
+    for (const f of ['src/pages/v2/WorkationV2.tsx', 'src/data/seoPageFactory.ts', 'src/data/seoPages.ts', 'src/data/rooms/xtsy270.ts', 'src/data/roomInventory.ts']) {
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/\d+\+?\s?mbps|high-speed|fast wi-?fi/i);
+    }
+  });
+});

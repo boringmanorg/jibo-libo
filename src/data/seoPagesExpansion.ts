@@ -332,7 +332,7 @@ const experiencePages: SEOPageData[] = [
     'Luxury Resorts for Couples in Shillong | Experience by XTSY', 'Romantic luxury stays in Shillong for couples. Experience by XTSY, a 270° panoramic glass suite, with forest views. Perfect for honeymoons & anniversaries.',
     'Luxury Resorts for Couples in Shillong', 'Looking for a romantic luxury stay in Shillong? XTSY\'s 270° panoramic glasshouse offers couples an unforgettable experience — wake up to forest views in a glass-walled room.',
     [
-      { heading: 'Experience by XTSY', content: 'The ultimate romantic stay:', listItems: ['270° panoramic glass walls', 'Surrounded by pine forests', 'Queen-size bed with premium linen', 'Private bathroom with hot shower', 'Star-gazing from your bed', 'Starting at ₹5,400/night'] },
+      { heading: 'Experience by XTSY', content: 'The ultimate romantic stay:', listItems: ['270° panoramic glass walls', 'Surrounded by pine forests', 'Queen-size bed with premium linen', 'Private bathroom with hot shower', 'Night views through the glass, weather permitting (never guaranteed)', 'Starting at ₹5,400/night'] },
       { heading: 'Romantic Experiences', content: 'Make your stay special:', listItems: ['Candlelit dinner at TAB Bistro', 'Sunrise view from the glasshouse', 'Couple\'s day trip to Dawki', 'Cherry blossom walks (March-April)', 'Bonfire under the stars'] },
     ],
     [
@@ -347,7 +347,7 @@ const experiencePages: SEOPageData[] = [
     'Unique Luxury Stays in India — Experience by XTSY', 'Experience India\'s most unique luxury stay — Experience by XTSY in Shillong. 270° panoramic glass room in pine forest. Book now.',
     'Unique Luxury Stay in India — Experience by XTSY', 'Looking for a truly unique luxury stay in India? Experience by XTSY in Shillong offers a one-of-a-kind experience — sleep in a glass room surrounded by pine forests.',
     [
-      { heading: 'Why It\'s Unique', content: 'What makes XTSY 270° special:', listItems: ['India\'s only 270° panoramic glass room', 'Located in Meghalaya\'s pine forests', 'Unobstructed views of hills & sky', 'Star-gazing from bed', 'Instagram-worthy design'] },
+      { heading: 'Why It\'s Unique', content: 'What makes XTSY 270° special:', listItems: ['India\'s only 270° panoramic glass room', 'Located in Meghalaya\'s pine forests', 'Unobstructed views of hills & sky', 'Night views through the glass, weather permitting (never guaranteed)', 'Instagram-worthy design'] },
       { heading: 'The Experience', content: 'A stay at XTSY 270° includes:', listItems: ['Premium queen-size bed', 'Private bathroom with hot shower', 'Breakfast not included — TAB Bistro opens at 8:45 AM', 'Access to all XTSY amenities', 'Guided nature walk on request'] },
     ],
     [

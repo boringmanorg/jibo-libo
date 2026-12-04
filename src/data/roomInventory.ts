@@ -144,7 +144,7 @@ export const ROOM_INVENTORY: Record<string, RoomType> = {
       '270° Panoramic Glass Walls',
       'Luxury Ensuite Washroom',
       'Premium Mountain Views',
-      'High-Speed Wi-Fi',
+      'Stable Business Internet',
       'Air Conditioning',
       '4K QLED Television',
       'Netflix & Chill',

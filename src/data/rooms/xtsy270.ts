@@ -24,7 +24,7 @@ export const XTSY270_DATA = {
     '270° Panoramic Glass Walls',
     'Luxury Ensuite Washroom',
     'Premium Mountain Views',
-    'High-Speed Wi-Fi',
+    'Stable Business Internet',
     'Air Conditioning',
     '4K QLED Television',
     'Netflix & Chill',
@@ -48,7 +48,7 @@ export const XTSY270_DATA = {
     },
     {
       icon: Wifi,
-      title: 'High-Speed Wi-Fi',
+      title: 'Stable Business Internet',
       description: 'Seamless internet for remote work and streaming with mountain views'
     },
     {

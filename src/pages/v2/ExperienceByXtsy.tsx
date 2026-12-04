@@ -42,11 +42,11 @@ const LOVE: [string, string, number][] = [
 
 const FEATURES = [
   { t: '270° glass walls', d: 'Mountains, forest and sky on three sides.' },
-  { t: 'Stargazing from bed', d: 'Open sky above the bed on clear nights.' },
+  { t: 'Night views', d: 'Hills and sky through the glass. The UV-treated glass cuts visibility, and night views depend on the weather; stargazing is never promised.' },
   { t: 'Queen bed', d: 'Hotel-grade linen and two comfort pillows each.' },
   { t: 'Private en-suite', d: 'Premium fittings, with a view of its own.' },
   { t: 'Air conditioning', d: 'Comfortable in every season.' },
-  { t: 'High-speed Wi-Fi', d: 'Fast enough for a morning call, if you must.' },
+  { t: 'Stable business internet', d: 'Good for a morning call, if you must.' },
   { t: 'QLED 4K TV', d: 'Netflix ready for rainy Meghalaya evenings.' },
 ];
 

@@ -42,6 +42,16 @@ export function photoByKey(key: string): PlacePhoto | null {
   return { src: big(px.srcs), srcSet: px.srcs.map(([w, u]) => `${u} ${w}w`).join(', '), w: px.w, h: px.h, alt: px.alt };
 }
 
+/** The description of a reviewed place photo by any of its image addresses, so a reused photo keeps saying what it shows. */
+export function placePhotoAltBySrc(src?: string): string | undefined {
+  if (!src || !/\/img\/(pl|o)\//.test(src)) return undefined;
+  const path = src.replace(/^https?:\/\/[^/]+/, '').split('?')[0];
+  for (const p of [...Object.values(PLACE_PHOTOS), ...Object.values(OWN_PLACE_PHOTOS)]) {
+    if (p.srcs.some(([, u]) => u === path) || p.avifSrcs?.some(([, u]) => u === path)) return p.alt;
+  }
+  return undefined;
+}
+
 /** Heading subject → photo keys, most specific first; the first key that has a photo is used. */
 const SUBJECTS: [RegExp, string[]][] = [
   // Meghalaya attractions
