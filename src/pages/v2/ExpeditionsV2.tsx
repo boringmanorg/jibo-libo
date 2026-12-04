@@ -107,7 +107,7 @@ export function ExpeditionRouteV2() {
       <PageHero
         size="md"
         eyebrow={`${label} expedition · ${expedition.name.split(' — ')[1] ?? `${expedition.distanceKm} km`}`}
-        title={expedition.name.split(' — ')[0]}
+        title={`${expedition.name.split(' — ')[0]} by ${label.toLowerCase()}`}
         text={intro}
         actions={<><Btn to={wa}>Ask on WhatsApp</Btn><Btn to={BOOKING_URL} kind="outline">Check availability</Btn></>}
         media={<Photo src={reviewedPhoto(`exp-${expedition.slug}`) || photoFor(expedition.name, expedition.highlights.join(' '))} alt={expedition.name} eager tone="slate" className="aspect-[628/480] rounded-[32px]" />}

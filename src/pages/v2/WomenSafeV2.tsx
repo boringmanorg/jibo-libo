@@ -8,6 +8,7 @@ import { PageShell, PageHero, Btn, CheckPanel, FaqList, SplitFeature, PAD } from
 import { Photo, Eyebrow, waLink } from '@/components/v2/primitives';
 import { inr, roomPrice } from '@/components/v2/pricing';
 import { BOOKING_URL } from '@/data/booking';
+import PageNotes from '@/components/PageNotes';
 
 const FAQS = [
   { q: 'Do you have a women-only dorm?', a: 'Yes. The 4-bed female-only dorm has secure access, individual bed curtains and personal lockers.' },
@@ -61,6 +62,17 @@ export default function WomenSafeV2() {
             </figure>
           )}
         </SplitFeature>
+
+        <PageNotes
+          id="solo-trip-notes"
+          title="Planning a solo trip from Shillong"
+          notes={[
+            { h: 'Getting to the hostel', p: 'Most travellers fly into Guwahati and reach Shillong in about 3 hours by road. Tell the desk your arrival time and we can book a trusted cab for you, including from the airport.' },
+            { h: 'Booking the female dorm', p: `The 4-bed female-only dorm is ${price} a night. Book it online like any other room; the female dorm is only for women guests.` },
+            { h: 'Day trips with company', p: 'Cherrapunji, Dawki and Mawlynnong are full-day trips from the hostel. Ask at the desk to share a cab with other guests, or join an XTSY group tour if you would rather travel with others.' },
+            { h: 'Before you head out', p: 'The desk shares local tips, safe routes and the timings for shared taxis. Carry photo ID, keep the desk number on WhatsApp, and start long day trips early so you are back before dark.' },
+          ]}
+        />
 
         <FaqList faqs={FAQS} />
       </PageShell>

@@ -10,6 +10,7 @@ import { formatLocalDateString, getLocalToday } from '@/lib/date-utils';
 import { bookingPageSource } from '@/utils/privacyCompliantWhatsApp';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { waLink } from '@/components/v2/primitives';
+import PageNotes from '@/components/PageNotes';
 
 const OFFER = [
   { t: 'Guests from XTSY', d: 'Travellers on XTSY tours, plus guests who ask the XTSY desk for a stay outside Shillong.' },
@@ -117,6 +118,17 @@ export default function PartnerStaysV2() {
           )}
         </div>
       </section>
+
+      <PageNotes
+        id="partner-steps"
+        title="What happens after you apply"
+        notes={[
+          { h: 'A call from the XTSY desk', p: 'We call to learn about your rooms, meals, how guests reach you and when you are open, and to answer your questions about working with XTSY.' },
+          { h: 'A visit to your stay', p: 'Someone from XTSY visits before anything is listed, to see the rooms, bathrooms and kitchen and to meet the host or caretaker.' },
+          { h: 'Agreeing terms', p: 'Rates, payment and how bookings are confirmed are agreed with each host one to one. Nothing is published on xtsy.one until you have agreed.' },
+          { h: 'Hosting XTSY guests', p: 'The XTSY desk sends you guest names and arrival times ahead of each stay and stays in touch with the guest, so you can focus on hosting.' },
+        ]}
+      />
     </PageShell>
   );
 }

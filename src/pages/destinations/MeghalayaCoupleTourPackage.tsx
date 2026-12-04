@@ -6,6 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { Heart, Check, Calendar } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
+import PageNotes from '@/components/PageNotes';
 
 const MeghalayaCoupleTourPackage = () => (
   <div className="min-h-screen bg-background">
@@ -63,6 +64,19 @@ const MeghalayaCoupleTourPackage = () => (
             Book via WhatsApp
           </button>
         </div>
+
+        <PageNotes
+          variant="plain"
+          id="couple-trip-notes"
+          title="How the five days fit together"
+          notes={[
+            { h: 'A suggested order', p: 'Arrive and settle into Experience by XTSY, then spend a day on Shillong and the sunset picnic at Laitlum, a day in Cherrapunji, and a day on the Umngot at Dawki. The XTSY desk confirms the final order with you, around your dates and the weather.' },
+            { h: 'Getting there', p: 'Airport or station transfers are included. Most couples arrive at Guwahati, about 3 hours from Shillong by road, so plan an arrival before mid-afternoon to reach the suite in daylight.' },
+            { h: 'Where you stay', p: 'Experience by XTSY is the glass couple suite at XTSY Travellers Hostel in New Shillong Township. The other two nights are in a private room at the same hostel, so you never change towns.' },
+            { h: 'When to go', p: 'November to April is best: the Umngot at Dawki runs clear for the boat ride and Laitlum sunsets are rarely lost to cloud. In the monsoon the Cherrapunji waterfalls are at their fullest.' },
+            { h: 'Booking', p: 'Message the XTSY desk on WhatsApp with your dates. The booking amount is non-refundable once confirmed, and the plan can be adjusted for a special occasion such as an anniversary or a birthday. Tell us about food preferences for the two special dinners when you book.' },
+          ]}
+        />
 
         <nav className="mt-12 border-t border-border pt-8">
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">

@@ -12,6 +12,9 @@ const SITE_URL = "https://xtsy.one";
 export const DEFAULT_OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/1WJsBBRRZpg9MH8fICqqeJ2sC6q1/social-images/social-1765259372136-with_padding.png";
 
+/** The hostel's front, for pages with no photo of their own. */
+const FALLBACK_OG_IMAGE = `${SITE_URL}/img/o/xtsy-hostel-front-1280.webp`;
+
 export interface RouteHeadInput {
   /** Path beginning with "/" — used for canonical + og:url. */
   path: string;
@@ -54,7 +57,10 @@ function avifPreload(href?: string, srcSet?: string) {
 export function buildRouteHead(input: RouteHeadInput) {
   const av = input.preloadImage ? avifPreload(input.preloadImage, input.preloadImageSrcSet) : null;
   const url = canonicalFor(input.path);
-  const image = input.image?.startsWith('https://') ? input.image : undefined;
+  // Every page gets a social preview image (SEO audit, 4 Dec 2026): its own image, else its hero,
+  // else the hostel. Relative paths become absolute, as og:image needs.
+  const abs = (src?: string) => (!src ? undefined : src.startsWith('https://') ? src : src.startsWith('/') ? `${SITE_URL}${src}` : undefined);
+  const image = abs(input.image) ?? abs(input.preloadImage) ?? FALLBACK_OG_IMAGE;
 
   return {
     meta: [

@@ -7,6 +7,7 @@ import PlanTripLinks from '@/components/PlanTripLinks';
 import { IndianRupee, Bed, Car, UtensilsCrossed } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
 import { BOOKING_URL } from '@/data/booking';
+import PageNotes from '@/components/PageNotes';
 
 const BlogBudgetTrip = () => (
   <div className="min-h-screen bg-background">
@@ -54,6 +55,18 @@ const BlogBudgetTrip = () => (
             <div className="flex justify-between border-t border-border pt-2 mt-2"><span className="font-bold text-foreground">Total</span><span className="font-bold text-foreground text-lg">₹8,000</span></div>
           </div>
         </div>
+
+        <PageNotes
+          variant="plain"
+          id="budget-tips"
+          title="Ways to keep costs down"
+          notes={[
+            { h: 'Share the driving', p: 'Taxis are the biggest cost after your bed. Shared taxis run from Shillong to Cherrapunji and Dawki, and the hostel common room is the easiest place to find others to split a cab with.' },
+            { h: 'Eat where locals eat', p: 'Khasi rice dishes such as jadoh and simple local canteens cost far less than tourist restaurants, and most viewpoints and waterfalls are free to visit.' },
+            { h: 'Pick your season', p: 'October to April has the most dependable weather, so fewer days are lost to rain. Book early for long weekends and the December holidays, when beds go fast.' },
+            { h: 'What this budget leaves out', p: 'The total above covers five days in Meghalaya. It does not include your flight or train to Guwahati, or private taxis if you would rather not share.' },
+          ]}
+        />
 
         <section className="mt-10 bg-primary/10 rounded-2xl p-8 text-center">
           <h2 className="text-xl font-bold text-foreground">Stay at XTSY — Shillong's Best Budget Hostel</h2>

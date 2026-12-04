@@ -1,0 +1,54 @@
+/** SEO audit of 4 Dec 2026, fixes 1–4. */
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { guidePath } from '@/lib/guidePath';
+import { resolveLinkTarget } from '@/data/linkTargets';
+import { buildRouteHead } from '@/lib/seo-head';
+import { NE_STATES } from '@/data/neTaxonomy';
+import { CITY_GUIDES } from '@/data/cityGuides';
+
+describe('internal links skip redirects', () => {
+  it('sends retired guide slugs straight to their live page', () => {
+    expect(guidePath('meghalaya-3-day-itinerary')).toBe('/tours/3-day-meghalaya-itinerary');
+    expect(guidePath('backpacker-hostel-shillong')).toBe('/stays/best-hostel-in-shillong');
+    expect(resolveLinkTarget('/guides/meghalaya-3-day-itinerary')).toBe('/tours/3-day-meghalaya-itinerary');
+    expect(resolveLinkTarget('/guides/backpacker-hostel-shillong#rooms')).toBe('/stays/best-hostel-in-shillong#rooms');
+  });
+
+  it('leaves live guide addresses alone', () => {
+    expect(guidePath('things-to-do-in-meghalaya')).toBe('/guides/things-to-do-in-meghalaya');
+    expect(resolveLinkTarget('/guides/things-to-do-in-meghalaya')).toBe('/guides/things-to-do-in-meghalaya');
+  });
+
+  it('has no link to the retired self check-in page', () => {
+    expect(readFileSync('src/pages/v2/CampsiteV2.tsx', 'utf8')).not.toContain('/check-in');
+  });
+});
+
+describe('every page has a social preview image', () => {
+  const og = (h: ReturnType<typeof buildRouteHead>) => h.meta.find((m) => 'property' in m && m.property === 'og:image')?.content;
+
+  it('uses the page image, then the hero, then the hostel photo, always absolute', () => {
+    expect(og(buildRouteHead({ path: '/a', title: 't', description: 'd', image: 'https://cdn.example/x.jpg' }))).toBe('https://cdn.example/x.jpg');
+    expect(og(buildRouteHead({ path: '/a', title: 't', description: 'd', preloadImage: '/img/o/hero.webp' }))).toBe('https://xtsy.one/img/o/hero.webp');
+    expect(og(buildRouteHead({ path: '/a', title: 't', description: 'd' }))).toBe('https://xtsy.one/img/o/xtsy-hostel-front-1280.webp');
+  });
+});
+
+describe('city pages carry planning notes', () => {
+  it('covers every city hub', () => {
+    for (const s of NE_STATES) for (const c of s.cities) expect(CITY_GUIDES[`${s.slug}/${c.slug}`], `${s.slug}/${c.slug}`).toBeTruthy();
+  });
+
+  it('only calls the New Shillong hostel and the Shnonpedeng camp our own stays', () => {
+    for (const [k, g] of Object.entries(CITY_GUIDES)) {
+      if (/our own stay/.test(g.stay)) expect(g.stay, k).toMatch(/New Shillong Township/);
+    }
+  });
+});
+
+describe('expedition pages have distinct headings', () => {
+  it('names the vehicle in the heading', () => {
+    expect(readFileSync('src/pages/v2/ExpeditionsV2.tsx', 'utf8')).toMatch(/by \$\{label\.toLowerCase\(\)\}/);
+  });
+});

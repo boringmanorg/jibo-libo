@@ -4,6 +4,7 @@ import Footer from '@/components/Footer';
 import { NE_STATES } from '@/data/neTaxonomy';
 import { MapPin } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
+import PageNotes from '@/components/PageNotes';
 
 const DestinationsIndex = () => (
   <div className="min-h-screen bg-background">
@@ -43,6 +44,18 @@ const DestinationsIndex = () => (
             </article>
           ))}
         </div>
+
+        <PageNotes
+          variant="plain"
+          id="plan-a-route"
+          title="Planning a Northeast route"
+          notes={[
+            { h: 'Where trips start', p: 'Guwahati has the region\'s busiest airport and railway station and is about 3 hours from Shillong, so most Meghalaya, Assam and Arunachal trips begin there. Nagaland trips usually start at Dimapur, and Imphal, Aizawl and Agartala have their own airports.' },
+            { h: 'Permits', p: 'Indian travellers need an Inner Line Permit for Arunachal Pradesh, Nagaland, Mizoram and Manipur. Meghalaya, Assam and Tripura need no permit. Foreign nationals should check the current rules for each state before travelling.' },
+            { h: 'When to go', p: 'October to April is the dry season and the easiest time for most routes. June to September brings heavy monsoon rain: the waterfalls are at their best, but hill roads can be slow and some parks close.' },
+            { h: 'Where you stay', p: 'XTSY\'s own stay is XTSY Travellers Hostel in New Shillong Township, the base for day trips across Meghalaya. Elsewhere, XTSY books trusted partner stays and stays your single point of contact on WhatsApp.' },
+          ]}
+        />
       </div>
     </main>
     <PageFaq path="/destinations" />
