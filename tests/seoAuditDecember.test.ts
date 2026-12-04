@@ -85,3 +85,11 @@ describe('internet is described as stable business internet', () => {
     }
   });
 });
+
+describe('XTSY is not positioned as a budget option', () => {
+  it('no budget, cheapest or most-affordable wording about XTSY in the main stay copy (owner, 4 Dec 2026)', () => {
+    for (const f of ['src/data/stayHub.ts', 'src/data/seoPageFactory.ts', 'src/components/ShillongHostelLinkBlock.tsx', 'src/data/meghalayaDestinations.ts']) {
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/most trusted budget|budget-friendly (bed|stay|hostel)|most affordable backpacker|an affordable, (central|well-located)/i);
+    }
+  });
+});

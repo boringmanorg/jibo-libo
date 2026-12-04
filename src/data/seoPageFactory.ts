@@ -202,7 +202,7 @@ const faqsForRoute = (from: string, to: string): SEOFaq[] => regionFor(to) ? [
 const faqsForInstitution = (instSlug: string, instName: string, type: 'medical' | 'education'): SEOFaq[] => {
   const audience = type === 'medical' ? 'patient attendants' : 'students and parents';
   return [
-    { question: `What is the closest stay to ${instName}?`, answer: `XTSY Travellers Hostel in Mawdiangdiang offers comfortable, budget-friendly stays within easy reach of ${instName} with 24/7 check-in for ${audience}.` },
+    { question: `What is the closest stay to ${instName}?`, answer: `XTSY Travellers Hostel in Mawdiangdiang offers comfortable stays within easy reach of ${instName} with 24/7 check-in for ${audience}.` },
     { question: `Do you offer long-stay rates near ${instName}?`, answer: `Yes — guests visiting ${instName} can request weekly and monthly rates on WhatsApp. We accommodate flexible check-in times.` },
     { question: `Is the stay near ${instName} safe and quiet?`, answer: `XTSY runs a 24/7 manned reception, secure lockers and quiet zones — ideal for ${audience} who need rest.` },
     { question: `How do I reach ${instName} from XTSY?`, answer: `Local taxis and shared cabs are available. We're happy to arrange pickup — message +91 88373 17070.` },
@@ -383,7 +383,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
     title,
     metaDescription,
     h1: `${intentLabel} ${inst.name}`,
-    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY does not have its own stay there — our currently held properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. The XTSY desk can book a trusted partner stay near ${inst.name} on WhatsApp.` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted budget-friendly stay nearby — with 24/7 check-in, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
+    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY does not have its own stay there — our currently held properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. The XTSY desk can book a trusted partner stay near ${inst.name} on WhatsApp.` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted stay nearby — with 24/7 check-in, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
     sections: [
       {
         heading: away ? `Getting to ${inst.name}` : `Distance & Transport from XTSY to ${inst.name}`,
@@ -404,7 +404,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
     ctaText: 'Book on WhatsApp',
     ctaLink: `https://wa.me/918837317070?text=Hi, I need a stay near ${inst.name}`,
     keywords: [`stay near ${inst.name}`, `${inst.name} accommodation`, `hostel near ${inst.name}`, inst.type === 'medical' ? 'patient attendant stay shillong' : 'student stay shillong'],
-    quickAnswer: away ? `XTSY has no own stay near ${inst.name}; its currently held properties are in New Shillong Township and Shnonpedeng, Meghalaya. The XTSY desk books partner stays near ${inst.name} on WhatsApp +91 88373 17070.` : `XTSY Travellers Hostel is the most trusted budget stay near ${inst.name}, offering 24/7 check-in, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
+    quickAnswer: away ? `XTSY has no own stay near ${inst.name}; its currently held properties are in New Shillong Township and Shnonpedeng, Meghalaya. The XTSY desk books partner stays near ${inst.name} on WhatsApp +91 88373 17070.` : `XTSY Travellers Hostel is the most trusted stay near ${inst.name}, offering 24/7 check-in, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
   });
 }
 
@@ -468,8 +468,8 @@ export function buildDurationItineraryPage(slug: string): SEOPageData {
       ? `${durLabel} ${stateLabel} Trip Plan for ${YEAR}`
       : `${durLabel} ${stateLabel} Itinerary for ${YEAR}`,
     intro: isTrip
-      ? `Planning a ${durLabel.toLowerCase()} ${stateLabel} trip? This XTSY-tested plan covers the ideal route, realistic costs, transit timings and budget-friendly stays so you can travel without second-guessing.`
-      : `Our ${durLabel.toLowerCase()} ${stateLabel} itinerary is the most-asked plan among XTSY travellers. It balances iconic spots, hidden gems, comfortable transit and budget-friendly stays.`,
+      ? `Planning a ${durLabel.toLowerCase()} ${stateLabel} trip? This XTSY-tested plan covers the ideal route, realistic costs, transit timings and well-chosen stays so you can travel without second-guessing.`
+      : `Our ${durLabel.toLowerCase()} ${stateLabel} itinerary is the most-asked plan among XTSY travellers. It balances iconic spots, hidden gems, comfortable transit and well-chosen stays.`,
     sections: [
       thingsToDoSection(stateRaw),
       howToReachSection(stateRaw),

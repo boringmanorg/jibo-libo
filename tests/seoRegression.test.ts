@@ -164,11 +164,11 @@ describe('SEO regression: page volume', () => {
 
 
 describe('SEO regression: budget hostel canonical migration', () => {
-  it('uses the budget wording and canonical route for the hostel hub', async () => {
+  it('keeps the canonical route for the hostel hub without positioning XTSY as budget (owner, 4 Dec 2026)', async () => {
     const { stayHubCopy } = await import('../src/data/stayHub');
     const copy = stayHubCopy('budget');
     expect(copy.path).toBe('/stays/budget-hostels-shillong');
-    expect(copy.h1.toLowerCase()).toContain('budget');
+    expect(copy.h1.toLowerCase()).not.toContain('budget');
     expect(copy.keywords.toLowerCase()).not.toContain('cheap');
   });
 

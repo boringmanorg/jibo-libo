@@ -378,8 +378,8 @@ const experiencePages: SEOPageData[] = [
 // ============================================================================
 const accommodationExpansionPages: SEOPageData[] = [
   mkPage('stays-in-shillong', 'accommodation', 'LodgingBusiness',
-    'Best Stays in Shillong 2026 — Budget to Luxury | XTSY', 'Find the best stays in Shillong. Hostels from ₹450, private rooms from ₹2,600, luxury glasshouse ₹5,400. All at XTSY Travellers Hostel.',
-    'Best Stays in Shillong', 'From budget dorms to luxury glasshouse — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 261 Google reviews, in New Shillong Township with in-house dining.',
+    'Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY', 'Find the best stays in Shillong. Hostels from ₹450, private rooms from ₹2,600, luxury glasshouse ₹5,400. All at XTSY Travellers Hostel.',
+    'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 261 Google reviews, in New Shillong Township with in-house dining.',
     [
       { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹450/night', '6-Bed Mixed Dorm — ₹550/night', '4-Bed Female-Only Dorm — ₹650/night', 'King Room with Mountain View — ₹2,600/night', 'Experience by XTSY — ₹5,400/night'] },
       { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, lounge access, luggage storage, and 24/7 reception. In-house TAB Bistro restaurant for meals.' },
@@ -449,7 +449,7 @@ const accommodationExpansionPages: SEOPageData[] = [
   ),
 
   mkPage('guest-house-shillong', 'accommodation', 'LodgingBusiness',
-    'Guest House in Shillong — Affordable Stays | XTSY', 'Budget guest house stays in Shillong from ₹450. Clean rooms, free WiFi, hot water. Better than traditional guest houses. Book XTSY.',
+    'Guest House in Shillong — Rooms & Dorms | XTSY', 'Budget guest house stays in Shillong from ₹450. Clean rooms, free WiFi, hot water. Better than traditional guest houses. Book XTSY.',
     'Guest House in Shillong', 'Looking for a guest house in Shillong? XTSY Travellers Hostel offers guest house-style comfort at hostel prices — private rooms from ₹2,600 with all modern amenities.',
     [
       { heading: 'Better Than a Guest House', content: 'XTSY offers more than a traditional guest house:', listItems: ['Private rooms from ₹2,600/night', 'All rooms with attached bathroom', 'Free WiFi & hot water', 'In-house restaurant (TAB Bistro)', 'Common lounge & kitchen', 'Tour desk & car rental'] },
@@ -855,7 +855,7 @@ const weddingExpansionPages: SEOPageData[] = [
 const hospitalExpansionPages: SEOPageData[] = [
   mkPage('hospital-accommodation-shillong', 'hospitals', 'LodgingBusiness',
     'Hospital Accommodation Shillong — Near NEIGRIHMS', 'Affordable accommodation near hospitals in Shillong. Patient attendants & families. From ₹450/night near NEIGRIHMS. Book XTSY.',
-    'Hospital Accommodation in Shillong', 'Need accommodation near hospitals in Shillong? XTSY offers affordable stays for patient attendants and families near NEIGRIHMS and other major hospitals.',
+    'Hospital Accommodation in Shillong', 'Need accommodation near hospitals in Shillong? XTSY offers comfortable stays for patient attendants and families near NEIGRIHMS and other major hospitals.',
     [
       { heading: 'Near NEIGRIHMS', content: 'Accommodation options:', listItems: ['XTSY is 15 min from NEIGRIHMS', 'Dorm beds from ₹450/night', 'Private rooms from ₹2,600/night', 'Weekly/monthly rates available', 'Kitchen access for home cooking', 'Quiet, restful environment'] },
       { heading: 'What We Provide', content: 'Support for hospital visitors:', listItems: ['Flexible check-in/check-out', 'Luggage storage during hospital visits', 'WiFi for staying connected', 'In-house meals at TAB Bistro', 'Local transport assistance'] },

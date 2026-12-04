@@ -194,7 +194,7 @@ const HotelsInShillong = memo(() => {
 
           <section className="bg-primary/10 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-bold text-foreground">Book Your Shillong Hotel</h2>
-            <p className="mt-2 text-muted-foreground">From budget rooms to Experience by XTSY.</p>
+            <p className="mt-2 text-muted-foreground">From dorm beds to Experience by XTSY.</p>
             <div className="mt-6 flex flex-wrap gap-4 justify-center">
               <Link to="/stays/best-hostel-in-shillong"><Button className="gap-2">Budget Stays</Button></Link>
               <Link to="/stays/luxury-glamping-shillong"><Button variant="outline">Luxury Glamping</Button></Link>

@@ -97,7 +97,7 @@ export const PILLAR_PAGES: SEOPageData[] = [
     [
       { question: 'How many days is enough for Meghalaya?', answer: '5 days is the recommended minimum to cover Shillong, Cherrapunji, Dawki, and one trek. 7 days allows a more relaxed pace with Jaintia Hills exploration.' },
       { question: 'Can I do Meghalaya in 3 days?', answer: 'Yes, a 3-day trip covers Shillong, Cherrapunji, and Laitlum Canyons — the top highlights. It\'s rushed but doable for a long weekend escape.' },
-      { question: 'What is the best base for exploring Meghalaya?', answer: 'Shillong is the best base. All major destinations are 1-3 hours away by road. XTSY Hostel in Shillong offers affordable stays and organized tours to all key destinations.' },
+      { question: 'What is the best base for exploring Meghalaya?', answer: 'Shillong is the best base. All major destinations are 1-3 hours away by road. XTSY Hostel in Shillong offers comfortable stays and organized tours to all key destinations.' },
     ],
     ['meghalaya-travel-guide', '2-day-shillong-itinerary', '5-day-meghalaya-itinerary', '7-day-meghalaya-itinerary'],
     ['meghalaya itinerary', 'meghalaya trip plan', 'meghalaya day by day', 'how to plan meghalaya trip', 'meghalaya route plan']

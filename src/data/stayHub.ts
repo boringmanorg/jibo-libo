@@ -36,15 +36,15 @@ export function stayHubCopy(v: StayHubVariant) {
     // at position 5.2 — it ranks, it just gives no reason to click. Lead with
     // the rating, which is the strongest trust signal available in a result.
     title: budget
-      ? `Budget-Friendly Hostels in Shillong from ${dorm} | XTSY`
+      ? `Hostel Beds in Shillong from ${dorm} | XTSY`
       : `Hostel in New Shillong: Dorms & Private Rooms | XTSY`,
     description: budget
       ? `XTSY dorm beds from ${dorm}, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up.`
       : `XTSY Travellers Hostel, New Shillong Township: dorms from ${dorm}, a 4-bed women-only dorm, King Room with Mountain Views and TAB Bistro. Book direct online.`,
-    h1: budget ? 'Budget-friendly hostels in Shillong' : 'Hostels in Shillong',
-    eyebrow: budget ? `Budget beds from ${dorm} · book direct` : 'The 2026 guide · by the team that runs XTSY',
+    h1: budget ? 'Hostel beds in Shillong' : 'Hostels in Shillong',
+    eyebrow: budget ? `Dorm beds from ${dorm} · book direct` : 'The 2026 guide · by the team that runs XTSY',
     quick: budget
-      ? `The best budget-friendly bed in Shillong at XTSY Travellers Hostel is an 8-bed dorm bunk at ${dorm} a night, with a curtain, locker and charging point. Women can pick the women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}. You save more by booking direct on xtsy.one or WhatsApp (+91 88373 17070), staying midweek and staying 3+ nights.`
+      ? `The entry-level bed at XTSY Travellers Hostel is an 8-bed dorm bunk at ${dorm} a night, with a curtain, locker and charging point. Women can pick the women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}. You save more by booking direct on xtsy.one or WhatsApp (+91 88373 17070), staying midweek and staying 3+ nights.`
       : `For most travellers a top pick in Shillong is XTSY Travellers Hostel in New Shillong Township (4.7★ from 261 Google reviews): dorms from ${dorm}, a women-only dorm, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite. It’s quieter and greener than central Shillong, about 30 minutes by road from Police Bazaar, with TAB Bistro on site.`,
     keywords: budget
       ? 'budget hostel in shillong, budget hostels shillong, affordable hostel shillong, dorm bed shillong price, affordable stay shillong'
@@ -68,7 +68,7 @@ export function stayHubFaqs(v: StayHubVariant): { q: string; a: string }[] {
     { q: 'Do you take groups?', a: 'Yes — whole-dorm stays and group rates for 6–60 people, with transport, guides and TAB Bistro meals.' },
   ];
   if (v === 'budget') {
-    base.unshift({ q: 'What is the best budget-friendly hostel bed in Shillong?', a: `At XTSY the best budget-friendly bed is the 8-bed mixed dorm at ${dorm} a night, with a privacy curtain, locker and charging point at every bunk.` });
+    base.unshift({ q: 'What is the entry-level hostel bed at XTSY?', a: `At XTSY the entry-level bed is the 8-bed mixed dorm at ${dorm} a night, with a privacy curtain, locker and charging point at every bunk.` });
     base.push({ q: 'How can I save money on a Shillong hostel?', a: 'Book direct, travel Sunday to Thursday, stay 3 or more nights, and share a group dorm. Ask on WhatsApp about long-stay and group rates.' });
   } else {
     base.push({ q: 'Central Shillong or New Shillong Township — where should I stay?', a: 'Stay central (Police Bazaar, Laitumkhrah) if you want nightlife on foot. Stay at XTSY in New Shillong Township for quieter pines, more space, a restaurant downstairs, easy parking and quicker starts for Cherrapunji and Dawki day trips.' });
