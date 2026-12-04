@@ -94,7 +94,25 @@ export function heroFor(page: SEOPageData): Hero {
     src = town ? photoFor(town) || COVERS.home : [COVERS.home, COVERS.about, COVERS.contact][page.slug.length % 3];
   } else src = photoFor(page.h1, page.slug.replace(/-/g, ' ')) || IMG.meghalaya;
   const r = responsiveImage(src);
-  return { src: r?.src ?? src, srcSet: r?.srcSet, w: r?.w, h: r?.h, alt: src && src === RENTAL_VEHICLE_PHOTO.src ? RENTAL_VEHICLE_PHOTO.alt : page.h1 };
+  return { src: r?.src ?? src, srcSet: r?.srcSet, w: r?.w, h: r?.h, alt: src && src === RENTAL_VEHICLE_PHOTO.src ? RENTAL_VEHICLE_PHOTO.alt : ownPhotoAlt(r?.src ?? src) ?? page.h1 };
+}
+
+/**
+ * What one of XTSY's own photos shows, so its alt text describes the picture rather than repeating
+ * the page topic (photo audit, 4 Dec 2026: the hostel front was labelled "best homestay in Shillong").
+ */
+export function ownPhotoAlt(src?: string): string | undefined {
+  if (!src || !/\/img\/o\//.test(src)) return undefined;
+  const rules: [RegExp, string][] = [
+    [/xtsy-tab-bistro/, 'TAB Bistro by XTSY in New Shillong Township'],
+    [/xtsy-270/, 'Experience by XTSY, the glass suite at XTSY Travellers Hostel'],
+    [/female-dormitory/, 'The 4-bed female-only dorm at XTSY Travellers Hostel'],
+    [/dormitory/, 'A dorm at XTSY Travellers Hostel'],
+    [/king-double-room|triple-room/, 'A private room at XTSY Travellers Hostel'],
+    [/shnonpedeng|campsite/, 'Shnonpedeng Riverside Camping by XTSY'],
+    [/xtsy-(hostel-front|property-image)/, 'XTSY Travellers Hostel, New Shillong Township'],
+  ];
+  return rules.find(([re]) => re.test(src))?.[1];
 }
 
 export interface Fact { k: string; v: string }

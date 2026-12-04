@@ -122,7 +122,7 @@ function buildSearchIndex(): SearchEntry[] {
   entries.push({
     id: 'exp-stargazing',
     title: 'Experience by XTSY',
-    description: 'India\'s first 270° panoramic glass house for stargazing experiences',
+    description: 'India\'s first 270° panoramic glass suite, for couples in New Shillong Township',
     category: 'experiences',
     icon: '🌌',
     url: '/stays/experience-by-xtsy',
@@ -161,7 +161,7 @@ function buildSearchIndex(): SearchEntry[] {
   entries.push({
     id: 'exp-work',
     title: 'Work From XTSY',
-    description: 'Remote work-friendly hostel with high-speed WiFi',
+    description: 'Remote work-friendly hostel with stable business internet',
     category: 'experiences',
     icon: '💻',
     url: '/stays/workation',

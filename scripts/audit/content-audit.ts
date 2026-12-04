@@ -228,6 +228,12 @@ async function main() {
       try {
         const r = await fetch(SITE + url, { headers: { 'User-Agent': 'xtsy-content-audit' } });
         status = r.status;
+        // An old address that forwards elsewhere (e.g. /book to the ZimmerStack booking site) is
+        // audited at its destination, not twice: record the hop and skip the page.
+        if (r.redirected && new URL(r.url).pathname.replace(/\/+$/, '') !== new URL(SITE + url).pathname.replace(/\/+$/, '')) {
+          pages.push({ url, status, words: 0, findings: [], seo: { redirectsTo: r.url }, aeo });
+          continue;
+        }
         const html = await r.text();
         const body = html.match(/<body[\s\S]*<\/body>/i)?.[0] ?? html;
         const text = textOf(body);

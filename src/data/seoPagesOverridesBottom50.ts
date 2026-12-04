@@ -45,7 +45,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "listItems": [
-          "XTSY provides high-speed, reliable Wi-Fi for nomads.",
+          "XTSY provides stable business internet for nomads.",
           "Zion offers basic internet suitable for light browsing.",
           "Dedicated workstations are a standard feature at XTSY.",
           "Zion focuses on essential bedding and shared lockers.",
@@ -67,7 +67,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "listItems": [
-          "Choose XTSY for reliable Wi-Fi, an on-site bistro and a quieter location.",
+          "Choose XTSY for stable business internet, an on-site bistro and a quieter location.",
           "Pick Zion if you prefer a secluded and quiet stay.",
           "XTSY is better for solo travellers seeking community.",
           "Zion is suitable for budget-strict, minimalist hikers.",
@@ -77,7 +77,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "heading": "Verdict: Which Should You Choose?"
       }
     ],
-    "intro": "Choosing between Zion Backpackers and XTSY involves weighing your preference for a rustic budget stay against a modern, digitally-integrated boutique hostel experience in Shillong. XTSY stands out for travellers who require high-speed internet, premium bedding, and a calm, green location, while Zion appeals to those seeking a minimalist, communal atmosphere in a quiet residential neighbourhood. As the gateway to Meghalaya, Shillong hosts various accommodation styles, but XTSY has evolved into a premier hub for digital nomads and adventure seekers alike. Whether you are planning to visit the Nohkalikai Falls or trek to the Double Decker Root Bridge, your choice of hostel affects your transit ease and overall social experience. XTSY combines the utility of a co-working space with the warmth of a local home-stay, ensuring guests have access to verified travel experts for their onward journey. For a seamless booking experience and customised itineraries, contact XTSY on WhatsApp at +91 8837317070 to secure your spot in the heart of the Khasi Hills.",
+    "intro": "Choosing between Zion Backpackers and XTSY involves weighing your preference for a rustic budget stay against a modern, digitally-integrated boutique hostel experience in Shillong. XTSY stands out for travellers who require stable business internet, premium bedding, and a calm, green location, while Zion appeals to those seeking a minimalist, communal atmosphere in a quiet residential neighbourhood. As the gateway to Meghalaya, Shillong hosts various accommodation styles, but XTSY has evolved into a premier hub for digital nomads and adventure seekers alike. Whether you are planning to visit the Nohkalikai Falls or trek to the Double Decker Root Bridge, your choice of hostel affects your transit ease and overall social experience. XTSY combines the utility of a co-working space with the warmth of a local home-stay, ensuring guests have access to verified travel experts for their onward journey. For a seamless booking experience and customised itineraries, contact XTSY on WhatsApp at +91 8837317070 to secure your spot in the heart of the Khasi Hills.",
     "metaDescription": "Compare Zion Backpackers and XTSY in Shillong. Find the best hostel for your Meghalaya trip based on location, Wi-Fi, tours, and reviews. Book your stay today!",
     "faqs": [
       {
@@ -90,7 +90,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the main amenities at XTSY vs Zion?",
-        "answer": "XTSY offers high-speed Wi-Fi, dedicated workstations, a rooftop terrace, and a travel desk for booking Meghalaya tour packages. Zion Backpackers provides basic communal kitchens, bonfire areas, and shared lounge spaces for socialising."
+        "answer": "XTSY offers stable business internet, dedicated workstations, a rooftop terrace, and a travel desk for booking Meghalaya tour packages. Zion Backpackers provides basic communal kitchens, bonfire areas, and shared lounge spaces for socialising."
       },
       {
         "answer": "Yes, XTSY is highly rated for digital nomads due to its stable internet and ergonomic seating. Zion is better suited for traditional backpackers who prioritse offline social interaction and a slower pace of life.",
@@ -186,7 +186,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "quickAnswer": "Shillong's dorms are spread across the city; XTSY's are in New Shillong Township (Mawdiangdiang Road), offering mixed and female-only beds with amenities like personal lockers, hot showers, and communal kitchens for budget-conscious travellers.",
     "title": "Dorms in Shillong | Best Hostels & Budget Stays",
     "metaDescription": "Book budget dorms in Shillong with mixed and female-only options. Features include lockers, hot showers, and Wi-Fi. Perfect for solo travellers and backpackers.",
-    "intro": "Finding the best dorms in Shillong is the most efficient way to explore the Scotland of the East while connecting with a vibrant community of global backpackers and solo travellers. These budget-friendly accommodations provide more than just a bed; they serve as social hubs where you can plan trips to Nohkalikai Falls or Krang Suri Falls with fellow explorers. Many Shillong hostels sit near Police Bazar or Laitumkhrah for transport and cafés; XTSY is on Mawdiangdiang Road in New Shillong Township, a quieter base a cab ride from Police Bazar. Whether you prefer mixed dormitories for a social atmosphere or dedicated female-only wings for added privacy, Shillong's hostel scene caters to diverse needs with modern amenities like high-speed internet, personal lockers, and geyser-equipped bathrooms. Staying in a dormitory significantly reduces your travel costs, allowing you to spend more on experiences like caving in Mawsmai Cave or trekking the David Scott Trail. For those navigating the hills of Meghalaya, these communal stays offer invaluable local insights and reliable safety standards for long-term stays.",
+    "intro": "Finding the best dorms in Shillong is the most efficient way to explore the Scotland of the East while connecting with a vibrant community of global backpackers and solo travellers. These budget-friendly accommodations provide more than just a bed; they serve as social hubs where you can plan trips to Nohkalikai Falls or Krang Suri Falls with fellow explorers. Many Shillong hostels sit near Police Bazar or Laitumkhrah for transport and cafés; XTSY is on Mawdiangdiang Road in New Shillong Township, a quieter base a cab ride from Police Bazar. Whether you prefer mixed dormitories for a social atmosphere or dedicated female-only wings for added privacy, Shillong's hostel scene caters to diverse needs with modern amenities like Wi-Fi, personal lockers, and geyser-equipped bathrooms. Staying in a dormitory significantly reduces your travel costs, allowing you to spend more on experiences like caving in Mawsmai Cave or trekking the David Scott Trail. For those navigating the hills of Meghalaya, these communal stays offer invaluable local insights and reliable safety standards for long-term stays.",
     "keywords": [
       "dorms in shillong",
       "hostels in shillong India",
@@ -212,7 +212,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       {
         "heading": "Essential Amenities in Budget Hostels",
         "listItems": [
-          "High-speed Wi-Fi and power backups",
+          "Wi-Fi and power backups",
           "Individual lockers with padlock facility回",
           "Hot water geysers in shared bathrooms",
           "Common lounge areas and board games",
@@ -316,7 +316,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "content": "Both hostels provide the essentials for modern travellers, though their vibes differ significantly in terms of community engagement.",
         "heading": "Amenities and Vibe Comparison",
         "listItems": [
-          "High-speed Wi-Fi available at both properties.",
+          "Wi-Fi available at both properties.",
           "XTSY features a dedicated social lounge area.",
           "Clean and well-maintained dormitory options.",
           "Workspace facilities for working professionals.",
@@ -372,7 +372,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What amenities do these Shillong hostels offer?",
-        "answer": "Both hostels provide high-speed Wi-Fi, clean dormitories, common lounge areas, and dedicated workspaces for digital nomads exploring Shillong."
+        "answer": "Both hostels provide Wi-Fi, clean dormitories, common lounge areas, and dedicated workspaces for digital nomads exploring Shillong."
       },
       {
         "question": "Does XTSY host social events for guests?",
@@ -579,7 +579,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "heading": "Essential Amenities in Low-Cost Stays",
         "content": "Standard amenities ensure that a low-cost stay does not mean compromising on essential comfort or safety during your trip.",
         "listItems": [
-          "High-speed Wi-Fi for remote work or planning",
+          "Wi-Fi for remote work or planning",
           "Hot water geysers for Shillong’s cool climate",
           "Secure lockers for personal guest belongings",
           "Clean linens and well-maintained washrooms",
@@ -879,7 +879,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Which hostel has better facilities for digital nomads?",
-        "answer": "While Isabella offers a home-like environment, XTSY is specifically designed for the modern backpacker with high-speed Wi-Fi, premium bedding, and dedicated common areas for remote work."
+        "answer": "While Isabella offers a home-like environment, XTSY is specifically designed for the modern backpacker with stable business internet, premium bedding, and dedicated common areas for remote work."
       },
       {
         "question": "Which hostel is more affordable, Isabella or XTSY?",
@@ -926,7 +926,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "listItems": [
-          "XTSY offers high-speed Wi-Fi suited for remote work.",
+          "XTSY offers stable business internet suited for remote work.",
           "Isabella provides a communal kitchen for self-catering guests.",
           "XTSY features a curated common room for socialising.",
           "Laundry services are accessible at both accommodation hubs.",
@@ -981,7 +981,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "question": "How far in advance should groups book accommodation?"
       },
       {
-        "answer": "XTSY offers high-speed Wi-Fi across the property, dedicated communal lounge areas for briefings, and 24-hour security, making it ideal for budget-conscious corporate retreats.",
+        "answer": "XTSY offers stable business internet across the property, dedicated communal lounge areas for briefings, and 24-hour security, making it ideal for budget-conscious corporate retreats.",
         "question": "Is XTSY suitable for corporate group retreats?"
       },
       {
@@ -1019,7 +1019,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "content": "Beyond just a bed, we provide the infrastructure necessary to manage a large number of travellers effectively.",
         "heading": "Essential Amenities for Large Groups",
         "listItems": [
-          "High-speed Wi-Fi for remote work and coordination",
+          "Stable business internet for remote work and coordination",
           "Spacious communal lounge for group meetings",
           "Dedicated luggage storage for early arrivals",
           "Power backup to ensure uninterrupted comfort",

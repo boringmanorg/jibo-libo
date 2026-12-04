@@ -30,6 +30,7 @@ export interface MeghalayaDestination {
 }
 
 
+import { placePhotoAltBySrc } from './placePhotos';
 import { cdnMany } from './cdnImages';
 import { publicRate } from './publicRates';
 const DORM_FROM = `₹${publicRate('8-bed-mixed-dorm').toLocaleString('en-IN')}`;
@@ -80,6 +81,9 @@ const destinationImageOverrides: Record<string, number[]> = {
   'wei-sawdong-falls': [2, 3], // skip image 1
 };
 
+/** A reviewed photo says what it shows; only XTSY's own gallery photos are labelled by the page's place. */
+const galleryAlt = (slug: string, src: string, idx: number) => placePhotoAltBySrc(src) ?? `${slug.replace(/-/g, ' ')} Meghalaya - Photo ${idx}`;
+
 export const getDestinationImages = (slug: string, count: number = 3) => {
   // No XTSY photo of this place: use the reviewed Pexels photograph of it, if any.
   if (!knownImageIndices[slug]) {
@@ -91,7 +95,7 @@ export const getDestinationImages = (slug: string, count: number = 3) => {
   if (overrides) {
     return overrides.map((idx) => ({
       src: getDestinationImageUrl(slug, idx),
-      alt: `${slug.replace(/-/g, ' ')} Meghalaya - Photo ${idx}`,
+      alt: galleryAlt(slug, getDestinationImageUrl(slug, idx), idx),
     }));
   }
   
@@ -100,13 +104,13 @@ export const getDestinationImages = (slug: string, count: number = 3) => {
   if (known) {
     return known.map((idx) => ({
       src: getDestinationImageUrl(slug, idx),
-      alt: `${slug.replace(/-/g, ' ')} Meghalaya - Photo ${idx}`,
+      alt: galleryAlt(slug, getDestinationImageUrl(slug, idx), idx),
     }));
   }
   
   return Array.from({ length: count }, (_, i) => ({
     src: getDestinationImageUrl(slug, i + 1),
-    alt: `${slug.replace(/-/g, ' ')} Meghalaya - Photo ${i + 1}`,
+    alt: galleryAlt(slug, getDestinationImageUrl(slug, i + 1), i + 1),
   }));
 };
 

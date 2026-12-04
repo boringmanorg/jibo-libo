@@ -202,7 +202,7 @@ const TITLE_SUFFIX: Partial<Record<SEOPageCategory, string>> = {
   'group-tours': 'Custom Group Itineraries',
   'corporate': 'Offsites & Retreats by XTSY',
   'themed-trips': 'Custom Itineraries by XTSY',
-  'workation': 'Long-Stay, Fast WiFi',
+  'workation': 'Long-Stay, Stable Business Internet',
   'seasonal': 'Travel Guide by XTSY',
   'itineraries': 'Day-Wise Plan & Stays',
 };

@@ -17,7 +17,7 @@ const LuxuryGlampingShillong = memo(() => {
     '@context': 'https://schema.org',
     '@type': 'LodgingBusiness',
     name: 'Experience by XTSY — Luxury Glamping Shillong',
-    description: 'India\'s first 270° panoramic glass suite in Shillong, Meghalaya. Luxury glamping with mountain views, stargazing, and sunrise experiences.',
+    description: 'India\'s first 270° panoramic glass suite in Shillong, Meghalaya. Luxury glamping with mountain views and sunrise from bed.',
     url: 'https://xtsy.one/luxury-glamping-shillong',
     image: 'https://xtsy.one/xtsy-color-logo.png',
     telephone: '+918837317070',
@@ -49,7 +49,7 @@ const LuxuryGlampingShillong = memo(() => {
         name: 'What is glamping in Shillong?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Glamping in Shillong means luxury camping with full amenities. Experience by XTSY is India\'s first panoramic glass house — three glass walls offering mountain views, stargazing, and sunrise from your bed. It includes a private bathroom, queen bed, climate control, and premium breakfast.',
+          text: 'Glamping in Shillong means luxury camping with full amenities. Experience by XTSY is India\'s first panoramic glass house — three glass walls offering mountain views and sunrise from your bed. It includes a private bathroom and a queen bed; breakfast is not included and can be ordered from TAB Bistro.',
         },
       },
       {
@@ -65,7 +65,7 @@ const LuxuryGlampingShillong = memo(() => {
         name: 'Is Experience by XTSY good for couples?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Absolutely! Experience by XTSY is perfect for romantic getaways, anniversaries, honeymoons, and proposals. Private glass walls face natural landscapes, not buildings. Couples get sunrise views, stargazing, and complete privacy with blackout curtains.',
+          text: 'Absolutely! Experience by XTSY is perfect for romantic getaways, anniversaries, honeymoons, and proposals. Private glass walls face natural landscapes, not buildings. Couples get sunrise views and complete privacy with blackout curtains.',
         },
       },
     ],
@@ -83,11 +83,11 @@ const LuxuryGlampingShillong = memo(() => {
     <div className="min-h-screen bg-background">
       <Helmet>
         <title>Luxury Glamping in Shillong — Experience by XTSY | XTSY Meghalaya</title>
-        <meta name="description" content={`India's first 270° panoramic glass suite in Shillong. Luxury glamping with stargazing, mountain views, sunrise from bed. Perfect for couples, anniversaries, proposals. From ${GLAMP_NIGHT}/night.`} />
+        <meta name="description" content={`India's first 270° panoramic glass suite in Shillong. Luxury glamping with mountain views and sunrise from bed. Perfect for couples, anniversaries, proposals. From ${GLAMP_NIGHT}/night.`} />
         <meta name="keywords" content="glamping in Shillong, luxury glamping Meghalaya, glass suite Shillong, stargazing room India, romantic stay Shillong, luxury stay Meghalaya, couple friendly hotel Shillong, honeymoon Shillong, unique stays India" />
         <link rel="canonical" href="https://xtsy.one/luxury-glamping-shillong" />
         <meta property="og:title" content="Experience by XTSY — Luxury Glamping in Shillong" />
-        <meta property="og:description" content="India's first panoramic glass suite. Stargazing, mountain views, sunrise from bed. Perfect for couples." />
+        <meta property="og:description" content="India's first panoramic glass suite. Mountain views and sunrise from bed. Perfect for couples." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://xtsy.one/luxury-glamping-shillong" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
@@ -109,7 +109,7 @@ const LuxuryGlampingShillong = memo(() => {
               Luxury Glamping in Shillong, Meghalaya
             </h1>
             <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
-              Wake up to 270° mountain views through floor-to-ceiling glass walls. Stargaze from your bed. Watch sunrise paint the Khasi Hills. XTSY's Glass Suite is India's most unique luxury stay — and it's in the heart of Meghalaya.
+              Wake up to 270° mountain views through floor-to-ceiling glass walls. Watch sunrise paint the Khasi Hills. XTSY's Glass Suite is India's most unique luxury stay — and it's in the heart of Meghalaya.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Button onClick={handleWhatsApp} className="gap-2">
@@ -131,7 +131,7 @@ const LuxuryGlampingShillong = memo(() => {
             <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 { icon: Sun, title: 'Sunrise from Bed', desc: 'Three glass walls face east — watch the Khasi Hills glow golden without leaving your bed.' },
-                { icon: Moon, title: 'Stargazing at Night', desc: 'Shillong\'s clear skies + panoramic glass = the most spectacular night sky view from any room in India.' },
+                { icon: Moon, title: 'Quiet evenings', desc: 'Warm lights and the pines outside the glass. Night-sky views depend on the weather and the UV-treated glass cuts visibility, so stargazing is never promised.' },
                 { icon: Mountain, title: 'Mountain Panorama', desc: 'Unobstructed 270° views of rolling hills, pine forests, and valleys. No buildings, no obstructions.' },
               ].map((exp) => (
                 <div key={exp.title} className="text-center p-6 rounded-xl bg-muted/30">
@@ -152,7 +152,7 @@ const LuxuryGlampingShillong = memo(() => {
                 'Queen-size bed with premium linens',
                 'Private ensuite bathroom with hot shower',
                 'Climate control (heating + cooling)',
-                'High-speed WiFi',
+                'Stable business internet',
                 'Blackout curtains for privacy',
                 'Welcome drink on arrival',
                 'Access to all hostel common areas',
