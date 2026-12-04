@@ -1,4 +1,5 @@
 import { MOVED_PAGES } from './movedPages';
+import { REMOVED_PATHS, removedGuideTarget } from './removedPages';
 
 /**
  * Old addresses that permanently forward elsewhere. Served as 301s by src/server.ts
@@ -44,7 +45,7 @@ const RETIRED: Record<string, string> = {
   '/meghalaya-couple-tour-package': '/tours/meghalaya-couple-tour-package',
   '/meghalaya-tour-packages': '/tours/meghalaya-tour-packages',
   '/motorbike-expedition-northeast-india': '/tours/motorbike-expedition-northeast-india',
-  '/partner-stays': '/stays/partner-stays',
+  '/partner-stays': '/stays',
   '/pet-friendly': '/stays/pet-friendly',
   '/profile': '/',
   '/rentals': '/tours/xtsy-rentals',
@@ -73,5 +74,9 @@ export function legacyRedirectTarget(pathname: string): string | null {
   if (/^\/guides\/(honeymoon-package|romantic-getaway)-(?!(?:[a-z0-9-]*-)?(?:shillong|meghalaya)$)[a-z0-9-]+$/.test(clean)) return '/guides/meghalaya-honeymoon-package';
   // The staff console was deleted (owner, 3 Dec 2026): every old /admin address goes home.
   if (clean.startsWith('/admin/')) return '/';
+  // Pages the owner removed on 4 Dec 2026 (src/data/removedPages.ts).
+  const removed = /^\/(?:guides\/)?([a-z0-9-]+)$/.exec(clean);
+  if (removed && removedGuideTarget(removed[1])) return removedGuideTarget(removed[1]);
+  if (REMOVED_PATHS[clean]) return REMOVED_PATHS[clean];
   return LEGACY_REDIRECTS[clean] ?? TOUR_RENAMES[clean] ?? null;
 }

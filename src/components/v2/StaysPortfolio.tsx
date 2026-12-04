@@ -60,14 +60,13 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
         </article>
 
         <article className="flex flex-col overflow-hidden rounded-[24px] bg-white">
-          <Photo src={IMG.nohkalikai} alt="Nohkalikai Falls near Cherrapunji (Sohra), where XTSY partner stays are coming next" className="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 50vw" />
+          <Photo src={IMG.nohkalikai} alt="Nohkalikai Falls near Cherrapunji (Sohra)" className="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 50vw" />
           <div className="flex flex-1 flex-col gap-3 p-7">
-            <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Coming soon · partner stays</span>
+            <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Through the XTSY desk</span>
             <h3 className="m-0 text-[26px] font-extrabold leading-tight">Cherrapunji and beyond</h3>
-            <p className="m-0 text-[15px] leading-relaxed text-xt-mute">We are adding partner homestays, guest houses and franchise stays in Cherrapunji (Sohra) and across Meghalaya and the Northeast, so you can travel further with one desk. Until they open, the XTSY desk arranges stays there through trusted partners.</p>
+            <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Travelling beyond Shillong? For Cherrapunji (Sohra) and the rest of Meghalaya and the Northeast, the XTSY desk arranges your stay through trusted travel partners, so you keep one point of contact for the whole trip.</p>
             <div className="mt-auto flex flex-wrap gap-3 pt-2">
               <Btn to={waLink('Hi XTSY! I need a stay in Cherrapunji. Dates: … Guests: …')}>Ask the desk</Btn>
-              <Btn to="/stays/partner-stays" kind="outline">Become a partner stay</Btn>
             </div>
           </div>
         </article>

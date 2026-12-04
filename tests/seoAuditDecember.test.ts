@@ -115,3 +115,22 @@ describe('no other hostels are named on the site', () => {
     }
   });
 });
+
+describe('pages the owner removed on 4 Dec 2026', () => {
+  it('redirect, and appear in no sitemap, page list or related links', async () => {
+    const { REMOVED_GUIDES } = await import('@/data/removedPages');
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
+    const sitemaps = ['hostel', 'dining', 'tours', 'programmatic', 'static', 'guides'].map((n) => readFileSync(`public/sitemap-${n}.xml`, 'utf8')).join('');
+    for (const [slug, target] of Object.entries(REMOVED_GUIDES)) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(target);
+      expect(live.has(slug), slug).toBe(false);
+      expect(sitemaps.includes(`/guides/${slug}<`), slug).toBe(false);
+    }
+    expect(legacyRedirectTarget('/guides/group-tour-tura')).toBe('/tours');
+    expect(legacyRedirectTarget('/stays/partner-stays')).toBe('/stays');
+    expect(sitemaps).not.toContain('/stays/partner-stays');
+    for (const p of ALL_SEO_PAGES) for (const r of p.relatedSlugs) expect(REMOVED_GUIDES[r], `${p.slug} → ${r}`).toBeUndefined();
+  });
+});

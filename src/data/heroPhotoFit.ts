@@ -54,7 +54,7 @@ const MISFITS: { photo: RegExp; shows: string; notOn: RegExp; except?: RegExp }[
     // Rooftop at XTSY Travellers Hostel.
     photo: /xtsy-property-images-21/,
     shows: 'the hostel rooftop',
-    notOn: /^\/stays\/(homestays-in-shillong|hotels-in-shillong|partner-stays)$/,
+    notOn: /^\/stays\/(homestays-in-shillong|hotels-in-shillong)$/,
   },
   {
     // Motorbike in the snow at Bumla Pass, Arunachal Pradesh.

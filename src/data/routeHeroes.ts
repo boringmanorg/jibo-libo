@@ -19,7 +19,7 @@ const NEEDS_HERO: RegExp[] = [
   /^\/destinations\/[a-z0-9-]+$/,
   /^\/destinations\/[a-z0-9-]+\/[a-z0-9-]+$/,
   /^\/guides\/(best-time-to-visit-meghalaya|hidden-places-in-meghalaya|meghalaya-festivals|places-to-visit-in-meghalaya)$/,
-  /^\/stays\/(homestays-in-shillong|hostel-near-me|hotels-in-shillong|partner-stays|luxury-glamping-shillong)$/,
+  /^\/stays\/(homestays-in-shillong|hostel-near-me|hotels-in-shillong|luxury-glamping-shillong)$/,
   /^\/tours$/,
   /^\/tours\/(3-day-meghalaya-itinerary|5-day-meghalaya-itinerary|backpacking-india|budget-trip-to-meghalaya|meghalaya-couple-tour-package|meghalaya-tour-packages|plan-trip-with-ai|shillong-tour-package)$/,
   /^\/travel-guide\/(how-to-reach-meghalaya|meghalaya-for-international-tourists)$/,

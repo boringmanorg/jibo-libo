@@ -250,7 +250,7 @@ describe('SEO regression: budget hostel canonical migration', () => {
 
   it('registers public static pages and data-driven expedition routes for sitemap generation', async () => {
     const { STATIC_ROUTES } = await import('../src/utils/seoSlugRegistry');
-    for (const route of ['/about/contact', '/guides', '/tab-bistro/catering', '/guides/meghalaya-festivals', '/stays/partner-stays', '/tours/backpacking-india', '/guides/places-to-visit-in-meghalaya', '/travel-guide/guwahati-to-shillong-transport', '/travel-guide/how-to-reach-meghalaya', '/travel-guide/meghalaya-for-international-tourists', '/stays/budget-hostels-shillong']) {
+    for (const route of ['/about/contact', '/guides', '/tab-bistro/catering', '/guides/meghalaya-festivals', '/tours/backpacking-india', '/guides/places-to-visit-in-meghalaya', '/travel-guide/guwahati-to-shillong-transport', '/travel-guide/how-to-reach-meghalaya', '/travel-guide/meghalaya-for-international-tourists', '/stays/budget-hostels-shillong']) {
       expect(STATIC_ROUTES).toContain(route);
     }
     expect(STATIC_ROUTES).toContain('/expeditions/motorbike/guwahati-to-shillong');

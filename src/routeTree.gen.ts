@@ -59,7 +59,6 @@ import { Route as staysStaysHostelBookingRouteImport } from './routes/(stays)/st
 import { Route as staysStaysHostelNearMeRouteImport } from './routes/(stays)/stays/hostel-near-me'
 import { Route as staysStaysHotelsInShillongRouteImport } from './routes/(stays)/stays/hotels-in-shillong'
 import { Route as staysStaysLuxuryGlampingShillongRouteImport } from './routes/(stays)/stays/luxury-glamping-shillong'
-import { Route as staysStaysPartnerStaysRouteImport } from './routes/(stays)/stays/partner-stays'
 import { Route as staysStaysPetFriendlyRouteImport } from './routes/(stays)/stays/pet-friendly'
 import { Route as staysStaysWorkationRouteImport } from './routes/(stays)/stays/workation'
 import { Route as toursExpeditionsIndexRouteImport } from './routes/(tours)/expeditions/index'
@@ -364,11 +363,6 @@ const staysStaysLuxuryGlampingShillongRoute =
     path: '/stays/luxury-glamping-shillong',
     getParentRoute: () => rootRouteImport,
   } as any)
-const staysStaysPartnerStaysRoute = staysStaysPartnerStaysRouteImport.update({
-  id: '/(stays)/stays/partner-stays',
-  path: '/stays/partner-stays',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const staysStaysPetFriendlyRoute = staysStaysPetFriendlyRouteImport.update({
   id: '/(stays)/stays/pet-friendly',
   path: '/stays/pet-friendly',
@@ -558,7 +552,6 @@ export interface FileRoutesByFullPath {
   '/stays/hostel-near-me': typeof staysStaysHostelNearMeRoute
   '/stays/hotels-in-shillong': typeof staysStaysHotelsInShillongRoute
   '/stays/luxury-glamping-shillong': typeof staysStaysLuxuryGlampingShillongRoute
-  '/stays/partner-stays': typeof staysStaysPartnerStaysRoute
   '/stays/pet-friendly': typeof staysStaysPetFriendlyRoute
   '/stays/workation': typeof staysStaysWorkationRoute
   '/tours/$slug': typeof toursToursSlugRoute
@@ -636,7 +629,6 @@ export interface FileRoutesByTo {
   '/stays/hostel-near-me': typeof staysStaysHostelNearMeRoute
   '/stays/hotels-in-shillong': typeof staysStaysHotelsInShillongRoute
   '/stays/luxury-glamping-shillong': typeof staysStaysLuxuryGlampingShillongRoute
-  '/stays/partner-stays': typeof staysStaysPartnerStaysRoute
   '/stays/pet-friendly': typeof staysStaysPetFriendlyRoute
   '/stays/workation': typeof staysStaysWorkationRoute
   '/tours/$slug': typeof toursToursSlugRoute
@@ -715,7 +707,6 @@ export interface FileRoutesById {
   '/(stays)/stays/hostel-near-me': typeof staysStaysHostelNearMeRoute
   '/(stays)/stays/hotels-in-shillong': typeof staysStaysHotelsInShillongRoute
   '/(stays)/stays/luxury-glamping-shillong': typeof staysStaysLuxuryGlampingShillongRoute
-  '/(stays)/stays/partner-stays': typeof staysStaysPartnerStaysRoute
   '/(stays)/stays/pet-friendly': typeof staysStaysPetFriendlyRoute
   '/(stays)/stays/workation': typeof staysStaysWorkationRoute
   '/(tours)/tours/$slug': typeof toursToursSlugRoute
@@ -795,7 +786,6 @@ export interface FileRouteTypes {
     | '/stays/hostel-near-me'
     | '/stays/hotels-in-shillong'
     | '/stays/luxury-glamping-shillong'
-    | '/stays/partner-stays'
     | '/stays/pet-friendly'
     | '/stays/workation'
     | '/tours/$slug'
@@ -873,7 +863,6 @@ export interface FileRouteTypes {
     | '/stays/hostel-near-me'
     | '/stays/hotels-in-shillong'
     | '/stays/luxury-glamping-shillong'
-    | '/stays/partner-stays'
     | '/stays/pet-friendly'
     | '/stays/workation'
     | '/tours/$slug'
@@ -951,7 +940,6 @@ export interface FileRouteTypes {
     | '/(stays)/stays/hostel-near-me'
     | '/(stays)/stays/hotels-in-shillong'
     | '/(stays)/stays/luxury-glamping-shillong'
-    | '/(stays)/stays/partner-stays'
     | '/(stays)/stays/pet-friendly'
     | '/(stays)/stays/workation'
     | '/(tours)/tours/$slug'
@@ -1030,7 +1018,6 @@ export interface RootRouteChildren {
   staysStaysHostelNearMeRoute: typeof staysStaysHostelNearMeRoute
   staysStaysHotelsInShillongRoute: typeof staysStaysHotelsInShillongRoute
   staysStaysLuxuryGlampingShillongRoute: typeof staysStaysLuxuryGlampingShillongRoute
-  staysStaysPartnerStaysRoute: typeof staysStaysPartnerStaysRoute
   staysStaysPetFriendlyRoute: typeof staysStaysPetFriendlyRoute
   staysStaysWorkationRoute: typeof staysStaysWorkationRoute
   toursToursSlugRoute: typeof toursToursSlugRoute
@@ -1416,13 +1403,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof staysStaysLuxuryGlampingShillongRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/(stays)/stays/partner-stays': {
-      id: '/(stays)/stays/partner-stays'
-      path: '/stays/partner-stays'
-      fullPath: '/stays/partner-stays'
-      preLoaderRoute: typeof staysStaysPartnerStaysRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/(stays)/stays/pet-friendly': {
       id: '/(stays)/stays/pet-friendly'
       path: '/stays/pet-friendly'
@@ -1656,7 +1636,6 @@ const rootRouteChildren: RootRouteChildren = {
   staysStaysHostelNearMeRoute: staysStaysHostelNearMeRoute,
   staysStaysHotelsInShillongRoute: staysStaysHotelsInShillongRoute,
   staysStaysLuxuryGlampingShillongRoute: staysStaysLuxuryGlampingShillongRoute,
-  staysStaysPartnerStaysRoute: staysStaysPartnerStaysRoute,
   staysStaysPetFriendlyRoute: staysStaysPetFriendlyRoute,
   staysStaysWorkationRoute: staysStaysWorkationRoute,
   toursToursSlugRoute: toursToursSlugRoute,
