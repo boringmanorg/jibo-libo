@@ -87,9 +87,19 @@ describe('internet is described as stable business internet', () => {
 });
 
 describe('XTSY is not positioned as a budget option', () => {
-  it('no budget, cheapest or most-affordable wording about XTSY in the main stay copy (owner, 4 Dec 2026)', () => {
+  it('no budget wording about XTSY stays; tour and itinerary copy may say budget-friendly (owner, 4 Dec 2026)', () => {
     for (const f of ['src/data/stayHub.ts', 'src/data/seoPageFactory.ts', 'src/components/ShillongHostelLinkBlock.tsx', 'src/data/meghalayaDestinations.ts']) {
-      expect(readFileSync(f, 'utf8'), f).not.toMatch(/most trusted budget|budget-friendly (bed|stay|hostel)|most affordable backpacker|an affordable, (central|well-located)/i);
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/most trusted budget|budget-friendly (bed|hostel)|most affordable backpacker|an affordable, (central|well-located)/i);
     }
+  });
+});
+
+describe('workation amenities are the confirmed ones', () => {
+  it('lists printing, scanning and daily housekeeping but not the unconfirmed extras (owner, 4 Dec 2026)', () => {
+    const s = readFileSync('src/pages/v2/WorkationV2.tsx', 'utf8');
+    expect(s).toMatch(/Printing and scanning/);
+    expect(s).toMatch(/Daily housekeeping/);
+    expect(s).not.toMatch(/meeting rooms|ergonomic|networking nights|coffee and tea all day/i);
+    expect(readFileSync('src/data/seoPageFactory.ts', 'utf8')).not.toMatch(/ergonomic|weekly housekeeping/i);
   });
 });

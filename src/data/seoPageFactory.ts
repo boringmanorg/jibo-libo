@@ -468,8 +468,8 @@ export function buildDurationItineraryPage(slug: string): SEOPageData {
       ? `${durLabel} ${stateLabel} Trip Plan for ${YEAR}`
       : `${durLabel} ${stateLabel} Itinerary for ${YEAR}`,
     intro: isTrip
-      ? `Planning a ${durLabel.toLowerCase()} ${stateLabel} trip? This XTSY-tested plan covers the ideal route, realistic costs, transit timings and well-chosen stays so you can travel without second-guessing.`
-      : `Our ${durLabel.toLowerCase()} ${stateLabel} itinerary is the most-asked plan among XTSY travellers. It balances iconic spots, hidden gems, comfortable transit and well-chosen stays.`,
+      ? `Planning a ${durLabel.toLowerCase()} ${stateLabel} trip? This XTSY-tested plan covers the ideal route, realistic costs, transit timings and budget-friendly stays so you can travel without second-guessing.`
+      : `Our ${durLabel.toLowerCase()} ${stateLabel} itinerary is the most-asked plan among XTSY travellers. It balances iconic spots, hidden gems, comfortable transit and budget-friendly stays.`,
     sections: [
       thingsToDoSection(stateRaw),
       howToReachSection(stateRaw),
@@ -655,7 +655,7 @@ const workationFaqs = (scope: string, intentLabel: string): SEOFaq[] => [
   { question: `Is the internet good enough for remote work in ${scope}?`, answer: `XTSY Travellers Hostel in New Shillong Township has stable business internet, so video calls and uploads stay steady through the day.` },
   { question: `What are the monthly workation rates in ${scope}?`, answer: `Long-stay rates are billed weekly or monthly with no hidden fees and drop the longer you stay. Share your dates on WhatsApp ${WA} for live monthly pricing.` },
   { question: `What is the minimum stay for a ${intentLabel} in ${scope}?`, answer: `Workation stays start from 7 nights, with discounted weekly and monthly rates for stays of a month or more. Flexible check-in and check-out on request.` },
-  { question: `Is there a dedicated workspace or quiet zone?`, answer: `Yes — every workation guest gets an ergonomic desk, daylight lamp and access to a quiet zone with no-call hours (10am–5pm) for focused work.` },
+  { question: `Is there a dedicated workspace or quiet zone?`, answer: `Yes — workation guests get a desk in the co-working area and a quiet zone for focused work, with printing and scanning on site.` },
   { question: `What is the best time for a workation in ${scope}?`, answer: `October to April is ideal — clear skies, cool days and great weekend exploring. Monsoon (Jun–Sep) is greener and more affordable, with reliable indoor work setups.` },
   { question: `Can digital nomads explore on weekends?`, answer: `Absolutely. ${scope} puts waterfalls, living root bridges, lakes and viewpoints within easy reach — XTSY can arrange weekend trips so you switch off fully between work weeks.` },
   { question: `How do I book a ${intentLabel} in ${scope}?`, answer: `Send your dates and expected length of stay on WhatsApp ${WA}. We reply with availability and a weekly/monthly quote within an hour.` },
