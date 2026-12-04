@@ -6,6 +6,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import { Calendar } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
+import PageNotes from '@/components/PageNotes';
 
 const BlogItinerary5Day = () => (
   <div className="min-h-screen bg-background">
@@ -43,6 +44,18 @@ const BlogItinerary5Day = () => (
             </div>
           ))}
         </div>
+
+        <PageNotes
+          variant="plain"
+          id="five-day-notes"
+          title="Before you set out"
+          notes={[
+            { h: 'The root bridge trek', p: 'The walk from Tyrna down to the double-decker root bridge at Nongriat is about 3,500 steps each way. Start early, wear shoes with grip, carry water and a light bag, and allow a full day.' },
+            { h: 'Getting around', p: 'Shillong is the base for Days 1 to 3. Hire a taxi for the Cherrapunji and Dawki days, share one with other travellers, or join an XTSY tour so the driving is arranged for you.' },
+            { h: 'When to go', p: 'October to April is best for the trek and for a clear Umngot river at Dawki. In the monsoon, June to September, the waterfalls are spectacular but the steps are slippery and Dawki boating can stop after heavy rain.' },
+            { h: 'Where to stay', p: 'Stay at XTSY Travellers Hostel in New Shillong Township on the Shillong nights. If you stay down in Nongriat after the trek, the village has simple homestays.' },
+          ]}
+        />
 
         <section className="mt-10 bg-primary/10 rounded-2xl p-8 text-center">
           <h2 className="text-xl font-bold text-foreground">Book the 5-Day Meghalaya Package</h2>

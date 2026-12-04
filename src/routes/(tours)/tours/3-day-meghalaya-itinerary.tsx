@@ -7,10 +7,10 @@ export const Route = createFileRoute("/(tours)/tours/3-day-meghalaya-itinerary")
   head: () =>
     buildRouteHead({
       path: "/tours/3-day-meghalaya-itinerary",
-      jsonLd: [articleSchema({ path: "/tours/3-day-meghalaya-itinerary", headline: "3 Day Meghalaya Itinerary from Shillong | XTSY", description: "A tested 3 day Meghalaya itinerary: Shillong, Cherrapunji waterfalls and Dawki's Umngot river, with travel times, costs and hostel stays from Rs 400." })],
+      jsonLd: [articleSchema({ path: "/tours/3-day-meghalaya-itinerary", headline: "3 Day Meghalaya Itinerary from Shillong | XTSY", description: "A tested 3 day Meghalaya itinerary: Shillong, Cherrapunji waterfalls and Dawki's Umngot river, with travel times, costs and hostel stays from Rs 450." })],
       title: "3 Day Meghalaya Itinerary from Shillong | XTSY",
       description:
-        "A tested 3 day Meghalaya itinerary: Shillong, Cherrapunji waterfalls and Dawki's Umngot river, with travel times, costs and hostel stays from Rs 400.",
+        "A tested 3 day Meghalaya itinerary: Shillong, Cherrapunji waterfalls and Dawki's Umngot river, with travel times, costs and hostel stays from Rs 450.",
     }),
   component: BlogItinerary3Day,
 });

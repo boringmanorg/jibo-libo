@@ -46,7 +46,8 @@ export const LINK_TARGETS: Readonly<Record<string, string>> = {
 
 /** Rewrites an internal href that points at a retired slug to its live page. */
 export function resolveLinkTarget(to: string): string {
-  const m = /^\/([^/?#]+)\/?([?#].*)?$/.exec(to);
+  // Old guide addresses too: /guides/<retired slug> (SEO audit, 4 Dec 2026).
+  const m = /^\/(?:guides\/)?([^/?#]+)\/?([?#].*)?$/.exec(to);
   const target = m ? LINK_TARGETS[m[1]] : undefined;
   return target ? target + (m?.[2] && !target.includes(m[2][0]) ? m[2] : '') : to;
 }

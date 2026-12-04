@@ -49,7 +49,7 @@ export default function CampsiteV2() {
           eyebrow={`${CAMP.name} · ${CAMP.partnerLine}`}
           title="Sleep beside the Umngot."
           text={`Riverside tents at Shnonpedeng with a bonfire in the evening. ${CAMP.name} is an XTSY franchise accommodation partner: the partner runs the camp and its kitchen, and the XTSY desk takes your booking and stays your contact.`}
-          actions={<><Btn to={wa}>Book a tent on WhatsApp</Btn><Btn to="/check-in" kind="outline-light">Self check-in</Btn></>}
+          actions={<><Btn to={wa}>Book a tent on WhatsApp</Btn></>}
           media={<Photo src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? 'Riverside tents on the Umngot'} eager tone="slate" className="aspect-[628/560] rounded-[32px]" />}
         />
 

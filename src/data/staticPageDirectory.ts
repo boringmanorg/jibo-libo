@@ -9,7 +9,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/tours/3-day-meghalaya-itinerary",
     "title": "3 Day Meghalaya Itinerary from Shillong | XTSY",
-    "description": "A tested 3 day Meghalaya itinerary: Shillong, Cherrapunji waterfalls and Dawki's Umngot river, with travel times, costs and hostel stays from Rs 400."
+    "description": "A tested 3 day Meghalaya itinerary: Shillong, Cherrapunji waterfalls and Dawki's Umngot river, with travel times, costs and hostel stays from Rs 450."
   },
   {
     "path": "/tours/4x4-expedition-meghalaya",
@@ -59,7 +59,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/tours/budget-trip-to-meghalaya",
     "title": "Budget Trip to Meghalaya: Costs & Plan | XTSY",
-    "description": "What a Meghalaya trip really costs: transport, permits, food, entry fees and dorm beds from Rs 400, with a sample low-budget route from Guwahati."
+    "description": "What a Meghalaya trip really costs: transport, permits, food, entry fees and dorm beds from Rs 450, with a sample low-budget route from Guwahati."
   },
   {
     "path": "/tab-bistro/catering",
@@ -109,7 +109,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/homestays-in-shillong",
     "title": "Homestays in Shillong: Options & Prices | XTSY",
-    "description": "Compare homestays in Shillong with hostel and hotel stays on price, privacy and location, plus what a Rs 400 dorm bed at XTSY includes for solo travellers."
+    "description": "Compare homestays in Shillong with hostel and hotel stays on price, privacy and location, plus what a Rs 450 dorm bed at XTSY includes for solo travellers."
   },
   {
     "path": "/stays/hostel-near-me",
