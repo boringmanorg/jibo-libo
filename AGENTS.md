@@ -53,3 +53,4 @@
 - Keep bundled font preloads production-only; preview hydration replaces CSS and cannot reuse them, while production still needs first-paint font discovery.
 - Booking engine, enquiries, PMS and channel manager are ZimmerStack (https://xtsy-travellers-hostel.zimmerstack.site/, owner 3 Dec 2026): the website only links there (`BOOKING_URL`); it keeps no booking backend, staff console, guest portal or self check-in.
 - Display text uses the metric-matched "Staatliches Fallback" (fonts.css) after Staatliches in every font stack, so headlines painted before the font arrives do not shift; logo strips use fixed-size image boxes for the same reason.
+- Keep ranking streak evaluation in the existing weekly tracker's pure helper; latest-per-Monday snapshots and strict weekly gaps prevent ad-hoc runs from inflating alerts.

@@ -1,5 +1,6 @@
 import { createClient } from 'npm:@supabase/supabase-js@2';
 import { corsHeaders } from 'npm:@supabase/supabase-js@2/cors';
+import { hasSustainedMondayDecline } from './rankingAlerts.ts';
 
 /**
  * weekly-rank-tracker
@@ -144,22 +145,31 @@ Deno.serve(async (req) => {
   const runId = crypto.randomUUID();
   const capturedAt = new Date().toISOString();
   const snapshotRows: Record<string, unknown>[] = [];
-  const changes: { keyword: string; from: number | null; to: number | null; delta: number }[] = [];
+  const changes: { keyword: string; from: number | null; to: number | null; delta: number; sustainedDecline: boolean }[] = [];
 
   for (const target of TARGET_KEYWORDS) {
     const key = target.keyword.toLowerCase().trim();
     const current = ranks.get(key) ?? { position: null, volume: null, cpc: null, url: null };
 
-    const { data: prev } = await supabase
+    const { data: history, error: historyError } = await supabase
       .from('seo_position_snapshots')
-      .select('position')
+      .select('position, captured_at')
       .eq('keyword', target.keyword)
       .eq('database', DATABASE)
+      .lt('captured_at', capturedAt)
       .order('captured_at', { ascending: false })
-      .limit(1)
-      .maybeSingle();
+      .limit(1000);
 
-    const previousPosition: number | null = prev?.position ?? null;
+    if (historyError) {
+      console.error('Ranking history read failed:', historyError);
+      return json({ error: 'Failed to read ranking history', details: historyError.message }, 500);
+    }
+
+    const previousPosition: number | null = history?.[0]?.position ?? null;
+    const sustainedDecline = hasSustainedMondayDecline(
+      { captured_at: capturedAt, position: current.position },
+      history ?? [],
+    );
     const delta =
       current.position != null && previousPosition != null
         ? previousPosition - current.position // positive = improved (moved up)
@@ -184,8 +194,8 @@ Deno.serve(async (req) => {
     const newlyRanking = previousPosition == null && current.position != null;
     const droppedOut = previousPosition != null && current.position == null;
 
-    if (delta !== 0 || enteredTop10 || leftTop10 || newlyRanking || droppedOut) {
-      changes.push({ keyword: target.keyword, from: previousPosition, to: current.position, delta });
+    if (delta !== 0 || enteredTop10 || leftTop10 || newlyRanking || droppedOut || sustainedDecline) {
+      changes.push({ keyword: target.keyword, from: previousPosition, to: current.position, delta, sustainedDecline });
     }
   }
 
@@ -204,21 +214,23 @@ Deno.serve(async (req) => {
   if (changes.length > 0) {
     const improved = changes.filter((c) => c.delta > 0).length;
     const dropped = changes.filter((c) => c.delta < 0).length;
+    const sustainedDeclines = changes.filter((c) => c.sustainedDecline).map((c) => c.keyword);
     const summary = changes
       .map((c) => {
         const from = c.from ?? '—';
         const to = c.to ?? 'out';
         const arrow = c.delta > 0 ? '▲' : c.delta < 0 ? '▼' : '•';
-        return `${arrow} "${c.keyword}": ${from} → ${to}`;
+        const flag = c.sustainedDecline ? ' — Sustained decline: fell in 3 consecutive Monday checks' : '';
+        return `${arrow} "${c.keyword}": ${from} → ${to}${flag}`;
       })
       .join('\n');
 
     await supabase.from('admin_notifications').insert({
       type: 'rank_change',
-      title: `Keyword rankings changed (${improved} up, ${dropped} down)`,
+      title: `Keyword rankings changed (${improved} up, ${dropped} down)${sustainedDeclines.length ? ` — ${sustainedDeclines.length} sustained decline(s)` : ''}`,
       message: summary,
       is_read: false,
-      metadata: { runId, database: DATABASE, changes },
+      metadata: { runId, database: DATABASE, changes, sustainedDeclines },
     });
   }
 

@@ -1,5 +1,9 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Existing ranking alerts — 4 December 2026
+- [x] Flag sustained declines only after 3 consecutive Monday falls; keep existing alerts, no new SEO page or schedule. Five focused rule checks pass.
+- [ ] Deploy the updated existing tracker and verify a real alert; deployment and history read are blocked because the backend is paused. Left it paused; no new schedule or external messages activated.
+
 ## Console reset and availability lock — 2 December 2026
 - [ ] Clear all operational booking/guest records; preserve Sheet availability and property configuration. Reset executed; verify empty records.
 - [ ] Freeze currently saved Sheet availability until the new booking system is ready; reject Sheet updates and console inventory changes.
