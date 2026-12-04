@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T00:37:16.232Z",
+ "checkedAt": "2026-12-04T03:16:29.003Z",
  "site": "https://xtsy.one",
  "sitemaps": [
   {
@@ -10,7 +10,7 @@
   {
    "sitemap": "https://xtsy.one/sitemap-hostel.xml",
    "status": 200,
-   "urls": 76
+   "urls": 75
   },
   {
    "sitemap": "https://xtsy.one/sitemap-tour-packages.xml",
@@ -53,16 +53,16 @@
    "urls": 2
   }
  ],
- "urlsChecked": 633,
- "healthy": 632,
- "withIssues": 1,
+ "urlsChecked": 632,
+ "healthy": 630,
+ "withIssues": 2,
  "byIssue": {
-  "long title": 1
+  "long title": 2
  },
- "medianMs": 113,
- "p95Ms": 1000,
- "withStructuredData": 633,
- "withQuickAnswer": 443,
+ "medianMs": 60,
+ "p95Ms": 526,
+ "withStructuredData": 632,
+ "withQuickAnswer": 442,
  "extra": {
   "robots": 200,
   "llms": 200,
