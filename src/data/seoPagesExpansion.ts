@@ -26,32 +26,6 @@ const waLink = (msg: string) => `https://wa.me/918837317070?text=${encodeURIComp
 // COMPETITOR CAPTURE PAGES (5)
 // ============================================================================
 const competitorPages: SEOPageData[] = [
-  mkPage('isabella-hostel-vs-xtsy', 'hostels', 'Hostel',
-    'Isabella Hostel vs XTSY Shillong — Compare 2026', 'Isabella Hostel vs XTSY Travellers Hostel Shillong. Compare price, location, amenities & reviews. Book the best backpacker hostel.',
-    'Isabella Hostel vs XTSY — Which Is Better?', 'Deciding between Isabella Hostel and XTSY in Shillong? Here\'s an honest comparison to help you pick the right stay for your Meghalaya trip.',
-    [
-      { heading: 'Why Choose XTSY', content: 'XTSY offers a complete travel ecosystem:', listItems: ['Dorms from ₹450 with privacy curtains', 'In-house TAB Bistro restaurant', 'Tour packages & rental desk', 'Experience by XTSY luxury option', '4.7★ Google rating, 261 Google reviews'] },
-      { heading: 'Amenities Comparison', content: 'XTSY provides free WiFi, hot showers, common kitchen, luggage storage, and a social lounge — all included in the base price. Our in-house restaurant means you never need to go far for meals.' },
-    ],
-    [
-      { question: 'Which hostel is more affordable — Isabella or XTSY?', answer: 'XTSY dorms start at ₹450/night, making it one of the most affordable options in Shillong with premium amenities included.' },
-    ],
-    ['backpacker-hostel-shillong', 'budget-hostels-shillong'],
-    ['isabella hostel shillong', 'isabella vs xtsy', 'hostels in shillong comparison']
-  ),
-
-  mkPage('stargaze-hostel-vs-xtsy', 'hostels', 'Hostel',
-    'Stargaze Hostel vs XTSY Shillong — Compare', 'Stargaze Hostel vs XTSY Shillong. Compare prices, reviews, amenities. Find the best hostel for your Meghalaya trip.',
-    'Stargaze Hostel vs XTSY Shillong', 'Comparing Stargaze Hostel with XTSY Travellers Hostel in Shillong? Both offer unique experiences — here\'s what makes XTSY stand out.',
-    [
-      { heading: 'XTSY Advantages', content: 'XTSY combines affordable stays with a complete travel platform:', listItems: ['Dorms from ₹450, private rooms from ₹2,600', 'TAB Bistro — in-house restaurant', 'Integrated tour & rental booking', 'Social events, bonfires & treks', '4.7★ on Google with 261 Google reviews'] },
-    ],
-    [
-      { question: 'Which is better — Stargaze or XTSY?', answer: 'XTSY is rated 4.7★ on Google and offers a more complete travel experience with in-house dining, tour packages, and rental services alongside great accommodation.' },
-    ],
-    ['backpacker-hostel-shillong'],
-    ['stargaze hostel shillong', 'stargaze vs xtsy', 'best hostels shillong']
-  ),
 ];
 
 // ============================================================================

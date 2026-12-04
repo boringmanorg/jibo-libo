@@ -25,7 +25,7 @@ export function serviceCoverageReason(page: CoveragePage): string | null {
   }
   if (/honeymoon/.test(slug)) return MEGHALAYA.test(slug) ? null : 'Honeymoons are Meghalaya-only';
   if (category === 'hostels' || /hostel|dormitory|^dorms-/.test(slug)) {
-    if (LOCAL_SHILLONG.test(slug) || /^(isabella-hostel-vs-xtsy|stargaze-hostel-vs-xtsy|hostel-near-me)$/.test(slug)) return null;
+    if (LOCAL_SHILLONG.test(slug) || /^(hostel-near-me)$/.test(slug)) return null;
     return 'Hostel coverage is New Shillong and local Shillong searches only';
   }
   if (category === 'restaurants' || category === 'food-dining' || /restaurant|cafe|bistro|food-|dining/.test(slug)) {

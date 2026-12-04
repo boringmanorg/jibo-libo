@@ -101,12 +101,17 @@ describe('workation amenities are the confirmed ones', () => {
     expect(s).toMatch(/Daily housekeeping/);
     expect(s).not.toMatch(/meeting rooms|ergonomic|networking nights|coffee and tea all day/i);
     expect(readFileSync('src/data/seoPageFactory.ts', 'utf8')).not.toMatch(/ergonomic|weekly housekeeping/i);
-describe('Zion Backpackers is not on the site', () => {
-  it('has no Zion page, mention or sitemap entry, and the old address redirects (owner, 4 Dec 2026)', async () => {
-    for (const f of ['src/data/seoPagesExpansion.ts', 'src/data/seoPagesOverridesBottom50.ts', 'public/sitemap-hostel.xml', 'public/search-pages.json']) {
-      expect(readFileSync(f, 'utf8'), f).not.toMatch(/zion/i);
+  });
+});
+
+describe('no other hostels are named on the site', () => {
+  it('has no Zion, Zostel, Isabella or Stargaze Hostel page, mention or sitemap entry; old addresses redirect (owner, 4 Dec 2026)', async () => {
+    for (const f of ['src/data/seoPagesExpansion.ts', 'src/data/seoPagesOverridesBottom50.ts', 'public/sitemap-hostel.xml', 'public/search-pages.json', 'public/seo-slim-map.json', 'scripts/generateSEOInlineScript.ts', 'scripts/generate-sitemaps.ts']) {
+      expect(readFileSync(f, 'utf8'), f).not.toMatch(/zion|zostel|isabella|stargaze[ -]hostel/i);
     }
     const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
-    expect(legacyRedirectTarget('/guides/zion-backpackers-vs-xtsy')).toBe('/stays/best-hostel-in-shillong');
+    for (const slug of ['zion-backpackers-vs-xtsy', 'isabella-hostel-vs-xtsy', 'stargaze-hostel-vs-xtsy']) {
+      expect(legacyRedirectTarget(`/guides/${slug}`)).toBe('/stays/best-hostel-in-shillong');
+    }
   });
 });

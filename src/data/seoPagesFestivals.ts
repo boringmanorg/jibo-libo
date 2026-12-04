@@ -1,5 +1,5 @@
 /**
- * Festival pages — a cluster Zostel does not cover.
+ * Festival pages.
  *
  * Meghalaya's festival season (November above all) is when Shillong fills up and travellers
  * search months ahead. The Shillong Cherry Blossom Festival's permanent venue, New Shillong

@@ -81,7 +81,7 @@ function factChecks(url: string, text: string, f: Finding[]) {
     const around = ctx(text, m.index!, 90, 60);
     const bistro = /bistro|restaurant|tab\b|café|cafe/i.test(around);
     const want = bistro ? RATING.bistro[0] : RATING.hostel[0];
-    if (m[1] !== want && !(bistro && m[1] === RATING.hostel[0]) && !/zostel|hosteller|oyo|competitor|vs\b|other hostels|madpackers|stargaze hostel|booking\.com|hostelworld|airbnb|goibibo|makemytrip|agoda|\/\s?10\b/i.test(around))
+    if (m[1] !== want && !(bistro && m[1] === RATING.hostel[0]) && !/oyo|competitor|vs\b|other hostels|booking\.com|hostelworld|airbnb|goibibo|makemytrip|agoda|\/\s?10\b/i.test(around))
       f.push({ rule: 'rating:value', detail: `${m[1]} — "${around}"` });
   }
   for (const m of text.matchAll(/([\d,]{2,6})\+?\s*(?:google\s+|verified\s+|guest\s+|5-star\s+)?reviews/gi)) {
@@ -92,7 +92,7 @@ function factChecks(url: string, text: string, f: Finding[]) {
     const near = (text.slice(Math.max(0, m.index! - 40), m.index!).split(/[.\n]/).pop() ?? '') + ' ' + (text.slice(m.index!, m.index! + 40).split(/[.\n]/)[0] ?? '');
     const bistro = /bistro|restaurant|tab\b/i.test(near);
     const expected = bistro ? RATING.bistro[1] : RATING.hostel[1];
-    if (v !== expected && !/zostel|hosteller|oyo|vs\b|other/i.test(around)) f.push({ rule: 'rating:review count', detail: `${v} (expected ${expected}) — "${around}"` });
+    if (v !== expected && !/oyo|vs\b|other/i.test(around)) f.push({ rule: 'rating:review count', detail: `${v} (expected ${expected}) — "${around}"` });
   }
   for (const m of text.matchAll(/([\d,]{3,7})\+?\s*(?:happy\s+|global\s+|satisfied\s+)?(?:guests|travell?ers|backpackers|visitors)\b/gi)) {
     const v = num(m[1]);
