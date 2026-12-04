@@ -52,3 +52,15 @@ describe('expedition pages have distinct headings', () => {
     expect(readFileSync('src/pages/v2/ExpeditionsV2.tsx', 'utf8')).toMatch(/by \$\{label\.toLowerCase\(\)\}/);
   });
 });
+
+describe('check-in times match ZimmerStack', () => {
+  it('uses check-in 12:00 and check-out 11:00 everywhere', async () => {
+    const { PROPERTY_CHECK_IN, PROPERTY_CHECK_OUT } = await import('@/data/brandFacts');
+    expect([PROPERTY_CHECK_IN, PROPERTY_CHECK_OUT]).toEqual(['12:00', '11:00']);
+    for (const f of ['src/data/siteSchemas.ts', 'src/lib/seo/programmaticSeo.ts', 'src/pages/v2/experienceData.ts']) {
+      const s = readFileSync(f, 'utf8');
+      expect(s, f).toMatch(/checkinTime: ["']12:00["']/);
+      expect(s, f).toMatch(/checkoutTime: ["']11:00["']/);
+    }
+  });
+});
