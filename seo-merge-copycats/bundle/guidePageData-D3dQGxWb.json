@@ -1,18 +1,18 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-CAU71iXY.js",
-      "totalBytes": 913570,
-      "mappedBytes": 913570,
+      "bundleName": ".output/public/assets/guidePageData-D3dQGxWb.js",
+      "totalBytes": 913379,
+      "mappedBytes": 913379,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 917
+          "size": 932
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 82955
+          "size": 82957
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 57180
@@ -30,7 +30,7 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37624
+          "size": 37393
         },
         "../../../scripts/generate-seo-slugs.ts": {
           "size": 6318
@@ -60,13 +60,13 @@
           "size": 21982
         },
         "../../../src/data/seoPagesDiningExpansion.ts": {
-          "size": 72005
+          "size": 72008
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
           "size": 25610
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
-          "size": 6776
+          "size": 6782
         },
         "../../../src/data/seoAffectedSlugs.ts": {
           "size": 9956
@@ -78,10 +78,10 @@
           "size": 4906
         },
         "../../../src/data/seoPagesOverridesBottom50.ts": {
-          "size": 194525
+          "size": 194588
         },
         "../../../src/data/seoPagesOverrides.ts": {
-          "size": 156625
+          "size": 156623
         },
         "../../../src/data/seoNormalize.ts": {
           "size": 10591
@@ -93,19 +93,19 @@
           "size": 300
         },
         "../../../src/data/seoPages.ts": {
-          "size": 120041
+          "size": 120076
         },
         "../../../src/data/staticPageDirectory.ts": {
-          "size": 14486
+          "size": 14419
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
-          "size": 10288
+          "size": 10292
         },
         "../../../src/data/seoLinkingWheel.ts": {
           "size": 4781
         },
         "../../../src/data/guideDepth.ts": {
-          "size": 12412
+          "size": 12393
         },
         "../../../src/lib/seo/guidePageData.ts": {
           "size": 1981

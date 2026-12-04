@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-VHAIR2y3.js",
-      "totalBytes": 729744,
-      "mappedBytes": 716396,
-      "unmappedBytes": 13196,
+      "bundleName": ".output/public/assets/index-D1CQNDAx.js",
+      "totalBytes": 729643,
+      "mappedBytes": 716289,
+      "unmappedBytes": 13202,
       "eolBytes": 152,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -12,13 +12,13 @@
           "size": 3463
         },
         "[no source]": {
-          "size": 10829
+          "size": 10830
         },
         "../../../node_modules/scheduler/index.js": {
           "size": 14
         },
         "../../../node_modules/react-dom/cjs/react-dom-client.production.js": {
-          "size": 203280
+          "size": 203272
         },
         "../../../node_modules/react-dom/client.js": {
           "size": 210
@@ -66,7 +66,7 @@
           "size": 19453
         },
         "../../../node_modules/seroval/dist/index.js": {
-          "size": 24810
+          "size": 24843
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/ssr/serializer/makeSerovalPlugin.js": {
           "size": 314
@@ -135,7 +135,7 @@
           "size": 1880
         },
         "../../../node_modules/@tanstack/store/dist/atom.js": {
-          "size": 1859
+          "size": 1854
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/useLoaderData.js": {
           "size": 149
@@ -174,7 +174,7 @@
           "size": 556
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/routerStores.js": {
-          "size": 68
+          "size": 67
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/router.js": {
           "size": 64
@@ -210,16 +210,16 @@
           "size": 403
         },
         "../../../node_modules/@tanstack/query-core/build/modern/utils.js": {
-          "size": 3144
+          "size": 3143
         },
         "../../../node_modules/@tanstack/query-core/build/modern/environmentManager.js": {
-          "size": 25
+          "size": 23
         },
         "../../../node_modules/@tanstack/query-core/build/modern/subscribable.js": {
           "size": 277
         },
         "../../../node_modules/@tanstack/query-core/build/modern/focusManager.js": {
-          "size": 695
+          "size": 696
         },
         "../../../node_modules/@tanstack/query-core/build/modern/notifyManager.js": {
           "size": 375
@@ -228,7 +228,7 @@
           "size": 616
         },
         "../../../node_modules/@tanstack/query-core/build/modern/retryer.js": {
-          "size": 1233
+          "size": 1234
         },
         "../../../node_modules/@tanstack/query-core/build/modern/removable.js": {
           "size": 314
@@ -237,7 +237,7 @@
           "size": 1239
         },
         "../../../node_modules/@tanstack/query-core/build/modern/query.js": {
-          "size": 6431
+          "size": 6430
         },
         "../../../node_modules/@tanstack/query-core/build/modern/mutation.js": {
           "size": 3410
@@ -249,7 +249,7 @@
           "size": 1000
         },
         "../../../node_modules/@tanstack/query-core/build/modern/queryClient.js": {
-          "size": 4335
+          "size": 4336
         },
         "../../../src/lib/analytics/isSynthetic.ts": {
           "size": 439
@@ -285,7 +285,7 @@
           "size": 359
         },
         "../../../node_modules/@radix-ui/react-toast/dist/index.mjs": {
-          "size": 11175
+          "size": 11178
         },
         "../../../node_modules/class-variance-authority/dist/index.mjs": {
           "size": 594
@@ -333,7 +333,7 @@
           "size": 183
         },
         "../../../src/components/ui/toast.tsx": {
-          "size": 2651
+          "size": 2650
         },
         "../../../src/components/ui/toaster.tsx": {
           "size": 316
@@ -342,7 +342,7 @@
           "size": 1373
         },
         "../../../node_modules/sonner/dist/index.mjs": {
-          "size": 33602
+          "size": 33598
         },
         "../../../src/components/ui/sonner.tsx": {
           "size": 480
@@ -369,7 +369,7 @@
           "size": 3967
         },
         "../../../node_modules/@radix-ui/react-tooltip/dist/index.mjs": {
-          "size": 5506
+          "size": 5505
         },
         "../../../src/components/ui/tooltip.tsx": {
           "size": 541
@@ -504,7 +504,7 @@
           "size": 312
         },
         "../../../src/pages/v2/faqData.ts": {
-          "size": 7841
+          "size": 7877
         },
         "../../../src/routes/(company)/about/faq.tsx": {
           "size": 451
@@ -540,7 +540,7 @@
           "size": 265
         },
         "../../../src/routes/(company)/about/xtsy-facts.tsx": {
-          "size": 2018
+          "size": 1956
         },
         "../../../src/routes/(guides)/destinations/index.tsx": {
           "size": 614
@@ -684,10 +684,10 @@
           "size": 83
         },
         "../../../src/routes/(stays)/stays/index.tsx": {
-          "size": 383
+          "size": 316
         },
         "../../../src/data/stayHub.ts": {
-          "size": 8201
+          "size": 8185
         },
         "../../../src/routes/(stays)/stays/best-hostel-in-shillong.tsx": {
           "size": 377
@@ -696,7 +696,7 @@
           "size": 375
         },
         "../../../src/routes/(stays)/stays/campsite-dawki.tsx": {
-          "size": 349
+          "size": 341
         },
         "../../../src/assets/xtsy-270-stargazing.jpeg": {
           "size": 47
@@ -795,7 +795,7 @@
           "size": 113
         },
         "../../../src/pages/v2/planTripData.ts": {
-          "size": 1930
+          "size": 1923
         },
         "../../../src/routes/(tours)/tours/plan-trip-with-ai.tsx": {
           "size": 433
@@ -834,7 +834,7 @@
           "size": 10558
         },
         "../../../src/router.tsx": {
-          "size": 623
+          "size": 624
         },
         "../../../node_modules/@tanstack/start-client-core/dist/esm/client/hydrateStart.js": {
           "size": 475
@@ -852,7 +852,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 13196
+          "size": 13202
         },
         "[EOLs]": {
           "size": 152
