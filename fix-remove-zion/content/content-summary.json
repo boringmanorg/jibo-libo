@@ -1,0 +1,46 @@
+{
+ "site": "http://localhost:4174",
+ "pages": 663,
+ "pagesWithFindings": 5,
+ "siteFiles": {
+  "/robots.txt": {
+   "status": 200,
+   "bytes": 2938,
+   "blocksAIBots": false
+  },
+  "/llms.txt": {
+   "status": 200,
+   "bytes": 8265
+  },
+  "/llms-full.txt": {
+   "status": 200,
+   "bytes": 12794
+  }
+ },
+ "info": {
+  "info:check-in time seen": {
+   "12p": 45
+  },
+  "info:check-out time seen": {
+   "11a": 47,
+   "10p": 1
+  }
+ },
+ "rules": {
+  "aeo:no FAQ or question headings": {
+   "pages": 3,
+   "examples": [
+    "/about/terms-of-service — ",
+    "/about/privacy-policy — ",
+    "/expeditions — "
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+   ]
+  }
+ }
+}
