@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -77,8 +78,10 @@ const StateHub = () => {
             <span>{state.name}</span>
           </nav>
 
+          <HeroSplit>
           <h1 className="text-3xl md:text-5xl font-bold mb-4">{state.name} Travel Guide</h1>
           <p className="text-muted-foreground max-w-3xl mb-6">{state.blurb}</p>
+          </HeroSplit>
 
           {content && (
             <p

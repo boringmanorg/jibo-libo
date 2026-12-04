@@ -78,14 +78,19 @@ export default function AdventureLanding({ guide }: { guide: AdventureGuideKey }
   return <div className="min-h-screen bg-background text-foreground">
     <Header />
     <main className="pt-20 pb-20">
-      <div className="relative h-64 sm:h-96 overflow-hidden">
-        <img src={content.image} alt={content.title} className="h-full w-full object-cover" />
-        <span className="absolute bottom-2 right-3 rounded-full bg-black/45 px-3 py-1"><PhotoCaption src={content.image} color="text-white" className="[&_a]:text-white" /></span>
+      {/* Photo as a card beside the heading, not a full-width band (owner, 4 Dec 2026). */}
+      <div className="container mx-auto grid max-w-5xl items-center gap-8 px-4 pt-10 md:grid-cols-[minmax(0,1fr)_minmax(0,42%)] md:gap-10">
+        <div className="min-w-0">
+          <Link to="/expeditions" className="text-sm text-primary underline">All expeditions</Link>
+          <h1 className="mt-4 text-3xl font-bold sm:text-5xl">{content.title}</h1>
+          <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{content.lead}</p>
+        </div>
+        <figure className="m-0 flex flex-col gap-1.5">
+          <img src={content.image} alt={content.title} className="aspect-[628/520] w-full rounded-[28px] object-cover" fetchPriority="high" />
+          <figcaption><PhotoCaption src={content.image} /></figcaption>
+        </figure>
       </div>
-      <div className="container mx-auto max-w-4xl px-4 pt-10">
-        <Link to="/expeditions" className="text-sm text-primary underline">All expeditions</Link>
-        <h1 className="mt-4 text-3xl font-bold sm:text-5xl">{content.title}</h1>
-        <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{content.lead}</p>
+      <div className="container mx-auto max-w-4xl px-4">
         <div className="mt-12 space-y-10">{content.sections.map(([heading, body]) => <section key={heading}>
           <h2 className="text-2xl font-semibold">{heading}</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">{body}</p>

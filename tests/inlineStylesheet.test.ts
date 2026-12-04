@@ -42,16 +42,16 @@ describe('stylesheet inline in server-rendered HTML', () => {
 });
 
 describe('largest-photo preloads', () => {
-  it('a guide page with a photo band preloads that photo, AVIF first, at full width', () => {
+  it('a page with a hero photo card preloads that photo, AVIF first, at the card size', () => {
     const tag = routeHeroPreload('/destinations/meghalaya/shillong');
-    expect(tag).toMatch(/^<link rel="preload" as="image" type="image\/avif" imagesrcset="[^"]*hero-shillong-828\.avif 828w[^"]*" imagesizes="100vw" fetchpriority="high"\/>$/);
+    expect(tag).toMatch(/^<link rel="preload" as="image" type="image\/avif" imagesrcset="[^"]*hero-shillong-828\.avif 828w[^"]*" imagesizes="\(max-width: 768px\) 100vw, 45vw" fetchpriority="high"\/>$/);
   });
 
   it('/guides preloads its first topic card', () => {
     expect(routeHeroPreload('/guides')).toMatch(/imagesrcset="[^"]+\.avif \d+w/);
   });
 
-  it('pages without a photo band get nothing', () => {
+  it('pages without a hero photo get nothing', () => {
     expect(routeHeroPreload('/')).toBe('');
     expect(routeHeroPreload('/book')).toBe('');
   });

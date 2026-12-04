@@ -71,3 +71,9 @@ describe('no page text gives the old check-in or check-out time', () => {
     expect(s).not.toMatch(/check-in is 11:00|check-out 10:00|check out[^.]{0,30}by 10 ?AM/i);
   });
 });
+
+describe('no full-width photo band at the top of pages', () => {
+  it('the site header no longer renders a photo band', () => {
+    expect(readFileSync('src/components/v2/SiteHeader.tsx', 'utf8')).not.toMatch(/RouteHeroBand/);
+  });
+});

@@ -3,6 +3,7 @@
  * Northeast festivals. Dates follow each community's calendar, so the page gives the usual month
  * and tells readers to confirm the year's dates locally. Drive times come from routing.ts.
  */
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import PageFaq from '@/components/seo/PageFaq';
@@ -86,13 +87,17 @@ export default function MeghalayaFestivalsV2() {
       cta={{ title: 'Plan your trip around a festival.', sub: 'Tell a travel expert which festival you want to see; XTSY arranges the stay, transport and timing.', bookTo: '/tours/plan-trip-with-ai', bookLabel: 'Build a trip with AI' }}
     >
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Guides', to: '/guides' }, { label: 'Meghalaya festivals' }]} />
-      <section className={`${PAD} flex flex-col gap-5 py-12`}>
+      <section className={`${PAD} py-12`}>
+        <HeroSplit>
+        <div className="flex flex-col gap-5">
         <div className="xt-eyebrow text-[15px]">Meghalaya festivals guide</div>
         <h1 className="xt-display m-0 max-w-[1000px] text-[52px] leading-[0.9] sm:text-[88px]">Meghalaya festivals: when and where</h1>
         <p className="m-0 max-w-[780px] text-[17px] leading-relaxed text-xt-mute">
           Meghalaya's three main communities, the Khasi, the Pnar (Jaintia) and the Garo, each mark the farming year with their own festivals.
           Most follow traditional calendars, so dates move from year to year: the months below are the usual ones, and it is worth confirming the year's dates locally before you book.
         </p>
+        </div>
+        </HeroSplit>
       </section>
 
       <section className={`${PAD} flex flex-col gap-6 pb-14`}>

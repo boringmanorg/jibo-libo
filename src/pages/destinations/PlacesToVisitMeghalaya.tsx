@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -87,6 +88,7 @@ const PlacesToVisitMeghalaya = () => {
         <div className="container mx-auto px-4 max-w-5xl py-12">
           <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' }, { label: 'Places to Visit' }]} />
 
+          <HeroSplit>
           <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">
             Places to Visit in Meghalaya — Top Tourist Places
           </h1>
@@ -97,6 +99,7 @@ const PlacesToVisitMeghalaya = () => {
             grouped by type, with a link to a full guide for each. Base yourself in Shillong and
             most are a comfortable day trip away.
           </p>
+          </HeroSplit>
 
           <div className="mt-10 space-y-12">
             {CATEGORY_GROUPS.map((group) => {

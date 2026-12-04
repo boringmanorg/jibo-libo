@@ -4,7 +4,7 @@
  */
 import { useState } from 'react';
 import { PageShell, PAD, Btn } from '@/components/v2/blocks';
-import { Photo, waLink } from '@/components/v2/primitives';
+import { Photo, PhotoCaption, waLink } from "@/components/v2/primitives";
 import { COVERS } from '@/data/v2Images';
 import { Button } from '@/components/ui/button';
 import { buildTopics } from './faqData';
@@ -18,10 +18,12 @@ export default function FaqV2() {
   return (
     <>
       <PageShell cta={{ title: 'Still wondering?', sub: 'Ask the XTSY desk on WhatsApp. We reply day and night.' }}>
-        <section className={`${PAD} relative overflow-hidden bg-xt-ink py-16 text-xt-paper lg:py-20`}>
-          <Photo src={COVERS.home} alt="XTSY Travellers Hostel in New Shillong Township" eager className="absolute inset-0" sizes="100vw" />
-          <div className="absolute inset-0 bg-xt-ink/70" />
-          <div className="relative flex max-w-3xl flex-col gap-5">
+        <section className={`${PAD} relative grid items-center gap-10 overflow-hidden bg-xt-ink py-16 text-xt-paper lg:grid-cols-2 lg:gap-14 lg:py-20`}>
+          <figure className="order-2 m-0 flex flex-col gap-1.5">
+            <Photo src={COVERS.home} alt="XTSY Travellers Hostel in New Shillong Township" eager className="aspect-[628/520] rounded-[28px]" sizes="(max-width: 1024px) 100vw, 45vw" />
+            <figcaption><PhotoCaption src={COVERS.home} color="text-white/80" className="[&_a]:text-white" /></figcaption>
+          </figure>
+          <div className="relative order-1 flex max-w-3xl flex-col gap-5">
             <div className="xt-eyebrow text-[15px]">Your stay, answered</div>
             <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel FAQs</h1>
             <p className="max-w-xl text-[17px] leading-relaxed">Dorms from ₹450. New Shillong Township. Check-in 12 PM · check-out strictly 11 AM.</p>

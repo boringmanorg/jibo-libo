@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -24,6 +25,7 @@ const MeghalayaCoupleTourPackage = () => (
           { label: 'Tour Packages', href: '/tours/meghalaya-tour-packages' },
           { label: 'Couple Package' },
         ]} />
+        <HeroSplit>
         <div className="flex items-center gap-3 mt-6">
           <Heart className="h-8 w-8 text-primary" />
           <h1 className="text-3xl md:text-4xl font-bold text-foreground">Meghalaya Couple Tour Package</h1>
@@ -31,6 +33,7 @@ const MeghalayaCoupleTourPackage = () => (
         <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
           A romantic 5-day getaway designed for couples — featuring Experience by XTSY, private river experiences, sunset viewpoints, and candlelight dining at TAB Bistro.
         </p>
+        </HeroSplit>
 
         <div className="mt-8 rounded-xl border border-border p-6">
           <span className="inline-block px-3 py-1 text-xs font-medium bg-primary/10 text-primary rounded-full mb-4">Romantic Getaway</span>

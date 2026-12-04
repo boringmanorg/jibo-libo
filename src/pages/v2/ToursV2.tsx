@@ -1,4 +1,5 @@
 import { WaAnchor } from '@/components/WaAnchor';
+import { RouteHeroCard } from '@/components/v2/RouteHeroCard';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 /**
  * /tours — Voyage by XTSY tour packages (redesign). Signature packages (fixed
@@ -95,13 +96,14 @@ export default function ToursV2() {
       />
       <Helmet><script type="application/ld+json">{JSON.stringify(itemList)}</script></Helmet>
       <PageShell bar={{ label: 'Get a quote', to: waLink('Hi XTSY! I would like a tour quote. Dates: … Travellers: …', 'tours'), note: 'Meghalaya & Northeast tours' }} cta={{ title: 'Not sure which trip fits?', sub: 'Tell a travel expert your dates and budget on WhatsApp. We’ll shape a plan around you — or try the AI trip builder.', bookTo: '/tours/plan-trip-with-ai', bookLabel: 'Build a trip with AI' }}>
-        <section className={`${PAD} relative grid items-end gap-8 overflow-hidden py-14 lg:grid-cols-2 lg:gap-14 lg:py-[72px]`}>
+        <section className={`${PAD} relative grid items-center gap-10 overflow-hidden py-14 lg:grid-cols-2 lg:gap-14 lg:py-[72px]`}>
           <SpinningMark className="-right-24 -top-36 h-[520px] w-[520px] opacity-[0.07]" />
           <div className="relative flex flex-col gap-5">
             <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Voyage by XTSY · {tours.length}+ journeys across the Northeast and beyond</div>
-            <h1 className="xt-in xt-d1 xt-display m-0 text-[72px] leading-[0.86] sm:text-[132px]">Tour packages</h1>
+            <h1 className="xt-in xt-d1 xt-display m-0 text-[72px] leading-[0.86] sm:text-[112px]">Tour packages</h1>
+          <p className="xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Root bridges, caves, Dawki’s clear river, Tawang’s monasteries and a three-country ride. Planned by the team that lives here, with 24/7 support on the road. Every Meghalaya trip can start from our own hostel in New Shillong Township. Beyond the Northeast we also plan Kerala, Himachal & Spiti, Tamil Nadu, Kodaikanal and South India’s temple circuits; stays, cabs and guides further out come from trusted travel partners we’ve vetted.</p>
           </div>
-          <p className="xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[20px]">Root bridges, caves, Dawki’s clear river, Tawang’s monasteries and a three-country ride. Planned by the team that lives here, with 24/7 support on the road. Every Meghalaya trip can start from our own hostel in New Shillong Township. Beyond the Northeast we also plan Kerala, Himachal & Spiti, Tamil Nadu, Kodaikanal and South India’s temple circuits; stays, cabs and guides further out come from trusted travel partners we’ve vetted.</p>
+          <RouteHeroCard className="xt-in xt-d2 relative" />
         </section>
 
         <Section className="bg-xt-cream">

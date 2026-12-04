@@ -3,6 +3,7 @@
  * Written so AI engines can cite verifiable entity facts: legal name, founder,
  * address, businesses, policies and official profiles. No marketing claims.
  */
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
@@ -69,10 +70,12 @@ const XtsyFacts = memo(() => (
   <div className="min-h-screen bg-background">
     <Header />
     <main className="mx-auto max-w-3xl px-4 py-12 sm:py-16">
+      <HeroSplit>
       <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
         <Link to="/about" className="hover:underline">About XTSY</Link> · Fact sheet
       </p>
       <h1 className="mt-2 text-3xl sm:text-4xl font-bold text-foreground">XTSY Facts: The Brand, Property and Policies</h1>
+      </HeroSplit>
 
       <div className="mt-6 border-l-4 border-primary bg-primary/5 rounded-r-xl p-5" data-quick-answer>
         <p className="text-[15px] leading-relaxed text-foreground">

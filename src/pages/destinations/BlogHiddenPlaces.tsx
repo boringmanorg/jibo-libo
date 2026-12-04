@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -22,10 +23,12 @@ const BlogHiddenPlaces = () => (
     <main className="pt-20">
       <div className="container mx-auto px-4 max-w-5xl py-12">
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' }, { label: 'Hidden Places' }]} />
+        <HeroSplit>
         <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">Hidden Places in Meghalaya: 8 Secret Destinations</h1>
         <p className="mt-4 text-muted-foreground leading-relaxed max-w-3xl">
           Beyond Dawki and Cherrapunji lies a Meghalaya that most travelers never see. These offbeat destinations offer untouched beauty, fewer crowds, and experiences that feel genuinely exclusive.
         </p>
+        </HeroSplit>
         <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {hidden.map(d => <DestinationCard key={d.slug} destination={d} />)}
         </div>

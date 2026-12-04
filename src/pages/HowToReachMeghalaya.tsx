@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Link } from "@/lib/router-compat";
@@ -17,6 +18,7 @@ export default function HowToReachMeghalaya() {
           <Link to="/" className="hover:text-foreground">Home</Link> / Travel Guide / How to Reach Meghalaya
         </nav>
 
+        <HeroSplit>
         <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-foreground mb-4">
           How to Reach Meghalaya &amp; Shillong: Flights, Trains &amp; Road Transfers
         </h1>
@@ -25,6 +27,7 @@ export default function HowToReachMeghalaya() {
           what the road transfer actually costs, and how to time your arrival so you are not driving hill roads
           after dark.
         </p>
+        </HeroSplit>
 
         <section className="mb-10 rounded-xl border border-primary/20 bg-primary/5 p-5">
           <h2 className="text-xl font-bold mb-2">Quick answer</h2>

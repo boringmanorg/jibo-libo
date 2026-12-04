@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -99,6 +100,7 @@ const LuxuryGlampingShillong = memo(() => {
         {/* Hero */}
         <section className="py-16 md:py-24 bg-gradient-to-br from-primary/5 via-background to-background">
           <div className="container mx-auto px-4 max-w-5xl">
+            <HeroSplit>
             <div className="flex items-center gap-2 text-primary text-sm font-medium mb-4">
               <Sparkles className="h-4 w-4" />
               <span>Experience by XTSY — India's Most Romantic Couple En-suite</span>
@@ -117,6 +119,7 @@ const LuxuryGlampingShillong = memo(() => {
                 <Button variant="outline">View Full Details</Button>
               </Link>
             </div>
+            </HeroSplit>
           </div>
         </section>
 

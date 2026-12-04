@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -171,6 +172,7 @@ const BackpackingIndia = memo(() => {
         {/* Hero */}
         <section className="relative pt-28 pb-16 px-4 bg-gradient-to-br from-primary/10 via-background to-brand-ember/10">
           <div className="container mx-auto max-w-4xl text-center">
+            <HeroSplit className="md:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 mb-5">
               <Backpack className="w-4 h-4 text-primary" aria-hidden="true" />
               <span className="text-xs font-semibold text-primary uppercase tracking-wide">
@@ -180,12 +182,12 @@ const BackpackingIndia = memo(() => {
             <h1 className="text-3xl sm:text-5xl font-bold text-foreground font-playfair mb-4">
               Backpacking India — 30-Day Itinerary, Real Budgets &amp; Where to Sleep
             </h1>
-            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-6">
+            <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-6 md:mx-0">
               A route that actually works: Delhi to Rajasthan, east to Varanasi, then the part most travellers
               miss — Meghalaya and the Northeast. Honest rupee costs, transport that exists, and hostel beds
               from ₹450 a night.
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <div className="flex flex-col sm:flex-row gap-3 justify-center md:justify-start">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
                 <Link to={BOOKING_URL}><CalendarCheck className="w-5 h-5 mr-2" aria-hidden="true" /> Book a Dorm Bed from ₹450</Link>
               </Button>
@@ -193,6 +195,7 @@ const BackpackingIndia = memo(() => {
                 <Link to="/stays/best-hostel-in-shillong">See the Shillong Hostel</Link>
               </Button>
             </div>
+            </HeroSplit>
           </div>
         </section>
 

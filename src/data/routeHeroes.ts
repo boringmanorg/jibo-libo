@@ -1,6 +1,6 @@
 /**
  * Hero photos for pages whose own layout has no photo at the top (owner, 21 Nov 2026: every page
- * gets a relevant hero photo with a credit). PageShell shows the band on these addresses only;
+ * gets a relevant hero photo with a credit). RouteHeroCard shows the photo as a card beside the page heading on these addresses only (the full-width band was retired 4 Dec 2026);
  * pages with their own hero are left alone. Every photo here is credited (src/data/photoCredits.ts):
  * XTSY's own, or a reviewed Pexels / Wikimedia Commons photo.
  */

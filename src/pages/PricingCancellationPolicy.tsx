@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import React from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -24,8 +25,10 @@ export const PricingCancellationPolicy: React.FC = () => {
       
       <main className="flex-1 container mx-auto px-4 py-12 max-w-4xl">
         <div className="bg-card border border-border rounded-xl p-8 shadow-lg">
+          <HeroSplit>
           <h1 className="text-4xl font-bold mb-2 text-foreground">Pricing & Cancellation Policies</h1>
           <p className="text-muted-foreground mb-8">Last Updated: {lastUpdated}</p>
+          </HeroSplit>
           
           <div className="prose prose-lg max-w-none space-y-8 text-foreground/90">
             

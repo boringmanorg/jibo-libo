@@ -1,4 +1,3 @@
-import RouteHeroBand from './RouteHeroBand';
 import { WaAnchor } from '@/components/WaAnchor';
 /**
  * SiteHeader (v2) — sand header with announcement strip, main nav, search,
@@ -185,8 +184,6 @@ export default function SiteHeader() {
         </Suspense>
       )}
     </div>
-    {/* Hero photo for pages whose own layout has none; rendered here so every page gets it. */}
-    <RouteHeroBand />
     </>
   );
 }

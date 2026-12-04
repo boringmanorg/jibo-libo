@@ -3,6 +3,7 @@
  * guest desk needs: address, phone, emails and support hours.
  */
 import { useState, type FormEvent } from 'react';
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Helmet } from '@/lib/seo/helmet';
 import { Link } from '@/lib/router-compat';
 import { PageShell, PAD, FaqList } from '@/components/v2/blocks';
@@ -67,11 +68,13 @@ export default function ContactV2() {
       <PageShell bar={false} cta={false}>
         <section className={`${PAD} relative overflow-hidden bg-xt-cream py-16 lg:py-24`}>
           <SpinningMark className="-right-24 -top-24 h-[520px] w-[520px] opacity-[0.06]" />
+          <HeroSplit className="relative">
           <div className="relative flex max-w-3xl flex-col gap-5">
             <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Contact · 24/7 travel support</div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[72px] leading-[0.86] sm:text-[120px]">Say hello.</h1>
             <p className="xt-in xt-d2 m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[20px]">Rooms, tours, rentals, events or a table at TAB Bistro. WhatsApp is the fastest way to reach us, day or night.</p>
           </div>
+          </HeroSplit>
           <div className="relative mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {ways.map((w) => (
               <a key={w.k} href={w.href} {...(/^https?:/.test(w.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className={`xt-reveal xt-lift flex min-h-[170px] flex-col gap-2 rounded-3xl p-7 ${w.cls}`}>

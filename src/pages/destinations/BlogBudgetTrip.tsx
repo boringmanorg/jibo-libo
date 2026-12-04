@@ -1,3 +1,4 @@
+import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -20,10 +21,12 @@ const BlogBudgetTrip = () => (
     <main className="pt-20">
       <div className="container mx-auto px-4 max-w-4xl py-12">
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' }, { label: 'Budget Trip' }]} />
+        <HeroSplit>
         <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">Budget Trip to Meghalaya — Under ₹10,000 for 5 Days</h1>
         <p className="mt-4 text-muted-foreground leading-relaxed">
           Meghalaya is one of the most budget-friendly destinations in India. With dorm beds starting at ₹450/night at XTSY and affordable local food, you can explore the state's best attractions without breaking the bank.
         </p>
+        </HeroSplit>
 
         <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
           {[
