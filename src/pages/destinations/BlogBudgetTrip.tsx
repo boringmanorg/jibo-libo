@@ -24,7 +24,7 @@ const BlogBudgetTrip = () => (
         <HeroSplit>
         <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">Budget Trip to Meghalaya — Under ₹10,000 for 5 Days</h1>
         <p className="mt-4 text-muted-foreground leading-relaxed">
-          Meghalaya is one of the most rewarding destinations in India for a carefully planned trip. With dorm beds at XTSY from ₹450 a night and local food at fair prices, you can see the state's best attractions with clear, predictable costs.
+          Meghalaya is one of the most budget-friendly destinations in India. With dorm beds starting at ₹450/night at XTSY and affordable local food, you can explore the state's best attractions without breaking the bank.
         </p>
         </HeroSplit>
 
