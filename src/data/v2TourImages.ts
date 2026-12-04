@@ -4,6 +4,7 @@
  * placeholder instead of an unrelated or AI-generated image.
  */
 import { IMG, first } from './v2Images';
+import { photoByKey } from './placePhotos';
 import { TRAVEL_PHOTOS, RENTAL_VEHICLE_PHOTO } from './relevantTravelPhotos';
 
 const RULES: [RegExp, string][] = [
@@ -44,8 +45,12 @@ const ok = (src: string | undefined): src is string => Boolean(src) && !src!.end
  */
 export function photoFor(...texts: (string | undefined)[]): string {
   const [title = '', ...rest] = texts;
-  // Places with no reviewed photo of their own get none, not a Meghalaya stand-in (owner, 4 Dec 2026).
-  if (/wari chora/i.test(title)) return '';
+  // Couple tours (owner, 4 Dec 2026): Meghalaya couple-travel photos, not the suite.
+  if (/romantic meghalaya escape/i.test(title)) return photoByKey('couple-meghalaya-1')?.src ?? '';
+  if (/honeymoon cloud retreat/i.test(title)) return photoByKey('vx-dawki')?.src ?? '';
+  if (/adventure couple circuit/i.test(title)) return photoByKey('vx-root-bridge')?.src ?? '';
+  // Wari Chora: the owner's own photo of the gorge (4 Dec 2026), never a Meghalaya stand-in.
+  if (/wari chora/i.test(title)) return photoByKey('own-wari-chora')?.src ?? '';
   const specific = RULES.slice(0, -1);
   const generic = RULES[RULES.length - 1];
   for (const [re, src] of specific) if (re.test(title) && ok(src)) return src;

@@ -53,9 +53,19 @@ const RETIRED: Record<string, string> = {
 
 export const LEGACY_REDIRECTS: Record<string, string> = { ...RETIRED, ...MOVED_PAGES };
 
+/** Couple tours renamed without the old "XTSY 270" name (owner, 4 Dec 2026); /tours/$slug pages. */
+export const TOUR_RENAMES: Record<string, string> = {
+  '/tours/xtsy-270-romantic-meghalaya-escape': '/tours/romantic-meghalaya-escape',
+  '/tours/xtsy-270-honeymoon-cloud-retreat': '/tours/meghalaya-honeymoon-cloud-retreat',
+  '/tours/xtsy-270-adventure-couple-circuit': '/tours/meghalaya-adventure-couple-circuit',
+};
+
 export function legacyRedirectTarget(pathname: string): string | null {
   const clean = pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+  // Workation and honeymoon pages now cover Shillong and Meghalaya only (owner, 4 Dec 2026).
+  if (/^\/guides\/(workation|digital-nomad-stay|long-stay|monthly-stay|remote-work-stay|wifi-stay-for-nomads)-(?!(?:[a-z0-9-]*-)?(?:shillong|meghalaya)$)[a-z0-9-]+$/.test(clean)) return '/stays/workation';
+  if (/^\/guides\/(honeymoon-package|romantic-getaway)-(?!(?:[a-z0-9-]*-)?(?:shillong|meghalaya)$)[a-z0-9-]+$/.test(clean)) return '/guides/meghalaya-honeymoon-package';
   // The staff console was deleted (owner, 3 Dec 2026): every old /admin address goes home.
   if (clean.startsWith('/admin/')) return '/';
-  return LEGACY_REDIRECTS[clean] ?? null;
+  return LEGACY_REDIRECTS[clean] ?? TOUR_RENAMES[clean] ?? null;
 }

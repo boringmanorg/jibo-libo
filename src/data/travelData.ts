@@ -814,13 +814,13 @@ export const internationalTours: Record<string, TourPackage[]> = {
 };
 
 // ============================================
-// Couple Luxury Packages (XTSY 270 Stay)
+// Couple Luxury Packages (Experience by XTSY stay)
 // ============================================
 
 const _coupleLuxuryTours: TourPackage[] = [
   {
     id: 601,
-    title: "XTSY 270 Romantic Meghalaya Escape",
+    title: "Romantic Meghalaya Escape",
     description: "Meghalaya Honeymoon Circuit — Experience by XTSY stay, Cherrapunji waterfalls, Dawki sunrise kayaking, Mawlynnong village, candlelight dinner & Brahmaputra sunset cruise.",
     duration: "6 Days",
     difficulty: "Easy",
@@ -836,8 +836,8 @@ const _coupleLuxuryTours: TourPackage[] = [
   },
   {
     id: 602,
-    title: "XTSY 270 Honeymoon Cloud Retreat",
-    description: "Ultimate honeymoon experience — panoramic glass ensuite stay with Shillong city tour, Dawki boating, and premium couple dining under the stars.",
+    title: "Meghalaya Honeymoon Cloud Retreat",
+    description: "Ultimate honeymoon experience — panoramic glass ensuite stay with Shillong city tour, Dawki boating, and premium candlelit couple dining.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹44,999",
@@ -845,15 +845,15 @@ const _coupleLuxuryTours: TourPackage[] = [
     rating: 4.7,
     category: "leisure",
     location: "Meghalaya",
-    highlights: ["XTSY 270 Panorama Suite — 4 Nights", "Dawki Crystal River Boating", "Shillong Scenic City Tour", "Private Dining Under Stars", "Couple Photography Package", "Cherry Blossom Walk (Seasonal)"],
+    highlights: ["Experience by XTSY Glass Suite — 4 Nights", "Dawki Crystal River Boating", "Shillong Scenic City Tour", "Private Candlelit Dinner", "Couple Photography Package", "Cherry Blossom Walk (Seasonal)"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "2 people (Couples only)"
   },
   {
     id: 603,
-    title: "XTSY 270 Adventure Couple Circuit",
-    description: "For adventurous couples — XTSY 270 luxury base camp with double decker root bridge trek, caving, and jungle camping under the Milky Way.",
+    title: "Meghalaya Adventure Couple Circuit",
+    description: "For adventurous couples — Experience by XTSY as your base, with double decker root bridge trek, caving, and jungle camping.",
     duration: "7 Days",
     difficulty: "Moderate",
     price: "₹52,999",
@@ -861,7 +861,7 @@ const _coupleLuxuryTours: TourPackage[] = [
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["Experience by XTSY — 2 Nights Base Camp", "Double Decker Root Bridge Trek", "Couple Jungle Camping", "Cave Exploration Together", "Milky Way Night Session", "Adventure Photo Package"],
+    highlights: ["Experience by XTSY — 2 Nights Base Camp", "Double Decker Root Bridge Trek", "Couple Jungle Camping", "Cave Exploration Together", "Bonfire Night at the Hostel", "Adventure Photo Package"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "2 people (Couples only)"

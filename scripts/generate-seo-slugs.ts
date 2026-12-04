@@ -186,7 +186,7 @@ const CORPORATE_INTENTS = [
   'leadership-retreat', 'business-travel', 'conference-venue',
 ] as const;
 
-const WORKATION_INTENTS = [
+export const WORKATION_INTENTS = [
   'workation', 'digital-nomad-stay', 'long-stay', 'monthly-stay',
   'remote-work-stay', 'wifi-stay-for-nomads',
 ] as const;
@@ -237,19 +237,24 @@ export function generateCorporateSlugs(): string[] {
 }
 
 /** Workation slugs (e.g. workation-ziro, digital-nomad-stay-shillong). */
+/**
+ * Workation, honeymoon and romantic-getaway pages cover Shillong and Meghalaya only (owner,
+ * 4 Dec 2026): XTSY's own stay is in New Shillong. Old pages for other places 301 (legacyRedirects).
+ */
+export const FOCUS_SCOPES = ['shillong', 'meghalaya'] as const;
+
 export function generateWorkationSlugs(): string[] {
-  const out = new Set<string>();
-  for (const intent of WORKATION_INTENTS) {
-    for (const dest of TOP_GROUP_DESTINATIONS) out.add(`${intent}-${dest}`);
-    for (const state of NE_STATES) out.add(`${intent}-${state}`);
-  }
-  return [...out];
+  return WORKATION_INTENTS.flatMap((intent) => FOCUS_SCOPES.map((scope) => `${intent}-${scope}`));
 }
 
 /** Themed (honeymoon/family/student/etc) — broad destination matrix. */
 export function generateThemedTripSlugs(): string[] {
   const out = new Set<string>();
   for (const intent of THEMED_INTENTS) {
+    if (intent === 'honeymoon-package' || intent === 'romantic-getaway') {
+      for (const scope of FOCUS_SCOPES) out.add(`${intent}-${scope}`);
+      continue;
+    }
     for (const dest of NE_DESTINATIONS_FULL) out.add(`${intent}-${dest}`);
     for (const state of NE_STATES) out.add(`${intent}-${state}`);
   }
