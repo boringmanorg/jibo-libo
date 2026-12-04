@@ -626,7 +626,7 @@ export const googleReviews: GoogleReview[] = [
   {
     name: "Srushti Pardeshi",
     rating: 5,
-    comment: "We had a great experience with XTSY. WE were 5 girls and Amrudheen helped us with the whole itinerary along with everything else.",
+    comment: "We had a great experience with XTSY. WE were 5 girls and [host] helped us with the whole itinerary along with everything else.",
     date: "11 weeks ago",
     source: "Google",
     property: "XTSY Travellers Hostel",

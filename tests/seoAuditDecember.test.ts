@@ -209,3 +209,18 @@ describe('XTSY has no stays or stay partners outside New Shillong and the Shnonp
     for (const s of ['winter-in-kohima', 'monsoon-in-gangtok', 'budget-stay-in-shillong-today', 'guesthouse-in-shillong-tonight']) expect(live.has(s), s).toBe(false);
   });
 });
+
+describe('no founder or director is named; XTSY Ventures is the brand owner and franchisor (owner, 5 Dec 2026)', () => {
+  it('has no personal name of the founder anywhere in the site source or public files', () => {
+    const { execSync } = require('node:child_process') as typeof import('node:child_process');
+    const out = execSync('grep -rliE "dhayanidhi|amrudheen" src public || true', { encoding: 'utf8' }).trim();
+    expect(out).toBe('');
+  });
+
+  it('describes the hostel and TAB Bistro as franchise, commission-based operations', async () => {
+    const { OPERATING_MODEL } = await import('@/data/brandFacts');
+    expect(OPERATING_MODEL).toMatch(/brand owner and franchisor/);
+    expect(OPERATING_MODEL).toMatch(/TAB Bistro by XTSY/);
+    expect(readFileSync('src/routes/(company)/about/xtsy-facts.tsx', 'utf8')).not.toMatch(/founder:/);
+  });
+});

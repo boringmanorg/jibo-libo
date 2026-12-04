@@ -28,8 +28,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/about/xtsy-facts",
-    "title": "XTSY Facts: Legal Name, Founder, Address & Policies | XTSY",
-    "description": "XTSY Ventures Private Limited: Coimbatore startup incorporated 29 September 2026, hospitality franchises, tourism and SaaS development for Indian businesses."
+    "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
+    "description": "XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bistro run as franchises. Coimbatore startup, incorporated 29 September 2026."
   },
   {
     "path": "/tours/adventure-tours-northeast-india",

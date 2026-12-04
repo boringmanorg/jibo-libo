@@ -31,9 +31,9 @@ export const PrivacyPolicy: React.FC = () => {
             <section>
               <h2 className="text-2xl font-semibold mb-4 text-foreground">1. Introduction</h2>
               <p>
-                Welcome to XTSY, operated by XTSY Ventures Private Limited ("XTSY", "Company", "we", "our", or "us"). XTSY is a hospitality and tourism 
-                company operating traveller hostels, luxury accommodations, and curated travel experiences 
-                in Northeast India. We are committed to protecting your personal information and your 
+                Welcome to XTSY, operated by XTSY Ventures Private Limited ("XTSY", "Company", "we", "our", or "us"). XTSY Ventures Private Limited is the brand owner and franchisor 
+                of XTSY; XTSY Travellers Hostel and TAB Bistro by XTSY are run as franchise, commission-based 
+                operations under the XTSY brand, alongside curated travel experiences in Northeast India. We are committed to protecting your personal information and your 
                 right to privacy.
               </p>
               <p className="mt-4">

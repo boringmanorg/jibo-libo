@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import XtsyFacts from "@/pages/XtsyFacts";
 import { buildRouteHead } from "@/lib/seo-head";
-import { BRAND } from '@/data/brandFacts';
+import { BRAND, OPERATING_MODEL } from '@/data/brandFacts';
 
 const organizationSchema = {
   '@context': 'https://schema.org',
@@ -10,10 +10,9 @@ const organizationSchema = {
   name: 'XTSY',
   legalName: 'XTSY Ventures Private Limited',
   foundingDate: BRAND.incorporationDate,
-  description: BRAND.companyDescription,
+  description: `${BRAND.companyDescription} ${OPERATING_MODEL}`,
   url: 'https://xtsy.one',
   logo: 'https://xtsy.one/xtsy-color-logo.png',
-  founder: { '@type': 'Person', name: 'Dhayanidhi Amrudheen D' },
   address: {
     '@type': 'PostalAddress',
     addressLocality: BRAND.hqCity,
@@ -34,10 +33,11 @@ const organizationSchema = {
     'https://www.instagram.com/xtsy.one',
     'https://maps.google.com/maps?cid=8608608996389917352',
   ],
-  subOrganization: [
-    { '@type': 'LodgingBusiness', name: 'XTSY Travellers Hostel', url: 'https://xtsy.one/best-hostel-in-shillong' },
-    { '@type': 'Restaurant', name: 'TAB Bistro by XTSY', url: 'https://xtsy.one/tab-bistro' },
-    { '@type': 'TravelAgency', name: 'Voyage by XTSY', url: 'https://xtsy.one/tours' },
+  // Brands it owns. The hostel and restaurant are franchise operations, so they are not listed as sub-organisations.
+  brand: [
+    { '@type': 'Brand', name: 'XTSY Travellers Hostel', url: 'https://xtsy.one/stays/best-hostel-in-shillong' },
+    { '@type': 'Brand', name: 'TAB Bistro by XTSY', url: 'https://xtsy.one/tab-bistro' },
+    { '@type': 'Brand', name: 'Voyage by XTSY', url: 'https://xtsy.one/tours' },
   ],
 };
 
@@ -55,10 +55,10 @@ export const Route = createFileRoute("/(company)/about/xtsy-facts")({
   head: () =>
     buildRouteHead({
       path: "/about/xtsy-facts",
-      title: "XTSY Facts: Legal Name, Founder, Address & Policies | XTSY",
+      title: "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
       description:
-        "XTSY Ventures Private Limited: Coimbatore startup incorporated 29 September 2026, hospitality franchises, tourism and SaaS development for Indian businesses.",
-      keywords: "XTSY facts, XTSY Ventures Private Limited, who owns XTSY, XTSY Shillong address, XTSY founder",
+        "XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bistro run as franchises. Coimbatore startup, incorporated 29 September 2026.",
+      keywords: "XTSY facts, XTSY Ventures Private Limited, who owns XTSY, XTSY Shillong address, XTSY franchise",
       jsonLd: [organizationSchema, breadcrumbSchema],
     }),
   component: XtsyFacts,

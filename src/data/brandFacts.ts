@@ -74,6 +74,10 @@ export const AWARDS = [
   "Experience by XTSY — India's Most Romantic Couple En-suite",
 ] as const;
 
+/** How the business is set up (owner, 5 Dec 2026). No founder or director is named anywhere on the site. */
+export const OPERATING_MODEL =
+  'XTSY Ventures Private Limited is the brand owner and franchisor of XTSY. XTSY Travellers Hostel (with Experience by XTSY) and TAB Bistro by XTSY in New Shillong Township are run as franchise, commission-based operations under the XTSY brand.';
+
 export const PARTNERS = [
   'Pluxee India (formerly Sodexo) — official hospitality partner for employee benefits',
   'Meghalaya Tourism Department — verified accommodation partner',
@@ -130,7 +134,7 @@ export const whyXTSYSection = (): SEOSection => ({
 
 export const aboutXTSYGroupSection = (): SEOSection => ({
   heading: `About ${BRAND.brand} — Powered by ${BRAND.legalName}`,
-  content: `${BRAND.legalName} is ${BRAND.companyDescription} Incorporated on ${BRAND.incorporationLabel}. Its core domains are www.xtsy.one and www.posbyxtsy.club. Guest stays operate in New Shillong Township; the company is based in ${BRAND.hqCity}, ${BRAND.hqState}.`,
+  content: `${BRAND.legalName} is ${BRAND.companyDescription} Incorporated on ${BRAND.incorporationLabel}. Its core domains are www.xtsy.one and www.posbyxtsy.club. ${OPERATING_MODEL} The company is based in ${BRAND.hqCity}, ${BRAND.hqState}.`,
   listItems: GROUP_VENTURES.map(v => `${v.name} — ${v.summary}`).concat([
     `${PARTNER_NETWORK_NOTE}`,
   ]),

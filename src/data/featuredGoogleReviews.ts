@@ -37,7 +37,7 @@ export const featuredHostelReviews: FeaturedGoogleReview[] = [
     name: "Asmita Saha",
     rating: 5,
     comment:
-      "Stayed in their Stargaze Glass Dome perched at the top of hostel terrace. Responsive hosts and caretakers. Loved the food and service. Special thanks to Amrudheen and Naphisabet for accomodating our requests. Private and serene getaway among green hills. Highly recommended 👌",
+      "Stayed in their Stargaze Glass Dome perched at the top of hostel terrace. Responsive hosts and caretakers. Loved the food and service. Special thanks to [host] and Naphisabet for accomodating our requests. Private and serene getaway among green hills. Highly recommended 👌",
     date: "June 2026",
     property: "XTSY Travellers Hostel",
     ownerReply:

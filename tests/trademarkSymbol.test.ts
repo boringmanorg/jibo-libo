@@ -26,7 +26,8 @@ describe('XTSY trademark marking', () => {
 
   it('the footer credits XTSY Ventures Private Limited, with no application numbers anywhere', () => {
     const footer = readFileSync('src/components/v2/SiteFooter.tsx', 'utf8');
-    expect(footer).toMatch(/XTSY™ is a trademark of, and is owned and operated by, XTSY Ventures Private Limited, including/);
+    // Owner, 5 Dec 2026: XTSY Ventures is the brand owner and franchisor; the hostel and TAB Bistro are franchise operations.
+    expect(footer).toMatch(/XTSY™ is a trademark of XTSY Ventures Private Limited, the brand owner and franchisor\./);
     const hits = files.filter((f) => /812862[234]|trademark applications? \d/i.test(readFileSync(f, 'utf8')));
     expect(hits).toEqual([]);
   });
