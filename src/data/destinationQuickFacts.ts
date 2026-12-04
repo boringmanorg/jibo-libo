@@ -19,14 +19,30 @@
  */
 import type { MeghalayaDestination } from './meghalayaDestinations';
 
-export const DESTINATION_GUIDE_UPDATED = '2026-11-12';
+export const DESTINATION_GUIDE_UPDATED = '2026-12-05';
 
-type Facts = { km?: string; time?: string; entryFee?: string; timings?: string; difficulty?: string; parking?: string };
+type Facts = { km?: string; time?: string; entryFee?: string; timings?: string; difficulty?: string; parking?: string; visit?: string; permit?: string };
 
 /** Only values already stated in the guide copy. Anything absent is left out of the table. */
 const KNOWN: Record<string, Facts> = {
-  'elephant-falls': { km: '12 km', time: 'about 30 minutes by road', timings: 'Daytime visits; check gate hours locally' },
+  'elephant-falls': { km: '12 km', time: 'about 30 minutes by road', timings: 'Opens around 8 AM', entryFee: 'Small entry ticket and parking fee at the gate', visit: '15–20 minutes down the steps, the same back up' },
   'krang-suri-falls': { difficulty: 'Easy to moderate steps to the pool' },
+  // From the guides' own copy (SEO plan, 5 Dec 2026). Distances are from Shillong city.
+  'dawki-umngot-river': { km: '95 km', time: 'about 3 hours by road' },
+  'dawki-suspension-bridge': { km: '95 km', time: 'about 3 hours by road (in Dawki town)', visit: 'About 30 minutes' },
+  'shnongpdeng': { time: 'about 3 hours by road (near Dawki)' },
+  'nongjrong-sunrise-viewpoint': { time: 'about 2 hours by road; leave Shillong before dawn' },
+  'eco-park-sohra': { time: 'about 2 hours by road (in Cherrapunji town)' },
+  'seven-sisters-falls': { time: 'about 2 hours by road; seen from Eco Park Sohra or Mawsmai' },
+  'rainbow-falls': { difficulty: 'Demanding: from Tyrna, 1–2 hours beyond the Double Decker Root Bridge' },
+  'spread-eagle-falls': { visit: 'About 30 minutes' },
+  'shillong-peak': { km: '10 km from the city centre' },
+  'ranikor': { time: 'about 4 hours by road' },
+  'nongkhnum-island': { time: 'about 4 hours by road' },
+  'krem-liat-prah': { difficulty: 'Only for experienced cavers, with expert guides and caving gear' },
+  'siju-cave': { difficulty: 'Go with an experienced guide and good lights; not every section is open' },
+  'balpakram-national-park': { permit: 'Permits needed; arrange in advance. Nearest town: Baghmara, about 50 km' },
+  'tura-peak': { difficulty: 'Short, moderate trek near Tura town' },
 };
 
 /** Safety and access notes cross-checked with Meghalaya Tourism and traveller reports (Nov 2026). */
@@ -40,6 +56,8 @@ const ADVISORY: Record<string, string> = {
 };
 
 export const QUICK_FACT_SLUGS = new Set([
+  // Top attraction pages by Google impressions (Search Console, Nov 2026).
+  'eco-park-sohra', 'ranikor', 'krem-liat-prah', 'dawki-suspension-bridge', 'siju-cave', 'rainbow-falls', 'tura-peak', 'shillong-peak',
   'elephant-falls', 'mawsmai-cave', 'double-decker-living-root-bridge', 'krang-suri-falls', 'phe-phe-falls',
   'kynrem-falls', 'shnongpdeng', 'umiam-lake', 'dawki-umngot-river', 'nohkalikai-falls', 'spread-eagle-falls',
   'bishop-falls', 'balpakram-national-park', 'nongkhnum-island', 'wah-rilang-viewpoint', 'sweet-falls',
@@ -56,19 +74,21 @@ export function quickFactsFor(d: MeghalayaDestination) {
 
   // The distance clause only appears when both halves are known, so the
   // sentence never reads "It is from Shillong ()".
-  const hasDistance = Boolean(k.km && k.time);
-  const inShort = hasDistance
-    ? `${base}. It is ${k.km} from Shillong (${k.time}); best time: ${season}. Stay at XTSY Travellers Hostel in New Shillong Township as your base.`
+  const distance = k.km && k.time ? `${k.km} (${k.time})` : (k.km ?? k.time);
+  const inShort = distance
+    ? `${base}. From Shillong: ${distance}. Best time: ${season}. Stay at XTSY Travellers Hostel in New Shillong Township as your base.`
     : `${base}. Best time to visit: ${season}. Stay at XTSY Travellers Hostel in New Shillong Township as your base.`;
 
   const rows: [string, string][] = [['Location', `${d.name}, ${d.region}, Meghalaya`]];
-  if (hasDistance) rows.push(['Distance from Shillong', `${k.km} (${k.time})`]);
+  if (distance) rows.push(['From Shillong', distance]);
   // "checked <date>" is only meaningful next to a fee we actually have.
-  if (k.entryFee) rows.push(['Entry fee', `${k.entryFee} (checked ${DESTINATION_GUIDE_UPDATED})`]);
+  if (k.entryFee) rows.push(['Entry', k.entryFee]);
   if (k.timings) rows.push(['Timings', k.timings]);
   rows.push(['Best season', season]);
   if (k.difficulty) rows.push(['Trek difficulty', k.difficulty]);
   if (k.parking) rows.push(['Parking', k.parking]);
+  if (k.visit) rows.push(['Time to allow', k.visit]);
+  if (k.permit) rows.push(['Permits', k.permit]);
   if (ADVISORY[d.slug]) rows.push(['Before you go', ADVISORY[d.slug]]);
 
   return { inShort, rows };

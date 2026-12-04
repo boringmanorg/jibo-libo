@@ -340,6 +340,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Dawki – Umngot River',
     slug: 'dawki-umngot-river',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Umngot River, Dawki: Boating, Clear-Water Season & Tips",
     description: 'The Umngot River in Dawki is famous for its crystal-clear water that allows visitors to see the riverbed beneath the surface. During winter the water becomes so transparent that boats floating on the river appear to hover in mid-air.\n\nThe river flows peacefully between green hills near the India–Bangladesh border. Small wooden boats operated by local fishermen take travelers along the river, allowing them to admire the stunning landscape.\n\nDawki has become one of the most photographed locations in Meghalaya thanks to the extraordinary clarity of the water.',
     shortDescription: 'Crystal-clear river where boats appear to float in mid-air — Meghalaya\'s most photographed destination.',
     region: 'Jaintia Hills',
@@ -433,6 +435,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Rainbow Falls',
     slug: 'rainbow-falls',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Rainbow Falls, Cherrapunji: Trek from Tyrna & Best Time",
     description: 'Rainbow Falls is a spectacular waterfall located deep in the forests near Nongriat village. Many travelers visit it after trekking to the famous Double Decker Living Root Bridge.\n\nThe waterfall flows into a crystal-clear turquoise pool surrounded by rocky cliffs and dense tropical forest. When sunlight hits the mist created by the falling water, vibrant rainbows often appear above the pool.\n\nThe trek to Rainbow Falls offers an immersive journey through Meghalaya\'s lush rainforest and suspension bridges, making it one of the most rewarding adventure experiences in the region.',
     shortDescription: 'A magical waterfall where rainbows form in the mist — accessible via the Nongriat trek.',
     region: 'Cherrapunji & Sohra',
@@ -485,6 +489,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Eco Park Sohra',
     slug: 'eco-park-sohra',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Eco Park Sohra, Cherrapunji: Seven Sisters View & Tips",
     description: 'Eco Park in Sohra is a scenic viewpoint park developed by the Meghalaya government to showcase the dramatic landscapes of the region. The park offers panoramic views of deep valleys, waterfalls, and the distant plains of Bangladesh.\n\nWell-maintained gardens and walking paths make it a pleasant place for travelers to relax while enjoying the scenery.\n\nBecause of its elevated location, Eco Park is considered one of the best places to appreciate the vast landscapes surrounding Cherrapunji.',
     shortDescription: 'A scenic viewpoint park in Cherrapunji with panoramic views of valleys and Bangladesh plains.',
     region: 'Cherrapunji & Sohra',
@@ -498,6 +504,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Shnongpdeng Village',
     slug: 'shnongpdeng',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Shnongpdeng, Dawki: Boating, Camping & Best Time",
     description: 'Shnongpdeng is a small riverside village located near Dawki along the crystal-clear Umngot River. In recent years it has become one of the most popular adventure tourism destinations in Meghalaya.\n\nVisitors can enjoy activities such as kayaking, boating, snorkeling, and cliff jumping in the clear waters of the river. The surrounding hills and forests create a peaceful natural environment.\n\nCamping by the riverside at night is one of the most memorable experiences here, as travelers can enjoy starry skies and the soothing sound of flowing water.',
     shortDescription: 'An adventure village on the crystal-clear Umngot River — kayaking, cliff jumping, and riverside camping.',
     region: 'Jaintia Hills',
@@ -641,6 +649,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Siju Cave',
     slug: 'siju-cave',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Siju Cave, Garo Hills: How to Reach, Best Time & Tips",
     description: 'Siju Cave is one of the most famous caves in the Garo Hills and is located near the Simsang River. The cave is known for its extensive limestone formations and large chambers.\n\nInside the cave visitors can observe impressive stalactites and stalagmites that have formed over thousands of years. Some sections of the cave extend deep underground and are explored by experienced cavers.',
     shortDescription: 'A famous cave system in the Garo Hills with extensive limestone formations and vast chambers.',
     region: 'Garo Hills',
@@ -667,6 +677,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Nongjrong Sunrise Viewpoint',
     slug: 'nongjrong-sunrise-viewpoint',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Nongjrong Sunrise Viewpoint: Best Time & How to Reach",
     description: 'Nongjrong Sunrise Viewpoint is one of the most spectacular sunrise spots in Meghalaya. Located in the East Khasi Hills, the viewpoint overlooks a deep valley where clouds gather during early morning, creating the illusion of a vast ocean of clouds beneath the surrounding hills.\n\nAs the sun rises, golden light spreads across the landscape and gradually illuminates the forests and valleys below.',
     shortDescription: 'A spectacular sunrise viewpoint where clouds form an ocean below the Khasi Hills.',
     region: 'East Khasi Hills',
@@ -732,6 +744,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Dawki Suspension Bridge',
     slug: 'dawki-suspension-bridge',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Dawki Bridge, Meghalaya: Best Time, Distance & Tips",
     description: 'The Dawki Suspension Bridge is an iconic landmark located above the crystal-clear Umngot River near the town of Dawki. Built during the British era, the bridge connects important routes leading to the India–Bangladesh border.\n\nFrom the bridge, visitors can enjoy breathtaking views of the transparent river below where boats appear to float in mid-air.',
     shortDescription: 'A British-era suspension bridge over the crystal-clear Umngot River — iconic photo spot.',
     region: 'Jaintia Hills',
@@ -784,6 +798,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Krem Liat Prah',
     slug: 'krem-liat-prah',
+    // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
+    seoTitle: "Krem Liat Prah: India's Longest Cave, Best Time & Tips",
     description: 'Krem Liat Prah is the longest cave in India and one of the most remarkable cave systems in South Asia. Located in the Jaintia Hills, the cave contains enormous chambers and complex underground passages.\n\nThe cave features stunning limestone formations and underground rivers that have shaped the rock over millennia.',
     shortDescription: 'India\'s longest cave system with enormous chambers in the Jaintia Hills.',
     region: 'Jaintia Hills',

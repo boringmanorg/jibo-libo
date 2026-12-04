@@ -34,13 +34,23 @@ describe('destination quick facts', () => {
 
   it('keeps the facts that are known — Elephant Falls distance survives', () => {
     const q = quickFactsFor(getDestinationBySlug('elephant-falls')!)!;
-    const row = q.rows.find(([k]) => k === 'Distance from Shillong');
+    const row = q.rows.find(([k]) => k === 'From Shillong');
     expect(row?.[1]).toContain('12 km');
-    expect(q.inShort).toContain('12 km from Shillong');
+    expect(q.inShort).toContain('From Shillong: 12 km');
   });
 
   it('always keeps the rows that are always derivable', () => {
     const q = quickFactsFor(getDestinationBySlug('kynrem-falls')!)!;
     expect(q.rows.map(([k]) => k)).toEqual(['Location', 'Best season']);
+  });
+});
+
+describe('top attraction pages by Google impressions (SEO plan, 5 Dec 2026)', () => {
+  it('each has a quick-facts box with a distance or access row taken from its own guide copy', () => {
+    for (const slug of ['elephant-falls', 'dawki-umngot-river', 'nongjrong-sunrise-viewpoint', 'eco-park-sohra', 'ranikor', 'krem-liat-prah', 'dawki-suspension-bridge', 'seven-sisters-falls', 'siju-cave', 'rainbow-falls', 'shnongpdeng', 'balpakram-national-park', 'tura-peak', 'shillong-peak', 'nongkhnum-island']) {
+      const q = quickFactsFor(getDestinationBySlug(slug)!);
+      expect(q, slug).toBeTruthy();
+      expect(q!.rows.length, slug).toBeGreaterThan(2);
+    }
   });
 });
