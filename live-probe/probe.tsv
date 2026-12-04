@@ -1,17 +1,34 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link
-/book	1	302	0.604219	0.604285	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/
-/book	2	302	0.536732	0.536839	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/
-/book	3	302	0.705551	0.705631	0	no-store, max-age=0			cloudflare		https://xtsy-travellers-hostel.zimmerstack.site/
-/assets/styles-CxWY9Dda.css	1	200	0.133096	0.134502	33963	public, max-age=31536000, immutable			cloudflare		
-/assets/styles-CxWY9Dda.css	2	200	0.103928	0.106246	33963	public, max-age=31536000, immutable			cloudflare		
-/assets/styles-CxWY9Dda.css	3	200	0.118552	0.120534	33963	public, max-age=31536000, immutable			cloudflare		
-/assets/index-Cb-lUGCh.js	1	200	0.158720	0.189585	254718	public, max-age=31536000, immutable			cloudflare		
-/assets/index-Cb-lUGCh.js	2	200	0.220950	0.247295	254718	public, max-age=31536000, immutable			cloudflare		
-/assets/index-Cb-lUGCh.js	3	200	0.211676	0.238703	254718	public, max-age=31536000, immutable			cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	1	200	0.569579	0.583270	88500				cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	2	200	0.279718	0.293974	88500				cloudflare		
-/img/o/xtsy-hostel-front-portrait-828.webp	3	200	0.119882	0.133574	88500				cloudflare		
-/fonts/manrope-latin.woff2	1	200	0.511134	0.512781	24836				cloudflare		
-/fonts/manrope-latin.woff2	2	200	0.149847	0.150787	24836				cloudflare		
-/fonts/manrope-latin.woff2	3	200	0.097672	0.098592	24836				cloudflare		
-TLS-check	1	302 https://xtsy-travellers-hostel.zimmerstack.site/
+/stays	1	200	1.316544	1.322516	43226	public, max-age=0, must-revalidate			cloudflare	MISS	
+/stays	2	200	0.545133	0.553006	43205	public, max-age=0, must-revalidate			cloudflare	MISS	
+/stays	3	200	0.576137	0.583393	43211	public, max-age=0, must-revalidate			cloudflare	MISS	
+/about/xtsy-facts	1	200	0.574665	0.583178	43984	public, max-age=0, must-revalidate			cloudflare	MISS	</img/o/xtsy-property-images-6-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-i
+/about/xtsy-facts	2	200	0.821069	0.827728	44046	public, max-age=0, must-revalidate			cloudflare	MISS	</img/o/xtsy-property-images-6-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-i
+/about/xtsy-facts	3	200	0.096901	0.105228	44054	public, max-age=0, must-revalidate			cloudflare	HIT	</img/o/xtsy-property-images-6-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-property-i
+/destinations/tripura/agartala	1	200	0.111965	0.119188	42186	public, max-age=0, must-revalidate			cloudflare	MISS	</img/pl/town-agartala-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/pl/town-agartala-480.avif
+/destinations/tripura/agartala	2	200	0.153017	0.162029	42191	public, max-age=0, must-revalidate			cloudflare	MISS	</img/pl/town-agartala-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/pl/town-agartala-480.avif
+/destinations/tripura/agartala	3	200	0.716026	0.723651	42178	public, max-age=0, must-revalidate			cloudflare	MISS	</img/pl/town-agartala-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/pl/town-agartala-480.avif
+/tours/3-day-meghalaya-itinerary	1	200	0.115912	0.123599	43760	public, max-age=0, must-revalidate			cloudflare	MISS	</img/px/sig-4n-5d-shillong-meghalaya-tour-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/px/si
+/tours/3-day-meghalaya-itinerary	2	200	0.745704	0.754639	43767	public, max-age=0, must-revalidate			cloudflare	MISS	</img/px/sig-4n-5d-shillong-meghalaya-tour-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/px/si
+/tours/3-day-meghalaya-itinerary	3	200	0.091925	0.099869	43787	public, max-age=0, must-revalidate			cloudflare	HIT	</img/px/sig-4n-5d-shillong-meghalaya-tour-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/px/si
+/guides/meghalaya-waterfalls	1	200	0.659895	0.667358	47094	public, max-age=0, must-revalidate			cloudflare	MISS	</img/pl/vx-elephant-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/pl/vx-elephant-480.avif 480
+/guides/meghalaya-waterfalls	2	200	0.111682	0.119136	47136	public, max-age=0, must-revalidate			cloudflare	MISS	</img/pl/vx-elephant-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/pl/vx-elephant-480.avif 480
+/guides/meghalaya-waterfalls	3	200	0.115294	0.123219	47144	public, max-age=0, must-revalidate			cloudflare	MISS	</img/pl/vx-elephant-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/pl/vx-elephant-480.avif 480
+/expeditions/4x4/guwahati-to-shillong	1	200	0.123056	0.130328	43992	public, max-age=0, must-revalidate			cloudflare	MISS	</img/px/exp-guwahati-to-shillong-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/px/exp-guwahat
+/expeditions/4x4/guwahati-to-shillong	2	200	0.881477	0.888909	43982	public, max-age=0, must-revalidate			cloudflare	MISS	</img/px/exp-guwahati-to-shillong-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/px/exp-guwahat
+/expeditions/4x4/guwahati-to-shillong	3	200	0.083496	0.092330	43960	public, max-age=0, must-revalidate			cloudflare	MISS	</img/px/exp-guwahati-to-shillong-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/px/exp-guwahat
+/tab-bistro/catering	1	200	0.107449	0.116642	43202	public, max-age=0, must-revalidate			cloudflare	MISS	</img/o/xtsy-tab-bistro-by-xtsy-1-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-tab-bis
+/tab-bistro/catering	2	200	0.106913	0.114787	43230	public, max-age=0, must-revalidate			cloudflare	MISS	</img/o/xtsy-tab-bistro-by-xtsy-1-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-tab-bis
+/tab-bistro/catering	3	200	0.116499	0.124667	43167	public, max-age=0, must-revalidate			cloudflare	MISS	</img/o/xtsy-tab-bistro-by-xtsy-1-480.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-tab-bis
+/assets/styles-DtnG7X9Q.css	1	200	0.227272	0.227762	27858	public, max-age=31536000, immutable			cloudflare		
+/assets/styles-DtnG7X9Q.css	2	200	0.063607	0.064254	27858	public, max-age=31536000, immutable			cloudflare		
+/assets/styles-DtnG7X9Q.css	3	200	0.089504	0.090351	27858	public, max-age=31536000, immutable			cloudflare		
+/assets/index-5Fs_7KpZ.js	1	200	0.242835	0.254493	223656	public, max-age=31536000, immutable			cloudflare		
+/assets/index-5Fs_7KpZ.js	2	200	0.109241	0.120467	223656	public, max-age=31536000, immutable			cloudflare		
+/assets/index-5Fs_7KpZ.js	3	200	0.113648	0.124146	223656	public, max-age=31536000, immutable			cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	1	200	0.411936	0.417603	88500				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	2	200	0.279452	0.284965	88500				cloudflare		
+/img/o/xtsy-hostel-front-portrait-828.webp	3	200	0.073317	0.078743	88500				cloudflare		
+/fonts/manrope-latin.woff2	1	200	0.384431	0.385092	24836				cloudflare		
+/fonts/manrope-latin.woff2	2	200	0.333003	0.333643	24836				cloudflare		
+/fonts/manrope-latin.woff2	3	200	0.082170	0.083233	24836				cloudflare		
