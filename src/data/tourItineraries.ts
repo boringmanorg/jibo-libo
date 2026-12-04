@@ -3203,7 +3203,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
     }
   ],
 
-  // ── ID 601: XTSY 270 Romantic Meghalaya Escape — Meghalaya Honeymoon Circuit ──
+  // ── ID 601: Romantic Meghalaya Escape — Meghalaya Honeymoon Circuit ──
   601: [
     {
       day: "Day 1",
@@ -3217,7 +3217,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Check in to the Experience by XTSY",
         "Evening surrounded by peaceful forest landscapes and fresh mountain air",
         "Experience by XTSY — panoramic glasshouse architecture, peaceful forest surroundings",
-        "Transparent roof perfect for stargazing — the magical experience of sleeping under the moon and stars"
+        "Glass walls and roof with pine-forest views from the bed (sky visibility depends on the weather)"
       ],
       overnight: "Experience by XTSY"
     },
@@ -3302,7 +3302,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
     }
   ],
 
-  // ── ID 603: XTSY 270 Adventure Couple Circuit ──
+  // ── ID 603: Meghalaya Adventure Couple Circuit ──
   603: [
     {
       day: "Day 1",
@@ -3315,9 +3315,8 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Continue journey toward romantic retreat near New Shillong",
         "Check in to Experience by XTSY",
         "Experience by XTSY Experience — evening surrounded by peaceful forest landscapes and fresh mountain air",
-        "Panoramic glasshouse architecture with transparent roof perfect for stargazing",
+        "Panoramic glasshouse with pine-forest views (sky visibility depends on the weather)",
         "Peaceful forest surroundings designed to immerse couples in nature with comfort and privacy",
-        "Magical experience of sleeping under the moon and stars",
         "Unforgettable stay setting the perfect romantic tone for the Meghalaya journey"
       ],
       overnight: "Experience by XTSY"

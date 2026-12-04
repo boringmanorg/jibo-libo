@@ -34,7 +34,7 @@ describe('top photos match the page (owner, 4 Dec 2026)', () => {
   });
 
   it('guide pages show the place in the heading, or no photo (owner, 4 Dec 2026)', () => {
-    expect(payload('workation-gangtok').model.hero.src).toMatch(/town-gangtok/);
+    expect(payload('corporate-retreat-gangtok').model.hero.src).toMatch(/town-gangtok/);
     expect(payload('guwahati-to-kohima').model.hero.src).toMatch(/vx-kohima/);
     expect(payload('bike-trip-shillong').model.hero.src).toMatch(/hero-shillong/);
     expect(payload('workation-shillong').model.hero.src).toMatch(/xtsy-property-images-27/);

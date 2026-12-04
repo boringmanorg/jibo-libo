@@ -12,7 +12,9 @@ import { PLACE_PHOTOS } from './placePhotos.data';
 const main = (p: PexelsPhoto): string => (p.srcs?.find(([w]) => w >= 1280) ?? p.srcs?.[p.srcs.length - 1])?.[1] ?? '';
 
 /** Couple packages use different photos of the real Experience by XTSY suite. */
-const SUITE_TOURS: Record<string, number> = { 'tour-601': 1, 'tour-602': 2, 'tour-603': 3, 'sig-6d-meghalaya-honeymoon-package': 4 };
+const SUITE_TOURS: Record<string, number> = { 'sig-6d-meghalaya-honeymoon-package': 4 };
+/** Couple tours show Meghalaya couple-travel photos, not the suite (owner, 4 Dec 2026). */
+const COUPLE_TOURS: Record<string, string> = { 'tour-601': 'couple-meghalaya-1', 'tour-602': 'vx-dawki', 'tour-603': 'vx-root-bridge' };
 
 /**
  * New tours that show an existing reviewed photo of the same place until they get their own
@@ -30,6 +32,7 @@ const SHARED_PHOTOS: Record<string, string> = {
 
 /** Photo URL for a target key (e.g. "tour-29", "sig-5n-6d-tawang-tour", "exp-guwahati-to-tawang", "dest-siju-cave"), or ''. */
 export function reviewedPhoto(key: string): string {
+  if (key in COUPLE_TOURS) return main(PLACE_PHOTOS[COUPLE_TOURS[key]] as unknown as PexelsPhoto);
   if (PLACE_PHOTOS[key]) return main(PLACE_PHOTOS[key] as unknown as PexelsPhoto);
   if (SITE_PHOTOS[key]) return main(SITE_PHOTOS[key] as unknown as PexelsPhoto);
   if (TRAVEL_PHOTOS[key]) return TRAVEL_PHOTOS[key].src;
@@ -40,4 +43,4 @@ export function reviewedPhoto(key: string): string {
 }
 
 /** Alt text for a reviewed photo (the photographer's own description), if any. */
-export const reviewedAlt = (key: string): string | undefined => PLACE_PHOTOS[key]?.alt ?? SITE_PHOTOS[key]?.alt ?? TRAVEL_PHOTOS[key]?.alt ?? ((PEXELS_PHOTOS[key] ?? PEXELS_PHOTOS[SHARED_PHOTOS[key] ?? ''])?.alt || undefined);
+export const reviewedAlt = (key: string): string | undefined => PLACE_PHOTOS[COUPLE_TOURS[key] ?? key]?.alt ?? SITE_PHOTOS[key]?.alt ?? TRAVEL_PHOTOS[key]?.alt ?? ((PEXELS_PHOTOS[key] ?? PEXELS_PHOTOS[SHARED_PHOTOS[key] ?? ''])?.alt || undefined);

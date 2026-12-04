@@ -79,5 +79,9 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('act-zip-lining-meghalaya', 'Zip-line over a forest canopy', ['Zip line Meghalaya', 'Zipline India', 'Zip-line canopy', 'Zip lining'], /zip ?-?lin/i, ['zipline forest']),
   t('act-birdwatching-meghalaya', 'Black-crested bulbul in the Garo Hills, Meghalaya', ['Birds of Meghalaya', 'Bird Meghalaya'], /meghalaya/i),
   t('act-cherry-blossom-shillong', 'Cherry blossom in Shillong', ['Cherry blossom Shillong', 'Shillong cherry blossom festival'], /cherry/i),
+  // Couples travelling in Meghalaya, for the couple tours (owner, 4 Dec 2026).
+  t('couple-meghalaya-1', 'A couple setting off for the double-decker root bridge, Meghalaya', ['Couple Meghalaya', 'Couple Shillong', 'Couple Umiam Lake'], /couple|honeymoon|husband|wife/i, ['couple meghalaya', 'couple travel mountains india']),
+  t('couple-meghalaya-2', 'A couple at a Meghalaya viewpoint', ['Couple Cherrapunji', 'Couple Dawki', 'Couple Laitlum', 'Couple Meghalaya travel'], /couple|honeymoon|husband|wife/i, ['couple hills india travel']),
+  t('couple-meghalaya-3', 'A couple on the Umngot river', ['Couple boat Dawki', 'Couple boat Umngot', 'Couple boating India river', 'Honeymoon India hills'], /couple|honeymoon|husband|wife/i, ['couple boat river india']),
   t('act-backpacking-india', 'Riverside ghats, India', ['Backpacker India', 'Backpackers India travel'], /backpack/i, ['backpacker india travel', 'backpacking india']),
 ];

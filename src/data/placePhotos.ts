@@ -22,9 +22,20 @@ const fromSite = (p: SitePhoto | undefined): PlacePhoto | null => {
     alt: p.alt,
   };
 };
+/** The owner's own photos of places beyond the property (sent 4 Dec 2026). */
+export const OWN_PLACE_PHOTOS: Record<string, SitePhoto> = {
+  'own-wari-chora': {
+    w: 948, h: 1600,
+    srcs: [[480, '/img/o/xtsy-wari-chora-480.webp'], [828, '/img/o/xtsy-wari-chora-828.webp'], [948, '/img/o/xtsy-wari-chora-948.webp']],
+    avifSrcs: [[480, '/img/o/xtsy-wari-chora-480.avif'], [828, '/img/o/xtsy-wari-chora-828.avif'], [948, '/img/o/xtsy-wari-chora-948.avif']],
+    alt: 'Rafting through the Wari Chora gorge, East Garo Hills',
+    by: 'XTSY', source: 'commons', page: 'https://xtsy.one', license: 'XTSY',
+  },
+};
+
 /** A place photo, site photo or Pexels photo by key, or null. */
 export function photoByKey(key: string): PlacePhoto | null {
-  const hit = fromSite(PLACE_PHOTOS[key]) ?? fromSite(SITE_PHOTOS[key]);
+  const hit = fromSite(OWN_PLACE_PHOTOS[key]) ?? fromSite(PLACE_PHOTOS[key]) ?? fromSite(SITE_PHOTOS[key]);
   if (hit) return hit;
   const px = PEXELS_PHOTOS[key];
   if (!px?.srcs?.length) return null;
@@ -55,6 +66,7 @@ const SUBJECTS: [RegExp, string[]][] = [
   [/nongkhnum|weinia/i, ['dest-nongkhnum-island']],
   [/nongjrong/i, ['dest-nongjrong-sunrise-viewpoint']],
   [/kongthong/i, ['dest-kongthong']],
+  [/wari ?chora/i, ['own-wari-chora']],
   [/tura peak/i, ['dest-tura-peak']],
   [/dainthlen/i, ['dest-dainthlen-falls']],
   [/arwah/i, ['dest-arwah-cave']],

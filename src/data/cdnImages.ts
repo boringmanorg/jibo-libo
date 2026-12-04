@@ -11,7 +11,7 @@ import { OPTIMIZED_IMAGES } from './optimizedImages';
 import { PEXELS_PHOTOS } from './pexelsPhotos';
 import { SITE_PHOTOS } from './sitePhotos';
 import { PLACE_PHOTOS } from './placePhotos.data';
-import { VOYAGE_REPLACEMENT, photoByKey } from './placePhotos';
+import { OWN_PLACE_PHOTOS, VOYAGE_REPLACEMENT, photoByKey } from './placePhotos';
 
 const PLACEHOLDER = '/placeholder.svg';
 
@@ -25,7 +25,7 @@ for (const o of Object.values(PEXELS_PHOTOS)) if (o?.srcs?.length) BY_ANY[defaul
 // Reviewed site photos: any of their sizes resolves to the full responsive set.
 for (const o of Object.values(SITE_PHOTOS)) if (o?.srcs?.length) for (const [, u] of o.srcs) BY_ANY[u] = o;
 // Reviewed photos of the place a page heading names (scripts/images/place-photos.ts).
-for (const o of Object.values(PLACE_PHOTOS)) if (o?.srcs?.length) for (const [, u] of o.srcs) BY_ANY[u] = o;
+for (const o of [...Object.values(PLACE_PHOTOS), ...Object.values(OWN_PLACE_PHOTOS)]) if (o?.srcs?.length) for (const [, u] of o.srcs) BY_ANY[u] = o;
 // Shnonpedeng partner-camp photos: two sizes each (long edge 640 / 1280), AVIF and WebP.
 for (const [n, w, h, w640] of [[1, 956, 1280, 640], [2, 962, 1280, 640], [3, 1280, 960, 640], [4, 1280, 960, 640], [5, 1280, 960, 640], [6, 981, 1280, 640]] as const) {
   const b = `/img/o/shnonpedeng-camp-${n}`;
