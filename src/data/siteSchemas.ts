@@ -1,5 +1,5 @@
 
-import { BISTRO_GOOGLE_RATING } from './brandFacts';
+import { BISTRO_GOOGLE_RATING, GOOGLE_RATING } from './brandFacts';
 import { BISTRO_BREAKFAST, BISTRO_EVENING } from './tabBistroHours';
 
 /** Owner-confirmed Google Maps pin for the gate of XTSY Travellers Hostel. */
@@ -54,8 +54,8 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.7",
-    ratingCount: "261",
-    reviewCount: "261",
+    ratingCount: String(GOOGLE_RATING.count),
+    reviewCount: String(GOOGLE_RATING.count),
     bestRating: "5",
   },
 };

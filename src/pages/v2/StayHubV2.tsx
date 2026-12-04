@@ -6,9 +6,11 @@
 import { useState } from 'react';
 import { Link } from '@/lib/router-compat';
 import { COVERS, IMG, first } from '@/data/v2Images';
+import { cdn } from '@/data/cdnImages';
 import { ROOM_IMAGES } from '@/config/roomTypes';
-import { inr } from '@/components/v2/pricing';
-import { rooms, stayHubCopy, stayHubFaqs, type StayHubVariant } from '@/data/stayHub';
+import { inr, lowestDormPrice } from '@/components/v2/pricing';
+import { hostelFacts, rooms, stayHubCopy, stayHubFaqs, type StayHubVariant } from '@/data/stayHub';
+import { GOOGLE_RATING } from '@/data/brandFacts';
 import { fromXtsy } from '@/lib/travel/routing';
 import { XTSY_MAPS_URL } from '@/data/siteSchemas';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
@@ -41,6 +43,19 @@ const ROOM_IMG: Record<string, string> = {
   'triple-room': first(IMG.king),
   'xtsy-270': first(IMG.suite),
 };
+
+/** The owner's own photos of the hostel (no stock images). */
+const GALLERY: { src: string; alt: string }[] = [
+  { src: cdn('xtsy/Property Images 13.jpg'), alt: 'The terrace, looking out over the pines of New Shillong' },
+  { src: first(IMG.mixedDorm), alt: 'Bunks with privacy curtains in the 6-bed mixed dorm' },
+  { src: COVERS.women, alt: 'The 4-bed women-only dorm' },
+  { src: first(IMG.king), alt: 'King Room with Mountain View' },
+  { src: first(IMG.suite), alt: 'Experience by XTSY, the glass couple suite' },
+  { src: COVERS.groups, alt: 'The games room, with table tennis and foosball' },
+  { src: COVERS.terrace, alt: 'The rooftop terrace' },
+  { src: first(IMG.bistro), alt: 'TAB Bistro, the restaurant at the hostel' },
+  { src: COVERS.commonRoom, alt: 'Table tennis in the games room' },
+];
 
 export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
   const c = stayHubCopy(variant);
@@ -78,6 +93,35 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         </figure>
       </section>
 
+      {/* Key facts in one table, worded the same as the schema, so searches and AI answers can quote them. */}
+      <section className={`${PAD} grid gap-6 pb-14 lg:grid-cols-12`} aria-labelledby="at-a-glance">
+        <div className="flex flex-col gap-3 lg:col-span-4">
+          <h2 id="at-a-glance" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">XTSY at a glance</h2>
+          <p className="m-0 text-[15px] leading-relaxed text-xt-mute">The facts guests ask about most, in one place. Prices are the direct rates on the XTSY booking page; facts checked 5 December 2026.</p>
+        </div>
+        <dl className="m-0 overflow-hidden rounded-[22px] bg-white lg:col-span-8">
+          {hostelFacts().map((f) => (
+            <div key={f.k} className="grid gap-1 border-t border-xt-cream px-5 py-3 text-[15px] first:border-t-0 sm:grid-cols-[34%_66%] sm:gap-4">
+              <dt className="font-extrabold">{f.k}</dt>
+              <dd className="m-0 text-xt-mute">{f.href ? <a href={f.href} target={f.href.startsWith('http') ? '_blank' : undefined} rel="noopener noreferrer" className="font-semibold text-xt-crimson underline underline-offset-4">{f.v}</a> : f.v}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section className={`${PAD} flex flex-col gap-5 pb-14`} aria-labelledby="inside-xtsy">
+        <h2 id="inside-xtsy" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Inside XTSY Travellers Hostel</h2>
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
+          {GALLERY.map((g, i) => (
+            <figure key={g.src} className={`m-0 ${i === 0 ? 'col-span-2 row-span-2' : ''}`}>
+              <Photo src={g.src} alt={g.alt} tone="pine" sizes={i === 0 ? '(max-width: 768px) 100vw, 50vw' : '(max-width: 768px) 50vw, 25vw'} className={`${i === 0 ? 'aspect-square' : 'aspect-[4/3]'} rounded-[20px]`} />
+              <figcaption className="mt-1.5 text-[13px] text-xt-mute">{g.alt}</figcaption>
+            </figure>
+          ))}
+        </div>
+        <p className="m-0 text-[13px] text-xt-mute">All photos are of XTSY Travellers Hostel, taken by the XTSY team.</p>
+      </section>
+
       <section className={`${PAD} flex flex-col gap-5 pb-14`}>
         <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Rooms and today’s direct prices</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
@@ -99,7 +143,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <div className="flex flex-col gap-4">
           <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Why guests pick XTSY</h2>
           <ul className="m-0 grid list-none gap-2.5 p-0 sm:grid-cols-2">
-            {['4.7★ on Google (261 reviews)', 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Privacy curtain, locker and charging point at every bunk', 'TAB Bistro restaurant downstairs (breakfast 8:45 AM–12 PM, dinner 5–11 PM)', 'Pet-friendly: cats & birds; dogs by breed and size', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
+            {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Privacy curtain, locker and charging point at every bunk', 'TAB Bistro restaurant downstairs (breakfast 8:45 AM–12 PM, dinner 5–11 PM)', 'Pet-friendly: cats & birds; dogs by breed and size', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
               <li key={x} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {x}</li>
             ))}
           </ul>
@@ -114,7 +158,10 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
               </div>
             ))}
           </dl>
-          <a href={XTSY_MAPS_URL} target="_blank" rel="noopener noreferrer" className="self-start py-2 text-[14px] font-bold text-xt-crimson">Open in Google Maps →</a>
+          <div className="flex flex-wrap gap-x-6 gap-y-1">
+            <a href={XTSY_MAPS_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center text-[14px] font-bold text-xt-crimson">Open in Google Maps →</a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=25.6025457,91.9448902" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center text-[14px] font-bold text-xt-crimson">Get directions →</a>
+          </div>
         </div>
       </section>
 
@@ -145,7 +192,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <div className="flex flex-wrap gap-2">
           <Link to="/tours/plan-trip-with-ai" className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Plan a trip</Link>
           <Link to="/tours" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">Tour packages</Link>
-          <Link to={variant === 'budget' ? '/stays/best-hostel-in-shillong' : '/stays/budget-hostels-shillong'} className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper/50 px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">{variant === 'budget' ? 'Hostels in Shillong guide' : 'Best budget-friendly beds in Shillong'}</Link>
+          <Link to={variant === 'budget' ? '/stays/best-hostel-in-shillong' : '/stays/budget-hostels-shillong'} className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper/50 px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">{variant === 'budget' ? 'Hostels in Shillong guide' : `Dorm beds from ${inr(lowestDormPrice())}`}</Link>
           <Link to="/stays/female-travellers" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-paper/50 px-6 text-[15px] font-extrabold text-xt-paper hover:text-xt-paper">Women-safe stays</Link>
         </div>
       </section>

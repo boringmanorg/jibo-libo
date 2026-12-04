@@ -8,7 +8,9 @@
  */
 import { BOOKING_URL } from '@/data/booking';
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
-import { GOOGLE_RATING } from './brandFacts';
+import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS, PROPERTY_CHECK_IN, PROPERTY_CHECK_OUT } from './brandFacts';
+import { HOSTEL_SCHEMA, XTSY_MAPS_URL } from './siteSchemas';
+import { PAY_AT_HOTEL_POINTS } from './hostelPolicies';
 import { PANORAMA_DECORATION, PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
 import { fromXtsy } from '@/lib/travel/routing';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
@@ -37,15 +39,15 @@ export function stayHubCopy(v: StayHubVariant) {
     // the rating, which is the strongest trust signal available in a result.
     title: budget
       ? `Hostel Beds in Shillong from ${dorm} | XTSY`
-      : `Hostel in New Shillong: Dorms & Private Rooms | XTSY`,
+      : `Hostel in Shillong: Dorms from ${dorm}, ${GOOGLE_RATING.value}★ Google | XTSY`,
     description: budget
       ? `XTSY dorm beds from ${dorm}, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up.`
-      : `XTSY Travellers Hostel, New Shillong Township: dorms from ${dorm}, a 4-bed women-only dorm, King Room with Mountain Views and TAB Bistro. Book direct online.`,
+      : `XTSY Travellers Hostel, New Shillong Township: dormitory beds from ${dorm}, a women-only dorm, private rooms with mountain views and TAB Bistro. Book direct.`,
     h1: budget ? 'Hostel beds in Shillong' : 'Hostels in Shillong',
     eyebrow: budget ? `Dorm beds from ${dorm} · book direct` : 'The 2026 guide · by the team that runs XTSY',
     quick: budget
       ? `The entry-level bed at XTSY Travellers Hostel is an 8-bed dorm bunk at ${dorm} a night, with a curtain, locker and charging point. Women can pick the women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}. You save more by booking direct on xtsy.one or WhatsApp (+91 88373 17070), staying midweek and staying 3+ nights.`
-      : `For most travellers a top pick in Shillong is XTSY Travellers Hostel in New Shillong Township (4.7★ from 261 Google reviews): dorms from ${dorm}, a women-only dorm, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite. It’s quieter and greener than central Shillong, about 30 minutes by road from Police Bazaar, with TAB Bistro on site.`,
+      : `For most travellers a top pick in Shillong is XTSY Travellers Hostel in New Shillong Township (${GOOGLE_RATING.value}★ from ${GOOGLE_RATING.count} Google reviews): dorms from ${dorm}, a women-only dorm, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite. It’s quieter and greener than central Shillong, about 30 minutes by road from Police Bazaar, with TAB Bistro on site.`,
     keywords: budget
       ? 'budget hostel in shillong, budget hostels shillong, affordable hostel shillong, dorm bed shillong price, affordable stay shillong'
       : 'hostels in shillong, hostel in shillong, best hostels in shillong, backpacker hostel shillong, female dorm shillong, hostel near iim shillong',
@@ -55,7 +57,7 @@ export function stayHubCopy(v: StayHubVariant) {
 export function stayHubFaqs(v: StayHubVariant): { q: string; a: string }[] {
   const dorm = inr(lowestDormPrice());
   const base = [
-    { q: 'Which is the best hostel in Shillong?', a: `XTSY Travellers Hostel in New Shillong Township is one of the best-rated hostels in Shillong (4.7★ from 261 Google reviews). Dorms start at ${dorm}, there is a women-only dorm, private King Room with Mountain Views and the Experience by XTSY glass suite, and TAB Bistro is on site.` },
+    { q: 'Which is the best hostel in Shillong?', a: `XTSY Travellers Hostel in New Shillong Township is one of the best-rated hostels in Shillong (${GOOGLE_RATING.value}★ from ${GOOGLE_RATING.count} Google reviews). Dorms start at ${dorm}, there is a women-only dorm, private King Room with Mountain Views and the Experience by XTSY glass suite, and TAB Bistro is on site.` },
     { q: 'How much is a hostel in Shillong per night?', a: `At XTSY, dorm beds are ${dorm} (8-bed) and ${inr(roomPrice('6-bed-mixed-dorm').now)} (6-bed), the women-only dorm is ${inr(roomPrice('4-bed-female-only-dorm').now)}, the King Room with Mountain View ${inr(roomPrice('king-double-room').now)}, and Experience by XTSY ${inr(PANORAMA_STAY_ONLY)}, all.` },
     { q: 'Where is XTSY Travellers Hostel?', a: 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018 — near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It is not in Police Bazaar or central Shillong; the drive to Police Bazaar takes about 30 minutes.' },
     { q: 'Is there a women-only dorm in Shillong?', a: `Yes. XTSY has a 4-bed women-only dorm (${inr(roomPrice('4-bed-female-only-dorm').now)} a night) with female staff on call, lockers and 24/7 arrival support.` },
@@ -63,7 +65,7 @@ export function stayHubFaqs(v: StayHubVariant): { q: string; a: string }[] {
     { q: 'What is the cancellation policy?', a: BOOKING_POLICY_ANSWER },
     { q: 'Are pets allowed?', a: 'Cats and birds are most welcome. Dogs are accepted depending on breed and size — please contact the XTSY desk about any additional charges before booking.' },
     { q: 'How do I get to XTSY from Guwahati airport?', a: `It is about ${fromXtsy('guwahati').hours + 0.25} hours by road (roughly 120 km). Shared taxis run Guwahati–Shillong all day, or the XTSY desk can send a cab.` },
-    { q: 'Is it more affordable to book the hostel direct?', a: 'Yes. OTAs add their commission to the price you see. Booking direct on xtsy.one or WhatsApp gets you the base rate.' },
+    { q: 'Is it better to book the hostel direct?', a: 'Yes. OTAs add their commission to the price you see. Booking direct on xtsy.one gets you the base rate, and the XTSY desk on WhatsApp can help with groups and long stays.' },
     { q: 'Can I plan day trips from the hostel?', a: `Yes — Cherrapunji (~${fromXtsy('nohkalikai').hours} h), Dawki and Mawlynnong (~${fromXtsy('dawki').hours} h) and Laitlum (~${fromXtsy('laitlum').hours} h) are day trips from XTSY. Far places like Wari Chora or Tawang need nights nearby, which the XTSY desk books with trusted partners.` },
     { q: 'Do you take groups?', a: 'Yes — whole-dorm stays and group rates for 6–60 people, with transport, guides and TAB Bistro meals.' },
   ];
@@ -76,6 +78,32 @@ export function stayHubFaqs(v: StayHubVariant): { q: string; a: string }[] {
   return base;
 }
 
+/**
+ * The hostel's key facts as label/value pairs: shown as a table near the top of the stay hubs and
+ * the same everywhere, so search engines and AI answers can quote them exactly.
+ */
+export function hostelFacts(): { k: string; v: string; href?: string }[] {
+  const dorm = inr(lowestDormPrice());
+  const hm = (t: string) => { const [h, m] = t.split(':').map(Number); return `${((h + 11) % 12) + 1}${m ? `:${String(m).padStart(2, '0')}` : ''} ${h < 12 ? 'AM' : 'PM'}`; };
+  return [
+    { k: 'Name', v: 'XTSY Travellers Hostel' },
+    { k: 'Type', v: 'Backpacker hostel with dorms, private rooms and a glass couple suite' },
+    { k: 'Address', v: PROPERTY_ADDRESS, href: XTSY_MAPS_URL },
+    { k: 'Map location', v: '25.6025° N, 91.9449° E (gate of the hostel)', href: XTSY_MAPS_URL },
+    { k: 'Google rating', v: `${GOOGLE_RATING.value} out of 5 from ${GOOGLE_RATING.count} reviews` },
+    { k: 'Dorm beds', v: `from ${dorm} a night (8-bed, 6-bed and a 4-bed women-only dorm)` },
+    { k: 'Private rooms', v: `King Room ${inr(roomPrice('king-double-room').now)}, Triple Room ${inr(roomPrice('triple-room').now)} a night` },
+    { k: 'Glass suite', v: `Experience by XTSY, ${inr(PANORAMA_STAY_ONLY)} a night, stay only` },
+    { k: 'Check-in / check-out', v: `${hm(PROPERTY_CHECK_IN)} / ${hm(PROPERTY_CHECK_OUT)}` },
+    { k: 'Payment', v: PAY_AT_HOTEL_POINTS.join(' ') },
+    { k: 'Food', v: 'TAB Bistro on site: breakfast 8:45 AM–12 PM, dinner 5–11 PM' },
+    { k: 'Internet', v: 'Stable business internet across the property' },
+    { k: 'Pets', v: 'Cats and birds welcome; dogs depending on breed and size' },
+    { k: 'Book', v: 'Online at xtsy.one (opens the XTSY booking page)', href: BOOKING_URL },
+    { k: 'Contact', v: `WhatsApp ${BRAND.whatsappDisplay} · booking@xtsy.one` },
+  ];
+}
+
 export function stayHubSchema(v: StayHubVariant) {
   const c = stayHubCopy(v);
   const url = `${SITE}${c.path}`;
@@ -83,12 +111,14 @@ export function stayHubSchema(v: StayHubVariant) {
   return [{
     '@context': 'https://schema.org',
     '@graph': [
-      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: c.title, description: c.description, about: { '@id': `${SITE}/#hostel` }, isPartOf: { '@id': `${SITE}/#website` }, inLanguage: 'en-IN', dateModified: '2026-09-27', abstract: c.quick, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '[data-quick-answer]'] } },
+      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: c.title, description: c.description, about: { '@id': `${SITE}/#hostel` }, isPartOf: { '@id': `${SITE}/#website` }, inLanguage: 'en-IN', dateModified: '2026-12-05', abstract: c.quick, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '[data-quick-answer]'] } },
       {
         '@type': 'ItemList',
         name: `${c.h1}: rooms at XTSY Travellers Hostel`,
         itemListElement: rooms().map((r, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Offer', name: r.name, price: String(r.price), priceCurrency: 'INR', url: BOOKING_URL, offeredBy: { '@id': `${SITE}/#hostel` } } })),
       },
+      // The hostel itself, so this page carries its address, map point, rating and amenities.
+      (({ '@context': _c, ...h }) => h)(HOSTEL_SCHEMA),
       { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: c.h1, item: url }] },
     ],

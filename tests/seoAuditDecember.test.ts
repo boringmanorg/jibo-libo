@@ -134,3 +134,16 @@ describe('pages the owner removed on 4 Dec 2026', () => {
     for (const p of ALL_SEO_PAGES) for (const r of p.relatedSlugs) expect(REMOVED_GUIDES[r], `${p.slug} → ${r}`).toBeUndefined();
   });
 });
+
+describe('best hostel page carries quotable facts (SEO plan, 5 Dec 2026)', () => {
+  it('lists the key facts from shared data and puts the Hostel entity in the page schema', async () => {
+    const { hostelFacts, stayHubSchema } = await import('@/data/stayHub');
+    const { GOOGLE_RATING, PROPERTY_ADDRESS } = await import('@/data/brandFacts');
+    const facts = Object.fromEntries(hostelFacts().map((f) => [f.k, f.v]));
+    expect(facts.Address).toBe(PROPERTY_ADDRESS);
+    expect(facts['Google rating']).toContain(String(GOOGLE_RATING.count));
+    expect(facts['Check-in / check-out']).toBe('12 PM / 11 AM');
+    const graph = (stayHubSchema('hostels')[0] as { '@graph': { '@type': string }[] })['@graph'];
+    expect(graph.map((n) => n['@type'])).toContain('Hostel');
+  });
+});
