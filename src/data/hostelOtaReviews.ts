@@ -49,7 +49,7 @@ export const hostelOtaReviews = [
     "name": "Akshit",
     "rating": 5,
     "ratingScale": 5,
-    "comment": "The stay at Amrudheen’s property was amazing, I would definitely recommend it to anyone who is coming to Shillong. \nLoved the staff !!!!! ⭐️",
+    "comment": "The stay at [host]’s property was amazing, I would definitely recommend it to anyone who is coming to Shillong. \nLoved the staff !!!!! ⭐️",
     "date": "September 2026",
     "property": "XTSY Travellers Hostel",
     "source": "Airbnb"

@@ -35,8 +35,8 @@ export default function CampsiteV2() {
     <>
       <SEOHead
         title={`${CAMP.name} from ${inr(CAMP_PLANS.bed.price)}`}
-        description={`Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise partner camp. Full tent for two ${inr(CAMP_PLANS.tent.price)} a night, bed space ${inr(CAMP_PLANS.bed.price)}, breakfast and dinner on request.`}
-        keywords="shnonpedeng camping, shnongpdeng camping, umngot river camping, riverside camping meghalaya, xtsy partner camp"
+        description={`Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp. Full tent for two ${inr(CAMP_PLANS.tent.price)} a night, bed space ${inr(CAMP_PLANS.bed.price)}, breakfast and dinner on request.`}
+        keywords="shnonpedeng camping, shnongpdeng camping, umngot river camping, riverside camping meghalaya, xtsy riverside camp"
         canonicalUrl="https://xtsy.one/xtsy-adventure-campsite-dawki"
       />
       <Helmet><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>

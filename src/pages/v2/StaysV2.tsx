@@ -1,4 +1,4 @@
-/** /stays — every XTSY stay: the flagship hostel, the Shnonpedeng camp and partner stays to come. */
+/** /stays — every XTSY stay: the flagship hostel and the Shnonpedeng camp. */
 import { PageShell, Breadcrumbs } from '@/components/v2/blocks';
 import { StaysPortfolio } from '@/components/v2/StaysPortfolio';
 import { BOOKING_URL } from '@/data/booking';
@@ -9,7 +9,7 @@ import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 
 export default function StaysV2() {
   return (
-    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'Book XTSY Travellers Hostel online, or ask the desk on WhatsApp about the camp and partner stays.', bookTo: BOOKING_URL, bookLabel: 'Book now' }}>
+    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'Book XTSY Travellers Hostel online, or ask the desk on WhatsApp about the camp.', bookTo: BOOKING_URL, bookLabel: 'Book now' }}>
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Stays' }]} />
       <StaysPortfolio heading="XTSY stays" as="h1" />
       <PageNotes
@@ -18,7 +18,7 @@ export default function StaysV2() {
         notes={[
           { h: 'Staying in Shillong', p: `XTSY Travellers Hostel is our own stay, on Mawdiangdiang Road in New Shillong Township. Dorm beds start at ${inr(lowestDormPrice())} a night and there is a female-only dorm. Private rooms start at ${inr(roomPrice('king-double-room').now)}, and Experience by XTSY, the glass couple suite, is ${inr(roomPrice('xtsy-270').now)} a night.` },
           { h: 'Staying by the river at Dawki', p: `${CAMP.name} is an XTSY franchise camp beside the Umngot. A tent for two is ${inr(CAMP_PLANS.tent.price)} a night and a single bed space is ${inr(CAMP_PLANS.bed.price)}. The partner runs the camp and its meals, and the XTSY desk takes the booking on WhatsApp.` },
-          { h: 'Staying elsewhere in the Northeast', p: 'Outside New Shillong and Shnonpedeng, XTSY books trusted partner homestays, guest houses and hotels for you, and the desk stays your single point of contact on WhatsApp.' },
+          { h: 'Staying elsewhere in the Northeast', p: 'Outside New Shillong and Shnonpedeng, XTSY has no stays; multi-day XTSY tours include hotels, and the desk stays your single point of contact on WhatsApp.' },
           { h: 'How booking and payment work', p: `Hostel rooms are booked online. ${PAY_AT_HOTEL_POINTS.join(' ')}` },
         ]}
       />

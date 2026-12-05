@@ -61,7 +61,7 @@ const REGIONAL_STAYS: StayLink[] = [
   {
     label: 'XTSY Travel custom Northeast itineraries',
     href: '/tours',
-    note: 'Multi-state routes with transport, permits assistance and local partner stays.',
+    note: 'Multi-state routes with transport, permits assistance and hotels included.',
   },
   {
     label: 'Talk to XTSY about logistics',

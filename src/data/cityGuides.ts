@@ -3,7 +3,7 @@
  * there, when to go, how long to spend and where to stay. Added after the SEO audit of 4 Dec 2026
  * found the city pages thin. Browser-safe, hand-written; travel times are rounded road estimates,
  * never live timetables. XTSY's own stays are only the hostel in New Shillong Township and the
- * Shnonpedeng riverside camp; everywhere else is a partner stay booked by the XTSY desk.
+ * Shnonpedeng riverside camp; XTSY has no stays or stay partners anywhere else (owner, 5 Dec 2026).
  */
 import { CAMP } from './shnonpedengCamp';
 
@@ -17,7 +17,7 @@ export interface CityGuide {
 }
 
 const HOSTEL = 'XTSY Travellers Hostel in New Shillong Township, our own stay';
-const PARTNER = (where: string) => `XTSY books a partner ${where} for you and stays your single point of contact on WhatsApp.`;
+const PARTNER = (where: string) => `XTSY has no stay here. On an XTSY tour, a ${where.replace(/^(guesthouse|homestay|hotel) in /, 'hotel in ')} is included; otherwise book a ${where} directly.`;
 
 export const CITY_GUIDES: Record<string, CityGuide> = {
   // Meghalaya
@@ -74,7 +74,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     gettingThere: 'Guwahati has the Northeast\'s busiest airport and its main railway station. Shillong is about 3 hours away by road, so most Meghalaya trips start here.',
     bestTime: 'October to April is dry and pleasant. The Kamakhya temple shuts for the three days of the Ambubachi Mela each June, when crowds are at their largest.',
     howLong: 'One day covers Kamakhya temple on Nilachal Hill, the ferry to Umananda island and an evening on the Brahmaputra.',
-    stay: PARTNER('hotel in Guwahati') + ' Or continue to Shillong the same day and stay at ' + HOSTEL + '.',
+    stay: 'Most travellers continue to Shillong the same day, about 3 hours by road, and stay at ' + HOSTEL + '.',
   },
   'assam/kaziranga': {
     gettingThere: 'Kohora, the main gate of Kaziranga, is about 200 km east of Guwahati, roughly 4 to 5 hours by road. Jorhat airport is about 2 hours away on the other side.',

@@ -1,5 +1,5 @@
 /**
- * /book extras around the booking engine: where-to-stay picker (New Shillong hostel, Shnonpedeng partner camp), the full property gallery, the
+ * /book extras around the booking engine: where-to-stay picker (New Shillong hostel, Shnonpedeng franchise camp), the full property gallery, the
  * XTSY brand story and cross-promotions (tours and rentals; different on each step).
  * Copy uses only owner-stated facts and the site's existing tour and rental prices.
  */

@@ -124,7 +124,7 @@ export function quickAnswerFor(page: SEOPageData): string {
   const dorm = inr(lowestDormPrice());
   if (STAY_CATS.has(page.category)) {
     if (town) {
-      return `XTSY’s own hostel is in New Shillong Township, Meghalaya. For ${town}, the XTSY desk books trusted partner stays, cabs and guides and stays your single point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
+      return `XTSY’s own hostel is in New Shillong Township, Meghalaya. XTSY has no stay in ${town}; XTSY tours there include hotels, cabs and guides, with one point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
     }
     return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 12 PM and check-out 11 AM.`;
   }
@@ -137,7 +137,7 @@ export function quickAnswerFor(page: SEOPageData): string {
     const leg = fromXtsy(place.id);
     const tail = CLUSTERS[place.cluster].dayTripFromXtsy
       ? ` ${place.name} is ~${leg.hours} h from XTSY Travellers Hostel in New Shillong — an easy day trip.`
-      : ` ${place.name} is ~${leg.hours} h from Shillong, so plan nights nearby; the XTSY desk books partner stays and transport.`;
+      : ` ${place.name} is ~${leg.hours} h from Shillong, so plan nights nearby; XTSY tours there include hotels and transport.`;
     return (out || intro.slice(0, 280)).trim() + tail;
   }
   return (out || intro.slice(0, 320)).trim();
@@ -168,7 +168,7 @@ export function factsFor(page: SEOPageData): Fact[] {
     if (c.season) facts.push({ k: `Best time · ${c.short}`, v: c.season });
     if (c.permit) facts.push({ k: `Permits · ${c.state}`, v: c.permit });
   }
-  if (town && STAY_CATS.has(page.category)) facts.push({ k: `Stays in ${town}`, v: 'Trusted partner stays booked by the XTSY desk' });
+  if (town && STAY_CATS.has(page.category)) facts.push({ k: `Stays in ${town}`, v: 'XTSY has no stay here; hotels included on XTSY tours' });
   return facts.slice(0, 8);
 }
 

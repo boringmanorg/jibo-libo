@@ -384,7 +384,7 @@ function buildSearchIndex(): SearchEntry[] {
 
   // 6. Pages
   const pageEntries: Omit<SearchEntry, 'id'>[] = [
-    { title: 'About XTSY', description: 'Our story, mission & team', category: 'pages', icon: '📖', url: '/about', keywords: ['about', 'story', 'team', 'mission', 'founder'] },
+    { title: 'About XTSY', description: 'Our story, mission & team', category: 'pages', icon: '📖', url: '/about', keywords: ['about', 'story', 'team', 'mission', 'franchise'] },
     { title: 'FAQs', description: 'Frequently asked questions', category: 'pages', icon: '❓', url: '/about/faq', keywords: ['faq', 'help', 'question', 'how to', 'support'] },
     { title: 'Pricing & Cancellation', description: 'Transparent pricing and refund policies', category: 'pages', icon: '📋', url: '/about/pricing-cancellation-policy', keywords: ['pricing', 'cancellation', 'refund', 'policy'] },
     { title: 'Privacy Policy', description: 'Your data privacy rights', category: 'pages', icon: '🔒', url: '/about/privacy-policy', keywords: ['privacy', 'data', 'gdpr', 'policy'] },

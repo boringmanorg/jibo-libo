@@ -49,7 +49,7 @@ export function PromiseMarquee() {
   return (
     <Marquee
       className="mt-16 bg-xt-slate text-xt-paper"
-      words={[`Dorms from ${inr(lowestDormPrice())}`, 'Experience by XTSY', 'TAB Bistro', 'Partner stays across the Northeast', 'Workation', 'Pet-friendly', 'Women safe stays', '30+ tours']}
+      words={[`Dorms from ${inr(lowestDormPrice())}`, 'Experience by XTSY', 'TAB Bistro', 'Tours across the Northeast', 'Workation', 'Pet-friendly', 'Women safe stays', '30+ tours']}
     />
   );
 }
@@ -148,10 +148,10 @@ export function CampsiteBanner() {
 
 const STATES = [
   { n: 'Meghalaya', blurb: 'XTSY’s home state', to: '/destinations/meghalaya', bg: '#2F4A3F', fg: '#EAF0EA' },
-  { n: 'Assam', blurb: 'Partner stays & tours', to: '/destinations/assam', bg: '#FFFFFF', fg: '#1F2230' },
-  { n: 'Arunachal', blurb: 'Partner stays & tours', to: '/destinations/arunachal-pradesh', bg: '#EFE6DA', fg: '#1F2230' },
-  { n: 'Nagaland', blurb: 'Partner stays & tours', to: '/destinations/nagaland', bg: '#2E3548', fg: '#F4EFE8' },
-  { n: 'Manipur', blurb: 'Partner stays & tours', to: '/destinations/manipur', bg: '#F3E3E6', fg: '#1F2230' },
+  { n: 'Assam', blurb: 'Tours & road trips', to: '/destinations/assam', bg: '#FFFFFF', fg: '#1F2230' },
+  { n: 'Arunachal', blurb: 'Tours & road trips', to: '/destinations/arunachal-pradesh', bg: '#EFE6DA', fg: '#1F2230' },
+  { n: 'Nagaland', blurb: 'Tours & road trips', to: '/destinations/nagaland', bg: '#2E3548', fg: '#F4EFE8' },
+  { n: 'Manipur', blurb: 'Tours & road trips', to: '/destinations/manipur', bg: '#F3E3E6', fg: '#1F2230' },
 ];
 
 export function StateExplorer() {
@@ -167,7 +167,7 @@ export function StateExplorer() {
           </Link>
         ))}
       </div>
-      <p className="m-0 text-[14px] text-xt-mute">XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. Everywhere else, XTSY arranges stays, transport and travel help through trusted travel partners.</p>
+      <p className="m-0 text-[14px] text-xt-mute">XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
     </section>
   );
 }
@@ -327,7 +327,7 @@ export function ExpeditionsBanner() {
         <div className="relative flex max-w-[720px] flex-col gap-3.5">
           <Eyebrow light>Expeditions · motorbike &amp; 4x4</Eyebrow>
           <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">Ride the Northeast.</h2>
-          <p className="m-0 text-[16px] leading-relaxed text-xt-fog sm:text-[17px]">Guwahati to Shillong, Tawang via Assam, Kohima via Assam, and the Meghalaya loop through Dawki, Mawlynnong and Cherrapunji. Stays and vehicles on the road come from trusted travel partners.</p>
+          <p className="m-0 text-[16px] leading-relaxed text-xt-fog sm:text-[17px]">Guwahati to Shillong, Tawang via Assam, Kohima via Assam, and the Meghalaya loop through Dawki, Mawlynnong and Cherrapunji. Hotels on the road are included in the tour.</p>
         </div>
         <span className="xt-btn relative flex h-14 items-center self-start whitespace-nowrap rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white lg:self-auto">See the routes</span>
       </Link>
@@ -342,7 +342,7 @@ export const HOME_FAQS: [string, string][] = [
   ['How do I reach Shillong from Guwahati?', 'Shillong is about 100 km from Guwahati Airport (GAU), roughly 2.5–3 hours by road via NH6. Shared taxis leave ISBT Guwahati regularly, and XTSY can arrange airport transfers.'],
   ['Where exactly is XTSY?', 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It’s a calm, green part of Shillong, away from the city centre.'],
   ['Can I bring my pet?', 'Yes. Cats and birds are most welcome; dogs depending on breed and size. Please contact the XTSY desk about any additional charges.'],
-  ['Does XTSY have stays in other towns?', 'XTSY’s own property is only in New Shillong Township. In other places, XTSY arranges stays, transport and travel help through trusted travel partners.'],
+  ['Does XTSY have stays in other towns?', 'XTSY’s own property is only in New Shillong Township. Across the rest of Northeast India, XTSY plans tours, transport and rentals.'],
   ['Does XTSY offer Meghalaya tour packages?', 'Yes. 30+ curated packages including living root bridge treks, Dawki river trips, caving and multi-day Meghalaya and Northeast itineraries.'],
 ];
 

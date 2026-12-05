@@ -13,7 +13,7 @@ export default function StayAndTourCTA({ place, showDates = false }: { place?: s
       <p className="m-0 text-[16px] leading-relaxed text-xt-mute">
         Base yourself at <Link to="/stays/best-hostel-in-shillong" className="font-bold text-xt-crimson">XTSY Travellers Hostel</Link> in New Shillong Township (dorm beds from ₹450 a night), or join the{' '}
         <Link to="/tours/meghalaya-tour-packages" className="font-bold text-xt-crimson">Saturday group tour</Link>: {T.duration}, ₹{T.pricePerPerson.toLocaleString('en-IN')} per person, {T.schedule}, minimum {T.minGroup} guests.
-        {place ? ` Ask us how to fit ${place} in.` : ''} Stays outside New Shillong are arranged through trusted partners.
+        {place ? ` Ask us how to fit ${place} in.` : ''} XTSY's only stay is in New Shillong; hotels are included on multi-day tours.
       </p>
       {showDates && dates.length > 0 && (
         <p className="m-0 text-[15px] font-bold">Next departures: {dates.join(' · ')}</p>

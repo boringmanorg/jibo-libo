@@ -147,3 +147,80 @@ describe('best hostel page carries quotable facts (SEO plan, 5 Dec 2026)', () =>
     expect(graph.map((n) => n['@type'])).toContain('Hostel');
   });
 });
+
+describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 2026)', () => {
+  it('301s each merged page to a live page and keeps it out of sitemaps and page lists', async () => {
+    const { MERGED_GUIDES } = await import('@/data/removedPages');
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
+    const sitemaps = ['hostel', 'programmatic', 'guides'].map((n) => readFileSync(`public/sitemap-${n}.xml`, 'utf8')).join('');
+    for (const [slug, target] of Object.entries(MERGED_GUIDES)) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(target);
+      expect(live.has(slug), slug).toBe(false);
+      expect(sitemaps.includes(`/guides/${slug}<`), slug).toBe(false);
+      if (target.startsWith('/guides/')) expect(live.has(target.slice(8)), `${slug} → ${target}`).toBe(true);
+    }
+    expect(legacyRedirectTarget('/guides/hostel-in-kohima-tonight')).toBe('/destinations/nagaland/kohima');
+  });
+
+  it('keeps the Shillong last-minute pages and the merge targets (owner kept them)', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    for (const slug of ['homestay-in-shillong-last-minute', 'hostel-in-shillong-tonight', 'shillong-last-minute-stays', 'meghalaya-monsoon-travel-guide', 'stay-near-iim-shillong', 'stay-near-nehu', 'restaurant-near-iim-shillong']) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBeNull();
+    }
+  });
+});
+
+describe('no Guwahati stay pages for now (owner, 5 Dec 2026)', () => {
+  it('sends every Guwahati stay page to /stays and the Guwahati town guide names no stay there', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const stayWord = /(hostel|hotel|homestay|guesthouse|glamping|stay|accommodation)/;
+    expect(ALL_SEO_PAGES.filter((p) => /guwahati/.test(p.slug) && stayWord.test(p.slug) && !/guwahati-to-/.test(p.slug)).map((p) => p.slug)).toEqual([]);
+    for (const slug of ['hostel-near-iit-guwahati', 'best-hostel-in-guwahati', 'guesthouse-in-guwahati-tonight', 'hostel-in-guwahati-today']) {
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe('/stays');
+    }
+    expect(CITY_GUIDES['assam/guwahati'].stay).not.toMatch(/partner|hotel in Guwahati/i);
+  });
+});
+
+describe('XTSY has no stays or stay partners outside New Shillong and the Shnonpedeng camp (owner, 5 Dec 2026)', () => {
+  const PARTNER_STAY = /partner (stay|hotel|homestay|guesthouse|guest house|lodge|cottage|propert|accommodation|network)|trusted (travel |local )?partners?|vetted (accommodation )?partner|via XTSY Partners|booked by XTSY/i;
+
+  it('no page offers a partner stay', async () => {
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    expect(ALL_SEO_PAGES.filter((p) => PARTNER_STAY.test(JSON.stringify(p))).map((p) => p.slug)).toEqual([]);
+    for (const f of ['src/components/v2/SiteFooter.tsx', 'src/components/v2/home/HomeSections.tsx', 'src/components/v2/StaysPortfolio.tsx', 'src/pages/v2/StaysV2.tsx', 'src/pages/v2/AboutV2.tsx', 'src/pages/v2/TourDetailV2.tsx', 'src/pages/v2/DestinationV2.tsx', 'src/pages/destinations/CityHub.tsx', 'src/lib/travel/places.ts', 'src/lib/travel/planner.ts', 'src/data/cityGuides.ts', 'src/data/brandFacts.ts', 'public/llms.txt', 'public/llms-full.txt']) {
+      expect(readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, ''), f).not.toMatch(PARTNER_STAY);
+    }
+  });
+
+  it('sends stay pages for other towns to /stays and TAB Bistro pages for other areas to /tab-bistro', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    for (const s of ['best-hostel-in-cherrapunji', 'best-homestay-in-kohima', 'glamping-near-imphal-airport', 'best-budget-stay-in-guwahati']) expect(legacyRedirectTarget(`/guides/${s}`), s).toBe('/stays');
+    for (const s of ['restaurant-in-police-bazar', 'tandoor-restaurant-in-laitumkhrah']) expect(legacyRedirectTarget(`/guides/${s}`), s).toBe('/tab-bistro');
+    expect(legacyRedirectTarget('/stays/campsite-dawki')).toBeNull();
+  });
+
+  it('removing or merging a page never lets another page in through the category caps', async () => {
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
+    for (const s of ['winter-in-kohima', 'monsoon-in-gangtok', 'budget-stay-in-shillong-today', 'guesthouse-in-shillong-tonight']) expect(live.has(s), s).toBe(false);
+  });
+});
+
+describe('no founder or director is named; XTSY Ventures is the brand owner and franchisor (owner, 5 Dec 2026)', () => {
+  it('has no personal name of the founder anywhere in the site source or public files', () => {
+    const { execSync } = require('node:child_process') as typeof import('node:child_process');
+    const out = execSync('grep -rliE "dhayanidhi|amrudheen" src public || true', { encoding: 'utf8' }).trim();
+    expect(out).toBe('');
+  });
+
+  it('describes the hostel and TAB Bistro as franchise, commission-based operations', async () => {
+    const { OPERATING_MODEL } = await import('@/data/brandFacts');
+    expect(OPERATING_MODEL).toMatch(/brand owner and franchisor/);
+    expect(OPERATING_MODEL).toMatch(/TAB Bistro by XTSY/);
+    expect(readFileSync('src/routes/(company)/about/xtsy-facts.tsx', 'utf8')).not.toMatch(/founder:/);
+  });
+});

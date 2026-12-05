@@ -8,7 +8,7 @@ export const Route = createFileRoute("/(stays)/stays/campsite-dawki")({
       path: "/stays/campsite-dawki",
       title: "Shnonpedeng Riverside Camping by XTSY | Umngot River",
       description:
-        "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise partner camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request.",
+        "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request.",
     }),
   component: XTSYAdventureCampsiteDawki,
 });

@@ -28,8 +28,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/about/xtsy-facts",
-    "title": "XTSY Facts: Legal Name, Founder, Address & Policies | XTSY",
-    "description": "XTSY Ventures Private Limited: Coimbatore startup incorporated 29 September 2026, hospitality franchises, tourism and SaaS development for Indian businesses."
+    "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
+    "description": "XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bistro run as franchises. Coimbatore startup, incorporated 29 September 2026."
   },
   {
     "path": "/tours/adventure-tours-northeast-india",
@@ -183,8 +183,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays",
-    "title": "XTSY Stays: Shillong Hostel, Riverside Camp & Partner Stays",
-    "description": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY on the Umngot, and partner stays coming to Cherrapunji and beyond."
+    "title": "XTSY Stays: Shillong Hostel & Riverside Camp",
+    "description": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY on the Umngot."
   },
   {
     "path": "/stays/pet-friendly",
@@ -274,7 +274,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/campsite-dawki",
     "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
-    "description": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise partner camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request."
+    "description": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request."
   },
   {
     "path": "/tours/xtsy-rentals",

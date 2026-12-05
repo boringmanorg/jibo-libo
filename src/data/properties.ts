@@ -131,7 +131,7 @@ export const PROPERTIES: Record<string, Property> = {
     id: 'xtsy-adventure-campsite-dawki',
     slug: 'xtsy-adventure-campsite-dawki',
     name: 'Shnonpedeng Riverside Camping by XTSY',
-    shortName: 'Partner camp',
+    shortName: 'Riverside camp',
     locationId: 'dawki',
     description: 'Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise accommodation partner. Full tent for two or a single bed space; breakfast and dinner on request.',
     // Hero = suspension-bridge photo (Dawki Campsite 4) per brand reference.

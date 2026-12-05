@@ -10,11 +10,9 @@ describe('destination authenticity', () => {
     expect(regionFor('champhai')?.state).toBe('Mizoram');
     expect(regionFor('unakoti')?.state).toBe('Tripura');
   });
-  it('shows Tripura facts, not Meghalaya sights, on the Unakoti monsoon guide', () => {
-    const page = findSEOPage('monsoon-in-unakoti')!;
-    const text = JSON.stringify(page.sections);
-    expect(text).toContain('Unakoti hillside rock-cut');
-    expect(text).not.toMatch(MEGHALAYA_ONLY);
+  // The Unakoti monsoon guide was merged into the Unakoti town page (SEO plan step 3, 5 Dec 2026).
+  it('sends the old Unakoti monsoon guide to the Unakoti town page', () => {
+    expect(findSEOPage('monsoon-in-unakoti')).toBeFalsy();
   });
   it('never puts Meghalaya-only sights on a guide about another state', () => {
     const meghalayaPlace = /meghalaya|shillong|cherrapunji|sohra|dawki|mawlynnong|mawsynram|jowai|tura|shnongpdeng|nongjrong|nongstoin|williamnagar|baghmara/;

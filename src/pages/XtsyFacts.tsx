@@ -8,16 +8,17 @@ import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS, PROPERTY_CHECK_IN, PROPERTY_CHECK_OUT, GROUP_VENTURES } from '@/data/brandFacts';
+import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS, PROPERTY_CHECK_IN, PROPERTY_CHECK_OUT, GROUP_VENTURES, OPERATING_MODEL } from '@/data/brandFacts';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 
 const FACTS: Array<[string, string]> = [
   ['Legal name', BRAND.legalName],
   ['Brand', 'XTSY (xtsy.one)'],
   ['Incorporated', BRAND.incorporationLabel],
-  ['Founder & Director', 'Dhayanidhi Amrudheen D'],
+  ['Role', 'Brand owner and franchisor'],
   ['Company base', `${BRAND.hqCity}, ${BRAND.hqState}, India`],
   ['Business model', BRAND.companyDescription],
+  ['Hostel and restaurant', 'Run as franchise, commission-based operations under the XTSY brand'],
   ['Core domains', 'www.xtsy.one · www.posbyxtsy.club'],
   ['Shillong guest property', PROPERTY_ADDRESS],
   ['Guest property coordinates', '25.6025457, 91.9448902'],
@@ -42,7 +43,7 @@ const POLICIES: Array<[string, string]> = [
   ['Pets', 'Cats and birds welcome; dogs depending on breed and size — contact the XTSY desk about any extra charges.'],
   ['Couples', 'All adult couples are welcome, married or not. Both guests need a valid government photo ID at check-in.'],
   ['Stargazing', 'Not promoted and never promised. The suite glass is UV-treated, cutting visibility by about 30%, and views depend strictly on day-to-day sky conditions. Please do not call or enquire specifically for stargazing. Bookings are not cancelled or refunded for weather or poor sky visibility.'],
-  ['Property scope', 'XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. Stays elsewhere are arranged through trusted local partners.'],
+  ['Property scope', 'XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no other stays or stay partners; hotels are included on multi-day tours.'],
   ['Events', 'A bonfire runs every night for in-house guests and stays open till late. Private parties run on the property late into the night. Live music is not a regular fixture, but XTSY can host a music event if it is pre-booked with the desk. The rooftop terrace is not yet a working café.'],
 ];
 
@@ -79,11 +80,10 @@ const XtsyFacts = memo(() => (
 
       <div className="mt-6 border-l-4 border-primary bg-primary/5 rounded-r-xl p-5" data-quick-answer>
         <p className="text-[15px] leading-relaxed text-foreground">
-          <strong>In short:</strong> XTSY is the travel and hospitality brand of {BRAND.legalName}, founded and
-          directed by Dhayanidhi Amrudheen D. The company is based in Coimbatore, Tamil Nadu, and was incorporated on {BRAND.incorporationLabel}. {BRAND.companyDescription} It runs XTSY Travellers Hostel and the
-          Experience by XTSY glass suite on Mawdiangdiang Road, New Shillong Township, plus TAB Bistro, XTSY
-          Voyage tours and XTSY Rentals. It also holds Shnonpedeng Riverside Camping by XTSY; stays elsewhere
-          are arranged through trusted partners.
+          <strong>In short:</strong> XTSY is the travel and hospitality brand of {BRAND.legalName}, its brand owner and
+          franchisor. The company is based in Coimbatore, Tamil Nadu, and was incorporated on {BRAND.incorporationLabel}. {BRAND.companyDescription} {OPERATING_MODEL} The brand also covers
+          Voyage by XTSY tours, XTSY Rentals and Shnonpedeng Riverside Camping by XTSY, another franchise. XTSY has no
+          other stays or stay partners, and multi-day tours include hotels.
         </p>
       </div>
 

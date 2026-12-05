@@ -51,7 +51,7 @@ export default function PlanTripV2() {
 
         <section className={`${PAD} flex flex-col gap-6 pb-14`}>
           <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">How far is it from XTSY?</h2>
-          <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-mute">Typical road times from XTSY Travellers Hostel in New Shillong Township. Anything over about three hours each way needs a night nearby, which the XTSY desk books with trusted partners.</p>
+          <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-mute">Typical road times from XTSY Travellers Hostel in New Shillong Township. Anything over about three hours each way needs a night nearby, which comes included on an XTSY tour.</p>
           <div className="overflow-hidden rounded-[24px] bg-white">
             {rows.map(({ p, leg }) => (
               <div key={p.id} className="grid grid-cols-[1.4fr_1fr_1fr] gap-3 border-t border-xt-cream px-5 py-3.5 text-[15px] first:border-t-0 sm:px-7">

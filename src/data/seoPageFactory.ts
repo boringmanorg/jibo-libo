@@ -126,7 +126,7 @@ const thingsToDoSection = (destination: string, activity?: string): SEOSection =
         `Guided ${slugToLabel(activity).toLowerCase()} with ${regionFor(destination)?.guides ?? 'local Khasi guides'}`,
         `Half-day and full-day options available`,
         `Equipment rental and transport included`,
-        regionFor(destination) ? `Arranged by the XTSY desk with trusted local partners` : `Bookable directly from XTSY Travellers Hostel`,
+        regionFor(destination) ? `Included on XTSY tours to the region` : `Bookable directly from XTSY Travellers Hostel`,
       ],
     };
   }
@@ -134,7 +134,7 @@ const thingsToDoSection = (destination: string, activity?: string): SEOSection =
   if (region) {
     return {
       heading: `Things to Do in ${slugToLabel(destination)}`,
-      content: `${slugToLabel(destination)} is in ${region.state}. These are the region's best-known experiences; the XTSY desk arranges partner stays, cabs and local guides for them on WhatsApp.`,
+      content: `${slugToLabel(destination)} is in ${region.state}. These are the region's best-known experiences; XTSY tours to the region include hotels, cabs and local guides; ask on WhatsApp.`,
       listItems: region.highlights,
     };
   }
@@ -181,7 +181,7 @@ const faqsForDestination = (destination: string): SEOFaq[] => {
     { question: `What is the best time to visit ${label}?`, answer: `October to April offers the clearest weather. Monsoon (Jun–Sep) is dramatic for waterfalls but expect heavy rain.` },
     { question: `How many days are enough for ${label}?`, answer: `Most travellers spend 3–5 days exploring ${label} and surrounding attractions. XTSY can craft a custom itinerary on WhatsApp.` },
     { question: `Is ${label} safe for solo and female travellers?`, answer: `${label} is generally welcoming to solo and female travellers; take normal precautions and check local advisories before travel. In Shillong, XTSY has a women-only dorm and 24/7 reception.` },
-    { question: `How do I book a stay near ${label}?`, answer: regionFor(destination) ? `XTSY's own hostel is in New Shillong Township, Meghalaya. For ${label}, message the XTSY desk on WhatsApp at +91 88373 17070 and we book a trusted partner stay for you.` : `Message us on WhatsApp at +91 88373 17070 for availability and the direct rate. XTSY Travellers Hostel in New Shillong Township has 24/7 check-in.` },
+    { question: `How do I book a stay near ${label}?`, answer: regionFor(destination) ? `XTSY's own hostel is in New Shillong Township, Meghalaya. For ${label}, XTSY has no stay there; ask the XTSY desk on WhatsApp at +91 88373 17070 about a tour with hotels included.` : `Message us on WhatsApp at +91 88373 17070 for availability and the direct rate. XTSY Travellers Hostel in New Shillong Township has 24/7 check-in.` },
     ...(regionFor(destination) ? [] : [{ question: `What do guests say about staying with XTSY near ${label}?`, answer: `XTSY Travellers Hostel is rated highly across Google, MakeMyTrip, Goibibo and Agoda. Guests repeatedly praise the spotless dorms, friendly staff, great food at TAB Bistro and a genuine international backpacker vibe — "one of the best dormitories near Shillong".` },
     { question: `Where will I sleep — what rooms does XTSY have near ${label}?`, answer: `Choose 4, 6 and 8-bed mixed dorms, female-only dorms, private rooms, or Experience by XTSY, India's Most Romantic Couple En-suite. Every bed has a locker, reading light and charging point. Dorms from ₹450, glass suite for couples and content creators.` }]),
   ];
@@ -191,7 +191,7 @@ const faqsForRoute = (from: string, to: string): SEOFaq[] => regionFor(to) ? [
   { question: `How do I get from ${slugToLabel(from)} to ${slugToLabel(to)}?`, answer: `${slugToLabel(to)} is in ${regionFor(to)!.state}. ${regionFor(to)!.reach.content}` },
   { question: `Is ${slugToLabel(to)} reached via Guwahati and Shillong?`, answer: `Not usually. ${regionFor(to)!.reach.list[0]}. Shillong is only on the way if you are combining ${slugToLabel(to)} with a Meghalaya trip.` },
   { question: `Do I need a permit for ${slugToLabel(to)}?`, answer: regionFor(to)!.permit ?? `Indian visitors do not need an inner-line permit for ${slugToLabel(to)}.` },
-  { question: `Can XTSY arrange the trip to ${slugToLabel(to)}?`, answer: `Yes. XTSY's own hostel is in New Shillong Township, Meghalaya; for ${slugToLabel(to)} the XTSY desk books trusted partner stays and cabs on WhatsApp +91 88373 17070.` },
+  { question: `Can XTSY arrange the trip to ${slugToLabel(to)}?`, answer: `Yes. XTSY's own hostel is in New Shillong Township, Meghalaya; for ${slugToLabel(to)}, XTSY tours include hotels and cabs; ask on WhatsApp +91 88373 17070.` },
 ] : [
   { question: `What is the best budget-friendly way from ${slugToLabel(from)} to ${slugToLabel(to)}?`, answer: `The most cost-effective combo is a flight to Guwahati followed by a shared sumo (₹400–₹600/seat) from Paltan Bazaar to ${slugToLabel(to)}.` },
   { question: `How long does the journey from ${slugToLabel(from)} to ${slugToLabel(to)} take?`, answer: `Total travel time is typically 5–8 hours: a 2–3 hour flight to Guwahati, then 3–4 hours by road to ${slugToLabel(to)}.` },
@@ -213,7 +213,7 @@ const faqsForLastMinute = (city: string): SEOFaq[] => city === 'shnonpedeng' ? [
   { question: 'Does XTSY have its own stay in Shnonpedeng?', answer: 'Yes. Shnonpedeng Riverside Camping by XTSY is a currently held XTSY property. Contact the desk on WhatsApp +91 88373 17070 to confirm availability.' },
   { question: 'Can I book a same-day stay in Shnonpedeng through XTSY?', answer: 'Message the desk with your arrival time. Availability and rates are confirmed on WhatsApp before you travel.' },
 ] : city !== 'shillong' ? [
-  { question: `Does XTSY have its own stay in ${slugToLabel(city)}?`, answer: `XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. For other destinations, including ${slugToLabel(city)}, the XTSY desk can look for a partner stay on WhatsApp +91 88373 17070, subject to availability.` },
+  { question: `Does XTSY have its own stay in ${slugToLabel(city)}?`, answer: `XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. For other destinations, including ${slugToLabel(city)}, XTSY has no stay; ask the desk on WhatsApp +91 88373 17070 about a tour with hotels included.` },
   { question: `Can I book a same-day stay in ${slugToLabel(city)} through XTSY?`, answer: `Message the desk with your arrival time. Partner availability and rates are confirmed on WhatsApp before you travel.` },
 ] : [
   { question: `Can I book a stay in ${slugToLabel(city)} for tonight?`, answer: `Yes — XTSY accepts same-day bookings via WhatsApp at +91 88373 17070. Subject to availability.` },
@@ -300,7 +300,7 @@ export function buildRoutePage(slug: string): SEOPageData {
     ctaText: 'Book Stay on Arrival',
     ctaLink: BOOKING_URL,
     keywords: [`${fromLabel} to ${toLabel}`, `how to reach ${toLabel}`, `${toLabel} travel`, 'northeast india travel'],
-    quickAnswer: regionFor(to) ? `${toLabel} is in ${regionFor(to)!.state}. ${regionFor(to)!.reach.list[0]}. The XTSY desk can book partner stays and cabs on WhatsApp.` : `Fastest route: Fly to Guwahati (GAU), then drive 3–4 hrs to ${toLabel}. Total time ~5–8 hrs. Book your ${toLabel} stay at XTSY and share your arrival time with the desk.`,
+    quickAnswer: regionFor(to) ? `${toLabel} is in ${regionFor(to)!.state}. ${regionFor(to)!.reach.list[0]}. XTSY tours there include hotels and cabs; ask on WhatsApp.` : `Fastest route: Fly to Guwahati (GAU), then drive 3–4 hrs to ${toLabel}. Total time ~5–8 hrs. Book your ${toLabel} stay at XTSY and share your arrival time with the desk.`,
   });
 }
 
@@ -374,20 +374,20 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
   const away = !!inst.city && inst.city !== 'shillong';
   const intent = slug.replace(`-${inst.slug}`, '').replace(/-near$/, '');
   const intentLabel = slugToLabel(intent);
-  const title = seoTitle(`${intentLabel} ${inst.name}`);
-  const metaDescription = `${intentLabel} ${inst.name} — verified, budget-friendly with 24/7 check-in. Ideal for ${inst.type === 'medical' ? 'patient attendants and visitors' : 'students, parents and visitors'}. Instant WhatsApp booking.`;
+  const title = seoTitle(`${intentLabel} near ${inst.name}`);
+  const metaDescription = `${intentLabel} near ${inst.name}, with 24/7 check-in. Ideal for ${inst.type === 'medical' ? 'patient attendants and visitors' : 'students, parents and visitors'}. Instant WhatsApp booking.`;
 
   return buildPage({
     slug,
     category: inst.type === 'medical' ? 'hospitals' : 'accommodation',
     title,
     metaDescription,
-    h1: `${intentLabel} ${inst.name}`,
-    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY does not have its own stay there — our currently held properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. The XTSY desk can book a trusted partner stay near ${inst.name} on WhatsApp.` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted stay nearby — with 24/7 check-in, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
+    h1: `${intentLabel} near ${inst.name}`,
+    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY does not have its own stay there — our currently held properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no stay near ${inst.name}.` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted stay nearby — with 24/7 check-in, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
     sections: [
       {
         heading: away ? `Getting to ${inst.name}` : `Distance & Transport from XTSY to ${inst.name}`,
-        content: away ? `${inst.name} is in ${slugToLabel(inst.city!)}, not Shillong. The XTSY desk can arrange a partner stay and cab near the campus.` : `XTSY is on Mawdiangdiang Road, New Shillong Township, with easy taxi/cab access to ${inst.name}. Local rates: ₹150–₹300 one-way. The XTSY desk can book a cab.`,
+        content: away ? `${inst.name} is in ${slugToLabel(inst.city!)}, not Shillong. XTSY has no stay near the campus.` : `XTSY is on Mawdiangdiang Road, New Shillong Township, with easy taxi/cab access to ${inst.name}. Local rates: ₹150–₹300 one-way. The XTSY desk can book a cab.`,
         listItems: [
           'Shared taxis run frequently to all major Shillong landmarks',
           'Reception staff can pre-book a cab with prior notice',
@@ -404,7 +404,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
     ctaText: 'Book on WhatsApp',
     ctaLink: `https://wa.me/918837317070?text=Hi, I need a stay near ${inst.name}`,
     keywords: [`stay near ${inst.name}`, `${inst.name} accommodation`, `hostel near ${inst.name}`, inst.type === 'medical' ? 'patient attendant stay shillong' : 'student stay shillong'],
-    quickAnswer: away ? `XTSY has no own stay near ${inst.name}; its currently held properties are in New Shillong Township and Shnonpedeng, Meghalaya. The XTSY desk books partner stays near ${inst.name} on WhatsApp +91 88373 17070.` : `XTSY Travellers Hostel is the most trusted stay near ${inst.name}, offering 24/7 check-in, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
+    quickAnswer: away ? `XTSY has no own stay near ${inst.name}; its currently held properties are in New Shillong Township and Shnonpedeng, Meghalaya. XTSY has no stay near ${inst.name}.` : `XTSY Travellers Hostel is the most trusted stay near ${inst.name}, offering 24/7 check-in, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
   });
 }
 
@@ -594,13 +594,13 @@ const groupHighlightsSection = (scope: string, intent: string): SEOSection => {
   return {
     heading: `Why XTSY for ${slugToLabel(intent)} in ${scope}`,
     content: region
-      ? `XTSY's own property is in New Shillong Township, Meghalaya. For ${scope} in ${region.state}, the XTSY desk plans the trip and books trusted local partners for stays, transport and guides, and stays your single point of contact.`
+      ? `XTSY's own property is in New Shillong Township, Meghalaya. For ${scope} in ${region.state}, XTSY plans the trip with hotels, transport and guides included, and stays your single point of contact.`
       : `XTSY is based in New Shillong Township and plans trips across Meghalaya, with stays, transport and guides arranged by the XTSY desk.`,
     listItems: [
       couple ? `Paced for couples, with private transport` : `Group sizes quoted on request (friends, family, college, corporate)`,
       `Single point of contact on WhatsApp throughout the trip`,
       region?.permit ? `Permit help: ${region.permit}` : `No inner-line permit needed for Indian visitors to Meghalaya`,
-      `Partner homestays, guesthouses and hotels chosen for the route`,
+      `Hotels chosen for the route, included in the package`,
       `Experiences with ${region?.guides ?? 'local Khasi, Jaintia and Garo guides'}`,
       `On-trip WhatsApp support`,
     ],
@@ -623,10 +623,10 @@ const corporateInclusionsSection = (scope: string): SEOSection => ({
 const workationInclusionsSection = (scope: string): SEOSection => ({
   heading: `What's Included in a Workation Stay in ${scope}`,
   content: regionFor(scope)
-    ? `XTSY's own property is in New Shillong Township, Meghalaya. For a long stay in ${scope}, the XTSY desk looks for partner stays with reliable WiFi and confirms what is included before you book.`
+    ? `XTSY's own property is in New Shillong Township, Meghalaya. XTSY has no stay elsewhere in ${scope}; long stays are at the hostel in New Shillong Township.`
     : `Long stays at XTSY Travellers Hostel in New Shillong Township come with WiFi and space to work; weekly and monthly rates are quoted on WhatsApp.`,
   listItems: regionFor(scope) ? [
-    `Partner stays checked for WiFi and a workspace before you book`,
+    `Long stays at XTSY Travellers Hostel, New Shillong Township`,
     `Weekly or monthly rates quoted on WhatsApp`,
     `Single point of contact at the XTSY desk`,
   ] : [

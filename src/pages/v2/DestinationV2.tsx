@@ -43,7 +43,7 @@ function BookingCTA({ destination, placement }: { destination: MeghalayaDestinat
     <section aria-label={`Book your stay near ${destination.name}`} className="xt-reveal flex flex-col gap-4 rounded-[24px] bg-xt-slate p-7 text-xt-paper md:flex-row md:items-center md:justify-between">
       <div className="flex flex-col gap-2">
         <h2 className="m-0 text-[20px] font-extrabold">Stay nearby: XTSY Travellers Hostel, New Shillong</h2>
-        <p className="m-0 max-w-2xl text-[15px] leading-relaxed text-xt-fog">{anchor}. Dorm beds, private rooms and Experience by XTSY — a well-rated base for exploring {destination.name} and the rest of {destination.region}. For nights away, we book trusted partner stays and transport.</p>
+        <p className="m-0 max-w-2xl text-[15px] leading-relaxed text-xt-fog">{anchor}. Dorm beds, private rooms and Experience by XTSY — a well-rated base for exploring {destination.name} and the rest of {destination.region}. For nights away, XTSY tours include hotels and transport.</p>
       </div>
       <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row">
         <Link to={BOOKING_URL} onClick={() => handleClick('availability_check')} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Book a bed at XTSY</Link>
@@ -76,7 +76,7 @@ export default function DestinationV2() {
     { q: `How do I reach ${destination.name} from Shillong?`, a: destination.howToReach },
     { q: `What are the top things to do at ${destination.name}?`, a: `Popular things to do at ${destination.name} include ${topThings}. ${destination.shortDescription}` },
     ...(destination.extraFaqs ?? []),
-    { q: `Where can I stay near ${destination.name}?`, a: `XTSY Travellers Hostel in New Shillong Township is a well-placed base for exploring ${destination.name} and the rest of ${destination.region}, with dorms from ${inr(lowestDormPrice())}/night and curated Meghalaya tours that cover the region's top sights. Outside New Shillong, XTSY arranges stays and transport through trusted travel partners.` },
+    { q: `Where can I stay near ${destination.name}?`, a: `XTSY Travellers Hostel in New Shillong Township is a well-placed base for exploring ${destination.name} and the rest of ${destination.region}, with dorms from ${inr(lowestDormPrice())}/night and curated Meghalaya tours that cover the region's top sights. Outside New Shillong, XTSY tours include hotels and transport.` },
   ].map((f) => ({ q: f.q, a: livePrice(f.a) }));
 
   const faqSchema = {
@@ -323,7 +323,7 @@ export default function DestinationV2() {
               </div>
               <div className="flex flex-col gap-3 rounded-[24px] bg-white p-7">
                 <h3 className="m-0 text-[20px] font-extrabold">Stay nearby</h3>
-                <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Base yourself at XTSY in New Shillong (dorm beds from {inr(lowestDormPrice())}). For nights away, we book trusted partner stays and transport.</p>
+                <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Base yourself at XTSY in New Shillong (dorm beds from {inr(lowestDormPrice())}). For nights away, XTSY tours include hotels and transport.</p>
                 <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Book your XTSY stay</Link>
               </div>
             </div>

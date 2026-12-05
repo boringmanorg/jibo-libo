@@ -103,7 +103,7 @@ function dayTrips(places: Place[], camping: boolean): PlanDay[] {
     if (first.id === 'nongriat') stops.unshift('Leave XTSY by 6 AM for the Tyrna trailhead');
     if (camp) {
       campUsed = true;
-      days.push({ n: 0, title: `${CLUSTERS[clusterId].name}: river day and camp night`, stops: [...stops, 'Bonfire night at the partner riverside camp (booked by XTSY)'], driveHours: r1(drive), km, overnight: 'Partner riverside camp, Dawki (booked by XTSY)', atXtsy: false });
+      days.push({ n: 0, title: `${CLUSTERS[clusterId].name}: river day and camp night`, stops: [...stops, 'Bonfire night at Shnonpedeng Riverside Camping by XTSY'], driveHours: r1(drive), km, overnight: 'Shnonpedeng Riverside Camping by XTSY', atXtsy: false });
       {
         days.push({ n: 0, title: 'River morning, back to the pines', stops: ['Sunrise on the Umngot and breakfast at camp', `Drive back to XTSY (~${fmtH(back.hours)})`, 'Dinner at TAB Bistro by XTSY'], driveHours: back.hours, km: back.km, overnight: XTSY_STAY, atXtsy: true });
       }
@@ -126,9 +126,9 @@ function dayTrips(places: Place[], camping: boolean): PlanDay[] {
 function stayName(clusterId: ClusterId, at: Point): string {
   if (clusterId === 'garo') {
     const d = (h: 'tura' | 'baghmara') => Math.hypot(at.lat - HUBS[h].lat, at.lng - HUBS[h].lng);
-    return `Partner guesthouse in ${d('tura') < d('baghmara') ? 'Tura' : 'Baghmara'} (booked by XTSY)`;
+    return `Hotel in ${d('tura') < d('baghmara') ? 'Tura' : 'Baghmara'} (included on XTSY tours)`;
   }
-  if (clusterId === 'tawang') return at.lat > 27.45 ? 'Partner stay in Tawang (booked by XTSY)' : 'Partner stay in Dirang (booked by XTSY)';
+  if (clusterId === 'tawang') return at.lat > 27.45 ? 'Hotel in Tawang (included on XTSY tours)' : 'Hotel in Dirang (included on XTSY tours)';
   return CLUSTERS[clusterId].stay;
 }
 
@@ -140,7 +140,7 @@ function sleepPoint(clusterId: ClusterId, at: Point): Point {
   return pointOfHub(h);
 }
 
-/** Days inside a far cluster, sleeping at the cluster's partner stay. */
+/** Days inside a far cluster, sleeping at a hotel in the cluster. */
 function farDays(clusterId: ClusterId, places: Place[], entry: Point): { days: PlanDay[]; end: Point } {
   const days: PlanDay[] = [];
   const left = [...places];
@@ -182,7 +182,7 @@ function transfer(from: Point, to: Point, overnight: string, toLabel: string, ma
   const segText = (segs: Leg['segs']) => segs.map((x) => (x.flight ? `Fly ${x.from.replace(' airport', '')} → ${x.to} (allow ~${fmtH(x.hours)} with airport time)` : `Drive ${x.from} → ${x.to} (~${fmtH(x.hours)})`));
   const midName = mid.replace(' airport', '');
   return [
-    { n: 0, title: `${from.label} → ${midName}`, stops: [...segText(leg.segs.slice(0, bestIdx + 1)), `Night in ${midName} to break the journey`], driveHours: firstH, km: firstKm, overnight: `Partner stay in ${midName} (booked by XTSY)`, atXtsy: false },
+    { n: 0, title: `${from.label} → ${midName}`, stops: [...segText(leg.segs.slice(0, bestIdx + 1)), `Night in ${midName} to break the journey`], driveHours: firstH, km: firstKm, overnight: `Hotel in ${midName} (included on XTSY tours)`, atXtsy: false },
     { n: 0, title: `${midName} → ${toLabel}`, stops: segText(leg.segs.slice(bestIdx + 1)), driveHours: r1(leg.hours - firstH), km: leg.km - firstKm, overnight, atXtsy },
   ];
 }
@@ -352,7 +352,7 @@ export function buildPlan(input: PlanInput): Plan {
   const longest = days.reduce((m, d) => Math.max(m, d.driveHours), 0);
   if (longest >= 8) notes.push(`Your longest day has ~${fmtH(longest)} on the road; hill roads are slow, so start at dawn.`);
   if (monsoon) notes.push('Monsoon trip: expect heavy rain and occasional landslides; keep plans flexible.');
-  if (input.styles.includes('pets')) notes.push('Pets: cats and birds are most welcome at XTSY; dogs depend on breed and size — ask the desk about any extra charges. Partner stays elsewhere have their own pet rules.');
+  if (input.styles.includes('pets')) notes.push('Pets: cats and birds are most welcome at XTSY; dogs depend on breed and size — ask the desk about any extra charges. Hotels elsewhere have their own pet rules.');
 
   return {
     input: { ...input, days: target, placeIds: places.map((p) => p.id) },

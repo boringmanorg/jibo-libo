@@ -6,7 +6,7 @@
  *   traveller's dates, group size and hotel category. Cards and pages show "Price on request"
  *   and an Enquire / Get a quote button instead of a per-person price.
  * - XTSY's own property is only in New Shillong Township; on these tours stays, vehicles and
- *   local guides are arranged through trusted travel partners, XTSY is the single contact.
+ *   local guides are included, XTSY is the single contact.
  * - Listing order across the site puts Meghalaya and Northeast tours first; these follow
  *   (see sortToursForDisplay in travelData.ts).
  */
@@ -15,7 +15,7 @@ import type { TourPackage, ItineraryDay } from './travelData';
 const ON_REQUEST = 'On request';
 
 const PARTNER_INCLUSIONS = [
-  'Stays on twin sharing through trusted travel partners',
+  'Hotel stays on twin sharing',
   'Private vehicle with driver for the whole route',
   'Sightseeing as per the itinerary',
   'Daily breakfast',
@@ -37,7 +37,7 @@ const faqs = (best: string, extra: { q: string; a: string }[] = []) => [
   },
   {
     q: 'Who runs the trip on the ground?',
-    a: "XTSY's own property is in New Shillong Township, Meghalaya. On this tour, stays, vehicles and local guides are arranged through trusted travel partners, with XTSY as your single point of contact.",
+    a: "XTSY's own property is in New Shillong Township, Meghalaya. On this tour, hotels, vehicles and local guides are included, with XTSY as your single point of contact.",
   },
   { q: 'When is the best time to go?', a: best },
   { q: 'Can the itinerary be changed?', a: 'Yes. Every trip is private, so days, stays and pace can be adjusted to suit you.' },
