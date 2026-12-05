@@ -268,6 +268,9 @@ describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026
     expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/stays');
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     expect(ALL_SEO_PAGES.filter((p) => /homestay/.test(p.slug)).map((p) => p.slug)).toEqual([]);
+  });
+});
+
 describe('New Shillong cluster (owner, 5 Dec 2026)', () => {
   it('builds every page from a sourced place record, with no homestay offer and honest distances', async () => {
     const { NEW_SHILLONG_PAGES, NS_PLACES } = await import('@/data/newShillong');
