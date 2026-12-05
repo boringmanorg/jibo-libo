@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-TInqnkcw.js",
-      "totalBytes": 959011,
-      "mappedBytes": 959011,
+      "bundleName": ".output/public/assets/guidePageData-gM7sPm2V.js",
+      "totalBytes": 962784,
+      "mappedBytes": 962784,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -15,7 +15,7 @@
           "size": 26759
         },
         "../../../src/data/newShillong.ts": {
-          "size": 18680
+          "size": 22389
         },
         "../../../src/data/seoPagesExpansion.ts": {
           "size": 82955
@@ -36,7 +36,7 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37363
+          "size": 37370
         },
         "../../../scripts/generate-seo-slugs.ts": {
           "size": 6321
@@ -60,7 +60,7 @@
           "size": 16
         },
         "../../../src/data/seoPagesNortheastExpansion.ts": {
-          "size": 246
+          "size": 253
         },
         "../../../src/data/seoPagesDining.ts": {
           "size": 21982
@@ -93,7 +93,7 @@
           "size": 10502
         },
         "../../../src/data/seoServiceCoverage.ts": {
-          "size": 1831
+          "size": 1881
         },
         "../../../src/data/seoIndexPolicy.ts": {
           "size": 300
