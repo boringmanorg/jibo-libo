@@ -37,7 +37,7 @@ const RETIRED: Record<string, string> = {
   '/franchise/login': '/',
   '/guest-portal': '/',
   '/group-bookings-meghalaya': '/stays/group-bookings-meghalaya',
-  '/homestays-in-shillong': '/stays/homestays-in-shillong',
+  '/homestays-in-shillong': '/stays',
   '/hostel-near-me': '/stays/hostel-near-me',
   '/hotels-in-shillong': '/stays/hotels-in-shillong',
   '/luxury-glamping-shillong': '/stays/luxury-glamping-shillong',

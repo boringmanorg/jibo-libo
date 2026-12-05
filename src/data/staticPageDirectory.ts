@@ -106,11 +106,7 @@ export const STATIC_PAGE_DIRECTORY = [
     "title": "Hidden Places in Meghalaya Tourists Miss | XTSY",
     "description": "Lesser-known Meghalaya spots beyond Cherrapunji and Dawki: quiet waterfalls, canyons, village trails and viewpoints, with how to reach each from Shillong."
   },
-  {
-    "path": "/stays/homestays-in-shillong",
-    "title": "Homestays in Shillong: Options & Prices | XTSY",
-    "description": "Compare homestays in Shillong with hostel and hotel stays on price, privacy and location, plus what a Rs 450 dorm bed at XTSY includes for solo travellers."
-  },
+  
   {
     "path": "/stays/hostel-near-me",
     "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",

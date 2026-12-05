@@ -161,7 +161,7 @@ const intentStayTarget = (stay: string, city: string): string => {
   if (city !== 'shillong') return INTENT_STAY_DESTINATIONS[city] ?? '/destinations';
   if (stay === 'hostel' || stay === 'budget-stay') return '/stays/budget-hostels-shillong';
   if (stay === 'hotel') return '/stays/hotels-in-shillong';
-  if (stay === 'homestay' || stay === 'guesthouse') return '/stays/homestays-in-shillong';
+  if (stay === 'homestay' || stay === 'guesthouse') return '/stays';
   return '/stays/luxury-glamping-shillong';
 };
 const LEGACY_CHEAP_INTENT_REDIRECTS: Record<string, string> = Object.fromEntries(

@@ -105,6 +105,24 @@ export const MERGED_GUIDES: Record<string, string> = {
   'tandoor-restaurant-in-police-bazar-shillong': BISTRO,
   'tandoor-restaurant-in-laitumkhrah': BISTRO,
   'hotel-near-police-bazar': '/guides/hostel-near-police-bazar-shillong',
+  // Restaurant and catering copies merged into one page per intent (owner, 5 Dec 2026).
+  ...Object.fromEntries([
+    ['best-restaurants-shillong', ['best-place-to-eat-in-shillong', 'best-food-in-shillong', 'places-to-eat-in-shillong', 'good-restaurants-in-shillong', 'best-food-places-in-shillong', 'top-restaurants-in-shillong', 'where-to-eat-in-shillong', 'famous-restaurants-in-shillong', 'multi-cuisine-restaurant-shillong']],
+    ['best-chinese-restaurant-in-shillong', ['best-chinese-restaurant-shillong', 'chinese-food-in-shillong', 'indo-chinese-restaurant-shillong', 'noodles-in-shillong']],
+    ['pure-veg-restaurant-shillong', ['best-veg-restaurants-shillong', 'vegetarian-food-in-shillong']],
+    ['tandoor-restaurant-shillong', ['tandoori-dishes-in-shillong']],
+    ['cafes-in-shillong', ['coffee-shop-shillong', 'juices-and-shakes-shillong']],
+    ['breakfast-in-shillong', ['brunch-in-shillong']],
+    ['romantic-restaurant-shillong', ['anniversary-dinner-shillong']],
+    ['wedding-catering-services-shillong', ['wedding-catering-shillong', 'destination-wedding-catering-shillong']],
+    ['party-catering-shillong', ['birthday-party-catering-shillong', 'party-food-order-shillong']],
+    ['corporate-event-catering-shillong', ['corporate-catering-shillong', 'event-catering-shillong']],
+  ].flatMap(([to, from]) => (from as string[]).map((f) => [f, `/guides/${to}`]))),
+  'catering-services-in-shillong': '/tab-bistro/catering',
+  'bulk-food-order-shillong': '/tab-bistro/catering',
+  // No homestay pages: XTSY is not a homestay (owner, 5 Dec 2026).
+  ...Object.fromEntries(['today', 'tonight', 'this-weekend', 'tomorrow', 'last-minute', 'now'].map((t) => [`homestay-in-shillong-${t}`, STAYS])),
+  'homestay-near-shillong-airport': STAYS,
   // "-trip" twins of the Northeast itineraries, merged into the rebuilt itinerary pages (owner, 5 Dec 2026).
   '2-day-assam-trip': '/guides/2-day-assam-itinerary',
   '3-day-assam-trip': '/guides/3-day-assam-itinerary',
@@ -128,6 +146,8 @@ const timeVariantTarget = (slug: string) => { const m = slug.match(TIME_VARIANT_
 /** Other removed addresses: XTSY takes no partner-stay listing enquiries (owner, 4 Dec 2026). */
 export const REMOVED_PATHS: Record<string, string> = {
   '/stays/partner-stays': STAYS,
+  // XTSY is not a homestay and does not compete with local homestays (owner, 5 Dec 2026).
+  '/stays/homestays-in-shillong': STAYS,
 };
 
 /** All group-tour guides are retired, including variants not listed above. */

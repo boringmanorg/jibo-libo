@@ -41,7 +41,7 @@ export const CATEGORY_LABELS: Record<string, string> = {
 /** Category hub each programmatic page belongs to (breadcrumb level 2). */
 const CATEGORY_HUB: Record<string, string> = {
   hostels: '/stays/best-hostel-in-shillong', accommodation: '/stays/best-hostel-in-shillong', hotels: '/stays/hotels-in-shillong',
-  homestays: '/stays/homestays-in-shillong', glamping: '/stays/luxury-glamping-shillong', hospitals: '/stays/best-hostel-in-shillong',
+  homestays: '/stays', glamping: '/stays/luxury-glamping-shillong', hospitals: '/stays/best-hostel-in-shillong',
   workation: '/stays/workation', rentals: '/tours/xtsy-rentals', tours: '/tours', 'group-tours': '/stays/group-bookings-meghalaya',
   corporate: '/stays/group-bookings-meghalaya', 'themed-trips': '/tours', 'road-bike-trips': '/expeditions',
   restaurants: '/tab-bistro', 'food-dining': '/tab-bistro', weddings: '/tours/destination-wedding-shillong',

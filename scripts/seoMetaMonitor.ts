@@ -25,7 +25,7 @@ import path from 'path';
 // Curated top SEO routes (kept in sync with scripts/postDeploySchemaCheck.ts).
 // Inlined rather than imported so this script has no module side-effects.
 const TOP_SEO_ROUTES = [
-  '/', '/stays/best-hostel-in-shillong', '/stays/hotels-in-shillong', '/stays/homestays-in-shillong',
+  '/', '/stays/best-hostel-in-shillong', '/stays/hotels-in-shillong',
   '/stays/luxury-glamping-shillong', '/tab-bistro', '/tours/meghalaya-tour-packages',
   '/tours/meghalaya-couple-tour-package', '/tours/shillong-tour-package', '/guides/things-to-do-in-meghalaya',
   '/guides/best-time-to-visit-meghalaya', '/tours/3-day-meghalaya-itinerary', '/tours/5-day-meghalaya-itinerary',

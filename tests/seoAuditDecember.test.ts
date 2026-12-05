@@ -166,7 +166,7 @@ describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 202
 
   it('keeps the Shillong last-minute pages and the merge targets (owner kept them)', async () => {
     const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
-    for (const slug of ['homestay-in-shillong-last-minute', 'hostel-in-shillong-tonight', 'shillong-last-minute-stays', 'meghalaya-monsoon-travel-guide', 'stay-near-iim-shillong', 'stay-near-nehu', 'restaurant-near-iim-shillong']) {
+    for (const slug of ['hostel-in-shillong-tonight', 'shillong-last-minute-stays', 'meghalaya-monsoon-travel-guide', 'stay-near-iim-shillong', 'stay-near-nehu', 'restaurant-near-iim-shillong']) {
       expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBeNull();
     }
   });
@@ -255,5 +255,18 @@ describe('Northeast itinerary pages (SEO plan step 4, owner approved 5 Dec 2026)
     expect(legacyRedirectTarget('/guides/4-day-assam-trip')).toBe('/guides/4-day-assam-itinerary');
     expect(findSEOPage('2-day-manipur-itinerary')).toBeFalsy();
     expect(NE_ITINERARY_PAGES.some((p) => /sikkim|manipur/.test(p.slug))).toBe(false);
+  });
+});
+
+describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026)', () => {
+  it('redirects the copies to one page per intent and every homestay page to /stays', async () => {
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    expect(legacyRedirectTarget('/guides/where-to-eat-in-shillong')).toBe('/guides/best-restaurants-shillong');
+    expect(legacyRedirectTarget('/guides/chinese-food-in-shillong')).toBe('/guides/best-chinese-restaurant-in-shillong');
+    expect(legacyRedirectTarget('/guides/catering-services-in-shillong')).toBe('/tab-bistro/catering');
+    expect(legacyRedirectTarget('/stays/homestays-in-shillong')).toBe('/stays');
+    expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/stays');
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    expect(ALL_SEO_PAGES.filter((p) => /homestay/.test(p.slug)).map((p) => p.slug)).toEqual([]);
   });
 });

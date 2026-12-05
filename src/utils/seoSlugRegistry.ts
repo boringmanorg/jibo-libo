@@ -56,7 +56,6 @@ export const STATIC_ROUTES: ReadonlyArray<string> = [
   '/stays/best-hostel-in-shillong',
   '/stays/budget-hostels-shillong',
   '/stays/hotels-in-shillong',
-  '/stays/homestays-in-shillong',
   '/stays/luxury-glamping-shillong',
   '/tours/destination-wedding-shillong',
   '/tab-bistro',

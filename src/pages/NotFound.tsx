@@ -20,7 +20,6 @@ interface NotFoundProps {
 const QUICK_LINKS: { label: string; to: string; keywords: string }[] = [
   { label: "Best Hostel in Shillong", to: "/stays/best-hostel-in-shillong", keywords: "hostel stay backpacker budget dorm shillong" },
   { label: "Hotels in Shillong", to: "/stays/hotels-in-shillong", keywords: "hotel stay rooms shillong" },
-  { label: "Homestays in Shillong", to: "/stays/homestays-in-shillong", keywords: "homestay stay shillong" },
   { label: "Luxury Glamping", to: "/stays/luxury-glamping-shillong", keywords: "glamping luxury camp tent shillong" },
   { label: "Meghalaya Tour Packages", to: "/tours/meghalaya-tour-packages", keywords: "tour package trip holiday meghalaya" },
   { label: "Couple Tour Package", to: "/tours/meghalaya-couple-tour-package", keywords: "couple honeymoon romantic tour package" },
