@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-D5JgySzs.js",
-      "totalBytes": 957686,
-      "mappedBytes": 957686,
+      "bundleName": ".output/public/assets/guidePageData-TInqnkcw.js",
+      "totalBytes": 959011,
+      "mappedBytes": 959011,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -15,7 +15,7 @@
           "size": 26759
         },
         "../../../src/data/newShillong.ts": {
-          "size": 17355
+          "size": 18680
         },
         "../../../src/data/seoPagesExpansion.ts": {
           "size": 82955
