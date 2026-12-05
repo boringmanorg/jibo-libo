@@ -223,6 +223,11 @@ describe('no founder or director is named; XTSY Ventures is the brand owner and 
     expect(OPERATING_MODEL).toMatch(/TAB Bistro by XTSY/);
     expect(readFileSync('src/routes/(company)/about/xtsy-facts.tsx', 'utf8')).not.toMatch(/founder:/);
   });
+
+  it('footer does not carry the operating-model line (owner, 5 Dec 2026)', () => {
+    const footer = readFileSync('src/components/v2/SiteFooter.tsx', 'utf8');
+    expect(footer).not.toMatch(/commission-based|Travel by XTSY/);
+  });
 });
 
 describe('robots.txt keeps private paths closed to every indexing crawler (owner, 5 Dec 2026)', () => {
