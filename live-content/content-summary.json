@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
- "pages": 638,
- "pagesWithFindings": 5,
+ "pages": 591,
+ "pagesWithFindings": 6,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,19 +10,19 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 8265
+   "bytes": 8537
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 12794
+   "bytes": 13002
   }
  },
  "info": {
   "info:check-in time seen": {
-   "12p": 42
+   "12p": 41
   },
   "info:check-out time seen": {
-   "11a": 44,
+   "11a": 43,
    "10p": 1
   }
  },
@@ -30,9 +30,9 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/expeditions — ",
+    "/about/terms-of-service — ",
     "/about/privacy-policy — ",
-    "/about/terms-of-service — "
+    "/expeditions — "
    ]
   },
   "placeholder:coming soon": {
@@ -40,6 +40,12 @@
    "examples": [
     "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
     "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+   ]
+  },
+  "seo:description > 160 chars": {
+   "pages": 1,
+   "examples": [
+    "/about/xtsy-facts — 163: XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bist…"
    ]
   }
  }
