@@ -88,6 +88,12 @@ export const NS_PLACES: NSPlace[] = [
     facts: ['A central university established on 19 July 1973 under the North-Eastern Hill University Act, with its main campus at Mawkynroh-Umshing.'],
     sources: [{ label: 'North-Eastern Hill University (Wikipedia)', url: 'https://en.wikipedia.org/wiki/North-Eastern_Hill_University' }],
   },
+  {
+    id: 'police-bazar', name: 'Police Bazar', short: 'Police Bazar', kind: 'locality', locality: 'Shillong city centre',
+    status: 'open', roadKm: 12,
+    facts: ['Shillong\'s busy commercial centre, where most of the city\'s hotels, shops and many restaurants are.'],
+    sources: [{ label: 'Wikivoyage: Shillong', url: 'https://en.wikivoyage.org/wiki/Shillong' }],
+  },
   // Other stays named only as distance landmarks, at the owner's request (5 Dec 2026). No comparison.
   {
     id: 'windermere', name: 'Windermere Resort, Shillong', short: 'Windermere Resort', kind: 'landmark', locality: 'Shillong',
@@ -135,20 +141,20 @@ const sourcesLine = (p: NSPlace) => `Sources: ${p.sources.map((s) => s.label).jo
 
 type Page = Pick<SEOPageData, 'slug' | 'title' | 'metaDescription' | 'h1' | 'intro' | 'quickAnswer' | 'sections' | 'faqs' | 'keywords' | 'relatedSlugs' | 'ctaText' | 'ctaLink'>;
 
-const CLUSTER = ['new-shillong-township-guide', 'stay-near-iim-shillong', 'stay-near-nift-shillong', 'stay-near-neigrims', 'stay-near-neiah', 'stay-near-shillong-technology-park', 'stay-near-nielit-shillong', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'hostel-near-shillong-airport', 'restaurants-in-new-shillong-township'];
+const CLUSTER = ['new-shillong-township-guide', 'stay-near-iim-shillong', 'stay-near-nift-shillong', 'stay-near-neigrims', 'stay-near-neiah', 'stay-near-shillong-technology-park', 'stay-near-nielit-shillong', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'hostel-near-meghalaya-assembly', 'hostel-near-police-bazar-shillong', 'hostel-near-shillong-airport', 'restaurants-in-new-shillong-township'];
 const related = (self: string, extra: string[] = []) => [...extra, ...CLUSTER].filter((s, i, a) => s !== self && a.indexOf(s) === i).slice(0, 6);
 
 function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: string; answer: string }[] = []): Page {
   const near = p.roadKm && p.roadKm <= 3;
   return {
     slug,
-    title: `Stay near ${p.short}: Dorms & Rooms in New Shillong | XTSY`.length <= 60 ? `Stay near ${p.short}: Dorms & Rooms in New Shillong | XTSY` : `Stay near ${p.short} | XTSY New Shillong`,
+    title: [`Hostel near ${p.short}: Dorms & Rooms | XTSY New Shillong`, `Hostel near ${p.short} | XTSY New Shillong`, `Hostel near ${p.short} | XTSY`].find((t) => t.length <= 60)!,
     metaDescription: `XTSY Travellers Hostel is ${away(p)} (${p.locality}). Dorm beds from ${dorm()}, King Room ${king()}, TAB Bistro on site.`,
-    h1: `Stay near ${p.name}`,
-    intro: `${p.name} is in ${p.locality}. XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, is ${away(p)}${near ? ', one of the closest places to stay' : ''}. ${who}`,
+    h1: `Hostel near ${p.name}`,
+    intro: `${p.kind === 'landmark' ? '' : `${p.name} is in ${p.locality}. `}XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, is ${away(p)}${near ? ', one of the closest places to stay' : ''}. ${who}`,
     quickAnswer: `XTSY Travellers Hostel is ${away(p)}. Dorm beds from ${dorm()} and the King Room at ${king()} a night, with TAB Bistro on site and pay-at-hotel booking.`,
     sections: [
-      { heading: `About ${p.name}`, content: p.facts.join(' '), listItems: [] },
+      { heading: `About ${p.name}`, content: p.facts.length ? p.facts.join(' ') : `${p.name} is ${fmtKm(p.roadKm!)} by road from XTSY Travellers Hostel.`, listItems: [] },
       { heading: 'Staying at XTSY', content: `XTSY Travellers Hostel is XTSY's own stay, on Mawdiangdiang Road in New Shillong Township.`, listItems: [
         `Distance: ${away(p)}`,
         `Dorm beds from ${dorm()} a night, including a women-only dorm`,
@@ -160,10 +166,10 @@ function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: s
     ],
     faqs: [
       { question: `How far is XTSY from ${p.short}?`, answer: `XTSY Travellers Hostel is ${away(p)}. Taxis in Shillong are not metered, so agree the fare first.` },
-      { question: `Where is ${p.name}?`, answer: `${p.locality}${p.address ? ` (${p.address})` : ''}.` },
+      ...(p.kind === 'landmark' ? [] : [{ question: `Where is ${p.name}?`, answer: `${p.locality}${p.address ? ` (${p.address})` : ''}.` }]),
       ...extraFaq,
     ],
-    keywords: [`stay near ${p.short.toLowerCase()}`, `hostel near ${p.short.toLowerCase()}`, `rooms near ${p.short.toLowerCase()}`, 'new shillong township stay'],
+    keywords: [`hostel near ${p.short.toLowerCase()}`, `stay near ${p.short.toLowerCase()}`, `rooms near ${p.short.toLowerCase()}`, 'new shillong township stay'],
     relatedSlugs: related(slug),
     ctaText: 'Check rooms and book', ctaLink: BOOKING_URL,
   };
@@ -210,7 +216,7 @@ export const NEW_SHILLONG_PAGES: Page[] = [
       { heading: 'Open now', content: 'Institutions running in the township today.', listItems: [P.iim, P.nift, P['tech-park'], P.nielit, P['mlcu-sti'], P.neigrihms, P.neiah].map((p) => `${p.name} (${p.locality}): ${p.facts[0]}`) },
       { heading: 'Being built and planned', content: 'Government projects, with their status as reported.', listItems: [P.assembly, P.secretariat, P['knowledge-city']].map((p) => `${p.name} — ${p.status}: ${p.facts.join(' ')}`) },
       { heading: 'Distances from XTSY by road', content: 'Road distances from XTSY Travellers Hostel on Mawdiangdiang Road; allow extra time in traffic and rain.', listItems: [
-        ...[...NS_PLACES.filter((p) => p.roadKm), { name: 'Police Bazar', roadKm: POLICE_BAZAR_KM } as NSPlace].sort((a, b) => a.roadKm! - b.roadKm!).map((p) => `${p.name}: ${fmtKm(p.roadKm!)}`),
+        ...NS_PLACES.filter((p) => p.roadKm).sort((a, b) => a.roadKm! - b.roadKm!).map((p) => `${p.name}: ${fmtKm(p.roadKm!)}`),
       ] },
       { heading: 'Where to stay and eat', content: `XTSY Travellers Hostel is XTSY's own stay here: dorm beds from ${dorm()}, the King Room at ${king()} and the Experience by XTSY glass suite. TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE} For stays elsewhere, the XTSY desk can help find a hotel through its accommodation network.`, listItems: [] },
       { heading: 'Sources', content: `New Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS and NEIAH official sites. Road distances confirmed by XTSY. Checked ${NS_CHECKED}.`, listItems: [] },
@@ -226,15 +232,20 @@ export const NEW_SHILLONG_PAGES: Page[] = [
     relatedSlugs: related('new-shillong-township-guide'),
     ctaText: 'Book XTSY in New Shillong', ctaLink: BOOKING_URL,
   },
-  stayPage('stay-near-iim-shillong', P.iim, 'Candidates for interviews, visiting faculty, parents and executive-education participants stay here.'),
-  stayPage('stay-near-nift-shillong', P.nift, 'Parents on admission and convocation days, jury members and visiting designers stay here.'),
-  stayPage('stay-near-neigrims', P.neigrihms, 'Families visiting the hospital and medical conference delegates stay here.', [{ question: 'Is NEIGRIHMS emergency open at night?', answer: 'Yes. NEIGRIHMS runs its emergency unit 24x7, according to the institute.' }]),
-  stayPage('stay-near-neiah', P.neiah, 'Visitors to the Ayurveda and Homoeopathy hospital and its OPD stay here.'),
-  stayPage('stay-near-mlcu-shillong', P.mlcu, 'Parents, exam candidates and visiting faculty stay here.'),
-  stayPage('stay-near-nielit-shillong', P.nielit, 'Students on short courses, exam candidates and visiting trainers stay here.'),
-  stayPage('stay-near-shillong-technology-park', P['tech-park'], 'Visiting engineers, clients and new joiners at the IT park stay here; the hostel has stable business internet.'),
+  stayPage('stay-near-iim-shillong', P.iim, 'Useful for candidates for interviews, visiting faculty, parents and executive-education participants.'),
+  stayPage('stay-near-nift-shillong', P.nift, 'Useful for parents on admission and convocation days, jury members and visiting designers.'),
+  stayPage('stay-near-neigrims', P.neigrihms, 'Useful for families visiting the hospital and medical conference delegates.', [{ question: 'Is NEIGRIHMS emergency open at night?', answer: 'Yes. NEIGRIHMS runs its emergency unit 24x7, according to the institute.' }]),
+  stayPage('stay-near-neiah', P.neiah, 'Useful for visitors to the Ayurveda and Homoeopathy hospital and its OPD.'),
+  stayPage('stay-near-mlcu-shillong', P.mlcu, 'Useful for parents, exam candidates and visiting faculty.'),
+  stayPage('stay-near-nielit-shillong', P.nielit, 'Useful for students on short courses, exam candidates and visiting trainers.'),
+  stayPage('stay-near-shillong-technology-park', P['tech-park'], 'Useful for visiting engineers, clients and new joiners at the IT park; the hostel has stable business internet.'),
   stayPage('stay-near-nehu', P.nehu, 'For NEHU visits, XTSY is a quieter base on the New Shillong side of the city.'),
   stayPage('stay-near-laitumkhrah-shillong', P.laitumkhrah, 'For college visits in Laitumkhrah, XTSY is a quieter base on the New Shillong side.'),
+  stayPage('hostel-near-meghalaya-assembly', P.assembly, 'Useful for officials, journalists and contractors working around the new Assembly and Secretariat sites.'),
+  stayPage('hostel-near-mlcu-sti-hub', P['mlcu-sti'], 'Useful for fellows, trainers and visitors to the hub.'),
+  stayPage('hostel-near-police-bazar-shillong', P['police-bazar'], 'XTSY is away from the city-centre traffic, on the quieter New Shillong side.'),
+  stayPage('hostel-near-windermere-resort-shillong', P.windermere, 'XTSY Travellers Hostel offers dorm beds, a women-only dorm and private rooms on the New Shillong side.'),
+  stayPage('hostel-near-zostel-shillong', P.zostel, 'XTSY Travellers Hostel offers dorm beds, a women-only dorm and private rooms on the New Shillong side.'),
   { ...stayPage('hostel-near-shillong-airport', P.airport, 'Shillong Airport is at Umroi, north of the city; most travellers still fly into Guwahati, which has far more flights.'),
     title: 'Hostel near Shillong Airport (Umroi): XTSY, New Shillong',
     h1: 'Hostel near Shillong Airport (Umroi)' },
@@ -245,7 +256,7 @@ export const NEW_SHILLONG_PAGES: Page[] = [
   restaurantPage('restaurant-near-mlcu-shillong', P.mlcu),
 ];
 
-export const NEW_SHILLONG_NEW_SLUGS = ['new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'stay-near-nielit-shillong', 'stay-near-shillong-technology-park'];
+export const NEW_SHILLONG_NEW_SLUGS = ['new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'stay-near-nielit-shillong', 'stay-near-shillong-technology-park', 'hostel-near-meghalaya-assembly', 'hostel-near-mlcu-sti-hub', 'hostel-near-windermere-resort-shillong', 'hostel-near-zostel-shillong'];
 export const NEW_SHILLONG_NEW_PAGES: SEOPageData[] = NEW_SHILLONG_PAGES.filter((p) => NEW_SHILLONG_NEW_SLUGS.includes(p.slug)).map((p) => ({
   ...p, category: 'accommodation', schemaType: 'Article',
 }) as SEOPageData);

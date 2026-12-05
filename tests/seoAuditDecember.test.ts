@@ -108,7 +108,8 @@ describe('no other hostels are named on the site', () => {
   // Owner, 5 Dec 2026: Zostel Shillong may be named as a distance landmark in the New Shillong guide, never in a comparison page.
   it('has no Zion, Zostel, Isabella or Stargaze Hostel page, mention or sitemap entry; old addresses redirect (owner, 4 Dec 2026)', async () => {
     for (const f of ['src/data/seoPagesExpansion.ts', 'src/data/seoPagesOverridesBottom50.ts', 'public/sitemap-hostel.xml', 'public/search-pages.json', 'public/seo-slim-map.json', 'scripts/generateSEOInlineScript.ts', 'scripts/generate-sitemaps.ts']) {
-      expect(readFileSync(f, 'utf8'), f).not.toMatch(/zion|zostel|isabella|stargaze[ -]hostel/i);
+      // The hostel-near-zostel-shillong distance page (owner, 5 Dec 2026) is the one allowed mention.
+      expect(readFileSync(f, 'utf8').replace(/"[^"]*(?:Zostel Shillong|zostel-shillong)[^"]*"/g, '').replace(/hostel-near-zostel-shillong/g, ''), f).not.toMatch(/zion|zostel|isabella|stargaze[ -]hostel/i);
     }
     const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
     for (const slug of ['zion-backpackers-vs-xtsy', 'isabella-hostel-vs-xtsy', 'stargaze-hostel-vs-xtsy']) {
