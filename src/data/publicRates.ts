@@ -28,6 +28,13 @@ export function publicUnits(siteRoomId: string): number {
   return findRoomType(ENGINE_ROOM_ID[siteRoomId] ?? siteRoomId)?.units ?? 0;
 }
 
+/** Lowest and highest nightly rate, as schema priceRange ("₹min - ₹max"); follows ZimmerStack via the rate file. */
+export function priceRange(): string {
+  const all = Object.keys(ENGINE_ROOM_ID).map(publicRate);
+  const fmt = (n: number) => `₹${n.toLocaleString('en-IN')}`;
+  return `${fmt(Math.min(...all))} - ${fmt(Math.max(...all))}`;
+}
+
 /** One phrase for how rates are quoted, wherever a price appears. */
 export const RATE_BASIS = '';
 export const RATE_BASIS_LONG = 'Rates exclude breakfast and payment gateway charges.';

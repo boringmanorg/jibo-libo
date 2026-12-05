@@ -1,4 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { priceRange } from '@/data/publicRates';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -33,7 +34,7 @@ const HostelNearMe = memo(() => {
     url: 'https://xtsy.one/hostel-near-me',
     telephone: '+918837317070',
     email: 'booking@xtsy.one',
-    priceRange: '₹450 - ₹5,400',
+    priceRange: priceRange(),
     currenciesAccepted: 'INR',
     paymentAccepted: 'Cash, UPI, Credit Card, Debit Card, Net Banking',
     image: [

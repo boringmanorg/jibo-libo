@@ -1,5 +1,6 @@
 
 import { BISTRO_GOOGLE_RATING, GOOGLE_RATING } from './brandFacts';
+import { priceRange } from './publicRates';
 import { BISTRO_BREAKFAST, BISTRO_EVENING } from './tabBistroHours';
 
 /** Owner-confirmed Google Maps pin for the gate of XTSY Travellers Hostel. */
@@ -39,7 +40,7 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   ],
   logo: "https://xtsy.one/lovable-uploads/160f683c-a41c-41fd-8bdb-700d74a7e027.png",
   telephone: "+91-8837317070",
-  priceRange: "₹450 - ₹5,400",
+  priceRange: priceRange(),
   checkinTime: "12:00",
   checkoutTime: "11:00",
   address: {
