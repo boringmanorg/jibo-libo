@@ -286,7 +286,7 @@ const hotelPages: SEOPageData[] = [
       { heading: 'Amenities for Hospital Visitors', content: 'We understand the needs of hospital visitors. XTSY offers quiet rooms, flexible check-in times, meal service, WiFi for staying connected, and a supportive staff.' },
     ],
     [
-      { question: 'How far is XTSY from NEIGRIHMS?', answer: 'XTSY is approximately 4 km from NEIGRIHMS, about a 10-minute auto-rickshaw ride costing ₹60-80.' },
+      { question: 'How far is XTSY from NEIGRIHMS?', answer: 'XTSY is 2.2 km by road from NEIGRIHMS.' },
       { question: 'Do you offer discounts for long stays?', answer: 'Yes, we offer weekly and monthly discounts for patients\' attendants. Please contact us for special rates.' },
     ],
     ['guest-house-neigrihms-shillong', 'lodge-neigrihms-shillong', 'homestay-neigrihms-shillong'],

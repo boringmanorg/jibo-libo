@@ -1,8 +1,8 @@
 /**
  * New Shillong, in full (owner, 5 Dec 2026): one record per real place from New Shillong Township out to
  * Mawpat, Laitumkhrah and Shillong Airport. Every page in this cluster is built from these records, so a
- * new place is one new entry. Facts come only from the sources named on each record; road distances are
- * OpenStreetMap (OSRM) routes from the XTSY pin (25.6025457, 91.9448902), checked 5 Dec 2026.
+ * new place is one new entry. Facts come only from the sources named on each record; road distances from
+ * XTSY Travellers Hostel were confirmed by the owner on 5 Dec 2026.
  * No homestays (owner), no stays offered outside New Shillong; the desk can help find hotels elsewhere.
  */
 import type { SEOPageData } from './seoPages';
@@ -30,33 +30,63 @@ export const NS_CHECKED = '2026-12-05';
 export const NS_PLACES: NSPlace[] = [
   {
     id: 'iim', name: 'IIM Shillong', short: 'IIM Shillong', kind: 'institute', locality: 'Umsawli, New Shillong Township',
-    address: 'Umsawli, Shillong 793018', status: 'open', roadKm: 3.5,
+    address: 'Umsawli, Shillong 793018', status: 'open', roadKm: 3.1,
     facts: ['Indian Institute of Management Shillong has a 120-acre campus at Umsawli.', 'Police Bazar is about 13 km from the campus.'],
     sources: [{ label: 'IIM Shillong: campus', url: 'https://www.iimshillong.ac.in/campus-tour/' }, { label: 'IIM Shillong: contact', url: 'https://iimshillong.ac.in/contact-us' }],
   },
   {
     id: 'nift', name: 'NIFT Shillong', short: 'NIFT Shillong', kind: 'institute', locality: 'Umsawli, New Shillong Township',
-    status: 'open',
+    status: 'open', roadKm: 1.6,
     facts: ['The National Institute of Fashion Technology has a 20-acre permanent campus at Umsawli.', 'On-campus hostels for boys and girls; a second girls\' hostel at Nongthymmai, about 10 km away, linked by NIFT buses.'],
     sources: [{ label: 'NIFT Shillong', url: 'https://www.nift.ac.in/shillong/' }, { label: 'NIFT Shillong: hostels', url: 'https://www.nift.ac.in/shillong/Hostels' }],
   },
   {
     id: 'neigrihms', name: 'NEIGRIHMS', short: 'NEIGRIHMS', kind: 'hospital', locality: 'Mawdiangdiang, New Shillong',
-    address: 'Mawdiangdiang, Shillong 793018', status: 'open', roadKm: 5.5,
+    address: 'Mawdiangdiang, Shillong 793018', status: 'open', roadKm: 2.2,
     facts: ['North Eastern Indira Gandhi Regional Institute of Health and Medical Sciences, established 1987.', 'Its emergency unit runs 24x7; OPD appointments can be booked online through ors.gov.in.'],
     sources: [{ label: 'NEIGRIHMS', url: 'https://neigrihms.gov.in/' }, { label: 'NEIGRIHMS: emergency', url: 'https://neigrihms.gov.in/emergencyservice.html' }],
   },
   {
     id: 'neiah', name: 'NEIAH', short: 'NEIAH', kind: 'hospital', locality: 'Mawdiangdiang, New Shillong',
-    address: 'Mawdiangdiang, Shillong 793018, next to NEIGRIHMS', status: 'open',
+    address: 'Mawdiangdiang, Shillong 793018, next to NEIGRIHMS', status: 'open', roadKm: 1.2,
     facts: ['North Eastern Institute of Ayurveda and Homoeopathy, inaugurated 22 December 2016, with OPD services since 1 June 2015.', 'A 100-bed Ayurvedic and a 50-bed Homoeopathic hospital, Panchakarma, and a city OPD at Nongrim Hills.'],
     sources: [{ label: 'NEIAH: introduction', url: 'https://neiah.nic.in/introduction.html' }, { label: 'NEIAH: about', url: 'https://neiah.nic.in/aboutus.html' }],
   },
   {
-    id: 'secretariat', name: 'New Meghalaya Secretariat and Assembly', short: 'the new Secretariat', kind: 'government', locality: 'Umsawli, New Shillong Township',
+    id: 'secretariat', name: 'New Meghalaya Secretariat', short: 'the new Secretariat', kind: 'government', locality: 'Umsawli, New Shillong Township',
     status: 'under construction',
-    facts: ['The new Secretariat complex at Umsawli (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025.', 'The Secretariat and the new Legislative Assembly building are under construction, with completion targeted for 2027.'],
+    facts: ['The new Secretariat complex at Umsawli (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025.', 'It is under construction, with completion targeted for 2027.'],
     sources: [{ label: 'New Shillong (Wikipedia)', url: 'https://en.wikipedia.org/wiki/New_Shillong' }, { label: 'Hub Network, 27 Aug 2026', url: 'https://hubnetwork.in/new-shillong-northeast-indias-ambitious-new-urban-and-knowledge-hub/' }],
+  },
+  {
+    id: 'assembly', name: 'New Meghalaya Legislative Assembly', short: 'the new Assembly', kind: 'government', locality: 'New Shillong Township',
+    status: 'under construction', roadKm: 0.85,
+    facts: ['The new Legislative Assembly building is under construction in New Shillong Township, alongside the new Secretariat, with completion targeted for 2027.'],
+    sources: [{ label: 'Hub Network, 27 Aug 2026', url: 'https://hubnetwork.in/new-shillong-northeast-indias-ambitious-new-urban-and-knowledge-hub/' }],
+  },
+  {
+    id: 'tech-park', name: 'Shillong Technology Park', short: 'Shillong Technology Park', kind: 'government', locality: 'Umsawli, New Shillong Township',
+    status: 'open', roadKm: 1.8,
+    facts: ['Meghalaya\'s IT park, inaugurated in February 2022 after 25 months of construction, with plug-and-play offices and incubation space.', 'IT and software companies have opened offices here since, including firms announced in 2024 and 2025.'],
+    sources: [{ label: 'Meghalaya CM Office, Feb 2022', url: 'https://cm.meghalaya.gov.in/meghalaya-cm-inaugurates-the-prestigious-shillong-technology-park/' }, { label: 'India Today NE, May 2025', url: 'https://www.indiatodayne.in/meghalaya/story/meghalaya-us-based-software-company-establishes-operations-at-shillong-it-park-1214300-2025-05-16' }],
+  },
+  {
+    id: 'nielit', name: 'NIELIT Shillong', short: 'NIELIT Shillong', kind: 'institute', locality: 'New Shillong Township',
+    status: 'open', roadKm: 2.9,
+    facts: ['National Institute of Electronics and Information Technology, under the Ministry of Electronics and IT, offering IT and computer courses.'],
+    sources: [{ label: 'NIELIT Shillong', url: 'https://nielit.gov.in/shillong/index.php' }],
+  },
+  {
+    id: 'mlcu-sti', name: 'MLCU Science, Technology and Innovation Hub', short: 'the MLCU STI Hub', kind: 'college', locality: 'Mawkasiang, New Shillong',
+    status: 'open', roadKm: 3.8,
+    facts: ['Run by Martin Luther Christian University with Department of Science and Technology (SEED) funding; opened in February 2022 to support food processing and rural entrepreneurship.'],
+    sources: [{ label: 'Syllad, 23 Feb 2022', url: 'https://www.syllad.com/al-hek-inaugurated-science-and-technology-innovation-hub-in-umsawli' }],
+  },
+  {
+    id: 'nehu', name: 'North-Eastern Hill University (NEHU)', short: 'NEHU', kind: 'college', locality: 'Mawkynroh-Umshing, Shillong',
+    status: 'open', roadKm: 12.2,
+    facts: ['A central university established on 19 July 1973 under the North-Eastern Hill University Act, with its main campus at Mawkynroh-Umshing.'],
+    sources: [{ label: 'North-Eastern Hill University (Wikipedia)', url: 'https://en.wikipedia.org/wiki/North-Eastern_Hill_University' }],
   },
   {
     id: 'knowledge-city', name: 'New Shillong Knowledge City', short: 'the Knowledge City', kind: 'government', locality: 'Mawpdang and Mawkhanu, New Shillong',
@@ -66,19 +96,19 @@ export const NS_PLACES: NSPlace[] = [
   },
   {
     id: 'mlcu', name: 'Martin Luther Christian University', short: 'MLCU', kind: 'college', locality: 'Dongktieh, Nongrah',
-    address: 'Block I, Dongktieh, Nongrah, Shillong', status: 'open', roadKm: 9.6,
+    address: 'Block I, Dongktieh, Nongrah, Shillong (main campus)', status: 'open', roadKm: 9.6,
     facts: ['A private university at Dongktieh, Nongrah, on the eastern side of Shillong between the city and New Shillong.'],
     sources: [{ label: 'East Khasi Hills district: colleges', url: 'https://eastkhasihills.gov.in/public-utility-category/colleges/' }],
   },
   {
     id: 'laitumkhrah', name: 'Laitumkhrah', short: 'Laitumkhrah', kind: 'locality', locality: 'Laitumkhrah, Shillong',
-    status: 'open', roadKm: 11.9,
+    status: 'open', roadKm: 8.8,
     facts: ['A Shillong neighbourhood with St. Edmund\'s College (1924), St. Anthony\'s College, the NIT Meghalaya temporary campus at Bijni Complex, Nazareth Hospital and the Cathedral of Mary Help of Christians.', 'Laitumkhrah market (Iew Shyllong) and many of the city\'s cafés are here.'],
     sources: [{ label: 'Laitumkhrah (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Laitumkhrah' }, { label: 'St. Edmund\'s College (Wikipedia)', url: 'https://en.wikipedia.org/wiki/St._Edmund%27s_College,_Shillong' }, { label: 'NIT Meghalaya (Wikipedia)', url: 'https://en.wikipedia.org/wiki/National_Institute_of_Technology,_Meghalaya' }],
   },
   {
     id: 'airport', name: 'Shillong Airport (Umroi)', short: 'Shillong Airport', kind: 'transport', locality: 'Umroi, Ri Bhoi',
-    status: 'open', roadKm: 41.5,
+    status: 'open', roadKm: 42,
     facts: ['Shillong Airport is at Umroi, about 30 km from Shillong city centre, with a 1,829 m runway.', 'Flights include Alliance Air, IndiGo and SpiceJet; Guwahati (GAU) has far more flights.'],
     sources: [{ label: 'Shillong Airport (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Shillong_Airport' }],
   },
@@ -86,7 +116,9 @@ export const NS_PLACES: NSPlace[] = [
 
 const P = Object.fromEntries(NS_PLACES.map((p) => [p.id, p])) as Record<string, NSPlace>;
 /** Where XTSY is relative to the place: "about 3.5 km by road from IIM Shillong". */
-const away = (p: NSPlace) => (p.roadKm ? `about ${p.roadKm} km by road from ${p.short}` : `in the same township as ${p.short}`);
+const fmtKm = (k: number) => (k < 1 ? `${Math.round(k * 1000)} m` : `${k} km`);
+export const POLICE_BAZAR_KM = 12;
+const away = (p: NSPlace) => (p.roadKm ? `${fmtKm(p.roadKm)} by road from ${p.short}` : `in the same township as ${p.short}`);
 const dorm = () => inr(lowestDormPrice());
 const king = () => inr(roomPrice('king-double-room').now);
 const wa = (t: string) => `https://wa.me/918837317070?text=${encodeURIComponent(t)}`;
@@ -94,11 +126,11 @@ const sourcesLine = (p: NSPlace) => `Sources: ${p.sources.map((s) => s.label).jo
 
 type Page = Pick<SEOPageData, 'slug' | 'title' | 'metaDescription' | 'h1' | 'intro' | 'quickAnswer' | 'sections' | 'faqs' | 'keywords' | 'relatedSlugs' | 'ctaText' | 'ctaLink'>;
 
-const CLUSTER = ['new-shillong-township-guide', 'stay-near-iim-shillong', 'stay-near-nift-shillong', 'stay-near-neigrims', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'hostel-near-shillong-airport', 'restaurants-in-new-shillong-township'];
+const CLUSTER = ['new-shillong-township-guide', 'stay-near-iim-shillong', 'stay-near-nift-shillong', 'stay-near-neigrims', 'stay-near-neiah', 'stay-near-shillong-technology-park', 'stay-near-nielit-shillong', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'hostel-near-shillong-airport', 'restaurants-in-new-shillong-township'];
 const related = (self: string, extra: string[] = []) => [...extra, ...CLUSTER].filter((s, i, a) => s !== self && a.indexOf(s) === i).slice(0, 6);
 
 function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: string; answer: string }[] = []): Page {
-  const near = p.roadKm && p.roadKm <= 6;
+  const near = p.roadKm && p.roadKm <= 3;
   return {
     slug,
     title: `Stay near ${p.short}: Dorms & Rooms in New Shillong | XTSY`.length <= 60 ? `Stay near ${p.short}: Dorms & Rooms in New Shillong | XTSY` : `Stay near ${p.short} | XTSY New Shillong`,
@@ -118,7 +150,7 @@ function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: s
       { heading: 'Sources', content: sourcesLine(p), listItems: [] },
     ],
     faqs: [
-      { question: `How far is XTSY from ${p.short}?`, answer: `XTSY Travellers Hostel is ${away(p)}, measured on OpenStreetMap roads. Taxis in Shillong are not metered, so agree the fare first.` },
+      { question: `How far is XTSY from ${p.short}?`, answer: `XTSY Travellers Hostel is ${away(p)}. Taxis in Shillong are not metered, so agree the fare first.` },
       { question: `Where is ${p.name}?`, answer: `${p.locality}${p.address ? ` (${p.address})` : ''}.` },
       ...extraFaq,
     ],
@@ -142,7 +174,7 @@ function restaurantPage(slug: string, p: NSPlace): Page {
       { heading: 'Sources', content: sourcesLine(p), listItems: [] },
     ],
     faqs: [
-      { question: `How far is TAB Bistro from ${p.short}?`, answer: `TAB Bistro is at XTSY Travellers Hostel, ${away(p)} (OpenStreetMap roads).` },
+      { question: `How far is TAB Bistro from ${p.short}?`, answer: `TAB Bistro is at XTSY Travellers Hostel, ${away(p)}.` },
       { question: 'Is TAB Bistro open for lunch?', answer: 'Lunch is by pre-order only; walk-in service is breakfast and dinner.' },
     ],
     keywords: [`restaurant near ${p.short.toLowerCase()}`, `food near ${p.short.toLowerCase()}`, 'tab bistro new shillong'],
@@ -158,7 +190,7 @@ export const NEW_SHILLONG_PAGES: Page[] = [
     metaDescription: 'New Shillong Township explained: IIM, NIFT, NEIGRIHMS and NEIAH, the new Secretariat (due 2027), the Knowledge City, distances, where to stay and eat.',
     h1: 'New Shillong Township: A Local Guide',
     intro: 'New Shillong Township is Meghalaya\'s planned new city on the eastern side of Shillong, around Mawdiangdiang and Umsawli. It already has IIM Shillong, NIFT Shillong, NEIGRIHMS and NEIAH, and the state\'s new Secretariat and Assembly are being built there. XTSY Travellers Hostel and TAB Bistro are on Mawdiangdiang Road.',
-    quickAnswer: 'New Shillong Township covers Mawdiangdiang, Umsawli, Mawpdang and Mawkhanu, east of Shillong. Open now: IIM Shillong and NIFT Shillong (Umsawli), NEIGRIHMS and NEIAH (Mawdiangdiang). Being built: the new Secretariat and Assembly at Umsawli, due in 2027. Planned: an 807-acre Knowledge City at Mawpdang and Mawkhanu.',
+    quickAnswer: 'New Shillong Township covers Mawdiangdiang, Umsawli, Mawkasiang, Mawpdang and Mawkhanu, east of Shillong. Open now: IIM Shillong, NIFT Shillong, Shillong Technology Park, NIELIT, NEIGRIHMS and NEIAH. Being built: the new Secretariat and Legislative Assembly, due in 2027. Planned: an 807-acre Knowledge City at Mawpdang and Mawkhanu.',
     sections: [
       { heading: 'Areas of New Shillong', content: 'The township spreads across several Khasi villages and sectors.', listItems: [
         'Mawdiangdiang: NEIGRIHMS, NEIAH and XTSY Travellers Hostel',
@@ -166,19 +198,19 @@ export const NEW_SHILLONG_PAGES: Page[] = [
         'Mawpdang and Mawkhanu: the planned Knowledge City',
         'Mawdiangdiang falls in the Mawpat community development block; Nongrah and Laitumkhrah are on the Shillong city side',
       ] },
-      { heading: 'Open now', content: 'Institutions running in the township today.', listItems: [P.iim, P.nift, P.neigrihms, P.neiah].map((p) => `${p.name} (${p.locality}): ${p.facts[0]}`) },
-      { heading: 'Being built and planned', content: 'Government projects, with their status as reported.', listItems: [P.secretariat, P['knowledge-city']].map((p) => `${p.name} — ${p.status}: ${p.facts.join(' ')}`) },
-      { heading: 'Distances from XTSY by road', content: 'Measured on OpenStreetMap roads from the XTSY pin; allow extra time in traffic and rain.', listItems: [
-        `IIM Shillong: ${P.iim.roadKm} km`, `NEIGRIHMS: ${P.neigrihms.roadKm} km`, `MLCU, Nongrah: ${P.mlcu.roadKm} km`, 'Police Bazar: 11.3 km', `Laitumkhrah: ${P.laitumkhrah.roadKm} km`, `Shillong Airport, Umroi: ${P.airport.roadKm} km`,
+      { heading: 'Open now', content: 'Institutions running in the township today.', listItems: [P.iim, P.nift, P['tech-park'], P.nielit, P['mlcu-sti'], P.neigrihms, P.neiah].map((p) => `${p.name} (${p.locality}): ${p.facts[0]}`) },
+      { heading: 'Being built and planned', content: 'Government projects, with their status as reported.', listItems: [P.assembly, P.secretariat, P['knowledge-city']].map((p) => `${p.name} — ${p.status}: ${p.facts.join(' ')}`) },
+      { heading: 'Distances from XTSY by road', content: 'Road distances from XTSY Travellers Hostel on Mawdiangdiang Road; allow extra time in traffic and rain.', listItems: [
+        ...[...NS_PLACES.filter((p) => p.roadKm), { name: 'Police Bazar', roadKm: POLICE_BAZAR_KM } as NSPlace].sort((a, b) => a.roadKm! - b.roadKm!).map((p) => `${p.name}: ${fmtKm(p.roadKm!)}`),
       ] },
       { heading: 'Where to stay and eat', content: `XTSY Travellers Hostel is XTSY's own stay here: dorm beds from ${dorm()}, the King Room at ${king()} and the Experience by XTSY glass suite. TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE} For stays elsewhere, the XTSY desk can help find a hotel through its accommodation network.`, listItems: [] },
-      { heading: 'Sources', content: `New Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS and NEIAH official sites. Road distances: OpenStreetMap (OSRM). Checked ${NS_CHECKED}.`, listItems: [] },
+      { heading: 'Sources', content: `New Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS and NEIAH official sites. Road distances confirmed by XTSY. Checked ${NS_CHECKED}.`, listItems: [] },
     ],
     faqs: [
       { question: 'Where is New Shillong Township?', answer: 'On the eastern side of Shillong, around Mawdiangdiang and Umsawli, with the Knowledge City planned at Mawpdang and Mawkhanu.' },
       { question: 'When will the new Meghalaya Secretariat open?', answer: 'The Secretariat and Assembly at Umsawli are under construction, with completion targeted for 2027 as reported in August 2026. The foundation stone was laid on 21 January 2025.' },
       { question: 'Which institutes are in New Shillong?', answer: 'IIM Shillong and NIFT Shillong at Umsawli, and NEIGRIHMS and NEIAH at Mawdiangdiang.' },
-      { question: 'How far is New Shillong from Police Bazar?', answer: 'XTSY on Mawdiangdiang Road is 11.3 km from Police Bazar by road; IIM Shillong is about 13 km from Police Bazar.' },
+      { question: 'How far is New Shillong from Police Bazar?', answer: `XTSY on Mawdiangdiang Road is ${POLICE_BAZAR_KM} km from Police Bazar by road.` },
     ],
     keywords: ['new shillong township', 'new shillong', 'mawdiangdiang', 'umsawli', 'new shillong secretariat', 'new shillong knowledge city'],
     relatedSlugs: related('new-shillong-township-guide'),
@@ -189,6 +221,9 @@ export const NEW_SHILLONG_PAGES: Page[] = [
   stayPage('stay-near-neigrims', P.neigrihms, 'Families visiting the hospital and medical conference delegates stay here.', [{ question: 'Is NEIGRIHMS emergency open at night?', answer: 'Yes. NEIGRIHMS runs its emergency unit 24x7, according to the institute.' }]),
   stayPage('stay-near-neiah', P.neiah, 'Visitors to the Ayurveda and Homoeopathy hospital and its OPD stay here.'),
   stayPage('stay-near-mlcu-shillong', P.mlcu, 'Parents, exam candidates and visiting faculty stay here.'),
+  stayPage('stay-near-nielit-shillong', P.nielit, 'Students on short courses, exam candidates and visiting trainers stay here.'),
+  stayPage('stay-near-shillong-technology-park', P['tech-park'], 'Visiting engineers, clients and new joiners at the IT park stay here; the hostel has stable business internet.'),
+  stayPage('stay-near-nehu', P.nehu, 'For NEHU visits, XTSY is a quieter base on the New Shillong side of the city.'),
   stayPage('stay-near-laitumkhrah-shillong', P.laitumkhrah, 'For college visits in Laitumkhrah, XTSY is a quieter base on the New Shillong side.'),
   { ...stayPage('hostel-near-shillong-airport', P.airport, 'Shillong Airport is at Umroi, north of the city; most travellers still fly into Guwahati, which has far more flights.'),
     title: 'Hostel near Shillong Airport (Umroi): XTSY, New Shillong',
@@ -200,7 +235,7 @@ export const NEW_SHILLONG_PAGES: Page[] = [
   restaurantPage('restaurant-near-mlcu-shillong', P.mlcu),
 ];
 
-export const NEW_SHILLONG_NEW_SLUGS = ['new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong'];
+export const NEW_SHILLONG_NEW_SLUGS = ['new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'stay-near-nielit-shillong', 'stay-near-shillong-technology-park'];
 export const NEW_SHILLONG_NEW_PAGES: SEOPageData[] = NEW_SHILLONG_PAGES.filter((p) => NEW_SHILLONG_NEW_SLUGS.includes(p.slug)).map((p) => ({
   ...p, category: 'accommodation', schemaType: 'Article',
 }) as SEOPageData);
