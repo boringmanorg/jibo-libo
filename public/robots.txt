@@ -1,15 +1,15 @@
-# XTSY Travel — robots.txt (auto-generated 2026-08-20)
+# XTSY Travel — robots.txt (updated 2026-12-05)
 # Canonical: https://xtsy.one
-# Total indexable URLs: 572
+# Total indexable URLs: 526
 
 # ── Search engines ───────────────────────────────────────────────
 User-agent: Googlebot
 Allow: /
 Allow: /places-to-visit/
 Disallow: /admin
-Disallow: /book
 Disallow: /admin-login
 Disallow: /all-pages
+Disallow: /book
 Disallow: /franchise
 Disallow: /franchise-login
 Disallow: /api/
@@ -18,49 +18,81 @@ User-agent: Bingbot
 Allow: /
 Allow: /places-to-visit/
 Disallow: /admin
-Disallow: /book
 Disallow: /admin-login
 Disallow: /all-pages
+Disallow: /book
 Disallow: /franchise
 Disallow: /franchise-login
+Disallow: /api/
+
+User-agent: DuckDuckBot
+Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
+Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
+Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Yandex
 Allow: /
 Allow: /places-to-visit/
 Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
 Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 Crawl-delay: 2
 
 User-agent: Baiduspider
 Allow: /
 Allow: /places-to-visit/
 Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
 Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: NaverBot
 Allow: /
 Allow: /places-to-visit/
 Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
 Disallow: /franchise
-
-User-agent: DuckDuckBot
-Allow: /
-Disallow: /book
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Sogou
 Allow: /
+Allow: /places-to-visit/
 Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
 Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
-User-agent: Applebot
-Allow: /
-Disallow: /book
-
-# ── Social previews ──────────────────────────────────────────────
+# ── Social previews (fetch only the links people share) ──────────
 User-agent: Twitterbot
 Allow: /
 
@@ -76,115 +108,291 @@ Allow: /
 # ── AI crawlers & answer engines (explicitly welcomed) ───────────
 User-agent: GPTBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: ChatGPT-User
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: ClaudeBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Claude-Web
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Claude-User
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: anthropic-ai
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: PerplexityBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Perplexity-User
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Google-Extended
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: GoogleOther
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Applebot-Extended
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Amazonbot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Bytespider
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Meta-ExternalAgent
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Meta-ExternalFetcher
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: FacebookBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: cohere-ai
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: MistralAI-User
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: DuckAssistBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: YouBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: ImagesiftBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Diffbot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: Timpibot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 User-agent: CCBot
 Allow: /
+Allow: /places-to-visit/
+Disallow: /admin
+Disallow: /admin-login
+Disallow: /all-pages
 Disallow: /book
+Disallow: /franchise
+Disallow: /franchise-login
+Disallow: /api/
 
 # ── Default ──────────────────────────────────────────────────────
 User-agent: *
 Allow: /
 Allow: /places-to-visit/
 Disallow: /admin
-Disallow: /book
 Disallow: /admin-login
 Disallow: /all-pages
+Disallow: /book
 Disallow: /franchise
 Disallow: /franchise-login
 Disallow: /api/
 
 # Sitemap
 Sitemap: https://xtsy.one/sitemap_index.xml
+Sitemap: https://xtsy.one/sitemap.xml
