@@ -149,6 +149,8 @@ const CITY_OVERRIDES: Record<string, string> = {
   'mawlynnong-village': 'mawlynnong',
   'nongriat-village': 'cherrapunji',
   'mawjymbuin-cave': 'mawsynram',
+  'krem-puri': 'mawsynram',
+  mawlyngbna: 'mawsynram',
 };
 
 export const getCitySlugForDestination = (d: MeghalayaDestination): string =>

@@ -257,7 +257,7 @@ function assemble(places: Place[], camping: boolean): Assembly {
 }
 
 const EXTRAS: Record<TripStyle, { title: string; stops: string[] }> = {
-  romantic: { title: 'Slow day for two', stops: ['Late breakfast at TAB Bistro', 'Pine forest walk in New Shillong', 'Stargazing night at Experience by XTSY (book ahead)'] },
+  romantic: { title: 'Slow day for two', stops: ['Late breakfast at TAB Bistro', 'Pine forest walk in New Shillong', 'Evening at Experience by XTSY (book ahead)'] },
   pets: { title: 'Pet-friendly pine day', stops: ['Morning walk in the pines around XTSY', 'Lunch at TAB Bistro', 'Lazy afternoon at the hostel'] },
   backpacking: { title: 'Hostel day and local life', stops: ['Slow breakfast and laundry', 'Bara Bazaar and Police Bazaar in Shillong', 'Games night at XTSY'] },
   budget: { title: 'Shillong on a budget', stops: ['Shared taxi into Shillong', 'Ward’s Lake and Police Bazaar street food', 'Back to XTSY for dinner'] },
