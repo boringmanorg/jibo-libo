@@ -94,14 +94,14 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
     return {
       heading: (t) => `Customising Your ${t}`,
       content: (t) =>
-        `Every ${t.toLowerCase()} XTSY runs is rebuilt around your dates, pace, budget and group size — nothing is outsourced. With owned operations across Meghalaya, Assam and Sikkim, transport, guides, permits and stays are handled in-house for transparent pricing.`,
-      items: (t) => [
-        `Flexible day-by-day plan tuned to your pace`,
-        `Realistic budget with no hidden surcharges`,
-        `Vetted stays, transport and native local guides`,
-        `Inner-line permits arranged where required`,
+        // Owner, 5 Dec 2026: XTSY's only stay is in New Shillong; no stay partners, no claims of owned operations elsewhere.
+        `The XTSY desk in New Shillong Township can adjust this ${t.toLowerCase()} to your dates, pace and group size. Share your plan on WhatsApp and we will check the route, drive times and permits with you.`,
+      items: () => [
+        `Day-by-day plan adjusted to your pace`,
+        `Realistic drive times with buffer days for hill roads`,
+        `Guidance on Inner Line Permits where a state needs one`,
         `Single WhatsApp point of contact throughout`,
-        `Share your brief for a quote on ${WA}`,
+        `Share your dates on ${WA}`,
       ],
     };
   }
@@ -166,8 +166,8 @@ const extraFaqsFor = (cat: SEOPageCategory, topic: string): SEOFaq[] => {
     ];
   }
   return [
-    { question: `Can XTSY customise ${low} for me?`, answer: `Yes — share your dates, budget and group size on WhatsApp ${WA} and we build ${low} around exactly what you need, with no outsourcing.` },
-    { question: `How quickly will I get a quote?`, answer: `Most ${low} quotes are returned within an hour during the day via WhatsApp ${WA}, with availability and transparent pricing.` },
+    // Owner, 5 Dec 2026: no "no outsourcing" or response-time promises.
+    { question: `Can XTSY help me plan ${low}?`, answer: `Yes. Share your dates and group size with the XTSY desk on WhatsApp ${WA} and we will go through the route, drive times and permits with you.` },
   ];
 };
 

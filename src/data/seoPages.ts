@@ -1,5 +1,6 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
+import { NE_ITINERARY_NEW_PAGES } from './neItineraries';
 import { EXPANSION_SEO_PAGES } from './seoPagesExpansion';
 import { publicRate } from './publicRates';
 const inr = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
@@ -1230,7 +1231,7 @@ const dedupeH1 = (pages: SEOPageData[]): SEOPageData[] => {
 
 export const ALL_SEO_PAGES: SEOPageData[] = dedupeH1(
   enforceBrandFacts(
-    applySEOOverrides(filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)))
+    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES])
   ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)) })).map((page) => {
     if (page.category !== 'restaurants' && page.category !== 'food-dining') return normalizeSEOPage(page);
     const clean = (text: string) => removeExcludedCuisine(text);

@@ -105,6 +105,16 @@ export const MERGED_GUIDES: Record<string, string> = {
   'tandoor-restaurant-in-police-bazar-shillong': BISTRO,
   'tandoor-restaurant-in-laitumkhrah': BISTRO,
   'hotel-near-police-bazar': '/guides/hostel-near-police-bazar-shillong',
+  // "-trip" twins of the Northeast itineraries, merged into the rebuilt itinerary pages (owner, 5 Dec 2026).
+  '2-day-assam-trip': '/guides/2-day-assam-itinerary',
+  '3-day-assam-trip': '/guides/3-day-assam-itinerary',
+  '4-day-assam-trip': '/guides/4-day-assam-itinerary',
+  '2-day-arunachal-pradesh-trip': '/guides/2-day-arunachal-pradesh-itinerary',
+  '3-day-arunachal-pradesh-trip': '/guides/3-day-arunachal-pradesh-itinerary',
+  '2-day-nagaland-trip': '/guides/2-day-nagaland-itinerary',
+  '3-day-nagaland-trip': '/guides/3-day-nagaland-itinerary',
+  '2-day-mizoram-trip': '/guides/2-day-mizoram-itinerary',
+  '3-day-mizoram-trip': '/guides/3-day-mizoram-itinerary',
 };
 
 /**

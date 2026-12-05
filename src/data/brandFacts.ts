@@ -123,7 +123,6 @@ export const whyXTSYSection = (): SEOSection => ({
   content:
     `XTSY is a Northeast Indian independent hospitality brand — Shillong-born, traveller-built, and having hosted ${HAPPY_GUESTS.display} guests through owned properties, curated tours, weddings, catering and rentals.`,
   listItems: [
-    'NEITA 2025 nominee — Best Budget-Friendly Accommodation in Northeast India',
     "Experience by XTSY — India's Most Romantic Couple En-suite",
     'Rated 4.7★ on Google from 261 reviews',
     'Pluxee India partner — corporate stays via employee-benefit vouchers accepted',
