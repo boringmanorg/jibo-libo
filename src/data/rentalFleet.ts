@@ -1,6 +1,7 @@
 /**
  * XTSY Rentals self-drive fleet and bikes. Owner, 21 Nov 2026: this car list and these daily rates
  * replace the earlier (diesel) list; every car is petrol except the Toyota Innova Crysta (diesel).
+ * Owner, 5 Dec 2026: Swift removed; i20 ₹2,000; Urban Cruiser ₹2,800.
  * Rates are per day with no kilometre limit (owner, 5 Dec 2026; was 400 km/day). Browser-safe; used by
  * /tours/xtsy-rentals and /book. Pickup, drop and damage terms: rentalTerms.ts.
  */
@@ -21,12 +22,11 @@ const car = (name: string, price: number, tag: string, seats: number, fuel: 'Pet
 
 export const CARS: Vehicle[] = [
   car('Suzuki Ignis', 1800, 'Compact hatchback', 5, 'Petrol', 'car-ignis'),
-  car('Suzuki Swift', 2000, 'Hatchback', 5, 'Petrol', 'car-swift'),
   car('Maruti Baleno', 2250, 'Premium hatchback', 5, 'Petrol', 'car-baleno'),
-  car('Hyundai i20', 2250, 'Premium hatchback', 5, 'Petrol', 'car-i20'),
+  car('Hyundai i20', 2000, 'Premium hatchback', 5, 'Petrol', 'car-i20'),
   car('Tata Punch', 2400, 'Micro SUV', 5, 'Petrol', 'car-punch'),
   car('Hyundai Venue', 2600, 'Compact SUV', 5, 'Petrol', 'car-venue'),
-  car('Toyota Urban Cruiser', 2600, 'Compact SUV', 5, 'Petrol', 'car-urban-cruiser'),
+  car('Toyota Urban Cruiser', 2800, 'Compact SUV', 5, 'Petrol', 'car-urban-cruiser'),
   car('Kia Sonet', 2800, 'Compact SUV', 5, 'Petrol', 'car-sonet'),
   car('Suzuki Ertiga', 3000, 'Family MPV', 7, 'Petrol', 'car-ertiga'),
   car('Kia Carens', 3500, 'Family MPV', 7, 'Petrol', 'car-carens'),
