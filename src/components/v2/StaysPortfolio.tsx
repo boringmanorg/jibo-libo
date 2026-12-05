@@ -1,6 +1,6 @@
 /**
  * XTSY stays at a glance (owner, 3 Dec 2026): the flagship travellers hostel, the Shnonpedeng
- * riverside camp (an XTSY franchise). XTSY has no other stays or stay partners (owner, 5 Dec 2026);
+ * riverside camp (an XTSY franchise). XTSY owns no other stays (owner, 5 Dec 2026);
  * the third card points to tours, which include hotels. Shown on /stays and on the Shillong hostel pages, in place of the old
  * competitor comparison.
  */

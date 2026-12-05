@@ -49,7 +49,7 @@ export function guideTopicBackup(photo: GuideTopicPhoto): GuideTopicPhoto {
     if (src) return { src, alt: 'TAB Bistro at XTSY in New Shillong Township', caption: 'TAB Bistro · New Shillong' };
   }
   if (photo.caption.startsWith('XTSY Travellers Hostel')) {
-    const src = photo.src === COVERS.home ? COVERS.about : COVERS.home;
+    const src = photo.src === COVERS.home ? COVERS.contact : COVERS.home;
     return property(src, 'Guest property');
   }
   if (photo.caption.startsWith('Experience by XTSY')) {

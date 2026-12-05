@@ -7,7 +7,7 @@ import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowRight, Images, MapPin, X } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
-import { IMG } from '@/data/v2Images';
+import { COVERS, IMG } from '@/data/v2Images';
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { SATURDAY_GROUP_TOUR } from '@/data/saturdayGroupTour';
 import { cn } from '@/lib/utils';
@@ -123,7 +123,7 @@ export function PhotoStrip({ photos }: { photos: { src: string; alt: string }[] 
 }
 
 const FAMILY = [
-  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', img: IMG.property[1] ?? IMG.property[0] },
+  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', img: COVERS.home },
   { name: 'Experience by XTSY', line: 'A glass suite for two on the same property. Sky visibility depends on the weather.', to: '/stays/experience-by-xtsy', img: IMG.suite[0] },
   { name: 'TAB Bistro by XTSY', line: 'Breakfast from 8:45 AM and dinner from 5 PM, on the property and on Zomato and Swiggy.', to: '/tab-bistro', img: IMG.bistro[0] },
   { name: 'Voyage by XTSY', line: 'Tours across Meghalaya and the Northeast, plus self-drive cars and Royal Enfield rentals.', to: '/tours/meghalaya-tour-packages', img: IMG.nohkalikai },

@@ -5,7 +5,7 @@
  */
 import { useState } from 'react';
 import { Link } from '@/lib/router-compat';
-import { COVERS, IMG, first } from '@/data/v2Images';
+import { COVERS, HERO_IMAGE, IMG, first } from '@/data/v2Images';
 import { cdn } from '@/data/cdnImages';
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
@@ -88,7 +88,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
           </div>
         </div>
         <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
-          <Photo src={COVERS.home} alt="XTSY Travellers Hostel among the pines of New Shillong Township" eager tone="pine" sizes="(max-width: 1024px) 100vw, 40vw" className="aspect-[4/5] rounded-[28px] sm:aspect-[5/4]" />
+          <Photo src={COVERS.home} alt="XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township" eager tone="pine" position={HERO_IMAGE.position} sizes="(max-width: 1024px) 100vw, 40vw" className="aspect-[4/5] rounded-[28px] sm:aspect-[5/4]" />
           <PhotoCaption src={COVERS.home} />
         </figure>
       </section>

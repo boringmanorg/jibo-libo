@@ -10,7 +10,8 @@
  *    Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY.
  *  - Experience by XTSY is a suite within the hostel, not a separate property.
  *  - Anywhere else, XTSY facilitates stays, transport and travel help
- *    XTSY has no stay partners anywhere (owner, 5 Dec 2026) — do NOT claim a property or a partner stay.
+ *    XTSY owns no stay elsewhere; the desk helps guests find hotels through its accommodation network across
+ *    Northeast India (owner, 5 Dec 2026). Do NOT claim a property elsewhere or name a partner stay.
  *  - Always credit XTSY Ventures Private Limited as parent company.
  *  - Pluxee partner badge + NEITA award line must be eligible to surface
  *    on every page (length-permitting).
@@ -123,7 +124,6 @@ export const whyXTSYSection = (): SEOSection => ({
   content:
     `XTSY is a Northeast Indian independent hospitality brand — Shillong-born, traveller-built, and having hosted ${HAPPY_GUESTS.display} guests through owned properties, curated tours, weddings, catering and rentals.`,
   listItems: [
-    'NEITA 2025 nominee — Best Budget-Friendly Accommodation in Northeast India',
     "Experience by XTSY — India's Most Romantic Couple En-suite",
     'Rated 4.7★ on Google from 261 reviews',
     'Pluxee India partner — corporate stays via employee-benefit vouchers accepted',
