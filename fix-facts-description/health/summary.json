@@ -1,0 +1,71 @@
+{
+ "checkedAt": "2026-12-05T07:23:23.649Z",
+ "site": "http://localhost:4174",
+ "sitemaps": [
+  {
+   "sitemap": "https://xtsy.one/sitemap-static.xml",
+   "status": 200,
+   "urls": 59
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-hostel.xml",
+   "status": 200,
+   "urls": 45
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-tour-packages.xml",
+   "status": 200,
+   "urls": 73
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-tours.xml",
+   "status": 200,
+   "urls": 67
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-destinations.xml",
+   "status": 200,
+   "urls": 79
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-guides.xml",
+   "status": 200,
+   "urls": 103
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-programmatic.xml",
+   "status": 200,
+   "urls": 109
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-dining.xml",
+   "status": 200,
+   "urls": 43
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-misc.xml",
+   "status": 200,
+   "urls": 9
+  },
+  {
+   "sitemap": "https://xtsy.one/sitemap-images.xml",
+   "status": 200,
+   "urls": 2
+  }
+ ],
+ "urlsChecked": 587,
+ "healthy": 587,
+ "withIssues": 0,
+ "byIssue": {},
+ "medianMs": 38,
+ "p95Ms": 79,
+ "withStructuredData": 587,
+ "withQuickAnswer": 398,
+ "extra": {
+  "robots": 200,
+  "llms": 200,
+  "llmsFull": 200,
+  "indexNowKey": 200,
+  "home": "XTSY Travellers Hostel, New Shillong | Dorms & Stays"
+ }
+}
