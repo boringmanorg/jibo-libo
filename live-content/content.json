@@ -407,17 +407,12 @@
   "url": "/about/xtsy-facts",
   "status": 200,
   "words": 994,
-  "findings": [
-   {
-    "rule": "seo:description > 160 chars",
-    "detail": "163: XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bist…"
-   }
-  ],
+  "findings": [],
   "seo": {
    "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
    "titleLen": 60,
-   "desc": "XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bistro run as franchises. Coimbatore startup, incorporated 29 September 2026.",
-   "descLen": 163,
+   "desc": "XTSY Ventures Private Limited is the brand owner and franchisor of XTSY; the hostel and TAB Bistro run as franchises. Coimbatore, incorporated 2026.",
+   "descLen": 148,
    "canonical": "https://xtsy.one/about/xtsy-facts",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
