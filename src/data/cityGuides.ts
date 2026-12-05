@@ -3,7 +3,7 @@
  * there, when to go, how long to spend and where to stay. Added after the SEO audit of 4 Dec 2026
  * found the city pages thin. Browser-safe, hand-written; travel times are rounded road estimates,
  * never live timetables. XTSY's own stays are only the hostel in New Shillong Township and the
- * Shnonpedeng riverside camp; XTSY has no stays or stay partners anywhere else (owner, 5 Dec 2026).
+ * Shnonpedeng riverside camp; XTSY owns no stay anywhere else; the desk helps find hotels through its accommodation network (owner, 5 Dec 2026).
  */
 import { CAMP } from './shnonpedengCamp';
 

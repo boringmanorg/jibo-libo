@@ -6,7 +6,7 @@
  * the Shillong-region clusters are day trips from XTSY Travellers Hostel
  * (New Shillong Township). Shnonpedeng has its own XTSY-held camp; everything
  * further out needs a hotel in the cluster's base town, included on XTSY tours
- * (XTSY has no stay partners, owner 5 Dec 2026).
+ * (XTSY owns no stay there; the desk can help find a hotel, owner 5 Dec 2026).
  *
  * Coordinates and drive times are planning estimates, not navigation data.
  */

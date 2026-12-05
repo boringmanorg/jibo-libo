@@ -18,7 +18,7 @@ export default function HostelSafetyV2() {
     <PageShell cta={{ title: 'A question before you arrive?', sub: 'Speak with the XTSY desk about your stay.' }}>
       <section className={`${PAD} relative grid items-center gap-10 overflow-hidden bg-xt-ink py-16 text-xt-paper lg:grid-cols-2 lg:gap-14 lg:py-20`}>
         <figure className="order-2 m-0 flex flex-col gap-1.5">
-          <Photo src={COVERS.home} alt="XTSY Travellers Hostel among the pines of New Shillong Township" eager className="aspect-[628/520] rounded-[28px]" sizes="(max-width: 1024px) 100vw, 45vw" />
+          <Photo src={COVERS.home} alt="XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township" eager className="aspect-[628/520] rounded-[28px]" sizes="(max-width: 1024px) 100vw, 45vw" />
           <figcaption><PhotoCaption src={COVERS.home} color="text-white/80" className="[&_a]:text-white" /></figcaption>
         </figure>
         <div className="relative order-1 flex max-w-3xl flex-col gap-5">

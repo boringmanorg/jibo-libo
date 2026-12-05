@@ -49,8 +49,9 @@ export const first = (list: string[] | string): string => (Array.isArray(list) ?
 
 /** Named cover photos for each page (all real XTSY photos). */
 export const COVERS = {
+  // Owner, 5 Dec 2026: every XTSY Travellers Hostel cover is the bamboo entrance with the lit XTSY sign.
   home: cdn('xtsy/Property Images 8.jpg'),
-  about: cdn('xtsy/Property Images 6.jpg'),
+  about: cdn('xtsy/Property Images 8.jpg'),
   contact: cdn('xtsy/Property Images 9.jpg'),
   pet: cdn('xtsy/Property Images 15.jpg'),
   petGallery: cdnMany(['xtsy/Property Images 13.jpg', 'xtsy/Property Images 25.JPG', 'xtsy/Property Images 22.jpg']),
@@ -64,15 +65,15 @@ export const COVERS = {
 
 export const HERO_IMAGE = {
   src: COVERS.home,
-  // Owner's photo (21 Nov 2026): the hostel front with the bamboo entrance and XTSY sign, New Shillong.
+  // Owner, 5 Dec 2026: the hostel entrance with the bamboo walkway and lit XTSY sign is the cover everywhere.
   alt: 'XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township',
-  position: '60% 50%',
-  /** Phones: a portrait crop of the entrance and sign. */
+  position: '72% 50%',
+  /** Phones: the whole landscape photo sits above the headline (owner, 5 Dec 2026: the sign must show). */
   mobile: {
     /** AVIF first (about 35% smaller); WebP for browsers without AVIF. */
-    avifSrc: '/img/o/xtsy-hostel-front-portrait-828.avif',
-    avifSrcSet: '/img/o/xtsy-hostel-front-portrait-640.avif 640w, /img/o/xtsy-hostel-front-portrait-828.avif 828w',
-    src: '/img/o/xtsy-hostel-front-portrait-828.webp',
-    srcSet: '/img/o/xtsy-hostel-front-portrait-640.webp 640w, /img/o/xtsy-hostel-front-portrait-828.webp 828w',
+    avifSrc: '/img/o/xtsy-hostel-front-828.avif',
+    avifSrcSet: '/img/o/xtsy-hostel-front-480.avif 480w, /img/o/xtsy-hostel-front-640.avif 640w, /img/o/xtsy-hostel-front-828.avif 828w',
+    src: '/img/o/xtsy-hostel-front-828.webp',
+    srcSet: '/img/o/xtsy-hostel-front-480.webp 480w, /img/o/xtsy-hostel-front-640.webp 640w, /img/o/xtsy-hostel-front-828.webp 828w',
   },
 };

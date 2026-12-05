@@ -237,3 +237,23 @@ describe('robots.txt keeps private paths closed to every indexing crawler (owner
     expect(readFileSync('public/robots.txt', 'utf8')).toMatch(/^Sitemap: https:\/\/xtsy\.one\/sitemap_index\.xml$/m);
   });
 });
+
+describe('Northeast itinerary pages (SEO plan step 4, owner approved 5 Dec 2026)', () => {
+  it('rebuilds the itineraries with a day-by-day plan, merges the -trip twins and adds Tripura; no Manipur or Sikkim changes', async () => {
+    const { NE_ITINERARY_PAGES } = await import('@/data/neItineraries');
+    const { findSEOPage } = await import('@/data/seoPages');
+    const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
+    for (const n of NE_ITINERARY_PAGES) {
+      const p = findSEOPage(n.slug)!;
+      expect(p, n.slug).toBeTruthy();
+      expect(p.title.length, n.slug).toBeLessThanOrEqual(60);
+      expect(p.metaDescription.length, n.slug).toBeLessThanOrEqual(160);
+      expect(p.sections[0].heading).toBe('Day-by-day plan');
+      expect(JSON.stringify(p), n.slug).not.toMatch(/budget|handpicked stays|partner stay|nothing is outsourced|owned operations|vetted stays|Mawlynnong and Dawki/i);
+    }
+    expect(legacyRedirectTarget('/guides/3-day-nagaland-trip')).toBe('/guides/3-day-nagaland-itinerary');
+    expect(legacyRedirectTarget('/guides/4-day-assam-trip')).toBe('/guides/4-day-assam-itinerary');
+    expect(findSEOPage('2-day-manipur-itinerary')).toBeFalsy();
+    expect(NE_ITINERARY_PAGES.some((p) => /sikkim|manipur/.test(p.slug))).toBe(false);
+  });
+});

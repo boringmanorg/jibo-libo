@@ -36,15 +36,16 @@ export default function HomeHero() {
   const hero = responsive(HERO_IMAGE.src);
   return (
     <>
-      <section className="relative isolate flex h-[640px] flex-col justify-end overflow-hidden bg-xt-ink px-5 py-12 text-xt-paper sm:h-[max(600px,68vh)] sm:px-8 lg:px-14">
-        <picture>
+      {/* Phones: the photo sits above the text so the lit XTSY sign is never hidden behind the headline (owner, 5 Dec 2026). */}
+      <section className="relative isolate flex flex-col justify-end overflow-hidden bg-xt-ink px-5 pb-12 text-xt-paper sm:h-[max(600px,68vh)] sm:px-8 sm:py-12 lg:px-14">
+        <picture className="-mx-5 mb-8 block aspect-[16/9] overflow-hidden sm:contents">
           {/* Phones get a portrait crop of the same framing — lighter and sharper than a cropped landscape. */}
           <source media="(max-width: 767px)" type="image/avif" srcSet={HERO_IMAGE.mobile.avifSrcSet} sizes="100vw" />
           <source media="(max-width: 767px)" srcSet={HERO_IMAGE.mobile.srcSet} sizes="100vw" />
           {avifSrcSet(hero?.srcSet) && <source type="image/avif" srcSet={avifSrcSet(hero?.srcSet)!} sizes="100vw" />}
-          <img src={hero?.src ?? HERO_IMAGE.src} srcSet={hero?.srcSet} sizes="100vw" width={hero?.w} height={hero?.h} alt={HERO_IMAGE.alt} className="absolute inset-0 -z-20 h-full w-full object-cover" style={{ objectPosition: HERO_IMAGE.position }} fetchPriority="high" decoding="async" />
+          <img src={hero?.src ?? HERO_IMAGE.src} srcSet={hero?.srcSet} sizes="100vw" width={hero?.w} height={hero?.h} alt={HERO_IMAGE.alt} className="h-full w-full object-cover sm:absolute sm:inset-0 sm:-z-20" style={{ objectPosition: HERO_IMAGE.position }} fetchPriority="high" decoding="async" />
         </picture>
-        <div className="absolute inset-0 -z-10 bg-gradient-to-t from-xt-ink via-xt-ink/60 to-xt-ink/20" />
+        <div className="absolute inset-0 -z-10 hidden bg-gradient-to-t from-xt-ink via-xt-ink/60 to-xt-ink/20 sm:block" />
         <div className="max-w-5xl">
           <p className="xt-eyebrow mb-4 text-sm uppercase text-[#F2B8C2]!">Best hostel in Shillong · New Shillong Township</p>
           {/* Fixed two-line box: the headline never changes the hero's height while the font loads (no layout shift). */}
