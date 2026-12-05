@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-D4QzgPi4.js",
-      "totalBytes": 729628,
-      "mappedBytes": 716274,
+      "bundleName": ".output/public/assets/index-CivnaOqL.js",
+      "totalBytes": 729633,
+      "mappedBytes": 716279,
       "unmappedBytes": 13202,
       "eolBytes": 152,
       "sourceMapCommentBytes": 0,
@@ -486,7 +486,7 @@
           "size": 10188
         },
         "../../../src/lib/seo-head.ts": {
-          "size": 1857
+          "size": 1862
         },
         "../../../src/data/siteSchemas.ts": {
           "size": 3116

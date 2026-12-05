@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 8537
+   "bytes": 8601
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 13002
+   "bytes": 13066
   }
  },
  "info": {
@@ -22,8 +22,8 @@
    "12p": 41
   },
   "info:check-out time seen": {
-   "10p": 1,
-   "11a": 43
+   "11a": 43,
+   "10p": 1
   }
  },
  "rules": {
