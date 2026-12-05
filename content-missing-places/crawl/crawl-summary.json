@@ -1,0 +1,80 @@
+{
+ "site": "http://localhost:4174",
+ "crawled": 576,
+ "ok": 576,
+ "sitemapUrls": 573,
+ "broken": 0,
+ "internalRedirects": 0,
+ "orphans": 0,
+ "depthHistogram": {
+  "0": 1,
+  "1": 59,
+  "2": 164,
+  "3": 352
+ },
+ "deepPages": [],
+ "unreachableFromHome": 0,
+ "legacyDesignPages": [],
+ "h1Problems": [],
+ "duplicateTitles": [
+  {
+   "value": "meghalaya, northeast india & beyond tour packages | xtsy",
+   "urls": [
+    "/tours",
+    "/tours?group=northeast"
+   ]
+  }
+ ],
+ "duplicateDescriptions": [
+  {
+   "value": "explore meghalaya, northeast india and beyond with voyage by xtsy. compare itineraries, browse signature packages and enquire about your dates and group size.",
+   "urls": [
+    "/tours",
+    "/tours?group=northeast"
+   ]
+  }
+ ],
+ "navLinks": [
+  "/stays",
+  "/stays/experience-by-xtsy",
+  "/tours",
+  "/tab-bistro",
+  "/stays/workation",
+  "/guides/things-to-do-in-meghalaya",
+  "/about/merch"
+ ],
+ "menuLinks": [],
+ "footerLinks": [
+  "/stays/experience-by-xtsy",
+  "/stays/campsite-dawki",
+  "/stays/pet-friendly",
+  "/stays/female-travellers",
+  "/stays/workation",
+  "/stays/best-hostel-in-shillong",
+  "/tours",
+  "/expeditions",
+  "/stays/group-bookings-meghalaya",
+  "/tours/xtsy-rentals",
+  "/tours/plan-trip-with-ai",
+  "/destinations",
+  "/guides/things-to-do-in-meghalaya",
+  "/guides/meghalaya-waterfalls",
+  "/guides/places-to-visit-in-meghalaya",
+  "/tab-bistro",
+  "/tab-bistro/catering",
+  "/about/merch",
+  "/tours/destination-wedding-shillong",
+  "/stays",
+  "/guides/meghalaya-festivals",
+  "/about",
+  "/about/faq",
+  "/about/safety-house-rules",
+  "/about/contact",
+  "/about/pricing-cancellation-policy",
+  "/about/privacy-policy",
+  "/about/terms-of-service"
+ ],
+ "brokenList": [],
+ "redirectList": [],
+ "orphanList": []
+}

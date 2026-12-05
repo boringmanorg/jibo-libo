@@ -1,0 +1,1840 @@
+{
+ "base": "http://localhost:4174",
+ "profile": "Slow 4G (150ms, 1.6Mbps) + 4x CPU, 412x823 @1.75x, cold cache",
+ "routes": [
+  {
+   "route": "/",
+   "lcp": 684,
+   "fcp": 640,
+   "cls": 0.008,
+   "el": "IMG xtsy-hostel-front-828.avif",
+   "breakdown": {
+    "ttfb": 154,
+    "loadDelay": 52,
+    "loadDuration": 450,
+    "renderDelay": 28
+   },
+   "image": {
+    "file": "xtsy-hostel-front-828.avif",
+    "inServerHtml": true,
+    "preloaded": true
+   },
+   "longTasks": 183,
+   "before": {
+    "jsKb": 361,
+    "cssKb": 0,
+    "imgKb": 24,
+    "thirdPartyKb": 0,
+    "requests": 53,
+    "images": [
+     {
+      "url": "/img/o/xtsy-hostel-front-828.avif",
+      "kb": 18,
+      "start": 206
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 206
+     },
+     {
+      "url": "/__l5e/assets-v1/22adde0c-1ee2-463c-a3c2-e71454d3575d/google-logo.webp",
+      "kb": 0,
+      "start": 622
+     },
+     {
+      "url": "e/assets-v1/45400753-9d62-4292-b5fb-d24438c38fbe/tripadvisor-logo.webp",
+      "kb": 0,
+      "start": 622
+     },
+     {
+      "url": "__l5e/assets-v1/21329923-9fba-404b-87e2-fb1142414efd/booking-logo.webp",
+      "kb": 0,
+      "start": 622
+     },
+     {
+      "url": "e/assets-v1/5ff2f3bd-67ae-4293-92eb-1b1b35ed5539/hostelworld-logo.webp",
+      "kb": 0,
+      "start": 622
+     },
+     {
+      "url": "__l5e/assets-v1/480a8878-cb85-498d-9288-f721deb88d6c/expedia-logo.webp",
+      "kb": 0,
+      "start": 622
+     },
+     {
+      "url": "/__l5e/assets-v1/85ce19e9-7cf4-45da-8802-403b2e3dbf16/agoda-logo.webp",
+      "kb": 0,
+      "start": 622
+     },
+     {
+      "url": "5e/assets-v1/8140140b-352d-4e8e-9258-57cf92355436/makemytrip-logo.webp",
+      "kb": 0,
+      "start": 622
+     },
+     {
+      "url": "__l5e/assets-v1/f0fc9e63-7186-4303-9582-4ba85cbee0dd/goibibo-logo.webp",
+      "kb": 0,
+      "start": 622
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 206,
+      "end": 491
+     },
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 206,
+      "end": 2758
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 208,
+      "end": 455
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 208,
+      "end": 620
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 208,
+      "end": 641
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 208,
+      "end": 741
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 209,
+      "end": 763
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 209,
+      "end": 992
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 209,
+      "end": 862
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 209,
+      "end": 949
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 209,
+      "end": 1041
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 209,
+      "end": 1091
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 209,
+      "end": 1113
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 210,
+      "end": 1156
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 211,
+      "end": 1163
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 211,
+      "end": 1248
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 211,
+      "end": 1306
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 211,
+      "end": 1328
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 211,
+      "end": 1599
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 211,
+      "end": 1363
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 211,
+      "end": 1807
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 211,
+      "end": 1513
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 212,
+      "end": 1506
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 212,
+      "end": 1543
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 213,
+      "end": 1685
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 213,
+      "end": 1707
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 213,
+      "end": 1843
+     },
+     {
+      "url": "/assets/routes-DN7qYfA7.js",
+      "kb": 14,
+      "start": 213,
+      "end": 1950
+     },
+     {
+      "url": "/assets/CtaBand-C-x7GArS.js",
+      "kb": 1,
+      "start": 214,
+      "end": 1857
+     },
+     {
+      "url": "/assets/platformLogos-DmAaFVFw.js",
+      "kb": 1,
+      "start": 214,
+      "end": 1878
+     }
+    ]
+   },
+   "blocking": []
+  },
+  {
+   "route": "/stays/best-hostel-in-shillong",
+   "lcp": 540,
+   "fcp": 540,
+   "cls": 0,
+   "el": "P \"For most travellers a top pick in Shillong is XTSY Traveller\"",
+   "breakdown": {
+    "ttfb": 152,
+    "loadDelay": 0,
+    "loadDuration": 0,
+    "renderDelay": 388
+   },
+   "image": null,
+   "longTasks": 96,
+   "before": {
+    "jsKb": 333,
+    "cssKb": 0,
+    "imgKb": 24,
+    "thirdPartyKb": 0,
+    "requests": 34,
+    "images": [
+     {
+      "url": "/img/o/xtsy-hostel-front-828.avif",
+      "kb": 18,
+      "start": 191
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 191
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 191,
+      "end": 2531
+     },
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 192,
+      "end": 449
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 192,
+      "end": 421
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 193,
+      "end": 385
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 193,
+      "end": 550
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 193,
+      "end": 700
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 193,
+      "end": 736
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 193,
+      "end": 843
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 193,
+      "end": 757
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 193,
+      "end": 900
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 194,
+      "end": 865
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 194,
+      "end": 922
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 194,
+      "end": 972
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 195,
+      "end": 1015
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 195,
+      "end": 1029
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 195,
+      "end": 1122
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 195,
+      "end": 1136
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 195,
+      "end": 1436
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1187
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 196,
+      "end": 1222
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 196,
+      "end": 1336
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 196,
+      "end": 1666
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1366
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1394
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 196,
+      "end": 1523
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 196,
+      "end": 1544
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 196,
+      "end": 1680
+     },
+     {
+      "url": "/assets/best-hostel-in-shillong-BV4MXkWN.js",
+      "kb": 0,
+      "start": 196,
+      "end": 1608
+     },
+     {
+      "url": "/assets/StayHubV2-Dgea0Lrd.js",
+      "kb": 4,
+      "start": 196,
+      "end": 1737
+     }
+    ]
+   },
+   "blocking": []
+  },
+  {
+   "route": "/stays/experience-by-xtsy",
+   "lcp": 564,
+   "fcp": 564,
+   "cls": 0.007,
+   "el": "H1 \"Experience by XTSY: The Romantic Couple Stay in India is now\"",
+   "breakdown": {
+    "ttfb": 152,
+    "loadDelay": 0,
+    "loadDuration": 0,
+    "renderDelay": 412
+   },
+   "image": null,
+   "longTasks": 121,
+   "before": {
+    "jsKb": 411,
+    "cssKb": 0,
+    "imgKb": 310,
+    "thirdPartyKb": 0,
+    "requests": 50,
+    "images": [
+     {
+      "url": "/img/o/xtsy-270-xtsy270-900.avif",
+      "kb": 54,
+      "start": 184
+     },
+     {
+      "url": "/img/o/xtsy-270-xtsy270-6-1280.avif",
+      "kb": 42,
+      "start": 184
+     },
+     {
+      "url": "/img/emoji/shooting_star_3d.png",
+      "kb": 40,
+      "start": 184
+     },
+     {
+      "url": "/img/emoji/heart_with_ribbon_3d.png",
+      "kb": 33,
+      "start": 184
+     },
+     {
+      "url": "/img/o/xtsy-270-xtsy270-2-900.avif",
+      "kb": 32,
+      "start": 184
+     },
+     {
+      "url": "/img/emoji/two_hearts_3d.png",
+      "kb": 30,
+      "start": 184
+     },
+     {
+      "url": "/img/emoji/glowing_star_3d.png",
+      "kb": 28,
+      "start": 183
+     },
+     {
+      "url": "/img/emoji/crescent_moon_3d.png",
+      "kb": 24,
+      "start": 184
+     },
+     {
+      "url": "/img/emoji/sparkles_3d.png",
+      "kb": 22,
+      "start": 184
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 183
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 185,
+      "end": 3876
+     },
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 185,
+      "end": 464
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 185,
+      "end": 428
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 185,
+      "end": 601
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 185,
+      "end": 629
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 185,
+      "end": 758
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 185,
+      "end": 771
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 185,
+      "end": 1001
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 186,
+      "end": 958
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 186,
+      "end": 972
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 186,
+      "end": 1051
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 186,
+      "end": 1158
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 186,
+      "end": 1122
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 186,
+      "end": 1165
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 186,
+      "end": 1180
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 186,
+      "end": 1251
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 186,
+      "end": 1316
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 186,
+      "end": 1337
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 186,
+      "end": 1637
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 186,
+      "end": 1380
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 186,
+      "end": 1816
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 186,
+      "end": 1530
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 187,
+      "end": 1523
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 187,
+      "end": 1559
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 187,
+      "end": 1723
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 187,
+      "end": 1709
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 187,
+      "end": 1851
+     },
+     {
+      "url": "/assets/experience-by-xtsy-CIsXN81t.js",
+      "kb": 18,
+      "start": 187,
+      "end": 2109
+     },
+     {
+      "url": "/assets/signaturePackages--5DKSd4X.js",
+      "kb": 6,
+      "start": 187,
+      "end": 1987
+     },
+     {
+      "url": "/assets/HomeReviews-DiY-ugiQ.js",
+      "kb": 52,
+      "start": 187,
+      "end": 2845
+     }
+    ]
+   },
+   "blocking": []
+  },
+  {
+   "route": "/tours/5n-6d-tawang-tour",
+   "lcp": 916,
+   "fcp": 516,
+   "cls": 0,
+   "el": "IMG sig-5n-6d-tawang-tour-828.avif",
+   "breakdown": {
+    "ttfb": 152,
+    "loadDelay": 38,
+    "loadDuration": 701,
+    "renderDelay": 25
+   },
+   "image": {
+    "file": "sig-5n-6d-tawang-tour-828.avif",
+    "inServerHtml": true,
+    "preloaded": true
+   },
+   "longTasks": 68,
+   "before": {
+    "jsKb": 414,
+    "cssKb": 0,
+    "imgKb": 37,
+    "thirdPartyKb": 0,
+    "requests": 50,
+    "images": [
+     {
+      "url": "/img/px/sig-5n-6d-tawang-tour-828.avif",
+      "kb": 31,
+      "start": 190
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 191
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 192,
+      "end": 3080
+     },
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 192,
+      "end": 455
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 192,
+      "end": 419
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 193,
+      "end": 534
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 193,
+      "end": 591
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 193,
+      "end": 741
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 193,
+      "end": 792
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 194,
+      "end": 942
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 194,
+      "end": 992
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 194,
+      "end": 1049
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 195,
+      "end": 1064
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 195,
+      "end": 1113
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 195,
+      "end": 1135
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 195,
+      "end": 1163
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 195,
+      "end": 1207
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 195,
+      "end": 1270
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 195,
+      "end": 1328
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 196,
+      "end": 1614
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1336
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 196,
+      "end": 1400
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 197,
+      "end": 1543
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 197,
+      "end": 1828
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 197,
+      "end": 1522
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 197,
+      "end": 1578
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 197,
+      "end": 1715
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 197,
+      "end": 1721
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 197,
+      "end": 1865
+     },
+     {
+      "url": "/assets/_slug-BFEha4V9.js",
+      "kb": 31,
+      "start": 198,
+      "end": 2179
+     },
+     {
+      "url": "/assets/input-BjcfyhDE.js",
+      "kb": 1,
+      "start": 198,
+      "end": 1886
+     },
+     {
+      "url": "/assets/textarea-ChLBn5Iu.js",
+      "kb": 1,
+      "start": 199,
+      "end": 1900
+     }
+    ]
+   },
+   "blocking": []
+  },
+  {
+   "route": "/destinations/meghalaya/shillong",
+   "lcp": 1124,
+   "fcp": 500,
+   "cls": 0.001,
+   "el": "IMG hero-shillong-828.avif",
+   "breakdown": {
+    "ttfb": 152,
+    "loadDelay": 39,
+    "loadDuration": 910,
+    "renderDelay": 23
+   },
+   "image": {
+    "file": "hero-shillong-828.avif",
+    "inServerHtml": true,
+    "preloaded": true
+   },
+   "longTasks": 55,
+   "before": {
+    "jsKb": 340,
+    "cssKb": 0,
+    "imgKb": 103,
+    "thirdPartyKb": 0,
+    "requests": 38,
+    "images": [
+     {
+      "url": "/img/sp/hero-shillong-828.avif",
+      "kb": 44,
+      "start": 191
+     },
+     {
+      "url": "/img/pl/dest-shillong-peak-828.avif",
+      "kb": 29,
+      "start": 484
+     },
+     {
+      "url": "/img/pl/vx-umiam-828.avif",
+      "kb": 24,
+      "start": 483
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 191
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 192,
+      "end": 2931
+     },
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 193,
+      "end": 436
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 193,
+      "end": 414
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 193,
+      "end": 372
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 193,
+      "end": 522
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 193,
+      "end": 650
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 193,
+      "end": 729
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 194,
+      "end": 850
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 194,
+      "end": 743
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 194,
+      "end": 965
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 194,
+      "end": 900
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 195,
+      "end": 1023
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 195,
+      "end": 1036
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 196,
+      "end": 1087
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1130
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 196,
+      "end": 1244
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 196,
+      "end": 1251
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1272
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 196,
+      "end": 1558
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 197,
+      "end": 1322
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 197,
+      "end": 1837
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 197,
+      "end": 1451
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 197,
+      "end": 1466
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 198,
+      "end": 1494
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 198,
+      "end": 1644
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 198,
+      "end": 1637
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 198,
+      "end": 1794
+     },
+     {
+      "url": "/assets/_city-CcBN3oAC.js",
+      "kb": 7,
+      "start": 198,
+      "end": 1852
+     },
+     {
+      "url": "/assets/RouteHeroCard-vpnR-21A.js",
+      "kb": 2,
+      "start": 199,
+      "end": 1859
+     },
+     {
+      "url": "/assets/DestinationCard-BxJN3lAX.js",
+      "kb": 1,
+      "start": 200,
+      "end": 1830
+     }
+    ]
+   },
+   "blocking": []
+  },
+  {
+   "route": "/guides/living-root-bridges-meghalaya",
+   "lcp": 2884,
+   "fcp": 544,
+   "cls": 0,
+   "el": "IMG vx-root-bridge-828.avif",
+   "breakdown": {
+    "ttfb": 152,
+    "loadDelay": 37,
+    "loadDuration": 2634,
+    "renderDelay": 61
+   },
+   "image": {
+    "file": "vx-root-bridge-828.avif",
+    "inServerHtml": true,
+    "preloaded": true
+   },
+   "longTasks": 103,
+   "before": {
+    "jsKb": 345,
+    "cssKb": 0,
+    "imgKb": 144,
+    "thirdPartyKb": 0,
+    "requests": 36,
+    "images": [
+     {
+      "url": "/img/pl/vx-root-bridge-828.avif",
+      "kb": 138,
+      "start": 189
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 190
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 190,
+      "end": 3188
+     },
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 190,
+      "end": 477
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 191,
+      "end": 441
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 191,
+      "end": 613
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 191,
+      "end": 648
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 191,
+      "end": 777
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 192,
+      "end": 820
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 192,
+      "end": 856
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 192,
+      "end": 1020
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 192,
+      "end": 1106
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 193,
+      "end": 999
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 193,
+      "end": 1149
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 193,
+      "end": 1170
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 193,
+      "end": 1213
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 193,
+      "end": 1271
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 194,
+      "end": 1392
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 194,
+      "end": 1414
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 194,
+      "end": 1785
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 194,
+      "end": 1450
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 194,
+      "end": 1607
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 195,
+      "end": 1678
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 195,
+      "end": 2079
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 195,
+      "end": 1792
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1850
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 196,
+      "end": 2000
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 196,
+      "end": 1972
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 196,
+      "end": 2158
+     },
+     {
+      "url": "/assets/_slug-rBMltEPm.js",
+      "kb": 6,
+      "start": 196,
+      "end": 2236
+     },
+     {
+      "url": "/assets/StayEatExplore-DtkREfmj.js",
+      "kb": 2,
+      "start": 197,
+      "end": 2215
+     },
+     {
+      "url": "/assets/blocks-C7h_YqQM.js",
+      "kb": 4,
+      "start": 197,
+      "end": 2301
+     }
+    ]
+   },
+   "blocking": []
+  },
+  {
+   "route": "/tab-bistro",
+   "lcp": 568,
+   "fcp": 568,
+   "cls": 0.067,
+   "el": "P \"Looking for restaurants in Shillong? TAB Bistro by XTSY brin\"",
+   "breakdown": {
+    "ttfb": 153,
+    "loadDelay": 0,
+    "loadDuration": 0,
+    "renderDelay": 415
+   },
+   "image": null,
+   "longTasks": 127,
+   "before": {
+    "jsKb": 400,
+    "cssKb": 0,
+    "imgKb": 25,
+    "thirdPartyKb": 0,
+    "requests": 37,
+    "images": [
+     {
+      "url": "/img/o/xtsy-tab-bistro-by-xtsy-1-828.avif",
+      "kb": 19,
+      "start": 345
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 184
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 185,
+      "end": 2860
+     },
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 185,
+      "end": 450
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 185,
+      "end": 429
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 186,
+      "end": 393
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 186,
+      "end": 557
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 186,
+      "end": 693
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 186,
+      "end": 751
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 186,
+      "end": 858
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 187,
+      "end": 700
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 187,
+      "end": 850
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 187,
+      "end": 873
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 188,
+      "end": 944
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 188,
+      "end": 922
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 188,
+      "end": 1036
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 188,
+      "end": 1029
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 188,
+      "end": 1101
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 189,
+      "end": 1136
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 189,
+      "end": 1422
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 189,
+      "end": 1194
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 189,
+      "end": 1229
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 189,
+      "end": 1337
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 189,
+      "end": 1644
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 190,
+      "end": 1373
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 190,
+      "end": 1408
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 190,
+      "end": 1529
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 190,
+      "end": 1551
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 190,
+      "end": 1708
+     },
+     {
+      "url": "/assets/tab-bistro-DxGWROyL.js",
+      "kb": 11,
+      "start": 190,
+      "end": 1780
+     },
+     {
+      "url": "/assets/HomeReviews-DiY-ugiQ.js",
+      "kb": 52,
+      "start": 190,
+      "end": 2653
+     },
+     {
+      "url": "/assets/tabBistroMenu-NlrAuPuh.js",
+      "kb": 2,
+      "start": 190,
+      "end": 1759
+     }
+    ]
+   },
+   "blocking": []
+  },
+  {
+   "route": "/about/faq",
+   "lcp": 636,
+   "fcp": 512,
+   "cls": 0,
+   "el": "IMG xtsy-hostel-front-828.avif",
+   "breakdown": {
+    "ttfb": 152,
+    "loadDelay": 38,
+    "loadDuration": 431,
+    "renderDelay": 15
+   },
+   "image": {
+    "file": "xtsy-hostel-front-828.avif",
+    "inServerHtml": true,
+    "preloaded": false
+   },
+   "longTasks": 54,
+   "before": {
+    "jsKb": 334,
+    "cssKb": 0,
+    "imgKb": 24,
+    "thirdPartyKb": 0,
+    "requests": 34,
+    "images": [
+     {
+      "url": "/img/o/xtsy-hostel-front-828.avif",
+      "kb": 18,
+      "start": 190
+     },
+     {
+      "url": "/assets/xtsy-color-logo-DLbAB-SC.webp",
+      "kb": 6,
+      "start": 191
+     }
+    ],
+    "scripts": [
+     {
+      "url": "/assets/jsx-runtime-B4UN2VIk.js",
+      "kb": 4,
+      "start": 191,
+      "end": 464
+     },
+     {
+      "url": "/assets/index-X_KE-zn4.js",
+      "kb": 205,
+      "start": 191,
+      "end": 2517
+     },
+     {
+      "url": "/assets/react-dom-gWqXm1NC.js",
+      "kb": 2,
+      "start": 191,
+      "end": 435
+     },
+     {
+      "url": "/assets/invariant-DEEwAagU.js",
+      "kb": 0,
+      "start": 192,
+      "end": 571
+     },
+     {
+      "url": "/assets/redirect-D2YulXhr.js",
+      "kb": 1,
+      "start": 192,
+      "end": 607
+     },
+     {
+      "url": "/assets/router-compat-Hx-33lHH.js",
+      "kb": 6,
+      "start": 193,
+      "end": 714
+     },
+     {
+      "url": "/assets/helmet-ITihhdy4.js",
+      "kb": 6,
+      "start": 193,
+      "end": 729
+     },
+     {
+      "url": "/assets/dialog-CIphSbWd.js",
+      "kb": 12,
+      "start": 193,
+      "end": 915
+     },
+     {
+      "url": "/assets/dist-DFc3gDaP.js",
+      "kb": 2,
+      "start": 193,
+      "end": 807
+     },
+     {
+      "url": "/assets/utils-D0T3A-kS.js",
+      "kb": 8,
+      "start": 193,
+      "end": 922
+     },
+     {
+      "url": "/assets/x-kpKbRpB5.js",
+      "kb": 0,
+      "start": 194,
+      "end": 893
+     },
+     {
+      "url": "/assets/createLucideIcon-CFLhf0yt.js",
+      "kb": 1,
+      "start": 194,
+      "end": 980
+     },
+     {
+      "url": "/assets/SiteFooter-xrMtVofD.js",
+      "kb": 6,
+      "start": 194,
+      "end": 986
+     },
+     {
+      "url": "/assets/booking-D_sEIg32.js",
+      "kb": 2,
+      "start": 194,
+      "end": 1064
+     },
+     {
+      "url": "/assets/hostelPolicies-B61lRQ2W.js",
+      "kb": 1,
+      "start": 194,
+      "end": 1079
+     },
+     {
+      "url": "/assets/neTaxonomy-BwN_g-j7.js",
+      "kb": 5,
+      "start": 195,
+      "end": 1136
+     },
+     {
+      "url": "/assets/SEOHead-qlfjbIUX.js",
+      "kb": 3,
+      "start": 196,
+      "end": 1193
+     },
+     {
+      "url": "/assets/meghalayaDestinations-rBNb2Kav.js",
+      "kb": 22,
+      "start": 196,
+      "end": 1473
+     },
+     {
+      "url": "/assets/preload-helper-7y9sWmk5.js",
+      "kb": 1,
+      "start": 196,
+      "end": 1229
+     },
+     {
+      "url": "/assets/brandFacts-DXWzcPku.js",
+      "kb": 2,
+      "start": 196,
+      "end": 1272
+     },
+     {
+      "url": "/assets/meghalayaTransportReference---8HWCmU.js",
+      "kb": 2,
+      "start": 197,
+      "end": 1394
+     },
+     {
+      "url": "/assets/roomTypes-DO6ubnV_.js",
+      "kb": 25,
+      "start": 197,
+      "end": 1687
+     },
+     {
+      "url": "/assets/v2Images-Cwix77ep.js",
+      "kb": 1,
+      "start": 197,
+      "end": 1408
+     },
+     {
+      "url": "/assets/pricing-BmKUXJPT.js",
+      "kb": 1,
+      "start": 197,
+      "end": 1444
+     },
+     {
+      "url": "/assets/panoramaPricing-DB26DZQU.js",
+      "kb": 0,
+      "start": 198,
+      "end": 1580
+     },
+     {
+      "url": "/assets/removedPages-qpwBEhyC.js",
+      "kb": 2,
+      "start": 198,
+      "end": 1594
+     },
+     {
+      "url": "/assets/faq-EQTsbrpy.js",
+      "kb": 2,
+      "start": 198,
+      "end": 1680
+     },
+     {
+      "url": "/assets/routing-Ben0GOCB.js",
+      "kb": 7,
+      "start": 198,
+      "end": 1723
+     },
+     {
+      "url": "/assets/blocks-C7h_YqQM.js",
+      "kb": 4,
+      "start": 198,
+      "end": 1773
+     }
+    ]
+   },
+   "blocking": []
+  }
+ ]
+}
