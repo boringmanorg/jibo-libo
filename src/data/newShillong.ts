@@ -136,6 +136,16 @@ export const POLICE_BAZAR_KM = 12;
 const away = (p: NSPlace) => (p.roadKm ? `${fmtKm(p.roadKm)} by road from ${p.short}` : `in the same township as ${p.short}`);
 const dorm = () => inr(lowestDormPrice());
 const king = () => inr(roomPrice('king-double-room').now);
+const triple = () => inr(roomPrice('triple-room').now);
+const suite = () => inr(roomPrice('xtsy-270').now);
+const roomsSlug = (p: NSPlace) => `rooms-near-${ROOMS_SLUG_BASE[p.id]}`;
+/** Places that get a private-rooms page (owner, 5 Dec 2026). Zostel's searchers want a hostel, so it has none. */
+const ROOMS_SLUG_BASE: Record<string, string> = {
+  iim: 'iim-shillong', nift: 'nift-shillong', neigrihms: 'neigrihms', neiah: 'neiah-shillong', mlcu: 'mlcu-shillong',
+  nielit: 'nielit-shillong', 'tech-park': 'shillong-technology-park', nehu: 'nehu', laitumkhrah: 'laitumkhrah-shillong',
+  'police-bazar': 'police-bazar-shillong', airport: 'shillong-airport', assembly: 'meghalaya-assembly', 'mlcu-sti': 'mlcu-sti-hub',
+  windermere: 'windermere-resort-shillong',
+};
 const wa = (t: string) => `https://wa.me/918837317070?text=${encodeURIComponent(t)}`;
 const sourcesLine = (p: NSPlace) => `Sources: ${p.sources.map((s) => s.label).join('; ')}. Checked ${NS_CHECKED}.`;
 
@@ -161,6 +171,7 @@ function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: s
         `King Room with Mountain View: ${king()} a night`,
         'TAB Bistro on site; a bonfire every night for in-house guests',
         'Check-in 12 PM, check-out 11 AM; pay at the hotel',
+        ...(ROOMS_SLUG_BASE[p.id] ? [`Want a private room instead? See private rooms near ${p.short} (/guides/${roomsSlug(p)})`] : []),
       ] },
       { heading: 'Sources', content: sourcesLine(p), listItems: [] },
     ],
@@ -195,6 +206,48 @@ function restaurantPage(slug: string, p: NSPlace): Page {
     keywords: [`restaurant near ${p.short.toLowerCase()}`, `food near ${p.short.toLowerCase()}`, 'tab bistro new shillong'],
     relatedSlugs: related(slug, ['restaurants-in-new-shillong-township']),
     ctaText: 'See TAB Bistro', ctaLink: '/tab-bistro',
+  };
+}
+
+
+/**
+ * Private rooms near a place: for travellers who want their own room, a family room or meals on site rather
+ * than a dorm. Owner, 5 Dec 2026: reach those searches without calling XTSY a homestay or guest house.
+ */
+function roomsPage(p: NSPlace): Page {
+  const slug = roomsSlug(p);
+  return {
+    slug,
+    title: [`Private Rooms near ${p.short}: Family & Couple Stays | XTSY`, `Private Rooms near ${p.short} | XTSY New Shillong`, `Rooms near ${p.short} | XTSY`].find((t) => t.length <= 60)!,
+    metaDescription: `Private rooms ${p.roadKm ? `${fmtKm(p.roadKm)} from ${p.short}` : `near ${p.short}`}: King Room ${king()}, Triple Room ${triple()} for families, meals at TAB Bistro on site.`,
+    h1: `Private rooms near ${p.name}`,
+    intro: `Need your own room near ${p.name}? XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, is ${away(p)} and has private rooms for two or three, a glass suite for couples, and TAB Bistro on site for breakfast and dinner. It is on the quiet, green side of Shillong.`,
+    quickAnswer: `XTSY Travellers Hostel is ${away(p)}. Private rooms: King Room with Mountain View ${king()} (2 guests), Triple Room with Mountain View ${triple()} (3 guests) and the Experience by XTSY glass suite ${suite()} (2 guests, stay only), with TAB Bistro on site.`,
+    sections: [
+      { heading: 'Private rooms', content: 'Prices are per room per night from the live booking inventory.', listItems: [
+        `King Room with Mountain View: ${king()}, for 2 guests`,
+        `Triple Room with Mountain View: ${triple()}, for 3 guests, suited to families and friends`,
+        `Experience by XTSY glass suite: ${suite()}, for 2 guests, stay only`,
+      ] },
+      { heading: 'Meals on site', content: `TAB Bistro by XTSY is in the same building. ${BISTRO_HOURS_SENTENCE} Breakfast is chosen from the menu.`, listItems: [] },
+      { heading: 'Longer stays', content: 'For a week or a month, the workation plans at /stays/workation include breakfast from the TAB Bistro menu, with stable business internet and daily housekeeping.', listItems: [] },
+      { heading: 'Good to know', content: `${p.name}: ${p.facts.length ? p.facts[0] : `${fmtKm(p.roadKm!)} by road from XTSY.`}`, listItems: [
+        `Distance: ${away(p)}`,
+        'Check-in 12 PM, check-out 11 AM; pay at the hotel',
+        'Cats and birds welcome; dogs depending on breed and size',
+        'A bonfire every night for in-house guests',
+      ] },
+      { heading: 'Sources', content: sourcesLine(p), listItems: [] },
+    ],
+    faqs: [
+      { question: `Is there a private room near ${p.short}?`, answer: `Yes. XTSY Travellers Hostel is ${away(p)} and has the King Room with Mountain View (${king()}, 2 guests), the Triple Room with Mountain View (${triple()}, 3 guests) and the Experience by XTSY glass suite (${suite()}).` },
+      { question: 'Can a family of three stay together?', answer: `Yes, in the Triple Room with Mountain View, ${triple()} a night for 3 guests.` },
+      { question: 'Is food available where I stay?', answer: `Yes. TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE}` },
+      { question: 'Can I stay for a week or a month?', answer: 'Yes. The workation plans at XTSY include breakfast from the TAB Bistro menu, stable business internet and daily housekeeping.' },
+    ],
+    keywords: [`private room near ${p.short.toLowerCase()}`, `rooms near ${p.short.toLowerCase()}`, `family room near ${p.short.toLowerCase()}`, `stay near ${p.short.toLowerCase()}`, `accommodation near ${p.short.toLowerCase()}`],
+    relatedSlugs: related(slug, [p.id === 'airport' ? 'hostel-near-shillong-airport' : '']).filter(Boolean),
+    ctaText: 'Check rooms and book', ctaLink: BOOKING_URL,
   };
 }
 
@@ -256,8 +309,12 @@ export const NEW_SHILLONG_PAGES: Page[] = [
   restaurantPage('restaurant-near-mlcu-shillong', P.mlcu),
 ];
 
-export const NEW_SHILLONG_NEW_SLUGS = ['new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'stay-near-nielit-shillong', 'stay-near-shillong-technology-park', 'hostel-near-meghalaya-assembly', 'hostel-near-mlcu-sti-hub', 'hostel-near-windermere-resort-shillong', 'hostel-near-zostel-shillong'];
+export const ROOMS_PAGES = Object.keys(ROOMS_SLUG_BASE).map((id) => roomsPage(P[id]));
+NEW_SHILLONG_PAGES.push(...ROOMS_PAGES);
+
+export const NEW_SHILLONG_NEW_SLUGS = [...ROOMS_PAGES.map((p) => p.slug), 'new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'stay-near-nielit-shillong', 'stay-near-shillong-technology-park', 'hostel-near-meghalaya-assembly', 'hostel-near-mlcu-sti-hub', 'hostel-near-windermere-resort-shillong', 'hostel-near-zostel-shillong'];
 export const NEW_SHILLONG_NEW_PAGES: SEOPageData[] = NEW_SHILLONG_PAGES.filter((p) => NEW_SHILLONG_NEW_SLUGS.includes(p.slug)).map((p) => ({
-  ...p, category: 'accommodation', schemaType: 'Article',
+  // The hub sits with accommodation; stay and rooms pages with hostels, inside the category caps.
+  ...p, category: p.slug === 'new-shillong-township-guide' ? 'accommodation' : 'hostels', schemaType: 'Article',
 }) as SEOPageData);
 export { wa as nsWhatsApp };

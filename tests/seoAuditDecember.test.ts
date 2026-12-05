@@ -288,3 +288,19 @@ describe('New Shillong cluster (owner, 5 Dec 2026)', () => {
     expect(JSON.stringify(findSEOPage('restaurant-near-mlcu-shillong'))).not.toMatch(/MLCU, New Shillong Township/);
   });
 });
+
+describe('private rooms near New Shillong places (owner, 5 Dec 2026)', () => {
+  it('has a rooms page per place that never calls XTSY a homestay or guest house', async () => {
+    const { ROOMS_PAGES } = await import('@/data/newShillong');
+    const { findSEOPage } = await import('@/data/seoPages');
+    expect(ROOMS_PAGES.length).toBeGreaterThanOrEqual(14);
+    for (const n of ROOMS_PAGES) {
+      const p = findSEOPage(n.slug)!;
+      expect(p, n.slug).toBeTruthy();
+      expect(p.title.length, n.slug).toBeLessThanOrEqual(60);
+      expect(p.metaDescription.length, n.slug).toBeLessThanOrEqual(160);
+      expect(JSON.stringify(n), n.slug).not.toMatch(/home ?stay|guest ?house|budget/i);
+    }
+    expect(ROOMS_PAGES.some((p) => /zostel/.test(p.slug))).toBe(false);
+  });
+});
