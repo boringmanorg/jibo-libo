@@ -1,0 +1,73 @@
+name: ZimmerStack price sync
+
+# Runs daily. Reads the room rates on the XTSY ZimmerStack booking page and, when any
+# differ from the site (smart pricing), opens a pull request that updates the rate file
+# (src/properties/xtsyHostel.ts), the prices written into page copy, and the test snapshot.
+# Nothing goes live until the owner merges the PR and publishes in Lovable.
+# When rates match, it only writes a summary.
+
+on:
+  schedule:
+    # 01:13 UTC — 06:43 IST.
+    - cron: '13 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: zimmerstack-price-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Checkout (plain git)
+        run: |
+          set -euo pipefail
+          git init -q .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --depth=1 origin main
+          git checkout -q -B main FETCH_HEAD
+
+      - name: Compare with ZimmerStack
+        run: node scripts/zimmerstack/price-sync.mjs
+
+      - name: Open a pull request for changed rates
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            echo "No rate changes."
+            exit 0
+          fi
+          # One open sync PR at a time: skip if one is already waiting for review.
+          if gh pr list --repo "$GITHUB_REPOSITORY" --state open --search "head:bot/zimmerstack-prices" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "::warning::A ZimmerStack price PR is already open. Merge or close it first."
+            exit 0
+          fi
+          branch="bot/zimmerstack-prices-$(date -u +%Y%m%d)"
+          git config user.name "xtsy-ci"
+          git config user.email "ci@xtsy.one"
+          git checkout -q -b "$branch"
+          git add -A
+          git commit -q -m "Prices: follow ZimmerStack rates ($(date -u +%d\ %b\ %Y))"
+          git push -q origin "$branch"
+          {
+            echo "ZimmerStack shows different room rates from the site, so this PR updates them everywhere."
+            echo
+            cat "$GITHUB_STEP_SUMMARY"
+            echo
+            echo "Files changed:"
+            git diff --name-only HEAD~1 | sed 's/^/- /'
+            echo
+            echo "Check the diff before merging: a tour, fee or bus fare that happens to equal an old room rate should not change. After merging, publish in Lovable."
+          } > /tmp/pr-body.md
+          gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$branch" \
+            --title "Prices: follow ZimmerStack rates ($(date -u +%d\ %b\ %Y))" \
+            --body-file /tmp/pr-body.md \
+            || { echo "::error::Could not open the PR (Settings → Actions → General → allow GitHub Actions to create pull requests). The branch $branch is pushed; open the PR from it."; exit 1; }
