@@ -29,7 +29,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/about/xtsy-facts",
     "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
-    "description": "XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bistro run as franchises. Coimbatore startup, incorporated 29 September 2026."
+    "description": "XTSY Ventures Private Limited is the brand owner and franchisor of XTSY; the hostel and TAB Bistro run as franchises. Coimbatore, incorporated 2026."
   },
   {
     "path": "/tours/adventure-tours-northeast-india",

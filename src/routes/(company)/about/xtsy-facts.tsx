@@ -57,7 +57,7 @@ export const Route = createFileRoute("/(company)/about/xtsy-facts")({
       path: "/about/xtsy-facts",
       title: "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
       description:
-        "XTSY Ventures Private Limited, brand owner and franchisor of XTSY: the hostel and TAB Bistro run as franchises. Coimbatore startup, incorporated 29 September 2026.",
+        "XTSY Ventures Private Limited is the brand owner and franchisor of XTSY; the hostel and TAB Bistro run as franchises. Coimbatore, incorporated 2026.",
       keywords: "XTSY facts, XTSY Ventures Private Limited, who owns XTSY, XTSY Shillong address, XTSY franchise",
       jsonLd: [organizationSchema, breadcrumbSchema],
     }),
