@@ -16,8 +16,12 @@ describe('/stays showcase, no Zostel comparison', () => {
     expect(legacyRedirectTarget('/guides/zostel-vs-xtsy-shillong')).toBe('/stays');
     expect(legacyRedirectTarget('/xtsy-vs-zostel')).toBe('/stays');
   });
-  it('no page, sitemap or search file names Zostel', () => {
-    const hits = execSync("git grep -il zostel -- src public ':!src/data/legacyRedirects.ts' ':!src/data/movedPages.ts' ':!src/admin' ':!src/routes/(admin)' ':!src/routeTree.gen.ts' ':!src/booking' ':!src/components/booking' ':!src/data/seoPagesFestivals.ts' || true", { encoding: 'utf8' }).trim();
+  // Owner, 5 Dec 2026: Zostel Shillong may appear only as a distance landmark (New Shillong guide and llms files).
+  it('no page, sitemap or search file names Zostel except the distance landmark', () => {
+    const hits = execSync("git grep -il zostel -- src public ':!src/data/legacyRedirects.ts' ':!src/data/movedPages.ts' ':!src/admin' ':!src/routes/(admin)' ':!src/routeTree.gen.ts' ':!src/booking' ':!src/components/booking' ':!src/data/seoPagesFestivals.ts' ':!src/data/newShillong.ts' ':!public/llms.txt' ':!public/llms-full.txt' || true", { encoding: 'utf8' }).trim();
     expect(hits).toBe('');
+    for (const f of ['public/llms.txt', 'public/llms-full.txt']) {
+      for (const line of readFileSync(f, 'utf8').split('\n').filter((l) => /zostel/i.test(l))) expect(line, f).toMatch(/Zostel Shillong 7\.4 km/);
+    }
   });
 });

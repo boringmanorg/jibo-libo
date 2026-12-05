@@ -15,7 +15,7 @@ export interface NSPlace {
   id: string;
   name: string;
   short: string;
-  kind: 'institute' | 'hospital' | 'college' | 'government' | 'transport' | 'locality';
+  kind: 'institute' | 'hospital' | 'college' | 'government' | 'transport' | 'locality' | 'landmark';
   locality: string;
   address?: string;
   status: PlaceStatus;
@@ -87,6 +87,15 @@ export const NS_PLACES: NSPlace[] = [
     status: 'open', roadKm: 12.2,
     facts: ['A central university established on 19 July 1973 under the North-Eastern Hill University Act, with its main campus at Mawkynroh-Umshing.'],
     sources: [{ label: 'North-Eastern Hill University (Wikipedia)', url: 'https://en.wikipedia.org/wiki/North-Eastern_Hill_University' }],
+  },
+  // Other stays named only as distance landmarks, at the owner's request (5 Dec 2026). No comparison.
+  {
+    id: 'windermere', name: 'Windermere Resort, Shillong', short: 'Windermere Resort', kind: 'landmark', locality: 'Shillong',
+    status: 'open', roadKm: 5.2, facts: [], sources: [{ label: 'Distance confirmed by XTSY', url: 'https://xtsy.one/guides/new-shillong-township-guide' }],
+  },
+  {
+    id: 'zostel', name: 'Zostel Shillong', short: 'Zostel Shillong', kind: 'landmark', locality: 'Shillong',
+    status: 'open', roadKm: 7.4, facts: [], sources: [{ label: 'Distance confirmed by XTSY', url: 'https://xtsy.one/guides/new-shillong-township-guide' }],
   },
   {
     id: 'knowledge-city', name: 'New Shillong Knowledge City', short: 'the Knowledge City', kind: 'government', locality: 'Mawpdang and Mawkhanu, New Shillong',
@@ -209,6 +218,7 @@ export const NEW_SHILLONG_PAGES: Page[] = [
     faqs: [
       { question: 'Where is New Shillong Township?', answer: 'On the eastern side of Shillong, around Mawdiangdiang and Umsawli, with the Knowledge City planned at Mawpdang and Mawkhanu.' },
       { question: 'When will the new Meghalaya Secretariat open?', answer: 'The Secretariat and Assembly at Umsawli are under construction, with completion targeted for 2027 as reported in August 2026. The foundation stone was laid on 21 January 2025.' },
+      { question: 'How far is XTSY from Zostel Shillong and Windermere Resort?', answer: `By road, XTSY Travellers Hostel is ${fmtKm(P.zostel.roadKm!)} from Zostel Shillong and ${fmtKm(P.windermere.roadKm!)} from Windermere Resort, Shillong.` },
       { question: 'Which institutes are in New Shillong?', answer: 'IIM Shillong and NIFT Shillong at Umsawli, and NEIGRIHMS and NEIAH at Mawdiangdiang.' },
       { question: 'How far is New Shillong from Police Bazar?', answer: `XTSY on Mawdiangdiang Road is ${POLICE_BAZAR_KM} km from Police Bazar by road.` },
     ],
