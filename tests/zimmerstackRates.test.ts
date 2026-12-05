@@ -1,10 +1,20 @@
 import { describe, expect, it } from 'vitest';
-import { publicRate } from '@/data/publicRates';
+import { readFileSync } from 'node:fs';
+import { publicRate, ENGINE_ROOM_ID, priceRange } from '@/data/publicRates';
 
-/** Direct rates on the ZimmerStack booking page, read 4 Dec 2026 (owner: prices as per ZimmerStack). */
-describe('room rates match ZimmerStack', () => {
-  it.each([
-    ['8-bed-mixed-dorm', 450], ['6-bed-standard-dorm', 500], ['6-bed-mixed-dorm', 550], ['4-bed-female-only-dorm', 650],
-    ['king-double-room', 2600], ['triple-room', 3250], ['xtsy-270', 5400],
-  ])('%s is ₹%i a night', (id, rate) => expect(publicRate(id as string)).toBe(rate));
+/**
+ * The site's rates equal the last ZimmerStack reading (owner, 5 Dec 2026: prices as per ZimmerStack
+ * everywhere). scripts/zimmerstack/price-sync.mjs refreshes last-read.json and the rate file together.
+ */
+const snap = JSON.parse(readFileSync('scripts/zimmerstack/last-read.json', 'utf8')) as { read: string; rates: Record<string, number> };
+
+describe('room rates match the last ZimmerStack reading', () => {
+  it.each(Object.entries(ENGINE_ROOM_ID))('%s matches ZimmerStack', (siteId, engineId) => {
+    expect(publicRate(siteId)).toBe(snap.rates[engineId]);
+  });
+  it('schema priceRange spans the lowest and highest rate', () => {
+    const all = Object.values(snap.rates);
+    const fmt = (n: number) => `₹${n.toLocaleString('en-IN')}`;
+    expect(priceRange()).toBe(`${fmt(Math.min(...all))} - ${fmt(Math.max(...all))}`);
+  });
 });

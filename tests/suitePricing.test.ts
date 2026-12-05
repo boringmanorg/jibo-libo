@@ -3,7 +3,8 @@ import { PANORAMA_STAY_ONLY, quoteStay } from '@/data/panoramaPricing';
 import { readFileSync } from 'node:fs';
 
 describe('Experience by XTSY pricing (owner, 16 and 20 Nov 2026)', () => {
-  it('stay is ₹5,400 per night without breakfast, as on ZimmerStack (owner, 4 Dec 2026)', () => expect(PANORAMA_STAY_ONLY).toBe(5400));
+  // Follows ZimmerStack (owner, 5 Dec 2026): the rate is whatever the last ZimmerStack reading says.
+  it('stay rate equals ZimmerStack, without breakfast', () => expect(PANORAMA_STAY_ONLY).toBe(JSON.parse(readFileSync('scripts/zimmerstack/last-read.json', 'utf8')).rates['experience-by-xtsy']));
   it('strike-out price is ₹9,999', () => expect(readFileSync('src/data/roomInventory.ts','utf8')).toMatch(/'xtsy-270': 9999/));
   it('no longer quotes a fixed ₹280 breakfast (owner, 20 Nov 2026: breakfast is picked from the menu)', () => {
     for (const f of ['src/pages/v2/ExperienceByXtsy.tsx']) {
