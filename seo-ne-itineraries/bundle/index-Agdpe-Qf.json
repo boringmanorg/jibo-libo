@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-CivnaOqL.js",
-      "totalBytes": 729633,
-      "mappedBytes": 716279,
+      "bundleName": ".output/public/assets/index-Agdpe-Qf.js",
+      "totalBytes": 729573,
+      "mappedBytes": 716219,
       "unmappedBytes": 13202,
       "eolBytes": 152,
       "sourceMapCommentBytes": 0,
@@ -486,13 +486,13 @@
           "size": 10188
         },
         "../../../src/lib/seo-head.ts": {
-          "size": 1862
+          "size": 1857
         },
         "../../../src/data/siteSchemas.ts": {
           "size": 3116
         },
         "../../../src/routes/index.tsx": {
-          "size": 704
+          "size": 649
         },
         "../../../src/routes/(company)/about.index.tsx": {
           "size": 396
