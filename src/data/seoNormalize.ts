@@ -94,11 +94,12 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
     return {
       heading: (t) => `Customising Your ${t}`,
       content: (t) =>
-        // Owner, 5 Dec 2026: XTSY's only stay is in New Shillong; no stay partners, no claims of owned operations elsewhere.
-        `The XTSY desk in New Shillong Township can adjust this ${t.toLowerCase()} to your dates, pace and group size. Share your plan on WhatsApp and we will check the route, drive times and permits with you.`,
+        // Owner, 5 Dec 2026: XTSY's own stay is only in New Shillong; the desk finds hotels elsewhere through its accommodation network.
+        `The XTSY desk in New Shillong Township can adjust this ${t.toLowerCase()} to your dates, pace and group size, and help find hotels along the way through XTSY's accommodation network across Northeast India.`,
       items: () => [
         `Day-by-day plan adjusted to your pace`,
         `Realistic drive times with buffer days for hill roads`,
+        `Hotels found through XTSY's accommodation network across Northeast India`,
         `Guidance on Inner Line Permits where a state needs one`,
         `Single WhatsApp point of contact throughout`,
         `Share your dates on ${WA}`,
@@ -166,8 +167,8 @@ const extraFaqsFor = (cat: SEOPageCategory, topic: string): SEOFaq[] => {
     ];
   }
   return [
-    // Owner, 5 Dec 2026: no "no outsourcing" or response-time promises.
-    { question: `Can XTSY help me plan ${low}?`, answer: `Yes. Share your dates and group size with the XTSY desk on WhatsApp ${WA} and we will go through the route, drive times and permits with you.` },
+    // Owner, 5 Dec 2026: XTSY helps with all travel assistance and the tours it lists, except group tours.
+    { question: `Can XTSY help me plan ${low}?`, answer: `Yes. The XTSY desk helps with all travel arrangements, from transport and permits to hotels through its accommodation network across Northeast India, and runs the tours listed on the site (no group tours). Share your dates on WhatsApp ${WA}.` },
   ];
 };
 

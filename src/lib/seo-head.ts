@@ -13,7 +13,7 @@ export const DEFAULT_OG_IMAGE =
   "https://storage.googleapis.com/gpt-engineer-file-uploads/1WJsBBRRZpg9MH8fICqqeJ2sC6q1/social-images/social-1765259372136-with_padding.png";
 
 /** The hostel's front, for pages with no photo of their own. */
-const FALLBACK_OG_IMAGE = `${SITE_URL}/img/o/xtsy-hostel-front-1280.webp`;
+const FALLBACK_OG_IMAGE = `${SITE_URL}/img/o/xtsy-property-images-6-1280.webp`;
 
 export interface RouteHeadInput {
   /** Path beginning with "/" — used for canonical + og:url. */

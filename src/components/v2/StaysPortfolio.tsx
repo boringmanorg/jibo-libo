@@ -1,6 +1,6 @@
 /**
  * XTSY stays at a glance (owner, 3 Dec 2026): the flagship travellers hostel, the Shnonpedeng
- * riverside camp (an XTSY franchise). XTSY has no other stays or stay partners (owner, 5 Dec 2026);
+ * riverside camp (an XTSY franchise). XTSY owns no other stays (owner, 5 Dec 2026);
  * the third card points to tours, which include hotels. Shown on /stays and on the Shillong hostel pages, in place of the old
  * competitor comparison.
  */
@@ -27,7 +27,7 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
 
       {/* Flagship: the one property XTSY runs itself, so it gets the full width. */}
       <article className="grid overflow-hidden rounded-[28px] bg-xt-ink text-xt-paper lg:grid-cols-12">
-        <Photo src={COVERS.home} alt="XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township" className="aspect-[4/3] lg:col-span-7 lg:aspect-auto lg:min-h-[420px]" sizes="(max-width: 1024px) 100vw, 58vw" />
+        <Photo src={COVERS.home} alt="XTSY Travellers Hostel among the pines of New Shillong Township" className="aspect-[4/3] lg:col-span-7 lg:aspect-auto lg:min-h-[420px]" sizes="(max-width: 1024px) 100vw, 58vw" />
         <div className="flex flex-col gap-4 p-7 sm:p-10 lg:col-span-5">
           <span className="self-start rounded-full bg-xt-crimson px-3 py-1 text-[13px] font-extrabold text-white">Flagship travellers hostel</span>
           <h3 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">XTSY Travellers Hostel</h3>

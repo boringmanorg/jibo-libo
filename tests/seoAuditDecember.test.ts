@@ -31,7 +31,7 @@ describe('every page has a social preview image', () => {
   it('uses the page image, then the hero, then the hostel photo, always absolute', () => {
     expect(og(buildRouteHead({ path: '/a', title: 't', description: 'd', image: 'https://cdn.example/x.jpg' }))).toBe('https://cdn.example/x.jpg');
     expect(og(buildRouteHead({ path: '/a', title: 't', description: 'd', preloadImage: '/img/o/hero.webp' }))).toBe('https://xtsy.one/img/o/hero.webp');
-    expect(og(buildRouteHead({ path: '/a', title: 't', description: 'd' }))).toBe('https://xtsy.one/img/o/xtsy-hostel-front-1280.webp');
+    expect(og(buildRouteHead({ path: '/a', title: 't', description: 'd' }))).toBe('https://xtsy.one/img/o/xtsy-property-images-6-1280.webp');
   });
 });
 

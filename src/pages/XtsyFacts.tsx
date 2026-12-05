@@ -43,7 +43,7 @@ const POLICIES: Array<[string, string]> = [
   ['Pets', 'Cats and birds welcome; dogs depending on breed and size — contact the XTSY desk about any extra charges.'],
   ['Couples', 'All adult couples are welcome, married or not. Both guests need a valid government photo ID at check-in.'],
   ['Stargazing', 'Not promoted and never promised. The suite glass is UV-treated, cutting visibility by about 30%, and views depend strictly on day-to-day sky conditions. Please do not call or enquire specifically for stargazing. Bookings are not cancelled or refunded for weather or poor sky visibility.'],
-  ['Property scope', 'XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no other stays or stay partners; hotels are included on multi-day tours.'],
+  ['Property scope', 'XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and hotels are included on multi-day tours.'],
   ['Events', 'A bonfire runs every night for in-house guests and stays open till late. Private parties run on the property late into the night. Live music is not a regular fixture, but XTSY can host a music event if it is pre-booked with the desk. The rooftop terrace is not yet a working café.'],
 ];
 
@@ -83,7 +83,8 @@ const XtsyFacts = memo(() => (
           <strong>In short:</strong> XTSY is the travel and hospitality brand of {BRAND.legalName}, its brand owner and
           franchisor. The company is based in Coimbatore, Tamil Nadu, and was incorporated on {BRAND.incorporationLabel}. {BRAND.companyDescription} {OPERATING_MODEL} The brand also covers
           Voyage by XTSY tours, XTSY Rentals and Shnonpedeng Riverside Camping by XTSY, another franchise. XTSY has no
-          other stays or stay partners, and multi-day tours include hotels.
+          other stays of its own; the desk helps guests find hotels through its accommodation network across
+          Northeast India, and multi-day tours include hotels.
         </p>
       </div>
 

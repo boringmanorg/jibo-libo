@@ -91,7 +91,7 @@ export function heroFor(page: SEOPageData): Hero {
   else if (c === 'road-bike-trips') src = photoFor(page.h1, page.slug.replace(/-/g, ' ')) || IMG.bumla;
   else if (STAY_CATS.has(c)) {
     const town = townOf(page);
-    src = town ? photoFor(town) || COVERS.home : [COVERS.home, COVERS.about, COVERS.contact][page.slug.length % 3];
+    src = town ? photoFor(town) || COVERS.home : [COVERS.home, COVERS.contact, COVERS.terrace][page.slug.length % 3];
   } else src = photoFor(page.h1, page.slug.replace(/-/g, ' ')) || IMG.meghalaya;
   const r = responsiveImage(src);
   return { src: r?.src ?? src, srcSet: r?.srcSet, w: r?.w, h: r?.h, alt: src && src === RENTAL_VEHICLE_PHOTO.src ? RENTAL_VEHICLE_PHOTO.alt : ownPhotoAlt(r?.src ?? src) ?? page.h1 };

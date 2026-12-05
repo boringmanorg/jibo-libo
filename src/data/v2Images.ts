@@ -49,7 +49,8 @@ export const first = (list: string[] | string): string => (Array.isArray(list) ?
 
 /** Named cover photos for each page (all real XTSY photos). */
 export const COVERS = {
-  home: cdn('xtsy/Property Images 8.jpg'),
+  // Owner, 5 Dec 2026: the hostel's cover is the building among the pines (was the bamboo entrance).
+  home: cdn('xtsy/Property Images 6.jpg'),
   about: cdn('xtsy/Property Images 6.jpg'),
   contact: cdn('xtsy/Property Images 9.jpg'),
   pet: cdn('xtsy/Property Images 15.jpg'),
@@ -64,15 +65,15 @@ export const COVERS = {
 
 export const HERO_IMAGE = {
   src: COVERS.home,
-  // Owner's photo (21 Nov 2026): the hostel front with the bamboo entrance and XTSY sign, New Shillong.
-  alt: 'XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township',
-  position: '60% 50%',
-  /** Phones: a portrait crop of the entrance and sign. */
+  // Owner, 5 Dec 2026: the hostel building among the pines, New Shillong Township.
+  alt: 'XTSY Travellers Hostel, a four-storey building among the pines of New Shillong Township',
+  position: '55% 40%',
+  /** Phones: a portrait crop of the building. */
   mobile: {
     /** AVIF first (about 35% smaller); WebP for browsers without AVIF. */
-    avifSrc: '/img/o/xtsy-hostel-front-portrait-828.avif',
-    avifSrcSet: '/img/o/xtsy-hostel-front-portrait-640.avif 640w, /img/o/xtsy-hostel-front-portrait-828.avif 828w',
-    src: '/img/o/xtsy-hostel-front-portrait-828.webp',
-    srcSet: '/img/o/xtsy-hostel-front-portrait-640.webp 640w, /img/o/xtsy-hostel-front-portrait-828.webp 828w',
+    avifSrc: '/img/o/xtsy-hostel-pines-portrait-828.avif',
+    avifSrcSet: '/img/o/xtsy-hostel-pines-portrait-640.avif 640w, /img/o/xtsy-hostel-pines-portrait-828.avif 828w',
+    src: '/img/o/xtsy-hostel-pines-portrait-828.webp',
+    srcSet: '/img/o/xtsy-hostel-pines-portrait-640.webp 640w, /img/o/xtsy-hostel-pines-portrait-828.webp 828w',
   },
 };
