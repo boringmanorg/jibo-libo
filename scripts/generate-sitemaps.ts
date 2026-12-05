@@ -57,7 +57,6 @@ const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = 
   { path: '/stays/best-hostel-in-shillong', priority: '0.8', changefreq: 'weekly' },
   { path: '/stays/budget-hostels-shillong', priority: '0.9', changefreq: 'weekly' },
   { path: '/stays/hotels-in-shillong', priority: '0.8', changefreq: 'weekly' },
-  { path: '/stays/homestays-in-shillong', priority: '0.8', changefreq: 'weekly' },
   { path: '/stays/luxury-glamping-shillong', priority: '0.8', changefreq: 'weekly' },
   { path: '/tours/destination-wedding-shillong', priority: '0.7', changefreq: 'monthly' },
   { path: '/tab-bistro', priority: '0.7', changefreq: 'weekly' },

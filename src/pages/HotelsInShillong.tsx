@@ -205,7 +205,6 @@ const HotelsInShillong = memo(() => {
           <nav className="border-t border-border pt-8">
             <h2 className="text-lg font-semibold text-foreground mb-4">Related Pages</h2>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-              <Link to="/stays/homestays-in-shillong" className="text-sm text-primary hover:underline">Homestays in Shillong</Link>
               <Link to="/stays/best-hostel-in-shillong" className="text-sm text-primary hover:underline">Best Hostel in Shillong</Link>
               <Link to="/stays/luxury-glamping-shillong" className="text-sm text-primary hover:underline">Luxury Glamping</Link>
               <Link to="/tours/destination-wedding-shillong" className="text-sm text-primary hover:underline">Destination Wedding</Link>

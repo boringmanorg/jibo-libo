@@ -288,7 +288,6 @@ export const KEYWORD_CANONICAL_MAP: Record<string, string> = {
   'restaurants in shillong': 'restaurants-in-shillong',
   'cafes in shillong': 'best-cafes-shillong',
   'hotels in shillong': 'hotels-in-shillong',
-  'homestays in shillong': 'homestays-in-shillong',
   'camping in meghalaya': 'camping-in-meghalaya',
   'best time to visit meghalaya': 'best-time-to-visit-meghalaya',
 };

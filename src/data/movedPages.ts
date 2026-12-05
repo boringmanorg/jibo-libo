@@ -10,7 +10,7 @@ export const MOVED_PAGES: Record<string, string> = {
   '/work-from-home': '/stays/workation',
   '/female-travellers': '/stays/female-travellers',
   '/pet-friendly': '/stays/pet-friendly',
-  '/homestays-in-shillong': '/stays/homestays-in-shillong',
+  '/homestays-in-shillong': '/stays',
   '/hotels-in-shillong': '/stays/hotels-in-shillong',
   '/hostel-near-me': '/stays/hostel-near-me',
   '/group-bookings-meghalaya': '/stays/group-bookings-meghalaya',

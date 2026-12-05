@@ -50,7 +50,6 @@ export const TOP_SEO_ROUTES = [
   '/',
   '/stays/best-hostel-in-shillong',
   '/stays/hotels-in-shillong',
-  '/stays/homestays-in-shillong',
   '/stays/luxury-glamping-shillong',
   '/tab-bistro',
   '/tours/meghalaya-tour-packages',

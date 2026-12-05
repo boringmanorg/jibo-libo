@@ -202,7 +202,6 @@ const LuxuryGlampingShillong = memo(() => {
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
               <Link to="/stays/best-hostel-in-shillong" className="text-sm text-primary hover:underline">Best Hostel in Shillong</Link>
               <Link to="/stays/hotels-in-shillong" className="text-sm text-primary hover:underline">Hotels in Shillong</Link>
-              <Link to="/stays/homestays-in-shillong" className="text-sm text-primary hover:underline">Homestays in Shillong</Link>
               <Link to="/tours/destination-wedding-shillong" className="text-sm text-primary hover:underline">Destination Wedding</Link>
               <Link to="/tours/meghalaya-couple-tour-package" className="text-sm text-primary hover:underline">Couple Tour Package</Link>
               <Link to="/stays/experience-by-xtsy" className="text-sm text-primary hover:underline">270° Suite Full Details</Link>

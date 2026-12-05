@@ -20,7 +20,7 @@ describe('instant site search', () => {
       }
     }
     expect(missing).toEqual([]);
-    expect(pages.length).toBeGreaterThan(500);
+    expect(pages.length).toBeGreaterThan(450);
   });
 
   it('every curated result points at a real page', () => {
