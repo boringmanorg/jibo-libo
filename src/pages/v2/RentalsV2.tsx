@@ -17,6 +17,7 @@ const vehiclePhoto = (v: Vehicle) => {
 };
 
 import { BIKES, CARS, CAR_FROM, BIKE_FROM, type Vehicle } from '@/data/rentalFleet';
+import { RENTAL_TERMS, RENTAL_PICKUP_POINTS } from '@/data/rentalTerms';
 
 const FAQS = [
   { q: 'What documents are required for renting?', a: 'Valid driving license, government ID proof (Aadhaar/Passport), and a security deposit. For bikes, a motorcycle endorsement on your license is required.' },
@@ -24,6 +25,9 @@ const FAQS = [
   { q: 'Is a driver available?', a: 'Yes! We provide experienced local drivers at ₹800-1200/day extra depending on the vehicle. They know all the scenic routes and hidden spots.' },
   { q: 'Where can I use the rental?', a: 'Rental coverage is Assam and Meghalaya, including Guwahati and Shillong. Confirm your pickup point, route and interstate permissions with the desk before booking.' },
   { q: 'What is the cancellation policy?', a: 'The booking amount is non-refundable — there is no free cancellation. You can change the pickup date once, subject to availability. No refund for no-shows. The security deposit is refunded when the vehicle is returned.' },
+  { q: 'Where do I pick up and drop the vehicle?', a: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
+  { q: 'Is there a kilometre limit?', a: `No. There is no kilometre limit on any vehicle; fuel is extra.` },
+  { q: 'Who pays for damage?', a: `${RENTAL_TERMS.damage} Check the vehicle with the desk at pickup and note any existing marks.` },
   { q: 'Is there a minimum rental period?', a: 'Minimum rental is 1 day (24 hours). Weekly and monthly discounts available - contact us for special rates.' },
 ];
 
@@ -42,7 +46,7 @@ const URBANIA: Vehicle[] = [
 const bookText = (v: Vehicle) =>
   `Hi! I'd like to rent:\n\nVehicle: ${v.name}\n` +
   (v.price ? `Rate: ${inr(v.price)}/day\n` : `Rate: on request\n`) +
-  `Dates: [Please specify]\nPickup: New Shillong Township\n\nPlease confirm availability.`;
+  `Dates: [Please specify]\nPickup: ${RENTAL_PICKUP_POINTS} (or tell us your area)\n\nPlease confirm availability.`;
 
 export default function RentalsV2() {
   const [tab, setTab] = useState<'cars' | 'bikes' | 'caravan' | 'urbania'>('cars');
@@ -76,13 +80,13 @@ export default function RentalsV2() {
           eyebrowColor="#E07A8B"
           eyebrow="XTSY Rentals · Self-drive cars, bikes, caravan & Urbania"
           title="XTSY Rentals — Assam & Meghalaya."
-          text={`Self-drive cars from ${inr(CAR_FROM)} a day with 400 km included (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a 17-seat Force Urbania from ${inr(13000)} and a caravan from ${inr(18000)}. Fully insured, 24/7 roadside support, driver on request. Pick up at XTSY in New Shillong Township.`}
+          text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a 17-seat Force Urbania from ${inr(13000)} and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
           actions={<><Btn to="#fleet">See the fleet</Btn><Btn to={waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals')} kind="outline-light">Ask on WhatsApp</Btn></>}
           media={<figure className="m-0 flex flex-col gap-1.5"><Photo src={IMG.royalEnfield} alt="Royal Enfield Himalayan" eager tone="night" className="aspect-[628/520] rounded-[32px]" /><PhotoCaption src={IMG.royalEnfield} /></figure>}
         />
 
         <Section id="fleet">
-          <H2 eyebrow="Per day · 400 km/day included · extra km ₹10 · fuel extra">The fleet</H2>
+          <H2 eyebrow="Per day · no km limit · fuel extra · free pickup in Guwahati">The fleet</H2>
           <div role="tablist" aria-label="Vehicle type" className="grid grid-cols-2 gap-2 sm:flex">
             {(['cars', 'bikes', 'caravan', 'urbania'] as const).map((t) => (
               <button key={t} type="button" role="tab" aria-selected={tab === t} onClick={() => setTab(t)} className={`xt-chip h-[55px] min-w-0 whitespace-nowrap rounded-full border-[1.5px] px-4 text-[15px] sm:px-6 font-extrabold ${tab === t ? 'border-xt-slate bg-xt-slate text-xt-paper' : 'border-xt-stone text-xt-ink'}`}>
@@ -119,9 +123,9 @@ export default function RentalsV2() {
         <Section className="bg-xt-cream">
           <H2 eyebrow="Every rental">Included</H2>
           <FeatureCards items={[
-            { t: 'Fully insured', d: 'Comprehensive insurance on all vehicles.' },
+            { t: 'Free pickup in Guwahati', d: `At ${RENTAL_PICKUP_POINTS}. Shillong, Silchar and other areas are charged.` },
+            { t: 'No km limit', d: 'Drive as far as the trip takes you; fuel is extra.' },
             { t: '24/7 support', d: 'Round-the-clock roadside assistance.' },
-            { t: 'Free delivery', d: 'Vehicle delivery at your doorstep.' },
             { t: 'Driver available', d: 'Experienced local drivers on request.' },
           ]} />
         </Section>

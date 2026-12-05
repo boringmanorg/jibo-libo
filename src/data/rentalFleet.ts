@@ -1,7 +1,8 @@
 /**
  * XTSY Rentals self-drive fleet and bikes. Owner, 21 Nov 2026: this car list and these daily rates
  * replace the earlier (diesel) list; every car is petrol except the Toyota Innova Crysta (diesel).
- * Rates are per day with 400 km included. Browser-safe; used by /tours/xtsy-rentals and /book.
+ * Rates are per day with no kilometre limit (owner, 5 Dec 2026; was 400 km/day). Browser-safe; used by
+ * /tours/xtsy-rentals and /book. Pickup, drop and damage terms: rentalTerms.ts.
  */
 export type Vehicle = {
   name: string;
@@ -16,7 +17,7 @@ export type Vehicle = {
 };
 
 const car = (name: string, price: number, tag: string, seats: number, fuel: 'Petrol' | 'Diesel', photo: string, badge?: string): Vehicle =>
-  ({ name, price, tag, specs: [fuel, `${seats} seats`, '400 km/day'], photo, ...(badge ? { badge } : {}) });
+  ({ name, price, tag, specs: [fuel, `${seats} seats`, 'No km limit'], photo, ...(badge ? { badge } : {}) });
 
 export const CARS: Vehicle[] = [
   car('Suzuki Ignis', 1800, 'Compact hatchback', 5, 'Petrol', 'car-ignis'),
