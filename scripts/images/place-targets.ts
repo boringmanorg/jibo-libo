@@ -32,9 +32,9 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('dest-kongthong', 'Kongthong village', ['Kongthong', 'Kongthong whistling village'], /kongthong/i),
   // New guide pages, 5 Dec 2026.
   t('dest-david-scott-trail', 'David Scott Trail, Mawphlang', ['David Scott Trail', 'David Scott trek Meghalaya', 'Mawphlang trail', 'Lad Mawphlang'], /david scott|mawphlang/i),
-  t('dest-krem-puri', 'Krem Puri sandstone cave', ['Krem Puri', 'Krem Puri cave', 'sandstone cave Meghalaya'], /krem puri|puri cave/i),
-  t('dest-mawlyngbna', 'Mawlyngbna, East Khasi Hills', ['Mawlyngbna', 'Mawlyngbna Meghalaya', 'Umkhakoi'], /mawlyngbna|umkhakoi|um khakoi/i),
-  t('dest-tyrshi-falls', 'Tyrshi Falls, near Jowai', ['Tyrshi Falls', 'Tyrshi waterfall Jowai'], /tyrshi/i),
+  t('dest-krem-puri', 'Krem Puri sandstone cave', ['Krem Puri', 'Krem Puri cave', 'sandstone cave Meghalaya', 'Laitsohum', 'Mawsynram cave'], /krem puri|puri cave|laitsohum/i, ['meghalaya cave']),
+  t('dest-mawlyngbna', 'Mawlyngbna, East Khasi Hills', ['Mawlyngbna', 'Mawlyngbna Meghalaya', 'Umkhakoi', 'Mawlongbna', 'Mawlynbna', 'Mawsiangjroi'], /mawlyngbna|mawlongbna|mawlynbna|umkhakoi|um khakoi|mawsiangjroi/i),
+  t('dest-tyrshi-falls', 'Tyrshi Falls, near Jowai', ['Tyrshi Falls', 'Tyrshi waterfall Jowai', 'Tyrshi', 'Jowai waterfall', 'Jaintia Hills waterfall'], /tyrshi/i),
   t('dest-wards-lake', "Ward's Lake, Shillong", ["Ward's Lake Shillong", 'Wards Lake Shillong', 'Ward Lake Shillong', 'Pollock Lake Shillong'], /ward'?s? lake|pollo/i, ['wards lake shillong']),
   // ── Towns and places named in guide headings ───────────────────────────
   t('town-guwahati', 'The Brahmaputra at Guwahati', ['Guwahati city Brahmaputra', 'Guwahati skyline', 'Guwahati'], /guwahati/i, ['guwahati']),
