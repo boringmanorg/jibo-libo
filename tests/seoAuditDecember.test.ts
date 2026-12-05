@@ -268,5 +268,18 @@ describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026
     expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/stays');
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     expect(ALL_SEO_PAGES.filter((p) => /homestay/.test(p.slug)).map((p) => p.slug)).toEqual([]);
+describe('New Shillong cluster (owner, 5 Dec 2026)', () => {
+  it('builds every page from a sourced place record, with no homestay offer and honest distances', async () => {
+    const { NEW_SHILLONG_PAGES, NS_PLACES } = await import('@/data/newShillong');
+    const { findSEOPage } = await import('@/data/seoPages');
+    for (const p of NS_PLACES) expect(p.sources.length, p.id).toBeGreaterThan(0);
+    for (const n of NEW_SHILLONG_PAGES) {
+      const p = findSEOPage(n.slug)!;
+      expect(p, n.slug).toBeTruthy();
+      expect(p.title.length, n.slug).toBeLessThanOrEqual(60);
+      expect(p.metaDescription.length, n.slug).toBeLessThanOrEqual(160);
+      expect(JSON.stringify(n), n.slug).not.toMatch(/homestay|budget|from XTSY to/i);
+    }
+    expect(JSON.stringify(findSEOPage('restaurant-near-mlcu-shillong'))).not.toMatch(/MLCU, New Shillong Township/);
   });
 });
