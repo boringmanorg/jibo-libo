@@ -4082,7 +4082,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4773,
+  "words": 4793,
   "findings": [
    {
     "rule": "location:wrong area",
@@ -10804,7 +10804,7 @@
  {
   "url": "/guides/group-booking-shillong",
   "status": 200,
-  "words": 1038,
+  "words": 1044,
   "findings": [],
   "seo": {
    "title": "Group Booking Shillong — Dorms & Rooms | XTSY",
@@ -12717,13 +12717,13 @@
  {
   "url": "/guides/hostel-near-shillong-airport",
   "status": 200,
-  "words": 1148,
+  "words": 1136,
   "findings": [],
   "seo": {
    "title": "Hostel near Shillong Airport (Umroi): XTSY, New Shillong",
    "titleLen": 56,
-   "desc": "XTSY Travellers Hostel is about 41.5 km by road from Shillong Airport (Umroi, Ri Bhoi). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on site.",
-   "descLen": 146,
+   "desc": "XTSY Travellers Hostel is 42 km by road from Shillong Airport (Umroi, Ri Bhoi). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on site.",
+   "descLen": 138,
    "canonical": "https://xtsy.one/guides/hostel-near-shillong-airport",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -12753,7 +12753,7 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 1,
-   "firstParagraphWords": 32,
+   "firstParagraphWords": 31,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -15692,11 +15692,11 @@
  {
   "url": "/guides/new-shillong-township-guide",
   "status": 200,
-  "words": 1287,
+  "words": 1435,
   "findings": [
    {
     "rule": "stale:year",
-    "detail": "2025 — \" (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025. The Secretariat and the new Legislative\""
+    "detail": "2025 — \" (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025. It is under construction, with completi\""
    },
    {
     "rule": "stale:year",
@@ -15735,7 +15735,7 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 2,
-   "firstParagraphWords": 45,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16497,61 +16497,17 @@
  {
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
-  "words": 1056,
+  "words": 1051,
   "findings": [],
   "seo": {
    "title": "Restaurant near IIM Shillong: TAB Bistro, New Shillong",
    "titleLen": 54,
-   "desc": "Restaurant near iim Shillong: TAB Bistro by XTSY is about 3.5 km by road from IIM Shillong. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani",
-   "descLen": 156,
+   "desc": "Restaurant near iim Shillong: TAB Bistro by XTSY is 3.1 km by road from IIM Shillong. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and",
+   "descLen": 154,
    "canonical": "https://xtsy.one/guides/restaurant-near-iim-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
     "Restaurant near IIM Shillong: TAB Bistro by XTSY"
-   ],
-   "ogImage": true,
-   "imgs": 14,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Restaurant",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 2,
-   "firstParagraphWords": 58,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/restaurant-near-mlcu-shillong",
-  "status": 200,
-  "words": 1057,
-  "findings": [],
-  "seo": {
-   "title": "Restaurant near MLCU: TAB Bistro, New Shillong",
-   "titleLen": 46,
-   "desc": "Restaurant near mlcu: TAB Bistro by XTSY is about 9.6 km by road from MLCU. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and Indo-Chinese.",
-   "descLen": 158,
-   "canonical": "https://xtsy.one/guides/restaurant-near-mlcu-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Restaurant near Martin Luther Christian University: TAB Bistro by XTSY"
    ],
    "ogImage": true,
    "imgs": 14,
@@ -16583,15 +16539,59 @@
   "info": []
  },
  {
+  "url": "/guides/restaurant-near-mlcu-shillong",
+  "status": 200,
+  "words": 1052,
+  "findings": [],
+  "seo": {
+   "title": "Restaurant near MLCU: TAB Bistro, New Shillong",
+   "titleLen": 46,
+   "desc": "Restaurant near mlcu: TAB Bistro by XTSY is 9.6 km by road from MLCU. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and Indo-Chinese.",
+   "descLen": 152,
+   "canonical": "https://xtsy.one/guides/restaurant-near-mlcu-shillong",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Restaurant near Martin Luther Christian University: TAB Bistro by XTSY"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Restaurant",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 2,
+   "firstParagraphWords": 56,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
-  "words": 1055,
+  "words": 1053,
   "findings": [],
   "seo": {
    "title": "Restaurant near NEIAH: TAB Bistro, New Shillong",
    "titleLen": 47,
-   "desc": "Restaurant near neiah: TAB Bistro by XTSY is in the same township as NEIAH. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and Indo-Chinese.",
-   "descLen": 158,
+   "desc": "Restaurant near neiah: TAB Bistro by XTSY is 1.2 km by road from NEIAH. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and Indo-Chinese.",
+   "descLen": 154,
    "canonical": "https://xtsy.one/guides/restaurant-near-neiah-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -16629,13 +16629,13 @@
  {
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
-  "words": 1050,
+  "words": 1045,
   "findings": [],
   "seo": {
    "title": "Restaurant near NEIGRIHMS: TAB Bistro, New Shillong",
    "titleLen": 51,
-   "desc": "Restaurant near neigrihms: TAB Bistro by XTSY is about 5.5 km by road from NEIGRIHMS. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and",
-   "descLen": 154,
+   "desc": "Restaurant near neigrihms: TAB Bistro by XTSY is 2.2 km by road from NEIGRIHMS. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and",
+   "descLen": 148,
    "canonical": "https://xtsy.one/guides/restaurant-near-neigrims-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -16663,7 +16663,7 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 2,
-   "firstParagraphWords": 57,
+   "firstParagraphWords": 56,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16673,12 +16673,12 @@
  {
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
-  "words": 1065,
+  "words": 1063,
   "findings": [],
   "seo": {
    "title": "Restaurant near NIFT Shillong: TAB Bistro, New Shillong",
    "titleLen": 55,
-   "desc": "Restaurant near nift Shillong: TAB Bistro by XTSY is in the same township as NIFT Shillong. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani",
+   "desc": "Restaurant near nift Shillong: TAB Bistro by XTSY is 1.6 km by road from NIFT Shillong. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and",
    "descLen": 156,
    "canonical": "https://xtsy.one/guides/restaurant-near-nift-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -17137,7 +17137,7 @@
  {
   "url": "/guides/shillong-last-minute-stays",
   "status": 200,
-  "words": 1147,
+  "words": 1153,
   "findings": [],
   "seo": {
    "title": "Last Minute Stays in Shillong — Available Now (5 December 2…",
@@ -17237,7 +17237,7 @@
  {
   "url": "/guides/shillong-stay-tonight",
   "status": 200,
-  "words": 1127,
+  "words": 1133,
   "findings": [],
   "seo": {
    "title": "Stay in Shillong Tonight — Rooms & Beds Available (5 Decemb…",
@@ -17883,13 +17883,13 @@
  {
   "url": "/guides/stay-near-iim-shillong",
   "status": 200,
-  "words": 1078,
+  "words": 1066,
   "findings": [],
   "seo": {
    "title": "Stay near IIM Shillong: Dorms & Rooms in New Shillong | XTSY",
    "titleLen": 60,
-   "desc": "Stay near iim Shillong: XTSY Travellers Hostel is about 3.5 km by road from IIM Shillong (Umsawli, New Shillong Township).",
-   "descLen": 122,
+   "desc": "Stay near iim Shillong: XTSY Travellers Hostel is 3.1 km by road from IIM Shillong (Umsawli, New Shillong Township).",
+   "descLen": 116,
    "canonical": "https://xtsy.one/guides/stay-near-iim-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -17919,7 +17919,7 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 1,
-   "firstParagraphWords": 32,
+   "firstParagraphWords": 31,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -17938,7 +17938,7 @@
  {
   "url": "/guides/stay-near-laitumkhrah-shillong",
   "status": 200,
-  "words": 1073,
+  "words": 1067,
   "findings": [
    {
     "rule": "location:wrong area",
@@ -17946,7 +17946,7 @@
    },
    {
     "rule": "location:wrong area",
-    "detail": "Stay near laitumkhrah: XTSY Travellers Hostel is about 11"
+    "detail": "Stay near laitumkhrah: XTSY Travellers Hostel is 8"
    },
    {
     "rule": "location:wrong area",
@@ -17960,8 +17960,8 @@
   "seo": {
    "title": "Stay near Laitumkhrah: Dorms & Rooms in New Shillong | XTSY",
    "titleLen": 59,
-   "desc": "Stay near laitumkhrah: XTSY Travellers Hostel is about 11.9 km by road from Laitumkhrah (Laitumkhrah, Shillong).",
-   "descLen": 112,
+   "desc": "Stay near laitumkhrah: XTSY Travellers Hostel is 8.8 km by road from Laitumkhrah (Laitumkhrah, Shillong). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on",
+   "descLen": 158,
    "canonical": "https://xtsy.one/guides/stay-near-laitumkhrah-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -17989,7 +17989,7 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 1,
-   "firstParagraphWords": 31,
+   "firstParagraphWords": 30,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -18008,13 +18008,13 @@
  {
   "url": "/guides/stay-near-mlcu-shillong",
   "status": 200,
-  "words": 1074,
+  "words": 1076,
   "findings": [],
   "seo": {
    "title": "Stay near MLCU: Dorms & Rooms in New Shillong | XTSY",
    "titleLen": 52,
-   "desc": "Stay near mlcu: XTSY Travellers Hostel is about 9.6 km by road from MLCU (Dongktieh, Nongrah). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on site.",
-   "descLen": 153,
+   "desc": "Stay near mlcu: XTSY Travellers Hostel is 9.6 km by road from MLCU (Dongktieh, Nongrah). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on site.",
+   "descLen": 147,
    "canonical": "https://xtsy.one/guides/stay-near-mlcu-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18042,7 +18042,7 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 1,
-   "firstParagraphWords": 31,
+   "firstParagraphWords": 30,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -18061,17 +18061,17 @@
  {
   "url": "/guides/stay-near-nehu",
   "status": 200,
-  "words": 1076,
+  "words": 1078,
   "findings": [],
   "seo": {
-   "title": "Stay near NEHU (2026) | XTSY — Rooms & Dorms, 24/7 Check-in",
-   "titleLen": 59,
-   "desc": "Stay near NEHU, with 24/7 check-in. Ideal for students, parents and visitors. Instant WhatsApp booking. WhatsApp +91 88373 17070 for instant booking help.",
-   "descLen": 154,
+   "title": "Stay near NEHU: Dorms & Rooms in New Shillong | XTSY",
+   "titleLen": 52,
+   "desc": "Stay near nehu: XTSY Travellers Hostel is 12.2 km by road from NEHU (Mawkynroh-Umshing, Shillong). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on site.",
+   "descLen": 157,
    "canonical": "https://xtsy.one/guides/stay-near-nehu",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Stay near NEHU"
+    "Stay near NEHU: Dorms & Rooms in New Shillong"
    ],
    "ogImage": true,
    "imgs": 14,
@@ -18097,23 +18097,32 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 1,
-   "firstParagraphWords": 25,
+   "firstParagraphWords": 30,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
   },
-  "info": []
+  "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
+   }
+  ]
  },
  {
   "url": "/guides/stay-near-neiah",
   "status": 200,
-  "words": 1068,
+  "words": 1074,
   "findings": [],
   "seo": {
    "title": "Stay near NEIAH: Dorms & Rooms in New Shillong | XTSY",
    "titleLen": 53,
-   "desc": "Stay near neiah: XTSY Travellers Hostel is in the same township as NEIAH (Mawdiangdiang, New Shillong). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on",
-   "descLen": 156,
+   "desc": "Stay near neiah: XTSY Travellers Hostel is 1.2 km by road from NEIAH (Mawdiangdiang, New Shillong). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro on site.",
+   "descLen": 158,
    "canonical": "https://xtsy.one/guides/stay-near-neiah",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18160,13 +18169,13 @@
  {
   "url": "/guides/stay-near-neigrims",
   "status": 200,
-  "words": 1051,
+  "words": 1040,
   "findings": [],
   "seo": {
    "title": "Stay near NEIGRIHMS: Dorms & Rooms in New Shillong | XTSY",
    "titleLen": 57,
-   "desc": "Stay near neigrihms: XTSY Travellers Hostel is about 5.5 km by road from NEIGRIHMS (Mawdiangdiang, New Shillong).",
-   "descLen": 113,
+   "desc": "Stay near neigrihms: XTSY Travellers Hostel is 2.2 km by road from NEIGRIHMS (Mawdiangdiang, New Shillong). Dorm beds from ₹450, King Room ₹2,600, TAB Bistro",
+   "descLen": 157,
    "canonical": "https://xtsy.one/guides/stay-near-neigrims",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18196,6 +18205,59 @@
    ],
    "faqSchemaQuestions": 5,
    "questionHeadings": 1,
+   "firstParagraphWords": 30,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
+   }
+  ]
+ },
+ {
+  "url": "/guides/stay-near-nielit-shillong",
+  "status": 200,
+  "words": 1058,
+  "findings": [],
+  "seo": {
+   "title": "Stay near NIELIT Shillong | XTSY New Shillong",
+   "titleLen": 45,
+   "desc": "Stay near nielit Shillong: XTSY Travellers Hostel is 2.9 km by road from NIELIT Shillong (New Shillong Township).",
+   "descLen": 113,
+   "canonical": "https://xtsy.one/guides/stay-near-nielit-shillong",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Stay near NIELIT Shillong"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 1,
    "firstParagraphWords": 31,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -18215,13 +18277,13 @@
  {
   "url": "/guides/stay-near-nift-shillong",
   "status": 200,
-  "words": 1078,
+  "words": 1084,
   "findings": [],
   "seo": {
    "title": "Stay near NIFT Shillong | XTSY New Shillong",
    "titleLen": 43,
-   "desc": "Stay near nift Shillong: XTSY Travellers Hostel is in the same township as NIFT Shillong (Umsawli, New Shillong Township).",
-   "descLen": 122,
+   "desc": "Stay near nift Shillong: XTSY Travellers Hostel is 1.6 km by road from NIFT Shillong (Umsawli, New Shillong Township).",
+   "descLen": 118,
    "canonical": "https://xtsy.one/guides/stay-near-nift-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18268,9 +18330,67 @@
   ]
  },
  {
+  "url": "/guides/stay-near-shillong-technology-park",
+  "status": 200,
+  "words": 1104,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\""
+   }
+  ],
+  "seo": {
+   "title": "Stay near Shillong Technology Park | XTSY New Shillong",
+   "titleLen": 54,
+   "desc": "Stay near Shillong technology park: XTSY Travellers Hostel is 1.8 km by road from Shillong Technology Park (Umsawli, New Shillong Township).",
+   "descLen": 140,
+   "canonical": "https://xtsy.one/guides/stay-near-shillong-technology-park",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Stay near Shillong Technology Park"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 1,
+   "firstParagraphWords": 32,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
+   }
+  ]
+ },
+ {
   "url": "/guides/stays-in-shillong",
   "status": 200,
-  "words": 1021,
+  "words": 1027,
   "findings": [],
   "seo": {
    "title": "Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY",
