@@ -224,3 +224,16 @@ describe('no founder or director is named; XTSY Ventures is the brand owner and 
     expect(readFileSync('src/routes/(company)/about/xtsy-facts.tsx', 'utf8')).not.toMatch(/founder:/);
   });
 });
+
+describe('robots.txt keeps private paths closed to every indexing crawler (owner, 5 Dec 2026)', () => {
+  it('blocks the same private paths for search engines, AI crawlers and the default rule', () => {
+    const blocks = readFileSync('public/robots.txt', 'utf8').split(/\n\s*\n/).filter((b) => /^User-agent:/m.test(b));
+    const social = /User-agent: (Twitterbot|facebookexternalhit|LinkedInBot|PinterestBot)$/m;
+    for (const b of blocks.filter((b) => !social.test(b))) {
+      for (const p of ['/admin', '/admin-login', '/all-pages', '/book', '/franchise', '/franchise-login', '/api/']) {
+        expect(b, b.split('\n')[0]).toMatch(new RegExp(`^Disallow: ${p}$`, 'm'));
+      }
+    }
+    expect(readFileSync('public/robots.txt', 'utf8')).toMatch(/^Sitemap: https:\/\/xtsy\.one\/sitemap_index\.xml$/m);
+  });
+});
