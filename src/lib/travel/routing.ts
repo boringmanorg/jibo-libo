@@ -31,6 +31,9 @@ export const HUBS: Record<HubId, { name: string; lat: number; lng: number; airpo
   tawang: { name: 'Tawang', lat: 27.586, lng: 91.865 },
   itanagar: { name: 'Itanagar', lat: 27.084, lng: 93.605 },
   ziro: { name: 'Ziro', lat: 27.546, lng: 93.831 },
+  aalo: { name: 'Aalo (Along)', lat: 28.17, lng: 94.80 },
+  mechuka: { name: 'Mechuka', lat: 28.605, lng: 94.128 },
+  manas: { name: 'Manas (Bansbari)', lat: 26.65, lng: 90.99 },
   dimapur: { name: 'Dimapur', lat: 25.906, lng: 93.727, airport: 'Dimapur (DMU)' },
   kohima: { name: 'Kohima', lat: 25.670, lng: 94.110 },
   imphal: { name: 'Imphal', lat: 24.817, lng: 93.937, airport: 'Imphal (IMF)' },
@@ -53,7 +56,9 @@ const EDGES: [HubId, HubId, number, number, boolean?][] = [
   ['guwahati', 'kaziranga', 195, 4.5], ['kaziranga', 'jorhat', 95, 2], ['jorhat', 'majuli', 25, 1.5],
   ['guwahati', 'tezpur', 180, 4], ['tezpur', 'kaziranga', 75, 1.5], ['tezpur', 'bhalukpong', 60, 1.5],
   ['bhalukpong', 'dirang', 140, 4.5], ['dirang', 'tawang', 135, 4.5], ['guwahati', 'itanagar', 320, 7.5],
-  ['tezpur', 'itanagar', 170, 4], ['itanagar', 'ziro', 115, 4], ['kaziranga', 'dimapur', 160, 3.5],
+  ['tezpur', 'itanagar', 170, 4], ['itanagar', 'ziro', 115, 4],
+  // Mechuka: to Aalo via North Lakhimpur, Likabali and Basar, then 187 km of mountain road (planning estimates).
+  ['itanagar', 'aalo', 290, 8.5], ['tezpur', 'aalo', 370, 10], ['aalo', 'mechuka', 187, 7], ['guwahati', 'manas', 150, 3.75], ['kaziranga', 'dimapur', 160, 3.5],
   ['guwahati', 'dimapur', 280, 6.5], ['dimapur', 'kohima', 75, 2.5], ['kohima', 'imphal', 140, 4.5],
   ['jowai', 'silchar', 155, 5], ['silchar', 'aizawl', 180, 6], ['silchar', 'agartala', 260, 8], ['silchar', 'imphal', 250, 8],
   ['guwahati', 'siliguri', 450, 10], ['siliguri', 'gangtok', 115, 4],
@@ -120,7 +125,7 @@ function dijkstra(from: HubId, to: HubId): Leg {
 const CLUSTER_ACCESS: Record<string, HubId[]> = {
   shillong: ['xtsy', 'shillong'], sohra: ['sohra'], 'east-khasi': ['dawki'], jaintia: ['jowai'], 'west-khasi': ['nongstoin'],
   garo: ['tura', 'baghmara'], guwahati: ['guwahati'], kaziranga: ['kaziranga'], majuli: ['majuli'], tawang: ['dirang', 'tawang'],
-  ziro: ['ziro'], nagaland: ['kohima'], manipur: ['imphal'], mizoram: ['aizawl'], tripura: ['agartala'], sikkim: ['gangtok'],
+  ziro: ['ziro'], mechuka: ['mechuka'], manas: ['manas'], nagaland: ['kohima'], manipur: ['imphal'], mizoram: ['aizawl'], tripura: ['agartala'], sikkim: ['gangtok'],
 };
 
 export const pointOfHub = (hub: HubId): Point => ({ ...HUBS[hub], hub, label: HUBS[hub].name });

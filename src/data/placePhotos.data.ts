@@ -2669,5 +2669,97 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Village_Vibes.jpg",
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "dest-david-scott-trail": {
+  "w": 1280,
+  "h": 1751,
+  "srcs": [
+   [
+    480,
+    "/img/pl/dest-david-scott-trail-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/dest-david-scott-trail-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/dest-david-scott-trail-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/dest-david-scott-trail-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/dest-david-scott-trail-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/dest-david-scott-trail-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/dest-david-scott-trail-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/dest-david-scott-trail-1280.avif"
+   ]
+  ],
+  "alt": "David Scott Trail, Mawphlang",
+  "by": "Wann Majaw",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Scott_Trail.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "dest-wards-lake": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/dest-wards-lake-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/dest-wards-lake-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/dest-wards-lake-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/dest-wards-lake-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/dest-wards-lake-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/dest-wards-lake-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/dest-wards-lake-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/dest-wards-lake-1280.avif"
+   ]
+  ],
+  "alt": "Ward's Lake, Shillong",
+  "by": "ANKAN",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Ward%27s_Lake,_Shillong.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };
