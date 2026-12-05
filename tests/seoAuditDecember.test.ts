@@ -309,3 +309,17 @@ describe('private rooms near New Shillong places (owner, 5 Dec 2026)', () => {
     expect(ROOMS_PAGES.some((p) => /zostel/.test(p.slug))).toBe(false);
   });
 });
+
+describe('XTSY Rentals terms (owner, 5 Dec 2026)', () => {
+  it('free Guwahati pickup, charged elsewhere, no km limit, damage borne by guest; no stale claims', async () => {
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const page = readFileSync('src/pages/v2/RentalsV2.tsx', 'utf8');
+    expect(page).not.toMatch(/400 ?km|extra km|Fully insured|Free delivery|doorstep|Pickup: New Shillong/);
+    expect(readFileSync('src/data/rentalTerms.ts', 'utf8')).toMatch(/Guwahati Railway Station or Guwahati Airport/);
+    for (const slug of ['self-drive-car-guwahati', 'car-rental-guwahati', 'suv-rental-shillong', 'car-booking-shillong']) {
+      const txt = JSON.stringify(ALL_SEO_PAGES.find((p) => p.slug === slug));
+      expect(txt, slug).not.toMatch(/Creta|XUV700|Fortuner|Thar|one-way fee|GPS|₹1,200\/day|400 ?km/);
+      expect(txt, slug).toMatch(/Guwahati Railway Station/);
+    }
+  });
+});
