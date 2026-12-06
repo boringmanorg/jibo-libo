@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
- "pages": 591,
- "pagesWithFindings": 5,
+ "pages": 577,
+ "pagesWithFindings": 8,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,29 +10,38 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 8537
+   "bytes": 11285
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 13002
+   "bytes": 15750
   }
  },
  "info": {
   "info:check-in time seen": {
-   "12p": 41
+   "12p": 66
   },
   "info:check-out time seen": {
-   "11a": 43,
-   "10p": 1
+   "10p": 1,
+   "11a": 68
   }
  },
  "rules": {
+  "stale:year": {
+   "pages": 4,
+   "examples": [
+    "/guides/new-shillong-township-guide — 2025 — \" (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025. It is under construction, with completi\"",
+    "/guides/new-shillong-township-guide — 2025 — \"w Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS \"",
+    "/guides/stay-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
+    "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\""
+   ]
+  },
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
+    "/about/terms-of-service — ",
     "/about/privacy-policy — ",
-    "/expeditions — ",
-    "/about/terms-of-service — "
+    "/expeditions — "
    ]
   },
   "placeholder:coming soon": {
