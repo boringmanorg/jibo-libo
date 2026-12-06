@@ -28,7 +28,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'Is it worth visiting Meghalaya during the monsoon?', a: 'Yes, if waterfalls are your reason for coming. June to September is when Nohkalikai, Seven Sisters and Wei Sawdong are at their most powerful, and the hills are greenest. Expect rain most days, leeches on forest trails, and mist that can hide viewpoints by midday. Roads to Sohra and Dawki stay open, but plan loose days.' },
     { q: 'When is the Umngot River at Dawki clearest?', a: 'November to April. After the monsoon silt settles, the water turns glass-clear and boats appear to float. During and just after heavy rain the river runs brown and boating can be suspended.' },
     { q: 'What is the weather like in Shillong through the year?', a: 'Shillong sits at about 1,500 m, so it is mild year-round: roughly 15-24\\u00b0C in summer and 4-15\\u00b0C in winter, with cold nights from December to February. Carry a jacket in every season and a rain layer from May to September.' },
-    { q: 'Which months are cheapest to travel in Meghalaya?', a: 'June to September, the monsoon, is the low season, and stays and cabs are at their cheapest. At XTSY, dorm beds start at ₹450 a night all year, with a women-only dorm at ₹650 and the King Room at ₹2,900.' },
+    { q: 'Which months are cheapest to travel in Meghalaya?', a: 'June to September, the monsoon, is the low season, and stays and cabs are at their cheapest. At XTSY, dorm beds start at ₹450 a night all year, with a women-only dorm at ₹650 and the King Room at ₹2,600.' },
     { q: 'How many days do you need for Meghalaya?', a: 'Five days covers Shillong, Sohra and Dawki comfortably. Seven days adds the Double Decker root-bridge trek and the Jaintia Hills without rushing.' },
   ],
   '/tours/budget-trip-to-meghalaya': [
@@ -50,11 +50,11 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
   ],
   '/tours/meghalaya-couple-tour-package': [
     { q: 'Is Meghalaya good for couples?', a: 'Yes. Quiet viewpoints, waterfalls, river boating at Dawki and cool weather make it a popular couples trip, especially from October to April.' },
-    { q: 'Is there a special stay for couples?', a: 'Experience by XTSY, a glass-roofed suite at XTSY in New Shillong Township, costs ₹5,600 a night (stay only). Decoration can be added for ₹2,500.' },
+    { q: 'Is there a special stay for couples?', a: 'Experience by XTSY, a glass-roofed suite at XTSY in New Shillong Township, costs ₹5,400 a night (stay only). Decoration can be added for ₹2,500.' },
     { q: 'Where does the trip start?', a: 'Pick-up and drop are in Guwahati, at the airport or railway station.' },
     { q: 'Can the itinerary be changed?', a: 'Yes. Dates, pace and stays can be adjusted; message the XTSY desk with what you have in mind.' },
     { q: 'What is included in the Meghalaya couple tour package?', a: 'The 6-day honeymoon package at ₹26,000 per person covers stays, private transport with a driver-guide, daily breakfast, and the couple-friendly circuit through Shillong, Sohra, Mawlynnong and Dawki. Flights and trains to Guwahati are not included.' },
-    { q: 'Is there a private stay for couples at XTSY?', a: 'Yes. The King Room with Mountain View is ₹2,900 a night. Experience by XTSY, a glass sky room with a queen-size bed, is ₹5,600 a night for the stay (regular ₹9,999), without breakfast, with an optional decoration add-on at ₹2,500.' },
+    { q: 'Is there a private stay for couples at XTSY?', a: 'Yes. The King Room with Mountain View is ₹2,600 a night. Experience by XTSY, a glass sky room with a queen-size bed, is ₹5,400 a night for the stay (regular ₹9,999), without breakfast, with an optional decoration add-on at ₹2,500.' },
     { q: 'When is the best time for a honeymoon in Meghalaya?', a: 'October to April. Skies are clearest, the Umngot River at Dawki runs glass-clear, and evenings are cool rather than cold. The monsoon from June to September is dramatic and green, but rain can shorten viewpoint days.' },
     { q: 'How many days do couples need in Meghalaya?', a: 'Five to six days is comfortable: two nights in or near Shillong, one or two near Sohra, and a night by the river at Dawki or Shnongpdeng, with time left for slow mornings.' },
     { q: 'Can you arrange a surprise or celebration?', a: 'Yes. Tell the XTSY desk before you arrive and the Experience by XTSY decoration add-on can be arranged for an anniversary, proposal or birthday, at ₹2,500, once per stay.' },
@@ -94,7 +94,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
   '/about/pricing-cancellation-policy': [
     { q: 'Can I cancel and get a refund?', a: 'No. There is no free cancellation: the booking amount is non-refundable, and no-shows are treated as cancellations.' },
     { q: 'Can I change my dates instead?', a: `Yes, once per booking, if you ask at least ${HOSTEL_POLICIES.modificationCutoffDays} days before check-in. It is subject to availability, and any rate difference is paid at the time of change. Within ${HOSTEL_POLICIES.modificationCutoffDays} days of check-in, dates cannot be changed.` },
-    { q: 'Is GST added to room prices?', a: 'No. Room prices on xtsy.one are the full nightly price, with no GST added: dorm beds from ₹450, King Room ₹2,900 and Experience by XTSY ₹5,600 (stay only). Breakfast and the online payment fee are extra.' },
+    { q: 'Is GST added to room prices?', a: 'No. Room prices on xtsy.one are the full nightly price, with no GST added: dorm beds from ₹450, King Room ₹2,600 and Experience by XTSY ₹5,400 (stay only). Breakfast and the online payment fee are extra.' },
     { q: 'Who do I contact about a booking?', a: 'Email booking@xtsy.one for bookings, or admin@xtsy.one for policy questions.' },
   ],
 };

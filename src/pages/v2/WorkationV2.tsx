@@ -1,6 +1,6 @@
 /**
  * /stays/workation — Workation (redesign). Plan prices are the same as the
- * previous page (₹5,600 / ₹22,999 / ₹64,999).
+ * previous page (₹5,400 / ₹22,999 / ₹64,999).
  */
 import SEOHead from '@/components/SEOHead';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';

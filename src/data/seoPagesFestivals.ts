@@ -45,7 +45,7 @@ export const FESTIVAL_SEO_PAGES: SEOPageData[] = [
           'On festival nights, central Shillong traffic backs up and cabs become scarce and expensive after the last set. XTSY is in New Shillong Township, the same side of the city as the Highland Grounds, near NIFT and IIM Shillong, so getting back after the show is short and simple.',
         listItems: [
           'Same township as the festival ground',
-          'Dorm beds ₹450, 6-bed ₹550, women-only 4-bed ₹650, King Room ₹2,900, all',
+          'Dorm beds ₹450, 6-bed ₹550, women-only 4-bed ₹650, King Room ₹2,600, all',
           'TAB Bistro on site for late dinner after the music',
           'Check-in from 12 PM, check-out strictly 11 AM',
           'Book early: festival week is the busiest of the Shillong year',
@@ -88,7 +88,7 @@ export const FESTIVAL_SEO_PAGES: SEOPageData[] = [
       {
         question: 'Where should I stay for the Shillong Cherry Blossom Festival?',
         answer:
-          'Stay in New Shillong if you can, because it is the same township as the Highland Grounds venue and avoids late-night traffic back into the city. XTSY Travellers Hostel has dorm beds from ₹450 a night and a King Room at ₹2,900, with TAB Bistro on site.',
+          'Stay in New Shillong if you can, because it is the same township as the Highland Grounds venue and avoids late-night traffic back into the city. XTSY Travellers Hostel has dorm beds from ₹450 a night and a King Room at ₹2,600, with TAB Bistro on site.',
       },
       {
         question: 'Do the cherry blossoms actually bloom during the festival?',

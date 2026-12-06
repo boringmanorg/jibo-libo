@@ -1451,7 +1451,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "heading": "Why XTSY Travellers Hostel in Shillong Is the Smarter Base",
         "content": "Instead of gambling on a walk-in tonight in Sohra, base yourself at XTSY Travellers Hostel in Shillong — only 1.5–2 hours from Cherrapunji. You get a reliable, verified bed tonight plus everything you'd want from a backpacker hostel, and you can still cover every Sohra highlight on a day trip.",
         "listItems": [
-          "Dorms from ₹450 and private rooms from ₹2,900",
+          "Dorms from ₹450 and private rooms from ₹2,600",
           "24/7 check-in for late-night and red-eye arrivals",
           "Instant WhatsApp confirmation — no walk-in uncertainty",
           "Free Wi-Fi, secure lockers, hot showers, female-only dorms",
@@ -1509,7 +1509,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "title": "Budget-Friendly Homestay in Cherrapunji? Read This Before You Book",
     "h1": "Budget-Friendly Homestay in Cherrapunji: An Honest Guide",
     "metaDescription": "Cherrapunji homestays are basic and limited. For a more affordable, more reliable stay, book XTSY Travellers Hostel in Shillong (dorms from ₹450, 24/7 check-in) and day-trip to Sohra. WhatsApp +91 8837317070.",
-    "intro": "Hunting for a budget-friendly homestay in Cherrapunji? Be prepared: Sohra's budget stays are a small set of basic, family-run homestays and guesthouses with limited rooms, variable hot water and Wi-Fi, and unreliable mobile network. There are no dedicated, vetted travellers' hostels in Cherrapunji itself. For most budget travellers the better value is XTSY Travellers Hostel in Shillong — dorms from ₹450, private rooms from ₹2,900, 24/7 check-in and instant WhatsApp confirmation — only 1.5–2 hours from Sohra. You sleep for less and more reliably, and a single day trip still covers Nohkalikai Falls, the caves and the living root bridges. Message us on WhatsApp +91 8837317070 for live rates.",
+    "intro": "Hunting for a budget-friendly homestay in Cherrapunji? Be prepared: Sohra's budget stays are a small set of basic, family-run homestays and guesthouses with limited rooms, variable hot water and Wi-Fi, and unreliable mobile network. There are no dedicated, vetted travellers' hostels in Cherrapunji itself. For most budget travellers the better value is XTSY Travellers Hostel in Shillong — dorms from ₹450, private rooms from ₹2,600, 24/7 check-in and instant WhatsApp confirmation — only 1.5–2 hours from Sohra. You sleep for less and more reliably, and a single day trip still covers Nohkalikai Falls, the caves and the living root bridges. Message us on WhatsApp +91 8837317070 for live rates.",
     "quickAnswer": "Cherrapunji (Sohra) only has a few basic homestays — no vetted budget hostels — and same-day availability is unreliable. The best budget-friendly, dependable option is XTSY Travellers Hostel in Shillong (dorms from ₹450, 24/7 check-in), 1.5–2 hrs away, with day trips into Cherrapunji. WhatsApp +91 8837317070.",
     "sections": [
       {
@@ -1528,7 +1528,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "content": "For value-focused travellers, XTSY Travellers Hostel in Shillong beats most Sohra homestays on both price and reliability — and keeps Cherrapunji well within reach.",
         "listItems": [
           "Dorms from ₹450 — genuinely budget, with consistent quality",
-          "Private rooms from ₹2,900 for couples and small groups",
+          "Private rooms from ₹2,600 for couples and small groups",
           "24/7 check-in, secure lockers, hot showers, female-only dorms",
           "Free Wi-Fi and a social common area to meet other travellers",
           "Travel desk runs affordable daily Cherrapunji day trips"

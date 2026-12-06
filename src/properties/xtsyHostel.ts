@@ -31,15 +31,15 @@ export const HOSTEL_ROOM_TYPES: readonly BookingRoomType[] = [
   },
   {
     id: 'king-room-with-mountain-view', name: 'King Room with Mountain View',
-    soldAs: 'room', units: 2, rate: rupees(2900), maxGuestsPerUnit: 2, femaleOnly: false,
+    soldAs: 'room', units: 2, rate: rupees(2600), maxGuestsPerUnit: 2, femaleOnly: false,
   },
   {
     id: 'triple-room-with-mountain-view', name: 'Triple Room with Mountain View',
-    soldAs: 'room', units: 1, rate: rupees(3400), maxGuestsPerUnit: 3, femaleOnly: false,
+    soldAs: 'room', units: 1, rate: rupees(3250), maxGuestsPerUnit: 3, femaleOnly: false,
   },
   {
     id: 'experience-by-xtsy', name: 'Experience by XTSY', descriptor: 'Premium Couple Ensuite',
-    soldAs: 'room', units: 1, rate: rupees(5600), maxGuestsPerUnit: 2, femaleOnly: false,
+    soldAs: 'room', units: 1, rate: rupees(5400), maxGuestsPerUnit: 2, femaleOnly: false,
     floorRooms: ['666'],
   },
 ] as const;

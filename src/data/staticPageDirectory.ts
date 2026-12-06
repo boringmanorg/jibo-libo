@@ -4,7 +4,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/",
     "title": "Best Hostel in Shillong | XTSY Travellers Hostel, from ₹450",
-    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, women-only dorm, King Room ₹2,900, glass suite ₹5,600 and TAB Bistro on site."
+    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, women-only dorm, King Room ₹2,600, glass suite ₹5,400 and TAB Bistro on site."
   },
   {
     "path": "/tours/3-day-meghalaya-itinerary",
