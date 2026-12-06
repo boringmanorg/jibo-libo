@@ -115,8 +115,8 @@ const HostelBookingShillong = memo(() => {
     { name: '8-Bed Mixed Dorm', price: '₹450', per: 'per bed / night', tag: 'Best budget-friendly' },
     { name: '6-Bed Mixed Dorm', price: '₹550', per: 'per bed / night', tag: 'Popular' },
     { name: 'Female-only Dorm', price: '₹650', per: 'per bed / night', tag: 'Solo-safe' },
-    { name: 'Private Double Room', price: '₹2,600', per: 'per room / night', tag: 'Couples' },
-    { name: 'Experience by XTSY', price: '₹5,400', per: 'stay only / night', tag: 'Signature' },
+    { name: 'Private Double Room', price: '₹2,900', per: 'per room / night', tag: 'Couples' },
+    { name: 'Experience by XTSY', price: '₹5,600', per: 'stay only / night', tag: 'Signature' },
   ];
 
   return (

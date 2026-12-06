@@ -53,7 +53,7 @@ const LOCATIONS: { id: BookLocation; place: string; name: string; line: string; 
   {
     id: 'new-shillong', place: 'New Shillong', name: 'XTSY Travellers Hostel', photo: IMG.property[0] ?? NEW_SHILLONG_PHOTOS[0]?.src,
     line: 'Mawdiangdiang Road, New Shillong Township. Dorm beds, private rooms and Experience by XTSY, with TAB Bistro on the property.',
-    stays: 'Dorms from ₹450, rooms from ₹2,600',
+    stays: 'Dorms from ₹450, rooms from ₹2,900',
   },
   {
     id: 'shnonpedeng', place: 'Shnonpedeng', name: CAMP.name, photo: CAMP_PHOTOS[0]?.src,
