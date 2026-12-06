@@ -12,7 +12,7 @@ export const XTSY270_DATA = {
   shortName: 'Experience by XTSY',
   seoTitle: 'Experience by XTSY – India\'s Most Romantic Couple En-suite | Shillong, Meghalaya',
   seoDescription:
-    'Sleep under stars. Wake to mountains. Experience by XTSY is a panoramic glasshouse retreat in Shillong. ₹5,400 per night (stay only); decoration optional.',
+    'Sleep under stars. Wake to mountains. Experience by XTSY is a panoramic glasshouse retreat in Shillong. ₹5,600 per night (stay only); decoration optional.',
   seoKeywords:
     'glamping India, luxury glamping Shillong, glasshouse glamping, romantic glamping retreat, glamping Meghalaya, stargazing glamping, couples glamping India, 270 glass house, Experience by XTSY, glamping resort Shillong, unique glamping India, honeymoon glamping',
   description:
