@@ -25,6 +25,7 @@ import { avifSrcSet } from '@/data/cdnImages';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { QuickFactsBar, TransitTable, RouteCalculator } from '@/components/v2/GuideTransit';
 import { BOOKING_URL } from '@/data/booking';
+import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
 
 const NE_STATES = [
   { to: '/destinations/meghalaya', t: 'Meghalaya', d: 'Root bridges, Dawki, Cherrapunji — base yourself at XTSY.' },
@@ -66,6 +67,7 @@ export default function ProgrammaticV2() {
   const { model, label, town, related, sameCat, wheel, beyond, transit, showHero } = data;
   const { page, hero, hub, quickAnswer, facts } = model;
   const answer = firstWords(quickAnswer, 70);
+  const isTezpurRoute = page.slug === GUWAHATI_TEZPUR.slug;
   // Ranked pages show their own questions elsewhere; list only the extra ones here so every FAQ in the schema is visible.
   const ranked = new Set((rankedQuestionsFor(`/guides/${page.slug}`) ?? []).map((q) => q.q));
   const faqs = page.faqs.filter((f) => !ranked.has(f.question));
@@ -103,6 +105,11 @@ export default function ProgrammaticV2() {
           <div className="rounded-[24px] bg-xt-blush p-6 lg:col-span-7">
             <h2 className="xt-eyebrow m-0 mb-2 text-[14px]">The details</h2>
             <p className="m-0 text-[17px] leading-relaxed text-xt-ink">{page.intro}</p>
+            {isTezpurRoute && <p className="m-0 mt-4 text-[13px] leading-relaxed text-xt-mute">
+              Road-planning sources, reviewed 6 December 2026: {GUWAHATI_TEZPUR.sources.map((source, i) => <span key={source.url}>
+                {i > 0 && ' · '}<a href={source.url} target="_blank" rel="noopener noreferrer" className="underline">{source.label}</a>
+              </span>)}. Not a live timetable or traffic report.
+            </p>}
           </div>
           {facts.length > 0 && (
             <dl data-key-facts className="m-0 overflow-hidden rounded-[24px] bg-white lg:col-span-5">
@@ -131,7 +138,7 @@ export default function ProgrammaticV2() {
             ))}
 
             {transit && <TransitTable t={transit} />}
-            {['destinations', 'attractions', 'itineraries', 'travel-guides', 'tours', 'rentals', 'transport', 'activities'].includes(page.category) && <RouteCalculator defaultPlaceId={transit?.placeId} />}
+            {!isTezpurRoute && ['destinations', 'attractions', 'itineraries', 'travel-guides', 'tours', 'rentals', 'transport', 'activities'].includes(page.category) && <RouteCalculator defaultPlaceId={transit?.placeId} />}
 
             {faqs.length > 0 && (
               <section className="flex flex-col gap-3">

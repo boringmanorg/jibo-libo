@@ -22,6 +22,7 @@ import { CLUSTERS } from '@/lib/travel/places';
 import { travel, pointOfHub, pointOfPlace, type Point } from '@/lib/travel/routing';
 import { heroPhotoFits } from '@/data/heroPhotoFit';
 import { placePhotoFor } from '@/data/placePhotos';
+import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
 
 export interface GuideTransit {
   placeId: string;
@@ -37,6 +38,8 @@ const TRANSIT_ORIGINS: Point[] = [pointOfHub('xtsy'), pointOfHub('shillong'), po
 
 /** Planning-estimate transit table for the guide's main place (same estimates as the trip assistant). */
 function transitFor(page: Parameters<typeof placesOf>[0]): GuideTransit | null {
+  // This is an intercity route, not a visit to the first place-name match (Guwahati).
+  if (page.slug === GUWAHATI_TEZPUR.slug) return null;
   const p = placesOf(page)[0];
   if (!p) return null;
   const c = CLUSTERS[p.cluster];

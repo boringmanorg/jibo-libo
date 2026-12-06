@@ -1,5 +1,9 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Guwahati–Tezpur guide correction — 6 December 2026
+- [x] Verify the city-to-city road estimate, replace the origin-attraction distance panel, and correct the opening and complete Google description; preserve `/guides/guwahati-to-tezpur`.
+- [x] 152 targeted checks passed; phone/laptop browser checks confirm HTTP 200, corrected facts and metadata, no overflow or page errors. Not published; live changes require publishing.
+
 ## Existing ranking alerts — 4 December 2026
 - [x] Flag sustained declines only after 3 consecutive Monday falls; keep existing alerts, no new SEO page or schedule. Five focused rule checks pass.
 - [ ] Deploy the updated existing tracker and verify a real alert; deployment and history read are blocked because the backend is paused. Left it paused; no new schedule or external messages activated.

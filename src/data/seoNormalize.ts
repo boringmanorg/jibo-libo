@@ -19,6 +19,7 @@
  */
 import type { SEOPageData, SEOPageCategory, SEOSection, SEOFaq } from './seoPages';
 import { BRAND, BRAND_OPENER } from './brandFacts';
+import { withGuwahatiTezpurReference } from './guwahatiTezpurReference';
 
 const TITLE_MIN = 30;
 const TITLE_MAX = 60;
@@ -367,5 +368,5 @@ export function normalizeSEOPage(p: SEOPageData): SEOPageData {
   out = ensureDescRelevance(out);
   out = ensurePrimaryKeyword(out);
   out = ensureKeywordInDesc(out);
-  return out;
+  return withGuwahatiTezpurReference(out);
 }
