@@ -22,8 +22,8 @@
    "12p": 66
   },
   "info:check-out time seen": {
-   "10p": 1,
-   "11a": 68
+   "11a": 68,
+   "10p": 1
   }
  },
  "rules": {
@@ -32,33 +32,33 @@
    "examples": [
     "/ — ₹2600 — \"hillong Township XTSY Travellers Hostel Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,400 per night. Boo\"",
     "/about/faq — ₹2600 — \"e dorm ₹650 per person per night. The King Room with Mountain View is ₹2,600 per night for up to two guests, and the Tri\"",
-    "/about/pricing-cancellation-policy — ₹2600 — \"full nightly price, with no GST added: dorm beds from ₹450, King Room ₹2,600 and Experience by XTSY ₹5,400 (stay only). \"",
+    "/stays — ₹2600 — \" ₹450 a night and there is a female-only dorm. Private rooms start at ₹2,600, and Experience by XTSY, the glass couple s\"",
     "/tours/plan-trip-with-ai — ₹2600 — \"m beds from ₹450, a women-only dorm, King Room with Mountain Views at ₹2,600 and Experience by XTSY, India’s Most Romant\"",
     "/tours/meghalaya-couple-tour-package — ₹2600 — \"e stay for couples at XTSY? Yes. The King Room with Mountain View is ₹2,600 a night. Experience by XTSY, a glass sky ro\"",
-    "/stays — ₹2600 — \" ₹450 a night and there is a female-only dorm. Private rooms start at ₹2,600, and Experience by XTSY, the glass couple s\"",
     "/guides/best-time-to-visit-meghalaya — ₹2600 — \"a night all year, with a women-only dorm at ₹650 and the King Room at ₹2,600. How many days do you need for Meghalaya? \"",
     "/tours/budget-trip-to-meghalaya — ₹2600 — \" XTSY dorm beds from ₹450. Private King Room with Mountain Views from ₹2,600. Budget homestays in villages from ₹500. F\"",
     "/tours/budget-trip-to-meghalaya — ₹2600 — \"omfortable base in Shillong — dorm beds from ₹450, private rooms from ₹2,600 . Book Hostel Online All Places to Visit \"",
-    "/stays/best-hostel-in-shillong — ₹2600 — \" dorms from ₹450, a women-only dorm, King Room with Mountain Views at ₹2,600 and the Experience by XTSY glass suite. It’\"",
-    "/stays/best-hostel-in-shillong — ₹2600 — \" (8-bed, 6-bed and a 4-bed women-only dorm) Private rooms King Room ₹2,600, Triple Room ₹3,250 a night Glass suite E\"",
-    "/stays/best-hostel-in-shillong — ₹2600 — \"en-only, female staff on call, lockers. King Room with Mountain View ₹2,600 / night Private room for two with a view of\""
+    "/about/pricing-cancellation-policy — ₹2600 — \"full nightly price, with no GST added: dorm beds from ₹450, King Room ₹2,600 and Experience by XTSY ₹5,400 (stay only). \"",
+    "/stays/budget-hostels-shillong — ₹2600 — \" (8-bed, 6-bed and a 4-bed women-only dorm) Private rooms King Room ₹2,600, Triple Room ₹3,250 a night Glass suite E\"",
+    "/stays/budget-hostels-shillong — ₹2600 — \"en-only, female staff on call, lockers. King Room with Mountain View ₹2,600 / night Private room for two with a view of\"",
+    "/stays/budget-hostels-shillong — ₹2600 — \"6-bed), the women-only dorm is ₹650, the King Room with Mountain View ₹2,600, and Experience by XTSY ₹5,400, all. Where\""
    ]
   },
   "price:Experience by XTSY": {
    "pages": 144,
    "examples": [
+    "/stays/experience-by-xtsy — ₹5400 — \" brand owner and franchisor. Travel.Sleep.Binge Experience by XTSY · ₹5,400 a night Book a stay\"",
     "/ — ₹5400 — \"llers Hostel Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,400 per night. Book now Explore Northeast Ind\"",
     "/ — ₹5400 — \"t from ₹450 Book Female dorm tonight ₹650 Book Experience by XTSY ₹5,400 was ₹9,999 Book Expeditions · motorbike &\"",
     "/about/faq — ₹5400 — \"250 for up to three. Breakfast is not included. Experience by XTSY is ₹5,400 per night, stay only. Where is New Shillon\"",
-    "/stays/experience-by-xtsy — ₹5400 — \" brand owner and franchisor. Travel.Sleep.Binge Experience by XTSY · ₹5,400 a night Book a stay\"",
-    "/about/pricing-cancellation-policy — ₹5400 — \"T added: dorm beds from ₹450, King Room ₹2,600 and Experience by XTSY ₹5,400 (stay only). Breakfast and the online payme\"",
     "/stays — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\"",
     "/stays — ₹5400 — \"s start at ₹2,600, and Experience by XTSY, the glass couple suite, is ₹5,400 a night. Staying by the river at Dawki Sh\"",
-    "/stays/best-hostel-in-shillong — ₹5400 — \" ₹2,600, Triple Room ₹3,250 a night Glass suite Experience by XTSY, ₹5,400 a night, stay only Check-in / check-out 1\"",
-    "/stays/best-hostel-in-shillong — ₹5400 — \"for three with a view of the pines. Experience by XTSY (glass suite) ₹5,400 / night India’s Most Romantic Couple En-sui\"",
-    "/stays/best-hostel-in-shillong — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\"",
-    "/stays/best-hostel-in-shillong — ₹5400 — \"₹650, the King Room with Mountain View ₹2,600, and Experience by XTSY ₹5,400, all. Where is XTSY Travellers Hostel? + \"",
-    "/guides/budget-stay-shillong — ₹5400 — \"ivate room King Room ₹2,600 / night Glass suite Experience by XTSY ₹5,400 Check-in / out 12 PM / 11 AM (strict) Pe\""
+    "/about/pricing-cancellation-policy — ₹5400 — \"T added: dorm beds from ₹450, King Room ₹2,600 and Experience by XTSY ₹5,400 (stay only). Breakfast and the online payme\"",
+    "/stays/budget-hostels-shillong — ₹5400 — \" ₹2,600, Triple Room ₹3,250 a night Glass suite Experience by XTSY, ₹5,400 a night, stay only Check-in / check-out 1\"",
+    "/stays/budget-hostels-shillong — ₹5400 — \"for three with a view of the pines. Experience by XTSY (glass suite) ₹5,400 / night India’s Most Romantic Couple En-sui\"",
+    "/stays/budget-hostels-shillong — ₹5400 — \" with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,400 a night TAB Bistro on site, a bonfire ever\"",
+    "/stays/budget-hostels-shillong — ₹5400 — \"₹650, the King Room with Mountain View ₹2,600, and Experience by XTSY ₹5,400, all. Where is XTSY Travellers Hostel? + \"",
+    "/stays/best-hostel-in-shillong — ₹5400 — \" ₹2,600, Triple Room ₹3,250 a night Glass suite Experience by XTSY, ₹5,400 a night, stay only Check-in / check-out 1\""
    ]
   },
   "price:triple room": {
@@ -67,12 +67,12 @@
     "/ — ₹3250 — \"ew rooms from ₹2,600 King Room for two, or Triple Room for three at ₹3,250, with a view of the pines. Availability on\"",
     "/about/faq — ₹3250 — \"er night for up to two guests, and the Triple Room with Mountain View ₹3,250 for up to three. Breakfast is not included.\"",
     "/stays — ₹2600 — \"bed female deluxe dorm King and Triple Rooms with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,40\"",
-    "/stays/best-hostel-in-shillong — ₹3250 — \" 4-bed women-only dorm) Private rooms King Room ₹2,600, Triple Room ₹3,250 a night Glass suite Experience by XTSY, ₹\"",
-    "/stays/best-hostel-in-shillong — ₹3250 — \"oom for two with a view of the pines. Triple Room with Mountain View ₹3,250 / night Private room for three with a view \"",
-    "/stays/best-hostel-in-shillong — ₹2600 — \"bed female deluxe dorm King and Triple Rooms with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,40\"",
     "/stays/budget-hostels-shillong — ₹3250 — \" 4-bed women-only dorm) Private rooms King Room ₹2,600, Triple Room ₹3,250 a night Glass suite Experience by XTSY, ₹\"",
     "/stays/budget-hostels-shillong — ₹3250 — \"oom for two with a view of the pines. Triple Room with Mountain View ₹3,250 / night Private room for three with a view \"",
     "/stays/budget-hostels-shillong — ₹2600 — \"bed female deluxe dorm King and Triple Rooms with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,40\"",
+    "/stays/best-hostel-in-shillong — ₹3250 — \" 4-bed women-only dorm) Private rooms King Room ₹2,600, Triple Room ₹3,250 a night Glass suite Experience by XTSY, ₹\"",
+    "/stays/best-hostel-in-shillong — ₹3250 — \"oom for two with a view of the pines. Triple Room with Mountain View ₹3,250 / night Private room for three with a view \"",
+    "/stays/best-hostel-in-shillong — ₹2600 — \"bed female deluxe dorm King and Triple Rooms with Mountain View from ₹2,600 Experience by XTSY, the glass suite, ₹5,40\"",
     "/guides/rooms-near-iim-shillong — ₹3250 — \"Private rooms 3.1 km from IIM Shillong: King Room ₹2,600, Triple Room ₹3,250 for families, meals at TAB Bistro on site..\"",
     "/guides/rooms-near-iim-shillong — ₹3250 — \" with Mountain View ₹2,600 (2 guests), Triple Room with Mountain View ₹3,250 (3 guests) and the Experience by XTSY glass\"",
     "/guides/rooms-near-iim-shillong — ₹3250 — \"ountain View: ₹2,600, for 2 guests ✓ Triple Room with Mountain View: ₹3,250, for 3 guests, suited to families and frien\""
@@ -81,10 +81,10 @@
   "stale:year": {
    "pages": 4,
    "examples": [
-    "/guides/stay-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
-    "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
     "/guides/new-shillong-township-guide — 2025 — \" (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025. It is under construction, with completi\"",
-    "/guides/new-shillong-township-guide — 2025 — \"w Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS \""
+    "/guides/new-shillong-township-guide — 2025 — \"w Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS \"",
+    "/guides/stay-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
+    "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\""
    ]
   },
   "aeo:no FAQ or question headings": {
@@ -98,8 +98,8 @@
   "placeholder:coming soon": {
    "pages": 2,
    "examples": [
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r",
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North "
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   }
  }
