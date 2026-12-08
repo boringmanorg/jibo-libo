@@ -1,9 +1,9 @@
-/** Service client used only to read the public on/off flags for guest pages. */
-import { createClient } from '@supabase/supabase-js';
+/**
+ * The site runs without a database (owner, 8 Dec 2026), so there is no service client.
+ * Always returns null: callers already treat null as "feature off" and never throw.
+ */
+import type { SupabaseClient } from '@supabase/supabase-js';
 
-export function getServiceClient() {
-  const url = process.env['SUPABASE_URL'];
-  const key = process.env['SUPABASE_SERVICE_ROLE_KEY'];
-  if (!url || !key) return null;
-  return createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
+export function getServiceClient(): SupabaseClient | null {
+  return null;
 }

@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { createClientOnlyFn } from '@tanstack/react-start';
 
 // Exclude the browser-only notification module from the SSR import graph.
+const SHEET_DOORBELL_ENABLED: boolean = false;
 const loadSheetDoorbell = createClientOnlyFn(() => import('@/booking/sheetDoorbell.client'));
 
 /**
@@ -15,13 +16,15 @@ export function useSheetDoorbell(onRing: () => void) {
   useEffect(() => {
     let cancelled = false;
     let cleanup: (() => void) | undefined;
+    // Off: the site runs without a database, so no listener is loaded or connected.
+    if (!SHEET_DOORBELL_ENABLED) return;
     const loading = loadSheetDoorbell();
     if (!loading) return;
     loading
       .then(async ({ createSheetDoorbellClient, subscribeSheetDoorbell }) => {
         if (cancelled) return;
         const client = await createSheetDoorbellClient();
-        if (cancelled) return;
+        if (cancelled || !client) return;
         cleanup = subscribeSheetDoorbell(client, () => ring.current());
       })
       .catch(() => {});

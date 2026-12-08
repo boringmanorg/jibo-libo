@@ -230,3 +230,9 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 - [x] Check-in page: fetch paid booking by mobile + DOB (no OTP), then selfie + Aadhaar per guest
 - [x] Folio redesign around arrival/check-in workflow; add/remove group guests
 - [ ] Publish (only after all v2 items above are done — owner decision)
+
+## Database decoupling — 8 December 2026
+- [x] Step 1: service client always returns null (no backend credentials read).
+- [x] Step 2: sheet notification listener switched off; no browser connection to the backend.
+- [x] Step 3: page security policy no longer allows any backend origin.
+- [ ] Step 4 (owner, in the Lovable editor, after the 17 Dec 2026 renewal): Wake up the database, then More → Database → Manage → Settings → Remove database. Cannot be done or scheduled from code.
