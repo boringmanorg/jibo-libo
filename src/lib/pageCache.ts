@@ -4,7 +4,9 @@
  * Every page used to be rendered from scratch on every visit (the host sends no-cache), so real
  * visitors waited ~1–4 s for the first byte. This keeps rendered pages for a few minutes:
  *  - in memory (always available, per server instance), and
- *  - in the platform's shared edge cache (Cloudflare Cache API) when the host provides it.
+ *  - in the platform's shared edge cache (Cloudflare Cache API) when the host provides it. The live
+ *    host answers "Cache API is not yet supported" (seen 8 Dec 2026), so after the first refusal it
+ *    is not tried again and the most visited pages are built at publish instead (vite.config.ts).
  * Fresh for 5 minutes; from 5 to 60 minutes the stored copy is served instantly while a fresh
  * copy renders in the background; after that it renders fresh. The key includes the build id,
  * so a new publish never serves an old page. Anything that could be personal or dynamic is
@@ -44,7 +46,11 @@ function storable(res: Response): boolean {
   return res.status === 200 && (res.headers.get('content-type') ?? '').includes('text/html') && !res.headers.has('set-cookie');
 }
 
+/** Set once the host says its shared cache cannot be used here; later requests skip the attempt. */
+let edgeUnsupported = false;
+
 function edgeCache(): Cache | null {
+  if (edgeUnsupported) return null;
   try {
     const c = (globalThis as unknown as { caches?: { default?: Cache } }).caches?.default;
     return c && typeof c.match === 'function' ? c : null;
@@ -70,6 +76,7 @@ async function read(key: string): Promise<Entry | null> {
     return entry;
   } catch (e) {
     edgeState = `match-error:${String(e).slice(0, 60)}`;
+    if (/not (?:yet )?supported/i.test(String(e))) edgeUnsupported = true;
     return null;
   }
 }
@@ -94,6 +101,7 @@ async function write(key: string, entry: Entry) {
     edgeState = 'stored';
   } catch (e) {
     edgeState = `put-error:${String(e).slice(0, 60)}`; // memory cache still works
+    if (/not (?:yet )?supported/i.test(String(e))) edgeUnsupported = true;
   }
 }
 

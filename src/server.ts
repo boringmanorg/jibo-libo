@@ -236,8 +236,11 @@ export default {
       const handler = await getServerEntry();
       // Public pages are served from the page cache when possible (see src/lib/pageCache.ts).
       // HTML pages carry their stylesheet inline, so the first paint never waits for it.
+      // Pages the cache may store are read whole anyway, so they carry only the styles they use.
+      let cacheable = false;
+      try { cacheable = cacheKey(request) !== null; } catch { cacheable = false; }
       const response = await withPageCache(request, ctx, async () =>
-        withInlineStylesheet(await normalizeCatastrophicSsrResponse(await handler.fetch(request.clone(), env, ctx)), undefined, routeHeroPreload(new URL(request.url).pathname)),
+        withInlineStylesheet(await normalizeCatastrophicSsrResponse(await handler.fetch(request.clone(), env, ctx)), undefined, routeHeroPreload(new URL(request.url).pathname), cacheable),
       );
       return withFreshAvailabilityHeaders(request, withEdgeCacheHeaders(request, withFrameProtection(request, withGoneStatus(request, response))));
     } catch (error) {

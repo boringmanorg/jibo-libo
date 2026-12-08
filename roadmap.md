@@ -236,3 +236,9 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 - [x] Step 2: sheet notification listener switched off; no browser connection to the backend.
 - [x] Step 3: page security policy no longer allows any backend origin.
 - [ ] Step 4 (owner, in the Lovable editor, after the 17 Dec 2026 renewal): Wake up the database, then More → Database → Manage → Settings → Remove database. Cannot be done or scheduled from code.
+
+## Faster first view — 8 December 2026
+- [x] Pages carry only the styles they use (full sheet follows after load or first interaction).
+- [x] 28 more of the most visited pages are built at publish (38 in total); failing shared page store no longer retried.
+- [x] Startup script: validation library and pop-up message code moved out; logo no longer requested ahead of the main photo.
+- [ ] After the next publish, wait 7 days, then re-read visitor speed measurements (LCP, FCP, TTFB at the 75th percentile) and compare with 1–8 Dec: TTFB 2.0 s, FCP 3.7 s, LCP 3.7 s. Needs an owner request; nothing runs on its own.

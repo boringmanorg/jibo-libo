@@ -15,7 +15,7 @@ import {
   useRouter,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { memo, Suspense, useEffect, useRef, type ReactNode } from "react";
+import { lazy, memo, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { trackAIReferral } from "@/utils/aiReferralTracking";
 import { installChunkRecovery } from "@/utils/chunkRecovery";
 
@@ -26,8 +26,6 @@ import staatlichesLatin from "@/assets/fonts/staatliches-latin.woff2?url";
 import manropeLatin from "@/assets/fonts/manrope-latin.woff2?url";
 import manropeLatinExt from "@/assets/fonts/manrope-latin-ext.woff2?url";
 
-import { Toaster } from "@/components/ui/toaster";
-import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import PerformanceMonitor from "@/components/PerformanceMonitor";
 import ErrorBoundary from "@/components/ErrorBoundary";
@@ -266,6 +264,23 @@ function initializeNonCritical() {
 
 let nonCriticalInitDone = false;
 
+// Pop-up messages only ever follow something the visitor does, so their code (about 100 KB of
+// source) loads just after the page starts up instead of inside the startup script.
+const DeferredToasters = lazy(() => import("@/components/DeferredToasters"));
+function Toasters() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const id = window.setTimeout(() => setReady(true), 0);
+    return () => window.clearTimeout(id);
+  }, []);
+  if (!ready) return null;
+  return (
+    <Suspense fallback={null}>
+      <DeferredToasters />
+    </Suspense>
+  );
+}
+
 const WebVitalsBeacon = () => {
   useWebVitalsReporter();
   return null;
@@ -368,8 +383,7 @@ function RootComponent() {
                         </Suspense>
                       </ClientOnly>
                       <TooltipProvider>
-                        <Toaster />
-                        <Sonner />
+                        <Toasters />
                         <ClientOnly fallback={null}>
                           <WebVitalsBeacon />
                         </ClientOnly>

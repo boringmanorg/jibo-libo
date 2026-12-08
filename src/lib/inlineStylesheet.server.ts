@@ -15,6 +15,21 @@ import { routeHero } from '@/data/routeHeroes';
 import { guideTopicPhoto } from '@/data/guideTopicPhotos';
 import { guidesPayload } from '@/lib/seo/guidePageData';
 import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
+import { pruneCss } from './cssPrune';
+// Source text of the parts that appear only after the page starts up (never in the server HTML):
+// their class names are kept in the first-paint styles so they never show unstyled.
+import consentSrc from '../components/consent/ConsentModal.tsx?raw';
+import whatsappSrc from '../components/FloatingWhatsApp.tsx?raw';
+import waAnchorSrc from '../components/WaAnchor.tsx?raw';
+import buttonSrc from '../components/ui/button.tsx?raw';
+import switchSrc from '../components/ui/switch.tsx?raw';
+
+/** Classes kept in every page's first-paint styles: start-up UI plus classes scripts put on the page. */
+export const ALWAYS_KEEP: ReadonlySet<string> = new Set(
+  [consentSrc, whatsappSrc, waAnchorSrc, buttonSrc, switchSrc, 'hydrated dark public-design initial-load']
+    .flatMap((text) => text.split(/[\s"'`{}()]+/))
+    .filter((t) => t.length > 1 && t.length < 80),
+);
 
 const LINK = /<link rel="stylesheet" href="(\/assets\/styles-[A-Za-z0-9_-]+\.css)"([^>]*)\/?>/;
 /** Give up looking after this much HTML (the link sits in <head>, well inside it). */
@@ -29,7 +44,9 @@ const MAX_SCAN = 256 * 1024;
 export function deferredLink(href: string, rest: string): string {
   return `<link rel="stylesheet" data-href="${href}"${rest.replace(/\s*\/$/, '')} data-deferred-css/>`;
 }
-const ENABLE_AFTER_LOAD = `<script>addEventListener('load',function(){setTimeout(function(){document.querySelectorAll('link[data-deferred-css]').forEach(function(l){l.href=l.getAttribute('data-href')})},0)})</script>`;
+// The full stylesheet is switched on after "load", or at the visitor's first tap, key press or
+// scroll if that comes sooner, so anything they open is styled from the complete sheet.
+const ENABLE_AFTER_LOAD = `<script>(function(){var d=0,e=['pointerdown','keydown','touchstart','scroll'];function g(){if(d)return;d=1;document.querySelectorAll('link[data-deferred-css]').forEach(function(l){l.href=l.getAttribute('data-href')})}addEventListener('load',function(){setTimeout(g,0)});e.forEach(function(n){addEventListener(n,g,{once:true,passive:true,capture:true})})})()</script>`;
 
 /** The inline copy of the stylesheet (exported for tests). "</style" can never end it early. */
 export function inlineStyle(css = appCssText): string {
@@ -66,32 +83,40 @@ export function routeHeroPreload(pathname: string): string {
  * Rewrites an HTML response's <head>: the stylesheet link stops blocking, and the stylesheet goes
  * inline just before </head>, after the hero-image, font and script preloads, so the browser has
  * already started those when the CSS bytes arrive. Anything else passes through untouched.
+ *
+ * With `prune`, the whole page is read first and only the rules it uses go inline (src/lib/cssPrune.ts);
+ * used for pages the page cache buffers anyway. Without it the full sheet goes inline as the head streams.
  */
-export function withInlineStylesheet(response: Response, css = appCssText, extraHead = ''): Response {
+export function withInlineStylesheet(response: Response, css = appCssText, extraHead = '', prune = false): Response {
   const type = response.headers.get('content-type') ?? '';
   if (response.status !== 200 || !/^text\/html/i.test(type) || !response.body || !css) return response;
   const decoder = new TextDecoder();
   const encoder = new TextEncoder();
   let buffer = '';
   let done = false;
+  const rewrite = (html: string): string => {
+    const end = html.search(/<\/head>/i);
+    if (end < 0) return html;
+    const head = html.slice(0, end);
+    const m = LINK.exec(head);
+    if (!m) return html;
+    const sheet = prune ? pruneCss(css, html, ALWAYS_KEEP) : css;
+    return head.slice(0, m.index) + extraHead + deferredLink(m[1] ?? '', m[2] ?? '') + head.slice(m.index + m[0].length) + inlineStyle(sheet) + ENABLE_AFTER_LOAD + html.slice(end);
+  };
   const body = response.body.pipeThrough(new TransformStream<Uint8Array, Uint8Array>({
     transform(chunk, controller) {
       if (done) { controller.enqueue(chunk); return; }
       buffer += decoder.decode(chunk, { stream: true });
+      if (prune) return; // the rules to keep depend on the whole page
       const end = buffer.search(/<\/head>/i);
       if (end < 0 && buffer.length < MAX_SCAN) return; // keep reading until the end of <head>
       done = true;
-      if (end >= 0) {
-        const head = buffer.slice(0, end);
-        const m = LINK.exec(head);
-        if (m) buffer = head.slice(0, m.index) + extraHead + deferredLink(m[1], m[2]) + head.slice(m.index + m[0].length) + inlineStyle(css) + ENABLE_AFTER_LOAD + buffer.slice(end);
-      }
-      controller.enqueue(encoder.encode(buffer));
+      controller.enqueue(encoder.encode(rewrite(buffer)));
       buffer = '';
     },
     flush(controller) {
       buffer += decoder.decode();
-      if (buffer) controller.enqueue(encoder.encode(buffer));
+      if (buffer) controller.enqueue(encoder.encode(done ? buffer : rewrite(buffer)));
     },
   }));
   const headers = new Headers(response.headers);

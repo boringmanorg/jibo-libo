@@ -16,6 +16,17 @@ export default defineConfig({
     pages: [
       "/", "/stays/experience-by-xtsy", "/tours", "/stays/workation", "/tours/destination-wedding-shillong",
       "/stays/best-hostel-in-shillong", "/tours/xtsy-rentals", "/tours/meghalaya-tour-packages", "/guides", "/about/faq",
+      // Most visited pages that were still rendered per visit (visitor data, 1–8 Dec 2026). Each was
+      // checked to answer 200 and render the same on repeat; add only pages with no dates or
+      // availability in their content, and never a page that redirects (it fails the publish).
+      "/stays", "/tab-bistro", "/tours/4x4-expedition-meghalaya", "/stays/campsite-dawki", "/stays/female-travellers",
+      "/about", "/about/contact", "/destinations/arunachal-pradesh", "/destinations/nagaland", "/destinations/mizoram/reiek",
+      "/guides/wedding-catering-services-shillong", "/guides/meghalaya-in-april", "/guides/guwahati-to-tezpur",
+      "/guides/solo-travel-hostel-shillong", "/guides/meghalaya-honeymoon-package", "/guides/luxury-resorts-for-couples-shillong",
+      "/guides/cafes-in-shillong", "/guides/meghalaya-monsoon-travel-guide", "/guides/things-to-do-in-meghalaya",
+      "/guides/meghalaya-itinerary", "/guides/how-to-reach-shillong", "/guides/stay-near-iim-shillong",
+      "/guides/best-restaurants-shillong", "/guides/waterfalls-in-meghalaya", "/guides/pre-wedding-shoot-meghalaya",
+      "/guides/budget-trip-meghalaya", "/guides/shillong-dormitory", "/guides/elephant-falls-shillong",
     ].map((path) => ({ path, prerender: { outputPath: path === "/" ? "/index.html" : `${path}/index.html` } })),
     // crawlLinks: false — build ONLY the pages above. Crawling wrote ~660 static pages that
     // Cloudflare serves ahead of src/server.ts, and one broken link failed every publish.
