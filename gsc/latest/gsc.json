@@ -1,22 +1,13 @@
 {
  "site": "sc-domain:xtsy.one",
- "startDate": "2026-11-08",
- "endDate": "2026-12-05",
- "pulledAt": "2026-12-07T09:52:04.523Z",
+ "startDate": "2026-11-09",
+ "endDate": "2026-12-06",
+ "pulledAt": "2026-12-08T11:52:59.534Z",
  "totals": {
   "clicks": 450,
-  "impressions": 44488
+  "impressions": 45413
  },
  "byDate": [
-  {
-   "keys": [
-    "2026-11-08"
-   ],
-   "clicks": 18,
-   "impressions": 878,
-   "ctr": 0.02050113895216401,
-   "position": 9.693621867881548
-  },
   {
    "keys": [
     "2026-11-09"
@@ -259,35 +250,44 @@
    "impressions": 1778,
    "ctr": 0.00843644544431946,
    "position": 11.81496062992126
+  },
+  {
+   "keys": [
+    "2026-12-06"
+   ],
+   "clicks": 18,
+   "impressions": 1803,
+   "ctr": 0.009983361064891847,
+   "position": 11.673322240709927
   }
  ],
  "queries": [
   {
    "keys": [
-    "xtsy hostel"
+    "xtsy travellers hostel"
    ],
-   "clicks": 19,
-   "impressions": 326,
-   "ctr": 0.05828220858895705,
-   "position": 1.049079754601227
+   "clicks": 18,
+   "impressions": 220,
+   "ctr": 0.08181818181818182,
+   "position": 1.4090909090909092
   },
   {
    "keys": [
-    "xtsy travellers hostel"
+    "xtsy hostel"
    ],
    "clicks": 17,
-   "impressions": 212,
-   "ctr": 0.08018867924528301,
-   "position": 1.4150943396226414
+   "impressions": 329,
+   "ctr": 0.05167173252279635,
+   "position": 1.0547112462006079
   },
   {
    "keys": [
     "xtsy"
    ],
-   "clicks": 13,
-   "impressions": 73,
-   "ctr": 0.1780821917808219,
-   "position": 1.726027397260274
+   "clicks": 14,
+   "impressions": 74,
+   "ctr": 0.1891891891891892,
+   "position": 1.7162162162162162
   },
   {
    "keys": [
@@ -330,8 +330,8 @@
     "xtsy shillong"
    ],
    "clicks": 4,
-   "impressions": 26,
-   "ctr": 0.15384615384615385,
+   "impressions": 25,
+   "ctr": 0.16,
    "position": 1
   },
   {
@@ -339,9 +339,9 @@
     "dawki homestay contact number"
    ],
    "clicks": 2,
-   "impressions": 35,
-   "ctr": 0.05714285714285714,
-   "position": 5.771428571428571
+   "impressions": 36,
+   "ctr": 0.05555555555555555,
+   "position": 5.777777777777778
   },
   {
    "keys": [
@@ -357,8 +357,8 @@
     "xtsy hostel shillong"
    ],
    "clicks": 2,
-   "impressions": 21,
-   "ctr": 0.09523809523809523,
+   "impressions": 22,
+   "ctr": 0.09090909090909091,
    "position": 1
   },
   {
@@ -411,36 +411,36 @@
     "dawki river boating"
    ],
    "clicks": 1,
-   "impressions": 35,
-   "ctr": 0.02857142857142857,
-   "position": 12.2
+   "impressions": 36,
+   "ctr": 0.027777777777777776,
+   "position": 12.13888888888889
   },
   {
    "keys": [
     "dormitory in shillong"
    ],
    "clicks": 1,
-   "impressions": 207,
-   "ctr": 0.004830917874396135,
-   "position": 8.309178743961352
+   "impressions": 203,
+   "ctr": 0.0049261083743842365,
+   "position": 8.2807881773399
   },
   {
    "keys": [
     "dormitory shillong"
    ],
    "clicks": 1,
-   "impressions": 18,
-   "ctr": 0.05555555555555555,
-   "position": 8.88888888888889
+   "impressions": 21,
+   "ctr": 0.047619047619047616,
+   "position": 8.952380952380953
   },
   {
    "keys": [
     "eco park sohra"
    ],
    "clicks": 1,
-   "impressions": 127,
-   "ctr": 0.007874015748031496,
-   "position": 8.401574803149607
+   "impressions": 122,
+   "ctr": 0.00819672131147541,
+   "position": 8.37704918032787
   },
   {
    "keys": [
@@ -498,30 +498,48 @@
   },
   {
    "keys": [
+    "meghalaya 4 day itinerary"
+   ],
+   "clicks": 1,
+   "impressions": 3,
+   "ctr": 0.3333333333333333,
+   "position": 2
+  },
+  {
+   "keys": [
+    "meghalaya bike trip"
+   ],
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 0.14285714285714285,
+   "position": 37
+  },
+  {
+   "keys": [
     "meghalaya budget trip"
    ],
    "clicks": 1,
-   "impressions": 144,
-   "ctr": 0.006944444444444444,
-   "position": 4.111111111111111
+   "impressions": 151,
+   "ctr": 0.006622516556291391,
+   "position": 4.0927152317880795
   },
   {
    "keys": [
     "meghalaya in march"
    ],
    "clicks": 1,
-   "impressions": 29,
-   "ctr": 0.034482758620689655,
-   "position": 11.96551724137931
+   "impressions": 32,
+   "ctr": 0.03125,
+   "position": 12.03125
   },
   {
    "keys": [
     "meghalaya itinerary for 10 days"
    ],
    "clicks": 1,
-   "impressions": 45,
-   "ctr": 0.022222222222222223,
-   "position": 18.533333333333335
+   "impressions": 51,
+   "ctr": 0.0196078431372549,
+   "position": 17.647058823529413
   },
   {
    "keys": [
@@ -537,63 +555,54 @@
     "mizoram tour itinerary 3 days"
    ],
    "clicks": 1,
-   "impressions": 29,
-   "ctr": 0.034482758620689655,
-   "position": 5.482758620689655
-  },
-  {
-   "keys": [
-    "mizoram tour package 3 days"
-   ],
-   "clicks": 1,
-   "impressions": 22,
-   "ctr": 0.045454545454545456,
-   "position": 7.7727272727272725
+   "impressions": 30,
+   "ctr": 0.03333333333333333,
+   "position": 5.566666666666666
   },
   {
    "keys": [
     "nongjrong sunrise"
    ],
    "clicks": 1,
-   "impressions": 39,
-   "ctr": 0.02564102564102564,
-   "position": 10.564102564102564
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 10.6
   },
   {
    "keys": [
     "park in sohra"
    ],
    "clicks": 1,
-   "impressions": 42,
-   "ctr": 0.023809523809523808,
-   "position": 9.357142857142858
+   "impressions": 36,
+   "ctr": 0.027777777777777776,
+   "position": 9.472222222222221
   },
   {
    "keys": [
     "rainbow falls meghalaya"
    ],
    "clicks": 1,
-   "impressions": 82,
-   "ctr": 0.012195121951219513,
-   "position": 9.560975609756097
+   "impressions": 91,
+   "ctr": 0.01098901098901099,
+   "position": 9.10989010989011
   },
   {
    "keys": [
     "scooty rent in shillong"
    ],
    "clicks": 1,
-   "impressions": 60,
-   "ctr": 0.016666666666666666,
-   "position": 9.783333333333333
+   "impressions": 64,
+   "ctr": 0.015625,
+   "position": 9.734375
   },
   {
    "keys": [
     "scooty rental shillong"
    ],
    "clicks": 1,
-   "impressions": 12,
-   "ctr": 0.08333333333333333,
-   "position": 10.083333333333334
+   "impressions": 14,
+   "ctr": 0.07142857142857142,
+   "position": 9.857142857142858
   },
   {
    "keys": [
@@ -609,9 +618,9 @@
     "shillong peak to elephant falls distance"
    ],
    "clicks": 1,
-   "impressions": 44,
-   "ctr": 0.022727272727272728,
-   "position": 3.227272727272727
+   "impressions": 47,
+   "ctr": 0.02127659574468085,
+   "position": 3.2127659574468086
   },
   {
    "keys": [
@@ -627,18 +636,18 @@
     "shillong to cherrapunji distance"
    ],
    "clicks": 1,
-   "impressions": 356,
-   "ctr": 0.0028089887640449437,
-   "position": 2.963483146067416
+   "impressions": 358,
+   "ctr": 0.002793296089385475,
+   "position": 2.952513966480447
   },
   {
    "keys": [
     "siju cave"
    ],
    "clicks": 1,
-   "impressions": 110,
-   "ctr": 0.00909090909090909,
-   "position": 11.072727272727272
+   "impressions": 104,
+   "ctr": 0.009615384615384616,
+   "position": 11.067307692307692
   },
   {
    "keys": [
@@ -699,9 +708,9 @@
     "xtsy travellers hostel photos"
    ],
    "clicks": 1,
-   "impressions": 37,
-   "ctr": 0.02702702702702703,
-   "position": 3.2162162162162162
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 3.325
   },
   {
    "keys": [
@@ -765,15 +774,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 31
-  },
-  {
-   "keys": [
-    "12pass"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
   },
   {
    "keys": [
@@ -882,6 +882,15 @@
    "impressions": 1,
    "ctr": 0,
    "position": 18
+  },
+  {
+   "keys": [
+    "30 members catering"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "keys": [
@@ -1047,6 +1056,15 @@
   },
   {
    "keys": [
+    "8 days"
+   ],
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 25
+  },
+  {
+   "keys": [
     "a two day one night trip"
    ],
    "clicks": 0,
@@ -1061,7 +1079,7 @@
    "clicks": 0,
    "impressions": 26,
    "ctr": 0,
-   "position": 39.15384615384615
+   "position": 39.11538461538461
   },
   {
    "keys": [
@@ -1143,24 +1161,6 @@
    "impressions": 13,
    "ctr": 0,
    "position": 10.461538461538462
-  },
-  {
-   "keys": [
-    "affordable restaurants in shillong"
-   ],
-   "clicks": 0,
-   "impressions": 14,
-   "ctr": 0,
-   "position": 10.785714285714286
-  },
-  {
-   "keys": [
-    "airport homestay"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
   }
  ],
  "pages": [
@@ -1168,226 +1168,217 @@
    "keys": [
     "https://xtsy.one/"
    ],
-   "clicks": 136,
-   "impressions": 2842,
-   "ctr": 0.04785362420830401,
-   "position": 3.9704433497536944
+   "clicks": 137,
+   "impressions": 2886,
+   "ctr": 0.04747054747054747,
+   "position": 4.042273042273042
   },
   {
    "keys": [
     "https://xtsy.one/stays/experience-by-xtsy"
    ],
-   "clicks": 17,
-   "impressions": 145,
-   "ctr": 0.11724137931034483,
-   "position": 4.310344827586206
+   "clicks": 18,
+   "impressions": 157,
+   "ctr": 0.11464968152866242,
+   "position": 4.318471337579618
   },
   {
    "keys": [
     "https://xtsy.one/xtsy-270"
    ],
-   "clicks": 13,
-   "impressions": 80,
-   "ctr": 0.1625,
-   "position": 3.625
+   "clicks": 12,
+   "impressions": 77,
+   "ctr": 0.15584415584415584,
+   "position": 3.6103896103896105
   },
   {
    "keys": [
-    "https://xtsy.one/3-day-mizoram-itinerary"
+    "https://xtsy.one/stays/workation"
    ],
-   "clicks": 8,
-   "impressions": 171,
-   "ctr": 0.04678362573099415,
-   "position": 6.777777777777778
+   "clicks": 9,
+   "impressions": 71,
+   "ctr": 0.1267605633802817,
+   "position": 7.309859154929577
   },
   {
    "keys": [
     "https://xtsy.one/guides/budget-trip-meghalaya"
    ],
    "clicks": 8,
-   "impressions": 484,
-   "ctr": 0.01652892561983471,
-   "position": 7.708677685950414
+   "impressions": 508,
+   "ctr": 0.015748031496062992,
+   "position": 7.639763779527559
   },
   {
    "keys": [
-    "https://xtsy.one/stays/workation"
+    "https://xtsy.one/3-day-mizoram-itinerary"
    ],
-   "clicks": 8,
-   "impressions": 68,
-   "ctr": 0.11764705882352941,
-   "position": 7.3088235294117645
+   "clicks": 7,
+   "impressions": 166,
+   "ctr": 0.04216867469879518,
+   "position": 6.771084337349397
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/shillong/elephant-falls"
    ],
    "clicks": 7,
-   "impressions": 2249,
-   "ctr": 0.0031124944419742106,
-   "position": 7.264562027567808
-  },
-  {
-   "keys": [
-    "https://xtsy.one/luxury-glamping-shillong"
-   ],
-   "clicks": 7,
-   "impressions": 78,
-   "ctr": 0.08974358974358974,
-   "position": 5.115384615384615
+   "impressions": 2291,
+   "ctr": 0.0030554343081623746,
+   "position": 7.233085988651244
   },
   {
    "keys": [
     "https://xtsy.one/work-from-home"
    ],
    "clicks": 7,
-   "impressions": 189,
-   "ctr": 0.037037037037037035,
-   "position": 8.915343915343914
+   "impressions": 182,
+   "ctr": 0.038461538461538464,
+   "position": 9
   },
   {
    "keys": [
     "https://xtsy.one/guides/pre-wedding-shoot-meghalaya"
    ],
    "clicks": 6,
-   "impressions": 96,
-   "ctr": 0.0625,
-   "position": 4.270833333333334
+   "impressions": 108,
+   "ctr": 0.05555555555555555,
+   "position": 4.175925925925926
+  },
+  {
+   "keys": [
+    "https://xtsy.one/luxury-glamping-shillong"
+   ],
+   "clicks": 6,
+   "impressions": 75,
+   "ctr": 0.08,
+   "position": 5.1066666666666665
   },
   {
    "keys": [
     "https://xtsy.one/shillong-dormitory"
    ],
    "clicks": 6,
-   "impressions": 556,
-   "ctr": 0.01079136690647482,
-   "position": 7.715827338129497
-  },
-  {
-   "keys": [
-    "https://xtsy.one/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint"
-   ],
-   "clicks": 5,
-   "impressions": 1258,
-   "ctr": 0.00397456279809221,
-   "position": 9.441176470588236
+   "impressions": 540,
+   "ctr": 0.011111111111111112,
+   "position": 7.707407407407407
   },
   {
    "keys": [
     "https://xtsy.one/stays/luxury-glamping-shillong"
    ],
-   "clicks": 5,
-   "impressions": 121,
-   "ctr": 0.04132231404958678,
-   "position": 6.380165289256198
+   "clicks": 6,
+   "impressions": 130,
+   "ctr": 0.046153846153846156,
+   "position": 6.569230769230769
   },
   {
    "keys": [
-    "https://xtsy.one/workation-tawang"
+    "https://xtsy.one/guides/scooty-rental-shillong"
    ],
    "clicks": 5,
-   "impressions": 66,
-   "ctr": 0.07575757575757576,
-   "position": 3.9545454545454546
+   "impressions": 484,
+   "ctr": 0.010330578512396695,
+   "position": 9.886363636363637
   },
   {
    "keys": [
     "https://xtsy.one/10-day-meghalaya-itinerary"
    ],
    "clicks": 4,
-   "impressions": 123,
-   "ctr": 0.032520325203252036,
-   "position": 13.479674796747968
+   "impressions": 118,
+   "ctr": 0.03389830508474576,
+   "position": 13.728813559322035
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/cherrapunji/eco-park-sohra"
    ],
    "clicks": 4,
-   "impressions": 763,
-   "ctr": 0.005242463958060288,
-   "position": 8.895150720838794
+   "impressions": 743,
+   "ctr": 0.005383580080753701,
+   "position": 8.921938088829071
   },
   {
    "keys": [
-    "https://xtsy.one/guides/scooty-rental-shillong"
+    "https://xtsy.one/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint"
    ],
    "clicks": 4,
-   "impressions": 438,
-   "ctr": 0.0091324200913242,
-   "position": 9.853881278538813
+   "impressions": 1233,
+   "ctr": 0.0032441200324412004,
+   "position": 9.488240064882401
   },
   {
    "keys": [
     "https://xtsy.one/merch"
    ],
    "clicks": 4,
-   "impressions": 73,
-   "ctr": 0.0547945205479452,
-   "position": 4.410958904109589
+   "impressions": 72,
+   "ctr": 0.05555555555555555,
+   "position": 4.319444444444445
   },
   {
    "keys": [
     "https://xtsy.one/pre-wedding-shoot-meghalaya"
    ],
    "clicks": 4,
-   "impressions": 123,
-   "ctr": 0.032520325203252036,
-   "position": 6
+   "impressions": 119,
+   "ctr": 0.03361344537815126,
+   "position": 6.184873949579832
   },
   {
    "keys": [
     "https://xtsy.one/tab-bistro"
    ],
    "clicks": 4,
-   "impressions": 818,
-   "ctr": 0.004889975550122249,
-   "position": 11.465770171149144
+   "impressions": 817,
+   "ctr": 0.004895960832313341,
+   "position": 11.40391676866585
   },
   {
    "keys": [
-    "https://xtsy.one/2-day-assam-trip"
+    "https://xtsy.one/workation-tawang"
    ],
-   "clicks": 3,
-   "impressions": 70,
-   "ctr": 0.04285714285714286,
-   "position": 9.042857142857143
+   "clicks": 4,
+   "impressions": 63,
+   "ctr": 0.06349206349206349,
+   "position": 4.063492063492063
   },
   {
    "keys": [
     "https://xtsy.one/2-day-meghalaya-itinerary"
    ],
    "clicks": 3,
-   "impressions": 30,
-   "ctr": 0.1,
-   "position": 8.933333333333334
+   "impressions": 26,
+   "ctr": 0.11538461538461539,
+   "position": 8.615384615384615
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/dawki/dawki-suspension-bridge"
    ],
    "clicks": 3,
-   "impressions": 541,
-   "ctr": 0.005545286506469501,
-   "position": 4.478743068391867
+   "impressions": 539,
+   "ctr": 0.0055658627087198514,
+   "position": 4.441558441558442
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/dawki/shnongpdeng"
    ],
    "clicks": 3,
-   "impressions": 198,
-   "ctr": 0.015151515151515152,
-   "position": 9.98989898989899
+   "impressions": 196,
+   "ctr": 0.015306122448979591,
+   "position": 9.994897959183673
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/tura/siju-cave"
    ],
    "clicks": 3,
-   "impressions": 249,
-   "ctr": 0.012048192771084338,
-   "position": 9.04417670682731
+   "impressions": 243,
+   "ctr": 0.012345679012345678,
+   "position": 9.03292181069959
   },
   {
    "keys": [
@@ -1412,9 +1403,9 @@
     "https://xtsy.one/guides/dawki-river-boating"
    ],
    "clicks": 3,
-   "impressions": 408,
-   "ctr": 0.007352941176470588,
-   "position": 9.651960784313726
+   "impressions": 429,
+   "ctr": 0.006993006993006993,
+   "position": 9.717948717948717
   },
   {
    "keys": [
@@ -1430,27 +1421,36 @@
     "https://xtsy.one/pet-friendly"
    ],
    "clicks": 3,
-   "impressions": 74,
-   "ctr": 0.04054054054054054,
-   "position": 9.567567567567568
+   "impressions": 71,
+   "ctr": 0.04225352112676056,
+   "position": 8.971830985915492
   },
   {
    "keys": [
     "https://xtsy.one/travel-guide/guwahati-to-shillong-transport"
    ],
    "clicks": 3,
-   "impressions": 650,
-   "ctr": 0.004615384615384616,
-   "position": 14.935384615384615
+   "impressions": 630,
+   "ctr": 0.004761904761904762,
+   "position": 15.512698412698413
   },
   {
    "keys": [
     "https://xtsy.one/travel-guide/meghalaya-for-international-tourists"
    ],
    "clicks": 3,
-   "impressions": 361,
-   "ctr": 0.008310249307479225,
-   "position": 8.171745152354571
+   "impressions": 364,
+   "ctr": 0.008241758241758242,
+   "position": 8.068681318681318
+  },
+  {
+   "keys": [
+    "https://xtsy.one/2-day-assam-trip"
+   ],
+   "clicks": 2,
+   "impressions": 70,
+   "ctr": 0.02857142857142857,
+   "position": 9.2
   },
   {
    "keys": [
@@ -1463,30 +1463,48 @@
   },
   {
    "keys": [
+    "https://xtsy.one/about/contact"
+   ],
+   "clicks": 2,
+   "impressions": 40,
+   "ctr": 0.05,
+   "position": 6.85
+  },
+  {
+   "keys": [
     "https://xtsy.one/best-hostel-in-shillong"
    ],
    "clicks": 2,
-   "impressions": 567,
-   "ctr": 0.003527336860670194,
-   "position": 5.440917107583775
+   "impressions": 551,
+   "ctr": 0.003629764065335753,
+   "position": 5.428312159709619
   },
   {
    "keys": [
     "https://xtsy.one/budget-hostels-shillong"
    ],
    "clicks": 2,
-   "impressions": 36,
-   "ctr": 0.05555555555555555,
-   "position": 7.222222222222222
+   "impressions": 37,
+   "ctr": 0.05405405405405406,
+   "position": 9.64864864864865
   },
   {
    "keys": [
     "https://xtsy.one/destination-wedding-shillong"
    ],
    "clicks": 2,
-   "impressions": 160,
-   "ctr": 0.0125,
-   "position": 8.35
+   "impressions": 154,
+   "ctr": 0.012987012987012988,
+   "position": 8.396103896103895
+  },
+  {
+   "keys": [
+    "https://xtsy.one/destinations/meghalaya/nongstoin/jakrem-hot-springs"
+   ],
+   "clicks": 2,
+   "impressions": 647,
+   "ctr": 0.0030911901081916537,
+   "position": 9.117465224111283
   },
   {
    "keys": [
@@ -1495,106 +1513,115 @@
    "clicks": 2,
    "impressions": 33,
    "ctr": 0.06060606060606061,
-   "position": 5.787878787878788
+   "position": 5.9393939393939394
   },
   {
    "keys": [
     "https://xtsy.one/expeditions/4x4/guwahati-to-tawang"
    ],
    "clicks": 2,
-   "impressions": 43,
-   "ctr": 0.046511627906976744,
-   "position": 7.023255813953488
+   "impressions": 42,
+   "ctr": 0.047619047619047616,
+   "position": 7.095238095238095
   },
   {
    "keys": [
     "https://xtsy.one/female-travellers"
    ],
    "clicks": 2,
-   "impressions": 40,
-   "ctr": 0.05,
-   "position": 4.95
+   "impressions": 38,
+   "ctr": 0.05263157894736842,
+   "position": 5.026315789473684
   },
   {
    "keys": [
     "https://xtsy.one/guides/2-day-nagaland-itinerary"
    ],
    "clicks": 2,
-   "impressions": 16,
-   "ctr": 0.125,
-   "position": 4
+   "impressions": 19,
+   "ctr": 0.10526315789473684,
+   "position": 4.368421052631579
   },
   {
    "keys": [
     "https://xtsy.one/guides/2-day-shillong-itinerary"
    ],
    "clicks": 2,
-   "impressions": 133,
-   "ctr": 0.015037593984962405,
-   "position": 6.533834586466165
+   "impressions": 145,
+   "ctr": 0.013793103448275862,
+   "position": 6.296551724137931
   },
   {
    "keys": [
     "https://xtsy.one/guides/4-day-arunachal-pradesh-itinerary"
    ],
    "clicks": 2,
-   "impressions": 73,
-   "ctr": 0.0273972602739726,
-   "position": 6.904109589041096
+   "impressions": 85,
+   "ctr": 0.023529411764705882,
+   "position": 7.117647058823529
+  },
+  {
+   "keys": [
+    "https://xtsy.one/guides/bike-trip-meghalaya"
+   ],
+   "clicks": 2,
+   "impressions": 22,
+   "ctr": 0.09090909090909091,
+   "position": 19.318181818181817
   },
   {
    "keys": [
     "https://xtsy.one/guides/birthday-party-restaurant-shillong"
    ],
    "clicks": 2,
-   "impressions": 35,
-   "ctr": 0.05714285714285714,
-   "position": 8.342857142857142
+   "impressions": 36,
+   "ctr": 0.05555555555555555,
+   "position": 8.36111111111111
   },
   {
    "keys": [
     "https://xtsy.one/guides/cafes-in-shillong"
    ],
    "clicks": 2,
-   "impressions": 180,
-   "ctr": 0.011111111111111112,
-   "position": 10.53888888888889
+   "impressions": 193,
+   "ctr": 0.010362694300518135,
+   "position": 10.466321243523316
   },
   {
    "keys": [
     "https://xtsy.one/guides/homestay-in-dawki"
    ],
    "clicks": 2,
-   "impressions": 208,
-   "ctr": 0.009615384615384616,
-   "position": 9.548076923076923
+   "impressions": 224,
+   "ctr": 0.008928571428571428,
+   "position": 9.674107142857142
   },
   {
    "keys": [
     "https://xtsy.one/guides/nongjrong-tour-package"
    ],
    "clicks": 2,
-   "impressions": 90,
-   "ctr": 0.022222222222222223,
-   "position": 7.766666666666667
+   "impressions": 97,
+   "ctr": 0.020618556701030927,
+   "position": 7.525773195876289
   },
   {
    "keys": [
     "https://xtsy.one/guides/shillong-to-nongjrong"
    ],
    "clicks": 2,
-   "impressions": 342,
-   "ctr": 0.005847953216374269,
-   "position": 9.716374269005849
+   "impressions": 365,
+   "ctr": 0.005479452054794521,
+   "position": 9.616438356164384
   },
   {
    "keys": [
     "https://xtsy.one/guides/workation-cherrapunji"
    ],
    "clicks": 2,
-   "impressions": 59,
-   "ctr": 0.03389830508474576,
-   "position": 9.101694915254237
+   "impressions": 64,
+   "ctr": 0.03125,
+   "position": 8.859375
   },
   {
    "keys": [
@@ -1607,57 +1634,57 @@
   },
   {
    "keys": [
-    "https://xtsy.one/krang-suri-falls-meghalaya"
-   ],
-   "clicks": 2,
-   "impressions": 160,
-   "ctr": 0.0125,
-   "position": 8.4875
-  },
-  {
-   "keys": [
     "https://xtsy.one/restaurant-in-shillong"
    ],
    "clicks": 2,
-   "impressions": 88,
-   "ctr": 0.022727272727272728,
-   "position": 7.465909090909091
+   "impressions": 86,
+   "ctr": 0.023255813953488372,
+   "position": 7.465116279069767
   },
   {
    "keys": [
     "https://xtsy.one/shillong-cherry-blossom-festival"
    ],
    "clicks": 2,
-   "impressions": 225,
-   "ctr": 0.008888888888888889,
-   "position": 11
+   "impressions": 217,
+   "ctr": 0.009216589861751152,
+   "position": 11.248847926267281
+  },
+  {
+   "keys": [
+    "https://xtsy.one/stays/best-hostel-in-shillong"
+   ],
+   "clicks": 2,
+   "impressions": 313,
+   "ctr": 0.006389776357827476,
+   "position": 8.54632587859425
   },
   {
    "keys": [
     "https://xtsy.one/tours/bumla-pass-bike-expedition"
    ],
    "clicks": 2,
-   "impressions": 117,
-   "ctr": 0.017094017094017096,
-   "position": 7.803418803418803
+   "impressions": 118,
+   "ctr": 0.01694915254237288,
+   "position": 7.9491525423728815
   },
   {
    "keys": [
     "https://xtsy.one/tours/kerala-temple-trail-guruvayur-to-padmanabhaswamy"
    ],
    "clicks": 2,
-   "impressions": 359,
-   "ctr": 0.005571030640668524,
-   "position": 8.788300835654596
+   "impressions": 364,
+   "ctr": 0.005494505494505495,
+   "position": 8.793956043956044
   },
   {
    "keys": [
     "https://xtsy.one/travel-guide/how-to-reach-meghalaya"
    ],
    "clicks": 2,
-   "impressions": 323,
-   "ctr": 0.006191950464396285,
-   "position": 15.328173374613003
+   "impressions": 332,
+   "ctr": 0.006024096385542169,
+   "position": 15.569277108433734
   },
   {
    "keys": [
@@ -1691,9 +1718,9 @@
     "https://xtsy.one/2-day-meghalaya-trip"
    ],
    "clicks": 1,
-   "impressions": 62,
-   "ctr": 0.016129032258064516,
-   "position": 10.790322580645162
+   "impressions": 57,
+   "ctr": 0.017543859649122806,
+   "position": 11.157894736842104
   },
   {
    "keys": [
@@ -1709,36 +1736,36 @@
     "https://xtsy.one/2-day-shillong-itinerary"
    ],
    "clicks": 1,
-   "impressions": 397,
-   "ctr": 0.0025188916876574307,
-   "position": 5.5365239294710324
+   "impressions": 380,
+   "ctr": 0.002631578947368421,
+   "position": 5.544736842105263
   },
   {
    "keys": [
     "https://xtsy.one/2-day-sikkim-itinerary"
    ],
    "clicks": 1,
-   "impressions": 68,
-   "ctr": 0.014705882352941176,
-   "position": 8
+   "impressions": 69,
+   "ctr": 0.014492753623188406,
+   "position": 8.08695652173913
   },
   {
    "keys": [
     "https://xtsy.one/3-day-mizoram-trip"
    ],
    "clicks": 1,
-   "impressions": 38,
-   "ctr": 0.02631578947368421,
-   "position": 6.631578947368421
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 6.675
   },
   {
    "keys": [
     "https://xtsy.one/3-day-nagaland-itinerary"
    ],
    "clicks": 1,
-   "impressions": 107,
-   "ctr": 0.009345794392523364,
-   "position": 6.672897196261682
+   "impressions": 103,
+   "ctr": 0.009708737864077669,
+   "position": 6.650485436893204
   },
   {
    "keys": [
@@ -1754,45 +1781,45 @@
     "https://xtsy.one/4-day-assam-itinerary"
    ],
    "clicks": 1,
-   "impressions": 42,
-   "ctr": 0.023809523809523808,
-   "position": 9.333333333333334
+   "impressions": 45,
+   "ctr": 0.022222222222222223,
+   "position": 9.311111111111112
   },
   {
    "keys": [
     "https://xtsy.one/about"
    ],
    "clicks": 1,
-   "impressions": 213,
-   "ctr": 0.004694835680751174,
-   "position": 3.807511737089202
+   "impressions": 215,
+   "ctr": 0.004651162790697674,
+   "position": 3.9627906976744187
   },
   {
    "keys": [
-    "https://xtsy.one/about/contact"
+    "https://xtsy.one/about/merch"
    ],
    "clicks": 1,
-   "impressions": 32,
-   "ctr": 0.03125,
-   "position": 7.28125
+   "impressions": 11,
+   "ctr": 0.09090909090909091,
+   "position": 9.727272727272727
   },
   {
    "keys": [
     "https://xtsy.one/about/xtsy-facts"
    ],
    "clicks": 1,
-   "impressions": 13,
-   "ctr": 0.07692307692307693,
-   "position": 6
+   "impressions": 17,
+   "ctr": 0.058823529411764705,
+   "position": 5.764705882352941
   },
   {
    "keys": [
     "https://xtsy.one/backpacking-northeast-india"
    ],
    "clicks": 1,
-   "impressions": 25,
-   "ctr": 0.04,
-   "position": 8.92
+   "impressions": 22,
+   "ctr": 0.045454545454545456,
+   "position": 8.772727272727273
   },
   {
    "keys": [
@@ -1808,36 +1835,36 @@
     "https://xtsy.one/bike-trip-guwahati"
    ],
    "clicks": 1,
-   "impressions": 38,
-   "ctr": 0.02631578947368421,
-   "position": 7.7894736842105265
+   "impressions": 33,
+   "ctr": 0.030303030303030304,
+   "position": 7.2727272727272725
   },
   {
    "keys": [
     "https://xtsy.one/budget-trip-meghalaya"
    ],
    "clicks": 1,
-   "impressions": 249,
-   "ctr": 0.004016064257028112,
-   "position": 8.369477911646587
+   "impressions": 233,
+   "ctr": 0.004291845493562232,
+   "position": 7.965665236051502
   },
   {
    "keys": [
     "https://xtsy.one/cheap-hostels-shillong"
    ],
    "clicks": 1,
-   "impressions": 59,
-   "ctr": 0.01694915254237288,
-   "position": 9.627118644067796
+   "impressions": 55,
+   "ctr": 0.01818181818181818,
+   "position": 8.454545454545453
   },
   {
    "keys": [
     "https://xtsy.one/contact"
    ],
    "clicks": 1,
-   "impressions": 51,
-   "ctr": 0.0196078431372549,
-   "position": 3.392156862745098
+   "impressions": 48,
+   "ctr": 0.020833333333333332,
+   "position": 3.4791666666666665
   },
   {
    "keys": [
@@ -1853,117 +1880,99 @@
     "https://xtsy.one/destinations/meghalaya/cherrapunji/rainbow-falls"
    ],
    "clicks": 1,
-   "impressions": 291,
-   "ctr": 0.003436426116838488,
-   "position": 9.051546391752577
+   "impressions": 313,
+   "ctr": 0.003194888178913738,
+   "position": 9.198083067092652
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/dawki/dawki-umngot-river"
    ],
    "clicks": 1,
-   "impressions": 1264,
-   "ctr": 0.0007911392405063291,
-   "position": 8.810917721518987
+   "impressions": 1227,
+   "ctr": 0.0008149959250203749,
+   "position": 8.736756316218418
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/jowai/krem-liat-prah"
    ],
    "clicks": 1,
-   "impressions": 511,
-   "ctr": 0.0019569471624266144,
-   "position": 8.855185909980431
+   "impressions": 483,
+   "ctr": 0.002070393374741201,
+   "position": 8.886128364389233
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/nongstoin/nongkhnum-island"
    ],
    "clicks": 1,
-   "impressions": 80,
-   "ctr": 0.0125,
-   "position": 12.4375
+   "impressions": 83,
+   "ctr": 0.012048192771084338,
+   "position": 12.831325301204819
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/nongstoin/ranikor"
    ],
    "clicks": 1,
-   "impressions": 629,
-   "ctr": 0.001589825119236884,
-   "position": 8.826709062003179
+   "impressions": 635,
+   "ctr": 0.0015748031496062992,
+   "position": 8.757480314960631
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/shillong/shillong-peak"
    ],
    "clicks": 1,
-   "impressions": 96,
-   "ctr": 0.010416666666666666,
-   "position": 12.1875
+   "impressions": 107,
+   "ctr": 0.009345794392523364,
+   "position": 11.74766355140187
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/shillong/spread-eagle-falls"
    ],
    "clicks": 1,
-   "impressions": 336,
-   "ctr": 0.002976190476190476,
-   "position": 8.755952380952381
+   "impressions": 337,
+   "ctr": 0.002967359050445104,
+   "position": 8.718100890207715
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/tura/balpakram-national-park"
    ],
    "clicks": 1,
-   "impressions": 176,
-   "ctr": 0.005681818181818182,
-   "position": 9.926136363636363
+   "impressions": 173,
+   "ctr": 0.005780346820809248,
+   "position": 9.867052023121387
   },
   {
    "keys": [
     "https://xtsy.one/destinations/meghalaya/tura/tura-peak"
    ],
    "clicks": 1,
-   "impressions": 135,
-   "ctr": 0.007407407407407408,
-   "position": 9.666666666666666
+   "impressions": 131,
+   "ctr": 0.007633587786259542,
+   "position": 9.748091603053435
   },
   {
    "keys": [
     "https://xtsy.one/expeditions/motorbike/guwahati-to-kohima"
    ],
    "clicks": 1,
-   "impressions": 91,
-   "ctr": 0.01098901098901099,
-   "position": 7.615384615384615
-  },
-  {
-   "keys": [
-    "https://xtsy.one/expeditions/motorbike/guwahati-to-tawang"
-   ],
-   "clicks": 1,
-   "impressions": 32,
-   "ctr": 0.03125,
-   "position": 10.40625
+   "impressions": 100,
+   "ctr": 0.01,
+   "position": 7.79
   },
   {
    "keys": [
     "https://xtsy.one/faq"
    ],
    "clicks": 1,
-   "impressions": 35,
-   "ctr": 0.02857142857142857,
-   "position": 3.8857142857142857
-  },
-  {
-   "keys": [
-    "https://xtsy.one/group-tour-dawki"
-   ],
-   "clicks": 1,
-   "impressions": 3,
-   "ctr": 0.3333333333333333,
-   "position": 13.333333333333334
+   "impressions": 34,
+   "ctr": 0.029411764705882353,
+   "position": 3.9411764705882355
   },
   {
    "keys": [
@@ -1979,90 +1988,81 @@
     "https://xtsy.one/guides/10-day-meghalaya-itinerary"
    ],
    "clicks": 1,
-   "impressions": 82,
-   "ctr": 0.012195121951219513,
-   "position": 8.853658536585366
+   "impressions": 91,
+   "ctr": 0.01098901098901099,
+   "position": 9.384615384615385
   },
   {
    "keys": [
     "https://xtsy.one/guides/2-day-meghalaya-itinerary"
    ],
    "clicks": 1,
-   "impressions": 86,
-   "ctr": 0.011627906976744186,
-   "position": 11.395348837209303
+   "impressions": 93,
+   "ctr": 0.010752688172043012,
+   "position": 11.505376344086022
   },
   {
    "keys": [
     "https://xtsy.one/guides/2-day-meghalaya-trip"
    ],
    "clicks": 1,
-   "impressions": 53,
-   "ctr": 0.018867924528301886,
-   "position": 11.49056603773585
+   "impressions": 57,
+   "ctr": 0.017543859649122806,
+   "position": 11.350877192982455
   },
   {
    "keys": [
     "https://xtsy.one/guides/2-day-sikkim-itinerary"
    ],
    "clicks": 1,
-   "impressions": 71,
-   "ctr": 0.014084507042253521,
-   "position": 7.309859154929577
+   "impressions": 73,
+   "ctr": 0.0136986301369863,
+   "position": 7.287671232876712
   },
   {
    "keys": [
     "https://xtsy.one/guides/3-day-mizoram-itinerary"
    ],
    "clicks": 1,
-   "impressions": 50,
-   "ctr": 0.02,
-   "position": 6.42
+   "impressions": 54,
+   "ctr": 0.018518518518518517,
+   "position": 6.388888888888889
   },
   {
    "keys": [
     "https://xtsy.one/guides/3-day-mizoram-trip"
    ],
    "clicks": 1,
-   "impressions": 50,
-   "ctr": 0.02,
-   "position": 8.96
+   "impressions": 52,
+   "ctr": 0.019230769230769232,
+   "position": 8.961538461538462
   },
   {
    "keys": [
     "https://xtsy.one/guides/3-day-nagaland-itinerary"
    ],
    "clicks": 1,
-   "impressions": 61,
-   "ctr": 0.01639344262295082,
-   "position": 5.672131147540983
+   "impressions": 62,
+   "ctr": 0.016129032258064516,
+   "position": 5.661290322580645
+  },
+  {
+   "keys": [
+    "https://xtsy.one/guides/4-day-meghalaya-itinerary"
+   ],
+   "clicks": 1,
+   "impressions": 113,
+   "ctr": 0.008849557522123894,
+   "position": 10.176991150442477
   },
   {
    "keys": [
     "https://xtsy.one/guides/8-day-meghalaya-itinerary"
    ],
    "clicks": 1,
-   "impressions": 25,
-   "ctr": 0.04,
-   "position": 11.64
-  },
-  {
-   "keys": [
-    "https://xtsy.one/guides/anniversary-dinner-shillong"
-   ],
-   "clicks": 1,
-   "impressions": 4,
-   "ctr": 0.25,
-   "position": 8.75
-  },
-  {
-   "keys": [
-    "https://xtsy.one/guides/bike-trip-meghalaya"
-   ],
-   "clicks": 1,
-   "impressions": 21,
-   "ctr": 0.047619047619047616,
-   "position": 19.285714285714285
+   "impressions": 30,
+   "ctr": 0.03333333333333333,
+   "position": 10.933333333333334
   }
  ],
  "countries": [
@@ -2070,136 +2070,145 @@
    "keys": [
     "ind"
    ],
-   "clicks": 409,
-   "impressions": 37788,
-   "ctr": 0.010823541865142373,
-   "position": 9.398327511379273
+   "clicks": 405,
+   "impressions": 38503,
+   "ctr": 0.010518660883567513,
+   "position": 9.40576059008389
+  },
+  {
+   "keys": [
+    "usa"
+   ],
+   "clicks": 8,
+   "impressions": 1067,
+   "ctr": 0.007497656982193065,
+   "position": 14
   },
   {
    "keys": [
     "gbr"
    ],
    "clicks": 7,
-   "impressions": 437,
-   "ctr": 0.016018306636155607,
-   "position": 12.279176201372998
-  },
-  {
-   "keys": [
-    "usa"
-   ],
-   "clicks": 7,
-   "impressions": 1031,
-   "ctr": 0.006789524733268671,
-   "position": 14.235693501454898
+   "impressions": 450,
+   "ctr": 0.015555555555555555,
+   "position": 12.113333333333333
   },
   {
    "keys": [
     "are"
    ],
    "clicks": 4,
-   "impressions": 156,
-   "ctr": 0.02564102564102564,
-   "position": 14.192307692307692
+   "impressions": 155,
+   "ctr": 0.025806451612903226,
+   "position": 14.567741935483872
   },
   {
    "keys": [
     "bel"
    ],
    "clicks": 3,
-   "impressions": 70,
-   "ctr": 0.04285714285714286,
-   "position": 9.114285714285714
+   "impressions": 72,
+   "ctr": 0.041666666666666664,
+   "position": 9.152777777777779
   },
   {
    "keys": [
     "hun"
    ],
    "clicks": 3,
-   "impressions": 41,
-   "ctr": 0.07317073170731707,
-   "position": 9.341463414634147
+   "impressions": 42,
+   "ctr": 0.07142857142857142,
+   "position": 9.523809523809524
   },
   {
    "keys": [
     "bgd"
    ],
    "clicks": 2,
-   "impressions": 370,
-   "ctr": 0.005405405405405406,
-   "position": 11.47027027027027
+   "impressions": 375,
+   "ctr": 0.005333333333333333,
+   "position": 11.522666666666666
   },
   {
    "keys": [
     "btn"
    ],
    "clicks": 2,
-   "impressions": 20,
-   "ctr": 0.1,
-   "position": 6.45
+   "impressions": 18,
+   "ctr": 0.1111111111111111,
+   "position": 6.5
   },
   {
    "keys": [
     "can"
    ],
    "clicks": 2,
-   "impressions": 197,
-   "ctr": 0.01015228426395939,
-   "position": 15.304568527918782
+   "impressions": 200,
+   "ctr": 0.01,
+   "position": 15.08
+  },
+  {
+   "keys": [
+    "che"
+   ],
+   "clicks": 2,
+   "impressions": 23,
+   "ctr": 0.08695652173913043,
+   "position": 9.304347826086957
+  },
+  {
+   "keys": [
+    "sgp"
+   ],
+   "clicks": 2,
+   "impressions": 77,
+   "ctr": 0.025974025974025976,
+   "position": 8.116883116883116
   },
   {
    "keys": [
     "aus"
    ],
    "clicks": 1,
-   "impressions": 155,
-   "ctr": 0.0064516129032258064,
-   "position": 12.064516129032258
-  },
-  {
-   "keys": [
-    "che"
-   ],
-   "clicks": 1,
-   "impressions": 22,
-   "ctr": 0.045454545454545456,
-   "position": 9.681818181818182
+   "impressions": 163,
+   "ctr": 0.006134969325153374,
+   "position": 11.889570552147239
   },
   {
    "keys": [
     "fra"
    ],
    "clicks": 1,
-   "impressions": 186,
-   "ctr": 0.005376344086021506,
-   "position": 12.618279569892474
+   "impressions": 179,
+   "ctr": 0.00558659217877095,
+   "position": 12.58659217877095
   },
   {
    "keys": [
     "isr"
    ],
    "clicks": 1,
-   "impressions": 81,
-   "ctr": 0.012345679012345678,
-   "position": 12.814814814814815
-  },
-  {
-   "keys": [
-    "ita"
-   ],
-   "clicks": 1,
-   "impressions": 38,
-   "ctr": 0.02631578947368421,
-   "position": 11.842105263157896
+   "impressions": 85,
+   "ctr": 0.011764705882352941,
+   "position": 12.705882352941176
   },
   {
    "keys": [
     "jpn"
    ],
    "clicks": 1,
-   "impressions": 21,
-   "ctr": 0.047619047619047616,
-   "position": 9.619047619047619
+   "impressions": 22,
+   "ctr": 0.045454545454545456,
+   "position": 9.636363636363637
+  },
+  {
+   "keys": [
+    "nld"
+   ],
+   "clicks": 1,
+   "impressions": 110,
+   "ctr": 0.00909090909090909,
+   "position": 11.154545454545454
   },
   {
    "keys": [
@@ -2208,43 +2217,34 @@
    "clicks": 1,
    "impressions": 66,
    "ctr": 0.015151515151515152,
-   "position": 12.712121212121213
+   "position": 13.43939393939394
   },
   {
    "keys": [
     "omn"
    ],
    "clicks": 1,
-   "impressions": 19,
-   "ctr": 0.05263157894736842,
-   "position": 18.842105263157894
+   "impressions": 20,
+   "ctr": 0.05,
+   "position": 18.9
   },
   {
    "keys": [
     "sau"
    ],
    "clicks": 1,
-   "impressions": 53,
-   "ctr": 0.018867924528301886,
-   "position": 19.264150943396228
+   "impressions": 54,
+   "ctr": 0.018518518518518517,
+   "position": 19.90740740740741
   },
   {
    "keys": [
     "tha"
    ],
    "clicks": 1,
-   "impressions": 54,
-   "ctr": 0.018518518518518517,
-   "position": 14.61111111111111
-  },
-  {
-   "keys": [
-    "ukr"
-   ],
-   "clicks": 1,
-   "impressions": 47,
-   "ctr": 0.02127659574468085,
-   "position": 16.04255319148936
+   "impressions": 55,
+   "ctr": 0.01818181818181818,
+   "position": 14.545454545454545
   }
  ]
 }
