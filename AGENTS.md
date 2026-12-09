@@ -55,3 +55,4 @@
 - Display text uses the metric-matched "Staatliches Fallback" (fonts.css) after Staatliches in every font stack, so headlines painted before the font arrives do not shift; logo strips use fixed-size image boxes for the same reason.
 - Keep ranking streak evaluation in the existing weekly tracker's pure helper; latest-per-Monday snapshots and strict weekly gaps prevent ad-hoc runs from inflating alerts.
 - Keep the Guwahati–Tezpur reference shared by copy and route facts; intercity guides must not use origin-name attraction matches.
+- Group vendors only in the client; defer contact UI and policy dialog, not booking interception, to protect first-click policy checks.

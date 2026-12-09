@@ -37,6 +37,26 @@ export default defineConfig({
   // CI only: hidden source maps so the bundle report can attribute bytes to modules.
   // Normal (Lovable) builds are unchanged.
   vite: {
+    // Browser-only grouping: leave Worker bundling and route-level lazy loading intact.
+    environments: {
+      client: {
+        build: {
+          rolldownOptions: {
+            output: {
+              codeSplitting: {
+                groups: [
+                  { name: "vendor-react", test: /\/node_modules\/(?:react|react-dom|scheduler)\// },
+                  // Keep entry-aware groups: a tooltip must not download every optional dialog
+                  // or page icon simply because they belong to the same vendor family.
+                  { name: "vendor-ui", test: /\/node_modules\/(?:@radix-ui\/|react-remove-scroll|react-style-singleton|use-callback-ref|use-sidecar)/, entriesAware: true },
+                  { name: "vendor-icons", test: /\/node_modules\/lucide-react\//, entriesAware: true },
+                ],
+              },
+            },
+          },
+        },
+      },
+    },
     build: {
       sourcemap: process.env.ANALYZE_BUNDLE === "1" ? "hidden" : false,
     },

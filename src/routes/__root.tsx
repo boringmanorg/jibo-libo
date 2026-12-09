@@ -31,7 +31,7 @@ import PerformanceMonitor from "@/components/PerformanceMonitor";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import ConsentModal from "@/components/consent/ConsentModal";
-import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import DeferredFloatingWhatsApp from "@/components/DeferredFloatingWhatsApp";
 import BookingPolicyGate from "@/components/BookingPolicyGate";
 import NotFound from "@/pages/NotFound";
 import { AppProvider } from "@/contexts/AppContext";
@@ -396,7 +396,7 @@ function RootComponent() {
                              </div>
                           </RouteBoundary>
                         </RouteErrorBoundary>
-                        <FloatingWhatsApp />
+                        <DeferredFloatingWhatsApp />
                         <BookingPolicyGate />
                       </TooltipProvider>
                     </EnhancedAnalyticsProvider>

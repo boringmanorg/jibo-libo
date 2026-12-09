@@ -1,5 +1,10 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Vendor requests and floating UI — 9 December 2026
+- [x] Group browser vendors without pulling unrelated lazy pages into startup.
+- [x] Defer floating WhatsApp until after load or interaction; load booking-policy dialog on demand while preserving first-click interception.
+- [ ] Verify booking navigation, consent and floating UI on phone/tablet/laptop; check production bundling evidence.
+
 ## Guwahati–Tezpur guide correction — 6 December 2026
 - [x] Verify the city-to-city road estimate, replace the origin-attraction distance panel, and correct the opening and complete Google description; preserve `/guides/guwahati-to-tezpur`.
 - [x] 152 targeted checks passed; phone/laptop browser checks confirm HTTP 200, corrected facts and metadata, no overflow or page errors. Not published; live changes require publishing.
