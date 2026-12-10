@@ -312,16 +312,6 @@ function buildSearchIndex(): SearchEntry[] {
       keywords: ['dawki', 'living root bridge', 'crystal clear river', 'double decker bridge', 'nongriat'],
     },
     {
-      title: 'Himachal Yoga Retreat',
-      description: 'Transformative yoga in Dharamkot with Himalayan views',
-      category: 'tours',
-      icon: '🧘',
-      url: '/tours/himachal-yoga-retreat-program',
-      price: '₹39,999',
-      location: 'Himachal Pradesh',
-      keywords: ['yoga retreat', 'meditation', 'dharamshala', 'himalayan yoga', 'wellness'],
-    },
-    {
       title: 'Wilderness Survival Camp',
       description: 'Master winter survival in Northeast wilderness',
       category: 'tours',

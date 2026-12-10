@@ -24,7 +24,6 @@ const GROUPS: { id: string; label: string; test: (t: TourPackage) => boolean }[]
   { id: 'meghalaya', label: 'Meghalaya', test: (t) => t.location === 'Meghalaya' },
   { id: 'northeast', label: 'Northeast', test: (t) => NE.includes(t.location) && t.location !== 'Meghalaya' },
   { id: 'kerala', label: 'Kerala', test: (t) => t.location === 'Kerala' },
-  { id: 'himachal', label: 'Himachal & Spiti', test: (t) => t.location === 'Himachal Pradesh' },
   { id: 'tamil-nadu', label: 'Tamil Nadu & Kodaikanal', test: (t) => t.location === 'Tamil Nadu' },
   { id: 'temples', label: 'Temple circuits', test: (t) => isTempleCircuit(t) },
   { id: 'india', label: 'Across India', test: (t) => !t.international && !NE.includes(t.location) },

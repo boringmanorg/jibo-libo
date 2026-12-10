@@ -34,7 +34,7 @@ export interface SignaturePackage {
 export const formatPackagePrice = (inr: number): string =>
   `₹${inr.toLocaleString("en-IN")}`;
 
-export const SIGNATURE_PACKAGES: SignaturePackage[] = [
+const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
   // ---------------- Meghalaya ----------------
   {
     slug: "4n-5d-shillong-meghalaya-tour",
@@ -234,6 +234,9 @@ export const SIGNATURE_PACKAGES: SignaturePackage[] = [
   },
 ];
 
+/** Owner, 10 Dec 2026: dropped packages (removedPages.ts) are left out everywhere; their addresses 301. */
+export const SIGNATURE_PACKAGES: SignaturePackage[] = ALL_SIGNATURE_PACKAGES.filter((p) => !isDroppedTourSlug(p.slug));
+
 export const getSignaturePackageBySlug = (slug: string): SignaturePackage | undefined =>
   SIGNATURE_PACKAGES.find((p) => p.slug === slug);
 
@@ -255,6 +258,7 @@ export const getRelatedPackages = (
 // /tours/:slug TourDetail page (TourPackage shape).
 // ------------------------------------------------------------
 import type { TourPackage, ItineraryDay } from "./travelData";
+import { isDroppedTourSlug } from './removedPages';
 import { cdn } from "./cdnImages";
 
 // ------------------------------------------------------------

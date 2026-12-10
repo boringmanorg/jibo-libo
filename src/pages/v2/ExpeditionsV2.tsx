@@ -53,7 +53,7 @@ export function ExpeditionsIndexV2() {
       <section className={`${PAD} pt-14`}>
         <nav aria-label="Adventure planning guides" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { to: '/tours/adventure-tours-northeast-india', t: 'Adventure tours in Northeast India' },
+            { to: '/expeditions/motorbike/meghalaya-loop', t: 'Meghalaya Loop by motorbike' },
             { to: '/tours/meghalaya-adventure-tour', t: 'Meghalaya adventure tour' },
             { to: '/tours/motorbike-expedition-northeast-india', t: 'Motorbike expedition planning' },
             { to: '/tours/4x4-expedition-meghalaya', t: 'Meghalaya 4x4 expedition' },
