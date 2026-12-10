@@ -960,41 +960,6 @@
   "info": []
  },
  {
-  "url": "/destinations/manipur/loktak",
-  "status": 200,
-  "words": 553,
-  "findings": [],
-  "seo": {
-   "title": "Places to Visit in Loktak (Moirang), Manipur | XTSY",
-   "titleLen": 51,
-   "desc": "The floating-island lake and Keibul Lamjao National Park. Plan Loktak (Moirang) routes, nearby places and onward trips with the XTSY desk in New Shillong.",
-   "descLen": 154,
-   "canonical": "https://xtsy.one/destinations/manipur/loktak",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Places to Visit in Loktak (Moirang) , Manipur"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 8,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/destinations/manipur/ukhrul",
   "status": 200,
   "words": 530,
@@ -3951,7 +3916,7 @@
  {
   "url": "/expeditions",
   "status": 200,
-  "words": 562,
+  "words": 561,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -4304,7 +4269,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4956,
+  "words": 4827,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -5359,7 +5324,7 @@
  {
   "url": "/guides/arunachal-pradesh-tour-packages",
   "status": 200,
-  "words": 1453,
+  "words": 1452,
   "findings": [],
   "seo": {
    "title": "Tour packages Arunachal Pradesh (2026) | XTSY",
@@ -7252,50 +7217,6 @@
   "info": []
  },
  {
-  "url": "/guides/continental-restaurant-shillong",
-  "status": 200,
-  "words": 1015,
-  "findings": [],
-  "seo": {
-   "title": "Continental Restaurant in Shillong | TAB Bistro",
-   "titleLen": 47,
-   "desc": "Continental restaurant Shillong: Craving continental food in Shillong? Best continental in Shillong at TAB Bistro by XTSY — alfredo white pasta (veg, chicken",
-   "descLen": 157,
-   "canonical": "https://xtsy.one/guides/continental-restaurant-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Continental in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Restaurant",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 3,
-   "firstParagraphWords": 39,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/corporate-event-catering-shillong",
   "status": 200,
   "words": 1104,
@@ -7340,53 +7261,9 @@
   "info": []
  },
  {
-  "url": "/guides/corporate-retreat-agartala",
-  "status": 200,
-  "words": 1467,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Agartala 2026 – XTSY",
-   "titleLen": 41,
-   "desc": "Plan a corporate retreat in Agartala with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 145,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-agartala",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Agartala"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/corporate-retreat-aizawl",
   "status": 200,
-  "words": 1485,
+  "words": 1484,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Aizawl 2026 – XTSY",
@@ -7428,53 +7305,9 @@
   "info": []
  },
  {
-  "url": "/guides/corporate-retreat-arunachal-pradesh",
-  "status": 200,
-  "words": 1439,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Arunachal Pradesh 2026 – XTSY",
-   "titleLen": 50,
-   "desc": "Plan a corporate retreat in Arunachal Pradesh with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 154,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-arunachal-pradesh",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Arunachal Pradesh"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/corporate-retreat-assam",
   "status": 200,
-  "words": 1320,
+  "words": 1319,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Assam 2026 – XTSY",
@@ -7508,50 +7341,6 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/corporate-retreat-cherrapunji",
-  "status": 200,
-  "words": 1499,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Cherrapunji 2026 – XTSY",
-   "titleLen": 44,
-   "desc": "Plan a corporate retreat in Cherrapunji with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 148,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-cherrapunji",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Cherrapunji"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
    "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -7648,53 +7437,9 @@
   "info": []
  },
  {
-  "url": "/guides/corporate-retreat-imphal",
-  "status": 200,
-  "words": 1483,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Imphal 2026 – XTSY",
-   "titleLen": 39,
-   "desc": "Plan a corporate retreat in Imphal with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 143,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-imphal",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Imphal"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/corporate-retreat-jowai",
   "status": 200,
-  "words": 1485,
+  "words": 1484,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Jowai 2026 – XTSY",
@@ -7780,97 +7525,9 @@
   "info": []
  },
  {
-  "url": "/guides/corporate-retreat-kohima",
-  "status": 200,
-  "words": 1504,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Kohima 2026 – XTSY",
-   "titleLen": 39,
-   "desc": "Plan a corporate retreat in Kohima with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 143,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-kohima",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Kohima"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/corporate-retreat-mawlynnong",
-  "status": 200,
-  "words": 1517,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Mawlynnong 2026 – XTSY",
-   "titleLen": 43,
-   "desc": "Plan a corporate retreat in Mawlynnong with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 147,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-mawlynnong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Mawlynnong"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/corporate-retreat-meghalaya",
   "status": 200,
-  "words": 1333,
+  "words": 1332,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Meghalaya 2026 – XTSY",
@@ -7912,53 +7569,9 @@
   "info": []
  },
  {
-  "url": "/guides/corporate-retreat-nagaland",
-  "status": 200,
-  "words": 1387,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Nagaland 2026 – XTSY",
-   "titleLen": 41,
-   "desc": "Plan a corporate retreat in Nagaland with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 145,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-nagaland",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Nagaland"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/corporate-retreat-nongjrong",
   "status": 200,
-  "words": 1400,
+  "words": 1399,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Nongjrong 2026 – XTSY",
@@ -8046,7 +7659,7 @@
  {
   "url": "/guides/corporate-retreat-shnongpdeng",
   "status": 200,
-  "words": 1428,
+  "words": 1427,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Shnongpdeng 2026 – XTSY",
@@ -8124,50 +7737,6 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/corporate-retreat-ziro",
-  "status": 200,
-  "words": 1450,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Ziro 2026 – XTSY",
-   "titleLen": 37,
-   "desc": "Plan a corporate retreat in Ziro with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 141,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-ziro",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Ziro"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
    "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -8806,7 +8375,7 @@
  {
   "url": "/guides/family-restaurant-shillong",
   "status": 200,
-  "words": 939,
+  "words": 941,
   "findings": [],
   "seo": {
    "title": "Family Restaurant in Shillong — Group & Kid-Friendly Dining",
@@ -10347,52 +9916,6 @@
   "info": []
  },
  {
-  "url": "/guides/glamping-in-shillong-now",
-  "status": 200,
-  "words": 1080,
-  "findings": [],
-  "seo": {
-   "title": "Glamping in Shillong Now (2026) | XTSY",
-   "titleLen": 38,
-   "desc": "Book a glamping in Shillong for now. Availability confirmed on WhatsApp, best rates and 24/7 check-in. Get instant help on WhatsApp.",
-   "descLen": 132,
-   "canonical": "https://xtsy.one/guides/glamping-in-shillong-now",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Glamping in Shillong Now"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 2,
-   "firstParagraphWords": 22,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/glamping-in-shillong-this-weekend",
   "status": 200,
   "words": 1083,
@@ -10487,7 +10010,7 @@
  {
   "url": "/guides/glamping-in-shillong-tomorrow",
   "status": 200,
-  "words": 1080,
+  "words": 1081,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Tomorrow (2026) | XTSY",
@@ -11395,7 +10918,7 @@
  {
   "url": "/guides/guwahati-to-meghalaya-road-trip",
   "status": 200,
-  "words": 1493,
+  "words": 1491,
   "findings": [],
   "seo": {
    "title": "Guwahati to Meghalaya Road Trip Guide 2026 | XTSY",
@@ -12915,7 +12438,7 @@
  {
   "url": "/guides/how-to-reach-cherrapunji",
   "status": 200,
-  "words": 1504,
+  "words": 1502,
   "findings": [],
   "seo": {
    "title": "How to Reach Cherrapunji 2026 — From Shillong & More",
@@ -12959,7 +12482,7 @@
  {
   "url": "/guides/how-to-reach-dawki",
   "status": 200,
-  "words": 1523,
+  "words": 1521,
   "findings": [],
   "seo": {
    "title": "How to Reach Dawki 2026 — Crystal River Guide | XTSY",
@@ -13003,7 +12526,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-bangalore",
   "status": 200,
-  "words": 1355,
+  "words": 1353,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Bangalore 2026 — Guide",
@@ -13047,7 +12570,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-delhi",
   "status": 200,
-  "words": 1383,
+  "words": 1381,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Delhi 2026 — Best Routes",
@@ -13091,7 +12614,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-kolkata",
   "status": 200,
-  "words": 1358,
+  "words": 1356,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Kolkata 2026 — Guide",
@@ -13135,7 +12658,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-mumbai",
   "status": 200,
-  "words": 1391,
+  "words": 1389,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Mumbai 2026 — Guide",
@@ -13915,7 +13438,7 @@
  {
   "url": "/guides/luxury-stays-in-india",
   "status": 200,
-  "words": 980,
+  "words": 985,
   "findings": [],
   "seo": {
    "title": "Luxury Stays in India — Unique Experiences | XTSY",
@@ -13970,7 +13493,7 @@
  {
   "url": "/guides/manipur-tour-packages",
   "status": 200,
-  "words": 1485,
+  "words": 1487,
   "findings": [],
   "seo": {
    "title": "Tour packages Manipur (2026) | XTSY",
@@ -15457,50 +14980,6 @@
   "info": []
  },
  {
-  "url": "/guides/meghalaya-trip-today",
-  "status": 200,
-  "words": 1534,
-  "findings": [],
-  "seo": {
-   "title": "Start Your Meghalaya Trip Today",
-   "titleLen": 31,
-   "desc": "Planning a spontaneous Meghalaya trip? Stays available from ₹450/night and curated tour packages ready to start today.",
-   "descLen": 118,
-   "canonical": "https://xtsy.one/guides/meghalaya-trip-today",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Spontaneous Meghalaya Trip? Stays & Tours Are Ready"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 3,
-   "questionHeadings": 3,
-   "firstParagraphWords": 47,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/meghalaya-viewpoints",
   "status": 200,
   "words": 713,
@@ -15626,7 +15105,7 @@
  {
   "url": "/guides/mizoram-tour-packages",
   "status": 200,
-  "words": 1508,
+  "words": 1509,
   "findings": [],
   "seo": {
    "title": "Tour packages Mizoram (2026) | XTSY",
@@ -15806,7 +15285,7 @@
  {
   "url": "/guides/nagaland-tour-packages",
   "status": 200,
-  "words": 1388,
+  "words": 1389,
   "findings": [],
   "seo": {
    "title": "Tour packages Nagaland (2026) | XTSY",
@@ -16116,50 +15595,6 @@
    "faqSchemaQuestions": 3,
    "questionHeadings": 3,
    "firstParagraphWords": 51,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/north-indian-restaurant-shillong",
-  "status": 200,
-  "words": 1009,
-  "findings": [],
-  "seo": {
-   "title": "North Indian Restaurant in Shillong | TAB Bistro",
-   "titleLen": 48,
-   "desc": "North indian restaurant in Shillong: Best north indian in Shillong at TAB Bistro by XTSY — paneer butter masala & kadhai paneer, chicken butter masala &",
-   "descLen": 152,
-   "canonical": "https://xtsy.one/guides/north-indian-restaurant-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "North Indian in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Restaurant",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 3,
-   "firstParagraphWords": 31,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16650,7 +16085,7 @@
  {
   "url": "/guides/pure-veg-restaurant-shillong",
   "status": 200,
-  "words": 995,
+  "words": 996,
   "findings": [],
   "seo": {
    "title": "Pure Veg Restaurant in Shillong — Vegetarian Food Guide",
@@ -16831,7 +16266,7 @@
  {
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
-  "words": 1011,
+  "words": 1012,
   "findings": [],
   "seo": {
    "title": "Restaurant near IIM Shillong: TAB Bistro, New Shillong",
@@ -16875,7 +16310,7 @@
  {
   "url": "/guides/restaurant-near-mlcu-shillong",
   "status": 200,
-  "words": 1003,
+  "words": 1002,
   "findings": [],
   "seo": {
    "title": "Restaurant near MLCU: TAB Bistro, New Shillong",
@@ -16919,7 +16354,7 @@
  {
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
-  "words": 1009,
+  "words": 1010,
   "findings": [],
   "seo": {
    "title": "Restaurant near NEIAH: TAB Bistro, New Shillong",
@@ -16963,7 +16398,7 @@
  {
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
-  "words": 1014,
+  "words": 1013,
   "findings": [],
   "seo": {
    "title": "Restaurant near NEIGRIHMS: TAB Bistro, New Shillong",
@@ -17007,7 +16442,7 @@
  {
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
-  "words": 1028,
+  "words": 1027,
   "findings": [],
   "seo": {
    "title": "Restaurant near NIFT Shillong: TAB Bistro, New Shillong",
@@ -18218,7 +17653,7 @@
  {
   "url": "/guides/shillong-last-minute-stays",
   "status": 200,
-  "words": 1111,
+  "words": 1103,
   "findings": [],
   "seo": {
    "title": "Last Minute Stays in Shillong — Available Now (10 December…",
@@ -18318,7 +17753,7 @@
  {
   "url": "/guides/shillong-stay-tonight",
   "status": 200,
-  "words": 1091,
+  "words": 1083,
   "findings": [],
   "seo": {
    "title": "Stay in Shillong Tonight — Rooms & Beds Available (10 Decem…",
@@ -18433,7 +17868,7 @@
  {
   "url": "/guides/shillong-to-dawki-trip",
   "status": 200,
-  "words": 1514,
+  "words": 1512,
   "findings": [],
   "seo": {
    "title": "Shillong to Dawki Trip Guide 2026 — XTSY",
@@ -18477,7 +17912,7 @@
  {
   "url": "/guides/shillong-to-nongjrong",
   "status": 200,
-  "words": 1457,
+  "words": 1455,
   "findings": [],
   "seo": {
    "title": "Shillong to Nongjrong Trip Guide 2026 | XTSY",
@@ -18876,7 +18311,7 @@
  {
   "url": "/guides/south-indian-restaurant-shillong",
   "status": 200,
-  "words": 1032,
+  "words": 1033,
   "findings": [],
   "seo": {
    "title": "South Indian Restaurant in Shillong | TAB Bistro",
@@ -20122,7 +19557,7 @@
  {
   "url": "/guides/tour-operators-meghalaya",
   "status": 200,
-  "words": 1248,
+  "words": 1249,
   "findings": [],
   "seo": {
    "title": "Best Tour Operators in Meghalaya 2026 | XTSY",
@@ -20166,7 +19601,7 @@
  {
   "url": "/guides/tour-operators-shillong",
   "status": 200,
-  "words": 1216,
+  "words": 1215,
   "findings": [],
   "seo": {
    "title": "Tour Operators in Shillong 2026 — Best Rated | XTSY",
@@ -20210,7 +19645,7 @@
  {
   "url": "/guides/travel-agency-shillong",
   "status": 200,
-  "words": 1263,
+  "words": 1261,
   "findings": [],
   "seo": {
    "title": "Best Travel Agency in Shillong 2026 | XTSY Travel",
@@ -20296,50 +19731,6 @@
   "info": []
  },
  {
-  "url": "/guides/tripura-tour-packages",
-  "status": 200,
-  "words": 1471,
-  "findings": [],
-  "seo": {
-   "title": "Tour packages Tripura (2026) | XTSY",
-   "titleLen": 35,
-   "desc": "Plan your Tripura trip with routes, tour-packages insights, costs, stays and WhatsApp support. Trusted by 10,000+ XTSY travellers.",
-   "descLen": 130,
-   "canonical": "https://xtsy.one/guides/tripura-tour-packages",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Tour packages in Tripura, Northeast India"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 3,
-   "firstParagraphWords": 22,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/umiam-lake-shillong",
   "status": 200,
   "words": 1658,
@@ -20387,7 +19778,7 @@
  {
   "url": "/guides/unique-luxury-stay-india",
   "status": 200,
-  "words": 1026,
+  "words": 1028,
   "findings": [],
   "seo": {
    "title": "Unique Luxury Stays in India — Experience by XTSY",
@@ -21512,7 +20903,7 @@
  {
   "url": "/tours",
   "status": 200,
-  "words": 3903,
+  "words": 3285,
   "findings": [],
   "seo": {
    "title": "Meghalaya, Northeast India & Beyond Tour Packages | XTSY",
@@ -21525,7 +20916,7 @@
     "Tour packages"
    ],
    "ogImage": true,
-   "imgs": 95,
+   "imgs": 76,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -21539,7 +20930,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 4,
-   "firstParagraphWords": 67,
+   "firstParagraphWords": 69,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -21695,46 +21086,6 @@
    "faqSchemaQuestions": 8,
    "questionHeadings": 10,
    "firstParagraphWords": 18,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/5d-meghalaya-trip-package",
-  "status": 200,
-  "words": 800,
-  "findings": [],
-  "seo": {
-   "title": "5 Days Meghalaya Trip Package — 4 Nights / 5 Days | XTSY",
-   "titleLen": 56,
-   "desc": "A compact, well-paced five-day Meghalaya trip covering the state's most photographed destinations. Explore the 4 Nights / 5 Days itinerary and send your",
-   "descLen": 152,
-   "canonical": "https://xtsy.one/tours/5d-meghalaya-trip-package",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "5 Days Meghalaya Trip Package"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -22062,42 +21413,6 @@
   "info": []
  },
  {
-  "url": "/tours/adventure-tours-northeast-india",
-  "status": 200,
-  "words": 610,
-  "findings": [],
-  "seo": {
-   "title": "Adventure Tours in Northeast India | Routes & Permits | XTSY",
-   "titleLen": 60,
-   "desc": "Compare Meghalaya, Tawang and Kohima adventure routes from Guwahati: seasons, permits, driving days and practical planning from XTSY.",
-   "descLen": 133,
-   "canonical": "https://xtsy.one/tours/adventure-tours-northeast-india",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Adventure tours in Northeast India"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "Article"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 4,
-   "firstParagraphWords": 32,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/tours/alleppey-houseboat-kumarakom-backwaters",
   "status": 200,
   "words": 855,
@@ -22299,46 +21614,6 @@
   "info": []
  },
  {
-  "url": "/tours/bali-wellness-culture-retreat",
-  "status": 200,
-  "words": 960,
-  "findings": [],
-  "seo": {
-   "title": "Bali Wellness & Culture Retreat — 7 Days from ₹59,999 | XTSY",
-   "titleLen": 60,
-   "desc": "Yoga at sunrise over rice terraces, temple ceremonies, and holistic wellness — Bali as it was meant to be experienced, not as a party island.",
-   "descLen": 141,
-   "canonical": "https://xtsy.one/tours/bali-wellness-culture-retreat",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Bali Wellness & Culture Retreat"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/tours/bhutan-mindful-kingdom-journey",
   "status": 200,
   "words": 919,
@@ -22433,46 +21708,6 @@
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
     "Bumla Pass Bike Expedition"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/char-dham-winter-pilgrimage-prep",
-  "status": 200,
-  "words": 932,
-  "findings": [],
-  "seo": {
-   "title": "Char Dham Winter Pilgrimage Prep — 8 Days | XTSY",
-   "titleLen": 48,
-   "desc": "Pre-season sacred sites exploration and winter yoga retreats — spiritual preparation in Himalayan foothills. Explore the 8 Days itinerary and send your travel",
-   "descLen": 158,
-   "canonical": "https://xtsy.one/tours/char-dham-winter-pilgrimage-prep",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Char Dham Winter Pilgrimage Prep"
    ],
    "ogImage": true,
    "imgs": 13,
@@ -22616,46 +21851,6 @@
   "info": []
  },
  {
-  "url": "/tours/dharamshala-mcleod-ganj-winter",
-  "status": 200,
-  "words": 855,
-  "findings": [],
-  "seo": {
-   "title": "Dharamshala McLeod Ganj Winter — 5 Days from ₹31,999 | XTSY",
-   "titleLen": 59,
-   "desc": "Experience Tibetan culture and peaceful mountain life during crisp winter months — meditation and trekking combined.",
-   "descLen": 116,
-   "canonical": "https://xtsy.one/tours/dharamshala-mcleod-ganj-winter",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Dharamshala McLeod Ganj Winter"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/tours/double-decker-root-bridge-cherrapunji",
   "status": 200,
   "words": 924,
@@ -22709,46 +21904,6 @@
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
     "Dravidian Architecture Masterclass"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/georgia-wine-mountains-trail",
-  "status": 200,
-  "words": 951,
-  "findings": [],
-  "seo": {
-   "title": "Georgia Wine & Mountains Trail — 7 Days from ₹69,999 | XTSY",
-   "titleLen": 59,
-   "desc": "Europe's most surprising destination — ancient winemaking traditions, Caucasus mountain villages, and Tbilisi's eclectic charm.",
-   "descLen": 127,
-   "canonical": "https://xtsy.one/tours/georgia-wine-mountains-trail",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Georgia Wine & Mountains Trail"
    ],
    "ogImage": true,
    "imgs": 13,
@@ -22848,46 +22003,6 @@
    "faqSchemaQuestions": 0,
    "questionHeadings": 7,
    "firstParagraphWords": 15,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/himachal-yoga-retreat-program",
-  "status": 200,
-  "words": 936,
-  "findings": [],
-  "seo": {
-   "title": "Himachal Yoga Retreat Program — 6 Days from ₹39,999 | XTSY",
-   "titleLen": 58,
-   "desc": "Transformative yoga and meditation retreat in Dharamkot, Dharamshala — daily asana, pranayama, Tushita meditation, Kareri village trek, and Himalayan",
-   "descLen": 149,
-   "canonical": "https://xtsy.one/tours/himachal-yoga-retreat-program",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Himachal Yoga Retreat Program"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 6,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -23095,7 +22210,7 @@
  {
   "url": "/tours/kohima-wwii-heritage-tribal-culture",
   "status": 200,
-  "words": 903,
+  "words": 907,
   "findings": [],
   "seo": {
    "title": "Kohima WWII Heritage & Tribal Culture — 4 Days | XTSY",
@@ -23166,46 +22281,6 @@
    "faqSchemaQuestions": 0,
    "questionHeadings": 6,
    "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/kullu-valley-winter-adventure",
-  "status": 200,
-  "words": 810,
-  "findings": [],
-  "seo": {
-   "title": "Kullu Valley Winter Adventure — 4 Days from ₹26,999 | XTSY",
-   "titleLen": 58,
-   "desc": "Mild winter adventures with paragliding, river walks, and orchard tours — perfect blend of thrill and scenic beauty.",
-   "descLen": 116,
-   "canonical": "https://xtsy.one/tours/kullu-valley-winter-adventure",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Kullu Valley Winter Adventure"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 4,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -23284,46 +22359,6 @@
    "faqSchemaQuestions": 0,
    "questionHeadings": 7,
    "firstParagraphWords": 11,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/manipur-loktak-lake-winter-discovery",
-  "status": 200,
-  "words": 824,
-  "findings": [],
-  "seo": {
-   "title": "Manipur Loktak Lake Winter Discovery — 4 Days | XTSY",
-   "titleLen": 52,
-   "desc": "Explore the world's only floating national park during ideal winter conditions — witness dancing deer and floating villages.",
-   "descLen": 124,
-   "canonical": "https://xtsy.one/tours/manipur-loktak-lake-winter-discovery",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Manipur Loktak Lake Winter Discovery"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -23569,46 +22604,6 @@
   "info": []
  },
  {
-  "url": "/tours/morocco-culture-desert-caravan",
-  "status": 200,
-  "words": 1025,
-  "findings": [],
-  "seo": {
-   "title": "Morocco Culture & Desert Caravan — 8 Days | XTSY",
-   "titleLen": 48,
-   "desc": "Marrakech's medina maze, Atlas Mountain villages, and a night under Saharan stars — North Africa's most immersive experience.",
-   "descLen": 125,
-   "canonical": "https://xtsy.one/tours/morocco-culture-desert-caravan",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Morocco Culture & Desert Caravan"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/tours/motorbike-expedition-northeast-india",
   "status": 200,
   "words": 608,
@@ -23686,7 +22681,7 @@
  {
   "url": "/tours/nagaland-dzukou-valley-kohima-heritage",
   "status": 200,
-  "words": 938,
+  "words": 941,
   "findings": [],
   "seo": {
    "title": "Nagaland Dzukou Valley & Kohima Heritage — 5 Days | XTSY",
@@ -23697,46 +22692,6 @@
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
     "Nagaland Dzukou Valley & Kohima Heritage"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/nainital-winter-lake-serenity",
-  "status": 200,
-  "words": 813,
-  "findings": [],
-  "seo": {
-   "title": "Nainital Winter Lake Serenity — 4 Days from ₹24,999 | XTSY",
-   "titleLen": 58,
-   "desc": "Peaceful winter escape to pristine mountain lakes — colonial charm meets Kumaon hills beauty in perfect weather.",
-   "descLen": 112,
-   "canonical": "https://xtsy.one/tours/nainital-winter-lake-serenity",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Nainital Winter Lake Serenity"
    ],
    "ogImage": true,
    "imgs": 13,
@@ -23805,7 +22760,7 @@
  {
   "url": "/tours/nepal-himalayan-culture-trek-lite",
   "status": 200,
-  "words": 897,
+  "words": 896,
   "findings": [],
   "seo": {
    "title": "Nepal Himalayan Culture & Trek Lite — 7 Days | XTSY",
@@ -23845,7 +22800,7 @@
  {
   "url": "/tours/northeast-ecological-immersion",
   "status": 200,
-  "words": 1050,
+  "words": 1052,
   "findings": [],
   "seo": {
    "title": "Northeast Ecological Immersion — 8 Days from ₹36,999 | XTSY",
@@ -24200,48 +23155,9 @@
   "info": []
  },
  {
-  "url": "/tours/shimla-manali-solang-classic",
-  "status": 200,
-  "words": 896,
-  "findings": [],
-  "seo": {
-   "title": "Shimla, Manali & Solang Classic — 6 Days | XTSY",
-   "titleLen": 47,
-   "desc": "Himachal’s classic pair: colonial Shimla and Kufri, then Manali’s Old Town, Hadimba Temple, Solang Valley and a drive through the Atal Tunnel to Sissu.",
-   "descLen": 151,
-   "canonical": "https://xtsy.one/tours/shimla-manali-solang-classic",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Shimla, Manali & Solang Classic"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 10,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/tours/solo-female-traveller-ne-cultural-trail",
   "status": 200,
-  "words": 706,
+  "words": 707,
   "findings": [],
   "seo": {
    "title": "Solo Female Traveller — NE Cultural Trail — 5 Days | XTSY",
@@ -24271,85 +23187,6 @@
    "faqSchemaQuestions": 0,
    "questionHeadings": 6,
    "firstParagraphWords": 10,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/spiti-valley-circuit-via-kinnaur",
-  "status": 200,
-  "words": 1080,
-  "findings": [],
-  "seo": {
-   "title": "Spiti Valley Circuit via Kinnaur — 9 Days | XTSY",
-   "titleLen": 48,
-   "desc": "The full Spiti loop from Shimla to Manali: Kinnaur’s Sangla and Chitkul, Nako, the thousand-year-old Tabo monastery, Kaza’s high villages, Chandratal lake and",
-   "descLen": 158,
-   "canonical": "https://xtsy.one/tours/spiti-valley-circuit-via-kinnaur",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Spiti Valley Circuit via Kinnaur"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 7,
-   "firstParagraphWords": 11,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/sri-lanka-heritage-wildlife-loop",
-  "status": 200,
-  "words": 1021,
-  "findings": [],
-  "seo": {
-   "title": "Sri Lanka Heritage & Wildlife Loop — 8 Days | XTSY",
-   "titleLen": 50,
-   "desc": "Ancient kingdoms, leopard safaris, and misty tea hills — Sri Lanka's extraordinary diversity compressed into one curated loop.",
-   "descLen": 126,
-   "canonical": "https://xtsy.one/tours/sri-lanka-heritage-wildlife-loop",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Sri Lanka Heritage & Wildlife Loop"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -24390,46 +23227,6 @@
    "faqSchemaQuestions": 0,
    "questionHeadings": 6,
    "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/thailand-nature-culture-escape",
-  "status": 200,
-  "words": 952,
-  "findings": [],
-  "seo": {
-   "title": "Thailand Nature & Culture Escape — 8 Days | XTSY",
-   "titleLen": 48,
-   "desc": "Beyond the beaches — explore Chiang Mai's temple trails, Krabi's emerald pools, and authentic Thai village life curated the XTSY way.",
-   "descLen": 133,
-   "canonical": "https://xtsy.one/tours/thailand-nature-culture-escape",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Thailand Nature & Culture Escape"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 6,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -24516,86 +23313,6 @@
   "info": []
  },
  {
-  "url": "/tours/tripura-heritage-craft-trail",
-  "status": 200,
-  "words": 820,
-  "findings": [],
-  "seo": {
-   "title": "Tripura Heritage & Craft Trail — 4 Days from ₹22,999 | XTSY",
-   "titleLen": 59,
-   "desc": "Winter journey through ancient palaces and bamboo craft villages — discover sustainable tribal artisan traditions.",
-   "descLen": 114,
-   "canonical": "https://xtsy.one/tours/tripura-heritage-craft-trail",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Tripura Heritage & Craft Trail"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/turkey-history-landscape-route",
-  "status": 200,
-  "words": 1016,
-  "findings": [],
-  "seo": {
-   "title": "Turkey History & Landscape Route — 9 Days | XTSY",
-   "titleLen": 48,
-   "desc": "Istanbul's Byzantine grandeur meets Cappadocia's surreal balloon-dotted skies — a journey through millennia of civilisation.",
-   "descLen": 124,
-   "canonical": "https://xtsy.one/tours/turkey-history-landscape-route",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Turkey History & Landscape Route"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/tours/varkala-cliffs-kovalam-trivandrum",
   "status": 200,
   "words": 930,
@@ -24628,46 +23345,6 @@
    "faqSchemaQuestions": 0,
    "questionHeadings": 7,
    "firstParagraphWords": 12,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/vietnam-discovery-trail",
-  "status": 200,
-  "words": 1006,
-  "findings": [],
-  "seo": {
-   "title": "Vietnam Discovery Trail — 10 Days from ₹74,999 | XTSY",
-   "titleLen": 53,
-   "desc": "From Hanoi's ancient quarters to Ha Long Bay's limestone karsts and Hoi An's lantern-lit streets — a curated journey through Vietnam's cultural heartbeat.",
-   "descLen": 154,
-   "canonical": "https://xtsy.one/tours/vietnam-discovery-trail",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Vietnam Discovery Trail"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -24708,85 +23385,6 @@
    "faqSchemaQuestions": 0,
    "questionHeadings": 6,
    "firstParagraphWords": 2,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/wilderness-survival-camp-winter",
-  "status": 200,
-  "words": 943,
-  "findings": [],
-  "seo": {
-   "title": "Wilderness Survival Camp (Winter) — 5 Days | XTSY",
-   "titleLen": 49,
-   "desc": "Master winter survival skills, nature navigation, and sustainable living in pristine Northeast wilderness. Explore the 5 Days itinerary and send your travel",
-   "descLen": 156,
-   "canonical": "https://xtsy.one/tours/wilderness-survival-camp-winter",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Wilderness Survival Camp (Winter)"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "Offer",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 6,
-   "firstParagraphWords": 5,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
-  "url": "/tours/winter-spiti-snow-expedition",
-  "status": 200,
-  "words": 945,
-  "findings": [],
-  "seo": {
-   "title": "Winter Spiti Snow Expedition — 8 Days | XTSY",
-   "titleLen": 44,
-   "desc": "Spiti under snow, reached through Kinnaur when the Manali side is closed: frozen villages, Key Monastery in winter and a chance of snow-leopard sightings with",
-   "descLen": 158,
-   "canonical": "https://xtsy.one/tours/winter-spiti-snow-expedition",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Winter Spiti Snow Expedition"
-   ],
-   "ogImage": true,
-   "imgs": 13,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "BreadcrumbList"
-   ],
-   "faqSchemaQuestions": 0,
-   "questionHeadings": 7,
-   "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false

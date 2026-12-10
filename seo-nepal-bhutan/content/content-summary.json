@@ -1,6 +1,6 @@
 {
  "site": "http://localhost:4174",
- "pages": 572,
+ "pages": 538,
  "pagesWithFindings": 8,
  "siteFiles": {
   "/robots.txt": {
@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 11285
+   "bytes": 11303
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 15750
+   "bytes": 15768
   }
  },
  "info": {
@@ -39,8 +39,8 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/privacy-policy — ",
     "/about/terms-of-service — ",
+    "/about/privacy-policy — ",
     "/expeditions — "
    ]
   },

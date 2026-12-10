@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-B1RDqJ4w.js",
-      "totalBytes": 991911,
-      "mappedBytes": 991911,
+      "bundleName": ".output/public/assets/guidePageData-BiWRm1w_.js",
+      "totalBytes": 991689,
+      "mappedBytes": 991689,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1194
+          "size": 1241
         },
         "../../../src/data/neItineraries.ts": {
           "size": 26759
@@ -21,7 +21,7 @@
           "size": 30165
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 82973
+          "size": 82968
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 57180
@@ -39,10 +39,10 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37370
+          "size": 37374
         },
         "../../../scripts/generate-seo-slugs.ts": {
-          "size": 6328
+          "size": 6325
         },
         "../../../src/data/seoPagesRoutes.ts": {
           "size": 20
@@ -72,7 +72,7 @@
           "size": 72012
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
-          "size": 25618
+          "size": 25610
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
           "size": 6775
@@ -99,13 +99,13 @@
           "size": 300
         },
         "../../../src/data/seoPages.ts": {
-          "size": 120051
+          "size": 120059
         },
         "../../../src/data/staticPageDirectory.ts": {
-          "size": 14141
+          "size": 13875
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
-          "size": 10566
+          "size": 10567
         },
         "../../../src/data/seoLinkingWheel.ts": {
           "size": 4781

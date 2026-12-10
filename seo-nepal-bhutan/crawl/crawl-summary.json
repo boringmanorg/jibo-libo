@@ -1,16 +1,16 @@
 {
  "site": "http://localhost:4174",
- "crawled": 574,
- "ok": 574,
- "sitemapUrls": 568,
+ "crawled": 541,
+ "ok": 540,
+ "sitemapUrls": 534,
  "broken": 0,
- "internalRedirects": 0,
+ "internalRedirects": 1,
  "orphans": 0,
  "depthHistogram": {
   "0": 1,
   "1": 59,
-  "2": 164,
-  "3": 350
+  "2": 143,
+  "3": 337
  },
  "deepPages": [],
  "unreachableFromHome": 0,
@@ -75,6 +75,16 @@
   "/about/terms-of-service"
  ],
  "brokenList": [],
- "redirectList": [],
+ "redirectList": [
+  {
+   "url": "/destinations/manipur/loktak",
+   "to": "/tours",
+   "fromCount": 2,
+   "from": [
+    "/destinations",
+    "/destinations/manipur"
+   ]
+  }
+ ],
  "orphanList": []
 }
