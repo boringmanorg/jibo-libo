@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-Be0rOuDI.js",
-      "totalBytes": 338526,
-      "mappedBytes": 322041,
-      "unmappedBytes": 16395,
+      "bundleName": ".output/public/assets/index-D0574eeo.js",
+      "totalBytes": 337555,
+      "mappedBytes": 321053,
+      "unmappedBytes": 16412,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 10857
+          "size": 10761
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -432,13 +432,13 @@
           "size": 614
         },
         "../../../src/data/legacyRedirects.ts": {
-          "size": 3178
+          "size": 3171
         },
         "../../../src/lib/guidePath.ts": {
           "size": 330
         },
         "../../../src/routes/(guides)/guides/index.tsx": {
-          "size": 975
+          "size": 978
         },
         "../../../src/routes/(guides)/guides/$slug.tsx": {
           "size": 559
@@ -582,7 +582,7 @@
           "size": 449
         },
         "../../../src/routes/(tours)/tours/$slug.tsx": {
-          "size": 584
+          "size": 587
         },
         "../../../src/routes/(tours)/tours/3-day-meghalaya-itinerary.tsx": {
           "size": 630
@@ -592,9 +592,6 @@
         },
         "../../../src/routes/(tours)/tours/5-day-meghalaya-itinerary.tsx": {
           "size": 656
-        },
-        "../../../src/routes/(tours)/tours/adventure-tours-northeast-india.tsx": {
-          "size": 709
         },
         "../../../src/routes/(tours)/tours/backpacking-india.tsx": {
           "size": 346
@@ -657,7 +654,7 @@
           "size": 1424
         },
         "../../../src/routeTree.gen.ts": {
-          "size": 10405
+          "size": 10223
         },
         "../../../src/router.tsx": {
           "size": 624
@@ -678,7 +675,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16395
+          "size": 16412
         },
         "[EOLs]": {
           "size": 90
