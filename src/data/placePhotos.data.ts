@@ -2761,5 +2761,511 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Ward%27s_Lake,_Shillong.jpg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-kathmandu": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-kathmandu-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-kathmandu-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-kathmandu-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-kathmandu-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-kathmandu-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-kathmandu-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-kathmandu-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-kathmandu-1280.avif"
+   ]
+  ],
+  "alt": "Boudhanath or Pashupatinath, Kathmandu",
+  "by": "Nabin K. Sapkota",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-everest": {
+  "w": 1280,
+  "h": 855,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-everest-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-everest-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-everest-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-everest-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-everest-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-everest-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-everest-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-everest-1280.avif"
+   ]
+  ],
+  "alt": "Everest from the Khumbu trail",
+  "by": "Nirojsedhai",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-lumbini": {
+  "w": 1280,
+  "h": 792,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-lumbini-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-lumbini-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-lumbini-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-lumbini-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-lumbini-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-lumbini-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-lumbini-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-lumbini-1280.avif"
+   ]
+  ],
+  "alt": "Maya Devi Temple, Lumbini",
+  "by": "Rangan Datta Wiki",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Lumbini_Maya_Devi_Temple_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-muktinath": {
+  "w": 1280,
+  "h": 743,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-muktinath-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-muktinath-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-muktinath-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-muktinath-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-muktinath-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-muktinath-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-muktinath-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-muktinath-1280.avif"
+   ]
+  ],
+  "alt": "Muktinath Temple, Mustang",
+  "by": "Manjul bhattarai",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Himalayan_kingdom_of_nepal_with_beauriful_Muktinath_temple,one_of_the_most_religious_place_in_nepal_at_top_of_all_above_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-pokhara": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-pokhara-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-pokhara-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-pokhara-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-pokhara-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-pokhara-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-pokhara-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-pokhara-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-pokhara-1280.avif"
+   ]
+  ],
+  "alt": "Phewa Lake, Pokhara",
+  "by": "Vyacheslav Argenberg",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Phewa_Lake,_Pokhara,_Nepal.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "nb-annapurna": {
+  "w": 1280,
+  "h": 456,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-annapurna-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-annapurna-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-annapurna-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-annapurna-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-annapurna-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-annapurna-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-annapurna-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-annapurna-1280.avif"
+   ]
+  ],
+  "alt": "Annapurna Sanctuary",
+  "by": "Bijay Chaurasia",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Annapurna_Massif-IMG_5221-Pano.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-nepal": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-nepal-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-nepal-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-nepal-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-nepal-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-nepal-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-nepal-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-nepal-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-nepal-1280.avif"
+   ]
+  ],
+  "alt": "Himalaya in Nepal",
+  "by": "Vyacheslav Argenberg",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Ama_Dablam,_Nepal.jpg",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "nb-tigers-nest": {
+  "w": 1280,
+  "h": 838,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-tigers-nest-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-tigers-nest-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-tigers-nest-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-tigers-nest-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-tigers-nest-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-tigers-nest-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-tigers-nest-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-tigers-nest-1280.avif"
+   ]
+  ],
+  "alt": "Paro Taktsang (Tiger's Nest)",
+  "by": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "nb-thimphu": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-thimphu-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-thimphu-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-thimphu-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-thimphu-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-thimphu-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-thimphu-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-thimphu-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-thimphu-1280.avif"
+   ]
+  ],
+  "alt": "Tashichho Dzong, Thimphu",
+  "by": "Bernard Gagnon",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tashichho_Dzong,_Bhutan_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-punakha": {
+  "w": 1280,
+  "h": 691,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-punakha-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-punakha-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-punakha-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-punakha-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-punakha-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-punakha-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-punakha-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-punakha-1280.avif"
+   ]
+  ],
+  "alt": "Punakha Dzong",
+  "by": "Bernard Gagnon",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Punakha_Dzong,_Bhutan_03.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-bhutan": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-bhutan-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-bhutan-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-bhutan-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-bhutan-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-bhutan-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-bhutan-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-bhutan-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-bhutan-1280.avif"
+   ]
+  ],
+  "alt": "Bhutan",
+  "by": "Bernard Gagnon",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Taktsang_Monastery,_Bhutan_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };
