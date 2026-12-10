@@ -41,20 +41,19 @@ async function main() {
   const auth = { Authorization: `Bearer ${t}` };
   const site = encodeURIComponent(SITE);
 
-  const index = fs.readFileSync('public/sitemap_index.xml', 'utf8');
-  const maps = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  for (const m of ['https://xtsy.one/sitemap_index.xml', ...maps]) {
-    const r = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/sitemaps/${encodeURIComponent(m)}`, { method: 'PUT', headers: auth });
-    console.log(`sitemap ${m}: HTTP ${r.status}`);
+  // READ-ONLY check (throwaway branch): what Search Console currently holds for each sitemap.
+  const list = await (await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/sitemaps`, { headers: auth })).json() as { sitemap?: Record<string, any>[] };
+  for (const m of list.sitemap ?? []) {
+    const c = (m.contents ?? []).map((x: any) => `${x.type} submitted=${x.submitted} indexed=${x.indexed ?? '-'}`).join('; ');
+    console.log(`SM ${m.path} | submitted ${m.lastSubmitted} | read ${m.lastDownloaded ?? 'never'} | pending ${m.isPending} | errors ${m.errors} warnings ${m.warnings} | ${c}`);
   }
-
   const report: unknown[] = [];
-  for (const p of PRIORITY) {
+  const NEW = ['/destinations/meghalaya/shillong/david-scott-trail', '/destinations/meghalaya/mawsynram/krem-puri', '/destinations/meghalaya/shillong/wards-lake', '/rooms-near-iim-shillong', '/hostel-near-zostel-shillong', '/new-shillong-township-guide', '/tours/xtsy-rentals'];
+  for (const p of NEW) {
     const r = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ inspectionUrl: `https://xtsy.one${p}`, siteUrl: SITE, languageCode: 'en-IN' }) });
-    const j = await r.json() as { inspectionResult?: { indexStatusResult?: Record<string, unknown> } };
+    const j = await r.json() as { inspectionResult?: { indexStatusResult?: Record<string, any> } };
     const s = j.inspectionResult?.indexStatusResult ?? {};
-    report.push({ path: p, verdict: s.verdict, coverage: s.coverageState, lastCrawl: s.lastCrawlTime, googleCanonical: s.googleCanonical });
-    console.log(p, s.verdict, s.coverageState, s.lastCrawlTime ?? '');
+    console.log('URL', p, s.verdict, s.coverageState, s.lastCrawlTime ?? '', 'sitemaps:', (s.sitemap ?? []).join(','));
   }
   fs.mkdirSync('shots', { recursive: true });
   fs.writeFileSync('shots/gsc-index-status.json', JSON.stringify(report, null, 1));
