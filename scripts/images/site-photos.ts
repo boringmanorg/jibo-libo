@@ -125,7 +125,9 @@ async function apply() {
       const layers = await Promise.all(boxes.map(async ([x, y, w, h]) => {
         const left = Math.max(0, Math.round(x * W)), top = Math.max(0, Math.round(y * H));
         const width = Math.min(W - left, Math.round(w * W)), height = Math.min(H - top, Math.round(h * H));
-        const input = await sharp(base).extract({ left, top, width, height }).resize(Math.max(1, Math.round(width / 16)), Math.max(1, Math.round(height / 16))).resize(width, height, { kernel: 'nearest' }).blur(8).toBuffer();
+        // sharp keeps only the last resize() in one pipeline, so the pixelation needs two passes.
+        const small = await sharp(base).extract({ left, top, width, height }).resize(Math.max(1, Math.round(width / 24)), Math.max(1, Math.round(height / 24))).toBuffer();
+        const input = await sharp(small).resize(width, height, { kernel: 'nearest' }).blur(6).toBuffer();
         return { input, left, top };
       }));
       buf = await sharp(base).composite(layers).jpeg({ quality: 92 }).toBuffer();
