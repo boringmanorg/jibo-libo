@@ -38,7 +38,6 @@ export const STATIC_ROUTES: ReadonlyArray<string> = [
   '/guides/meghalaya-viewpoints',
   '/tours/meghalaya-tour-packages',
   '/expeditions',
-  '/tours/adventure-tours-northeast-india',
   '/tours/meghalaya-adventure-tour',
   '/tours/motorbike-expedition-northeast-india',
   '/tours/4x4-expedition-meghalaya',
