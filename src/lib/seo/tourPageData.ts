@@ -3,6 +3,7 @@
  * loader so the full tour and package data never sits in the shared JavaScript bundle.
  */
 import type { RouteHeadInput } from '@/lib/seo-head';
+import { SIKKIM } from '@/data/seoServiceCoverage';
 import { fitTitle } from './fitTitle';
 import { getAllTours, mergeItinerary } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage } from '@/data/signaturePackages';
@@ -43,6 +44,8 @@ export function tourHead(slug: string): RouteHeadInput {
     };
   }
   const numericPrice = parseInt(String(tour.price).replace(/[^\d]/g, ''), 10) || undefined;
+  // Owner, 10 Dec 2026: Sikkim tours stay reachable but are kept out of search engines.
+  const sikkim = tour.location === 'Sikkim' || SIKKIM.test(slug);
   const absolute = `https://xtsy.one${url}`;
   const abs = (u: string) => (/^https?:/.test(u) ? u : `https://xtsy.one${u.startsWith('/') ? '' : '/'}${u}`);
   const images = (tour.images?.length ? [tour.image, ...tour.images] : [tour.image]).filter(Boolean).map(abs);
@@ -95,6 +98,7 @@ export function tourHead(slug: string): RouteHeadInput {
       ? { preloadImage: h.responsive.src, preloadImageSrcSet: h.responsive.srcSet, preloadImageSizes: '(max-width: 768px) 100vw, 50vw' }
       : { preloadImage: h.src }),
     ogType: 'website',
+    ...(sikkim ? { noIndex: true, noIndexFollow: true } : {}),
     jsonLd: [tourSchema, breadcrumb],
   };
 }

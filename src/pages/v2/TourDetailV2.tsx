@@ -357,16 +357,23 @@ function WhereYouStay({ slug }: { slug: string }) {
 }
 
 
-/** Three related tours, same region first, so every tour page links to others (crawl inlinks). */
+/**
+ * Four related tours, same region first, so every tour page links to others (crawl inlinks). Ties
+ * are broken by position after this tour, wrapping round, so links spread across all tours instead
+ * of always pointing at the same few (GSC, 10 Dec 2026).
+ */
 function RelatedTours({ current, currentSlug }: { current: TourPackage; currentSlug: string }) {
-  const all = getAllTours().filter((t) => toSlug(t.title) !== currentSlug && toSlug(t.title) !== 'meghalaya-group-trip-6n-7d');
+  const every = getAllTours();
+  const at = every.findIndex((t) => toSlug(t.title) === currentSlug);
+  const ring = (t: TourPackage) => (every.indexOf(t) - at + every.length) % every.length;
+  const all = every.filter((t) => toSlug(t.title) !== currentSlug && toSlug(t.title) !== 'meghalaya-group-trip-6n-7d' && t.location !== 'Sikkim');
   const score = (t: TourPackage) => (t.location === current.location ? 2 : 0) + (t.category === current.category ? 1 : 0);
-  const picks = [...all].sort((a, b) => score(b) - score(a)).slice(0, 3);
+  const picks = [...all].sort((a, b) => score(b) - score(a) || ring(a) - ring(b)).slice(0, 4);
   if (!picks.length) return null;
   return (
     <section aria-labelledby="related-tours" className={`${PAD} pb-12`}>
       <h2 id="related-tours" className="xt-display m-0 text-[32px] leading-none">Related tours</h2>
-      <ul className="m-0 mt-5 grid list-none gap-4 p-0 sm:grid-cols-3">
+      <ul className="m-0 mt-5 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
         {picks.map((t) => (
           <li key={t.id}>
             <Link to={`/tours/${toSlug(t.title)}`} className="flex min-h-12 flex-col gap-1 rounded-2xl border border-xt-line bg-white p-5 text-xt-ink no-underline hover:border-xt-crimson">

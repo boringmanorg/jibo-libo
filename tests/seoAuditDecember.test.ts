@@ -1,6 +1,6 @@
 /** SEO audit of 4 Dec 2026, fixes 1–4. */
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { guidePath } from '@/lib/guidePath';
 import { resolveLinkTarget } from '@/data/linkTargets';
 import { buildRouteHead } from '@/lib/seo-head';
@@ -321,5 +321,26 @@ describe('XTSY Rentals terms (owner, 5 Dec 2026)', () => {
       expect(txt, slug).not.toMatch(/Creta|XUV700|Fortuner|Thar|one-way fee|GPS|₹1,200\/day|400 ?km/);
       expect(txt, slug).toMatch(/Guwahati Railway Station/);
     }
+  });
+});
+
+describe('Indexing fixes (GSC, 10 Dec 2026)', () => {
+  it('Sikkim pages are out of every sitemap and not indexable', async () => {
+    const { isIndexableSEOSlug } = await import('@/data/seoIndexPolicy');
+    for (const f of readdirSync('public').filter((n) => /^sitemap-.*\.xml$/.test(n))) {
+      expect(readFileSync(`public/${f}`, 'utf8'), f).not.toMatch(/sikkim|gangtok|pelling/);
+    }
+    expect(isIndexableSEOSlug('sikkim-tour-packages')).toBe(false);
+    expect(isIndexableSEOSlug('meghalaya-in-december')).toBe(true);
+  });
+  it('category links rotate, so each guide is linked from its neighbours', async () => {
+    const { ringAfter } = await import('@/lib/seo/guidePageData');
+    const list = ['a', 'b', 'c', 'd'].map((slug) => ({ slug }));
+    expect(ringAfter(list, 'c', 2).map((p) => p.slug)).toEqual(['d', 'a']);
+  });
+  it('the recrawl list holds only old addresses, never a sitemap page', () => {
+    const recrawl = readFileSync('public/redirects-recrawl.xml', 'utf8');
+    expect(recrawl).not.toMatch(/xtsy\.one\/guides\//);
+    expect(readFileSync('public/sitemap_index.xml', 'utf8')).not.toMatch(/redirects-recrawl/);
   });
 });
