@@ -327,6 +327,17 @@ describe('XTSY Rentals terms (owner, 5 Dec 2026)', () => {
   });
 });
 
+describe('Dropped pages (owner, 10 Dec 2026)', () => {
+  it('out-of-region tours are gone from listings and sitemaps; Nepal, Bhutan, Kerala and Tamil Nadu stay', async () => {
+    const { getAllTours } = await import('@/data/travelData');
+    const locs = new Set(getAllTours().map((t) => t.location));
+    for (const gone of ['Himachal Pradesh', 'Uttarakhand', 'Georgia', 'Morocco', 'Thailand', 'Turkey', 'Vietnam', 'Sri Lanka', 'Bali, Indonesia', 'Manipur']) expect(locs.has(gone), gone).toBe(false);
+    for (const kept of ['Nepal', 'Bhutan', 'Kerala', 'Tamil Nadu']) expect(locs.has(kept), kept).toBe(true);
+    const maps = readdirSync('public').filter((n) => /^sitemap-.*\.xml$/.test(n)).map((n) => readFileSync(`public/${n}`, 'utf8')).join('');
+    expect(maps).not.toMatch(/georgia-wine|corporate-retreat-ziro|manipur\/loktak|adventure-tours-northeast-india|5d-meghalaya-trip-package/);
+  });
+});
+
 describe('Indexing fixes (GSC, 10 Dec 2026)', () => {
   it('Sikkim pages are out of every sitemap and not indexable', async () => {
     const { isIndexableSEOSlug } = await import('@/data/seoIndexPolicy');

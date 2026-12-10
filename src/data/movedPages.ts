@@ -20,7 +20,7 @@ export const MOVED_PAGES: Record<string, string> = {
   '/meghalaya-adventure-tour': '/tours/meghalaya-adventure-tour',
   '/4x4-expedition-meghalaya': '/tours/4x4-expedition-meghalaya',
   '/motorbike-expedition-northeast-india': '/tours/motorbike-expedition-northeast-india',
-  '/adventure-tours-northeast-india': '/tours/adventure-tours-northeast-india',
+  '/adventure-tours-northeast-india': '/tours/meghalaya-adventure-tour',
   '/3-day-meghalaya-itinerary': '/tours/3-day-meghalaya-itinerary',
   '/5-day-meghalaya-itinerary': '/tours/5-day-meghalaya-itinerary',
   '/budget-trip-to-meghalaya': '/tours/budget-trip-to-meghalaya',

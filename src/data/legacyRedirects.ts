@@ -18,7 +18,7 @@ const RETIRED: Record<string, string> = {
   '/3-day-meghalaya-itinerary': '/tours/3-day-meghalaya-itinerary',
   '/4x4-expedition-meghalaya': '/tours/4x4-expedition-meghalaya',
   '/5-day-meghalaya-itinerary': '/tours/5-day-meghalaya-itinerary',
-  '/adventure-tours-northeast-india': '/tours/adventure-tours-northeast-india',
+  '/adventure-tours-northeast-india': '/tours/meghalaya-adventure-tour',
   '/admin': '/',
   '/admin-login': '/',
   '/auth': '/',
