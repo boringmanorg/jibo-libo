@@ -7,6 +7,8 @@
  * - Patient-attendant, IIT Guwahati, some café/food pages and all group-tour guides are retired.
  */
 const STAYS = '/stays';
+// Shillong homestay searches go to the private-rooms page (owner, 10 Dec 2026).
+const PRIVATE_ROOMS = '/guides/private-rooms-in-shillong';
 const BISTRO = '/tab-bistro';
 const TOURS = '/tours';
 
@@ -17,12 +19,12 @@ export const REMOVED_GUIDES: Record<string, string> = {
   'patient-attendant-stay-neigrims': '/guides/stay-near-neigrims',
   'best-homestay-in-cherrapunji': STAYS,
   'best-homestay-in-guwahati': STAYS,
-  'best-homestay-in-shillong': STAYS,
+  'best-homestay-in-shillong': PRIVATE_ROOMS,
   'guest-house-shillong': STAYS,
   'homestay-in-cherrapunji': STAYS,
   'homestay-in-dawki': STAYS,
   'homestay-in-mawlynnong': STAYS,
-  'homestay-shillong-city': STAYS,
+  'homestay-shillong-city': PRIVATE_ROOMS,
   'stay-near-iit-guwahati': STAYS,
   'hotel-near-iit-guwahati': STAYS,
   'homestay-near-guwahati-airport': STAYS,
@@ -121,7 +123,7 @@ export const MERGED_GUIDES: Record<string, string> = {
   'catering-services-in-shillong': '/tab-bistro/catering',
   'bulk-food-order-shillong': '/tab-bistro/catering',
   // No homestay pages: XTSY is not a homestay (owner, 5 Dec 2026).
-  ...Object.fromEntries(['today', 'tonight', 'this-weekend', 'tomorrow', 'last-minute', 'now'].map((t) => [`homestay-in-shillong-${t}`, STAYS])),
+  ...Object.fromEntries(['today', 'tonight', 'this-weekend', 'tomorrow', 'last-minute', 'now'].map((t) => [`homestay-in-shillong-${t}`, PRIVATE_ROOMS])),
   'homestay-near-shillong-airport': STAYS,
   // "-trip" twins of the Northeast itineraries, merged into the rebuilt itinerary pages (owner, 5 Dec 2026).
   '2-day-assam-trip': '/guides/2-day-assam-itinerary',
@@ -147,7 +149,8 @@ const timeVariantTarget = (slug: string) => { const m = slug.match(TIME_VARIANT_
 export const REMOVED_PATHS: Record<string, string> = {
   '/stays/partner-stays': STAYS,
   // XTSY is not a homestay and does not compete with local homestays (owner, 5 Dec 2026).
-  '/stays/homestays-in-shillong': STAYS,
+  '/stays/homestays-in-shillong': PRIVATE_ROOMS,
+  '/homestays-in-shillong': PRIVATE_ROOMS,
 };
 
 /** All group-tour guides are retired, including variants not listed above. */
