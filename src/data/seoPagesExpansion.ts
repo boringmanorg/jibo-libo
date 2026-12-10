@@ -4,7 +4,7 @@
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS, carLines, bikeLines, CAR_RANGE, SUV_FROM } from '@/data/rentalTerms';
-import { BIKE_FROM, CAR_FROM } from '@/data/rentalFleet';
+import { BIKE_FROM, CAR_FROM, SCOOTY_RATE } from '@/data/rentalFleet';
 
 const inrN = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
@@ -69,18 +69,18 @@ const transportPages: SEOPageData[] = [
     ['car rental guwahati', 'rent car in guwahati', 'guwahati car hire', 'car booking guwahati']
   ),
 
-  // Owner, 10 Dec 2026: a scooty (TVS NTorq) is arranged on request in Shillong; there is no fixed
-  // scooty fleet or daily rate, so the earlier Activa/Jupiter/Dio list and ₹450–500 rates are gone.
+  // Owner, 10 Dec 2026: the only scooty is a TVS NTorq in Shillong, ₹700 a day or ₹1,200 for 2 days;
+  // the earlier Activa/Jupiter/Dio list and its ₹450–500 rates are gone.
   mkPage('scooty-rental-shillong', 'rentals', 'AutoRental',
-    'Scooty Rental in Shillong — TVS NTorq on Request | XTSY', 'Need a scooty in Shillong? XTSY arranges a TVS NTorq 125 on request. Send your dates on WhatsApp for a quote, or rent a Royal Enfield or self-drive car.',
-    'Scooty Rental in Shillong', 'XTSY arranges a TVS NTorq 125 scooty on request in Shillong. Send your dates and where you are staying on WhatsApp and the desk confirms availability and the rate.',
+    `Scooty Rental in Shillong — TVS NTorq ${inrN(SCOOTY_RATE.day)}/Day | XTSY`, `Rent a TVS NTorq 125 scooty in Shillong for ${inrN(SCOOTY_RATE.day)} a day or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Send your dates on WhatsApp to confirm availability.`,
+    'Scooty Rental in Shillong', `XTSY rents a TVS NTorq 125 scooty in Shillong for ${inrN(SCOOTY_RATE.day)} a day, or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Send your dates and where you are staying on WhatsApp and the desk confirms availability.`,
     [
-      { heading: 'How the scooty works', content: 'On request, in Shillong only:', listItems: ['Model: TVS NTorq 125', 'Arranged in Shillong for your dates; not part of the Guwahati pickup fleet', 'Rate quoted on WhatsApp when you enquire', 'Valid two-wheeler licence and ID needed'] },
+      { heading: 'Scooty rate', content: 'One model, in Shillong only:', listItems: ['TVS NTorq 125', `${inrN(SCOOTY_RATE.day)} for 1 day`, `${inrN(SCOOTY_RATE.twoDays)} for 2 days`, 'Arranged in Shillong; not part of the Guwahati pickup fleet', 'Valid two-wheeler licence and ID needed'] },
       { heading: 'Best Scooty Routes in Shillong', content: 'Perfect routes for scooty exploration:', listItems: ['Police Bazaar to Shillong Peak (8 km)', 'Elephant Falls loop (12 km)', 'Ward\'s Lake & Lady Hydari Park circuit', 'Umiam Lake scenic drive (15 km)', 'Laitlum Canyons day trip (25 km)'] },
-      { heading: 'Want a fixed daily rate?', content: 'These are listed with prices on the XTSY Rentals page:', listItems: [`Royal Enfield bikes from ${inrN(BIKE_FROM)}/day`, `Self-drive cars from ${inrN(CAR_FROM)}/day, no km limit`] },
+      { heading: 'Going further?', content: 'For longer trips, see the XTSY Rentals page:', listItems: [`Royal Enfield bikes from ${inrN(BIKE_FROM)}/day`, `Self-drive cars from ${inrN(CAR_FROM)}/day, no km limit`] },
     ],
     [
-      { question: 'Can I rent a scooty in Shillong?', answer: 'Yes, on request. XTSY arranges a TVS NTorq 125 in Shillong; message your dates on WhatsApp and the desk confirms availability and the rate.' },
+      { question: 'How much is a scooty in Shillong?', answer: `A TVS NTorq 125 from XTSY is ${inrN(SCOOTY_RATE.day)} a day, or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Message your dates on WhatsApp to confirm availability.` },
       { question: 'Can I take the scooty to Cherrapunji?', answer: 'We recommend scooties for Shillong city exploration only. For Cherrapunji/Dawki trips, our car rentals are safer on the mountain roads.' },
       { question: 'Do I need a license for scooty rental?', answer: 'Yes, a valid two-wheeler driving license is required. International visitors need an IDP.' },
     ],

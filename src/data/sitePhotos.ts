@@ -1443,34 +1443,7 @@ export const SITE_PHOTOS: Record<string, SitePhoto> = {
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
- "in-bike-meteor-350": {
-  "w": 1280,
-  "h": 960,
-  "srcs": [
-   [
-    480,
-    "/img/sp/in-bike-meteor-350-480.webp"
-   ],
-   [
-    640,
-    "/img/sp/in-bike-meteor-350-640.webp"
-   ],
-   [
-    828,
-    "/img/sp/in-bike-meteor-350-828.webp"
-   ],
-   [
-    1280,
-    "/img/sp/in-bike-meteor-350-1280.webp"
-   ]
-  ],
-  "alt": "Royal Enfield Meteor 350 (India)",
-  "by": "Alok",
-  "source": "commons",
-  "page": "https://commons.wikimedia.org/wiki/File:The_All_New_Royal_Enfield_Meteor_350.jpg",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
- },
+
  "in-van-traveller": {
   "w": 1280,
   "h": 960,

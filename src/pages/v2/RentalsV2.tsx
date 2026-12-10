@@ -16,7 +16,7 @@ const vehiclePhoto = (v: Vehicle) => {
   return p ? p.srcs.find(([w]) => w >= 828)?.[1] ?? p.srcs[p.srcs.length - 1][1] : undefined;
 };
 
-import { BIKES, CARS, CAR_FROM, BIKE_FROM, type Vehicle } from '@/data/rentalFleet';
+import { BIKES, CARS, CAR_FROM, BIKE_FROM, SCOOTY_RATE, type Vehicle } from '@/data/rentalFleet';
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS } from '@/data/rentalTerms';
 
 const FAQS = [
@@ -64,14 +64,14 @@ export default function RentalsV2() {
     url: 'https://xtsy.one/xtsy-rentals',
     telephone: '+918837317070',
     areaServed: [{ '@type': 'State', name: 'Assam' }, { '@type': 'State', name: 'Meghalaya' }],
-    priceRange: '₹1,300 - ₹18,000 per day',
+    priceRange: `${inr(SCOOTY_RATE.day)} - ₹18,000 per day`,
     address: { '@type': 'PostalAddress', streetAddress: 'Mawdiangdiang Road, New Shillong Township', addressLocality: 'Shillong', addressRegion: 'Meghalaya', postalCode: '793018', addressCountry: 'IN' },
   };
   return (
     <>
       <SEOHead
         title="Assam & Meghalaya Car, Bike & Urbania Rentals | XTSY"
-        description="Browse self-drive cars, Royal Enfield bikes, a scooty on request in Shillong, a caravan, Force Urbania and tempo travellers for Assam and Meghalaya. Compare daily rates and confirm availability on WhatsApp."
+        description="Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Force Urbania and tempo travellers for Assam and Meghalaya. Compare daily rates and confirm availability on WhatsApp."
         keywords="self drive car shillong, bike rental shillong, scooty rental shillong, caravan rental shillong, urbania rental shillong, tempo traveller shillong, royal enfield rental meghalaya, car rental shillong"
         canonicalUrl="https://xtsy.one/xtsy-rentals"
       />
@@ -84,7 +84,7 @@ export default function RentalsV2() {
           eyebrowColor="#E07A8B"
           eyebrow="XTSY Rentals · Self-drive cars, bikes, scooty, caravan, Urbania & travellers"
           title="XTSY Rentals — Assam & Meghalaya."
-          text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a TVS NTorq scooty on request in Shillong, a 17-seat Force Urbania and 12-, 17- and 25-seat non-AC travellers on enquiry, and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
+          text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a TVS NTorq scooty in Shillong at ${inr(SCOOTY_RATE.day)} a day (${inr(SCOOTY_RATE.twoDays)} for 2 days), a 17-seat Force Urbania and 12-, 17- and 25-seat non-AC travellers on enquiry, and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
           actions={<><Btn to="#fleet">See the fleet</Btn><Btn to={waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals')} kind="outline-light">Ask on WhatsApp</Btn></>}
           media={<figure className="m-0 flex flex-col gap-1.5"><Photo src={IMG.royalEnfield} alt="Royal Enfield Himalayan (India)" eager tone="night" className="aspect-[628/520] rounded-[32px]" /><PhotoCaption src={IMG.royalEnfield} /></figure>}
         />
