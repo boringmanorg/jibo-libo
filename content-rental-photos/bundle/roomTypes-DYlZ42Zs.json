@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/roomTypes-Drx--3TS.js",
-      "totalBytes": 175564,
-      "mappedBytes": 175564,
+      "bundleName": ".output/public/assets/roomTypes-DYlZ42Zs.js",
+      "totalBytes": 175106,
+      "mappedBytes": 175106,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -24,7 +24,7 @@
           "size": 29240
         },
         "../../../src/data/sitePhotos.ts": {
-          "size": 26495
+          "size": 26037
         },
         "../../../src/data/placePhotos.data.ts": {
           "size": 36760
