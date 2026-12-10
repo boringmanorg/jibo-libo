@@ -35,6 +35,12 @@ async function token(sa: { client_email: string; private_key: string }): Promise
 }
 
 async function main() {
+  for (const art of ["Kathmandu", "Pokhara", "Chitwan_National_Park", "Lumbini", "Everest_base_camps", "Annapurna_Sanctuary", "Annapurna_Circuit", "Muktinath", "Pashupatinath_Temple", "Nagarkot", "Janakpur", "Upper_Mustang", "Bhaktapur", "Swayambhunath", "Boudhanath", "Sarangkot", "Langtang_National_Park", "Gosaikunda", "Manaslu", "Poon_Hill", "Bandipur,_Nepal", "Phewa_Lake", "Paro_Taktsang", "Thimphu", "Paro,_Bhutan", "Punakha_Dzong", "Punakha", "Phobjikha_Valley", "Bumthang_District", "Phuentsholing", "Dochula_Pass", "Haa_District", "Chele_La", "Buddha_Dordenma", "Tashichho_Dzong", "Jomolhari", "Gangtey_Monastery", "Trongsa_Dzong"]) {
+    const r = await fetch(`https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/${encodeURIComponent(art)}/monthly/20251201/20261130`, { headers: { 'user-agent': 'xtsy-ci/1.0 (ci@xtsy.one)' } });
+    const j = r.ok ? await r.json() as any : { items: [] };
+    console.log('PV', art, (j.items ?? []).reduce((a: number, x: any) => a + x.views, 0), r.status);
+  }
+  if (process.env.GSC_SERVICE_ACCOUNT_JSON) return;
   const raw = process.env.GSC_SERVICE_ACCOUNT_JSON;
   if (!raw) { console.log('GSC_SERVICE_ACCOUNT_JSON not set — skipping (see setup notes in this file).'); return; }
   const t = await token(JSON.parse(raw));
