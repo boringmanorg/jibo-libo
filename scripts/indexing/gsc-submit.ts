@@ -35,48 +35,33 @@ async function token(sa: { client_email: string; private_key: string }): Promise
 }
 
 async function main() {
-  for (const p of ['/8-day-meghalaya-itinerary', '/bike-trip-cherrapunji', '/meghalaya-villages', '/3-day-assam-trip', '/meghalaya-in-december', '/places-to-visit-in-meghalaya', '/guides/8-day-meghalaya-itinerary']) {
-    for (const ua of ['Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)', 'Mozilla/5.0']) {
-      const r = await fetch(`https://xtsy.one${p}`, { redirect: 'manual', headers: { 'user-agent': ua } });
-      const html = r.status === 200 ? await r.text() : '';
-      console.log('LIVE', p, ua.slice(0, 20), r.status, r.headers.get('location') ?? '', /<link rel="canonical" href="([^"]+)"/.exec(html)?.[1] ?? '', /<meta name="robots" content="([^"]+)"/.exec(html)?.[1] ?? '');
-    }
-  }
-  if (process.env.GSC_SERVICE_ACCOUNT_JSON) return;
   const raw = process.env.GSC_SERVICE_ACCOUNT_JSON;
   if (!raw) { console.log('GSC_SERVICE_ACCOUNT_JSON not set — skipping (see setup notes in this file).'); return; }
   const t = await token(JSON.parse(raw));
   const auth = { Authorization: `Bearer ${t}` };
   const site = encodeURIComponent(SITE);
 
-  // READ-ONLY check (throwaway branch): what Search Console currently holds for each sitemap.
-  const list = await (await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/sitemaps`, { headers: auth })).json() as { sitemap?: Record<string, any>[] };
-  for (const m of list.sitemap ?? []) {
-    const c = (m.contents ?? []).map((x: any) => `${x.type} submitted=${x.submitted} indexed=${x.indexed ?? '-'}`).join('; ');
-    console.log(`SM ${m.path} | submitted ${m.lastSubmitted} | read ${m.lastDownloaded ?? 'never'} | pending ${m.isPending} | errors ${m.errors} warnings ${m.warnings} | ${c}`);
-  }
-  const report: unknown[] = [];
-  // Every page in the live sitemaps (as in the repo on this branch), inspected one by one.
-  const maps2 = [...fs.readFileSync('public/sitemap_index.xml', 'utf8').matchAll(/<loc>https:\/\/xtsy\.one\/([^<]+)<\/loc>/g)].map((m) => `public/${m[1]}`);
-  const urls = [...new Set(maps2.flatMap((f) => fs.existsSync(f) ? [...fs.readFileSync(f, 'utf8').matchAll(/<url>\s*<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : []))];
-  console.log('TOTAL', urls.length);
-  urls.splice(0, urls.length, ...['/guides/8-day-meghalaya-itinerary','/guides/bike-trip-cherrapunji','/guides/bike-trip-ziro','/guides/corporate-retreat-gangtok','/guides/corporate-retreat-kaziranga','/guides/honeymoon-package-shillong','/guides/meghalaya-tour-package-7-days','/guides/meghalaya-villages','/guides/places-to-visit-in-meghalaya','/guides/weekend-meghalaya-trip','/tours/tri-nation-himalayan-motorbike-expedition','/tours/xtsy-solo-traveller-pass-meghalaya','/tours/sikkim-peaceful-winter-retreat'].map((p) => `https://xtsy.one${p}`));
-  const tally: Record<string, number> = {};
-  for (const u of urls) {
-    let s: Record<string, any> = {};
-    for (let a = 0; a < 3; a++) {
-      const r = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ inspectionUrl: u, siteUrl: SITE }) });
-      if (r.status === 429) { await new Promise((res) => setTimeout(res, 20000)); continue; }
-      const j = await r.json() as any;
-      s = j.inspectionResult?.indexStatusResult ?? { coverageState: `API ${r.status} ${j.error?.message ?? ''}` };
-      break;
+  // READ-ONLY: clicks and impressions per page for the last 90 days and the last 28 days.
+  const q = async (start: string, end: string) => {
+    const rows: any[] = [];
+    for (let startRow = 0; ; startRow += 25000) {
+      const r = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ startDate: start, endDate: end, dimensions: ['page'], rowLimit: 25000, startRow, dataState: 'all' }) });
+      const j = await r.json() as any; if (!j.rows) { if (j.error) console.log('ERR', JSON.stringify(j.error)); break; }
+      rows.push(...j.rows); if (j.rows.length < 25000) break;
     }
-    const k = String(s.coverageState ?? 'unknown');
-    tally[k] = (tally[k] ?? 0) + 1;
-    console.log('CANON', u.replace('https://xtsy.one', ''), '| google:', s.googleCanonical ?? '-', '| user:', s.userCanonical ?? '-', '| refs:', (s.referringUrls ?? []).slice(0, 3).join(','));
-    if (s.verdict !== 'PASS') console.log('NOTIDX', k, '|', u.replace('https://xtsy.one', ''), '|', s.lastCrawlTime ?? 'never crawled');
+    return rows;
+  };
+  const d = (n: number) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+  for (const [label, start] of [['90d', d(92)], ['28d', d(30)]] as const) {
+    const rows = await q(start, d(1));
+    console.log('RANGE', label, start, d(1), rows.length);
+    for (const r of rows) console.log('ROW', label, r.keys[0], r.clicks, r.impressions, r.position.toFixed(1));
   }
-  for (const [k, n] of Object.entries(tally)) console.log('TALLY', n, k);
+  // Queries too (for new keyword ideas): top queries with impressions but few clicks.
+  const r2 = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ startDate: d(92), endDate: d(1), dimensions: ['query', 'page'], rowLimit: 5000, dataState: 'all' }) });
+  const j2 = await r2.json() as any;
+  for (const r of j2.rows ?? []) console.log('QRY', r.keys[0], '|', r.keys[1], '|', r.clicks, r.impressions, r.position.toFixed(1));
+  const report: unknown[] = [];
   fs.mkdirSync('shots', { recursive: true });
   fs.writeFileSync('shots/gsc-index-status.json', JSON.stringify(report, null, 1));
 }
