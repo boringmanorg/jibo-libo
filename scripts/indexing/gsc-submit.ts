@@ -52,6 +52,7 @@ async function main() {
   const maps2 = [...fs.readFileSync('public/sitemap_index.xml', 'utf8').matchAll(/<loc>https:\/\/xtsy\.one\/([^<]+)<\/loc>/g)].map((m) => `public/${m[1]}`);
   const urls = [...new Set(maps2.flatMap((f) => fs.existsSync(f) ? [...fs.readFileSync(f, 'utf8').matchAll(/<url>\s*<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : []))];
   console.log('TOTAL', urls.length);
+  urls.splice(0, 372); // first 372 checked in run 48534676816
   const tally: Record<string, number> = {};
   for (const u of urls) {
     let s: Record<string, any> = {};
@@ -64,6 +65,7 @@ async function main() {
     }
     const k = String(s.coverageState ?? 'unknown');
     tally[k] = (tally[k] ?? 0) + 1;
+    console.log('DONE');
     if (s.verdict !== 'PASS') console.log('NOTIDX', k, '|', u.replace('https://xtsy.one', ''), '|', s.lastCrawlTime ?? 'never crawled');
   }
   for (const [k, n] of Object.entries(tally)) console.log('TALLY', n, k);
