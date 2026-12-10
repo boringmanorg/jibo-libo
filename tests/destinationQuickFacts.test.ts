@@ -70,3 +70,23 @@ describe('answer blocks for the searched attractions (GSC, 10 Dec 2026)', () => 
     expect(quickFactsFor(getDestinationBySlug('nongjrong-sunrise-viewpoint')!)!.rows.map(([k]) => k)).toContain('Sunrise');
   });
 });
+
+describe('thin pages strengthened (10 Dec 2026)', () => {
+  it('the ten city hubs have things to see and answer-first FAQs', async () => {
+    const { cityGuide } = await import('@/data/cityGuides');
+    for (const [st, c] of [['arunachal-pradesh', 'ziro'], ['assam', 'jorhat'], ['assam', 'kaziranga'], ['assam', 'majuli'], ['meghalaya', 'dawki'], ['meghalaya', 'mawlynnong'], ['meghalaya', 'mawsynram'], ['nagaland', 'dimapur'], ['nagaland', 'kohima'], ['tripura', 'unakoti']]) {
+      const g = cityGuide(st, c)!;
+      expect(g.seeAndDo?.length, c).toBeGreaterThanOrEqual(3);
+      expect(g.faqs?.length, c).toBeGreaterThanOrEqual(3);
+    }
+  });
+  it('tour FAQs come from the tour data and never promise all meals or entry fees', async () => {
+    const { tourFaqs } = await import('@/data/tourFaqs');
+    const faqs = tourFaqs({ title: 'Test Trip', price: '₹9,000', duration: '4 Days', bestSeason: 'Oct-Mar', location: 'Nagaland', groupSize: 'Min 4 people' } as never, 'Guwahati Airport');
+    const text = JSON.stringify(faqs);
+    expect(text).toMatch(/₹9,000 per person/);
+    expect(text).toMatch(/Inner Line Permit/);
+    expect(text).toMatch(/Guwahati Airport/);
+    expect(text).not.toMatch(/All meals|all entry fees/i);
+  });
+});

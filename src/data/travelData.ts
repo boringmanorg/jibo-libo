@@ -221,7 +221,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
     {
       id: 4,
       title: "Dawki Crystal Waters Winter Escape",
-      description: "Experience the world's clearest river during perfect winter weather — boat rides reveal the riverbed 20 feet below like floating on glass.",
+      description: "Three days at Dawki in the dry months, when the Umngot runs clear enough to see the riverbed from the boats: the boat ride, the old suspension bridge, the Tamabil border, and a night by the river at Shnonpedeng.",
       duration: "3 Days",
       difficulty: "Easy",
     price: "₹7,200",
@@ -930,7 +930,7 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 704,
     title: "Solo Female Traveller — NE Cultural Trail",
-    description: "Exclusively designed for solo female travellers — curated cultural immersion with women guides, verified safe stays, and local sisterhood network.",
+    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (women-only dorm or a private room) and vetted stays from XTSY's accommodation network further out, a woman guide wherever one can be arranged, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹19,999",
@@ -938,7 +938,7 @@ const _soloAndBikeTours: TourPackage[] = [
     rating: 4.7,
     category: "cultural",
     location: "Northeast India",
-    highlights: ["Women Guides Only", "Verified Safe Homestays", "Local Sisterhood Network", "Cultural Workshop Access", "Emergency Support Line", "Solo Female Community"],
+    highlights: ["Women-only Dorm or Private Room at XTSY", "Vetted Stays from XTSY's Accommodation Network", "Woman Guide Where Available", "Cultural Workshop Access", "24/7 WhatsApp Support", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
     groupSize: "Solo Female (1 person)"
   },

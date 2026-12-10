@@ -1,4 +1,5 @@
 import { WaAnchor } from '@/components/WaAnchor';
+import { tourFaqs } from '@/data/tourFaqs';
 /**
  * /tours/$slug — tour package detail (redesign). Same data, schema, booking
  * modal and permit advisory as before; only the presentation changed.
@@ -50,26 +51,21 @@ export default function TourDetailV2() {
   const onRequest = !Number.isFinite(basePrice);
   const displayPrice = onRequest ? 'Price on request' : (tour.fixedPrice || currency.code === 'INR') ? tour.price : formatPrice(Math.round(basePrice * 1.10));
 
+  // Defaults for tours without their own lists (10 Dec 2026): the XTSY tour model (hotels, vehicle
+  // with driver, breakfast) instead of the old generic "all meals, guide, all entry fees" claims.
   const inclusions = tour.inclusions ?? [
-    'Accommodation on twin/triple sharing',
-    'All meals (breakfast, lunch, dinner)',
-    'Private transportation throughout',
-    'Local expert guide',
-    'All entry fees and permits',
-    'Welcome drink on arrival',
+    'Hotel nights on twin sharing (XTSY Travellers Hostel for nights in New Shillong)',
+    'Daily breakfast',
+    'Vehicle with driver for the itinerary',
+    'Trip planning and WhatsApp support from the XTSY desk',
   ];
   const exclusions = tour.exclusions ?? [
-    'Flights/train tickets to & from destination',
-    'Personal expenses & tips',
-    'Travel insurance',
-    'Anything not mentioned in inclusions',
+    'Lunch and dinner, unless listed',
+    'Entry tickets, permits and activity fees, unless listed',
+    'Flights or trains to and from the start point',
+    'Personal expenses, tips and travel insurance',
   ];
-  const faqs = tour.faqs ?? [
-    { q: "What's the best time to do this tour?", a: `The best season for this tour is ${tour.bestSeason}. Weather is ideal and all activities are accessible.` },
-    { q: 'Is this tour suitable for beginners?', a: `This tour is rated as "${tour.difficulty}". ${tour.difficulty === 'Easy' ? 'Perfect for first-time adventurers.' : tour.difficulty === 'Moderate' ? 'Some fitness level recommended.' : 'Prior trekking experience recommended.'}` },
-    { q: 'What about group sizes?', a: tour.groupSize ? `Groups are kept small at ${tour.groupSize} for a personalized experience.` : 'We keep groups small (4-12 people) for the best experience.' },
-    { q: 'Can I customize this itinerary?', a: 'Yes! We offer private tours with customizable itineraries. Contact us on WhatsApp to discuss.' },
-  ];
+  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop : undefined);
 
   const tourUrl = `https://xtsy.one/tours/${slug}`;
   const numericPrice = parseInt(tour.price.replace(/[^\d]/g, '')) || undefined;
@@ -102,7 +98,7 @@ export default function TourDetailV2() {
     mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
-  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booking direct with XTSY includes transport, permits and a local expert guide.'}`;
+  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with hotels and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
     { label: 'Duration', value: tour.duration },
