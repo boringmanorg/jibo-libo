@@ -114,7 +114,23 @@ async function apply() {
     if (dataText.includes(`"${key}": {`)) continue;
     const res = await fetch(c.full, { headers: { 'user-agent': UA } });
     if (!res.ok) { console.log(`::error::${key}: download ${res.status}`); process.exitCode = 1; continue; }
-    const buf = Buffer.from(await res.arrayBuffer());
+    let buf = Buffer.from(await res.arrayBuffer());
+    // Number plates are masked before any size is written (owner, 10 Dec 2026): boxes are fractions
+    // of the rotated image, [x, y, w, h], in scripts/images/plate-boxes.json.
+    const boxes: [number, number, number, number][] = (fs.existsSync('scripts/images/plate-boxes.json') ? JSON.parse(fs.readFileSync('scripts/images/plate-boxes.json', 'utf8')) : {})[key] ?? [];
+    if (boxes.length) {
+      const base = await sharp(buf).rotate().toBuffer();
+      const m = await sharp(base).metadata();
+      const W = m.width!, H = m.height!;
+      const layers = await Promise.all(boxes.map(async ([x, y, w, h]) => {
+        const left = Math.max(0, Math.round(x * W)), top = Math.max(0, Math.round(y * H));
+        const width = Math.min(W - left, Math.round(w * W)), height = Math.min(H - top, Math.round(h * H));
+        const input = await sharp(base).extract({ left, top, width, height }).resize(Math.max(1, Math.round(width / 16)), Math.max(1, Math.round(height / 16))).resize(width, height, { kernel: 'nearest' }).blur(8).toBuffer();
+        return { input, left, top };
+      }));
+      buf = await sharp(base).composite(layers).jpeg({ quality: 92 }).toBuffer();
+      console.log(`${key}: masked ${boxes.length} plate area(s)`);
+    }
     const meta = await sharp(buf).rotate().metadata();
     const srcs: [number, string][] = [];
     for (const w of [480, 640, 828, 1280]) {
