@@ -48,13 +48,25 @@ async function main() {
     console.log(`SM ${m.path} | submitted ${m.lastSubmitted} | read ${m.lastDownloaded ?? 'never'} | pending ${m.isPending} | errors ${m.errors} warnings ${m.warnings} | ${c}`);
   }
   const report: unknown[] = [];
-  const NEW = ['/destinations/meghalaya/shillong/david-scott-trail', '/destinations/meghalaya/mawsynram/krem-puri', '/destinations/meghalaya/shillong/wards-lake', '/guides/rooms-near-iim-shillong', '/guides/hostel-near-zostel-shillong', '/guides/new-shillong-township-guide', '/guides/stay-near-neiah', '/guides/hostel-near-meghalaya-assembly', '/guides/rooms-near-neigrihms-shillong'];
-  for (const p of NEW) {
-    const r = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ inspectionUrl: `https://xtsy.one${p}`, siteUrl: SITE, languageCode: 'en-IN' }) });
-    const j = await r.json() as { inspectionResult?: { indexStatusResult?: Record<string, any> } };
-    const s = j.inspectionResult?.indexStatusResult ?? {};
-    console.log('URL', p, s.verdict, s.coverageState, s.lastCrawlTime ?? '', 'sitemaps:', (s.sitemap ?? []).join(','));
+  // Every page in the live sitemaps (as in the repo on this branch), inspected one by one.
+  const maps2 = [...fs.readFileSync('public/sitemap_index.xml', 'utf8').matchAll(/<loc>https:\/\/xtsy\.one\/([^<]+)<\/loc>/g)].map((m) => `public/${m[1]}`);
+  const urls = [...new Set(maps2.flatMap((f) => fs.existsSync(f) ? [...fs.readFileSync(f, 'utf8').matchAll(/<url>\s*<loc>([^<]+)<\/loc>/g)].map((m) => m[1]) : []))];
+  console.log('TOTAL', urls.length);
+  const tally: Record<string, number> = {};
+  for (const u of urls) {
+    let s: Record<string, any> = {};
+    for (let a = 0; a < 3; a++) {
+      const r = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ inspectionUrl: u, siteUrl: SITE }) });
+      if (r.status === 429) { await new Promise((res) => setTimeout(res, 20000)); continue; }
+      const j = await r.json() as any;
+      s = j.inspectionResult?.indexStatusResult ?? { coverageState: `API ${r.status} ${j.error?.message ?? ''}` };
+      break;
+    }
+    const k = String(s.coverageState ?? 'unknown');
+    tally[k] = (tally[k] ?? 0) + 1;
+    if (s.verdict !== 'PASS') console.log('NOTIDX', k, '|', u.replace('https://xtsy.one', ''), '|', s.lastCrawlTime ?? 'never crawled');
   }
+  for (const [k, n] of Object.entries(tally)) console.log('TALLY', n, k);
   fs.mkdirSync('shots', { recursive: true });
   fs.writeFileSync('shots/gsc-index-status.json', JSON.stringify(report, null, 1));
 }
