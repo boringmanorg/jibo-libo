@@ -53,7 +53,7 @@ export const OWN_PROPERTIES = [
     tagline: "Northeast India's Best Budget Accommodation",
     city: 'New Shillong Township, Shillong',
     description:
-      "India's biggest backpacker hostel in Northeast — NEITA 2025 nominee, female-safe, with 24/7 arrival support. Standard check-in is 12 PM and check-out is strictly 11 AM.",
+      "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe, with 24/7 arrival support. Standard check-in is 12 PM and check-out is strictly 11 AM.",
   },
   {
     name: CAMP.name,
@@ -113,7 +113,7 @@ export const GROUP_VENTURES = [
 
 /** One-sentence brand opener prepended to every programmatic page intro. */
 export const BRAND_OPENER =
-  "Backed by XTSY — Northeast India's NEITA 2025-nominated hospitality brand, operating India's biggest backpacker hostel and the country's most romantic couple en-suite, both in Shillong.";
+  "Backed by XTSY — Northeast India's NEITA 2025-nominated hospitality brand, running XTSY Travellers Hostel and the country's most romantic couple en-suite, both in New Shillong Township.";
 
 /** Property-scope disclaimer. Used wherever a non-Shillong stay is mentioned. */
 export const PARTNER_NETWORK_NOTE =
@@ -146,7 +146,7 @@ export const BRAND_FACT_PATTERNS: RegExp[] = [
   /Pluxee/i,
   /270°|270 degree/i,
   /XTSY (ONE )?Ventures/i,
-  /Northeast India['']s|biggest hostel in Northeast/i,
+  /Northeast India['']s/i,
 ];
 
 export const hasBrandFacts = (text: string, min = 2): boolean =>

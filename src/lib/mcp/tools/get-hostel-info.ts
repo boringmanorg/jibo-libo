@@ -11,7 +11,7 @@ const HOSTEL_INFO = {
       name: "XTSY Travellers Hostel",
       tagline: "Northeast India's Best Budget Accommodation",
       about:
-        "India's biggest backpacker hostel in Northeast India — NEITA 2025 nominee, female-safe, 24/7 check-in.",
+        "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe, 24/7 check-in.",
     },
     {
       name: "Experience by XTSY (XTSY 270°)",

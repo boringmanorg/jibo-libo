@@ -31,7 +31,7 @@ const HotelsInShillong = memo(() => {
           telephone: '+91-8837317070',
           address: { '@type': 'PostalAddress', streetAddress: 'Mawdiangdiang Road, New Shillong Township', addressLocality: 'Shillong', addressRegion: 'Meghalaya', postalCode: '793018', addressCountry: 'IN' },
           geo: { '@type': 'GeoCoordinates', latitude: 25.6025457, longitude: 91.9448902 },
-          description: 'India\'s biggest hostel — private rooms, Experience by XTSY, and budget dorms',
+          description: 'NEITA 2025-nominated hostel — private rooms, Experience by XTSY, and budget dorms',
           priceRange: priceRange(),
         },
       },

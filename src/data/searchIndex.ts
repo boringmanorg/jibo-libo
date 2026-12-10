@@ -112,7 +112,7 @@ function buildSearchIndex(): SearchEntry[] {
         prop.category,
         ...prop.amenities,
         'shillong', 'meghalaya', 'northeast india',
-        ...(prop.category === 'hostel' ? ['biggest hostel north east', 'best hostel shillong', 'travellers hostel'] : []),
+        ...(prop.category === 'hostel' ? ['best hostel shillong', 'travellers hostel', 'hostel north east'] : []),
         ...(prop.category === 'luxury' ? ['luxury glass house', 'panorama suite', 'best luxury stay shillong'] : []),
       ],
     });

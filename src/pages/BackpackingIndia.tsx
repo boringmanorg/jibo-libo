@@ -313,7 +313,7 @@ const BackpackingIndia = memo(() => {
               Where to Stay on the Northeast Leg
             </h2>
             <p className="mt-3 text-center text-sm text-muted-foreground max-w-2xl mx-auto">
-              XTSY Travellers Hostel in Shillong is the Northeast’s largest backpacker hostel and the natural
+              XTSY Travellers Hostel in Shillong is a NEITA 2025-nominated backpacker hostel and the natural
               base for Meghalaya — every major sight is a day trip away.
             </p>
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
