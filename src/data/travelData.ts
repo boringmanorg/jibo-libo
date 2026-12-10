@@ -4,6 +4,7 @@
 // ============================================
 
 import { tourItineraries } from "./tourItineraries";
+import { isDroppedTourSlug } from "./removedPages";
 import { indiaExpansionTours } from "./indiaExpansionTours";
 
 // Image imports — Domestic
@@ -1027,7 +1028,8 @@ export const getAllTours = (): TourPackage[] => {
   const heartland = Object.values(heartlandTours).flat().map(mergeItinerary);
   const international = Object.values(internationalTours).flat().map(mergeItinerary);
   const expansion = indiaExpansionTours.map(mergeItinerary);
-  return sortToursForDisplay([...exclusiveTours, ...coupleLuxuryTours, ...soloAndBikeTours, ...northeast, ...expansion, ...heartland, ...international, mergeItinerary(reHimalayanExpedition)]);
+  // Owner, 10 Dec 2026: out-of-region tours dropped (removedPages.ts); their addresses 301.
+  return sortToursForDisplay([...exclusiveTours, ...coupleLuxuryTours, ...soloAndBikeTours, ...northeast, ...expansion, ...heartland, ...international, mergeItinerary(reHimalayanExpedition)].filter((t) => !isDroppedTourSlug(t.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''))));
 };
 
 export const filterTours = (tours: TourPackage[], filters: TravelFilters): TourPackage[] => {
