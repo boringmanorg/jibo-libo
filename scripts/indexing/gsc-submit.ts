@@ -35,6 +35,14 @@ async function token(sa: { client_email: string; private_key: string }): Promise
 }
 
 async function main() {
+  for (const p of ['/8-day-meghalaya-itinerary', '/bike-trip-cherrapunji', '/meghalaya-villages', '/3-day-assam-trip', '/meghalaya-in-december', '/places-to-visit-in-meghalaya', '/guides/8-day-meghalaya-itinerary']) {
+    for (const ua of ['Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)', 'Mozilla/5.0']) {
+      const r = await fetch(`https://xtsy.one${p}`, { redirect: 'manual', headers: { 'user-agent': ua } });
+      const html = r.status === 200 ? await r.text() : '';
+      console.log('LIVE', p, ua.slice(0, 20), r.status, r.headers.get('location') ?? '', /<link rel="canonical" href="([^"]+)"/.exec(html)?.[1] ?? '', /<meta name="robots" content="([^"]+)"/.exec(html)?.[1] ?? '');
+    }
+  }
+  if (process.env.GSC_SERVICE_ACCOUNT_JSON) return;
   const raw = process.env.GSC_SERVICE_ACCOUNT_JSON;
   if (!raw) { console.log('GSC_SERVICE_ACCOUNT_JSON not set — skipping (see setup notes in this file).'); return; }
   const t = await token(JSON.parse(raw));
