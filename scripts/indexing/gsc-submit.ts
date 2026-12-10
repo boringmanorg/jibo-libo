@@ -48,7 +48,7 @@ async function main() {
     console.log(`SM ${m.path} | submitted ${m.lastSubmitted} | read ${m.lastDownloaded ?? 'never'} | pending ${m.isPending} | errors ${m.errors} warnings ${m.warnings} | ${c}`);
   }
   const report: unknown[] = [];
-  const NEW = ['/destinations/meghalaya/shillong/david-scott-trail', '/destinations/meghalaya/mawsynram/krem-puri', '/destinations/meghalaya/shillong/wards-lake', '/rooms-near-iim-shillong', '/hostel-near-zostel-shillong', '/new-shillong-township-guide', '/tours/xtsy-rentals'];
+  const NEW = ['/destinations/meghalaya/shillong/david-scott-trail', '/destinations/meghalaya/mawsynram/krem-puri', '/destinations/meghalaya/shillong/wards-lake', '/guides/rooms-near-iim-shillong', '/guides/hostel-near-zostel-shillong', '/guides/new-shillong-township-guide', '/guides/stay-near-neiah', '/guides/hostel-near-meghalaya-assembly', '/guides/rooms-near-neigrihms-shillong'];
   for (const p of NEW) {
     const r = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body: JSON.stringify({ inspectionUrl: `https://xtsy.one${p}`, siteUrl: SITE, languageCode: 'en-IN' }) });
     const j = await r.json() as { inspectionResult?: { indexStatusResult?: Record<string, any> } };
