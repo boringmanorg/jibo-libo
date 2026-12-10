@@ -713,7 +713,7 @@ export const internationalTours: Record<string, TourPackage[]> = {
       highlights: ["Kathmandu Durbar Square", "Swayambhunath Stupa", "Pokhara Lakeside", "Poon Hill Sunrise Trek", "Annapurna Base Camp Views", "Nepali Thali Experience"],
       bestSeason: "Oct-Apr",
       international: true,
-      visaInfo: "Visa on Arrival",
+      visaInfo: "No visa for Indians (passport or Voter ID); visa on arrival for most other nationalities",
       groupSize: "6-12 people",
       region: "South Asia"
     },
@@ -731,7 +731,7 @@ export const internationalTours: Record<string, TourPackage[]> = {
       highlights: ["Tiger's Nest Monastery Trek", "Thimphu Dzong Fortress", "Punakha Valley Exploration", "Bhutanese Archery Session", "Prayer Flag Planting", "Farm-to-Table Bhutanese Cuisine"],
       bestSeason: "Mar-May, Sep-Nov",
       international: true,
-      visaInfo: "Visa facilitated by XTSY",
+      visaInfo: "No visa for Indians: entry permit and SDF ₹1,200/night; others need a visa through a licensed operator",
       groupSize: "6-10 people",
       region: "South Asia"
     },

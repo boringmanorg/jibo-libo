@@ -37,6 +37,8 @@ export const HIGH_QUALITY_CATEGORIES: ReadonlySet<SEOPageCategory> = new Set([
   'themed-trips',
   'road-bike-trips',
   'seasonal',
+  // Nepal and Bhutan guides (owner, 10 Dec 2026), appended after the caps from nepalBhutan.ts.
+  'international',
 ]);
 
 // Hard per-category cap to prevent any single cluster from dominating the
@@ -64,6 +66,7 @@ export const PER_CATEGORY_CAP: Record<string, number> = {
   'themed-trips': 40,
   'road-bike-trips': 20,
   'seasonal': 30,
+  international: 15,
 };
 
 // Slugs we ALWAYS keep regardless of category caps (pillar + brand pages
