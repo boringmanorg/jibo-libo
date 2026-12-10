@@ -18,8 +18,12 @@ export function removeExcludedCuisine(text: string): string {
   return text.split(/(?<=[.!?])\s+/).filter((sentence) => !banned.test(sentence)).join(' ').trim();
 }
 
+/** Owner, 10 Dec 2026: Sikkim is excluded from search engines (pages stay reachable, noindex, out of sitemaps). */
+export const SIKKIM = /sikkim|gangtok|pelling|lachung|lachen|zuluk|yumthang|namchi|ravangla|nathu-?la|tsomgo|gurudongmar/;
+
 export function serviceCoverageReason(page: CoveragePage): string | null {
   const { slug, category } = page;
+  if (SIKKIM.test(slug)) return 'Sikkim is excluded from search engines';
   if (excludedFoodListing(slug)) return 'Excluded Khasi/traditional-food listing';
   if (category === 'group-tours' || /group-tour|school-tour|college-tour|corporate-tour/.test(slug)) {
     return MEGHALAYA.test(slug) ? null : 'Group tours are Meghalaya-only';
