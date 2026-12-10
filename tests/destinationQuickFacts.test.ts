@@ -40,7 +40,7 @@ describe('destination quick facts', () => {
   });
 
   it('always keeps the rows that are always derivable', () => {
-    const q = quickFactsFor(getDestinationBySlug('kynrem-falls')!)!;
+    const q = quickFactsFor(getDestinationBySlug('laitlum-canyons')!)!;
     expect(q.rows.map(([k]) => k)).toEqual(['Location', 'Best season']);
   });
 });
@@ -52,5 +52,21 @@ describe('top attraction pages by Google impressions (SEO plan, 5 Dec 2026)', ()
       expect(q, slug).toBeTruthy();
       expect(q!.rows.length, slug).toBeGreaterThan(2);
     }
+  });
+});
+
+describe('answer blocks for the searched attractions (GSC, 10 Dec 2026)', () => {
+  it('lead with height, distances from Shillong and XTSY, and answer-first FAQs', () => {
+    for (const slug of ['elephant-falls', 'nohkalikai-falls', 'kynrem-falls', 'spread-eagle-falls', 'bishop-falls']) {
+      const q = quickFactsFor(getDestinationBySlug(slug)!)!;
+      const keys = q.rows.map(([k]) => k);
+      expect(keys, slug).toContain('From Shillong');
+      expect(keys, slug).toContain('From XTSY, New Shillong');
+      expect(q.faqs.some((f) => /How far is/.test(f.q)), slug).toBe(true);
+    }
+    const n = quickFactsFor(getDestinationBySlug('nohkalikai-falls')!)!;
+    expect(n.faqs.map((f) => f.q)).toEqual(expect.arrayContaining(['What is the entry fee for Nohkalikai Falls?', 'What are the Nohkalikai Falls timings?', 'How high is Nohkalikai Falls?']));
+    expect(quickFactsFor(getDestinationBySlug('krem-liat-prah')!)!.faqs.map((f) => f.q)).toContain('How long is Krem Liat Prah?');
+    expect(quickFactsFor(getDestinationBySlug('nongjrong-sunrise-viewpoint')!)!.rows.map(([k]) => k)).toContain('Sunrise');
   });
 });
