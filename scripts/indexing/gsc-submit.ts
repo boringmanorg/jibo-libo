@@ -43,7 +43,9 @@ async function main() {
 
   const index = fs.readFileSync('public/sitemap_index.xml', 'utf8');
   const maps = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  for (const m of ['https://xtsy.one/sitemap_index.xml', ...maps]) {
+  // Old addresses that 301 to their new homes, listed only so Google recrawls them (not in the index).
+  const extra = fs.existsSync('public/redirects-recrawl.xml') ? ['https://xtsy.one/redirects-recrawl.xml'] : [];
+  for (const m of ['https://xtsy.one/sitemap_index.xml', ...maps, ...extra]) {
     const r = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/sitemaps/${encodeURIComponent(m)}`, { method: 'PUT', headers: auth });
     console.log(`sitemap ${m}: HTTP ${r.status}`);
   }

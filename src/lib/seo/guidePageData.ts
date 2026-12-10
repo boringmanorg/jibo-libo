@@ -127,10 +127,20 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     beyond: goesBeyondShillong(page),
     updated: SEO_CONTENT_UPDATED,
     related: getRelatedPages(page.slug).filter((p) => isIndexableSEOSlug(p.slug, p)).map((p) => ({ slug: p.slug, h1: p.h1 })),
-    sameCat: getPagesByCategory(page.category).filter((p) => p.slug !== page.slug && isIndexableSEOSlug(p.slug, p)).slice(0, 9).map((p) => ({ slug: p.slug, h1: p.h1 })),
+    // The 9 pages that follow this one in its category, wrapping round: every guide gets links from
+    // its 9 neighbours instead of the same first 9 pages getting all of them (GSC, 10 Dec 2026:
+    // many guides were linked only from /guides and sat in "Discovered - not indexed").
+    sameCat: ringAfter(getPagesByCategory(page.category).filter((p) => isIndexableSEOSlug(p.slug, p)), page.slug, 9).map((p) => ({ slug: p.slug, h1: p.h1 })),
     transit: transitFor(page),
     wheel: getWheelLinks(page.slug).filter((l) => !serviceCoverageReason({ slug: l.slug })).map((l) => ({ slug: l.slug, label: l.label })),
   };
+}
+
+/** The n items after `slug` in `list`, wrapping round (excludes the page itself). */
+export function ringAfter<T extends { slug: string }>(list: T[], slug: string, n: number): T[] {
+  const i = list.findIndex((p) => p.slug === slug);
+  const rest = i < 0 ? list : [...list.slice(i + 1), ...list.slice(0, i)];
+  return rest.filter((p) => p.slug !== slug).slice(0, n);
 }
 
 // ---------- A–Z directory (/guides) ----------
