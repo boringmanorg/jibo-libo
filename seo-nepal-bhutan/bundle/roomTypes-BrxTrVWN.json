@@ -1,0 +1,62 @@
+{
+  "results": [
+    {
+      "bundleName": ".output/public/assets/roomTypes-BrxTrVWN.js",
+      "totalBytes": 175739,
+      "mappedBytes": 175739,
+      "unmappedBytes": 0,
+      "eolBytes": 0,
+      "sourceMapCommentBytes": 0,
+      "files": {
+        "../../../src/data/cdnImageMap.ts": {
+          "size": 12000
+        },
+        "../../../src/data/optimizedImages.ts": {
+          "size": 28617
+        },
+        "../../../src/data/pexelsPhotos.ts": {
+          "size": 27643
+        },
+        "../../../src/data/rentalPlatePhotos.ts": {
+          "size": 1125
+        },
+        "[no source]": {
+          "size": 29240
+        },
+        "../../../src/data/sitePhotos.ts": {
+          "size": 19844
+        },
+        "../../../src/data/placePhotos.data.ts": {
+          "size": 43231
+        },
+        "../../../src/data/placePhotos.ts": {
+          "size": 6509
+        },
+        "../../../src/data/cdnImages.ts": {
+          "size": 1522
+        },
+        "../../../src/booking/money.ts": {
+          "size": 23
+        },
+        "../../../src/properties/xtsyHostel.ts": {
+          "size": 1211
+        },
+        "../../../src/booking/catalogue.ts": {
+          "size": 41
+        },
+        "../../../src/data/publicRates.ts": {
+          "size": 638
+        },
+        "../../../src/config/roomTypes.ts": {
+          "size": 4095
+        },
+        "[sourceMappingURL]": {
+          "size": 0
+        },
+        "[unmapped]": {
+          "size": 0
+        }
+      }
+    }
+  ]
+}
