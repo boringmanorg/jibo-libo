@@ -32,11 +32,6 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "XTSY Ventures Private Limited is the brand owner and franchisor of XTSY; the hostel and TAB Bistro run as franchises. Coimbatore, incorporated 2026."
   },
   {
-    "path": "/tours/adventure-tours-northeast-india",
-    "title": "Adventure Tours in Northeast India | Routes & Permits | XTSY",
-    "description": "Compare Meghalaya, Tawang and Kohima adventure routes from Guwahati: seasons, permits, driving days and practical planning from XTSY."
-  },
-  {
     "path": "/tours/backpacking-india",
     "title": "Backpacking India: Routes, Budget & Hostels | XTSY",
     "description": "Backpacking India guide with regional routes, daily budgets, transport tips and hostel picks, plus how to add Meghalaya and Northeast India to your trip."
