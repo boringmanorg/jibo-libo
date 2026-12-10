@@ -1,0 +1,18 @@
+$ tsx scripts/generateWorkerSlimMap.ts && bun run sitemaps:rebuild
+✅ seo-slim-map.json: 394 entries → 86.0 KB
+$ tsx scripts/generateProgrammaticSitemap.ts && tsx scripts/generateSitemaps.ts && tsx scripts/dedupeSitemapsCrossBranch.ts && tsx scripts/generate-image-sitemap.ts && tsx scripts/pruneNoindexFromSitemaps.ts && tsx scripts/writeSitemapIndex.ts
+✅ sitemap-programmatic.xml: 104 URLs (skipped 241 owned by curated branches)
+ ↳ Skipped (owned by other branch) : 320
+ ↳ Skipped (in-branch duplicate)   : 0
+ ↳ Skipped (legacy places redirect): 39
+═══════════════════════════════════════════════
+ SITEMAP GENERATION REPORT
+═══════════════════════════════════════════════
+ Static URLs        : 63
+ Priority URLs      : 0
+ GSC coverage slugs : 88
+ Policy exclusions  : 4
+ Missing from map   : 1
+───────────────────────────────────────────────
+ ⚠️  GSC coverage slugs missing from generated sitemap:
+   - meghalaya-trip-today
