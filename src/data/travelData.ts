@@ -713,7 +713,7 @@ export const internationalTours: Record<string, TourPackage[]> = {
       highlights: ["Kathmandu Durbar Square", "Swayambhunath Stupa", "Pokhara Lakeside", "Poon Hill Sunrise Trek", "Annapurna Base Camp Views", "Nepali Thali Experience"],
       bestSeason: "Oct-Apr",
       international: true,
-      visaInfo: "Visa on Arrival",
+      visaInfo: "No visa for Indians (passport or Voter ID); visa on arrival for most other nationalities",
       groupSize: "6-12 people",
       region: "South Asia"
     },
@@ -731,7 +731,7 @@ export const internationalTours: Record<string, TourPackage[]> = {
       highlights: ["Tiger's Nest Monastery Trek", "Thimphu Dzong Fortress", "Punakha Valley Exploration", "Bhutanese Archery Session", "Prayer Flag Planting", "Farm-to-Table Bhutanese Cuisine"],
       bestSeason: "Mar-May, Sep-Nov",
       international: true,
-      visaInfo: "Visa facilitated by XTSY",
+      visaInfo: "No visa for Indians: entry permit and SDF ₹1,200/night; others need a visa through a licensed operator",
       groupSize: "6-10 people",
       region: "South Asia"
     },
@@ -878,7 +878,7 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 701,
     title: "XTSY Solo Traveller Pass — Meghalaya",
-    description: "Safe, curated solo exploration with local buddy system, verified homestays, and 24/7 support. Women-only batches available. Making solo travel easy.",
+    description: "A 5-day Meghalaya trip planned for one traveller: nights at XTSY Travellers Hostel in New Shillong (female-only dorm available) and vetted stays from XTSY's accommodation network further out, a local buddy on the road, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹17,999",
@@ -886,9 +886,16 @@ const _soloAndBikeTours: TourPackage[] = [
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["Verified Homestay Network", "Local Buddy System", "24/7 Safety Support", "Women-Only Batch Option", "Solo-Friendly Itinerary", "Community Meetups"],
+    highlights: ["XTSY Travellers Hostel base in New Shillong", "Vetted stays from XTSY's accommodation network", "Local Buddy on the Road", "24/7 WhatsApp Support", "Female-only Dorm Option", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
-    groupSize: "Solo (1 person)"
+    groupSize: "Solo (1 person)",
+    faqs: [
+      { q: "Is the Solo Traveller Pass a group tour?", a: "No. It is planned for one traveller and runs on your dates. You can meet other travellers at the hostel and around the nightly bonfire, but you are not tied to a group." },
+      { q: "Where do I stay?", a: "In New Shillong at XTSY Travellers Hostel, in a dorm bed or a private room (there is a female-only dorm). Nights further out, for example near Cherrapunji or Dawki, are in stays from XTSY's accommodation network, arranged by the desk." },
+      { q: "Is Meghalaya safe for solo and women travellers?", a: "Meghalaya is one of the easier Northeast states to travel alone, and the XTSY desk stays on WhatsApp through the trip. Use registered cabs, carry cash for villages, and avoid the root-bridge and canyon trails after dark." },
+      { q: "Do I need a permit?", a: "No Inner Line Permit is needed for Meghalaya. Foreign nationals should carry passport copies for the Dawki border area." },
+      { q: "When is the best time to go?", a: "October to March for clear skies and clear water at Dawki. The monsoon (June to September) fills the waterfalls but makes trails slippery." },
+    ],
   },
   {
     id: 702,
@@ -960,7 +967,30 @@ export const reHimalayanExpedition: TourPackage = {
   bestSeason: "Oct-Mar",
   exclusive: true,
   international: true,
-  groupSize: "6-10 riders"
+  groupSize: "6-10 riders",
+  inclusions: [
+    "Royal Enfield Himalayan for the full ride",
+    "Riding gear: helmet, jacket, gloves and knee guards",
+    "Back-up vehicle for luggage, with a mechanic and spares",
+    "Hotels on twin sharing through the route",
+    "Breakfast and dinner on riding days",
+    "Help with Arunachal ILP, Bhutan entry permit and Nepal vehicle pass paperwork",
+    "Road captain and the XTSY desk on WhatsApp throughout",
+  ],
+  exclusions: [
+    "Flights or trains to the start and from the end",
+    "Fuel (planned and shared at cost unless agreed otherwise)",
+    "Bhutan Sustainable Development Fee and permit, Nepal vehicle pass charges",
+    "Lunches, drinks and personal expenses",
+    "Damage to the motorcycle, and travel and medical insurance",
+  ],
+  faqs: [
+    { q: "How experienced do I need to be?", a: "You should be comfortable riding a 400–450 cc motorcycle for 6–8 hours a day on mountain roads with hairpins, broken stretches and river crossings, including Sela Pass at about 13,700 ft. This is not a first long ride." },
+    { q: "Which documents do Indian riders need?", a: "An Arunachal Pradesh Inner Line Permit for the Tawang stretch; for Bhutan, an entry permit (Indian nationals need no visa) plus the Sustainable Development Fee, set at INR 1,200 per person per night for Indians; for Nepal, a customs pass for the motorcycle issued at the border (Bhansar). Carry your passport or voter ID, driving licence, and the bike's RC, insurance and PUC. Rules change, so the desk confirms each one before the ride." },
+    { q: "Can foreign nationals join?", a: "Yes, with a Protected Area Permit for Arunachal, a Bhutan visa through a licensed operator and a Nepal visa. Tell the desk your nationality when you enquire, as the permit timeline is longer." },
+    { q: "When does it run?", a: "October to March, when the passes are usually open and skies are clearest. Sela Pass can close for snow in mid-winter, so the route is fixed with the desk close to the date." },
+    { q: "Is there a fixed day-by-day plan?", a: "The route and nights are set with the desk for each departure, because border crossings and pass conditions decide the order. Ask on WhatsApp for the current plan." },
+  ],
 };
 
 // ============================================

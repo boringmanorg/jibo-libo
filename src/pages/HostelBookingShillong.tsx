@@ -1,4 +1,5 @@
 import { memo } from 'react';
+import { priceRange } from '@/data/publicRates';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -26,7 +27,7 @@ const HostelBookingShillong = memo(() => {
     url: 'https://xtsy.one/stays/hostel-booking',
     telephone: '+918837317070',
     email: 'booking@xtsy.one',
-    priceRange: '₹450 - ₹5,400',
+    priceRange: priceRange(),
     currenciesAccepted: 'INR',
     address: {
       '@type': 'PostalAddress',

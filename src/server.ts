@@ -6,7 +6,7 @@ import { consumeLastCapturedError } from "./lib/error-capture";
 import { GONE_SLUGS } from "./data/seoGoneSlugs";
 import { renderErrorPage } from "./lib/error-page";
 import { withPageCache, cacheKey } from "./lib/pageCache";
-import { serverOnlySecurityHeaders, withAdminConnectSources } from "./utils/productionSecurityHeaders";
+import { serverOnlySecurityHeaders } from "./utils/productionSecurityHeaders";
 import { routeHeroPreload, withInlineStylesheet } from "./lib/inlineStylesheet.server";
 import { zimmerstackBookingRedirect } from "@/booking/zimmerstackBooking";
 
@@ -53,9 +53,8 @@ function isH3SwallowedErrorBody(body: string): boolean {
 
 // Framing protection must be an HTTP header: browsers ignore frame-ancestors and X-Frame-Options
 // in <meta> tags (the 22 Oct 2026 error sweep found both ignored, and logged, on every page).
-const BASE_FRAME_HEADERS = serverOnlySecurityHeaders({ isDevelopment: false });
-// Every page listens for live availability signals, so the backend connection is allowed sitewide.
-const FRAME_HEADERS = { ...BASE_FRAME_HEADERS, "Content-Security-Policy": withAdminConnectSources(BASE_FRAME_HEADERS["Content-Security-Policy"]) };
+// No backend origin is allowed: the site runs without a database, so nothing connects to one.
+const FRAME_HEADERS = serverOnlySecurityHeaders({ isDevelopment: false });
 function withFrameProtection(request: Request, response: Response): Response {
   const type = response.headers.get("content-type") ?? "";
   if (!type.includes("text/html")) return response;
@@ -237,8 +236,11 @@ export default {
       const handler = await getServerEntry();
       // Public pages are served from the page cache when possible (see src/lib/pageCache.ts).
       // HTML pages carry their stylesheet inline, so the first paint never waits for it.
+      // Pages the cache may store are read whole anyway, so they carry only the styles they use.
+      let cacheable = false;
+      try { cacheable = cacheKey(request) !== null; } catch { cacheable = false; }
       const response = await withPageCache(request, ctx, async () =>
-        withInlineStylesheet(await normalizeCatastrophicSsrResponse(await handler.fetch(request.clone(), env, ctx)), undefined, routeHeroPreload(new URL(request.url).pathname)),
+        withInlineStylesheet(await normalizeCatastrophicSsrResponse(await handler.fetch(request.clone(), env, ctx)), undefined, routeHeroPreload(new URL(request.url).pathname), cacheable),
       );
       return withFreshAvailabilityHeaders(request, withEdgeCacheHeaders(request, withFrameProtection(request, withGoneStatus(request, response))));
     } catch (error) {

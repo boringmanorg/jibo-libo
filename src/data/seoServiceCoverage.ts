@@ -3,7 +3,8 @@ export type CoveragePage = { slug: string; category?: string; h1?: string };
 
 const MEGHALAYA = /(?:^|-)(meghalaya|shillong|cherrapunji|sohra|dawki|mawlynnong|mawsynram|jowai|tura|shnongpdeng|nongjrong|nongriat|nongstoin|mawphlang|laitlum|umiam)(?:-|$)/i;
 const ASSAM = /(?:^|-)(assam|guwahati|kaziranga|majuli|jorhat|tezpur|haflong|dibrugarh|silchar|sivasagar)(?:-|$)/i;
-const LOCAL_SHILLONG = /shillong|neigrihms|neigrims|neiah|nift|iim|mlcu|mawdiangdiang|mawpdiang|umpling/i;
+// New Shillong places added 5 Dec 2026 (NEHU, NIELIT, the new Assembly, Umsawli, Mawkasiang).
+const LOCAL_SHILLONG = /shillong|neigrihms|neigrims|neiah|nift|iim|mlcu|nehu|nielit|meghalaya-assembly|mawdiangdiang|mawpdiang|umsawli|mawkasiang|umpling/i;
 const OTHER_NEIGHBOURHOOD = /(?:in|at)-(?:police-bazaar|police-bazar|laitumkhrah|iewduh)|^restaurant-in-police-bazar$|^street-food-police-bazar$/i;
 export const EXCLUDED_FOOD_LISTING = /(?:khasi|traditional|jadoh|doh-khlieh|tungrymbai).*(?:food|cuisine|restaurant)|(?:food|cuisine|restaurant).*(?:khasi|traditional|jadoh|doh-khlieh|tungrymbai)/i;
 
@@ -17,8 +18,12 @@ export function removeExcludedCuisine(text: string): string {
   return text.split(/(?<=[.!?])\s+/).filter((sentence) => !banned.test(sentence)).join(' ').trim();
 }
 
+/** Owner, 10 Dec 2026: Sikkim is excluded from search engines (pages stay reachable, noindex, out of sitemaps). */
+export const SIKKIM = /sikkim|gangtok|pelling|lachung|lachen|zuluk|yumthang|namchi|ravangla|nathu-?la|tsomgo|gurudongmar/;
+
 export function serviceCoverageReason(page: CoveragePage): string | null {
   const { slug, category } = page;
+  if (SIKKIM.test(slug)) return 'Sikkim is excluded from search engines';
   if (excludedFoodListing(slug)) return 'Excluded Khasi/traditional-food listing';
   if (category === 'group-tours' || /group-tour|school-tour|college-tour|corporate-tour/.test(slug)) {
     return MEGHALAYA.test(slug) ? null : 'Group tours are Meghalaya-only';

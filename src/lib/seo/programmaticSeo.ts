@@ -20,6 +20,7 @@ import { STATIC_PAGE_DIRECTORY } from '@/data/staticPageDirectory';
 import { MOVED_PAGES } from '@/data/movedPages';
 import { schemaImage } from './metadataText';
 import { RENTAL_VEHICLE_PHOTO } from '@/data/relevantTravelPhotos';
+import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
 
 const SITE = 'https://xtsy.one';
 export { SEO_CONTENT_UPDATED } from './contentUpdated';
@@ -144,6 +145,13 @@ export function quickAnswerFor(page: SEOPageData): string {
 }
 
 export function factsFor(page: SEOPageData): Fact[] {
+  if (page.slug === GUWAHATI_TEZPUR.slug) return [
+    { k: 'Road journey', v: `${GUWAHATI_TEZPUR.from} → ${GUWAHATI_TEZPUR.to}` },
+    { k: 'Road distance', v: `Approximately ${GUWAHATI_TEZPUR.km} km` },
+    { k: 'Driving time', v: `About ${GUWAHATI_TEZPUR.hours} hours; allow extra for traffic and stops` },
+    { k: 'Estimate origin', v: 'Guwahati city, not the airport or XTSY' },
+    { k: 'State', v: 'Assam' },
+  ];
   const facts: Fact[] = [];
   const town = townOf(page);
   if (STAY_CATS.has(page.category) && !town) {

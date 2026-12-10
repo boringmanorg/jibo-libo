@@ -10,6 +10,7 @@
 import { describe, it, expect } from 'vitest';
 import fs from 'fs';
 import path from 'path';
+import { priceRange } from '../src/data/publicRates';
 
 const ROOT = path.resolve(__dirname, '..');
 // '₹450' was removed from this list on 30 Oct 2026. It used to be a stale dorm rate, but it is
@@ -17,9 +18,10 @@ const ROOT = path.resolve(__dirname, '..');
 // occurs legitimately in Guwahati–Shillong bus fares and third-party homestay ranges. A bare
 // amount cannot tell those apart from a stale room rate, so matching on it only produced noise.
 // Room rates are guarded properly below, by comparing the live sources against each other.
-const STALE_PRICE_TOKENS = ['₹269', '₹2,099', '₹8,500', '499 - ₹4,999', '450 - ₹8,500', '₹400 - ₹4,999'];
-// ZimmerStack direct rates (owner, 4 Dec 2026).
-const CANONICAL_PRICE_RANGE = '₹450 - ₹5,400';
+// A token that is the current ZimmerStack range again (smart pricing) is no longer stale.
+const STALE_PRICE_TOKENS = ['₹269', '₹2,099', '₹8,500', '499 - ₹4,999', '450 - ₹8,500', '₹400 - ₹4,999'].filter((t) => !priceRange().includes(t));
+// ZimmerStack direct rates (owner, 5 Dec 2026: follows ZimmerStack, so read from the rate data).
+const CANONICAL_PRICE_RANGE = priceRange();
 
 function readSrcFiles(): { file: string; content: string }[] {
   const out: { file: string; content: string }[] = [];

@@ -3,6 +3,10 @@
 
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
+import { RENTAL_TERMS, RENTAL_PICKUP_POINTS, carLines, bikeLines, CAR_RANGE, SUV_FROM } from '@/data/rentalTerms';
+import { CAR_FROM } from '@/data/rentalFleet';
+
+const inrN = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
 // Extended categories
 export type ExtendedCategory = SEOPageCategory | 'transport' | 'competitor-capture' | 'food-dining' | 'seasonal' | 'events' | 'travel-agency';
@@ -33,15 +37,16 @@ const competitorPages: SEOPageData[] = [
 // ============================================================================
 const transportPages: SEOPageData[] = [
   mkPage('self-drive-car-guwahati', 'rentals', 'AutoRental',
-    'Self Drive Car Rental Guwahati 2026 | XTSY Rentals', 'Rent self-drive cars in Guwahati for Meghalaya trips. SUVs, sedans, hatchbacks. Unlimited km, GPS included. Book via XTSY.',
-    'Self Drive Car Rental in Guwahati', 'Planning a road trip from Guwahati to Meghalaya? Rent a self-drive car from Guwahati with XTSY Rentals. Choose from SUVs, sedans, and hatchbacks with unlimited kilometers and 24/7 roadside assistance.',
+    'Self Drive Car Rental Guwahati 2026 | XTSY Rentals', `Self-drive cars from Guwahati for Meghalaya trips, from ${inrN(CAR_FROM)}/day. No km limit, free pickup at Guwahati Railway Station or Airport.`,
+    'Self Drive Car Rental in Guwahati', 'Planning a road trip from Guwahati to Meghalaya? Rent a self-drive car from Guwahati with XTSY Rentals. Choose from hatchbacks, SUVs and 7-seaters with no kilometre limit, free pickup at Guwahati Railway Station or Airport, and 24/7 roadside assistance.',
     [
-      { heading: 'Available Vehicles', content: 'Choose from our Guwahati fleet:', listItems: ['Maruti Swift/i20 — ₹1,500/day', 'Hyundai Creta — ₹2,500/day', 'Mahindra XUV700 — ₹3,500/day', 'Toyota Fortuner — ₹5,000/day', 'All vehicles include insurance & GPS'] },
-      { heading: 'Guwahati to Shillong Road Trip', content: 'The Guwahati-Shillong highway (NH6) is 98km and takes about 2.5-3 hours. Beautiful scenic drive through Nongpoh with pit stops at Umiam Lake. Our self-drive cars come with GPS navigation pre-loaded with Meghalaya routes.' },
-      { heading: 'Booking Process', content: 'Book online or via WhatsApp. Pick up from Guwahati Airport, Railway Station, or city center. Drop-off available in Shillong. One-way and round-trip options available.' },
+      { heading: 'Available Vehicles', content: 'The XTSY self-drive fleet (per day, no km limit, fuel extra):', listItems: carLines() },
+      { heading: 'Guwahati to Shillong Road Trip', content: 'The Guwahati-Shillong highway (NH6) is 98km and takes about 2.5-3 hours. Beautiful scenic drive through Nongpoh with pit stops at Umiam Lake.' },
+      { heading: 'Pickup, drop and terms', content: 'Book via WhatsApp and confirm the dates and vehicle with the desk.', listItems: [RENTAL_TERMS.pickup, RENTAL_TERMS.otherAreas, RENTAL_TERMS.km, RENTAL_TERMS.damage] },
     ],
     [
-      { question: 'Can I pick up in Guwahati and drop in Shillong?', answer: 'Yes! We offer one-way rentals from Guwahati to Shillong. Additional one-way fee of ₹1,000 applies.' },
+      { question: 'Can I pick up in Guwahati and drop in Shillong?', answer: `Pickup and drop are free at ${RENTAL_PICKUP_POINTS}. A drop in Shillong, Silchar or any other service area is charged; the desk quotes it when you book.` },
+      { question: 'Who pays for damage to the car?', answer: RENTAL_TERMS.damage },
       { question: 'Do I need a special license?', answer: 'A valid Indian driving license is sufficient. International visitors need an International Driving Permit (IDP).' },
     ],
     ['car-rental-shillong', 'car-rental-guwahati', 'premium-suv-rental-shillong'],
@@ -49,10 +54,11 @@ const transportPages: SEOPageData[] = [
   ),
 
   mkPage('car-rental-guwahati', 'rentals', 'AutoRental',
-    'Car Rental in Guwahati — Best Rates 2026 | XTSY', 'Rent cars in Guwahati for Meghalaya trips. Self-drive & chauffeur options. Airport pickup. SUVs from ₹2,500/day. Book with XTSY.',
-    'Car Rental in Guwahati', 'Need a car rental in Guwahati? XTSY offers both self-drive and chauffeur-driven cars for exploring Meghalaya and the Northeast. Airport pickup available.',
+    'Car Rental in Guwahati — Best Rates 2026 | XTSY', `Rent cars in Guwahati for Meghalaya trips. Self-drive or with a driver. Free pickup at Guwahati Railway Station or Airport. SUVs from ${SUV_FROM}/day.`,
+    'Car Rental in Guwahati', 'Need a car rental in Guwahati? XTSY offers self-drive cars, with a driver on request, for Meghalaya and Assam. Pickup and drop are free at Guwahati Railway Station or Guwahati Airport.',
     [
-      { heading: 'Rental Options', content: 'Flexible car rental solutions:', listItems: ['Self-drive: You drive, your schedule', 'Chauffeur-driven: Experienced local drivers', 'Airport/station pickup & drop', 'One-way Guwahati → Shillong available', 'Multi-day & weekly discounts'] },
+      { heading: 'Rental Options', content: 'Flexible car rental solutions:', listItems: ['Self-drive: you drive, your schedule', 'Driver on request: experienced local drivers', RENTAL_TERMS.pickup, RENTAL_TERMS.otherAreas, RENTAL_TERMS.km, RENTAL_TERMS.damage] },
+      { heading: 'Cars and daily rates', content: 'Per day, fuel extra:', listItems: carLines() },
       { heading: 'Popular Routes from Guwahati', content: 'Our cars are perfect for:', listItems: ['Guwahati → Shillong (98 km, 2.5 hrs)', 'Guwahati → Kaziranga (193 km, 4 hrs)', 'Guwahati → Tawang (via Tezpur, 12 hrs)', 'Guwahati → Meghalaya Circuit (5-7 days)'] },
     ],
     [
@@ -67,7 +73,7 @@ const transportPages: SEOPageData[] = [
     'Scooty Rental in Shillong — From ₹500/Day | XTSY', 'Rent a scooty in Shillong from ₹500/day. Honda Activa, TVS Jupiter available. Explore Shillong city at your own pace. Book via XTSY.',
     'Scooty Rental in Shillong', 'Explore Shillong on two wheels! Rent a scooty from XTSY and zip through the Scotland of the East at your own pace. Affordable daily rates, helmets included.',
     [
-      { heading: 'Scooty Options', content: 'Our two-wheeler fleet:', listItems: ['Honda Activa 125 — ₹500/day', 'TVS Jupiter — ₹500/day', 'Honda Dio — ₹450/day', 'Helmets (2) included free', 'No km limit within Shillong'] },
+      { heading: 'Scooty Options', content: 'Our two-wheeler fleet:', listItems: ['Honda Activa 125 — ₹500/day', 'TVS Jupiter — ₹500/day', 'Honda Dio — ₹450/day', 'Helmets (2) included free'] },
       { heading: 'Best Scooty Routes in Shillong', content: 'Perfect routes for scooty exploration:', listItems: ['Police Bazaar to Shillong Peak (8 km)', 'Elephant Falls loop (12 km)', 'Ward\'s Lake & Lady Hydari Park circuit', 'Umiam Lake scenic drive (15 km)', 'Laitlum Canyons day trip (25 km)'] },
     ],
     [
@@ -79,10 +85,11 @@ const transportPages: SEOPageData[] = [
   ),
 
   mkPage('suv-rental-shillong', 'rentals', 'AutoRental',
-    'SUV Rental in Shillong — 4x4 for Meghalaya | XTSY', 'Rent SUVs in Shillong for Meghalaya road trips. Creta, XUV700, Fortuner available. Self-drive & chauffeur. Book with XTSY Rentals.',
+    'SUV Rental in Shillong — 4x4 for Meghalaya | XTSY', `Rent an SUV for Meghalaya road trips: Punch, Venue, Urban Cruiser or Sonet, from ${SUV_FROM}/day. No km limit, free pickup in Guwahati.`,
     'SUV Rental in Shillong', 'Meghalaya\'s terrain demands a capable vehicle. Rent an SUV from XTSY for comfortable, safe travel through winding mountain roads, waterfalls, and remote villages.',
     [
-      { heading: 'SUV Fleet', content: 'Choose your adventure vehicle:', listItems: ['Hyundai Creta — ₹2,500/day', 'Mahindra XUV700 — ₹3,500/day', 'Toyota Fortuner — ₹5,000/day', 'Mahindra Thar (4x4) — ₹4,000/day', 'All SUVs: AC, power steering, GPS'] },
+      { heading: 'SUV Fleet', content: 'Per day, no km limit, fuel extra:', listItems: carLines((t) => /SUV/.test(t)) },
+      { heading: 'Pickup, drop and terms', content: 'How the rental works:', listItems: [RENTAL_TERMS.pickup, RENTAL_TERMS.otherAreas, RENTAL_TERMS.damage] },
       { heading: 'Why SUV for Meghalaya', content: 'Meghalaya roads can be challenging with hairpin bends, steep descents, and occasional unpaved stretches. An SUV provides:', listItems: ['Higher ground clearance for rural roads', 'Better handling on wet mountain roads', 'Comfortable seating for 5-7 passengers', 'Boot space for luggage & gear'] },
     ],
     [
@@ -110,12 +117,12 @@ const transportPages: SEOPageData[] = [
     'Guwahati to Shillong — Transport Guide 2026 | XTSY', 'Complete guide: Guwahati to Shillong by taxi, bus, self-drive. Compare prices, timings & best options. Book transfers via XTSY.',
     'Guwahati to Shillong Transport Guide', 'Planning your journey from Guwahati to Shillong? Here\'s your complete transport guide with all options — shared taxis, private cabs, buses, and self-drive cars.',
     [
-      { heading: 'Transport Options Compared', content: 'Choose the best way to travel:', listItems: ['Shared Taxi (Sumo/Xylo) — ₹500/person, 2.5 hrs', 'Private Taxi — ₹2,500-3,500, 2.5 hrs', 'ASTC Bus — ₹200, 3.5 hrs', 'Self-Drive Car Rental — ₹1,500-3,500/day', 'Helicopter (seasonal) — ₹3,500, 30 min'] },
+      { heading: 'Transport Options Compared', content: 'Choose the best way to travel:', listItems: ['Shared Taxi (Sumo/Xylo) — ₹500/person, 2.5 hrs', 'Private Taxi — ₹2,500-3,500, 2.5 hrs', 'ASTC Bus — ₹200, 3.5 hrs', `XTSY self-drive car — ${CAR_RANGE}, free pickup at Guwahati Railway Station or Airport`, 'Helicopter (seasonal) — ₹3,500, 30 min'] },
       { heading: 'Route & Stops', content: 'The Guwahati-Shillong highway (NH6) passes through Nongpoh. Key stops:', listItems: ['Umiam Lake viewpoint — km 78', 'Nongpoh town — food & fuel stop', 'Barapani — Umiam Lake boating', 'Total distance: 98 km, mostly uphill'] },
       { heading: 'From Other Cities', content: 'Reaching Shillong from other Northeast cities:', listItems: ['Siliguri: 430 km, 10-12 hrs by road', 'Dimapur: 340 km, 8-9 hrs', 'Kohima: 370 km, 9-10 hrs', 'Tawang: 680 km, 16-18 hrs (via Guwahati)'] },
     ],
     [
-      { question: 'How to reach Shillong from Guwahati Airport?', answer: 'Take a prepaid taxi (₹2,500-3,000) or walk to Khanapara for shared taxis (₹500). Pre-book a self-drive car for maximum flexibility.' },
+      { question: 'How to reach Shillong from Guwahati Airport?', answer: 'Take a prepaid taxi (₹2,500-3,000) or walk to Khanapara for shared taxis (₹500). Or pre-book an XTSY self-drive car and pick it up free at the airport.' },
       { question: 'Is the road from Guwahati to Shillong safe?', answer: 'Yes, NH6 is well-maintained. The drive is scenic with gentle curves. Avoid night driving due to fog and narrow stretches.' },
     ],
     ['self-drive-car-guwahati', 'car-rental-guwahati', 'car-rental-shillong'],
@@ -123,14 +130,15 @@ const transportPages: SEOPageData[] = [
   ),
 
   mkPage('car-booking-shillong', 'rentals', 'AutoRental',
-    'Car Booking Shillong — Instant Online | XTSY Rentals', 'Book cars online in Shillong. Self-drive & chauffeur. Instant confirmation via WhatsApp. SUVs, sedans from ₹1,200/day.',
+    'Car Booking Shillong — Instant Online | XTSY Rentals', `Book a self-drive car for Shillong and Meghalaya from ${inrN(CAR_FROM)}/day. No km limit, free pickup at Guwahati Railway Station or Airport.`,
     'Car Booking in Shillong', 'Book a car in Shillong instantly with XTSY Rentals. Choose from self-drive or chauffeur-driven vehicles. Instant confirmation and 24/7 support.',
     [
       { heading: 'How to Book', content: 'Simple 3-step booking:', listItems: ['Choose vehicle type & dates', 'Send booking request via WhatsApp', 'Get instant confirmation & pickup details'] },
+      { heading: 'Pickup, drop and terms', content: 'How the rental works:', listItems: [RENTAL_TERMS.pickup, RENTAL_TERMS.otherAreas, RENTAL_TERMS.km, RENTAL_TERMS.damage] },
       { heading: 'Why Book with XTSY', content: 'Advantages of booking through us:', listItems: ['No middlemen — direct pricing', 'Well-maintained, sanitized vehicles', '24/7 roadside assistance', 'Local driver option for mountain roads'] },
     ],
     [
-      { question: 'Can I book a car for a one-way trip?', answer: 'Yes! We offer one-way rentals between Guwahati, Shillong, Cherrapunji, and Dawki. One-way charges apply.' },
+      { question: 'Where do I pick up the car?', answer: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
     ],
     ['car-rental-shillong', 'self-drive-car-shillong', 'budget-car-rental-shillong'],
     ['car booking shillong', 'car hire shillong', 'book car online shillong', 'rent car shillong']

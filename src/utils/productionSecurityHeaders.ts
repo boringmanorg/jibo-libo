@@ -151,16 +151,3 @@ export const secureCorsHeaders = {
   'Access-Control-Max-Age': '86400',
   'Vary': 'Origin, Authorization'
 };
-/**
- * Pages still read live signals from Lovable Cloud (Supabase), so connect-src allows it.
- * (The /admin console that first needed this was deleted on 3 Dec 2026.)
- */
-export const ADMIN_CONNECT_SOURCES = ['https://*.supabase.co', 'wss://*.supabase.co'];
-
-export function withAdminConnectSources(csp: string): string {
-  return csp.replace(/connect-src ([^;]*)/, (_m, list: string) => {
-    const have = new Set(list.split(/\s+/));
-    const extra = ADMIN_CONNECT_SOURCES.filter((s) => !have.has(s));
-    return `connect-src ${[list.trim(), ...extra].join(' ')}`;
-  });
-}

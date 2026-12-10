@@ -165,8 +165,8 @@ const STEP_ONE_PROMOS: Promo[] = [
   },
   {
     kicker: 'Self-drive', title: 'Drive Meghalaya yourself', img: IMG.laitlum,
-    line: 'Self-drive cars for Assam and Meghalaya, fully insured with 24/7 roadside support. Driver on request.',
-    price: `From ${inr(CAR_FROM)} a day, 400 km included`, cta: 'See cars', to: '/tours/xtsy-rentals',
+    line: 'Self-drive cars for Assam and Meghalaya, picked up free at Guwahati Railway Station or Airport, with 24/7 roadside support. Driver on request.',
+    price: `From ${inr(CAR_FROM)} a day, no km limit`, cta: 'See cars', to: '/tours/xtsy-rentals',
   },
 ];
 

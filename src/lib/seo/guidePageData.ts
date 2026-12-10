@@ -22,6 +22,7 @@ import { CLUSTERS } from '@/lib/travel/places';
 import { travel, pointOfHub, pointOfPlace, type Point } from '@/lib/travel/routing';
 import { heroPhotoFits } from '@/data/heroPhotoFit';
 import { placePhotoFor } from '@/data/placePhotos';
+import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
 
 export interface GuideTransit {
   placeId: string;
@@ -37,6 +38,8 @@ const TRANSIT_ORIGINS: Point[] = [pointOfHub('xtsy'), pointOfHub('shillong'), po
 
 /** Planning-estimate transit table for the guide's main place (same estimates as the trip assistant). */
 function transitFor(page: Parameters<typeof placesOf>[0]): GuideTransit | null {
+  // This is an intercity route, not a visit to the first place-name match (Guwahati).
+  if (page.slug === GUWAHATI_TEZPUR.slug) return null;
   const p = placesOf(page)[0];
   if (!p) return null;
   const c = CLUSTERS[p.cluster];
@@ -86,6 +89,8 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
   let hero = model.hero;
   const own = /\/img\/o\/(xtsy-|shnonpedeng-)/.test(hero.src);
   let showHero = heroPhotoFits(`/guides/${page.slug}`, hero.src);
+  // Nepal and Bhutan guides never show a Northeast stand-in photo (10 Dec 2026).
+  if (page.category === 'international') showHero = false;
   if (!(own && showHero) && page.category !== 'rentals') {
     const place = placePhotoFor(page.h1);
     if (place && heroPhotoFits(`/guides/${page.slug}`, place.src)) {
@@ -124,10 +129,20 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     beyond: goesBeyondShillong(page),
     updated: SEO_CONTENT_UPDATED,
     related: getRelatedPages(page.slug).filter((p) => isIndexableSEOSlug(p.slug, p)).map((p) => ({ slug: p.slug, h1: p.h1 })),
-    sameCat: getPagesByCategory(page.category).filter((p) => p.slug !== page.slug && isIndexableSEOSlug(p.slug, p)).slice(0, 9).map((p) => ({ slug: p.slug, h1: p.h1 })),
+    // The 9 pages that follow this one in its category, wrapping round: every guide gets links from
+    // its 9 neighbours instead of the same first 9 pages getting all of them (GSC, 10 Dec 2026:
+    // many guides were linked only from /guides and sat in "Discovered - not indexed").
+    sameCat: ringAfter(getPagesByCategory(page.category).filter((p) => isIndexableSEOSlug(p.slug, p)), page.slug, 9).map((p) => ({ slug: p.slug, h1: p.h1 })),
     transit: transitFor(page),
     wheel: getWheelLinks(page.slug).filter((l) => !serviceCoverageReason({ slug: l.slug })).map((l) => ({ slug: l.slug, label: l.label })),
   };
+}
+
+/** The n items after `slug` in `list`, wrapping round (excludes the page itself). */
+export function ringAfter<T extends { slug: string }>(list: T[], slug: string, n: number): T[] {
+  const i = list.findIndex((p) => p.slug === slug);
+  const rest = i < 0 ? list : [...list.slice(i + 1), ...list.slice(0, i)];
+  return rest.filter((p) => p.slug !== slug).slice(0, n);
 }
 
 // ---------- A–Z directory (/guides) ----------

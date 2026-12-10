@@ -1,15 +1,11 @@
-import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { getAdminAuthConfig } from '@/admin/adminAuthConfig.functions';
+import type { SupabaseClient } from '@supabase/supabase-js';
 
-/** Notification-only client: no sessions, identifiers, table reads or writes. */
-export async function createSheetDoorbellClient() {
-  const config = await getAdminAuthConfig();
-  if ('error' in config) throw new Error(config.error);
-  const url = import.meta.env.VITE_SUPABASE_URL || config.url;
-  const key = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY || config.publishableKey;
-  return createClient(url, key, {
-    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
-  });
+/**
+ * The site runs without a database (owner, 8 Dec 2026): no notification client is created,
+ * so the browser never opens a connection to the backend. Returns null.
+ */
+export async function createSheetDoorbellClient(): Promise<Pick<SupabaseClient, 'channel' | 'removeChannel'> | null> {
+  return null;
 }
 
 export function subscribeSheetDoorbell(client: Pick<SupabaseClient, 'channel' | 'removeChannel'>, onRing: () => void) {

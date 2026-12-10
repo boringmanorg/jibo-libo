@@ -52,7 +52,11 @@ describe('no retired prices or all-inclusive room wording', () => {
   files.push('public/llms.txt', 'public/llms-full.txt');
 
   it('old room prices ₹399 / ₹499 / ₹599 / ₹2,399 are gone', () => {
-    const hits = files.flatMap((f) => (readFileSync(f, 'utf8').match(/(₹|\\u20b9)(399|499|599|2,?399)\b/g) ?? []).map((m) => `${f}: ${m}`));
+    // A retired figure that ZimmerStack charges again (smart pricing) is no longer retired.
+    const live = new Set(Object.keys(ENGINE_ROOM_ID).map((id) => String(publicRate(id))));
+    const retired = ['399', '499', '599', '2,?399'].filter((v) => !live.has(v.replace(',?', '')));
+    const rx = new RegExp(`(₹|\\\\u20b9)(${retired.join('|')})\\b`, 'g');
+    const hits = retired.length ? files.flatMap((f) => (readFileSync(f, 'utf8').match(rx) ?? []).map((m) => `${f}: ${m}`)) : [];
     expect(hits).toEqual([]);
   });
 

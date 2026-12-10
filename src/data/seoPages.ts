@@ -1,6 +1,8 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { NE_ITINERARY_NEW_PAGES } from './neItineraries';
+import { NEW_SHILLONG_NEW_PAGES } from './newShillong';
+import { NEPAL_BHUTAN_NEW_PAGES } from './nepalBhutan';
 import { EXPANSION_SEO_PAGES } from './seoPagesExpansion';
 import { publicRate } from './publicRates';
 const inr = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
@@ -24,7 +26,7 @@ export type SEOPageCategory =
   | 'rentals' | 'tours' | 'travel-guides' | 'destinations' | 'attractions'
   | 'itineraries' | 'activities' | 'hospitals' | 'restaurants' | 'weddings'
   | 'transport' | 'competitor-capture' | 'food-dining' | 'seasonal' | 'events' | 'travel-agency'
-  | 'group-tours' | 'corporate' | 'workation' | 'themed-trips' | 'road-bike-trips';
+  | 'group-tours' | 'corporate' | 'workation' | 'themed-trips' | 'road-bike-trips' | 'international';
 
 export type SchemaType = 
   | 'LodgingBusiness' | 'Hostel' | 'Hotel' | 'TouristAttraction' 
@@ -285,7 +287,7 @@ const hotelPages: SEOPageData[] = [
       { heading: 'Amenities for Hospital Visitors', content: 'We understand the needs of hospital visitors. XTSY offers quiet rooms, flexible check-in times, meal service, WiFi for staying connected, and a supportive staff.' },
     ],
     [
-      { question: 'How far is XTSY from NEIGRIHMS?', answer: 'XTSY is approximately 4 km from NEIGRIHMS, about a 10-minute auto-rickshaw ride costing ₹60-80.' },
+      { question: 'How far is XTSY from NEIGRIHMS?', answer: 'XTSY is 2.2 km by road from NEIGRIHMS.' },
       { question: 'Do you offer discounts for long stays?', answer: 'Yes, we offer weekly and monthly discounts for patients\' attendants. Please contact us for special rates.' },
     ],
     ['guest-house-neigrihms-shillong', 'lodge-neigrihms-shillong', 'homestay-neigrihms-shillong'],
@@ -1231,7 +1233,7 @@ const dedupeH1 = (pages: SEOPageData[]): SEOPageData[] => {
 
 export const ALL_SEO_PAGES: SEOPageData[] = dedupeH1(
   enforceBrandFacts(
-    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES])
+    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES])
   ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)) })).map((page) => {
     if (page.category !== 'restaurants' && page.category !== 'food-dining') return normalizeSEOPage(page);
     const clean = (text: string) => removeExcludedCuisine(text);

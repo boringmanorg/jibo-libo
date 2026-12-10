@@ -1,6 +1,6 @@
 /** SEO audit of 4 Dec 2026, fixes 1–4. */
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { guidePath } from '@/lib/guidePath';
 import { resolveLinkTarget } from '@/data/linkTargets';
 import { buildRouteHead } from '@/lib/seo-head';
@@ -105,9 +105,11 @@ describe('workation amenities are the confirmed ones', () => {
 });
 
 describe('no other hostels are named on the site', () => {
+  // Owner, 5 Dec 2026: Zostel Shillong may be named as a distance landmark in the New Shillong guide, never in a comparison page.
   it('has no Zion, Zostel, Isabella or Stargaze Hostel page, mention or sitemap entry; old addresses redirect (owner, 4 Dec 2026)', async () => {
     for (const f of ['src/data/seoPagesExpansion.ts', 'src/data/seoPagesOverridesBottom50.ts', 'public/sitemap-hostel.xml', 'public/search-pages.json', 'public/seo-slim-map.json', 'scripts/generateSEOInlineScript.ts', 'scripts/generate-sitemaps.ts']) {
-      expect(readFileSync(f, 'utf8'), f).not.toMatch(/zion|zostel|isabella|stargaze[ -]hostel/i);
+      // The hostel-near-zostel-shillong distance page (owner, 5 Dec 2026) is the one allowed mention.
+      expect(readFileSync(f, 'utf8').replace(/"[^"]*(?:Zostel Shillong|zostel-shillong)[^"]*"/g, '').replace(/hostel-near-zostel-shillong/g, ''), f).not.toMatch(/zion|zostel|isabella|stargaze[ -]hostel/i);
     }
     const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
     for (const slug of ['zion-backpackers-vs-xtsy', 'isabella-hostel-vs-xtsy', 'stargaze-hostel-vs-xtsy']) {
@@ -223,6 +225,11 @@ describe('no founder or director is named; XTSY Ventures is the brand owner and 
     expect(OPERATING_MODEL).toMatch(/TAB Bistro by XTSY/);
     expect(readFileSync('src/routes/(company)/about/xtsy-facts.tsx', 'utf8')).not.toMatch(/founder:/);
   });
+
+  it('footer does not carry the operating-model line (owner, 5 Dec 2026)', () => {
+    const footer = readFileSync('src/components/v2/SiteFooter.tsx', 'utf8');
+    expect(footer).not.toMatch(/commission-based|Travel by XTSY/);
+  });
 });
 
 describe('robots.txt keeps private paths closed to every indexing crawler (owner, 5 Dec 2026)', () => {
@@ -268,5 +275,72 @@ describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026
     expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/stays');
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     expect(ALL_SEO_PAGES.filter((p) => /homestay/.test(p.slug)).map((p) => p.slug)).toEqual([]);
+  });
+});
+
+describe('New Shillong cluster (owner, 5 Dec 2026)', () => {
+  it('builds every page from a sourced place record, with no homestay offer and honest distances', async () => {
+    const { NEW_SHILLONG_PAGES, NS_PLACES } = await import('@/data/newShillong');
+    const { findSEOPage } = await import('@/data/seoPages');
+    for (const p of NS_PLACES) expect(p.sources.length, p.id).toBeGreaterThan(0);
+    for (const n of NEW_SHILLONG_PAGES) {
+      const p = findSEOPage(n.slug)!;
+      expect(p, n.slug).toBeTruthy();
+      expect(p.title.length, n.slug).toBeLessThanOrEqual(60);
+      expect(p.metaDescription.length, n.slug).toBeLessThanOrEqual(160);
+      expect(JSON.stringify(n), n.slug).not.toMatch(/homestay|budget|from XTSY to/i);
+    }
+    expect(JSON.stringify(findSEOPage('restaurant-near-mlcu-shillong'))).not.toMatch(/MLCU, New Shillong Township/);
+  });
+});
+
+describe('private rooms near New Shillong places (owner, 5 Dec 2026)', () => {
+  it('has a rooms page per place that never calls XTSY a homestay or guest house', async () => {
+    const { ROOMS_PAGES } = await import('@/data/newShillong');
+    const { findSEOPage } = await import('@/data/seoPages');
+    expect(ROOMS_PAGES.length).toBeGreaterThanOrEqual(14);
+    for (const n of ROOMS_PAGES) {
+      const p = findSEOPage(n.slug)!;
+      expect(p, n.slug).toBeTruthy();
+      expect(p.title.length, n.slug).toBeLessThanOrEqual(60);
+      expect(p.metaDescription.length, n.slug).toBeLessThanOrEqual(160);
+      expect(JSON.stringify(n), n.slug).not.toMatch(/home ?stay|guest ?house|budget/i);
+    }
+    expect(ROOMS_PAGES.some((p) => /zostel/.test(p.slug))).toBe(false);
+  });
+});
+
+describe('XTSY Rentals terms (owner, 5 Dec 2026)', () => {
+  it('free Guwahati pickup, charged elsewhere, no km limit, damage borne by guest; no stale claims', async () => {
+    const { ALL_SEO_PAGES } = await import('@/data/seoPages');
+    const page = readFileSync('src/pages/v2/RentalsV2.tsx', 'utf8');
+    expect(page).not.toMatch(/400 ?km|extra km|Fully insured|Free delivery|doorstep|Pickup: New Shillong/);
+    expect(readFileSync('src/data/rentalTerms.ts', 'utf8')).toMatch(/Guwahati Railway Station or Guwahati Airport/);
+    for (const slug of ['self-drive-car-guwahati', 'car-rental-guwahati', 'suv-rental-shillong', 'car-booking-shillong']) {
+      const txt = JSON.stringify(ALL_SEO_PAGES.find((p) => p.slug === slug));
+      expect(txt, slug).not.toMatch(/Creta|XUV700|Fortuner|Thar|one-way fee|GPS|₹1,200\/day|400 ?km/);
+      expect(txt, slug).toMatch(/Guwahati Railway Station/);
+    }
+  });
+});
+
+describe('Indexing fixes (GSC, 10 Dec 2026)', () => {
+  it('Sikkim pages are out of every sitemap and not indexable', async () => {
+    const { isIndexableSEOSlug } = await import('@/data/seoIndexPolicy');
+    for (const f of readdirSync('public').filter((n) => /^sitemap-.*\.xml$/.test(n))) {
+      expect(readFileSync(`public/${f}`, 'utf8'), f).not.toMatch(/sikkim|gangtok|pelling/);
+    }
+    expect(isIndexableSEOSlug('sikkim-tour-packages')).toBe(false);
+    expect(isIndexableSEOSlug('meghalaya-in-december')).toBe(true);
+  });
+  it('category links rotate, so each guide is linked from its neighbours', async () => {
+    const { ringAfter } = await import('@/lib/seo/guidePageData');
+    const list = ['a', 'b', 'c', 'd'].map((slug) => ({ slug }));
+    expect(ringAfter(list, 'c', 2).map((p) => p.slug)).toEqual(['d', 'a']);
+  });
+  it('the recrawl list holds only old addresses, never a sitemap page', () => {
+    const recrawl = readFileSync('public/redirects-recrawl.xml', 'utf8');
+    expect(recrawl).not.toMatch(/xtsy\.one\/guides\//);
+    expect(readFileSync('public/sitemap_index.xml', 'utf8')).not.toMatch(/redirects-recrawl/);
   });
 });

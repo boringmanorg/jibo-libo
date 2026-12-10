@@ -1,5 +1,15 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Vendor requests and floating UI — 9 December 2026
+- [x] Group browser vendors without pulling unrelated lazy pages into startup.
+- [x] Defer floating WhatsApp until after load or interaction; load booking-policy dialog on demand while preserving first-click interception.
+- [x] Verified booking navigation, first-click policy interception, consent persistence and floating WhatsApp at 390/885/1440px; 24 focused checks pass with no browser errors or overflow.
+- [ ] Confirm the automatic production build and reduced upfront script requests.
+
+## Guwahati–Tezpur guide correction — 6 December 2026
+- [x] Verify the city-to-city road estimate, replace the origin-attraction distance panel, and correct the opening and complete Google description; preserve `/guides/guwahati-to-tezpur`.
+- [x] 152 targeted checks passed; phone/laptop browser checks confirm HTTP 200, corrected facts and metadata, no overflow or page errors. Not published; live changes require publishing.
+
 ## Existing ranking alerts — 4 December 2026
 - [x] Flag sustained declines only after 3 consecutive Monday falls; keep existing alerts, no new SEO page or schedule. Five focused rule checks pass.
 - [ ] Deploy the updated existing tracker and verify a real alert; deployment and history read are blocked because the backend is paused. Left it paused; no new schedule or external messages activated.
@@ -226,3 +236,15 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 - [x] Check-in page: fetch paid booking by mobile + DOB (no OTP), then selfie + Aadhaar per guest
 - [x] Folio redesign around arrival/check-in workflow; add/remove group guests
 - [ ] Publish (only after all v2 items above are done — owner decision)
+
+## Database decoupling — 8 December 2026
+- [x] Step 1: service client always returns null (no backend credentials read).
+- [x] Step 2: sheet notification listener switched off; no browser connection to the backend.
+- [x] Step 3: page security policy no longer allows any backend origin.
+- [ ] Step 4 (owner, in the Lovable editor, after the 17 Dec 2026 renewal): Wake up the database, then More → Database → Manage → Settings → Remove database. Cannot be done or scheduled from code.
+
+## Faster first view — 8 December 2026
+- [x] Pages carry only the styles they use (full sheet follows after load or first interaction).
+- [x] 28 more of the most visited pages are built at publish (38 in total); failing shared page store no longer retried.
+- [x] Startup script: validation library and pop-up message code moved out; logo no longer requested ahead of the main photo.
+- [ ] After the next publish, wait 7 days, then re-read visitor speed measurements (LCP, FCP, TTFB at the 75th percentile) and compare with 1–8 Dec: TTFB 2.0 s, FCP 3.7 s, LCP 3.7 s. Needs an owner request; nothing runs on its own.
