@@ -52,52 +52,13 @@ const UAS: Record<string, string> = {
 const PAGES = ['/', '/guides/meghalaya-travel-guide', '/destinations/meghalaya/cherrapunji/nohkalikai-falls', '/stays/best-hostel-in-shillong', '/guides/nepal-trip-from-india'];
 
 async function main() {
-  // 1. Wikipedia monthly pageviews (demand trend proxy): Dec 2024 .. Nov 2026.
-  for (const art of WIKI) {
-    const r = await fetch(`https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/${encodeURIComponent(art)}/monthly/20241201/20261130`, { headers: { 'user-agent': 'xtsy-ci/1.0 (ci@xtsy.one)' } });
-    const j = r.ok ? await r.json() as any : { items: [] };
-    console.log('WIKI', art, r.status, (j.items ?? []).map((x: any) => `${x.timestamp.slice(0, 6)}:${x.views}`).join(','));
-  }
-  // 2. Can search and AI crawlers fetch the live site?
-  for (const p of ['/robots.txt', '/llms.txt', '/llms-full.txt', '/sitemap_index.xml']) {
-    const r = await fetch(`https://xtsy.one${p}`, { headers: { 'user-agent': UAS.browser } });
+  // THROWAWAY: is the latest build live?
+  const paths = ['/guides/christmas-in-shillong', '/guides/meghalaya-permit-for-tourists', '/guides/kathmandu-to-pokhara', '/guides/nepal-trip-from-india', '/guides/private-rooms-in-shillong', '/guides/nohkalikai-falls-guide', '/guides/scooty-rental-shillong', '/about'];
+  for (const p of paths) {
+    const r = await fetch(`https://xtsy.one${p}`, { redirect: 'manual', headers: { 'user-agent': 'Mozilla/5.0 xtsy-ci' } });
     const t = await r.text();
-    console.log('FILE', p, r.status, t.length);
-    if (p === '/robots.txt') for (const l of t.split('\n')) console.log('ROBOTS', l);
-    if (p === '/llms.txt') console.log('LLMS_HEAD', JSON.stringify(t.slice(0, 1500)));
+    console.log('LIVE', p, r.status, r.headers.get('location') ?? '-', (t.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? '-', t.includes('biggest') ? 'HAS-biggest' : '');
   }
-  for (const [name, ua] of Object.entries(UAS)) for (const p of PAGES) {
-    try {
-      const r = await fetch(`https://xtsy.one${p}`, { headers: { 'user-agent': ua, accept: 'text/html' }, redirect: 'manual' });
-      const t = await r.text();
-      const ld = (t.match(/application\/ld\+json/g) ?? []).length;
-      const types = [...new Set([...t.matchAll(/"@type":\s*"([A-Za-z]+)"/g)].map((m) => m[1]))].join('/');
-      const h1 = (t.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) ?? [])[1]?.replace(/<[^>]+>/g, '').slice(0, 60);
-      console.log('UA', name, p, r.status, t.length, `ld=${ld}`, `types=${types}`, `robots=${(t.match(/<meta name="robots" content="([^"]+)"/) ?? [])[1] ?? '-'}`, `xrt=${r.headers.get('x-robots-tag') ?? '-'}`, `cf=${r.headers.get('cf-mitigated') ?? '-'}`, `h1=${h1 ?? '-'}`);
-    } catch (e) { console.log('UA', name, p, 'ERR', String(e)); }
-  }
-
-  const raw = process.env.GSC_SERVICE_ACCOUNT_JSON;
-  if (!raw) { console.log('GSC_SERVICE_ACCOUNT_JSON not set'); return; }
-  const t = await token(JSON.parse(raw));
-  const auth = { Authorization: `Bearer ${t}`, 'Content-Type': 'application/json' };
-  const site = encodeURIComponent(SITE);
-  const d = (n: number) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
-  const q = async (tag: string, body: Record<string, unknown>) => {
-    const r = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, { method: 'POST', headers: auth, body: JSON.stringify({ rowLimit: 5000, dataState: 'all', ...body }) });
-    const j = await r.json() as any;
-    if (j.error) console.log('ERR', tag, JSON.stringify(j.error));
-    for (const row of j.rows ?? []) console.log(tag, row.keys.join(' | '), '|', row.clicks, row.impressions, row.position.toFixed(1));
-  };
-  // READ-ONLY Search Analytics. Last 28 days vs the 28 before.
-  await q('Q28', { startDate: d(30), endDate: d(3), dimensions: ['query'] });
-  await q('QPREV', { startDate: d(58), endDate: d(31), dimensions: ['query'] });
-  await q('P28', { startDate: d(30), endDate: d(3), dimensions: ['page'] });
-  await q('PPREV', { startDate: d(58), endDate: d(31), dimensions: ['page'] });
-  await q('QP90', { startDate: d(93), endDate: d(3), dimensions: ['query', 'page'] });
-  await q('APPEAR', { startDate: d(93), endDate: d(3), dimensions: ['searchAppearance'] });
-  await q('COUNTRY', { startDate: d(30), endDate: d(3), dimensions: ['country'], rowLimit: 15 });
-  await q('WEEK', { startDate: d(120), endDate: d(3), dimensions: ['date'] });
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
