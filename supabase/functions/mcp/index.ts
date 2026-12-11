@@ -2457,7 +2457,7 @@ var HOSTEL_INFO = {
     {
       name: "XTSY Travellers Hostel",
       tagline: "Northeast India's Best Budget Accommodation",
-      about: "India's biggest backpacker hostel in Northeast India \u2014 NEITA 2025-recognised, female-safe, 24/7 check-in."
+      about: "NEITA 2025-nominated backpacker hostel in New Shillong Township \u2014 female-safe, 24/7 check-in."
     },
     {
       name: "Experience by XTSY (XTSY 270\xB0)",

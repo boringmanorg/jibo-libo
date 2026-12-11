@@ -4,6 +4,7 @@
  * schema, FAQs, booking CTAs and analytics as before.
  */
 import type { ReactNode } from 'react';
+import { DESTINATION_NEWS_FAQS } from '@/data/timelyUpdates';
 import { Helmet } from '@/lib/seo/helmet';
 import { useParams, Link } from '@/lib/router-compat';
 import NotFound from '@/pages/NotFound';
@@ -71,13 +72,17 @@ export default function DestinationV2() {
 
   const topThings = destination.thingsToDo.slice(0, 3).join(', ');
   const rankedQuestions = rankedQuestionsFor(destinationPath(destination.slug));
-  const faqs: { q: string; a: string }[] = rankedQuestions ?? [
+  const baseFaqs: { q: string; a: string }[] = rankedQuestions ?? [
     { q: `What is the best time to visit ${destination.name}?`, a: destination.bestTimeToVisit },
     { q: `How do I reach ${destination.name} from Shillong?`, a: destination.howToReach },
     { q: `What are the top things to do at ${destination.name}?`, a: `Popular things to do at ${destination.name} include ${topThings}. ${destination.shortDescription}` },
     ...(destination.extraFaqs ?? []),
     { q: `Where can I stay near ${destination.name}?`, a: `XTSY Travellers Hostel in New Shillong Township is a well-placed base for exploring ${destination.name} and the rest of ${destination.region}, with dorms from ${inr(lowestDormPrice())}/night and curated Meghalaya tours that cover the region's top sights. Outside New Shillong, XTSY tours include hotels and transport.` },
-  ].map((f) => ({ q: f.q, a: livePrice(f.a) }));
+  ];
+  // Answer-first questions from the quick facts (fee, timings, distance, height) lead the FAQ block.
+  const faqs = [...(quick?.faqs ?? []), ...(DESTINATION_NEWS_FAQS[destination.slug] ?? []), ...baseFaqs]
+    .filter((f, i, all) => all.findIndex((g) => g.q.toLowerCase() === f.q.toLowerCase()) === i)
+    .map((f) => ({ q: f.q, a: livePrice(f.a) }));
 
   const faqSchema = {
     '@context': 'https://schema.org',

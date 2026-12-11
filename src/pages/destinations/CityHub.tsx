@@ -116,10 +116,21 @@ const CityHub = () => {
             </section>
           )}
 
+          {guide?.seeAndDo && (
+            <section className="mt-14 max-w-3xl" aria-labelledby="city-see">
+              <h2 id="city-see" className="text-2xl font-semibold mb-5">Things to see and do in {short}</h2>
+              <ul className="flex flex-col gap-4 list-none p-0">
+                {guide.seeAndDo.map((x) => (
+                  <li key={x.name}><h3 className="font-semibold mb-1">{x.name}</h3><p className="text-muted-foreground m-0">{x.detail}</p></li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           <section className="mt-14 max-w-3xl" aria-labelledby="city-faq">
             <h2 id="city-faq" className="text-2xl font-semibold mb-5">Plan your visit to {city.name}</h2>
             <div className="flex flex-col gap-5">
-              {cityFaqs(state.slug, state.name, city.name).map((f) => (
+              {[...(guide?.faqs ?? []), ...cityFaqs(state.slug, state.name, city.name)].map((f) => (
                 <div key={f.q}>
                   <h3 className="font-semibold mb-1.5">{f.q}</h3>
                   <p className="text-muted-foreground">{f.a}</p>

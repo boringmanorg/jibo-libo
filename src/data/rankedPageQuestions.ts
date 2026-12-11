@@ -3,6 +3,9 @@
  * Answers are grounded in the corresponding page and shared policy sources.
  */
 import { BISTRO_HOURS_SENTENCE, BISTRO_LUNCH_DETAILS } from './tabBistroHours';
+import { publicRate } from './publicRates';
+const dormRate = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
+import { NONGJRONG_SUNRISE } from './destinationQuickFacts';
 import { PANORAMA_STAY_ONLY } from './panoramaPricing';
 import { TRANSPORT_QUESTIONS } from './meghalayaTransportReference';
 
@@ -72,7 +75,9 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'What details are needed for a wedding quote?', a: 'Share your dates, guest count, event schedule, catering preferences, accommodation needs and décor requirements. Larger or multi-day celebrations are quoted around the plan rather than given an automatic fixed price.' },
   ],
   '/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint': [
-    { q: 'When should I arrive at Nongjrong for sunrise?', a: 'Arrive before dawn and plan an early departure from Shillong; the guide allows about two hours by road. Carry warm clothes because mornings can be cold.' },
+    { q: 'What time is sunrise at Nongjrong?', a: `Mid-month sunrise at Nongjrong (IST): ${NONGJRONG_SUNRISE.map(([m, t]) => `${m} ${t}`).join(', ')}. The sky starts to glow about 25 minutes earlier, so be on the hilltop by then.` },
+    { q: 'When should I arrive at Nongjrong for sunrise?', a: 'Be on the hilltop 30 minutes before sunrise. Nongjrong is about 60 km and 2 hours from Shillong, so in November–February leave XTSY in New Shillong around 3:30 AM. Carry warm clothes: mornings are cold.' },
+    { q: 'Which is the best sunrise point near Shillong?', a: 'Nongjrong, about 60 km from Shillong, for a sea of clouds over the valley (most likely November to February, never guaranteed). Closer to the city, Laitlum Canyons is good at first light. Shillong Peak is inside an Air Force area with ID checks, so check access before planning a sunrise there.' },
     { q: 'When is Nongjrong’s sea of clouds most likely?', a: 'The guide recommends November to February for dramatic sea-of-clouds sunrises. Clouds and sunrise visibility are weather-dependent, not guaranteed.' },
     { q: 'What can I do at Nongjrong?', a: 'The guide highlights sunrise photography, sea-of-clouds viewing and village exploration. Check weather and transport before the early-morning trip.' },
   ],
@@ -97,6 +102,9 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'Where is merchandise pickup planned?', a: 'The page lists pickup at XTSY Travellers Hostel or TAB Bistro by XTSY on Mawdiangdiang Road, New Shillong Township. Confirm ordering and pickup availability when the item launches.' },
   ],
   '/guides/shillong-dormitory': [
+    { q: 'How much is a dormitory bed in Shillong?', a: `At XTSY Travellers Hostel in New Shillong: ${dormRate('8-bed-mixed-dorm')} a night in the 8-bed mixed dorm, ${dormRate('6-bed-standard-dorm')} in the 6-bed standard dorm (no lockers), ${dormRate('6-bed-mixed-dorm')} in the 6-bed mixed dorm and ${dormRate('4-bed-female-only-dorm')} in the 4-bed women-only dorm. Rates follow the live booking page and exclude breakfast.` },
+    { q: 'Is there a women-only dormitory in Shillong?', a: `Yes. XTSY has a 4-bed women-only dorm at ${dormRate('4-bed-female-only-dorm')} a night, with lockers, reading lights and charging points.` },
+    { q: 'Is the dormitory near Police Bazaar?', a: 'No. XTSY is in New Shillong Township, about 12 km from Police Bazaar, near IIM Shillong and NIFT. The desk can arrange a cab into the city.' },
     { q: 'Does XTSY have a four-bed mixed dorm?', a: 'No. The four-bed bookable dorm is women-only. Mixed dorm options are the six-bed and eight-bed dorms.' },
     { q: 'What facilities are described for XTSY dorm beds?', a: 'The dorm guide describes lockers, reading lights and charging points. Check the chosen room on the booking page and ask the desk about any specific requirements.' },
     { q: 'Where is the dormitory in Shillong?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong, rather than in Police Bazaar.' },
@@ -116,7 +124,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'Can I request a weekly or monthly workation quote?', a: 'Yes. Share your arrival date, length of stay and workspace needs with the desk to confirm availability, the rate and plan inclusions.' },
     { q: 'Can the desk help plan time off during a Shillong workation?', a: 'Yes. Ask about local sightseeing or trips toward Sohra and Dawki, allowing enough time for travel around your working schedule.' },
   ],
-  '/guides/2-day-meghalaya-itinerary': [
+  '/guides/2-day-meghalaya-trip': [
     { q: 'Can I customise a two-day Meghalaya trip?', a: 'Yes. Keep the route focused and share arrival and departure times with the desk. Confirm which stops fit the available road time instead of assuming the whole state can be covered in two days.' },
     { q: 'Can rain affect the two-day Meghalaya plan?', a: 'Yes. Rain, mist and road conditions can change sightseeing and travel times. Keep the stop list flexible and confirm conditions before leaving.' },
     enquiryQuestion,

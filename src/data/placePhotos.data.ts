@@ -2801,7 +2801,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
     "/img/pl/nb-kathmandu-1280.avif"
    ]
   ],
-  "alt": "Boudhanath or Pashupatinath, Kathmandu",
+  "alt": "Boudhanath Stupa, Kathmandu",
   "by": "Nabin K. Sapkota",
   "source": "commons",
   "page": "https://commons.wikimedia.org/wiki/File:Boudha_Stupa_2018_04.jpg",
@@ -2847,7 +2847,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
     "/img/pl/nb-everest-1280.avif"
    ]
   ],
-  "alt": "Everest from the Khumbu trail",
+  "alt": "Everest Base Camp on the Khumbu Glacier",
   "by": "Nirojsedhai",
   "source": "commons",
   "page": "https://commons.wikimedia.org/wiki/File:Everest_Base_Camp_sits_on_top_of_melting_glacier.jpg",
@@ -3031,7 +3031,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
     "/img/pl/nb-annapurna-1280.avif"
    ]
   ],
-  "alt": "Annapurna Sanctuary",
+  "alt": "Annapurna massif",
   "by": "Bijay Chaurasia",
   "source": "commons",
   "page": "https://commons.wikimedia.org/wiki/File:Annapurna_Massif-IMG_5221-Pano.jpg",
@@ -3077,7 +3077,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
     "/img/pl/nb-nepal-1280.avif"
    ]
   ],
-  "alt": "Himalaya in Nepal",
+  "alt": "Ama Dablam in the Khumbu, Nepal",
   "by": "Vyacheslav Argenberg",
   "source": "commons",
   "page": "https://commons.wikimedia.org/wiki/File:Ama_Dablam,_Nepal.jpg",
@@ -3261,7 +3261,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
     "/img/pl/nb-bhutan-1280.avif"
    ]
   ],
-  "alt": "Bhutan",
+  "alt": "Taktsang Monastery, Paro, Bhutan",
   "by": "Bernard Gagnon",
   "source": "commons",
   "page": "https://commons.wikimedia.org/wiki/File:Taktsang_Monastery,_Bhutan_01.jpg",

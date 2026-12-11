@@ -271,8 +271,11 @@ describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026
     expect(legacyRedirectTarget('/guides/where-to-eat-in-shillong')).toBe('/guides/best-restaurants-shillong');
     expect(legacyRedirectTarget('/guides/chinese-food-in-shillong')).toBe('/guides/best-chinese-restaurant-in-shillong');
     expect(legacyRedirectTarget('/guides/catering-services-in-shillong')).toBe('/tab-bistro/catering');
-    expect(legacyRedirectTarget('/stays/homestays-in-shillong')).toBe('/stays');
-    expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/stays');
+    // Shillong homestay searches now land on the private-rooms page (owner, 10 Dec 2026).
+    expect(legacyRedirectTarget('/stays/homestays-in-shillong')).toBe('/guides/private-rooms-in-shillong');
+    expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/guides/private-rooms-in-shillong');
+    expect(legacyRedirectTarget('/homestays-in-shillong')).toBe('/guides/private-rooms-in-shillong');
+    expect(legacyRedirectTarget('/guides/homestay-in-dawki')).toBe('/stays');
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     expect(ALL_SEO_PAGES.filter((p) => /homestay/.test(p.slug)).map((p) => p.slug)).toEqual([]);
   });
@@ -321,6 +324,17 @@ describe('XTSY Rentals terms (owner, 5 Dec 2026)', () => {
       expect(txt, slug).not.toMatch(/Creta|XUV700|Fortuner|Thar|one-way fee|GPS|₹1,200\/day|400 ?km/);
       expect(txt, slug).toMatch(/Guwahati Railway Station/);
     }
+  });
+});
+
+describe('Dropped pages (owner, 10 Dec 2026)', () => {
+  it('out-of-region tours are gone from listings and sitemaps; Nepal, Bhutan, Kerala and Tamil Nadu stay', async () => {
+    const { getAllTours } = await import('@/data/travelData');
+    const locs = new Set(getAllTours().map((t) => t.location));
+    for (const gone of ['Himachal Pradesh', 'Uttarakhand', 'Georgia', 'Morocco', 'Thailand', 'Turkey', 'Vietnam', 'Sri Lanka', 'Bali, Indonesia', 'Manipur']) expect(locs.has(gone), gone).toBe(false);
+    for (const kept of ['Nepal', 'Bhutan', 'Kerala', 'Tamil Nadu']) expect(locs.has(kept), kept).toBe(true);
+    const maps = readdirSync('public').filter((n) => /^sitemap-.*\.xml$/.test(n)).map((n) => readFileSync(`public/${n}`, 'utf8')).join('');
+    expect(maps).not.toMatch(/georgia-wine|corporate-retreat-ziro|manipur\/loktak|adventure-tours-northeast-india|5d-meghalaya-trip-package/);
   });
 });
 

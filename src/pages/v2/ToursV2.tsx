@@ -24,7 +24,6 @@ const GROUPS: { id: string; label: string; test: (t: TourPackage) => boolean }[]
   { id: 'meghalaya', label: 'Meghalaya', test: (t) => t.location === 'Meghalaya' },
   { id: 'northeast', label: 'Northeast', test: (t) => NE.includes(t.location) && t.location !== 'Meghalaya' },
   { id: 'kerala', label: 'Kerala', test: (t) => t.location === 'Kerala' },
-  { id: 'himachal', label: 'Himachal & Spiti', test: (t) => t.location === 'Himachal Pradesh' },
   { id: 'tamil-nadu', label: 'Tamil Nadu & Kodaikanal', test: (t) => t.location === 'Tamil Nadu' },
   { id: 'temples', label: 'Temple circuits', test: (t) => isTempleCircuit(t) },
   { id: 'india', label: 'Across India', test: (t) => !t.international && !NE.includes(t.location) },
@@ -101,7 +100,7 @@ export default function ToursV2() {
           <div className="relative flex flex-col gap-5">
             <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Voyage by XTSY · {tours.length}+ journeys across the Northeast and beyond</div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[72px] leading-[0.86] sm:text-[112px]">Tour packages</h1>
-          <p className="xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Root bridges, caves, Dawki’s clear river, Tawang’s monasteries and a three-country ride. Planned by the team that lives here, with 24/7 support on the road. Every Meghalaya trip can start from our own hostel in New Shillong Township. Beyond the Northeast we also plan Kerala, Himachal & Spiti, Tamil Nadu, Kodaikanal and South India’s temple circuits; hotels, cabs and guides further out are included in the tour.</p>
+          <p className="xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Root bridges, caves, Dawki’s clear river, Tawang’s monasteries and a three-country ride. Planned by the team that lives here, with 24/7 support on the road. Every Meghalaya trip can start from our own hostel in New Shillong Township. Beyond the Northeast we also plan Kerala, Tamil Nadu, Kodaikanal and South India’s temple circuits, and abroad Nepal and Bhutan; hotels, cabs and guides further out are included in the tour.</p>
           </div>
           <RouteHeroCard className="xt-in xt-d2 relative" />
         </section>

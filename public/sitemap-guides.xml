@@ -7,12 +7,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://xtsy.one/guides/places-to-visit-meghalaya</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://xtsy.one/guides/things-to-do-meghalaya</loc>
     <lastmod>2026-08-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -20,30 +14,6 @@
   </url>
   <url>
     <loc>https://xtsy.one/guides/meghalaya-itinerary</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://xtsy.one/guides/shillong-travel-guide</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://xtsy.one/guides/cherrapunji-travel-guide</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://xtsy.one/guides/dawki-umngot-river-guide</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://xtsy.one/guides/waterfalls-in-meghalaya</loc>
     <lastmod>2026-08-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -295,12 +265,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://xtsy.one/guides/meghalaya-trip-today</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://xtsy.one/guides/guwahati-to-shillong</loc>
     <lastmod>2026-08-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -445,12 +409,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://xtsy.one/guides/2-day-meghalaya-itinerary</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://xtsy.one/guides/2-day-meghalaya-trip</loc>
     <lastmod>2026-08-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -481,12 +439,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://xtsy.one/guides/3-day-meghalaya-trip</loc>
-    <lastmod>2026-08-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://xtsy.one/guides/3-day-assam-itinerary</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
@@ -507,12 +459,6 @@
   <url>
     <loc>https://xtsy.one/guides/3-day-mizoram-itinerary</loc>
     <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://xtsy.one/guides/4-day-meghalaya-trip</loc>
-    <lastmod>2026-08-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -758,7 +704,62 @@
   </url>
   <url>
     <loc>https://xtsy.one/guides/punakha-travel-guide</loc>
+    <loc>https://xtsy.one/guides/private-rooms-in-shillong</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/christmas-in-shillong</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/meghalaya-permit-for-tourists</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/mechuka-travel-guide</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/haa-valley-bhutan</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/pashupatinath-temple-guide</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/janakpur-dham-guide</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/chitwan-national-park-guide</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/poon-hill-trek</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://xtsy.one/guides/kathmandu-to-pokhara</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

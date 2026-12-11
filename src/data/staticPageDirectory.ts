@@ -23,18 +23,13 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/about",
-    "title": "About XTSY — India's Biggest Hostel in Northeast India",
+    "title": "About XTSY — NEITA 2025-Nominated Hostel in Shillong",
     "description": "The story of XTSY Travellers Hostel, New Shillong Township: Experience by XTSY, India's Most Romantic Couple En-suite, and a NEITA 2025 nomination."
   },
   {
     "path": "/about/xtsy-facts",
     "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
     "description": "XTSY Ventures Private Limited is the brand owner and franchisor of XTSY; the hostel and TAB Bistro run as franchises. Coimbatore, incorporated 2026."
-  },
-  {
-    "path": "/tours/adventure-tours-northeast-india",
-    "title": "Adventure Tours in Northeast India | Routes & Permits | XTSY",
-    "description": "Compare Meghalaya, Tawang and Kohima adventure routes from Guwahati: seasons, permits, driving days and practical planning from XTSY."
   },
   {
     "path": "/tours/backpacking-india",

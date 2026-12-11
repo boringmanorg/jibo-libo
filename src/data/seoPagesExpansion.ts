@@ -3,8 +3,9 @@
 
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
+import { MEGHALAYA_MONTHS } from '@/data/meghalayaMonths';
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS, carLines, bikeLines, CAR_RANGE, SUV_FROM } from '@/data/rentalTerms';
-import { CAR_FROM } from '@/data/rentalFleet';
+import { BIKE_FROM, CAR_FROM, SCOOTY_RATE } from '@/data/rentalFleet';
 
 const inrN = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
@@ -69,19 +70,23 @@ const transportPages: SEOPageData[] = [
     ['car rental guwahati', 'rent car in guwahati', 'guwahati car hire', 'car booking guwahati']
   ),
 
+  // Owner, 10 Dec 2026: the only scooty is a TVS NTorq in Shillong, ₹700 a day or ₹1,200 for 2 days;
+  // the earlier Activa/Jupiter/Dio list and its ₹450–500 rates are gone.
   mkPage('scooty-rental-shillong', 'rentals', 'AutoRental',
-    'Scooty Rental in Shillong — From ₹500/Day | XTSY', 'Rent a scooty in Shillong from ₹500/day. Honda Activa, TVS Jupiter available. Explore Shillong city at your own pace. Book via XTSY.',
-    'Scooty Rental in Shillong', 'Explore Shillong on two wheels! Rent a scooty from XTSY and zip through the Scotland of the East at your own pace. Affordable daily rates, helmets included.',
+    `Scooty Rental in Shillong — TVS NTorq ${inrN(SCOOTY_RATE.day)}/Day | XTSY`, `Rent a TVS NTorq 125 scooty in Shillong for ${inrN(SCOOTY_RATE.day)} a day or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Send your dates on WhatsApp to confirm availability.`,
+    'Scooty Rental in Shillong', `XTSY rents a TVS NTorq 125 scooty in Shillong for ${inrN(SCOOTY_RATE.day)} a day, or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Send your dates and where you are staying on WhatsApp and the desk confirms availability.`,
     [
-      { heading: 'Scooty Options', content: 'Our two-wheeler fleet:', listItems: ['Honda Activa 125 — ₹500/day', 'TVS Jupiter — ₹500/day', 'Honda Dio — ₹450/day', 'Helmets (2) included free'] },
+      { heading: 'Scooty rate', content: 'One model, in Shillong only:', listItems: ['TVS NTorq 125', `${inrN(SCOOTY_RATE.day)} for 1 day`, `${inrN(SCOOTY_RATE.twoDays)} for 2 days`, 'Arranged in Shillong; not part of the Guwahati pickup fleet', 'Valid two-wheeler licence and ID needed'] },
       { heading: 'Best Scooty Routes in Shillong', content: 'Perfect routes for scooty exploration:', listItems: ['Police Bazaar to Shillong Peak (8 km)', 'Elephant Falls loop (12 km)', 'Ward\'s Lake & Lady Hydari Park circuit', 'Umiam Lake scenic drive (15 km)', 'Laitlum Canyons day trip (25 km)'] },
+      { heading: 'Going further?', content: 'For longer trips, see the XTSY Rentals page:', listItems: [`Royal Enfield bikes from ${inrN(BIKE_FROM)}/day`, `Self-drive cars from ${inrN(CAR_FROM)}/day, no km limit`] },
     ],
     [
+      { question: 'How much is a scooty in Shillong?', answer: `A TVS NTorq 125 from XTSY is ${inrN(SCOOTY_RATE.day)} a day, or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Message your dates on WhatsApp to confirm availability.` },
       { question: 'Can I take the scooty to Cherrapunji?', answer: 'We recommend scooties for Shillong city exploration only. For Cherrapunji/Dawki trips, our car rentals are safer on the mountain roads.' },
       { question: 'Do I need a license for scooty rental?', answer: 'Yes, a valid two-wheeler driving license is required. International visitors need an IDP.' },
     ],
     ['bike-rental-shillong', 'car-rental-shillong'],
-    ['scooty rental shillong', 'activa rental shillong', 'two wheeler rental shillong', 'scooty on rent shillong']
+    ['scooty rental shillong', 'scooty on rent shillong', 'ntorq rental shillong', 'two wheeler rental shillong']
   ),
 
   mkPage('suv-rental-shillong', 'rentals', 'AutoRental',
@@ -135,7 +140,7 @@ const transportPages: SEOPageData[] = [
     [
       { heading: 'How to Book', content: 'Simple 3-step booking:', listItems: ['Choose vehicle type & dates', 'Send booking request via WhatsApp', 'Get instant confirmation & pickup details'] },
       { heading: 'Pickup, drop and terms', content: 'How the rental works:', listItems: [RENTAL_TERMS.pickup, RENTAL_TERMS.otherAreas, RENTAL_TERMS.km, RENTAL_TERMS.damage] },
-      { heading: 'Why Book with XTSY', content: 'Advantages of booking through us:', listItems: ['No middlemen — direct pricing', 'Well-maintained, sanitized vehicles', '24/7 roadside assistance', 'Local driver option for mountain roads'] },
+      { heading: 'Why Book with XTSY', content: 'Advantages of booking through us:', listItems: ['One WhatsApp request; the desk confirms the vehicle, dates and total', 'Vehicles supplied by partner rental agencies', 'Driver option for mountain roads', 'Free pickup at Guwahati Railway Station or Airport'] },
     ],
     [
       { question: 'Where do I pick up the car?', answer: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
@@ -438,21 +443,7 @@ const accommodationExpansionPages: SEOPageData[] = [
 const seasonalPages: SEOPageData[] = [
   ...['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'].map((month, i) => {
     const monthCap = month.charAt(0).toUpperCase() + month.slice(1);
-    const seasons: Record<string, { weather: string; highlights: string[]; tip: string }> = {
-      january: { weather: 'Cold (5-15°C), dry, clear skies', highlights: ['Cherry blossom early signs', 'Clear mountain views', 'Low tourist crowds', 'Best waterfall photography'], tip: 'Pack warm layers, thermals, and a good jacket.' },
-      february: { weather: 'Cold to pleasant (7-18°C), dry', highlights: ['Cherry blossoms begin', 'Shillong Autumn Festival', 'Clear skies for trekking', 'Valentine getaway season'], tip: 'Perfect for outdoor activities with mild weather.' },
-      march: { weather: 'Pleasant (10-22°C), spring begins', highlights: ['Cherry blossoms peak', 'Spring festivals', 'Ideal trekking weather', 'Flower blooms everywhere'], tip: 'Best month for photography and cherry blossom viewing.' },
-      april: { weather: 'Warm (15-25°C), occasional showers', highlights: ['Lush green landscapes', 'Pre-monsoon waterfall flow', 'Nongkrem Dance Festival', 'Good for all activities'], tip: 'Light rain jacket recommended. Great all-round month.' },
-      may: { weather: 'Warm (18-25°C), pre-monsoon showers', highlights: ['Green landscapes', 'Good waterfall flow', 'Summer break crowd', 'Last window before monsoon'], tip: 'Book accommodation in advance — summer rush begins.' },
-      june: { weather: 'Warm (18-24°C), monsoon begins', highlights: ['Dramatic monsoon landscapes', 'Waterfalls at full power', 'Lush green everywhere', 'Lower hotel rates'], tip: 'Carry waterproof gear. Roads can be slippery.' },
-      july: { weather: 'Warm (18-23°C), heavy rainfall', highlights: ['Peak monsoon beauty', 'Cherrapunji at its wettest', 'Nohkalikai Falls spectacular', 'Misty mountain drives'], tip: 'Heavy rain expected. Book flexible itineraries.' },
-      august: { weather: 'Warm (18-23°C), heavy rain continues', highlights: ['Monsoon photography', 'Mushroom season', 'Budget-friendly rates', 'Fewer tourists'], tip: 'Best for budget travelers. Expect rain delays.' },
-      september: { weather: 'Pleasant (17-23°C), rain easing', highlights: ['Monsoon receding', 'Green landscapes remain', 'Waterfalls still flowing', 'Crowd-free exploration'], tip: 'Transition month — rain decreasing, landscapes still green.' },
-      october: { weather: 'Pleasant (13-22°C), post-monsoon', highlights: ['Shillong Autumn Festival', 'Perfect trekking weather', 'Clear skies return', 'Festival season begins'], tip: 'Best month to visit — perfect weather and festivals.' },
-      november: { weather: 'Cool (8-18°C), dry', highlights: ['Post-monsoon clarity', 'Excellent visibility', 'Music festivals', 'Comfortable trekking'], tip: 'Peak tourist season — book 2-3 weeks in advance.' },
-      december: { weather: 'Cold (4-14°C), dry, clear', highlights: ['Christmas celebrations', 'New Year parties', 'Clear winter skies', 'Bonfire nights at XTSY'], tip: 'Shillong celebrates Christmas grandly. Book early!' },
-    };
-    const s = seasons[month];
+    const s = MEGHALAYA_MONTHS[month];
     return mkPage(`meghalaya-in-${month}`, 'travel-guides' as SEOPageCategory, 'TravelGuide' as SchemaType,
       `Meghalaya in ${monthCap} 2026 — Weather & Guide | XTSY`,
       `Planning Meghalaya in ${monthCap}? Weather, best places, packing tips & things to do. Complete ${monthCap} travel guide by XTSY.`,

@@ -66,7 +66,7 @@ export const PER_CATEGORY_CAP: Record<string, number> = {
   'themed-trips': 40,
   'road-bike-trips': 20,
   'seasonal': 30,
-  international: 15,
+  international: 25, // 11 Nepal & Bhutan guides (10 Dec) + 6 more (11 Dec 2026)
 };
 
 // Slugs we ALWAYS keep regardless of category caps (pillar + brand pages

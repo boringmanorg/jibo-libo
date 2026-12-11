@@ -6,10 +6,10 @@ export const Route = createFileRoute("/(company)/about/")({
   head: () =>
     buildRouteHead({
       path: "/about",
-      title: "About XTSY — India's Biggest Hostel in Northeast India",
+      title: "About XTSY — NEITA 2025-Nominated Hostel in Shillong",
       description:
         "The story of XTSY Travellers Hostel, New Shillong Township: Experience by XTSY, India's Most Romantic Couple En-suite, and a NEITA 2025 nomination.",
-      keywords: "XTSY about, biggest hostel northeast, Shillong hostel story, NEITA 2025",
+      keywords: "XTSY about, Shillong hostel story, NEITA 2025",
     }),
   component: AboutV2,
 });

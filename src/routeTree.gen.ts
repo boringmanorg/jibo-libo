@@ -66,7 +66,6 @@ import { Route as toursToursSlugRouteImport } from './routes/(tours)/tours/$slug
 import { Route as toursTours3DayMeghalayaItineraryRouteImport } from './routes/(tours)/tours/3-day-meghalaya-itinerary'
 import { Route as toursTours4x4ExpeditionMeghalayaRouteImport } from './routes/(tours)/tours/4x4-expedition-meghalaya'
 import { Route as toursTours5DayMeghalayaItineraryRouteImport } from './routes/(tours)/tours/5-day-meghalaya-itinerary'
-import { Route as toursToursAdventureToursNortheastIndiaRouteImport } from './routes/(tours)/tours/adventure-tours-northeast-india'
 import { Route as toursToursBackpackingIndiaRouteImport } from './routes/(tours)/tours/backpacking-india'
 import { Route as toursToursBudgetTripToMeghalayaRouteImport } from './routes/(tours)/tours/budget-trip-to-meghalaya'
 import { Route as toursToursDestinationWeddingShillongRouteImport } from './routes/(tours)/tours/destination-wedding-shillong'
@@ -399,12 +398,6 @@ const toursTours5DayMeghalayaItineraryRoute =
     path: '/tours/5-day-meghalaya-itinerary',
     getParentRoute: () => rootRouteImport,
   } as any)
-const toursToursAdventureToursNortheastIndiaRoute =
-  toursToursAdventureToursNortheastIndiaRouteImport.update({
-    id: '/(tours)/tours/adventure-tours-northeast-india',
-    path: '/tours/adventure-tours-northeast-india',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const toursToursBackpackingIndiaRoute =
   toursToursBackpackingIndiaRouteImport.update({
     id: '/(tours)/tours/backpacking-india',
@@ -550,7 +543,6 @@ export interface FileRoutesByFullPath {
   '/tours/3-day-meghalaya-itinerary': typeof toursTours3DayMeghalayaItineraryRoute
   '/tours/4x4-expedition-meghalaya': typeof toursTours4x4ExpeditionMeghalayaRoute
   '/tours/5-day-meghalaya-itinerary': typeof toursTours5DayMeghalayaItineraryRoute
-  '/tours/adventure-tours-northeast-india': typeof toursToursAdventureToursNortheastIndiaRoute
   '/tours/backpacking-india': typeof toursToursBackpackingIndiaRoute
   '/tours/budget-trip-to-meghalaya': typeof toursToursBudgetTripToMeghalayaRoute
   '/tours/destination-wedding-shillong': typeof toursToursDestinationWeddingShillongRoute
@@ -626,7 +618,6 @@ export interface FileRoutesByTo {
   '/tours/3-day-meghalaya-itinerary': typeof toursTours3DayMeghalayaItineraryRoute
   '/tours/4x4-expedition-meghalaya': typeof toursTours4x4ExpeditionMeghalayaRoute
   '/tours/5-day-meghalaya-itinerary': typeof toursTours5DayMeghalayaItineraryRoute
-  '/tours/adventure-tours-northeast-india': typeof toursToursAdventureToursNortheastIndiaRoute
   '/tours/backpacking-india': typeof toursToursBackpackingIndiaRoute
   '/tours/budget-trip-to-meghalaya': typeof toursToursBudgetTripToMeghalayaRoute
   '/tours/destination-wedding-shillong': typeof toursToursDestinationWeddingShillongRoute
@@ -703,7 +694,6 @@ export interface FileRoutesById {
   '/(tours)/tours/3-day-meghalaya-itinerary': typeof toursTours3DayMeghalayaItineraryRoute
   '/(tours)/tours/4x4-expedition-meghalaya': typeof toursTours4x4ExpeditionMeghalayaRoute
   '/(tours)/tours/5-day-meghalaya-itinerary': typeof toursTours5DayMeghalayaItineraryRoute
-  '/(tours)/tours/adventure-tours-northeast-india': typeof toursToursAdventureToursNortheastIndiaRoute
   '/(tours)/tours/backpacking-india': typeof toursToursBackpackingIndiaRoute
   '/(tours)/tours/budget-trip-to-meghalaya': typeof toursToursBudgetTripToMeghalayaRoute
   '/(tours)/tours/destination-wedding-shillong': typeof toursToursDestinationWeddingShillongRoute
@@ -781,7 +771,6 @@ export interface FileRouteTypes {
     | '/tours/3-day-meghalaya-itinerary'
     | '/tours/4x4-expedition-meghalaya'
     | '/tours/5-day-meghalaya-itinerary'
-    | '/tours/adventure-tours-northeast-india'
     | '/tours/backpacking-india'
     | '/tours/budget-trip-to-meghalaya'
     | '/tours/destination-wedding-shillong'
@@ -857,7 +846,6 @@ export interface FileRouteTypes {
     | '/tours/3-day-meghalaya-itinerary'
     | '/tours/4x4-expedition-meghalaya'
     | '/tours/5-day-meghalaya-itinerary'
-    | '/tours/adventure-tours-northeast-india'
     | '/tours/backpacking-india'
     | '/tours/budget-trip-to-meghalaya'
     | '/tours/destination-wedding-shillong'
@@ -933,7 +921,6 @@ export interface FileRouteTypes {
     | '/(tours)/tours/3-day-meghalaya-itinerary'
     | '/(tours)/tours/4x4-expedition-meghalaya'
     | '/(tours)/tours/5-day-meghalaya-itinerary'
-    | '/(tours)/tours/adventure-tours-northeast-india'
     | '/(tours)/tours/backpacking-india'
     | '/(tours)/tours/budget-trip-to-meghalaya'
     | '/(tours)/tours/destination-wedding-shillong'
@@ -1010,7 +997,6 @@ export interface RootRouteChildren {
   toursTours3DayMeghalayaItineraryRoute: typeof toursTours3DayMeghalayaItineraryRoute
   toursTours4x4ExpeditionMeghalayaRoute: typeof toursTours4x4ExpeditionMeghalayaRoute
   toursTours5DayMeghalayaItineraryRoute: typeof toursTours5DayMeghalayaItineraryRoute
-  toursToursAdventureToursNortheastIndiaRoute: typeof toursToursAdventureToursNortheastIndiaRoute
   toursToursBackpackingIndiaRoute: typeof toursToursBackpackingIndiaRoute
   toursToursBudgetTripToMeghalayaRoute: typeof toursToursBudgetTripToMeghalayaRoute
   toursToursDestinationWeddingShillongRoute: typeof toursToursDestinationWeddingShillongRoute
@@ -1438,13 +1424,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof toursTours5DayMeghalayaItineraryRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/(tours)/tours/adventure-tours-northeast-india': {
-      id: '/(tours)/tours/adventure-tours-northeast-india'
-      path: '/tours/adventure-tours-northeast-india'
-      fullPath: '/tours/adventure-tours-northeast-india'
-      preLoaderRoute: typeof toursToursAdventureToursNortheastIndiaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/(tours)/tours/backpacking-india': {
       id: '/(tours)/tours/backpacking-india'
       path: '/tours/backpacking-india'
@@ -1620,8 +1599,6 @@ const rootRouteChildren: RootRouteChildren = {
   toursTours3DayMeghalayaItineraryRoute: toursTours3DayMeghalayaItineraryRoute,
   toursTours4x4ExpeditionMeghalayaRoute: toursTours4x4ExpeditionMeghalayaRoute,
   toursTours5DayMeghalayaItineraryRoute: toursTours5DayMeghalayaItineraryRoute,
-  toursToursAdventureToursNortheastIndiaRoute:
-    toursToursAdventureToursNortheastIndiaRoute,
   toursToursBackpackingIndiaRoute: toursToursBackpackingIndiaRoute,
   toursToursBudgetTripToMeghalayaRoute: toursToursBudgetTripToMeghalayaRoute,
   toursToursDestinationWeddingShillongRoute:

@@ -7,6 +7,8 @@
  * - Patient-attendant, IIT Guwahati, some café/food pages and all group-tour guides are retired.
  */
 const STAYS = '/stays';
+// Shillong homestay searches go to the private-rooms page (owner, 10 Dec 2026).
+const PRIVATE_ROOMS = '/guides/private-rooms-in-shillong';
 const BISTRO = '/tab-bistro';
 const TOURS = '/tours';
 
@@ -17,12 +19,12 @@ export const REMOVED_GUIDES: Record<string, string> = {
   'patient-attendant-stay-neigrims': '/guides/stay-near-neigrims',
   'best-homestay-in-cherrapunji': STAYS,
   'best-homestay-in-guwahati': STAYS,
-  'best-homestay-in-shillong': STAYS,
+  'best-homestay-in-shillong': PRIVATE_ROOMS,
   'guest-house-shillong': STAYS,
   'homestay-in-cherrapunji': STAYS,
   'homestay-in-dawki': STAYS,
   'homestay-in-mawlynnong': STAYS,
-  'homestay-shillong-city': STAYS,
+  'homestay-shillong-city': PRIVATE_ROOMS,
   'stay-near-iit-guwahati': STAYS,
   'hotel-near-iit-guwahati': STAYS,
   'homestay-near-guwahati-airport': STAYS,
@@ -76,7 +78,7 @@ export const MERGED_GUIDES: Record<string, string> = {
   'monsoon-in-dzukou-valley': hub('nagaland', 'kohima'),
   'monsoon-in-mokokchung': hub('nagaland', 'mokokchung'),
   'monsoon-in-imphal': hub('manipur', 'imphal'),
-  'monsoon-in-loktak-lake': hub('manipur', 'loktak'),
+  'monsoon-in-loktak-lake': TOURS,
   'monsoon-in-aizawl': hub('mizoram', 'aizawl'),
   'monsoon-in-reiek': hub('mizoram', 'reiek'),
   'monsoon-in-champhai': hub('mizoram'),
@@ -121,7 +123,7 @@ export const MERGED_GUIDES: Record<string, string> = {
   'catering-services-in-shillong': '/tab-bistro/catering',
   'bulk-food-order-shillong': '/tab-bistro/catering',
   // No homestay pages: XTSY is not a homestay (owner, 5 Dec 2026).
-  ...Object.fromEntries(['today', 'tonight', 'this-weekend', 'tomorrow', 'last-minute', 'now'].map((t) => [`homestay-in-shillong-${t}`, STAYS])),
+  ...Object.fromEntries(['today', 'tonight', 'this-weekend', 'tomorrow', 'last-minute', 'now'].map((t) => [`homestay-in-shillong-${t}`, PRIVATE_ROOMS])),
   'homestay-near-shillong-airport': STAYS,
   // "-trip" twins of the Northeast itineraries, merged into the rebuilt itinerary pages (owner, 5 Dec 2026).
   '2-day-assam-trip': '/guides/2-day-assam-itinerary',
@@ -144,10 +146,80 @@ const TOWN_HUB: Record<string, string> = { cherrapunji: hub('meghalaya', 'cherra
 const timeVariantTarget = (slug: string) => { const m = slug.match(TIME_VARIANT_ELSEWHERE); return m ? TOWN_HUB[m[2]] : null; };
 
 /** Other removed addresses: XTSY takes no partner-stay listing enquiries (owner, 4 Dec 2026). */
+/**
+ * Owner, 10 Dec 2026, after the Search Console review: pages with no search demand that don't fit
+ * the plan. Dropped after the caps (like MERGED_GUIDES); each 301s to the closest page.
+ * Out-of-region tours: only Northeast, Tamil Nadu, Kerala, Nepal and Bhutan tours stay.
+ */
+export const DROPPED_GUIDES_10DEC: Record<string, string> = {
+  ...Object.fromEntries(['agartala', 'arunachal-pradesh', 'cherrapunji', 'imphal', 'kohima', 'mawlynnong', 'nagaland', 'ziro'].map((t) => [`corporate-retreat-${t}`, '/stays/group-bookings-meghalaya'])),
+  'glamping-in-shillong-now': '/stays/experience-by-xtsy',
+  'meghalaya-trip-today': '/tours/meghalaya-tour-packages',
+  'continental-restaurant-shillong': BISTRO,
+  'north-indian-restaurant-shillong': BISTRO,
+  'tripura-tour-packages': '/destinations/tripura',
+};
+/**
+ * Duplicate pages merged on 11 Dec 2026 (owner approved). Search Console showed Google splitting one
+ * query across several XTSY pages (e.g. "nohkalikai falls": 4 URLs, best position 11.8, no clicks).
+ * Each attraction's destination page (answer block, TouristAttraction schema) is now the only page;
+ * same-topic guide pairs keep the stronger page. Each address 301s to the page that stays.
+ */
+const D = (path: string) => `/destinations/meghalaya/${path}`;
+export const MERGED_DUPLICATES_11DEC: Record<string, string> = {
+  'nohkalikai-falls-guide': D('cherrapunji/nohkalikai-falls'),
+  'nohkalikai-falls-meghalaya': D('cherrapunji/nohkalikai-falls'),
+  'wei-sawdong-falls-guide': D('cherrapunji/wei-sawdong-falls'),
+  'wei-sawdong-falls-meghalaya': D('cherrapunji/wei-sawdong-falls'),
+  'rainbow-falls-guide': D('cherrapunji/rainbow-falls'),
+  'mawsmai-cave-cherrapunji': D('cherrapunji/mawsmai-cave'),
+  'krang-suri-falls-guide': D('jowai/krang-suri-falls'),
+  'krang-suri-falls-meghalaya': D('jowai/krang-suri-falls'),
+  'dawki-umngot-river-guide': D('dawki/dawki-umngot-river'),
+  'dawki-river-travel-guide': D('dawki/dawki-umngot-river'),
+  'dawki-guide': D('dawki'),
+  'elephant-falls-guide': D('shillong/elephant-falls'),
+  'elephant-falls-shillong': D('shillong/elephant-falls'),
+  'laitlum-canyons-guide': D('shillong/laitlum-canyons'),
+  'laitlum-canyons-shillong': D('shillong/laitlum-canyons'),
+  'umiam-lake-shillong': D('shillong/umiam-lake'),
+  'mawphlang-sacred-forest': D('shillong/mawphlang-sacred-forest'),
+  'shillong-peak-viewpoint': D('shillong/shillong-peak'),
+  'mawlynnong-guide': D('mawlynnong/mawlynnong-village'),
+  'mawlynnong-cleanest-village': D('mawlynnong/mawlynnong-village'),
+  'cherrapunji-guide': D('cherrapunji'),
+  'cherrapunji-travel-guide': D('cherrapunji'),
+  'shillong-guide': D('shillong'),
+  'shillong-travel-guide': D('shillong'),
+  'shnongpdeng-camping': '/guides/camping-in-shnongpdeng',
+  'shnongpdeng-camping-guide': '/guides/camping-in-shnongpdeng',
+  'places-to-visit-meghalaya': '/guides/places-to-visit-in-meghalaya',
+  'waterfalls-in-meghalaya': '/guides/meghalaya-waterfalls',
+  'meghalaya-itinerary-planning': '/guides/meghalaya-itinerary',
+  '2-day-meghalaya-itinerary': '/guides/2-day-meghalaya-trip',
+  '3-day-meghalaya-trip': '/guides/meghalaya-tour-package-3-days',
+  '4-day-meghalaya-trip': '/guides/4-day-meghalaya-itinerary',
+  'living-root-bridge-trek': '/guides/living-root-bridges-meghalaya',
+  // Same journey as the sourced transport reference, but with unverified fares; the reference stays.
+  'guwahati-to-shillong-transport': '/travel-guide/guwahati-to-shillong-transport',
+};
+export const DROPPED_TOURS_10DEC: Record<string, string> = {
+  ...Object.fromEntries(['himachal-yoga-retreat-program', 'kullu-valley-winter-adventure', 'dharamshala-mcleod-ganj-winter', 'nainital-winter-lake-serenity', 'char-dham-winter-pilgrimage-prep', 'spiti-valley-circuit-via-kinnaur', 'winter-spiti-snow-expedition', 'shimla-manali-solang-classic', 'vietnam-discovery-trail', 'thailand-nature-culture-escape', 'bali-wellness-culture-retreat', 'sri-lanka-heritage-wildlife-loop', 'turkey-history-landscape-route', 'morocco-culture-desert-caravan', 'georgia-wine-mountains-trail', 'manipur-loktak-lake-winter-discovery'].map((s) => [s, TOURS])),
+  'wilderness-survival-camp-winter': '/tours/meghalaya-adventure-tour',
+  'tripura-heritage-craft-trail': '/destinations/tripura',
+  '5d-meghalaya-trip-package': '/tours/meghalaya-tour-packages',
+};
+export const isDroppedTourSlug = (slug: string) => slug in DROPPED_TOURS_10DEC;
+
 export const REMOVED_PATHS: Record<string, string> = {
+  ...Object.fromEntries(Object.entries(DROPPED_TOURS_10DEC).map(([s, to]) => [`/tours/${s}`, to])),
+  '/tours/adventure-tours-northeast-india': '/tours/meghalaya-adventure-tour',
+  // No Manipur pages (owner); Loktak hub dropped 10 Dec 2026.
+  '/destinations/manipur/loktak': TOURS,
   '/stays/partner-stays': STAYS,
   // XTSY is not a homestay and does not compete with local homestays (owner, 5 Dec 2026).
-  '/stays/homestays-in-shillong': STAYS,
+  '/stays/homestays-in-shillong': PRIVATE_ROOMS,
+  '/homestays-in-shillong': PRIVATE_ROOMS,
 };
 
 /** All group-tour guides are retired, including variants not listed above. */
@@ -160,8 +232,8 @@ const GROUP_TOUR = /^(large-)?group-tour(-package)?(-|$)/;
  */
 export const isRemovedBeforeCaps = (slug: string) => slug in REMOVED_GUIDES || GROUP_TOUR.test(slug);
 
-export const isRemovedGuide = (slug: string) => slug in REMOVED_GUIDES || slug in MERGED_GUIDES || GROUP_TOUR.test(slug) || TIME_VARIANT_ELSEWHERE.test(slug);
+export const isRemovedGuide = (slug: string) => slug in REMOVED_GUIDES || slug in MERGED_GUIDES || slug in DROPPED_GUIDES_10DEC || slug in MERGED_DUPLICATES_11DEC || GROUP_TOUR.test(slug) || TIME_VARIANT_ELSEWHERE.test(slug);
 
 /** Where a removed guide's address now goes, or null. */
 export const removedGuideTarget = (slug: string): string | null =>
-  REMOVED_GUIDES[slug] ?? MERGED_GUIDES[slug] ?? (GROUP_TOUR.test(slug) ? TOURS : null) ?? timeVariantTarget(slug);
+  REMOVED_GUIDES[slug] ?? MERGED_GUIDES[slug] ?? DROPPED_GUIDES_10DEC[slug] ?? MERGED_DUPLICATES_11DEC[slug] ?? (GROUP_TOUR.test(slug) ? TOURS : null) ?? timeVariantTarget(slug);
