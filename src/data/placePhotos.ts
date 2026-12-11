@@ -54,6 +54,14 @@ export function placePhotoAltBySrc(src?: string): string | undefined {
 
 /** Heading subject → photo keys, most specific first; the first key that has a photo is used. */
 const SUBJECTS: [RegExp, string[]][] = [
+  // Trending pages (11 Dec 2026)
+  [/christmas/i, ['ne-shillong-cathedral']],
+  [/mechu[kh]h?a/i, ['ne-mechuka']],
+  [/\bhaa\b|chele ?la/i, ['nb-haa']],
+  [/pashupatinath/i, ['nb-pashupatinath', 'nb-kathmandu']],
+  [/janakpur|janaki/i, ['nb-janakpur']],
+  [/chitwan/i, ['nb-chitwan']],
+  [/poon ?hill|ghorepani/i, ['nb-poon-hill']],
   [/tiger'?s nest|taktsang/i, ['nb-tigers-nest']],
   [/punakha|dochula/i, ['nb-punakha']],
   [/thimphu/i, ['nb-thimphu']],
