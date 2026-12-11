@@ -13,7 +13,7 @@ const site = (key: string) => {
 };
 
 /** A photo of one of the fleet's cars; '' until reviewed. */
-export const RENTAL_VEHICLE_PHOTO = site('car-ertiga') ?? site('car-innova-crysta') ?? { src: '', alt: 'XTSY self-drive rental car' };
+export const RENTAL_VEHICLE_PHOTO = site('in-car-innova-crysta') ?? site('car-innova-crysta') ?? { src: '', alt: 'XTSY self-drive rental car' };
 
 export const TRAVEL_PHOTOS: Record<string, { src: string; alt: string }> = Object.fromEntries(
   ['tour-74', 'tour-75', 'tour-76', 'tour-77', 'tour-93', 'tour-65', 'tour-67', 'tour-66', 'tour-85', 'tour-86', 'tour-87', 'tour-90', 'tour-91', 'tour-92', 'tour-704', 'tour-204', 'tour-7', 'sig-5d-meghalaya-trip-package']
