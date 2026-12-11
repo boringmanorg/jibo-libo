@@ -213,8 +213,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Elephant Falls',
     slug: 'elephant-falls',
-    seoTitle: 'Elephant Falls Shillong: Distance, How to Reach & Best Time',
-    seoDescription: 'Three-tiered waterfall 12 km (about 30 minutes) from Shillong. How to reach by taxi, the best season, what to wear and pairing it with Shillong Peak.',
+    seoTitle: 'Elephant Falls Shillong: Entry Fee, Timings & Distance',
+    seoDescription: 'Elephant Falls, 12 km from Shillong: entry fee (about ₹20–30), timings, the steps to all three tiers, best season and how far it is from XTSY in New Shillong.',
     seoKeywords: 'elephant falls, elephant falls shillong, elephant waterfall, waterfalls in shillong, elephant falls entry fees, elephant falls distance from shillong, shillong waterfall',
     heroTagline: 'Three-Tiered Waterfall · 12 km from Shillong, Meghalaya',
     bookingAnchor: `Book a bed in Shillong from ${DORM_FROM} — 20 min from Elephant Falls`,
@@ -287,8 +287,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Nohkalikai Falls',
     slug: 'nohkalikai-falls',
-    seoTitle: 'Nohkalikai Falls, Cherrapunji — India\'s Tallest Plunge Waterfall',
-    seoDescription: 'Nohkalikai Falls, Cherrapunji: India\'s tallest plunge waterfall (340m). Viewpoint timings, entry fee, how to reach, the legend & best time to visit — updated 2026.',
+    seoTitle: 'Nohkalikai Falls: Height, Entry Fee, Timings & Viewpoint',
+    seoDescription: 'Nohkalikai Falls near Cherrapunji drops 340 m, India\'s tallest plunge waterfall. Entry fee, timings, the viewpoint, the legend and how far it is from Shillong.',
     seoKeywords: 'nohkalikai falls, nohkalikai falls view point, cherrapunji falls, cherrapunji waterfalls, nohkalikai falls story, meghalaya falls, waterfalls in meghalaya, plunge waterfall',
     heroTagline: 'India\'s Tallest Plunge Waterfall · Cherrapunji (Sohra), Meghalaya',
     bookingAnchor: 'Book a bed in Shillong from ₹450 — your base for Cherrapunji',
@@ -584,8 +584,10 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Bishop Falls',
     slug: 'bishop-falls',
+    seoTitle: 'Bishop Falls Shillong: Height, Viewpoint & How to Reach',
+    seoDescription: 'Bishop Falls (about 135 m) and Beadon Falls, seen from the Mawprem viewpoint 5 km from Shillong. Where to stand, entry and how to get there.',
     description: 'Bishop Falls is one of the tallest waterfalls in Meghalaya and is located near Shillong. The waterfall plunges from a height of over 130 meters into a deep forested valley below, creating a spectacular sight during the monsoon season.\n\nThe falls are often viewed alongside the nearby Beadon Falls, as both cascades are located close to each other within the same valley. The lush greenery surrounding the cliffs adds to the beauty of the waterfall.',
-    shortDescription: 'One of Meghalaya\'s tallest waterfalls, plunging 130 meters into a forested valley near Shillong.',
+    shortDescription: 'One of Meghalaya\'s tallest waterfalls, plunging about 135 m into a forested valley near Shillong.',
     region: 'Near Shillong',
     category: 'waterfall',
     bestTimeToVisit: 'June to October for the best views.',
@@ -597,6 +599,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Spread Eagle Falls',
     slug: 'spread-eagle-falls',
+    seoTitle: 'Spread Eagle Falls Shillong: Distance, Height & Tips',
+    seoDescription: 'Spread Eagle Falls, about 10 km from Shillong city: a two-tier waterfall of about 30 m. How to reach, how long to allow and the distance from XTSY.',
     description: 'Spread Eagle Falls is a charming waterfall located near Shillong Cantonment. The waterfall gets its name from the way the cascading water spreads across the rock face, resembling the wings of an eagle in flight.\n\nUnlike some of the taller waterfalls in Meghalaya, Spread Eagle Falls is known for its wide and graceful flow. The surrounding forest creates a peaceful environment ideal for quiet sightseeing.',
     shortDescription: 'A graceful waterfall near Shillong where water spreads across rocks like eagle wings.',
     region: 'Near Shillong',
@@ -677,8 +681,9 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Nongjrong Sunrise Viewpoint',
     slug: 'nongjrong-sunrise-viewpoint',
+    seoTitle: 'Nongjrong Sunrise Time by Month & How to Reach',
+    seoDescription: 'Sunrise time at Nongjrong for every month, when to leave Shillong, the sea-of-clouds season and how to reach this sunrise point 60 km from Shillong.',
     // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
-    seoTitle: "Nongjrong Sunrise Viewpoint: Best Time & How to Reach",
     description: 'Nongjrong Sunrise Viewpoint is one of the most spectacular sunrise spots in Meghalaya. Located in the East Khasi Hills, the viewpoint overlooks a deep valley where clouds gather during early morning, creating the illusion of a vast ocean of clouds beneath the surrounding hills.\n\nAs the sun rises, golden light spreads across the landscape and gradually illuminates the forests and valleys below.',
     shortDescription: 'A spectacular sunrise viewpoint where clouds form an ocean below the Khasi Hills.',
     region: 'East Khasi Hills',
@@ -692,6 +697,8 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Kynrem Falls',
     slug: 'kynrem-falls',
+    seoTitle: 'Kynrem Falls: Height, Entry, Timings & How to Reach',
+    seoDescription: 'Kynrem Falls drops 305 m in three tiers beside Thangkharang Park, 54 km from Shillong. Where to see it, park entry, timings and the best season.',
     description: 'Kynrem Falls is one of the tallest waterfalls in Meghalaya and is located within Thangkharang Park near Cherrapunji. The waterfall cascades down a steep cliff in three impressive tiers surrounded by lush greenery.\n\nDuring the monsoon season, the waterfall becomes extremely powerful as rainwater flows down the cliffs into the valley below.',
     shortDescription: 'A majestic three-tier waterfall within Thangkharang Park, one of the tallest in Meghalaya.',
     region: 'Cherrapunji & Sohra',
@@ -798,8 +805,9 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
   {
     name: 'Krem Liat Prah',
     slug: 'krem-liat-prah',
+    seoTitle: 'Krem Liat Prah: South Asia\'s Longest Cave (34 km)',
+    seoDescription: 'Krem Liat Prah in the East Jaintia Hills has about 34 km of mapped passages, the longest natural cave in South Asia. Who can go in, guides and how to plan it.',
     // SEO plan, 5 Dec 2026: says what the page actually answers (Search Console: position 7–9, low CTR).
-    seoTitle: "Krem Liat Prah: India's Longest Cave, Best Time & Tips",
     description: 'Krem Liat Prah is the longest cave in India and one of the most remarkable cave systems in South Asia. Located in the Jaintia Hills, the cave contains enormous chambers and complex underground passages.\n\nThe cave features stunning limestone formations and underground rivers that have shaped the rock over millennia.',
     shortDescription: 'India\'s longest cave system with enormous chambers in the Jaintia Hills.',
     region: 'Jaintia Hills',
