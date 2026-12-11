@@ -89,6 +89,8 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
   let hero = model.hero;
   const own = /\/img\/o\/(xtsy-|shnonpedeng-)/.test(hero.src);
   let showHero = heroPhotoFits(`/guides/${page.slug}`, hero.src);
+  // Nepal and Bhutan guides never show a Northeast stand-in photo (10 Dec 2026).
+  if (page.category === 'international') showHero = false;
   if (!(own && showHero) && page.category !== 'rentals') {
     const place = placePhotoFor(page.h1);
     if (place && heroPhotoFits(`/guides/${page.slug}`, place.src)) {
