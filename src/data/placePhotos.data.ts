@@ -3267,5 +3267,327 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Taktsang_Monastery,_Bhutan_01.jpg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-haa": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-haa-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-haa-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-haa-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-haa-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-haa-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-haa-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-haa-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-haa-1280.avif"
+   ]
+  ],
+  "alt": "Haa Valley, Bhutan",
+  "by": "Vinayaraj",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Haa_valley,_Ha_-_during_LGFC_-_Bhutan_2019_(85).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-pashupatinath": {
+  "w": 1280,
+  "h": 634,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-pashupatinath-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-pashupatinath-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-pashupatinath-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-pashupatinath-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-pashupatinath-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-pashupatinath-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-pashupatinath-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-pashupatinath-1280.avif"
+   ]
+  ],
+  "alt": "Pashupatinath Temple, Kathmandu",
+  "by": "Nabin K. Sapkota",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Pashupatinath_Temple_27.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-janakpur": {
+  "w": 1280,
+  "h": 959,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-janakpur-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-janakpur-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-janakpur-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-janakpur-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-janakpur-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-janakpur-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-janakpur-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-janakpur-1280.avif"
+   ]
+  ],
+  "alt": "Janaki Mandir, Janakpur",
+  "by": "Suyash.dwivedi",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Janaki_Mandir,_Janakpur_Nepal_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-chitwan": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-chitwan-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-chitwan-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-chitwan-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-chitwan-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-chitwan-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-chitwan-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-chitwan-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-chitwan-1280.avif"
+   ]
+  ],
+  "alt": "One-horned rhino, Chitwan National Park",
+  "by": "Aditya Pal",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Greater_one-horned_rhinoceros_at_Chitwan.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nb-poon-hill": {
+  "w": 1280,
+  "h": 579,
+  "srcs": [
+   [
+    480,
+    "/img/pl/nb-poon-hill-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/nb-poon-hill-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/nb-poon-hill-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/nb-poon-hill-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/nb-poon-hill-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/nb-poon-hill-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/nb-poon-hill-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/nb-poon-hill-1280.avif"
+   ]
+  ],
+  "alt": "Sunrise from Poon Hill, Nepal",
+  "by": "Ermakae",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Poon_Hill_PANO_20180323_075733.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "ne-mechuka": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/ne-mechuka-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/ne-mechuka-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/ne-mechuka-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/ne-mechuka-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/ne-mechuka-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/ne-mechuka-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/ne-mechuka-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/ne-mechuka-1280.avif"
+   ]
+  ],
+  "alt": "Mechuka valley, Arunachal Pradesh",
+  "by": "Quentin Talon &amp; Mario Geiger",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mechuka_overview_2.jpg",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "ne-shillong-cathedral": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/ne-shillong-cathedral-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/ne-shillong-cathedral-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/ne-shillong-cathedral-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/ne-shillong-cathedral-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/ne-shillong-cathedral-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/ne-shillong-cathedral-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/ne-shillong-cathedral-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/ne-shillong-cathedral-1280.avif"
+   ]
+  ],
+  "alt": "Cathedral of Mary Help of Christians, Shillong",
+  "by": "ANKAN",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Mary_Help_of_Christians_Cathedral,_Shillong_(3).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };

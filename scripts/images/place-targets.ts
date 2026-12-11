@@ -41,6 +41,14 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('nb-tigers-nest', 'Paro Taktsang (Tiger\'s Nest)', ['Paro Taktsang', 'Tiger\'s Nest Bhutan', 'Taktsang monastery'], /taktsang|tiger.?s nest/i),
   t('nb-thimphu', 'Tashichho Dzong, Thimphu', ['Tashichho Dzong', 'Thimphu', 'Buddha Dordenma'], /tashichho|thimphu|dordenma/i),
   t('nb-punakha', 'Punakha Dzong', ['Punakha Dzong', 'Punakha', 'Dochula pass chortens'], /punakha|dochula|dochu la/i),
+  // Trending pages (11 Dec 2026)
+  t('nb-haa', 'Haa Valley, Bhutan', ['Haa Valley Bhutan', 'Haa Dzong', 'Lhakhang Karpo Haa', 'Chele La pass Bhutan'], /\bhaa\b|chele ?la|lhakhang karpo/i),
+  t('nb-pashupatinath', 'Pashupatinath Temple, Kathmandu', ['Pashupatinath Temple', 'Pashupatinath', 'Pashupatinath Bagmati', 'Pashupatinath aarti'], /pashupati/i),
+  t('nb-janakpur', 'Janaki Mandir, Janakpur', ['Janaki Mandir', 'Janakpur Janaki temple', 'Janaki Mandir Janakpur'], /janaki|janakpur/i),
+  t('nb-chitwan', 'One-horned rhino, Chitwan National Park', ['Chitwan National Park rhinoceros', 'Chitwan rhino', 'Chitwan National Park', 'Rapti river Chitwan'], /chitwan/i),
+  t('nb-poon-hill', 'Sunrise from Poon Hill, Nepal', ['Poon Hill', 'Poon Hill sunrise', 'Ghorepani Poon Hill', 'Dhaulagiri from Poon Hill'], /poon ?hill|ghorepani/i),
+  t('ne-mechuka', 'Mechuka valley, Arunachal Pradesh', ['Mechuka', 'Mechukha', 'Mechuka valley', 'Samten Yongcha monastery'], /mechu[kh]h?a|samten yongcha/i),
+  t('ne-shillong-cathedral', 'Cathedral of Mary Help of Christians, Shillong', ['Cathedral of Mary Help of Christians Shillong', 'Shillong cathedral', 'Catholic Cathedral Laitumkhrah'], /cathedral|laitumkhrah/i),
   t('nb-bhutan', 'Taktsang Monastery, Paro, Bhutan', ['Paro Taktsang', 'Punakha Dzong', 'Paro valley Bhutan', 'Bhutan dzong'], /taktsang|punakha|paro|bhutan|dzong/i),
   // New guide pages, 5 Dec 2026.
   t('dest-david-scott-trail', 'David Scott Trail, Mawphlang', ['David Scott Trail', 'David Scott trek Meghalaya', 'Mawphlang trail', 'Lad Mawphlang'], /david scott|mawphlang/i),
