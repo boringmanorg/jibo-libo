@@ -15,6 +15,8 @@ import { IMG, first } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, PAD } from '@/components/v2/blocks';
 import { Photo, Marquee, Eyebrow, waLink, PhotoCaption } from '@/components/v2/primitives';
 import { TableBookingForm } from '@/components/v2/TableBookingForm';
+import { DineInOffer } from '@/components/v2/DineInOffer';
+import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
 import { LiveTables } from '@/components/v2/LiveTables';
 import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_HOURS_SENTENCE, BISTRO_LUNCH_DETAILS } from '@/data/tabBistroHours';
 import { BOOKING_URL } from '@/data/booking';
@@ -55,7 +57,7 @@ export default function BistroV2() {
         <script type="application/ld+json">{JSON.stringify(TAB_BISTRO_FAQ_SCHEMA)}</script>
         <script type="application/ld+json">{JSON.stringify(buildMenuSchema())}</script>
       </Helmet>
-      <PageShell bar={{ label: 'Book a table', to: '#book-a-table', note: 'TAB Bistro · Breakfast 8:45 AM–12 PM · Dinner 5–11 PM' }} cta={{ title: 'Hungry? Dinner runs till 11 PM.', sub: 'Book a table online or order on WhatsApp. Staying at XTSY? Breakfast is a short walk away.', bookTo: BOOKING_URL, bookLabel: 'Stay at XTSY' }}>
+      <PageShell bar={{ label: 'Book a table', to: '#book-a-table', note: `${DINE_IN_DISCOUNT}% off dine-in · Breakfast 8:45 AM–12 PM · Dinner 5–11 PM` }} cta={{ title: 'Hungry? Dinner runs till 11 PM.', sub: 'Book a table online or order on WhatsApp. Staying at XTSY? Breakfast is a short walk away.', bookTo: BOOKING_URL, bookLabel: 'Stay at XTSY' }}>
         <PageHero
           size="md"
           bg="#2F4A3F"
@@ -83,6 +85,7 @@ export default function BistroV2() {
           }
         />
         <Marquee className="bg-xt-cream text-xt-pine" markFill="#A12444" words={['North Indian', 'Tandoor', 'Indo-Chinese', 'Biryani', 'South Indian', 'Pasta', 'Breakfast', 'All-day café']} />
+        <div className={`${PAD} pt-10`}><DineInOffer /></div>
 
         <Section id="menu">
           <H2 eyebrow="The menu">What’s cooking</H2>

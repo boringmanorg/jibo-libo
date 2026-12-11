@@ -1,5 +1,6 @@
 import { avifSrcSet, avifUrl } from "@/data/cdnImages";
 import { SEO_CONTENT_UPDATED } from "@/lib/seo/contentUpdated";
+import { ctrHeadlineFor } from "@/data/ctrHeadlines";
 /**
  * TanStack-native head() builder.
  *
@@ -55,7 +56,10 @@ function avifPreload(href?: string, srcSet?: string) {
   return set && url ? { href: url, srcSet: set } : null;
 }
 
-export function buildRouteHead(input: RouteHeadInput) {
+export function buildRouteHead(routeInput: RouteHeadInput) {
+  // Click-focused search headlines (src/data/ctrHeadlines.ts) win over the page's own title and description.
+  const headline = routeInput.noIndex ? undefined : ctrHeadlineFor(routeInput.path);
+  const input: RouteHeadInput = headline ? { ...routeInput, title: headline.title, description: headline.description } : routeInput;
   const av = input.preloadImage ? avifPreload(input.preloadImage, input.preloadImageSrcSet) : null;
   const url = canonicalFor(input.path);
   // Every page gets a social preview image (SEO audit, 4 Dec 2026): its own image, else its hero,

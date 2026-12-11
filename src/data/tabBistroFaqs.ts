@@ -12,6 +12,7 @@
  * NS_PLACES in newShillong.ts.
  */
 import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_LAST_ORDER, BISTRO_LUNCH_DETAILS } from './tabBistroHours';
+import { OFFER_SENTENCE, OFFER_TERMS } from './tabBistroOffer';
 
 export interface BistroFaq { q: string; a: string }
 
@@ -38,6 +39,10 @@ export const tabBistroFaqs: BistroFaq[] = [
   {
     q: 'What are TAB Bistro’s opening hours?',
     a: `TAB Bistro is open every day for breakfast ${BISTRO_BREAKFAST.label} and dinner ${BISTRO_EVENING.label}, with last orders at ${BISTRO_LAST_ORDER.label}. ${BISTRO_LUNCH_DETAILS}`,
+  },
+  {
+    q: 'Is there a discount at TAB Bistro?',
+    a: `Yes. ${OFFER_SENTENCE} ${OFFER_TERMS}`,
   },
   {
     q: 'Is TAB Bistro open for lunch?',
