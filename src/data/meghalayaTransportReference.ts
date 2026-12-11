@@ -2,7 +2,7 @@ import { BRAND } from './brandFacts';
 
 export const TRANSPORT_REFERENCE = {
   path: '/travel-guide/guwahati-to-shillong-transport',
-  title: 'Guwahati to Shillong & Meghalaya Road Planning Guide | XTSY',
+  title: 'Guwahati to Shillong: Taxi, Bus & Road Planning | XTSY',
   description: 'Plan Guwahati–Shillong arrivals, compare taxis and buses, choose your stay area and organise Meghalaya road trips with official sources and safety checks.',
   reviewed: '18 November 2026',
   reviewedIso: '2026-11-18',
@@ -18,6 +18,7 @@ export const TRANSPORT_SOURCES = [
 export const TRANSPORT_QUESTIONS = [
   { q: 'Which transport options connect Guwahati and Shillong?', a: 'Meghalaya Tourism lists taxis, shared cabs and buses from Guwahati. Choose around your arrival time, luggage and final destination; confirm pickup, departure and drop-off directly with the operator.' },
   { q: 'How much time should I allow from Guwahati to Shillong?', a: 'Meghalaya Tourism gives an approximate three-hour road journey from Guwahati Airport. Your actual trip depends on the pickup, final address, traffic, stops and weather. This is not a guaranteed transfer time; allow a separate buffer for a flight or train.' },
+  { q: 'Can XTSY arrange a cab from Guwahati to Shillong?', a: 'Yes. The XTSY desk can arrange a car with a driver from Guwahati Airport or Guwahati Railway Station to Shillong, or a self-drive car with free pickup at either point. Send your arrival time, passenger count and luggage on WhatsApp for a quote; vehicles are supplied by partner rental agencies.' },
   { q: 'Will a shared taxi take me directly to XTSY?', a: 'Do not assume a shared taxi includes your accommodation drop-off. Confirm the exact Shillong stop with the operator and arrange onward travel to Mawdiangdiang Road, New Shillong Township, if staying at XTSY.' },
   { q: 'Does this guide show live road conditions or a live weather forecast?', a: 'No. This is a planning reference, not a live forecast or road-status feed. Check current IMD warnings and local official notices before departure; ask your operator about the specific route.' },
   { q: 'Can I take a train directly to Shillong?', a: 'Meghalaya Tourism identifies Guwahati Railway Station as the rail gateway for this journey. Plan an onward road transfer to Shillong rather than assuming the train reaches Shillong.' },

@@ -1,4 +1,5 @@
 import { avifSrcSet, avifUrl } from "@/data/cdnImages";
+import { SEO_CONTENT_UPDATED } from "@/lib/seo/contentUpdated";
 /**
  * TanStack-native head() builder.
  *
@@ -62,6 +63,26 @@ export function buildRouteHead(input: RouteHeadInput) {
   const abs = (src?: string) => (!src ? undefined : src.startsWith('https://') ? src : src.startsWith('/') ? `${SITE_URL}${src}` : undefined);
   const image = abs(input.image) ?? abs(input.preloadImage) ?? FALLBACK_OG_IMAGE;
 
+  // Freshness and authorship for answer engines (SEO/AEO audit, 11 Dec 2026): a page whose own
+  // schema carries no dateModified gets one WebPage node with dates, author and publisher.
+  const jsonLd = [...(input.jsonLd ?? [])];
+  if (!input.noIndex && !JSON.stringify(jsonLd).includes('"dateModified"')) {
+    jsonLd.push({
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: input.title,
+      description: input.description,
+      inLanguage: "en-IN",
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      publisher: { "@id": `${SITE_URL}/#organization` },
+      author: { "@type": "Organization", name: "XTSY Travel", url: SITE_URL },
+      datePublished: "2025-01-01",
+      dateModified: SEO_CONTENT_UPDATED,
+    });
+  }
+
   return {
     meta: [
       { title: input.title },
@@ -119,9 +140,9 @@ export function buildRouteHead(input: RouteHeadInput) {
         : []),
     ],
 
-    ...(input.jsonLd?.length
+    ...(jsonLd.length
       ? {
-          scripts: input.jsonLd.map((schema) => ({
+          scripts: jsonLd.map((schema) => ({
             type: "application/ld+json",
             children: JSON.stringify(schema),
           })),

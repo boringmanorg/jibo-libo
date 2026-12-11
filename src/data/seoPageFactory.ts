@@ -250,7 +250,9 @@ const buildPage = (params: {
   // already present) and append Why-XTSY + About-Group sections to every
   // programmatic page. Single source of truth: src/data/brandFacts.ts.
   const introHasBrand = /NEITA|270°|XTSY (ONE )?Ventures/i.test(params.intro);
-  const intro = introHasBrand ? params.intro : `${BRAND_OPENER} ${params.intro}`;
+  // Answer first (owner, 11 Dec 2026): answer engines and snippets quote the first
+  // sentence, so the brand line follows the page's own answer instead of leading it.
+  const intro = introHasBrand ? params.intro : `${params.intro} ${BRAND_OPENER}`;
   const sections = [...params.sections, whyXTSYSection()];
   return {
     slug: params.slug,

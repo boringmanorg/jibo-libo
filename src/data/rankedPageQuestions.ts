@@ -124,7 +124,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'Can I request a weekly or monthly workation quote?', a: 'Yes. Share your arrival date, length of stay and workspace needs with the desk to confirm availability, the rate and plan inclusions.' },
     { q: 'Can the desk help plan time off during a Shillong workation?', a: 'Yes. Ask about local sightseeing or trips toward Sohra and Dawki, allowing enough time for travel around your working schedule.' },
   ],
-  '/guides/2-day-meghalaya-itinerary': [
+  '/guides/2-day-meghalaya-trip': [
     { q: 'Can I customise a two-day Meghalaya trip?', a: 'Yes. Keep the route focused and share arrival and departure times with the desk. Confirm which stops fit the available road time instead of assuming the whole state can be covered in two days.' },
     { q: 'Can rain affect the two-day Meghalaya plan?', a: 'Yes. Rain, mist and road conditions can change sightseeing and travel times. Keep the stop list flexible and confirm conditions before leaving.' },
     enquiryQuestion,

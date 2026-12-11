@@ -3,6 +3,7 @@
 
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
+import { MEGHALAYA_MONTHS } from '@/data/meghalayaMonths';
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS, carLines, bikeLines, CAR_RANGE, SUV_FROM } from '@/data/rentalTerms';
 import { BIKE_FROM, CAR_FROM, SCOOTY_RATE } from '@/data/rentalFleet';
 
@@ -139,7 +140,7 @@ const transportPages: SEOPageData[] = [
     [
       { heading: 'How to Book', content: 'Simple 3-step booking:', listItems: ['Choose vehicle type & dates', 'Send booking request via WhatsApp', 'Get instant confirmation & pickup details'] },
       { heading: 'Pickup, drop and terms', content: 'How the rental works:', listItems: [RENTAL_TERMS.pickup, RENTAL_TERMS.otherAreas, RENTAL_TERMS.km, RENTAL_TERMS.damage] },
-      { heading: 'Why Book with XTSY', content: 'Advantages of booking through us:', listItems: ['No middlemen — direct pricing', 'Well-maintained, sanitized vehicles', '24/7 roadside assistance', 'Local driver option for mountain roads'] },
+      { heading: 'Why Book with XTSY', content: 'Advantages of booking through us:', listItems: ['One WhatsApp request; the desk confirms the vehicle, dates and total', 'Vehicles supplied by partner rental agencies', 'Driver option for mountain roads', 'Free pickup at Guwahati Railway Station or Airport'] },
     ],
     [
       { question: 'Where do I pick up the car?', answer: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
@@ -442,21 +443,7 @@ const accommodationExpansionPages: SEOPageData[] = [
 const seasonalPages: SEOPageData[] = [
   ...['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'].map((month, i) => {
     const monthCap = month.charAt(0).toUpperCase() + month.slice(1);
-    const seasons: Record<string, { weather: string; highlights: string[]; tip: string }> = {
-      january: { weather: 'Cold (5-15°C), dry, clear skies', highlights: ['Cherry blossom early signs', 'Clear mountain views', 'Low tourist crowds', 'Best waterfall photography'], tip: 'Pack warm layers, thermals, and a good jacket.' },
-      february: { weather: 'Cold to pleasant (7-18°C), dry', highlights: ['Cherry blossoms begin', 'Shillong Autumn Festival', 'Clear skies for trekking', 'Valentine getaway season'], tip: 'Perfect for outdoor activities with mild weather.' },
-      march: { weather: 'Pleasant (10-22°C), spring begins', highlights: ['Cherry blossoms peak', 'Spring festivals', 'Ideal trekking weather', 'Flower blooms everywhere'], tip: 'Best month for photography and cherry blossom viewing.' },
-      april: { weather: 'Warm (15-25°C), occasional showers', highlights: ['Lush green landscapes', 'Pre-monsoon waterfall flow', 'Nongkrem Dance Festival', 'Good for all activities'], tip: 'Light rain jacket recommended. Great all-round month.' },
-      may: { weather: 'Warm (18-25°C), pre-monsoon showers', highlights: ['Green landscapes', 'Good waterfall flow', 'Summer break crowd', 'Last window before monsoon'], tip: 'Book accommodation in advance — summer rush begins.' },
-      june: { weather: 'Warm (18-24°C), monsoon begins', highlights: ['Dramatic monsoon landscapes', 'Waterfalls at full power', 'Lush green everywhere', 'Lower hotel rates'], tip: 'Carry waterproof gear. Roads can be slippery.' },
-      july: { weather: 'Warm (18-23°C), heavy rainfall', highlights: ['Peak monsoon beauty', 'Cherrapunji at its wettest', 'Nohkalikai Falls spectacular', 'Misty mountain drives'], tip: 'Heavy rain expected. Book flexible itineraries.' },
-      august: { weather: 'Warm (18-23°C), heavy rain continues', highlights: ['Monsoon photography', 'Mushroom season', 'Budget-friendly rates', 'Fewer tourists'], tip: 'Best for budget travelers. Expect rain delays.' },
-      september: { weather: 'Pleasant (17-23°C), rain easing', highlights: ['Monsoon receding', 'Green landscapes remain', 'Waterfalls still flowing', 'Crowd-free exploration'], tip: 'Transition month — rain decreasing, landscapes still green.' },
-      october: { weather: 'Pleasant (13-22°C), post-monsoon', highlights: ['Shillong Autumn Festival', 'Perfect trekking weather', 'Clear skies return', 'Festival season begins'], tip: 'Best month to visit — perfect weather and festivals.' },
-      november: { weather: 'Cool (8-18°C), dry', highlights: ['Post-monsoon clarity', 'Excellent visibility', 'Music festivals', 'Comfortable trekking'], tip: 'Peak tourist season — book 2-3 weeks in advance.' },
-      december: { weather: 'Cold (4-14°C), dry, clear', highlights: ['Christmas celebrations', 'New Year parties', 'Clear winter skies', 'Bonfire nights at XTSY'], tip: 'Shillong celebrates Christmas grandly. Book early!' },
-    };
-    const s = seasons[month];
+    const s = MEGHALAYA_MONTHS[month];
     return mkPage(`meghalaya-in-${month}`, 'travel-guides' as SEOPageCategory, 'TravelGuide' as SchemaType,
       `Meghalaya in ${monthCap} 2026 — Weather & Guide | XTSY`,
       `Planning Meghalaya in ${monthCap}? Weather, best places, packing tips & things to do. Complete ${monthCap} travel guide by XTSY.`,
