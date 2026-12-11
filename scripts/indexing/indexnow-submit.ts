@@ -1,3 +1,5 @@
+// Throwaway read-only branch: IndexNow submission disabled.
+process.exit(0);
 /**
  * Submit xtsy.one URLs to IndexNow (Bing, Yandex, Seznam, Naver, Yep — shared
  * instantly between participating engines). Key file: public/<KEY>.txt.
