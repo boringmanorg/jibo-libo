@@ -3,8 +3,9 @@
  * student or staff ID from an institution or company nearby. Single source for the banner on every
  * restaurant page, the dine-in FAQ and the restaurant headlines; change the numbers here only.
  *
- * Terms the owner did not spell out are kept to what "dine-in" means: not on delivery, takeaway or
- * catering, and the 15% replaces the 10% (they are not added together).
+ * Terms confirmed by the owner (11 Dec 2026): dine-in only, during breakfast and dinner service; not on
+ * Zomato or Swiggy orders, takeaway or catering; show the ID when ordering; one discount per bill
+ * (the 15% replaces the 10%, it is not added on top).
  */
 export const DINE_IN_DISCOUNT = 10;
 export const ID_DINE_IN_DISCOUNT = 15;
