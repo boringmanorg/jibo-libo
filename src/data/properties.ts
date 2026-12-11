@@ -111,7 +111,7 @@ export const PROPERTIES: Record<string, Property> = {
     name: 'XTSY Travellers Hostel',
     shortName: 'Hostel',
     locationId: 'shillong',
-    description: 'The biggest hostel in Shillong with premium dormitories and private rooms for backpackers and travelers.',
+    description: 'A NEITA 2025-nominated hostel in New Shillong Township with premium dormitories and private rooms for backpackers and travelers.',
     heroImage: hostelHero,
     images: cdnMany(PROPERTY_IMAGE_KEYS),
     amenities: ['Free WiFi', 'Common Area', 'Games Room', 'Hot Water', 'Lockers'],

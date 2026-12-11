@@ -124,7 +124,7 @@ const HostelNearMe = memo(() => {
     },
     {
       q: 'Are there other hostels near me in Shillong worth comparing?',
-      a: 'Shillong has ~6 verified hostels. XTSY is the largest (India\'s biggest hostel in the northeast), rated 4.7★ from 261 Google reviews and sits in quiet New Shillong Township. See all XTSY stays on /stays or the guide at /stays/best-hostel-in-shillong.',
+      a: 'Shillong has ~6 verified hostels. XTSY is NEITA 2025-nominated, rated 4.7★ from 261 Google reviews and sits in quiet New Shillong Township. See all XTSY stays on /stays or the guide at /stays/best-hostel-in-shillong.',
     },
     {
       q: 'Can I walk-in without booking online?',

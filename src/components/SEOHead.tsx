@@ -34,7 +34,7 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
   home: {
     title: "Best Hostel in Shillong from ₹450/night | XTSY",
     description: "XTSY Travellers Hostel in New Shillong Township, Shillong — dorm beds, private rooms, Experience by XTSY and curated Meghalaya travel experiences. Check live rates and book direct.",
-    keywords: "best hostel Shillong, biggest hostel northeast India, Shillong hostel, Meghalaya accommodation, budget stay Shillong",
+    keywords: "best hostel Shillong, Shillong hostel, Meghalaya accommodation, budget stay Shillong",
   },
   travel: {
     title: "Meghalaya Tour Packages from ₹13,999 | XTSY",
@@ -47,9 +47,9 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
     keywords: "XTSY photos, Shillong hostel gallery, glass suite photos, hostel rooms Meghalaya",
   },
   about: {
-    title: "About XTSY — India's Biggest Hostel in Northeast",
+    title: "About XTSY — NEITA 2025-Nominated Hostel in Shillong",
     description: "Meet XTSY, a Shillong-based travel and hospitality brand operating XTSY Travellers Hostel and Experience by XTSY, with curated trips and services across Northeast India.",
-    keywords: "XTSY about, biggest hostel northeast, Shillong hostel story, NEITA 2025",
+    keywords: "XTSY about, Shillong hostel story, NEITA 2025",
   },
   booking: {
     title: "Book Shillong Hostel — Dorms ₹450+ | XTSY",
