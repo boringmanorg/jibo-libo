@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T17:29:45.199Z",
+ "checkedAt": "2026-12-11T06:23:00.527Z",
  "site": "http://localhost:4174",
  "sitemaps": [
   {
@@ -30,7 +30,7 @@
   {
    "sitemap": "https://xtsy.one/sitemap-guides.xml",
    "status": 200,
-   "urls": 115
+   "urls": 127
   },
   {
    "sitemap": "https://xtsy.one/sitemap-programmatic.xml",
@@ -53,14 +53,14 @@
    "urls": 2
   }
  ],
- "urlsChecked": 523,
- "healthy": 523,
+ "urlsChecked": 535,
+ "healthy": 535,
  "withIssues": 0,
  "byIssue": {},
- "medianMs": 50,
- "p95Ms": 104,
- "withStructuredData": 523,
- "withQuickAnswer": 354,
+ "medianMs": 43,
+ "p95Ms": 91,
+ "withStructuredData": 535,
+ "withQuickAnswer": 366,
  "extra": {
   "robots": 200,
   "llms": 200,

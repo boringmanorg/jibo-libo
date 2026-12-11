@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/roomTypes-DO6ubnV_.js",
-      "totalBytes": 168913,
-      "mappedBytes": 168913,
+      "bundleName": ".output/public/assets/roomTypes-BDOyxYwL.js",
+      "totalBytes": 181932,
+      "mappedBytes": 181932,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -24,13 +24,13 @@
           "size": 29240
         },
         "../../../src/data/sitePhotos.ts": {
-          "size": 19844
+          "size": 26037
         },
         "../../../src/data/placePhotos.data.ts": {
-          "size": 36760
+          "size": 43231
         },
         "../../../src/data/placePhotos.ts": {
-          "size": 6154
+          "size": 6509
         },
         "../../../src/data/cdnImages.ts": {
           "size": 1522
