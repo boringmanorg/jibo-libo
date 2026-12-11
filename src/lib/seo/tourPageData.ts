@@ -11,6 +11,7 @@ import { reviewedPhoto } from '@/data/tourPhotos';
 import { photoFor } from '@/data/v2TourImages';
 import { responsiveImage } from '@/data/cdnImages';
 import { describePage } from './metadataText';
+import { tourFaqs } from '@/data/tourFaqs';
 
 const toSlug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -99,6 +100,10 @@ export function tourHead(slug: string): RouteHeadInput {
       : { preloadImage: h.src }),
     ogType: 'website',
     ...(sikkim ? { noIndex: true, noIndexFollow: true } : {}),
-    jsonLd: [tourSchema, breadcrumb],
+    jsonLd: [tourSchema, breadcrumb, {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: (tour.faqs ?? tourFaqs(tour, getSignaturePackageBySlug(slug)?.pickupDrop)).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    }],
   };
 }

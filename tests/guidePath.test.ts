@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { ALL_SEO_PAGES } from '@/data/seoPages';
 import { readFileSync } from 'node:fs';
 import { guidePath } from '@/lib/guidePath';
 import { LEGACY_REDIRECTS } from '@/data/legacyRedirects';
@@ -11,7 +12,9 @@ import { LEGACY_REDIRECTS } from '@/data/legacyRedirects';
  */
 const routeTree = readFileSync('src/routeTree.gen.ts', 'utf8');
 const isRoute = (path: string) =>
-  routeTree.includes(`fullPath: '${path}'`) || routeTree.includes(`fullPath: '${path}/'`); // index routes end in /
+  routeTree.includes(`fullPath: '${path}'`) || routeTree.includes(`fullPath: '${path}/'`) || // index routes end in /
+  // Guide pages live on the dynamic /guides/$slug route.
+  (path.startsWith('/guides/') && ALL_SEO_PAGES.some((p) => p.slug === path.slice('/guides/'.length)));
 
 const singleSegment = Object.entries(LEGACY_REDIRECTS).filter(([from]) => /^\/[a-z0-9-]+$/.test(from));
 
