@@ -3310,7 +3310,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "alt": "Haa Valley, Bhutan",
   "by": "Vinayaraj",
   "source": "commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Haa_valley,_Ha_-_during_LGFC_-_Bhutan_2019_(221).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Haa_valley,_Ha_-_during_LGFC_-_Bhutan_2019_(85).jpg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
