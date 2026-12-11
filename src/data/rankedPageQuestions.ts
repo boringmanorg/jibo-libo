@@ -8,6 +8,7 @@ const dormRate = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
 import { NONGJRONG_SUNRISE } from './destinationQuickFacts';
 import { PANORAMA_STAY_ONLY } from './panoramaPricing';
 import { TRANSPORT_QUESTIONS } from './meghalayaTransportReference';
+import { tabBistroFaqs } from './tabBistroFaqs';
 
 export type RankedQuestion = { q: string; a: string };
 const suitePrice = `₹${PANORAMA_STAY_ONLY.toLocaleString('en-IN')}`;
@@ -109,11 +110,8 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'What facilities are described for XTSY dorm beds?', a: 'The dorm guide describes lockers, reading lights and charging points. Check the chosen room on the booking page and ask the desk about any specific requirements.' },
     { q: 'Where is the dormitory in Shillong?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong, rather than in Police Bazaar.' },
   ],
-  '/tab-bistro': [
-    { q: 'What are TAB Bistro’s official opening hours?', a: BISTRO_HOURS_SENTENCE },
-    { q: 'Can I book a table or request lunch at TAB Bistro?', a: `Use Book a table for a breakfast or dinner request and share the time and party size. ${BISTRO_LUNCH_DETAILS} Lunch requests go to the desk on WhatsApp for confirmation; they are not an extra table-service window.` },
-    { q: 'Is GST added to TAB Bistro menu prices?', a: 'No. The official menu prices are the full price, with no GST added. Check the menu and confirm the total with the desk when ordering or requesting catering.' },
-  ],
+  // Dine-in questions (11 Dec 2026); the same list feeds /tab-bistro's FAQPage schema.
+  '/tab-bistro': tabBistroFaqs,
   '/tours': [
     { q: 'What kinds of trips are in the XTSY tour catalogue?', a: 'The catalogue includes Meghalaya, Northeast India, other Indian destinations and international trips, with filters for interests such as couples, adventure and temple circuits.' },
     { q: 'Does every tour have a fixed price?', a: 'No. Some packages list a price while others are on request. Check the individual tour for duration and inclusions, and confirm a quote for your dates and group size.' },

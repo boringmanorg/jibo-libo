@@ -7,12 +7,12 @@ import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
 import { Link } from '@/lib/router-compat';
 import { menuSections } from '@/data/tabBistroMenu';
-import { tabBistroFaqs } from '@/components/tab-bistro/TabBistroFAQ';
+import { TAB_BISTRO_FAQ_SCHEMA } from '@/data/tabBistroFaqs';
 import { useRestaurantReviews } from '@/hooks/useRestaurantReviews';
 import { featuredBistroReviews } from '@/data/featuredGoogleReviews';
-import { buildRestaurantSchema, buildMenuSchema } from '@/data/tabBistroSchema';
+import { buildMenuSchema } from '@/data/tabBistroSchema';
 import { IMG, first } from '@/data/v2Images';
-import { PageShell, PageHero, Btn, Section, H2, FaqList, PAD } from '@/components/v2/blocks';
+import { PageShell, PageHero, Btn, Section, H2, PAD } from '@/components/v2/blocks';
 import { Photo, Marquee, Eyebrow, waLink, PhotoCaption } from '@/components/v2/primitives';
 import { TableBookingForm } from '@/components/v2/TableBookingForm';
 import { LiveTables } from '@/components/v2/LiveTables';
@@ -22,17 +22,11 @@ import { BOOKING_URL } from '@/data/booking';
 const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=TAB+Bistro+by+XTSY+Mawdiangdiang+New+Shillong+Township';
 
 export default function BistroV2() {
-  const { reviews, stats } = useRestaurantReviews();
+  const { reviews } = useRestaurantReviews();
   const [section, setSection] = useState(menuSections[0]?.id ?? '');
   const current = menuSections.find((s) => s.id === section) ?? menuSections[0];
-  const restaurantSchema = buildRestaurantSchema({
-    // No aggregateRating: `stats` now comes from the curated best-of Google reviews
-    // (all 5-star by selection), so emitting it would publish a 5.0 aggregate that
-    // misrepresents TAB Bistro's real Google rating. buildRestaurantSchema omits the
-    // block when these are undefined. Supply TAB Bistro's actual Google figures here
-    // (its own Business Profile, not the hostel's 4.7/261) to show a rating again.
-    reviews: reviews.map((r) => ({ name: r.name, rating: r.rating, comment: r.comment, date: r.isoDate.slice(0, 10) })),
-  });
+  // One Restaurant entity only: the route head's RESTAURANT_SCHEMA (siteSchemas.ts). A second block here
+  // used to repeat it with hostel-stay reviews, which do not describe the restaurant.
   // Best Google reviews pin first; approved diner reviews fill the rest.
   const topReviews = [
     ...featuredBistroReviews.map((r) => ({
@@ -58,7 +52,7 @@ export default function BistroV2() {
         canonicalUrl="https://xtsy.one/tab-bistro"
       />
       <Helmet>
-        <script type="application/ld+json">{JSON.stringify(restaurantSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(TAB_BISTRO_FAQ_SCHEMA)}</script>
         <script type="application/ld+json">{JSON.stringify(buildMenuSchema())}</script>
       </Helmet>
       <PageShell bar={{ label: 'Book a table', to: '#book-a-table', note: 'TAB Bistro · Breakfast 8:45 AM–12 PM · Dinner 5–11 PM' }} cta={{ title: 'Hungry? Dinner runs till 11 PM.', sub: 'Book a table online or order on WhatsApp. Staying at XTSY? Breakfast is a short walk away.', bookTo: BOOKING_URL, bookLabel: 'Stay at XTSY' }}>
@@ -105,22 +99,26 @@ export default function BistroV2() {
               </button>
             ))}
           </div>
-          <div role="tabpanel" className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {current?.categories.map((c, i) => (
-              <div key={c.title} className="xt-pop flex flex-col gap-3 rounded-3xl bg-white p-7" style={{ animationDelay: `${i * 0.05}s` }}>
-                <h3 className="m-0 text-[20px] font-extrabold">{c.title}</h3>
-                <ul className="m-0 flex list-none flex-col gap-2 p-0">
-                  {c.items.map((it) => (
-                    <li key={it.name} className="flex items-baseline justify-between gap-3 border-b border-dashed border-xt-line pb-2 text-[15px] last:border-0">
-                      <span>{it.name}</span>
-                      <span className="whitespace-nowrap font-extrabold text-xt-crimson">{it.price}</span>
-                    </li>
-                  ))}
-                </ul>
-                {c.note && <p className="m-0 text-[13px] text-xt-mute">{c.note}</p>}
-              </div>
-            ))}
-          </div>
+          {/* Every section is in the HTML so search engines and AI assistants can read the whole menu;
+              the tabs only choose which one is visible. */}
+          {menuSections.map((sec) => (
+            <div key={sec.id} role="tabpanel" aria-label={sec.label} hidden={sec.id !== current?.id} className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {sec.categories.map((c, i) => (
+                <div key={c.title} className="xt-pop flex flex-col gap-3 rounded-3xl bg-white p-7" style={{ animationDelay: `${i * 0.05}s` }}>
+                  <h3 className="m-0 text-[20px] font-extrabold">{c.title}</h3>
+                  <ul className="m-0 flex list-none flex-col gap-2 p-0">
+                    {c.items.map((it) => (
+                      <li key={it.name} className="flex items-baseline justify-between gap-3 border-b border-dashed border-xt-line pb-2 text-[15px] last:border-0">
+                        <span>{it.name}</span>
+                        <span className="whitespace-nowrap font-extrabold text-xt-crimson">{it.price}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  {c.note && <p className="m-0 text-[13px] text-xt-mute">{c.note}</p>}
+                </div>
+              ))}
+            </div>
+          ))}
           <p className="m-0 text-[13px] text-xt-mute">Prices in INR from the official TAB Bistro menu.</p>
         </Section>
 
@@ -198,7 +196,7 @@ export default function BistroV2() {
           </div>
         </section>
 
-        <FaqList faqs={tabBistroFaqs} />
+        {/* The dine-in questions render in the shared “People also ask” block (rankedPageQuestions.ts). */}
       </PageShell>
     </>
   );

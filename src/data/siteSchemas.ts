@@ -67,8 +67,12 @@ export const RESTAURANT_SCHEMA: Record<string, unknown> = {
   "@id": "https://xtsy.one/tab-bistro#restaurant",
   name: "TAB Bistro by XTSY",
   url: "https://xtsy.one/tab-bistro",
-  image: "https://xtsy.one/lovable-uploads/160f683c-a41c-41fd-8bdb-700d74a7e027.png",
-  servesCuisine: ["North Indian", "Tandoor", "Indo-Chinese", "Biryani", "South Indian", "Cafe"],
+  image: "https://xtsy.one/img/o/xtsy-tab-bistro-by-xtsy-1-1280.webp",
+  servesCuisine: ["North Indian", "Tandoor", "Indo-Chinese", "Biryani", "South Indian", "Pasta", "Breakfast", "Cafe"],
+  // The full priced menu is the Menu entity on the same page (tabBistroSchema.ts).
+  hasMenu: "https://xtsy.one/tab-bistro#menu",
+  hasMap: "https://g.page/tabbistrobyxtsy",
+  sameAs: ["https://g.page/tabbistrobyxtsy", "https://www.instagram.com/xtsy.one"],
   priceRange: "₹₹",
   telephone: "+91-8837317070",
   address: {
