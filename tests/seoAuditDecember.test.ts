@@ -271,8 +271,11 @@ describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026
     expect(legacyRedirectTarget('/guides/where-to-eat-in-shillong')).toBe('/guides/best-restaurants-shillong');
     expect(legacyRedirectTarget('/guides/chinese-food-in-shillong')).toBe('/guides/best-chinese-restaurant-in-shillong');
     expect(legacyRedirectTarget('/guides/catering-services-in-shillong')).toBe('/tab-bistro/catering');
-    expect(legacyRedirectTarget('/stays/homestays-in-shillong')).toBe('/stays');
-    expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/stays');
+    // Shillong homestay searches now land on the private-rooms page (owner, 10 Dec 2026).
+    expect(legacyRedirectTarget('/stays/homestays-in-shillong')).toBe('/guides/private-rooms-in-shillong');
+    expect(legacyRedirectTarget('/guides/homestay-in-shillong-tonight')).toBe('/guides/private-rooms-in-shillong');
+    expect(legacyRedirectTarget('/homestays-in-shillong')).toBe('/guides/private-rooms-in-shillong');
+    expect(legacyRedirectTarget('/guides/homestay-in-dawki')).toBe('/stays');
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     expect(ALL_SEO_PAGES.filter((p) => /homestay/.test(p.slug)).map((p) => p.slug)).toEqual([]);
   });

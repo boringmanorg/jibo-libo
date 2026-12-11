@@ -19,27 +19,43 @@
  */
 import type { MeghalayaDestination } from './meghalayaDestinations';
 
-export const DESTINATION_GUIDE_UPDATED = '2026-12-05';
+export const DESTINATION_GUIDE_UPDATED = '2026-12-10';
 
-type Facts = { km?: string; time?: string; entryFee?: string; timings?: string; difficulty?: string; parking?: string; visit?: string; permit?: string };
+type Facts = { km?: string; time?: string; fromXtsy?: string; height?: string; entryFee?: string; timings?: string; difficulty?: string; parking?: string; visit?: string; permit?: string; viewFrom?: string; sunrise?: string };
+
+/**
+ * Sunrise at Nongjrong (25.35° N, 91.98° E) on the 15th of each month, in IST, worked out with the
+ * NOAA solar equations (upper limb, standard refraction). First light is about 24 minutes earlier.
+ */
+export const NONGJRONG_SUNRISE: [string, string][] = [
+  ['January', '6:09 AM'], ['February', '5:58 AM'], ['March', '5:33 AM'], ['April', '5:00 AM'], ['May', '4:37 AM'], ['June', '4:31 AM'],
+  ['July', '4:40 AM'], ['August', '4:55 AM'], ['September', '5:07 AM'], ['October', '5:20 AM'], ['November', '5:39 AM'], ['December', '6:00 AM'],
+];
+const NONGJRONG_SUNRISE_SHORT = 'Mid-month, IST: Nov 5:39 AM, Dec 6:00 AM, Jan 6:09 AM, Feb 5:58 AM, Mar 5:33 AM; first light about 25 minutes earlier';
 
 /** Only values already stated in the guide copy. Anything absent is left out of the table. */
 const KNOWN: Record<string, Facts> = {
-  'elephant-falls': { km: '12 km', time: 'about 30 minutes by road', timings: 'Opens around 8 AM', entryFee: 'Small entry ticket and parking fee at the gate', visit: '15–20 minutes down the steps, the same back up' },
+  // Answer blocks (Search Console queries, 10 Dec 2026). Fees and timings are as reported by recent
+  // travel guides and differ between sources, so they are given as ranges with "check at the gate".
+  // "From XTSY" is the road distance from XTSY Travellers Hostel (OSRM), with drive time rounded up for hill roads.
+  'elephant-falls': { km: '12 km from the city centre', time: 'about 30–40 minutes by road', fromXtsy: '23 km, about 45 minutes', timings: 'Daytime, roughly 8–9 AM to 5–6 PM (times differ between sources; check at the gate)', entryFee: 'About ₹20–30 per person, plus a small camera charge (check at the gate)', visit: '15–20 minutes down the steps to the three tiers, the same back up' },
+  'nohkalikai-falls': { height: '340 m (1,115 ft), the tallest plunge waterfall in India', km: '53–55 km', time: 'about 1.5–2 hours by road', fromXtsy: '65 km, about 2 hours', entryFee: 'Small ticket, reported at ₹20–50, plus a camera charge (check at the gate)', timings: 'Roughly 8–9 AM to 5 PM', visit: '45 minutes to 1 hour; the viewpoint is a short walk from the car park', viewFrom: 'The viewing gallery above the gorge, about 5–7 km from Sohra town. There is no official path down to the pool: do not go down without a local guide.' },
+  'kynrem-falls': { height: '305 m (1,001 ft), in three tiers', km: '54 km (to Thangkharang Park)', time: 'about 2 hours by road', fromXtsy: '81 km, about 2.5 hours', entryFee: 'Free to view from the road; a small ticket for Thangkharang Park', timings: 'About 8 AM to 5 PM (Thangkharang Park)', viewFrom: 'Thangkharang Park on the cliff opposite, or the roadside point facing the falls' },
+  'spread-eagle-falls': { height: 'About 30 m (100 ft), in two tiers', km: 'about 10 km from the city centre', time: 'about 15–20 minutes by road', fromXtsy: '16 km, about 35 minutes', visit: 'About 30 minutes' },
+  'bishop-falls': { height: 'Bishop Falls about 135 m (443 ft), in three tiers; Beadon Falls beside it', km: 'about 5 km from the Shillong bus stand', time: 'about 15 minutes by road', fromXtsy: '10 km, about 25 minutes', entryFee: 'No ticket reported for the viewpoint', viewFrom: 'The Beadon–Bishop viewpoint at Mawprem near Mawlai, across the ravine. There is no road or path to the falls themselves.', visit: 'About 30 minutes' },
+  'krem-liat-prah': { height: 'About 34 km of mapped passages, the longest natural cave in South Asia', difficulty: 'Only for experienced cavers, with expert guides and caving gear', viewFrom: 'Shnongrim Ridge, East Jaintia Hills. There is no visitor path or lighting inside.' },
   'krang-suri-falls': { difficulty: 'Easy to moderate steps to the pool' },
   // From the guides' own copy (SEO plan, 5 Dec 2026). Distances are from Shillong city.
   'dawki-umngot-river': { km: '95 km', time: 'about 3 hours by road' },
   'dawki-suspension-bridge': { km: '95 km', time: 'about 3 hours by road (in Dawki town)', visit: 'About 30 minutes' },
   'shnongpdeng': { time: 'about 3 hours by road (near Dawki)' },
-  'nongjrong-sunrise-viewpoint': { time: 'about 2 hours by road; leave Shillong before dawn' },
+  'nongjrong-sunrise-viewpoint': { km: 'about 60 km', time: 'about 2 hours by road; leave Shillong before dawn', sunrise: NONGJRONG_SUNRISE_SHORT },
   'eco-park-sohra': { time: 'about 2 hours by road (in Cherrapunji town)' },
   'seven-sisters-falls': { time: 'about 2 hours by road; seen from Eco Park Sohra or Mawsmai' },
   'rainbow-falls': { difficulty: 'Demanding: from Tyrna, 1–2 hours beyond the Double Decker Root Bridge' },
-  'spread-eagle-falls': { visit: 'About 30 minutes' },
   'shillong-peak': { km: '10 km from the city centre' },
   'ranikor': { time: 'about 4 hours by road' },
   'nongkhnum-island': { time: 'about 4 hours by road' },
-  'krem-liat-prah': { difficulty: 'Only for experienced cavers, with expert guides and caving gear' },
   'siju-cave': { difficulty: 'Go with an experienced guide and good lights; not every section is open' },
   'balpakram-national-park': { permit: 'Permits needed; arrange in advance. Nearest town: Baghmara, about 50 km' },
   'tura-peak': { difficulty: 'Short, moderate trek near Tura town' },
@@ -80,7 +96,11 @@ export function quickFactsFor(d: MeghalayaDestination) {
     : `${base}. Best time to visit: ${season}. Stay at XTSY Travellers Hostel in New Shillong Township as your base.`;
 
   const rows: [string, string][] = [['Location', `${d.name}, ${d.region}, Meghalaya`]];
+  if (k.height) rows.push([d.category === 'cave' ? 'Size' : 'Height', k.height]);
   if (distance) rows.push(['From Shillong', distance]);
+  if (k.fromXtsy) rows.push(['From XTSY, New Shillong', k.fromXtsy]);
+  if (k.viewFrom) rows.push(['Where to see it', k.viewFrom]);
+  if (k.sunrise) rows.push(['Sunrise', k.sunrise]);
   // "checked <date>" is only meaningful next to a fee we actually have.
   if (k.entryFee) rows.push(['Entry', k.entryFee]);
   if (k.timings) rows.push(['Timings', k.timings]);
@@ -91,5 +111,16 @@ export function quickFactsFor(d: MeghalayaDestination) {
   if (k.permit) rows.push(['Permits', k.permit]);
   if (ADVISORY[d.slug]) rows.push(['Before you go', ADVISORY[d.slug]]);
 
-  return { inShort, rows };
+  // Answer-first FAQs from the same facts, so the FAQ schema answers the searches people make
+  // ("… entry fee", "… timings", "… distance from Shillong"). Only facts we have become questions.
+  const faqs: { q: string; a: string }[] = [];
+  if (k.entryFee) faqs.push({ q: `What is the entry fee for ${d.name}?`, a: `${k.entryFee}.` });
+  if (k.timings) faqs.push({ q: `What are the ${d.name} timings?`, a: `${k.timings}. Go early for fewer crowds and clearer views.` });
+  if (distance) faqs.push({ q: `How far is ${d.name} from Shillong?`, a: `${distance[0].toUpperCase()}${distance.slice(1)} from Shillong.${k.fromXtsy ? ` From XTSY Travellers Hostel in New Shillong it is ${k.fromXtsy}.` : ''}` });
+  if (k.height) faqs.push({ q: d.category === 'cave' ? `How long is ${d.name}?` : `How high is ${d.name}?`, a: `${k.height}.` });
+  if (k.viewFrom) faqs.push({ q: `Where is the best place to see ${d.name}?`, a: k.viewFrom });
+  // Lead the summary with the measurement people search for ("how high is …", "how long is …").
+  const h0 = k.height?.split(/[,;] /)[0].replace(new RegExp(`^${d.name}\\s*`), '').replace(/^About/, 'about');
+  const richHead = h0 ? (d.category === 'cave' ? `${d.name} has ${h0}. ` : `${d.name} is ${h0} high. `) : '';
+  return { inShort: `${richHead}${inShort}`, rows, faqs };
 }

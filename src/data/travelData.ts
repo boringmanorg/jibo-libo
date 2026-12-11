@@ -222,7 +222,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
     {
       id: 4,
       title: "Dawki Crystal Waters Winter Escape",
-      description: "Experience the world's clearest river during perfect winter weather — boat rides reveal the riverbed 20 feet below like floating on glass.",
+      description: "Three days at Dawki in the dry months, when the Umngot runs clear enough to see the riverbed from the boats: the boat ride, the old suspension bridge, the Tamabil border, and a night by the river at Shnonpedeng.",
       duration: "3 Days",
       difficulty: "Easy",
     price: "₹7,200",
@@ -714,7 +714,7 @@ export const internationalTours: Record<string, TourPackage[]> = {
       highlights: ["Kathmandu Durbar Square", "Swayambhunath Stupa", "Pokhara Lakeside", "Poon Hill Sunrise Trek", "Annapurna Base Camp Views", "Nepali Thali Experience"],
       bestSeason: "Oct-Apr",
       international: true,
-      visaInfo: "Visa on Arrival",
+      visaInfo: "No visa for Indians (passport or Voter ID); visa on arrival for most other nationalities",
       groupSize: "6-12 people",
       region: "South Asia"
     },
@@ -732,7 +732,7 @@ export const internationalTours: Record<string, TourPackage[]> = {
       highlights: ["Tiger's Nest Monastery Trek", "Thimphu Dzong Fortress", "Punakha Valley Exploration", "Bhutanese Archery Session", "Prayer Flag Planting", "Farm-to-Table Bhutanese Cuisine"],
       bestSeason: "Mar-May, Sep-Nov",
       international: true,
-      visaInfo: "Visa facilitated by XTSY",
+      visaInfo: "No visa for Indians: entry permit and SDF ₹1,200/night; others need a visa through a licensed operator",
       groupSize: "6-10 people",
       region: "South Asia"
     },
@@ -931,7 +931,7 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 704,
     title: "Solo Female Traveller — NE Cultural Trail",
-    description: "Exclusively designed for solo female travellers — curated cultural immersion with women guides, verified safe stays, and local sisterhood network.",
+    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (women-only dorm or a private room) and vetted stays from XTSY's accommodation network further out, a woman guide wherever one can be arranged, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹19,999",
@@ -939,7 +939,7 @@ const _soloAndBikeTours: TourPackage[] = [
     rating: 4.7,
     category: "cultural",
     location: "Northeast India",
-    highlights: ["Women Guides Only", "Verified Safe Homestays", "Local Sisterhood Network", "Cultural Workshop Access", "Emergency Support Line", "Solo Female Community"],
+    highlights: ["Women-only Dorm or Private Room at XTSY", "Vetted Stays from XTSY's Accommodation Network", "Woman Guide Where Available", "Cultural Workshop Access", "24/7 WhatsApp Support", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
     groupSize: "Solo Female (1 person)"
   },
