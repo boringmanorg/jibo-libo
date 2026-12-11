@@ -1,24 +1,27 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-CrTq0hGz.js",
-      "totalBytes": 961921,
-      "mappedBytes": 961921,
+      "bundleName": ".output/public/assets/guidePageData-BPqK215R.js",
+      "totalBytes": 995932,
+      "mappedBytes": 995932,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1257
+          "size": 1256
         },
         "../../../src/data/neItineraries.ts": {
-          "size": 26759
+          "size": 26767
         },
         "../../../src/data/newShillong.ts": {
-          "size": 22397
+          "size": 26111
+        },
+        "../../../src/data/nepalBhutan.ts": {
+          "size": 30173
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 83442
+          "size": 83450
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 57180
@@ -36,7 +39,7 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37366
+          "size": 37374
         },
         "../../../scripts/generate-seo-slugs.ts": {
           "size": 6325
@@ -69,7 +72,7 @@
           "size": 72012
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
-          "size": 25610
+          "size": 25626
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
           "size": 6775
@@ -78,7 +81,7 @@
           "size": 9934
         },
         "../../../src/data/seoQualityFilter.ts": {
-          "size": 1423
+          "size": 1456
         },
         "../../../src/data/seoPagesFestivals.ts": {
           "size": 4906
@@ -90,19 +93,19 @@
           "size": 156713
         },
         "../../../src/data/seoNormalize.ts": {
-          "size": 10506
+          "size": 10514
         },
         "../../../src/data/seoIndexPolicy.ts": {
           "size": 300
         },
         "../../../src/data/seoPages.ts": {
-          "size": 120045
+          "size": 120059
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 13875
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
-          "size": 10574
+          "size": 10567
         },
         "../../../src/data/seoLinkingWheel.ts": {
           "size": 4781
@@ -111,7 +114,7 @@
           "size": 12393
         },
         "../../../src/lib/seo/guidePageData.ts": {
-          "size": 2133
+          "size": 2170
         },
         "[sourceMappingURL]": {
           "size": 0
