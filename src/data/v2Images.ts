@@ -42,7 +42,7 @@ export const IMG = {
   sikkim: cdn('xtsyvoyage/Sikkim Cover Image.jpeg'),
   bumla: cdn('xtsyvoyage/Bumla Pass Bike Expedition.jpeg'),
   /** A Royal Enfield Himalayan (reviewed Commons photo) for bike rentals. */
-  royalEnfield: sitePhoto('bike-himalayan-411'),
+  royalEnfield: sitePhoto('in-bike-himalayan-any'),
 };
 
 export const first = (list: string[] | string): string => (Array.isArray(list) ? list[0] ?? '' : list);

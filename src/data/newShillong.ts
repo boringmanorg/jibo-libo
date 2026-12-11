@@ -312,7 +312,49 @@ export const NEW_SHILLONG_PAGES: Page[] = [
 export const ROOMS_PAGES = Object.keys(ROOMS_SLUG_BASE).map((id) => roomsPage(P[id]));
 NEW_SHILLONG_PAGES.push(...ROOMS_PAGES);
 
-export const NEW_SHILLONG_NEW_SLUGS = [...ROOMS_PAGES.map((p) => p.slug), 'new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'stay-near-nielit-shillong', 'stay-near-shillong-technology-park', 'hostel-near-meghalaya-assembly', 'hostel-near-mlcu-sti-hub', 'hostel-near-windermere-resort-shillong', 'hostel-near-zostel-shillong'];
+/**
+ * Private rooms in Shillong (owner, 10 Dec 2026): wins back the searches for family and couple rooms
+ * in Shillong ("homestay in Shillong", "Shillong homestay price") without using that word, since
+ * XTSY is not a homestay. The old homestay addresses for Shillong now 301 here (removedPages.ts).
+ */
+NEW_SHILLONG_PAGES.push({
+  slug: 'private-rooms-in-shillong',
+  title: 'Private Rooms in Shillong: Family & Couple Rooms | XTSY',
+  metaDescription: `Private rooms in Shillong with mountain views: King Room ${king()} for 2, Triple Room ${triple()} for 3, glass suite ${suite()}. Food on site, pets welcome.`,
+  h1: 'Private Rooms in Shillong',
+  intro: `Looking for a quiet, homely room in Shillong for your family or the two of you? XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, has private rooms with mountain views among the pines, TAB Bistro in the same building, a bonfire every night and a desk that plans your day trips. It is about 12 km from Police Bazaar, on the green side of the city.`,
+  quickAnswer: `Private rooms at XTSY in New Shillong: King Room with Mountain View ${king()} a night for 2 guests, Triple Room with Mountain View ${triple()} for 3, and the Experience by XTSY glass suite ${suite()} for 2 (stay only). Dorm beds start at ${dorm()}. Pay at the hotel; check-in 12 PM, check-out 11 AM.`,
+  sections: [
+    { heading: 'Rooms and prices', content: 'Per room per night, from the live booking inventory. Breakfast is ordered from the TAB Bistro menu.', listItems: [
+      `King Room with Mountain View: ${king()}, 2 guests`,
+      `Triple Room with Mountain View: ${triple()}, 3 guests, for families and friends`,
+      `Experience by XTSY glass suite: ${suite()}, 2 guests, stay only`,
+      `Travelling alone on a smaller spend? Dorm beds from ${dorm()}, including a women-only dorm`,
+    ] },
+    { heading: 'Why families and couples pick it', content: 'A small, friendly place rather than a big hotel.', listItems: [
+      'Mountain views and pine forest around the building',
+      'TAB Bistro on site for breakfast and dinner, with lunch on pre-order',
+      'A bonfire every night for guests',
+      'Cats and birds welcome; dogs depending on breed and size',
+      'The desk arranges cabs and day trips to Cherrapunji, Dawki and Laitlum',
+    ] },
+    { heading: 'Location', content: 'Mawdiangdiang Road, New Shillong Township: 2.2 km from NEIGRIHMS, 3.1 km from IIM Shillong, 12 km from Police Bazaar and 42 km from Shillong Airport. It suits people visiting the institutes and hospital in New Shillong, and anyone who wants a quiet base outside the city centre.', listItems: [] },
+    { heading: 'Longer stays', content: 'Staying a week or a month? The workation plans include breakfast from the TAB Bistro menu, stable business internet and daily housekeeping.', listItems: [] },
+  ],
+  faqs: [
+    { question: 'How much is a private room in Shillong at XTSY?', answer: `King Room with Mountain View ${king()} a night for 2 guests, Triple Room with Mountain View ${triple()} for 3, and the Experience by XTSY glass suite ${suite()} for 2, stay only.` },
+    { question: 'Is there a family room in Shillong?', answer: `Yes. The Triple Room with Mountain View sleeps 3 at ${triple()} a night. Larger families can book two rooms side by side; ask the desk.` },
+    { question: 'Is there a room in Shillong under ₹1,000?', answer: `Private rooms start at ${king()}. For under ₹1,000 a night, XTSY's dorm beds start at ${dorm()}, with a women-only dorm.` },
+    { question: 'Is food available?', answer: `Yes. TAB Bistro by XTSY is in the same building. ${BISTRO_HOURS_SENTENCE}` },
+    { question: 'Is it in Police Bazaar?', answer: 'No. XTSY is in New Shillong Township, about 12 km from Police Bazaar. The desk can book a cab into the city.' },
+    { question: 'Are pets allowed?', answer: 'Cats and birds are welcome; dogs depending on breed and size. Ask the desk about any extra charge.' },
+  ],
+  keywords: ['private rooms in shillong', 'family room in shillong', 'couple room shillong', 'rooms in shillong with mountain view', 'shillong room price', 'stay in shillong for family'],
+  relatedSlugs: related('private-rooms-in-shillong', ['rooms-near-iim-shillong', 'stay-near-iim-shillong', 'shillong-dormitory']).filter(Boolean),
+  ctaText: 'Check rooms and book', ctaLink: BOOKING_URL,
+} as Page);
+
+export const NEW_SHILLONG_NEW_SLUGS = [...ROOMS_PAGES.map((p) => p.slug), 'private-rooms-in-shillong', 'new-shillong-township-guide', 'stay-near-neiah', 'stay-near-mlcu-shillong', 'stay-near-laitumkhrah-shillong', 'stay-near-nielit-shillong', 'stay-near-shillong-technology-park', 'hostel-near-meghalaya-assembly', 'hostel-near-mlcu-sti-hub', 'hostel-near-windermere-resort-shillong', 'hostel-near-zostel-shillong'];
 export const NEW_SHILLONG_NEW_PAGES: SEOPageData[] = NEW_SHILLONG_PAGES.filter((p) => NEW_SHILLONG_NEW_SLUGS.includes(p.slug)).map((p) => ({
   // The hub sits with accommodation; stay and rooms pages with hostels, inside the category caps.
   ...p, category: p.slug === 'new-shillong-township-guide' ? 'accommodation' : 'hostels', schemaType: 'Article',

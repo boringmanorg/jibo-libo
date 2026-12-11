@@ -16,7 +16,7 @@ const vehiclePhoto = (v: Vehicle) => {
   return p ? p.srcs.find(([w]) => w >= 828)?.[1] ?? p.srcs[p.srcs.length - 1][1] : undefined;
 };
 
-import { BIKES, CARS, CAR_FROM, BIKE_FROM, type Vehicle } from '@/data/rentalFleet';
+import { BIKES, CARS, CAR_FROM, BIKE_FROM, SCOOTY_RATE, type Vehicle } from '@/data/rentalFleet';
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS } from '@/data/rentalTerms';
 
 const FAQS = [
@@ -39,8 +39,12 @@ const CARAVANS: Vehicle[] = [
   { name: 'Caravan Sprinter', price: 18000, tag: 'Overland Camper', specs: ['Sleeps 2–4', 'Kitchenette', 'Driver included'], badge: 'New' },
 ];
 
+// Owner, 5 Dec 2026: the Urbania is on enquiry; non-AC travellers added (seats + driver).
 const URBANIA: Vehicle[] = [
-  { name: 'Force Urbania (AC)', price: 13000, tag: 'Luxury Van', specs: ['17 seats', 'Pushback seats', 'Driver included'], badge: 'Groups' },
+  { name: 'Force Urbania (AC)', tag: 'Luxury Van', specs: ['17 seats', 'Pushback seats', 'Driver included'], badge: 'Groups', note: 'On enquiry' },
+  { name: 'Traveller 12+D (non-AC)', tag: 'Tempo traveller', specs: ['12 seats + driver', 'Non-AC', 'Driver included'], note: 'On enquiry', photo: 'in-van-traveller' },
+  { name: 'Traveller 17+D (non-AC)', tag: 'Tempo traveller', specs: ['17 seats + driver', 'Non-AC', 'Driver included'], note: 'On enquiry', photo: 'in-van-traveller' },
+  { name: 'Traveller 25+D (non-AC)', tag: 'Tempo traveller', specs: ['25 seats + driver', 'Non-AC', 'Driver included'], note: 'On enquiry', photo: 'in-van-traveller' },
 ];
 
 const bookText = (v: Vehicle) =>
@@ -51,7 +55,7 @@ const bookText = (v: Vehicle) =>
 export default function RentalsV2() {
   const [tab, setTab] = useState<'cars' | 'bikes' | 'caravan' | 'urbania'>('cars');
   const FLEETS = { cars: CARS, bikes: BIKES, caravan: CARAVANS, urbania: URBANIA } as const;
-  const TAB_LABELS = { cars: 'Cars', bikes: 'Bikes', caravan: 'Caravan', urbania: 'Urbania' } as const;
+  const TAB_LABELS = { cars: 'Cars', bikes: 'Bikes & scooty', caravan: 'Caravan', urbania: 'Vans' } as const;
   const list = FLEETS[tab];
   const ld = {
     '@context': 'https://schema.org',
@@ -60,29 +64,29 @@ export default function RentalsV2() {
     url: 'https://xtsy.one/xtsy-rentals',
     telephone: '+918837317070',
     areaServed: [{ '@type': 'State', name: 'Assam' }, { '@type': 'State', name: 'Meghalaya' }],
-    priceRange: '₹1,300 - ₹18,000 per day',
+    priceRange: `${inr(SCOOTY_RATE.day)} - ₹18,000 per day`,
     address: { '@type': 'PostalAddress', streetAddress: 'Mawdiangdiang Road, New Shillong Township', addressLocality: 'Shillong', addressRegion: 'Meghalaya', postalCode: '793018', addressCountry: 'IN' },
   };
   return (
     <>
       <SEOHead
         title="Assam & Meghalaya Car, Bike & Urbania Rentals | XTSY"
-        description="Browse self-drive cars, Royal Enfield bikes, a caravan and Force Urbania for Assam and Meghalaya. Compare daily rates and confirm availability on WhatsApp."
-        keywords="self drive car shillong, bike rental shillong, caravan rental shillong, urbania rental shillong, tempo traveller shillong, royal enfield rental meghalaya, car rental shillong"
+        description="Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Force Urbania and tempo travellers for Assam and Meghalaya. Compare daily rates and confirm availability on WhatsApp."
+        keywords="self drive car shillong, bike rental shillong, scooty rental shillong, caravan rental shillong, urbania rental shillong, tempo traveller shillong, royal enfield rental meghalaya, car rental shillong"
         canonicalUrl="https://xtsy.one/xtsy-rentals"
       />
       <Helmet><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>
-      <PageShell bar={{ label: 'Get a quote', to: waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals'), note: 'Cars · Bikes · Caravan · Urbania' }} cta={{ title: 'Keys, route, go.', sub: 'Tell us the vehicle and your dates on WhatsApp. We’ll confirm availability.', bookTo: '/expeditions', bookLabel: 'See expedition routes' }}>
+      <PageShell bar={{ label: 'Get a quote', to: waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals'), note: 'Cars · Bikes · Scooty · Caravan · Vans' }} cta={{ title: 'Keys, route, go.', sub: 'Tell us the vehicle and your dates on WhatsApp. We’ll confirm availability.', bookTo: '/expeditions', bookLabel: 'See expedition routes' }}>
         <PageHero
           bg="#1F2230"
           fg="#F5EFE6"
           muted="#C9CDD8"
           eyebrowColor="#E07A8B"
-          eyebrow="XTSY Rentals · Self-drive cars, bikes, caravan & Urbania"
+          eyebrow="XTSY Rentals · Self-drive cars, bikes, scooty, caravan, Urbania & travellers"
           title="XTSY Rentals — Assam & Meghalaya."
-          text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a 17-seat Force Urbania from ${inr(13000)} and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
+          text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a TVS NTorq scooty in Shillong at ${inr(SCOOTY_RATE.day)} a day (${inr(SCOOTY_RATE.twoDays)} for 2 days), a 17-seat Force Urbania and 12-, 17- and 25-seat non-AC travellers on enquiry, and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
           actions={<><Btn to="#fleet">See the fleet</Btn><Btn to={waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals')} kind="outline-light">Ask on WhatsApp</Btn></>}
-          media={<figure className="m-0 flex flex-col gap-1.5"><Photo src={IMG.royalEnfield} alt="Royal Enfield Himalayan" eager tone="night" className="aspect-[628/520] rounded-[32px]" /><PhotoCaption src={IMG.royalEnfield} /></figure>}
+          media={<figure className="m-0 flex flex-col gap-1.5"><Photo src={IMG.royalEnfield} alt="Royal Enfield Himalayan (India)" eager tone="night" className="aspect-[628/520] rounded-[32px]" /><PhotoCaption src={IMG.royalEnfield} /></figure>}
         />
 
         <Section id="fleet">

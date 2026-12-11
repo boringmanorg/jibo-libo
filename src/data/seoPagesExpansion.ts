@@ -4,7 +4,7 @@
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS, carLines, bikeLines, CAR_RANGE, SUV_FROM } from '@/data/rentalTerms';
-import { CAR_FROM } from '@/data/rentalFleet';
+import { BIKE_FROM, CAR_FROM, SCOOTY_RATE } from '@/data/rentalFleet';
 
 const inrN = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
@@ -69,19 +69,23 @@ const transportPages: SEOPageData[] = [
     ['car rental guwahati', 'rent car in guwahati', 'guwahati car hire', 'car booking guwahati']
   ),
 
+  // Owner, 10 Dec 2026: the only scooty is a TVS NTorq in Shillong, ₹700 a day or ₹1,200 for 2 days;
+  // the earlier Activa/Jupiter/Dio list and its ₹450–500 rates are gone.
   mkPage('scooty-rental-shillong', 'rentals', 'AutoRental',
-    'Scooty Rental in Shillong — From ₹500/Day | XTSY', 'Rent a scooty in Shillong from ₹500/day. Honda Activa, TVS Jupiter available. Explore Shillong city at your own pace. Book via XTSY.',
-    'Scooty Rental in Shillong', 'Explore Shillong on two wheels! Rent a scooty from XTSY and zip through the Scotland of the East at your own pace. Affordable daily rates, helmets included.',
+    `Scooty Rental in Shillong — TVS NTorq ${inrN(SCOOTY_RATE.day)}/Day | XTSY`, `Rent a TVS NTorq 125 scooty in Shillong for ${inrN(SCOOTY_RATE.day)} a day or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Send your dates on WhatsApp to confirm availability.`,
+    'Scooty Rental in Shillong', `XTSY rents a TVS NTorq 125 scooty in Shillong for ${inrN(SCOOTY_RATE.day)} a day, or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Send your dates and where you are staying on WhatsApp and the desk confirms availability.`,
     [
-      { heading: 'Scooty Options', content: 'Our two-wheeler fleet:', listItems: ['Honda Activa 125 — ₹500/day', 'TVS Jupiter — ₹500/day', 'Honda Dio — ₹450/day', 'Helmets (2) included free'] },
+      { heading: 'Scooty rate', content: 'One model, in Shillong only:', listItems: ['TVS NTorq 125', `${inrN(SCOOTY_RATE.day)} for 1 day`, `${inrN(SCOOTY_RATE.twoDays)} for 2 days`, 'Arranged in Shillong; not part of the Guwahati pickup fleet', 'Valid two-wheeler licence and ID needed'] },
       { heading: 'Best Scooty Routes in Shillong', content: 'Perfect routes for scooty exploration:', listItems: ['Police Bazaar to Shillong Peak (8 km)', 'Elephant Falls loop (12 km)', 'Ward\'s Lake & Lady Hydari Park circuit', 'Umiam Lake scenic drive (15 km)', 'Laitlum Canyons day trip (25 km)'] },
+      { heading: 'Going further?', content: 'For longer trips, see the XTSY Rentals page:', listItems: [`Royal Enfield bikes from ${inrN(BIKE_FROM)}/day`, `Self-drive cars from ${inrN(CAR_FROM)}/day, no km limit`] },
     ],
     [
+      { question: 'How much is a scooty in Shillong?', answer: `A TVS NTorq 125 from XTSY is ${inrN(SCOOTY_RATE.day)} a day, or ${inrN(SCOOTY_RATE.twoDays)} for 2 days. Message your dates on WhatsApp to confirm availability.` },
       { question: 'Can I take the scooty to Cherrapunji?', answer: 'We recommend scooties for Shillong city exploration only. For Cherrapunji/Dawki trips, our car rentals are safer on the mountain roads.' },
       { question: 'Do I need a license for scooty rental?', answer: 'Yes, a valid two-wheeler driving license is required. International visitors need an IDP.' },
     ],
     ['bike-rental-shillong', 'car-rental-shillong'],
-    ['scooty rental shillong', 'activa rental shillong', 'two wheeler rental shillong', 'scooty on rent shillong']
+    ['scooty rental shillong', 'scooty on rent shillong', 'ntorq rental shillong', 'two wheeler rental shillong']
   ),
 
   mkPage('suv-rental-shillong', 'rentals', 'AutoRental',
