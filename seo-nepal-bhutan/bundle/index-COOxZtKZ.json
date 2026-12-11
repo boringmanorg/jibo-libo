@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-DuqJUI6Q.js",
-      "totalBytes": 337528,
-      "mappedBytes": 321026,
-      "unmappedBytes": 16412,
+      "bundleName": ".output/public/assets/index-COOxZtKZ.js",
+      "totalBytes": 361885,
+      "mappedBytes": 345302,
+      "unmappedBytes": 16493,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -48,7 +48,7 @@
           "size": 16372
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/load-client.js": {
-          "size": 19408
+          "size": 19420
         },
         "../../../node_modules/seroval/dist/index.js": {
           "size": 24759
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 10761
+          "size": 10771
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -432,7 +432,7 @@
           "size": 614
         },
         "../../../src/data/legacyRedirects.ts": {
-          "size": 3144
+          "size": 3171
         },
         "../../../src/lib/guidePath.ts": {
           "size": 330
@@ -582,7 +582,7 @@
           "size": 449
         },
         "../../../src/routes/(tours)/tours/$slug.tsx": {
-          "size": 587
+          "size": 591
         },
         "../../../src/routes/(tours)/tours/3-day-meghalaya-itinerary.tsx": {
           "size": 630
@@ -647,8 +647,11 @@
         "../../../src/data/nearbyAdventures.ts": {
           "size": 3507
         },
+        "../../../src/data/cityGuides.ts": {
+          "size": 24015
+        },
         "../../../src/routes/(guides)/destinations/$state/$city/index.tsx": {
-          "size": 800
+          "size": 1008
         },
         "../../../src/routes/(guides)/destinations/$state/$city/$attraction.tsx": {
           "size": 1424
@@ -675,7 +678,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16412
+          "size": 16493
         },
         "[EOLs]": {
           "size": 90

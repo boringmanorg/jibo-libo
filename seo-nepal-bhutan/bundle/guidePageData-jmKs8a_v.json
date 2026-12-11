@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-BiWRm1w_.js",
-      "totalBytes": 991689,
-      "mappedBytes": 991689,
+      "bundleName": ".output/public/assets/guidePageData-jmKs8a_v.js",
+      "totalBytes": 995419,
+      "mappedBytes": 995419,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -12,13 +12,13 @@
           "size": 1241
         },
         "../../../src/data/neItineraries.ts": {
-          "size": 26759
+          "size": 26767
         },
         "../../../src/data/newShillong.ts": {
-          "size": 22397
+          "size": 26111
         },
         "../../../src/data/nepalBhutan.ts": {
-          "size": 30165
+          "size": 30173
         },
         "../../../src/data/seoPagesExpansion.ts": {
           "size": 82968
@@ -39,7 +39,7 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37374
+          "size": 37366
         },
         "../../../scripts/generate-seo-slugs.ts": {
           "size": 6325
@@ -99,7 +99,7 @@
           "size": 300
         },
         "../../../src/data/seoPages.ts": {
-          "size": 120059
+          "size": 120067
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 13875

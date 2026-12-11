@@ -1,7 +1,7 @@
 {
  "site": "http://localhost:4174",
- "pages": 538,
- "pagesWithFindings": 8,
+ "pages": 539,
+ "pagesWithFindings": 14,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -19,14 +19,24 @@
  },
  "info": {
   "info:check-in time seen": {
-   "12p": 66
+   "12p": 67
   },
   "info:check-out time seen": {
-   "10p": 1,
-   "11a": 68
+   "11a": 69,
+   "10p": 1
   }
  },
  "rules": {
+  "aeo:FAQ schema question not on page": {
+   "pages": 5,
+   "examples": [
+    "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
+    "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
+    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
+    "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
+    "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?"
+   ]
+  },
   "stale:year": {
    "pages": 4,
    "examples": [
@@ -39,8 +49,8 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/terms-of-service — ",
     "/about/privacy-policy — ",
+    "/about/terms-of-service — ",
     "/expeditions — "
    ]
   },
@@ -49,6 +59,18 @@
    "examples": [
     "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
     "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+   ]
+  },
+  "price:8-bed dorm": {
+   "pages": 1,
+   "examples": [
+    "/guides/shillong-dormitory — ₹500 — \"vellers Hostel in New Shillong: ₹450 a night in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers), ₹550\""
+   ]
+  },
+  "price:6-bed dorm": {
+   "pages": 1,
+   "examples": [
+    "/guides/shillong-dormitory — ₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm. Rates follow th\""
    ]
   }
  }
