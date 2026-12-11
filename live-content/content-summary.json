@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
- "pages": 561,
- "pagesWithFindings": 8,
+ "pages": 514,
+ "pagesWithFindings": 19,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,30 +10,44 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 11285
+   "bytes": 14187
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 15750
+   "bytes": 18651
   }
  },
  "info": {
   "info:check-in time seen": {
-   "12p": 66
+   "12p": 67
   },
   "info:check-out time seen": {
-   "11a": 68,
+   "11a": 69,
    "10p": 1
   }
  },
  "rules": {
   "stale:year": {
-   "pages": 4,
+   "pages": 8,
    "examples": [
     "/guides/new-shillong-township-guide — 2025 — \" (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025. It is under construction, with completi\"",
     "/guides/new-shillong-township-guide — 2025 — \"w Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS \"",
     "/guides/stay-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
-    "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\""
+    "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
+    "/guides/meghalaya-permit-for-tourists — 2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\"",
+    "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
+    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
+    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\""
+   ]
+  },
+  "aeo:FAQ schema question not on page": {
+   "pages": 5,
+   "examples": [
+    "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
+    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
+    "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
+    "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?",
+    "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?"
    ]
   },
   "aeo:no FAQ or question headings": {
@@ -49,6 +63,36 @@
    "examples": [
     "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
     "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+   ]
+  },
+  "seo:description > 160 chars": {
+   "pages": 1,
+   "examples": [
+    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
+   ]
+  },
+  "aeo:no concise answer paragraph under H1": {
+   "pages": 1,
+   "examples": [
+    "/tours/xtsy-rentals — 83"
+   ]
+  },
+  "location:wrong area": {
+   "pages": 1,
+   "examples": [
+    "/stays/hotels-in-shillong — Stay in Police Bazar for shops and taxis, Laitumkhrah for cafés, or New Shillong Township for quiet: XTSY there has dorm beds from ₹450 and private rooms from ₹2,600"
+   ]
+  },
+  "price:8-bed dorm": {
+   "pages": 1,
+   "examples": [
+    "/guides/shillong-dormitory — ₹500 — \"vellers Hostel in New Shillong: ₹450 a night in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers), ₹550\""
+   ]
+  },
+  "price:6-bed dorm": {
+   "pages": 1,
+   "examples": [
+    "/guides/shillong-dormitory — ₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm. Rates follow th\""
    ]
   }
  }
