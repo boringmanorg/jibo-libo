@@ -35,7 +35,7 @@ export default function GuwahatiToShillongTransport() {
         <nav aria-label="Breadcrumb" className="mb-6 text-sm text-muted-foreground"><Link to="/" className={textLinkClass}>Home</Link> / Travel guide</nav>
         <header>
           <p className="mb-3 text-sm font-semibold uppercase text-primary">Arrival & road-trip reference</p>
-          <h1 className="max-w-4xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Guwahati to Shillong & Meghalaya road planning</h1>
+          <h1 className="max-w-4xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Guwahati to Shillong by taxi, bus or car: road planning guide</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-muted-foreground">Choose an arrival transfer, build a realistic onward route and know what to check before you travel. Practical planning, with official sources—not a live road report.</p>
           <p className="mt-4 text-sm text-muted-foreground">Prepared by {BRAND.brand} · Sources reviewed <time dateTime={TRANSPORT_REFERENCE.reviewedIso}>{TRANSPORT_REFERENCE.reviewed}</time></p>
           <figure className="my-7">
@@ -46,7 +46,7 @@ export default function GuwahatiToShillongTransport() {
 
         <section className="border-y border-border py-7" aria-labelledby="quick-answer">
           <h2 id="quick-answer" className="mb-3 text-2xl font-bold">In short</h2>
-          <p className={paragraphClass}>Meghalaya Tourism identifies Guwahati Airport and Guwahati Railway Station as gateways for Shillong, with onward travel by taxi, shared cab or bus. Its airport-to-Shillong estimate is about three hours, but the pickup and final address matter: a city-centre stop is not the same as reaching New Shillong Township. Confirm the full journey, not just the intercity leg.</p>
+          <p className={paragraphClass}>Meghalaya Tourism identifies Guwahati Airport and Guwahati Railway Station as gateways for Shillong, with onward travel by taxi, shared cab or bus. Its airport-to-Shillong estimate is about three hours, but the pickup and final address matter: a city-centre stop is not the same as reaching New Shillong Township. Confirm the full journey, not just the intercity leg. The XTSY desk can arrange a car with a driver, or a self-drive car with free pickup at Guwahati Airport or Railway Station; <Link to="/tours/xtsy-rentals" className={textLinkClass}>see the vehicles</Link> and ask for a quote on WhatsApp.</p>
           <SourceLink id="arrival" />
         </section>
         <nav aria-label="On this page" className="flex flex-wrap gap-x-6 gap-y-1 border-b border-border py-4">
@@ -82,8 +82,8 @@ export default function GuwahatiToShillongTransport() {
           <p className={paragraphClass}>Start with the nights available between arrival and departure. Group nearby interests, then check the route with your driver or guide. A Shillong base can work for some outings, but repeated return drives may not suit a trip with long walks or distant stops. Consider an overnight closer to the next day's activities instead of treating every destination as a short excursion.</p>
           <ul className="mt-5 space-y-5 pl-5 list-disc">
             <li className={paragraphClass}><strong>Arrival-day scenery:</strong> consider <Link to="/destinations/meghalaya/shillong/umiam-lake" className={textLinkClass}>Umiam Lake</Link> only if daylight, luggage and your transfer arrangement allow a stop. Agree waiting and parking terms first.</li>
-            <li className={paragraphClass}><strong>Sohra / Cherrapunji:</strong> use the <Link to="/guides/cherrapunji-travel-guide" className={textLinkClass}>Cherrapunji guide</Link> to choose waterfall, cave or walking interests. A demanding walk deserves its own time, not a rushed addition before a long drive.</li>
-            <li className={paragraphClass}><strong>Dawki / Shnongpdeng:</strong> use the <Link to="/guides/dawki-umngot-river-guide" className={textLinkClass}>Dawki and Umngot guide</Link> as a starting point, then confirm local activity access and conditions. Photos do not guarantee clear water or activity availability.</li>
+            <li className={paragraphClass}><strong>Sohra / Cherrapunji:</strong> use the <Link to="/destinations/meghalaya/cherrapunji" className={textLinkClass}>Cherrapunji guide</Link> to choose waterfall, cave or walking interests. A demanding walk deserves its own time, not a rushed addition before a long drive.</li>
+            <li className={paragraphClass}><strong>Dawki / Shnongpdeng:</strong> use the <Link to="/destinations/meghalaya/dawki/dawki-umngot-river" className={textLinkClass}>Dawki and Umngot guide</Link> as a starting point, then confirm local activity access and conditions. Photos do not guarantee clear water or activity availability.</li>
           </ul>
           <p className={`mt-5 ${paragraphClass}`}>For a longer framework, the <Link to="/guides/10-day-meghalaya-itinerary" className={textLinkClass}>ten-day Meghalaya itinerary</Link> is a proposal to adapt—not a reservation or proof that each activity is open on your dates. Confirm walking ability, luggage arrangements and overnight locations before committing.</p>
         </section>

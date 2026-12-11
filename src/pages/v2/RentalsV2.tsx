@@ -27,6 +27,7 @@ const FAQS = [
   { q: 'What is the cancellation policy?', a: 'The booking amount is non-refundable — there is no free cancellation. You can change the pickup date once, subject to availability. No refund for no-shows. The security deposit is refunded when the vehicle is returned.' },
   { q: 'Where do I pick up and drop the vehicle?', a: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
   { q: 'Is there a kilometre limit?', a: `No. There is no kilometre limit on any vehicle; fuel is extra.` },
+  { q: 'Who owns the vehicles?', a: RENTAL_TERMS.supplier },
   { q: 'Who pays for damage?', a: `${RENTAL_TERMS.damage} Check the vehicle with the desk at pickup and note any existing marks.` },
   { q: 'Is there a minimum rental period?', a: 'Minimum rental is 1 day (24 hours). Weekly and monthly discounts available - contact us for special rates.' },
 ];

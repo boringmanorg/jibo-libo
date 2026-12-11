@@ -1,5 +1,6 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
+import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
 import { NE_ITINERARY_NEW_PAGES } from './neItineraries';
 import { NEW_SHILLONG_NEW_PAGES } from './newShillong';
 import { NEPAL_BHUTAN_NEW_PAGES } from './nepalBhutan';
@@ -1192,7 +1193,8 @@ const enforceBrandFacts = (pages: SEOPageData[]): SEOPageData[] => {
   const introHasBrand = (s: string) => /NEITA|270°|XTSY (ONE )?Ventures/i.test(s);
   const why = whyXTSYSection();
   return pages.map(p => {
-    const intro = introHasBrand(p.intro) ? p.intro : `${BRAND_OPENER} ${p.intro}`;
+    // Answer first: the page's own answer leads; the brand line follows it.
+    const intro = introHasBrand(p.intro) ? p.intro : `${p.intro} ${BRAND_OPENER}`;
     const existing = new Set(p.sections.map(s => s.heading));
     const extras: SEOSection[] = [];
     if (!existing.has(why.heading)) extras.push(why);
@@ -1234,7 +1236,7 @@ const dedupeH1 = (pages: SEOPageData[]): SEOPageData[] => {
 export const ALL_SEO_PAGES: SEOPageData[] = dedupeH1(
   enforceBrandFacts(
     applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES])
-  ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)) })).map((page) => {
+  ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)), sections: GUIDE_NEWS_SECTIONS[p.slug] ? [GUIDE_NEWS_SECTIONS[p.slug], ...p.sections] : p.sections })).map((page) => {
     if (page.category !== 'restaurants' && page.category !== 'food-dining') return normalizeSEOPage(page);
     const clean = (text: string) => removeExcludedCuisine(text);
     return normalizeSEOPage({
