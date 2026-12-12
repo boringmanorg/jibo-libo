@@ -26,6 +26,7 @@ import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { QuickFactsBar, TransitTable, RouteCalculator } from '@/components/v2/GuideTransit';
 import { BOOKING_URL } from '@/data/booking';
 import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
+import { DineInOffer } from '@/components/v2/DineInOffer';
 
 const NE_STATES = [
   { to: '/destinations/meghalaya', t: 'Meghalaya', d: 'Root bridges, Dawki, Cherrapunji — base yourself at XTSY.' },
@@ -100,6 +101,7 @@ export default function ProgrammaticV2() {
         </header>
 
         {transit && <div className={`${PAD} pb-6`}><QuickFactsBar t={transit} /></div>}
+        {page.category === 'restaurants' && <div className={`${PAD} pb-8`}><DineInOffer /></div>}
 
         <section className={`${PAD} grid gap-6 pb-10 lg:grid-cols-12`}>
           <div className="rounded-[24px] bg-xt-blush p-6 lg:col-span-7">
