@@ -2,6 +2,8 @@
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
 import { TRENDING_NE_PAGES, TRENDING_NB_PAGES } from './trendingPages';
+import { INDIA_DISCOVERY_PAGES } from './indiaDiscovery';
+import { HOSTEL_COMPARISON_PAGES } from './hostelComparison';
 import { NE_ITINERARY_NEW_PAGES } from './neItineraries';
 import { NEW_SHILLONG_NEW_PAGES } from './newShillong';
 import { NEPAL_BHUTAN_NEW_PAGES } from './nepalBhutan';
@@ -44,6 +46,8 @@ export interface SEOSection {
   heading: string;
   content: string;
   listItems?: string[];
+  /** Optional internal links shown under the section (site paths only). */
+  links?: { to: string; label: string }[];
 }
 
 export interface SEOPageData {
@@ -1236,7 +1240,7 @@ const dedupeH1 = (pages: SEOPageData[]): SEOPageData[] => {
 
 export const ALL_SEO_PAGES: SEOPageData[] = dedupeH1(
   enforceBrandFacts(
-    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES, ...TRENDING_NE_PAGES, ...TRENDING_NB_PAGES])
+    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES, ...TRENDING_NE_PAGES, ...TRENDING_NB_PAGES, ...INDIA_DISCOVERY_PAGES, ...HOSTEL_COMPARISON_PAGES])
   ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)), sections: GUIDE_NEWS_SECTIONS[p.slug] ? [GUIDE_NEWS_SECTIONS[p.slug], ...p.sections] : p.sections })).map((page) => {
     if (page.category !== 'restaurants' && page.category !== 'food-dining') return normalizeSEOPage(page);
     const clean = (text: string) => removeExcludedCuisine(text);
