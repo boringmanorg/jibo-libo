@@ -46,8 +46,9 @@ export function buildMenuSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Menu",
+    "@id": `${TAB_BISTRO_URL}#menu`,
     name: `${TAB_BISTRO_NAME} Menu`,
-    url: TAB_BISTRO_URL,
+    url: `${TAB_BISTRO_URL}#menu`,
     inLanguage: "en-IN",
     hasMenuSection: menuSections.map((section) => ({
       "@type": "MenuSection",

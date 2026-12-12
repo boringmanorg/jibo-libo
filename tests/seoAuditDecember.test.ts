@@ -157,11 +157,14 @@ describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 202
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
     const sitemaps = ['hostel', 'programmatic', 'guides'].map((n) => readFileSync(`public/sitemap-${n}.xml`, 'utf8')).join('');
+    const { removedGuideTarget } = await import('@/data/removedPages');
     for (const [slug, target] of Object.entries(MERGED_GUIDES)) {
-      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(target);
+      // A target merged again later (11 Dec 2026 restaurant consolidation) is followed in one hop.
+      const final = (target.startsWith('/guides/') && removedGuideTarget(target.slice(8))) || target;
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(final);
       expect(live.has(slug), slug).toBe(false);
       expect(sitemaps.includes(`/guides/${slug}<`), slug).toBe(false);
-      if (target.startsWith('/guides/')) expect(live.has(target.slice(8)), `${slug} → ${target}`).toBe(true);
+      if (final.startsWith('/guides/')) expect(live.has(final.slice(8)), `${slug} → ${final}`).toBe(true);
     }
     expect(legacyRedirectTarget('/guides/hostel-in-kohima-tonight')).toBe('/destinations/nagaland/kohima');
   });
@@ -268,7 +271,8 @@ describe('Northeast itinerary pages (SEO plan step 4, owner approved 5 Dec 2026)
 describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026)', () => {
   it('redirects the copies to one page per intent and every homestay page to /stays', async () => {
     const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
-    expect(legacyRedirectTarget('/guides/where-to-eat-in-shillong')).toBe('/guides/best-restaurants-shillong');
+    // best-restaurants-shillong itself was merged into /tab-bistro on 11 Dec 2026; its aliases follow in one hop.
+    expect(legacyRedirectTarget('/guides/where-to-eat-in-shillong')).toBe('/tab-bistro');
     expect(legacyRedirectTarget('/guides/chinese-food-in-shillong')).toBe('/guides/best-chinese-restaurant-in-shillong');
     expect(legacyRedirectTarget('/guides/catering-services-in-shillong')).toBe('/tab-bistro/catering');
     // Shillong homestay searches now land on the private-rooms page (owner, 10 Dec 2026).
@@ -354,7 +358,10 @@ describe('Indexing fixes (GSC, 10 Dec 2026)', () => {
   });
   it('the recrawl list holds only old addresses, never a sitemap page', () => {
     const recrawl = readFileSync('public/redirects-recrawl.xml', 'utf8');
-    expect(recrawl).not.toMatch(/xtsy\.one\/guides\//);
+    const sitemapUrls = new Set(readdirSync('public').filter((f) => /^sitemap.*\.xml$/.test(f))
+      .flatMap((f) => [...readFileSync(`public/${f}`, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])));
+    const old = [...recrawl.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    expect(old.filter((u) => sitemapUrls.has(u))).toEqual([]);
     expect(readFileSync('public/sitemap_index.xml', 'utf8')).not.toMatch(/redirects-recrawl/);
   });
 });
