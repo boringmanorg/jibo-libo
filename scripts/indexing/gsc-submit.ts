@@ -52,12 +52,15 @@ const UAS: Record<string, string> = {
 const PAGES = ['/', '/guides/meghalaya-travel-guide', '/destinations/meghalaya/cherrapunji/nohkalikai-falls', '/stays/best-hostel-in-shillong', '/guides/nepal-trip-from-india'];
 
 async function main() {
-  // THROWAWAY: is the latest build live?
-  const paths = ['/guides/christmas-in-shillong', '/guides/meghalaya-permit-for-tourists', '/guides/kathmandu-to-pokhara', '/guides/nepal-trip-from-india', '/guides/private-rooms-in-shillong', '/guides/nohkalikai-falls-guide', '/guides/scooty-rental-shillong', '/about'];
-  for (const p of paths) {
-    const r = await fetch(`https://xtsy.one${p}`, { redirect: 'manual', headers: { 'user-agent': 'Mozilla/5.0 xtsy-ci' } });
-    const t = await r.text();
-    console.log('LIVE', p, r.status, r.headers.get('location') ?? '-', (t.match(/<title>([^<]*)<\/title>/) ?? [])[1] ?? '-', t.includes('biggest') ? 'HAS-biggest' : '');
+  // THROWAWAY: OSRM road distance/time for the weekend-getaway pages (do not merge).
+  const R: Record<string, [number, number, Record<string, [number, number]>]> = {"guwahati": [26.1445, 91.7362, {"shillong": [25.5788, 91.8933], "xtsy": [25.6025, 91.9449], "cherrapunji": [25.2702, 91.7323], "dawki": [25.1867, 92.0186], "kaziranga": [26.5775, 93.4006], "pobitora": [26.2397, 92.05], "manas": [26.6517, 90.9667], "haflong": [25.1694, 93.0167], "tezpur": [26.6338, 92.8008], "nameri": [26.93, 92.84]}], "kolkata": [22.5726, 88.3639, {"digha": [21.6266, 87.5074], "mandarmani": [21.66, 87.7], "shantiniketan": [23.68, 87.6855], "sundarbans-godkhali": [22.1167, 88.7333], "bishnupur": [23.0742, 87.32], "puri": [19.8135, 85.8312], "darjeeling": [27.041, 88.2663]}], "bangalore": [12.9716, 77.5946, {"mysore": [12.2958, 76.6394], "coorg-madikeri": [12.4244, 75.7382], "chikmagalur": [13.3153, 75.7754], "ooty": [11.4064, 76.6932], "hampi": [15.335, 76.46], "pondicherry": [11.9416, 79.8083], "wayanad-kalpetta": [11.6085, 76.083], "nandi-hills": [13.3702, 77.6835], "gokarna": [14.5479, 74.3188]}], "delhi": [28.6139, 77.209, {"agra": [27.1767, 78.0081], "jaipur": [26.9124, 75.7873], "rishikesh": [30.0869, 78.2676], "mussoorie": [30.4598, 78.0644], "nainital": [29.3803, 79.4636], "corbett-ramnagar": [29.3948, 79.1265], "shimla": [31.1048, 77.1734], "neemrana": [27.989, 76.3866]}], "mumbai": [19.076, 72.8777, {"lonavala": [18.7537, 73.4068], "alibaug": [18.6414, 72.8722], "igatpuri": [19.695, 73.56], "mahabaleshwar": [17.9307, 73.6477], "nashik": [19.9975, 73.7898], "matheran-dasturi": [18.9866, 73.2707], "kashid": [18.441, 72.91]}], "chennai": [13.0827, 80.2707, {"mahabalipuram": [12.6208, 80.1945], "pondicherry": [11.9416, 79.8083], "yelagiri": [12.5794, 78.64], "tirupati": [13.6288, 79.4192], "kanchipuram": [12.8342, 79.7036], "pulicat": [13.4167, 80.3167], "vellore": [12.9165, 79.1325]}], "hyderabad": [17.385, 78.4867, {"warangal": [17.9689, 79.5941], "srisailam": [16.0726, 78.8687], "bidar": [17.9133, 77.5301], "nagarjuna-sagar": [16.575, 79.311], "ananthagiri-hills": [17.315, 77.865], "hampi": [15.335, 76.46]}], "coimbatore": [11.0168, 76.9558, {"ooty": [11.4064, 76.6932], "coonoor": [11.353, 76.7959], "valparai": [10.327, 76.955], "munnar": [10.0889, 77.0595], "kodaikanal": [10.2381, 77.4892], "athirappilly": [10.2851, 76.57], "malampuzha": [10.83, 76.68]}]};
+  for (const [city, [lat, lon, dests]] of Object.entries(R)) for (const [d, [dl, dn]] of Object.entries(dests)) {
+    try {
+      const r = await fetch(`https://router.project-osrm.org/route/v1/driving/${lon},${lat};${dn},${dl}?overview=false`, { headers: { 'user-agent': 'xtsy-ci/1.0' } });
+      const j = await r.json() as any; const rt = j.routes?.[0];
+      console.log('OSRM', city, d, rt ? (rt.distance / 1000).toFixed(0) : 'NA', rt ? (rt.duration / 3600).toFixed(1) : 'NA');
+    } catch (e) { console.log('OSRM', city, d, 'ERR', String(e)); }
+    await new Promise((res) => setTimeout(res, 1100));
   }
 }
 
