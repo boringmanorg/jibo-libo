@@ -8,8 +8,8 @@ import { Link, useLocation } from '@/lib/router-compat';
 import xtsyLogo from '@/assets/xtsy-color-logo.webp';
 import { cn } from '@/lib/utils';
 import { XtsyMark, WHATSAPP_DISPLAY, waLink } from './primitives';
-import { inr, lowestDormPrice } from './pricing';
 import { BOOKING_URL } from '@/data/booking';
+import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
 
 const IntelligentSearchOverlay = lazy(() => import('@/components/IntelligentSearchOverlay'));
 
@@ -91,9 +91,14 @@ export default function SiteHeader() {
     <>
     <div className="xt sticky top-0 z-50">
       <div className="flex h-9 items-center justify-center gap-3 overflow-hidden bg-xt-slate px-4 text-[12px] font-semibold text-xt-paper sm:h-10 sm:text-[14px]">
-        <span className="hidden whitespace-nowrap sm:inline">Book direct with the XTSY desk</span>
-        <span aria-hidden="true" className="hidden opacity-50 sm:inline">·</span>
-        <Link to={BOOKING_URL} className="flex h-full items-center whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">Dorm beds from {inr(lowestDormPrice())}/night</Link>
+        {/* Owner, 12 Dec 2026: the strip features the two other XTSY brands instead of the dorm price. */}
+        <Link to="/tours" className="flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">
+          <span className="font-extrabold">Voyage by XTSY</span><span className="hidden opacity-80 sm:inline">tours &amp; rentals across the Northeast</span>
+        </Link>
+        <span aria-hidden="true" className="opacity-50">·</span>
+        <Link to="/tab-bistro" className="flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">
+          <span className="font-extrabold">TAB Bistro by XTSY</span><span className="hidden opacity-80 sm:inline">{DINE_IN_DISCOUNT}% off dine-in</span>
+        </Link>
         <span aria-hidden="true" className="hidden opacity-50 lg:inline">·</span>
         <span className="hidden whitespace-nowrap lg:inline">New Shillong Township, near IIM &amp; NIFT Shillong</span>
       </div>
