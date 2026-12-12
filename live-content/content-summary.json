@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
- "pages": 514,
- "pagesWithFindings": 19,
+ "pages": 529,
+ "pagesWithFindings": 22,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 14187
+   "bytes": 16793
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 18651
+   "bytes": 21257
   }
  },
  "info": {
@@ -23,7 +23,8 @@
   },
   "info:check-out time seen": {
    "11a": 69,
-   "10p": 1
+   "10p": 1,
+   "12p": 1
   }
  },
  "rules": {
@@ -34,10 +35,10 @@
     "/guides/new-shillong-township-guide — 2025 — \"w Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS \"",
     "/guides/stay-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
     "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
+    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
-    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
-    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\""
+    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\""
    ]
   },
   "aeo:FAQ schema question not on page": {
@@ -54,8 +55,8 @@
    "pages": 3,
    "examples": [
     "/expeditions — ",
-    "/about/privacy-policy — ",
-    "/about/terms-of-service — "
+    "/about/terms-of-service — ",
+    "/about/privacy-policy — "
    ]
   },
   "placeholder:coming soon": {
@@ -63,6 +64,27 @@
    "examples": [
     "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
     "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+   ]
+  },
+  "seo:title > 60 chars": {
+   "pages": 2,
+   "examples": [
+    "/destinations/meghalaya/shillong/mawphlang-sacred-forest — 62: Mawphlang Sacred Forest: Guarded by Khasi Custom for Centuries",
+    "/guides/private-rooms-in-shillong — 62: Private Rooms in Shillong for Families & Couples, in the Pines"
+   ]
+  },
+  "rating:review count": {
+   "pages": 2,
+   "examples": [
+    "/guides/hostels-in-shillong-compared — 201 (expected 261) — \"M / 10 AM. ✓ Ratings: XTSY: 4.7/5 on Google from 261 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 \"",
+    "/guides/hostels-in-shillong-compared — 25 (expected 261) — \" Google from 261 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Group trips: XTSY: Megha\""
+   ]
+  },
+  "policy:pets": {
+   "pages": 2,
+   "examples": [
+    "/guides/hostels-in-shillong-compared — SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Ask the desk. Zostel: 18+ o",
+    "/guides/hostels-in-shillong-compared — y taxi. Does Zostel Shillong allow pets? + − No, its house rules say no pets. XTSY Travellers Hostel welcomes cats and "
    ]
   },
   "seo:description > 160 chars": {
