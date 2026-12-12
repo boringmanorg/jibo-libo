@@ -23,6 +23,7 @@ import { travel, pointOfHub, pointOfPlace, type Point } from '@/lib/travel/routi
 import { heroPhotoFits } from '@/data/heroPhotoFit';
 import { placePhotoFor } from '@/data/placePhotos';
 import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
+import { HUB_SLUG, hubForNow, isDiscoverySlug } from '@/data/indiaDiscovery';
 
 export interface GuideTransit {
   placeId: string;
@@ -61,6 +62,8 @@ export type ProgrammaticPayload =
       model: NonNullable<ReturnType<typeof programmaticModel>>;
       /** False when the page's fallback photo shows another place or subject: no photo is shown. */
       showHero: boolean;
+      /** An all-India discovery page (src/data/indiaDiscovery.ts). */
+      discovery: boolean;
       label: string;
       town: string | null;
       beyond: boolean;
@@ -99,6 +102,14 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
       showHero = true;
     }
   }
+  // All-India discovery pages (12 Dec 2026): no Meghalaya stand-in photo, the "right now" hub as the
+  // breadcrumb parent, and the hub's current month first (IST, at request time).
+  const discovery = isDiscoverySlug(page.slug);
+  if (discovery) {
+    if (page.slug !== 'weekend-getaways-from-guwahati') showHero = false;
+    model.hub = page.slug === HUB_SLUG ? '/guides' : `/guides/${HUB_SLUG}`;
+    model.page = hubForNow(model.page, new Date());
+  }
   const questions = rankedQuestionsFor(`/guides/${slug}`);
   if (questions) model.page = { ...page, faqs: questions.map(({ q, a }) => ({ question: q, answer: a })) };
   // Deeper sections/FAQs for the top guides, merged before the JSON-LD so both stay identical.
@@ -124,7 +135,8 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     head,
     model,
     showHero,
-    label: CATEGORY_LABELS[page.category] ?? 'Guides',
+    discovery,
+    label: discovery ? (page.slug === HUB_SLUG ? 'Guides' : 'Where to travel in India') : CATEGORY_LABELS[page.category] ?? 'Guides',
     town: townOf(page),
     beyond: goesBeyondShillong(page),
     updated: SEO_CONTENT_UPDATED,

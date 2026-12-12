@@ -65,7 +65,7 @@ export default function ProgrammaticV2() {
   const data = route.useLoaderData();
   // The loader already 404s/redirects missing and thin pages; this only guards odd states.
   if (!data || data.status !== 'ok') return <NotFound />;
-  const { model, label, town, related, sameCat, wheel, beyond, transit, showHero } = data;
+  const { model, label, town, related, sameCat, wheel, beyond, transit, showHero, discovery } = data;
   const { page, hero, hub, quickAnswer, facts } = model;
   const answer = firstWords(quickAnswer, 70);
   const isTezpurRoute = page.slug === GUWAHATI_TEZPUR.slug;
@@ -136,11 +136,16 @@ export default function ProgrammaticV2() {
                     {s.listItems.map((it) => <li key={it} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {it}</li>)}
                   </ul>
                 )}
+                {s.links && s.links.length > 0 && (
+                  <div className="flex flex-wrap gap-2">
+                    {s.links.map((l) => <Link key={l.to} to={l.to} className="rounded-full border-[1.5px] border-xt-crimson px-4 py-2 text-[14px] font-bold text-xt-crimson hover:bg-xt-crimson hover:text-white">{l.label}</Link>)}
+                  </div>
+                )}
               </section>
             ))}
 
             {transit && <TransitTable t={transit} />}
-            {!isTezpurRoute && ['destinations', 'attractions', 'itineraries', 'travel-guides', 'tours', 'rentals', 'transport', 'activities'].includes(page.category) && <RouteCalculator defaultPlaceId={transit?.placeId} />}
+            {!isTezpurRoute && !discovery && ['destinations', 'attractions', 'itineraries', 'travel-guides', 'tours', 'rentals', 'transport', 'activities'].includes(page.category) && <RouteCalculator defaultPlaceId={transit?.placeId} />}
 
             {faqs.length > 0 && (
               <section className="flex flex-col gap-3">
@@ -153,7 +158,9 @@ export default function ProgrammaticV2() {
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-xt-crimson font-display text-[20px] text-white" aria-hidden="true">X</span>
               <div className="flex flex-col gap-1 text-[14px] text-xt-mute">
                 <span className="font-extrabold text-xt-ink">Written by the XTSY travel team, New Shillong Township</span>
-                <span>We run XTSY Travellers Hostel and plan Northeast India trips every day. Prices on this page come from our live booking engine; drive times are checked against our own trips. Last reviewed {updated}.</span>
+                <span>{discovery
+                  ? <>We run XTSY Travellers Hostel and plan trips in Northeast India, Nepal, Bhutan, Kerala and Tamil Nadu. Seasonal advice here is our editorial view; check weather, park and road status before you travel. Sources are listed on the page. Last reviewed {updated}.</>
+                  : <>We run XTSY Travellers Hostel and plan Northeast India trips every day. Prices on this page come from our live booking engine; drive times are checked against our own trips. Last reviewed {updated}.</>}</span>
               </div>
             </section>
           </div>
@@ -181,7 +188,7 @@ export default function ProgrammaticV2() {
             <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Go further in Northeast India</h2>
             <p className="m-0 max-w-[760px] text-[16px] leading-relaxed text-xt-mute">Eight states, living root bridges, rhinos, Himalayan passes and some of India’s warmest hosts. Start in Shillong with XTSY, then let XTSY tours take you further — one team, one WhatsApp, the whole journey.</p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {NE_STATES.map((s) => (
+              {NE_STATES.filter((s) => !(discovery && s.t === 'Sikkim')).map((s) => (
                 <Link key={s.t} to={s.to} className="xt-lift flex flex-col gap-1 rounded-2xl bg-white p-5 text-xt-ink hover:text-xt-crimson">
                   <span className="font-display text-[26px] leading-none">{s.t}</span>
                   <span className="text-[14px] text-xt-mute">{s.d}</span>
