@@ -1,5 +1,10 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Cherrapunji accommodation launch — 13 December 2026
+- [x] Add authentic Sohra room photos, two-guest rates and 50% advance terms on homepage and /stays.
+- [x] Use WhatsApp availability checks for Sohra and Shnonpedeng, keeping hostel booking and live availability separate.
+- [ ] Verify phone and desktop listings, photos and WhatsApp messages; publish the launch.
+
 ## Vendor requests and floating UI — 9 December 2026
 - [x] Group browser vendors without pulling unrelated lazy pages into startup.
 - [x] Defer floating WhatsApp until after load or interaction; load booking-policy dialog on demand while preserving first-click interception.

@@ -20,7 +20,7 @@ const FAQS = [
 ];
 
 export default function CampsiteV2() {
-  const wa = waLink(`Hi XTSY! I want to book ${CAMP.name}. Dates: … Full tents: … Bed spaces: … Meals: breakfast & dinner combo / breakfast only / veg dinner only`);
+  const wa = waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: … Meals: breakfast & dinner combo / breakfast only / veg dinner only`);
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'Campground',
@@ -40,7 +40,7 @@ export default function CampsiteV2() {
         canonicalUrl="https://xtsy.one/xtsy-adventure-campsite-dawki"
       />
       <Helmet><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>
-      <PageShell bar={{ label: 'Book a tent', to: wa, note: CAMP.name }} cta={{ title: 'Pitch up by the Umngot.', sub: 'Pick your tent and meals, then send the request to the desk on WhatsApp.', bookTo: wa, bookLabel: 'Book online' }}>
+      <PageShell bar={{ label: 'Check availability on WhatsApp', to: wa, note: CAMP.name }} cta={{ title: 'Pitch up by the Umngot.', sub: 'Pick your tent and meals, then send the request to the desk on WhatsApp.', bookTo: wa, bookLabel: 'Check availability on WhatsApp' }}>
         <PageHero
           bg="#2F4A3F"
           fg="#EAF0EA"
@@ -49,7 +49,7 @@ export default function CampsiteV2() {
           eyebrow={`${CAMP.name} · ${CAMP.partnerLine}`}
           title="Sleep beside the Umngot."
           text={`Riverside tents at Shnonpedeng with a bonfire in the evening. ${CAMP.name} is an XTSY franchise accommodation partner: the partner runs the camp and its kitchen, and the XTSY desk takes your booking and stays your contact.`}
-          actions={<><Btn to={wa}>Book a tent on WhatsApp</Btn></>}
+          actions={<><Btn to={wa} className="h-auto min-h-14 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn></>}
           media={<Photo src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? 'Riverside tents on the Umngot'} eager tone="slate" className="aspect-[628/560] rounded-[32px]" />}
         />
 
@@ -57,8 +57,8 @@ export default function CampsiteV2() {
           <H2 eyebrow="Per night">Pick your tent</H2>
           <PriceCards
             cards={[
-              { t: CAMP_PLANS.tent.title, price: inr(CAMP_PLANS.tent.price), text: `${CAMP_PLANS.tent.line} Price is ${CAMP_PLANS.tent.unit}.`, hot: true, cta: <Btn to={wa} className="w-full">Book a tent</Btn> },
-              { t: CAMP_PLANS.bed.title, price: inr(CAMP_PLANS.bed.price), text: `${CAMP_PLANS.bed.line} Price is ${CAMP_PLANS.bed.unit}.`, cta: <Btn to={wa} kind="outline" className="w-full">Book a bed space</Btn> },
+              { t: CAMP_PLANS.tent.title, price: inr(CAMP_PLANS.tent.price), text: `${CAMP_PLANS.tent.line} Price is ${CAMP_PLANS.tent.unit}.`, hot: true, cta: <Btn to={wa} className="h-auto min-h-14 w-full whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn> },
+              { t: CAMP_PLANS.bed.title, price: inr(CAMP_PLANS.bed.price), text: `${CAMP_PLANS.bed.line} Price is ${CAMP_PLANS.bed.unit}.`, cta: <Btn to={wa} kind="outline" className="h-auto min-h-14 w-full whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn> },
             ]}
           />
           <div className="xt-reveal flex flex-col gap-3 rounded-3xl bg-xt-cream p-7">

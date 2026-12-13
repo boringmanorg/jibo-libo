@@ -1,18 +1,14 @@
-/**
- * XTSY stays at a glance (owner, 3 Dec 2026): the flagship travellers hostel, the Shnonpedeng
- * riverside camp (an XTSY franchise). XTSY owns no other stays (owner, 5 Dec 2026);
- * the third card points to tours, which include hotels. Shown on /stays and on the Shillong hostel pages, in place of the old
- * competitor comparison.
- */
+/** Hostel online booking alongside WhatsApp-only Shnonpedeng and Sohra stays. */
 import { Link } from '@/lib/router-compat';
-import { COVERS, IMG } from '@/data/v2Images';
+import { COVERS } from '@/data/v2Images';
+import { CherrapunjiStayCard } from './CherrapunjiStayCard';
 import { CAMP, CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
 import { BOOKING_URL } from '@/data/booking';
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { Photo, waLink } from '@/components/v2/primitives';
 import { Btn, PAD } from '@/components/v2/blocks';
 
-const CAMP_WA = waLink(`Hi XTSY! I want to book ${CAMP.name}. Dates: … Full tents: … Bed spaces: …`);
+const CAMP_WA = waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: …`);
 
 export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' }: { heading?: string; as?: 'h1' | 'h2' }) {
   const suite = roomPrice('xtsy-270');
@@ -21,7 +17,7 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
       <div className="flex max-w-3xl flex-col gap-3">
         <Heading id="xtsy-stays" className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">{heading}</Heading>
         <p className="m-0 text-[17px] leading-relaxed text-xt-mute">
-          One flagship hostel in New Shillong and a riverside camp at Shnonpedeng. Book the hostel online and the camp through the XTSY desk.
+          Stay in New Shillong, beside the river at Shnonpedeng, or in the heart of Sohra. Only XTSY Travellers Hostel has online booking and live availability; check the camp and Cherrapunji Homestay on WhatsApp.
         </p>
       </div>
 
@@ -53,23 +49,13 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
             <h3 className="m-0 text-[26px] font-extrabold leading-tight">{CAMP.name}</h3>
             <p className="m-0 text-[15px] leading-relaxed text-xt-mute">{CAMP.where}. Tents on the sandy bank with a bonfire in the evening, from {inr(CAMP_PLANS.bed.price)} a bed space or {inr(CAMP_PLANS.tent.price)} a full tent. Run by our partner; the XTSY desk takes your booking.</p>
             <div className="mt-auto flex flex-wrap gap-3 pt-2">
-              <Btn to={CAMP_WA}>Book a tent on WhatsApp</Btn>
+              <Btn to={CAMP_WA} className="h-auto min-h-14 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn>
               <Btn to="/stays/campsite-dawki" kind="outline">See the camp</Btn>
             </div>
           </div>
         </article>
 
-        <article className="flex flex-col overflow-hidden rounded-[24px] bg-white">
-          <Photo src={IMG.nohkalikai} alt="Nohkalikai Falls near Cherrapunji (Sohra)" className="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 50vw" />
-          <div className="flex flex-1 flex-col gap-3 p-7">
-            <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Voyage by XTSY</span>
-            <h3 className="m-0 text-[26px] font-extrabold leading-tight">Cherrapunji and beyond</h3>
-            <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Travelling beyond Shillong? Cherrapunji (Sohra) is a day trip from the hostel. For longer routes across Meghalaya and the Northeast, multi-day XTSY tours include hotels, so you keep one point of contact for the whole trip.</p>
-            <div className="mt-auto flex flex-wrap gap-3 pt-2">
-              <Btn to="/tours">See tours</Btn>
-            </div>
-          </div>
-        </article>
+        <CherrapunjiStayCard />
       </div>
       <p className="m-0 text-[14px] text-xt-mute">More ways to stay: <Link to="/stays/experience-by-xtsy" className="font-bold text-xt-crimson">Experience by XTSY</Link> · <Link to="/stays/female-travellers" className="font-bold text-xt-crimson">women-safe stays</Link> · <Link to="/stays/pet-friendly" className="font-bold text-xt-crimson">pet-friendly</Link> · <Link to="/stays/workation" className="font-bold text-xt-crimson">workation</Link> · <Link to="/stays/group-bookings-meghalaya" className="font-bold text-xt-crimson">group bookings</Link></p>
     </section>

@@ -2,14 +2,16 @@
  * Homepage sections below the hero (v2). All prices come from the booking
  * engine / package catalogue, all photos are real XTSY or Voyage by XTSY photos.
  */
-import { CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
+import { CAMP, CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
+import { CherrapunjiStayCard } from '../CherrapunjiStayCard';
+import { Btn } from '../blocks';
 import { useState } from 'react';
 import { Link } from '@/lib/router-compat';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SIGNATURE_PACKAGES, formatPackagePrice } from '@/data/signaturePackages';
 import { IMG, COVERS, first } from '@/data/v2Images';
-import { Eyebrow, LiveDot, Marquee, Photo, SectionHead, SpinningMark } from '../primitives';
+import { Eyebrow, LiveDot, Marquee, Photo, SectionHead, SpinningMark, waLink } from '../primitives';
 import { inr, lowestDormPrice, roomPrice } from '../pricing';
 import { HAPPY_GUESTS } from '@/data/brandFacts';
 import { TOUR_CATALOGUE_TOTAL } from '@/data/tourCatalogueCount';
@@ -100,7 +102,7 @@ export function Stays() {
           <Link key={s.title} to={s.to} className="xt-reveal xt-lift flex flex-col gap-3 rounded-[20px] pb-2 text-xt-ink hover:text-xt-ink">
             <Photo afterLoad src={s.img} alt={s.title} tone={s.tone} className="aspect-[314/236] rounded-[20px]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw">
               <span className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1.5 text-[12px] font-extrabold text-xt-ink">
-                <span className="h-[7px] w-[7px] rounded-full bg-xt-leaf" />Availability on WhatsApp
+                <span className="h-[7px] w-[7px] rounded-full bg-xt-leaf" />Check live availability online
               </span>
             </Photo>
             <div className="flex items-baseline justify-between gap-2 px-1">
@@ -126,10 +128,12 @@ export function Stays() {
 
 export function CampsiteBanner() {
   return (
-    <section className={`${PAD} pb-20 pt-10`}>
-      <Link to="/stays/campsite-dawki" className="xt-reveal xt-lift grid overflow-hidden rounded-[32px] bg-xt-pine text-[#EAF0EA] hover:text-[#EAF0EA] lg:grid-cols-2">
-        <Photo afterLoad src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? 'Tents beside the Umngot at Shnonpedeng'} tone="slate" className="aspect-[664/440] lg:aspect-auto lg:min-h-[440px]" />
-        <div className="flex flex-col justify-center gap-4 p-7 sm:p-[52px]">
+    <section className={`${PAD} pb-20 pt-10`} aria-label="Stays beyond Shillong">
+      <div className="mb-8"><SectionHead eyebrow="Stay a little longer" title="By the river. In the heart of Sohra." /></div>
+      <div className="grid gap-6 md:grid-cols-2">
+      <article aria-label={CAMP.name} className="flex min-w-0 flex-col overflow-hidden rounded-[24px] bg-xt-pine text-[#EAF0EA]">
+        <Photo afterLoad src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? 'Tents beside the Umngot at Shnonpedeng'} tone="slate" className="aspect-[16/10]" />
+        <div className="flex flex-1 flex-col justify-center gap-4 p-7">
           <span className="xt-eyebrow text-[15px] text-[#F2B8C2]! sm:text-[18px]">New · Shnonpedeng riverside camping, an XTSY franchise partner</span>
           <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">Sleep beside the Umngot.</h2>
           <p className="m-0 text-[16px] leading-relaxed text-[#C8D6CC] sm:text-[17px]">
@@ -138,10 +142,16 @@ export function CampsiteBanner() {
           <div className="flex flex-wrap items-end gap-7">
             <span className="flex flex-col"><span className="font-display text-[44px] leading-none">{inr(CAMP_PLANS.tent.price)}</span><span className="text-[13px] text-[#C8D6CC]">full tent for two</span></span>
             <span className="flex flex-col"><span className="font-display text-[44px] leading-none">{inr(CAMP_PLANS.bed.price)}</span><span className="text-[13px] text-[#C8D6CC]">one bed space</span></span>
-            <span className="ml-auto text-[15px] font-extrabold">Book a tent →</span>
+          </div>
+          <p className="m-0 text-[14px] text-[#C8D6CC]">The desk confirms availability on WhatsApp; this camp does not use the hostel booking engine.</p>
+          <div className="mt-auto flex flex-col gap-3 pt-2">
+            <Btn to={waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: …`)} className="h-auto min-h-14 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn>
+            <Btn to="/stays/campsite-dawki" kind="outline-light">See the camp</Btn>
           </div>
         </div>
-      </Link>
+      </article>
+      <CherrapunjiStayCard />
+      </div>
     </section>
   );
 }
@@ -167,7 +177,7 @@ export function StateExplorer() {
           </Link>
         ))}
       </div>
-      <p className="m-0 text-[14px] text-xt-mute">XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
+      <p className="m-0 text-[14px] text-xt-mute">Stay at XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY, or Cherrapunji Homestay in Sohra. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
     </section>
   );
 }
@@ -342,7 +352,7 @@ export const HOME_FAQS: [string, string][] = [
   ['How do I reach Shillong from Guwahati?', 'Shillong is about 100 km from Guwahati Airport (GAU), roughly 2.5–3 hours by road via NH6. Shared taxis leave ISBT Guwahati regularly, and XTSY can arrange airport transfers.'],
   ['Where exactly is XTSY?', 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It’s a calm, green part of Shillong, away from the city centre.'],
   ['Can I bring my pet?', 'Yes. Cats and birds are most welcome; dogs depending on breed and size. Please contact the XTSY desk about any additional charges.'],
-  ['Does XTSY have stays in other towns?', 'XTSY’s own property is only in New Shillong Township. Across the rest of Northeast India, XTSY plans tours, transport and rentals.'],
+  ['Does XTSY have stays in other towns?', 'Alongside XTSY Travellers Hostel in New Shillong Township, you can check Shnonpedeng riverside camping and Cherrapunji Homestay in Sohra through the XTSY desk on WhatsApp. Only the hostel has an online booking engine with live availability.'],
   ['Does XTSY offer Meghalaya tour packages?', 'Yes. 30+ curated packages including living root bridge treks, Dawki river trips, caving and multi-day Meghalaya and Northeast itineraries.'],
 ];
 
