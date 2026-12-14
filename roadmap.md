@@ -1,5 +1,10 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Compact stay cards and mobile discovery — 14 December 2026
+- [x] Compact Shnonpedeng and Cherrapunji cards on homepage and /stays; second Sohra photo is the cover, other photos stay inside the card.
+- [x] Add All stays to the mobile menu without changing hostel booking links.
+- [ ] Verify cards and mobile navigation in the running preview.
+
 ## Cherrapunji accommodation launch — 13 December 2026
 - [x] Add authentic Sohra room photos, two-guest rates and 50% advance terms on homepage and /stays.
 - [x] Use WhatsApp availability checks for Sohra and Shnonpedeng, keeping hostel booking and live availability separate.

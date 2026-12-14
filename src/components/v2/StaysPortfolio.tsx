@@ -41,15 +41,15 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
         </div>
       </article>
 
-      <div className="grid gap-6 md:grid-cols-2">
-        <article className="flex flex-col overflow-hidden rounded-[24px] bg-white">
-          <Photo src={CAMP_PHOTOS[0]?.src ?? COVERS.terrace} alt={CAMP_PHOTOS[0]?.alt ?? CAMP.name} className="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 50vw" />
-          <div className="flex flex-1 flex-col gap-3 p-7">
+      <div className="grid items-start gap-6 md:grid-cols-2">
+        <article aria-label={CAMP.name} className="flex min-w-0 flex-col overflow-hidden rounded-[24px] bg-white">
+          <Photo src={CAMP_PHOTOS[0]?.src ?? COVERS.terrace} alt={CAMP_PHOTOS[0]?.alt ?? CAMP.name} className="h-44 sm:h-48" sizes="(max-width: 768px) 100vw, 50vw" />
+          <div className="flex flex-1 flex-col gap-3 p-5">
             <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Riverside camping · franchise partner</span>
-            <h3 className="m-0 text-[26px] font-extrabold leading-tight">{CAMP.name}</h3>
+            <h3 className="m-0 text-[22px] font-extrabold leading-tight">{CAMP.name}</h3>
             <p className="m-0 text-[15px] leading-relaxed text-xt-mute">{CAMP.where}. Tents on the sandy bank with a bonfire in the evening, from {inr(CAMP_PLANS.bed.price)} a bed space or {inr(CAMP_PLANS.tent.price)} a full tent. Run by our partner; the XTSY desk takes your booking.</p>
             <div className="mt-auto flex flex-wrap gap-3 pt-2">
-              <Btn to={CAMP_WA} className="h-auto min-h-14 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn>
+              <Btn to={CAMP_WA} className="h-auto min-h-12 whitespace-normal py-2 text-center">Check availability on WhatsApp</Btn>
               <Btn to="/stays/campsite-dawki" kind="outline">See the camp</Btn>
             </div>
           </div>

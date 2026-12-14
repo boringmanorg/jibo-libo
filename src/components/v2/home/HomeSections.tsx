@@ -130,22 +130,22 @@ export function CampsiteBanner() {
   return (
     <section className={`${PAD} pb-20 pt-10`} aria-label="Stays beyond Shillong">
       <div className="mb-8"><SectionHead eyebrow="Stay a little longer" title="By the river. In the heart of Sohra." /></div>
-      <div className="grid gap-6 md:grid-cols-2">
+      <div className="grid items-start gap-6 md:grid-cols-2">
       <article aria-label={CAMP.name} className="flex min-w-0 flex-col overflow-hidden rounded-[24px] bg-xt-pine text-[#EAF0EA]">
-        <Photo afterLoad src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? 'Tents beside the Umngot at Shnonpedeng'} tone="slate" className="aspect-[16/10]" />
-        <div className="flex flex-1 flex-col justify-center gap-4 p-7">
-          <span className="xt-eyebrow text-[15px] text-[#F2B8C2]! sm:text-[18px]">New · Shnonpedeng riverside camping, an XTSY franchise partner</span>
-          <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">Sleep beside the Umngot.</h2>
-          <p className="m-0 text-[16px] leading-relaxed text-[#C8D6CC] sm:text-[17px]">
+        <Photo afterLoad src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? 'Tents beside the Umngot at Shnonpedeng'} tone="slate" className="h-44 sm:h-48" />
+        <div className="flex flex-1 flex-col gap-3 p-5">
+          <span className="xt-eyebrow text-[13px] text-[#F2B8C2]!">New · Shnonpedeng riverside camping, an XTSY franchise partner</span>
+          <h2 className="xt-display m-0 text-[32px] leading-none sm:text-[36px]">Sleep beside the Umngot.</h2>
+          <p className="m-0 text-[15px] leading-relaxed text-[#C8D6CC]">
             Riverside tents at Shnonpedeng with a bonfire in the evening, and breakfast or dinner on request. Run by an XTSY franchise accommodation partner; the XTSY desk takes your booking.
           </p>
           <div className="flex flex-wrap items-end gap-7">
-            <span className="flex flex-col"><span className="font-display text-[44px] leading-none">{inr(CAMP_PLANS.tent.price)}</span><span className="text-[13px] text-[#C8D6CC]">full tent for two</span></span>
-            <span className="flex flex-col"><span className="font-display text-[44px] leading-none">{inr(CAMP_PLANS.bed.price)}</span><span className="text-[13px] text-[#C8D6CC]">one bed space</span></span>
+            <span className="flex flex-col"><span className="font-display text-[30px] leading-none">{inr(CAMP_PLANS.tent.price)}</span><span className="text-[13px] text-[#C8D6CC]">full tent for two</span></span>
+            <span className="flex flex-col"><span className="font-display text-[30px] leading-none">{inr(CAMP_PLANS.bed.price)}</span><span className="text-[13px] text-[#C8D6CC]">one bed space</span></span>
           </div>
           <p className="m-0 text-[14px] text-[#C8D6CC]">The desk confirms availability on WhatsApp; this camp does not use the hostel booking engine.</p>
           <div className="mt-auto flex flex-col gap-3 pt-2">
-            <Btn to={waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: …`)} className="h-auto min-h-14 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn>
+            <Btn to={waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: …`)} className="h-auto min-h-12 whitespace-normal py-2 text-center">Check availability on WhatsApp</Btn>
             <Btn to="/stays/campsite-dawki" kind="outline-light">See the camp</Btn>
           </div>
         </div>

@@ -27,6 +27,7 @@ const MENU_GROUPS = [
   {
     title: 'Stay',
     links: [
+      { to: '/stays', label: 'All stays' },
       { to: BOOKING_URL, label: 'Book a room' },
       { to: '/stays/experience-by-xtsy', label: 'Experience by XTSY' },
       { to: '/stays/campsite-dawki', label: 'Shnonpedeng camping (partner)' },
@@ -171,7 +172,7 @@ export default function SiteHeader() {
               <div key={g.title} className="flex flex-col gap-3">
                 <div className="font-display text-[18px] tracking-[0.2em] text-xt-rose">{g.title}</div>
                 {g.links.map((l) => (
-                  <Link key={l.to} to={l.to} className="font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
+                  <Link key={l.to} to={l.to} className="flex min-h-12 items-center font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
                     {l.label}
                   </Link>
                 ))}
