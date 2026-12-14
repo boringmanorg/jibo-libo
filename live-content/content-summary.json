@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
  "pages": 529,
- "pagesWithFindings": 22,
+ "pagesWithFindings": 23,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -22,8 +22,8 @@
    "12p": 67
   },
   "info:check-out time seen": {
-   "10p": 1,
    "11a": 69,
+   "10p": 1,
    "12p": 1
   }
  },
@@ -54,9 +54,16 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/privacy-policy — ",
     "/expeditions — ",
+    "/about/privacy-policy — ",
     "/about/terms-of-service — "
+   ]
+  },
+  "seo:description > 160 chars": {
+   "pages": 2,
+   "examples": [
+    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
+    "/stays — 183: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and Cherrap…"
    ]
   },
   "placeholder:coming soon": {
@@ -85,12 +92,6 @@
    "examples": [
     "/guides/hostels-in-shillong-compared — SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Ask the desk. Zostel: 18+ o",
     "/guides/hostels-in-shillong-compared — y taxi. Does Zostel Shillong allow pets? + − No, its house rules say no pets. XTSY Travellers Hostel welcomes cats and "
-   ]
-  },
-  "seo:description > 160 chars": {
-   "pages": 1,
-   "examples": [
-    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
    ]
   },
   "aeo:no concise answer paragraph under H1": {
