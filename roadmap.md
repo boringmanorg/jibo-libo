@@ -3,7 +3,8 @@
 ## Cherrapunji accommodation launch — 13 December 2026
 - [x] Add authentic Sohra room photos, two-guest rates and 50% advance terms on homepage and /stays.
 - [x] Use WhatsApp availability checks for Sohra and Shnonpedeng, keeping hostel booking and live availability separate.
-- [ ] Verify phone and desktop listings, photos and WhatsApp messages; publish the launch.
+- [x] Verified homepage and /stays at 390px and 1280px: all three photos, both rates, advance terms and correct WhatsApp messages; no overflow or page errors. Eight focused tests and automatic build pass.
+- [ ] Publish the accommodation launch.
 
 ## Vendor requests and floating UI — 9 December 2026
 - [x] Group browser vendors without pulling unrelated lazy pages into startup.
