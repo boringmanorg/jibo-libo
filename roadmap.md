@@ -1,5 +1,10 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Equal property cards and room page — 15 December 2026
+- [x] Equalise Shnonpedeng and Cherrapunji cards on homepage and /stays, with one cover photo each.
+- [x] Add See the rooms linking to Cherrapunji photos, amenities and confirmed booking terms.
+- [ ] Verify equal dimensions, room-page navigation and photo loading on desktop and phone.
+
 ## Compact stay cards and mobile discovery — 14 December 2026
 - [x] Compact Shnonpedeng and Cherrapunji cards on homepage and /stays; second Sohra photo is the cover, other photos stay inside the card.
 - [x] Add All stays to the mobile menu without changing hostel booking links.

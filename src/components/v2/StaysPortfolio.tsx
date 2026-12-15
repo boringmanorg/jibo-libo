@@ -2,13 +2,11 @@
 import { Link } from '@/lib/router-compat';
 import { COVERS } from '@/data/v2Images';
 import { CherrapunjiStayCard } from './CherrapunjiStayCard';
-import { CAMP, CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
+import { ShnonpedengStayCard } from './ShnonpedengStayCard';
 import { BOOKING_URL } from '@/data/booking';
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
-import { Photo, waLink } from '@/components/v2/primitives';
+import { Photo } from '@/components/v2/primitives';
 import { Btn, PAD } from '@/components/v2/blocks';
-
-const CAMP_WA = waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: …`);
 
 export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' }: { heading?: string; as?: 'h1' | 'h2' }) {
   const suite = roomPrice('xtsy-270');
@@ -41,20 +39,8 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
         </div>
       </article>
 
-      <div className="grid items-start gap-6 md:grid-cols-2">
-        <article aria-label={CAMP.name} className="flex min-w-0 flex-col overflow-hidden rounded-[24px] bg-white">
-          <Photo src={CAMP_PHOTOS[0]?.src ?? COVERS.terrace} alt={CAMP_PHOTOS[0]?.alt ?? CAMP.name} className="h-44 sm:h-48" sizes="(max-width: 768px) 100vw, 50vw" />
-          <div className="flex flex-1 flex-col gap-3 p-5">
-            <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Riverside camping · franchise partner</span>
-            <h3 className="m-0 text-[22px] font-extrabold leading-tight">{CAMP.name}</h3>
-            <p className="m-0 text-[15px] leading-relaxed text-xt-mute">{CAMP.where}. Tents on the sandy bank with a bonfire in the evening, from {inr(CAMP_PLANS.bed.price)} a bed space or {inr(CAMP_PLANS.tent.price)} a full tent. Run by our partner; the XTSY desk takes your booking.</p>
-            <div className="mt-auto flex flex-wrap gap-3 pt-2">
-              <Btn to={CAMP_WA} className="h-auto min-h-12 whitespace-normal py-2 text-center">Check availability on WhatsApp</Btn>
-              <Btn to="/stays/campsite-dawki" kind="outline">See the camp</Btn>
-            </div>
-          </div>
-        </article>
-
+      <div className="grid auto-rows-fr items-stretch gap-6 md:grid-cols-2">
+        <ShnonpedengStayCard />
         <CherrapunjiStayCard />
       </div>
       <p className="m-0 text-[14px] text-xt-mute">More ways to stay: <Link to="/stays/experience-by-xtsy" className="font-bold text-xt-crimson">Experience by XTSY</Link> · <Link to="/stays/female-travellers" className="font-bold text-xt-crimson">women-safe stays</Link> · <Link to="/stays/pet-friendly" className="font-bold text-xt-crimson">pet-friendly</Link> · <Link to="/stays/workation" className="font-bold text-xt-crimson">workation</Link> · <Link to="/stays/group-bookings-meghalaya" className="font-bold text-xt-crimson">group bookings</Link></p>
