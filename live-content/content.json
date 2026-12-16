@@ -2,7 +2,7 @@
  {
   "url": "/",
   "status": 200,
-  "words": 2237,
+  "words": 2284,
   "findings": [],
   "seo": {
    "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
@@ -15,7 +15,7 @@
     "XTSY Travellers Hostel"
    ],
    "ogImage": true,
-   "imgs": 36,
+   "imgs": 38,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -20085,18 +20085,18 @@
  {
   "url": "/stays",
   "status": 200,
-  "words": 729,
+  "words": 744,
   "findings": [
    {
     "rule": "seo:description > 160 chars",
-    "detail": "183: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and Cherrap…"
+    "detail": "179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    }
   ],
   "seo": {
    "title": "XTSY Stays: Shillong Hostel, Sohra Homestay & Camp",
    "titleLen": 50,
-   "desc": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and Cherrapunji Homestay in Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.",
-   "descLen": 183,
+   "desc": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House of XTSY 1011, Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.",
+   "descLen": 179,
    "canonical": "https://xtsy.one/stays",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20116,7 +20116,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 1,
-   "firstParagraphWords": 33,
+   "firstParagraphWords": 36,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20126,7 +20126,7 @@
  {
   "url": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "words": 2516,
+  "words": 2522,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong: Dorms from ₹450, 4.7★ Google | XTSY",
@@ -20191,7 +20191,7 @@
  {
   "url": "/stays/budget-hostels-shillong",
   "status": 200,
-  "words": 2376,
+  "words": 2382,
   "findings": [],
   "seo": {
    "title": "Hostel Beds in Shillong from ₹450 | XTSY",

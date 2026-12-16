@@ -45,8 +45,8 @@
    "pages": 5,
    "examples": [
     "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
-    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
     "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
+    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
     "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
     "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?"
    ]
@@ -54,16 +54,16 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
+    "/expeditions — ",
     "/about/terms-of-service — ",
-    "/about/privacy-policy — ",
-    "/expeditions — "
+    "/about/privacy-policy — "
    ]
   },
   "seo:description > 160 chars": {
    "pages": 2,
    "examples": [
     "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
-    "/stays — 183: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and Cherrap…"
+    "/stays — 179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    ]
   },
   "placeholder:coming soon": {
