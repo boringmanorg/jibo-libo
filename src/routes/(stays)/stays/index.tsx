@@ -5,7 +5,7 @@ import { buildRouteHead } from "@/lib/seo-head";
 
 const title = "XTSY Stays: Shillong Hostel, Sohra Homestay & Camp";
 const description =
-  "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and Cherrapunji Homestay in Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.";
+  "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House of XTSY 1011, Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.";
 
 export const Route = createFileRoute("/(stays)/stays/")({
   head: () =>

@@ -159,7 +159,7 @@ export function StateExplorer() {
           </Link>
         ))}
       </div>
-      <p className="m-0 text-[14px] text-xt-mute">Stay at XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY, or Cherrapunji Homestay in Sohra. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
+      <p className="m-0 text-[14px] text-xt-mute">Stay at XTSY Travellers Hostel in New Shillong Township, Shnonpedeng Riverside Camping by XTSY, or House of XTSY 1011, Sohra. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
     </section>
   );
 }
@@ -334,7 +334,7 @@ export const HOME_FAQS: [string, string][] = [
   ['How do I reach Shillong from Guwahati?', 'Shillong is about 100 km from Guwahati Airport (GAU), roughly 2.5–3 hours by road via NH6. Shared taxis leave ISBT Guwahati regularly, and XTSY can arrange airport transfers.'],
   ['Where exactly is XTSY?', 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It’s a calm, green part of Shillong, away from the city centre.'],
   ['Can I bring my pet?', 'Yes. Cats and birds are most welcome; dogs depending on breed and size. Please contact the XTSY desk about any additional charges.'],
-  ['Does XTSY have stays in other towns?', 'Alongside XTSY Travellers Hostel in New Shillong Township, you can check Shnonpedeng riverside camping and Cherrapunji Homestay in Sohra through the XTSY desk on WhatsApp. Only the hostel has an online booking engine with live availability.'],
+  ['Does XTSY have stays in other towns?', 'Alongside XTSY Travellers Hostel in New Shillong Township, you can check Shnonpedeng riverside camping and House of XTSY 1011, Sohra through the XTSY desk on WhatsApp. Only the hostel has an online booking engine with live availability.'],
   ['Does XTSY offer Meghalaya tour packages?', 'Yes. 30+ curated packages including living root bridge treks, Dawki river trips, caving and multi-day Meghalaya and Northeast itineraries.'],
 ];
 

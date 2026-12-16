@@ -15,7 +15,7 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
       <div className="flex max-w-3xl flex-col gap-3">
         <Heading id="xtsy-stays" className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">{heading}</Heading>
         <p className="m-0 text-[17px] leading-relaxed text-xt-mute">
-          Stay in New Shillong, beside the river at Shnonpedeng, or in the heart of Sohra. Only XTSY Travellers Hostel has online booking and live availability; check the camp and Cherrapunji Homestay on WhatsApp.
+          Stay in New Shillong, beside the river at Shnonpedeng, or in the heart of Sohra. Only XTSY Travellers Hostel has online booking and live availability; check the camp and House of XTSY 1011, Sohra on WhatsApp.
         </p>
       </div>
 

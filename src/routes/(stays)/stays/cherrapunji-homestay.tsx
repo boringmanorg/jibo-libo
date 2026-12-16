@@ -8,8 +8,8 @@ import { buildRouteHead } from '@/lib/seo-head';
 export const Route = createFileRoute('/(stays)/stays/cherrapunji-homestay')({
   head: () => buildRouteHead({
     path: '/stays/cherrapunji-homestay',
-    title: 'Cherrapunji Homestay Rooms in Sohra | XTSY Stays',
-    description: 'See Cherrapunji Homestay room photos in the heart of Sohra. For two guests: ₹2,600 stay only or ₹2,900 with breakfast. Check availability on WhatsApp.',
+    title: `${STAY.name} — Rooms | XTSY Stays`,
+    description: 'See House of XTSY 1011, Sohra room photos in the heart of Sohra. For two guests: ₹2,600 stay only or ₹2,900 with breakfast. Check availability on WhatsApp.',
     image: STAY.photos[1].src,
   }),
   component: CherrapunjiRooms,

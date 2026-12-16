@@ -172,7 +172,7 @@ export default function SiteHeader() {
               <div key={g.title} className="flex flex-col gap-3">
                 <div className="font-display text-[18px] tracking-[0.2em] text-xt-rose">{g.title}</div>
                 {g.links.map((l) => (
-                  <Link key={l.to} to={l.to} className="flex min-h-12 items-center font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
+                  <Link key={l.to} to={l.to} onClick={() => setMenuOpen(false)} className="flex min-h-12 items-center font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
                     {l.label}
                   </Link>
                 ))}

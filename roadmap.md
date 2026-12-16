@@ -1,14 +1,19 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Property name and final checks — 16 December 2026
+- [x] Rename the Sohra property to House of XTSY 1011, Sohra without changing its URL or booking terms.
+- [x] Desktop and phone checks confirm the new name, equal card dimensions, one cover photo, three room-page photos and renamed WhatsApp enquiry; three booking-term tests pass.
+- [x] Mobile All stays navigation closes the menu even when already on /stays; hostel booking remains unchanged.
+
 ## Equal property cards and room page — 15 December 2026
 - [x] Equalise Shnonpedeng and Cherrapunji cards on homepage and /stays, with one cover photo each.
 - [x] Add See the rooms linking to Cherrapunji photos, amenities and confirmed booking terms.
-- [ ] Verify equal dimensions, room-page navigation and photo loading on desktop and phone.
+- [x] Verified equal dimensions, room-page navigation and photo loading at 1280px and 390px.
 
 ## Compact stay cards and mobile discovery — 14 December 2026
 - [x] Compact Shnonpedeng and Cherrapunji cards on homepage and /stays; second Sohra photo is the cover, other photos stay inside the card.
 - [x] Add All stays to the mobile menu without changing hostel booking links.
-- [ ] Verify cards and mobile navigation in the running preview.
+- [x] Verified cards and mobile navigation in the running preview at 1280px and 390px.
 
 ## Cherrapunji accommodation launch — 13 December 2026
 - [x] Add authentic Sohra room photos, two-guest rates and 50% advance terms on homepage and /stays.
