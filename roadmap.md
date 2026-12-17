@@ -269,3 +269,9 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 - [x] 28 more of the most visited pages are built at publish (38 in total); failing shared page store no longer retried.
 - [x] Startup script: validation library and pop-up message code moved out; logo no longer requested ahead of the main photo.
 - [ ] After the next publish, wait 7 days, then re-read visitor speed measurements (LCP, FCP, TTFB at the 75th percentile) and compare with 1–8 Dec: TTFB 2.0 s, FCP 3.7 s, LCP 3.7 s. Needs an owner request; nothing runs on its own.
+
+## Platform presence and Instagram — 17 December 2026
+- [x] Use Find us on and add the supplied Trip.com logo to shared presence strips.
+- [x] Booking.com has no reviews yet; Airbnb and MakeMyTrip are 4.4/5; Trip.com is presence-only.
+- [x] Update hostel and restaurant Instagram profiles in visible links and structured data.
+- [x] Desktop/phone display, supplied logo loading, ratings and both Instagram links verified; 10 focused tests passed.

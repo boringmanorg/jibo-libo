@@ -55,7 +55,7 @@ export default function HomeHero() {
             <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
             <Link to="/tours" className="xt-btn flex h-14 items-center rounded-full border-[1.5px] border-xt-paper px-7 text-[16px] font-extrabold text-xt-paper hover:text-xt-paper">Explore Northeast India</Link>
           </div>
-          <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Reviewed on" className="mt-5 gap-x-3 text-xt-paper" />
+          <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Find us on" className="mt-5 gap-x-3 text-xt-paper" />
         </div>
       </section>
       <section className="bg-xt-sand px-5 py-12 sm:px-8 lg:px-14">

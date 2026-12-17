@@ -72,7 +72,7 @@ export const RESTAURANT_SCHEMA: Record<string, unknown> = {
   // The full priced menu is the Menu entity on the same page (tabBistroSchema.ts).
   hasMenu: "https://xtsy.one/tab-bistro#menu",
   hasMap: "https://g.page/tabbistrobyxtsy",
-  sameAs: ["https://g.page/tabbistrobyxtsy", "https://www.instagram.com/xtsy.one"],
+  sameAs: ["https://g.page/tabbistrobyxtsy", "https://www.instagram.com/tabbistro.shillong"],
   priceRange: "₹₹",
   telephone: "+91-8837317070",
   address: {

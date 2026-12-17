@@ -50,7 +50,7 @@ const POLICIES: Array<[string, string]> = [
 const PROFILES: Array<[string, string]> = [
   ['POS by XTSY', BRAND.coreDomains[1]],
   ['YouTube', 'https://www.youtube.com/@XTSY_Voyage'],
-  ['Instagram', 'https://www.instagram.com/xtsy.one'],
+  ['Instagram', 'https://www.instagram.com/xtsy.shillong'],
   ['Google Maps (property)', 'https://maps.google.com/maps?cid=8608608996389917352'],
 ];
 

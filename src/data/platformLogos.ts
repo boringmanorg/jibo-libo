@@ -14,11 +14,13 @@ import hostelworld from '@/assets/platforms/hostelworld-logo.webp.asset.json';
 import booking from '@/assets/platforms/booking-logo.webp.asset.json';
 import goibibo from '@/assets/platforms/goibibo-logo-icon.webp.asset.json';
 import airbnb from '@/assets/platforms/airbnb-logo-icon.webp.asset.json';
+import trip from '@/assets/platforms/trip-com-logo.png.asset.json';
 
 export type PlatformLogo = { name: string; src: string; ratio: number; href?: string };
 
 export const SOCIAL_LOGOS: PlatformLogo[] = [
-  { name: 'Instagram', src: instagram.url, ratio: 1, href: 'https://www.instagram.com/xtsy.one?utm_source=xtsy.one&utm_medium=referral&utm_campaign=footer' },
+  { name: 'Instagram', src: instagram.url, ratio: 1, href: 'https://www.instagram.com/xtsy.shillong?utm_source=xtsy.one&utm_medium=referral&utm_campaign=footer' },
+  { name: 'TAB Bistro Instagram', src: instagram.url, ratio: 1, href: 'https://www.instagram.com/tabbistro.shillong?utm_source=xtsy.one&utm_medium=referral&utm_campaign=footer' },
   { name: 'YouTube', src: youtube.url, ratio: 192 / 135, href: 'https://www.youtube.com/@voyagebyxtsy' },
 ];
 
@@ -32,6 +34,7 @@ export const LISTING_LOGOS: PlatformLogo[] = [
   { name: 'MakeMyTrip', src: makemytrip.url, ratio: 1 },
   { name: 'Goibibo', src: goibibo.url, ratio: 1 },
   { name: 'Airbnb', src: airbnb.url, ratio: 1 },
+  { name: 'Trip.com', src: trip.url, ratio: 1 },
 ];
 
 export const logoFor = (platform: string) =>
