@@ -19,10 +19,10 @@
  },
  "info": {
   "info:check-in time seen": {
-   "12p": 67
+   "12p": 69
   },
   "info:check-out time seen": {
-   "11a": 69,
+   "11a": 70,
    "10p": 1,
    "12p": 1
   }
@@ -35,9 +35,9 @@
     "/guides/new-shillong-township-guide — 2025 — \"w Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS \"",
     "/guides/stay-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
     "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
-    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
+    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
     "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\""
    ]
   },
@@ -54,16 +54,9 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
+    "/about/terms-of-service — ",
     "/about/privacy-policy — ",
-    "/expeditions — ",
-    "/about/terms-of-service — "
-   ]
-  },
-  "placeholder:coming soon": {
-   "pages": 2,
-   "examples": [
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+    "/expeditions — "
    ]
   },
   "seo:description > 160 chars": {
@@ -71,6 +64,13 @@
    "examples": [
     "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
     "/stays — 179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "seo:title > 60 chars": {
@@ -109,13 +109,13 @@
   "price:8-bed dorm": {
    "pages": 1,
    "examples": [
-    "/guides/shillong-dormitory — ₹500 — \"vellers Hostel in New Shillong: ₹450 a night in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers), ₹550\""
+    "/guides/shillong-dormitory — ₹500 — \"XTSY Travellers Hostel in New Shillong: ₹450 in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers), ₹550\""
    ]
   },
   "price:6-bed dorm": {
    "pages": 1,
    "examples": [
-    "/guides/shillong-dormitory — ₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm. Rates follow th\""
+    "/guides/shillong-dormitory — ₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm, per person per \""
    ]
   }
  }

@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4765,
+  "words": 4763,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -6748,7 +6748,7 @@
  {
   "url": "/guides/budget-stay-shillong",
   "status": 200,
-  "words": 1535,
+  "words": 1538,
   "findings": [],
   "seo": {
    "title": "Hostels & Dorm Beds in Shillong from ₹450 | XTSY",
@@ -8078,7 +8078,7 @@
  {
   "url": "/guides/dorms-in-shillong",
   "status": 200,
-  "words": 1472,
+  "words": 1475,
   "findings": [],
   "seo": {
    "title": "Dorms in Shillong | Best Hostels & Budget Stays",
@@ -11986,7 +11986,7 @@
  {
   "url": "/guides/hostels-in-shillong-compared",
   "status": 200,
-  "words": 1470,
+  "words": 1473,
   "findings": [
    {
     "rule": "rating:review count",
@@ -16089,7 +16089,7 @@
  {
   "url": "/guides/private-rooms-in-shillong",
   "status": 200,
-  "words": 1253,
+  "words": 1259,
   "findings": [
    {
     "rule": "seo:title > 60 chars",
@@ -16732,7 +16732,7 @@
  {
   "url": "/guides/rooms-near-laitumkhrah-shillong",
   "status": 200,
-  "words": 1157,
+  "words": 1160,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Laitumkhrah: Family & Couple Stays | XTSY",
@@ -16785,7 +16785,7 @@
  {
   "url": "/guides/rooms-near-meghalaya-assembly",
   "status": 200,
-  "words": 1171,
+  "words": 1174,
   "findings": [],
   "seo": {
    "title": "Private Rooms near the new Assembly | XTSY New Shillong",
@@ -16891,7 +16891,7 @@
  {
   "url": "/guides/rooms-near-mlcu-sti-hub",
   "status": 200,
-  "words": 1188,
+  "words": 1191,
   "findings": [],
   "seo": {
    "title": "Private Rooms near the MLCU STI Hub | XTSY New Shillong",
@@ -16944,7 +16944,7 @@
  {
   "url": "/guides/rooms-near-nehu",
   "status": 200,
-  "words": 1153,
+  "words": 1156,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NEHU: Family & Couple Stays | XTSY",
@@ -17209,7 +17209,7 @@
  {
   "url": "/guides/rooms-near-police-bazar-shillong",
   "status": 200,
-  "words": 1144,
+  "words": 1147,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Police Bazar | XTSY New Shillong",
@@ -17262,7 +17262,7 @@
  {
   "url": "/guides/rooms-near-shillong-airport",
   "status": 200,
-  "words": 1158,
+  "words": 1161,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Shillong Airport | XTSY New Shillong",
@@ -17373,7 +17373,7 @@
  {
   "url": "/guides/rooms-near-windermere-resort-shillong",
   "status": 200,
-  "words": 1151,
+  "words": 1154,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Windermere Resort | XTSY New Shillong",
@@ -17567,26 +17567,26 @@
  {
   "url": "/guides/shillong-dormitory",
   "status": 200,
-  "words": 1199,
+  "words": 1400,
   "findings": [
    {
     "rule": "price:8-bed dorm",
-    "detail": "₹500 — \"vellers Hostel in New Shillong: ₹450 a night in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers), ₹550\""
+    "detail": "₹500 — \"XTSY Travellers Hostel in New Shillong: ₹450 in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers), ₹550\""
    },
    {
     "rule": "price:6-bed dorm",
-    "detail": "₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm. Rates follow th\""
+    "detail": "₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm, per person per \""
    }
   ],
   "seo": {
-   "title": "Shillong Dormitory: Mixed & Women-Only Beds in the Pines",
-   "titleLen": 56,
-   "desc": "Dorm beds at XTSY Travellers Hostel, New Shillong Township: mixed and women-only rooms, lockers, Wi-Fi, a bonfire every night and TAB Bistro on site.",
-   "descLen": 149,
+   "title": "Dormitory in Shillong: 4 Dorm Choices & Prices | XTSY",
+   "titleLen": 53,
+   "desc": "Dormitory in Shillong at XTSY: four mixed and women-only dorm choices in New Shillong Township. Compare per-bed rates, lockers and live availability online.",
+   "descLen": 156,
    "canonical": "https://xtsy.one/guides/shillong-dormitory",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Dormitory Accommodation in Shillong"
+    "Dormitory in Shillong: Compare XTSY Dorm Beds"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -17612,12 +17612,16 @@
    ],
    "faqSchemaQuestions": 6,
    "questionHeadings": 7,
-   "firstParagraphWords": 56,
+   "firstParagraphWords": 53,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
   },
   "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
    {
     "rule": "info:check-in time seen",
     "detail": "12p"
@@ -20126,17 +20130,17 @@
  {
   "url": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "words": 2530,
+  "words": 2787,
   "findings": [],
   "seo": {
-   "title": "Hostel in Shillong: Dorms from ₹450, 4.7★ Google | XTSY",
+   "title": "XTSY Travellers Hostel Shillong: Dorms, Rooms & Booking",
    "titleLen": 55,
-   "desc": "XTSY Travellers Hostel, New Shillong Township: dormitory beds from ₹450, a women-only dorm, private rooms with mountain views and TAB Bistro. Book direct.",
-   "descLen": 154,
+   "desc": "XTSY Travellers Hostel in New Shillong Township: mixed and women-only dorms, private rooms and a glass suite. See rates and check live availability online.",
+   "descLen": 155,
    "canonical": "https://xtsy.one/stays/best-hostel-in-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Hostels in Shillong"
+    "XTSY Travellers Hostel in Shillong"
    ],
    "ogImage": true,
    "imgs": 43,
@@ -20164,7 +20168,7 @@
    ],
    "faqSchemaQuestions": 12,
    "questionHeadings": 6,
-   "firstParagraphWords": 61,
+   "firstParagraphWords": 68,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20179,6 +20183,14 @@
     "detail": "12p"
    },
    {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
+   },
+   {
     "rule": "info:check-out time seen",
     "detail": "11a"
    },
@@ -20191,7 +20203,7 @@
  {
   "url": "/stays/budget-hostels-shillong",
   "status": 200,
-  "words": 2390,
+  "words": 2521,
   "findings": [],
   "seo": {
    "title": "Hostel Beds in Shillong from ₹450 | XTSY",
