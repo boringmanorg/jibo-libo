@@ -38,8 +38,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/best-hostel-in-shillong",
-    "title": "Hostels in Shillong from ₹450: Women-Only Dorm, 4.7★ | XTSY",
-    "description": "Stay among the pines of New Shillong Township at XTSY (4.7★, 261 Google reviews). Dorms from ₹450, a 4-bed women-only dorm, private rooms and TAB Bistro."
+    "title": "XTSY Travellers Hostel Shillong: Dorms, Rooms & Booking",
+    "description": "XTSY Travellers Hostel in New Shillong Township: mixed and women-only dorms, private rooms and a glass suite. See rates and check live availability online."
   },
   {
     "path": "/guides/best-time-to-visit-meghalaya",

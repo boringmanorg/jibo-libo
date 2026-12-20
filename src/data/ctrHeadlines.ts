@@ -37,8 +37,8 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: 'King and triple rooms with mountain views in New Shillong Township, TAB Bistro on site and a bonfire every night. Quieter than Police Bazar, 12 km away.',
   },
   '/guides/shillong-dormitory': {
-    title: 'Shillong Dormitory: Mixed & Women-Only Beds in the Pines',
-    description: 'Dorm beds at XTSY Travellers Hostel, New Shillong Township: mixed and women-only rooms, lockers, Wi-Fi, a bonfire every night and TAB Bistro on site.',
+    title: 'Dormitory in Shillong: 4 Dorm Choices & Prices | XTSY',
+    description: 'Dormitory in Shillong at XTSY: four mixed and women-only dorm choices in New Shillong Township. Compare per-bed rates, lockers and live availability online.',
   },
   '/stays/hotels-in-shillong': {
     title: 'Hotels in Shillong: Which Area Should You Stay In?',

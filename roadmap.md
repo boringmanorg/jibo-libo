@@ -1,5 +1,11 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Hostel and dormitory search improvements — 19 December 2026
+- [x] Review existing pages against the Search Console findings; preserve URLs and catalogue prices.
+- [x] Improve branded hostel and dormitory search wording and reconcile room, locker and booking details.
+- [x] Desktop and phone checks confirm metadata, all four dorm rates, cross-page navigation and the booking-policy dialog; 14 focused tests pass.
+- [ ] Publish the updated search titles, descriptions and booking details.
+
 ## Property name and final checks — 16 December 2026
 - [x] Rename the Sohra property to House of XTSY 1011, Sohra without changing its URL or booking terms.
 - [x] Desktop and phone checks confirm the new name, equal card dimensions, one cover photo, three room-page photos and renamed WhatsApp enquiry; three booking-term tests pass.
