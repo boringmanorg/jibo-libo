@@ -24,7 +24,7 @@ const ROWS: [string, string, string][] = [
   ['Private rooms', `King and triple rooms with mountain views (king from ${inr(publicRate('king-double-room'))}), and Experience by XTSY, a glass suite`, 'Private rooms'],
   ['Groups', 'Group stays for 4 to 20 or more; whole dorms can be booked', 'Up to 6 per group, per its house rules'],
   ['Pets', 'Cats and birds welcome; dogs depending on breed and size', 'No pets'],
-  ['Age', 'Ask the desk', '18+ only'],
+  ['Age', 'Main guest 18+; children in private rooms only, free under 5', '18+ only'],
   ['Bonfire', 'A bonfire every night for in-house guests', 'Available as a paid extra'],
   ['Food on site', `TAB Bistro: ${DINE_IN_DISCOUNT}% off dine-in, ${ID_DINE_IN_DISCOUNT}% with a student or staff ID from a nearby institution`, 'In-house café'],
   ['Breakfast and laundry', 'Breakfast at TAB Bistro; ask the desk about laundry', 'Paid extras'],

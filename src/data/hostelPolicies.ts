@@ -3,8 +3,12 @@ export const HOSTEL_POLICIES = {
   checkIn: '12 PM',
   checkOut: '11 AM',
   quietHours: '10 PM – 7 AM',
-  /** Guests must be 18 or older (owner, 3 Dec 2026; matches the ZimmerStack house policy sent to every OTA). */
-  adultsOnly: true,
+  /**
+   * Owner, 21 Dec 2026 (replacing "adults only, every guest 18+" of 3 Dec): the main guest must be 18 or
+   * older; children may stay in private rooms only, never in dorms, with no extra charge under 5.
+   */
+  mainGuestMinAge: 18,
+  childrenFreeUnder: 5,
   /** A date change must be requested at least this many days before check-in. */
   modificationCutoffDays: 14,
   modificationsAllowed: 1,
@@ -18,6 +22,14 @@ export const HOSTEL_POLICIES = {
   /** Used only by the retired website booking engine and the console, both being removed. */
   advancePercent: 25,
   balancePercent: 75,
+} as const;
+
+/** House rules on age, children and smoking (owner, 21 Dec 2026), worded once for every page. */
+export const HOUSE_RULES_TEXT = {
+  age: `The main guest must be ${HOSTEL_POLICIES.mainGuestMinAge} or older.`,
+  children: `Children are welcome in private rooms only, not in dorms. No extra charge for children under ${HOSTEL_POLICIES.childrenFreeUnder}.`,
+  dorms: `Dorms are for guests aged ${HOSTEL_POLICIES.mainGuestMinAge} and over.`,
+  smoking: 'Smoking is allowed in private rooms. No smoking in the dorms.',
 } as const;
 
 /** "₹2,000" */
