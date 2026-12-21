@@ -60,7 +60,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
       { question: 'Can XTSY plan a Nepal trip?', answer: 'Yes. XTSY plans Nepal trips with hotels from its accommodation network, a vehicle with driver and permit help. Message the desk on WhatsApp with your dates.' },
     ],
     keywords: ['nepal trip from india', 'nepal tour package from india', 'nepal tour from guwahati', 'documents for nepal for indians', 'nepal by road from india'],
-    relatedSlugs: ['kathmandu-travel-guide', 'pokhara-travel-guide', 'everest-base-camp-trek', 'muktinath-yatra', 'lumbini-travel-guide', 'bhutan-trip-from-india'],
+    relatedSlugs: ['india-to-nepal-by-road', 'kathmandu-travel-guide', 'pokhara-travel-guide', 'everest-base-camp-trek', 'muktinath-yatra', 'lumbini-travel-guide', 'bhutan-trip-from-india'],
     ctaText: 'Plan Nepal on WhatsApp', ctaLink: WA,
   },
   {
@@ -242,6 +242,8 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
         'Day visitors to Phuentsholing only need no entry permit, just a one-time online registration',
         'Up to 24 hours in Samtse, Phuentsholing, Gelephu or Samdrup Jongkhar is free of the SDF',
         'Indian-registered vehicles going beyond Rinchending check post pay a Green Tax of Nu 4,500 a day and register on the check-post system',
+        'Road entry permits are issued at the immigration offices in Phuentsholing, Gelephu, Samdrup Jongkhar and Samtse; by air, at Paro',
+        'Indian rupees: notes up to ₹500, ₹25,000 in total; RuPay cards and UPI apps work in many places (turn on international UPI first)',
       ] },
       { heading: 'Ways in', content: 'Pick the crossing nearest your start.', listItems: [
         'From Guwahati: Samdrup Jongkhar, about 94 km (2.5–3 hours), on the road to eastern Bhutan',
@@ -255,7 +257,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
         'Punakha: Punakha Dzong and the Dochula pass on the way',
       ] },
       tours([BHUTAN_TOUR, 'Bhutan Mindful Kingdom Journey (Paro, Thimphu and Punakha, 6 days)'], [TRI, 'Tri-Nation Himalayan motorbike expedition']),
-      { heading: 'Sources', content: `Consulate General of India, Phuentsholing: Guidelines for Indians visiting Bhutan; Wikipedia (Visa policy of Bhutan); road distances from OSRM. Checked ${NB_CHECKED}.`, listItems: [] },
+      { heading: 'Sources', content: `Consulate General of India, Phuentsholing: Guidelines for Indians visiting Bhutan; Embassy of India, Thimphu: travel information for Indians (checked 22 Dec 2026); Wikipedia (Visa policy of Bhutan); road distances from OSRM. Checked ${NB_CHECKED}.`, listItems: [] },
     ],
     faqs: [
       { question: 'Do Indians need a visa for Bhutan?', answer: 'No. Indians get an entry permit on arrival with an original passport or Voter ID, and pay the Sustainable Development Fee of ₹1,200 per person per night beyond the border towns.' },
@@ -263,7 +265,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
       { question: 'How do I go to Bhutan from Guwahati?', answer: 'By road to Samdrup Jongkhar (about 94 km, 2.5–3 hours) or to Phuentsholing (about 340 km, 7–8 hours), or fly Guwahati–Paro.' },
       { question: 'Can I take my own car into Bhutan?', answer: 'Yes, with your licence, RC (vehicle no more than 10 years old), insurance and emission certificate. Beyond Rinchending check post, a Green Tax of Nu 4,500 a day applies.' },
     ],
-    keywords: ['bhutan trip from india', 'bhutan permit for indians', 'bhutan sdf for indians', 'bhutan from guwahati', 'bhutan tour package from india'],
+    keywords: ['bhutan trip from india', 'bhutan from india', 'bhutan permit for indians', 'bhutan sdf for indians', 'bhutan from guwahati', 'bhutan tour package from india'],
     relatedSlugs: ['thimphu-travel-guide', 'paro-tigers-nest-trek', 'punakha-travel-guide', 'nepal-trip-from-india'],
     ctaText: 'Plan Bhutan on WhatsApp', ctaLink: WA,
   },
