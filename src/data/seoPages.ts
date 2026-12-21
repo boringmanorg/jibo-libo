@@ -149,7 +149,6 @@ const hostelPages: SEOPageData[] = [
     [
       { heading: 'Budget-Friendly Pricing', content: 'At XTSY, we believe great experiences shouldn\'t cost a fortune. Our competitive pricing makes Shillong accessible to every traveler.', listItems: ['Dorm beds from ₹450/night — the lowest in Shillong', 'No hidden charges — WiFi, hot water included', 'Weekly & monthly discounts available', 'Group booking discounts for 4+ guests'] },
       { heading: 'What You Get for ₹450', content: 'Every bed at XTSY comes with a comfortable mattress, clean linen, personal locker, reading light, charging point, and access to all common facilities including kitchen, lounge, and outdoor areas.' },
-      { heading: 'Compare Shillong Budget Stays', content: 'XTSY consistently offers the best value compared to other budget options in Shillong. While most hotels charge ₹1,500+ for basic rooms, our dorm beds provide a superior social experience at a fraction of the cost.' },
     ],
     [
       { question: 'What is the best budget-friendly room at XTSY?', answer: 'Our 8-bed mixed dormitory starts at ₹450 per night per bed, making it the most affordable option in Shillong.' },
@@ -353,17 +352,6 @@ const hotelPages: SEOPageData[] = [
     ],
     ['backpacker-hostel-shillong', 'budget-stay-shillong', 'luxury-glamping-shillong'],
     ['places to stay in shillong', 'where to stay shillong', 'best accommodation shillong', 'shillong stay options']
-  ),
-
-  hotel('oyo-rooms-shillong-alternative', 'Better Than OYO Rooms in Shillong — XTSY Hostel', 'Looking for OYO rooms in Shillong? Try XTSY instead. Better rooms, lower prices, real reviews. Private rooms from ₹2,600. No hidden fees.', 'OYO Alternative in Shillong — Why XTSY is Better', 'Searching for OYO rooms in Shillong? XTSY Travellers Hostel offers a superior experience with verified quality, no hidden charges, and real guest reviews. Private rooms from ₹2,600 with all amenities included.',
-    [
-      { heading: 'XTSY vs OYO Rooms', content: 'Why travelers prefer XTSY:', listItems: ['No hidden charges — price you see is what you pay', 'Real, verified Google reviews (4.7 stars from 267)', 'In-house restaurant (TAB Bistro)', 'Community atmosphere & social events', 'Consistent quality — not a franchise model', 'Direct booking = WhatsApp desk support and an invoice'] },
-    ],
-    [
-      { question: 'Is XTSY better than OYO in Shillong?', answer: 'XTSY consistently outperforms OYO properties in Shillong based on Google reviews, with better amenities, transparent pricing, and an in-house restaurant.' },
-    ],
-    ['budget-hotel-shillong', 'places-to-stay-shillong'],
-    ['oyo rooms shillong', 'oyo alternative shillong', 'better than oyo shillong']
   ),
 ];
 

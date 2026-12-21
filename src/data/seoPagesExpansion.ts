@@ -426,8 +426,6 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Guest House in Shillong — Rooms & Dorms | XTSY', 'Budget guest house stays in Shillong from ₹450. Clean rooms, free WiFi, hot water. Better than traditional guest houses. Book XTSY.',
     'Guest House in Shillong', 'Looking for a guest house in Shillong? XTSY Travellers Hostel offers guest house-style comfort at hostel prices — private rooms from ₹2,600 with all modern amenities.',
     [
-      { heading: 'Better Than a Guest House', content: 'XTSY offers more than a traditional guest house:', listItems: ['Private rooms from ₹2,600/night', 'All rooms with attached bathroom', 'Free WiFi & hot water', 'In-house restaurant (TAB Bistro)', 'Common lounge & kitchen', 'Tour desk & car rental'] },
-      { heading: 'Guest House vs XTSY', content: 'Typical Shillong guest houses offer basic rooms at ₹800-1,500 without extras. XTSY provides hotel-level amenities at guest house prices, plus a social atmosphere and travel services.' },
     ],
     [
       { question: 'Is XTSY a guest house or hostel?', answer: 'XTSY is a modern travellers hostel with both dormitories and private rooms. Our private rooms offer guest house-level privacy with hostel-level pricing and social atmosphere.' },
