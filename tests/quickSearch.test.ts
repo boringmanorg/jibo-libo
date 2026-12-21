@@ -20,7 +20,8 @@ describe('instant site search', () => {
       }
     }
     expect(missing).toEqual([]);
-    expect(pages.length).toBeGreaterThan(450);
+    // 444 after 34 duplicate guides were merged into their destination pages (11 Dec 2026).
+    expect(pages.length).toBeGreaterThan(420);
   });
 
   it('every curated result points at a real page', () => {

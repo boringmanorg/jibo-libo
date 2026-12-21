@@ -86,7 +86,7 @@ const JSONLD_ORGANIZATION = JSON.stringify({
   logo: 'https://xtsy.one/lovable-uploads/160f683c-a41c-41fd-8bdb-700d74a7e027.png',
   email: 'booking@xtsy.one', telephone: BRAND.whatsapp,
   address: { '@type': 'PostalAddress', addressLocality: BRAND.hqCity, addressRegion: BRAND.hqState, addressCountry: 'IN' },
-  sameAs: [BRAND.coreDomains[1], 'https://www.instagram.com/xtsy.one', 'https://www.facebook.com/xtsy.one'],
+  sameAs: [BRAND.coreDomains[1], 'https://www.instagram.com/xtsy.shillong', 'https://www.facebook.com/xtsy.one'],
   knowsAbout: ['Hostel franchises', 'Restaurant franchises', 'Tourism', 'SaaS development'],
   contactPoint: [{ '@type': 'ContactPoint', telephone: BRAND.whatsapp, contactType: 'reservations', areaServed: 'IN', availableLanguage: ['en', 'hi'] }],
 });

@@ -1,5 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
-import { priceRange } from '@/data/publicRates';
+import { priceRange, publicRate } from '@/data/publicRates';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -11,6 +11,19 @@ import { Card, CardContent } from '@/components/ui/card';
 import { PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
 import { BOOKING_URL } from '@/data/booking';
 const GLAMP_NIGHT = `₹${PANORAMA_STAY_ONLY.toLocaleString('en-IN')}`;
+const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
+const KING = inr(publicRate('king-double-room'));
+const TRIPLE = inr(publicRate('triple-room'));
+const DORM = inr(publicRate('8-bed-mixed-dorm'));
+
+/** Where to stay in Shillong by area (SEO/AEO audit, 11 Dec 2026). Distances are by road from Police Bazar. */
+const AREAS = [
+  { name: 'Police Bazar', suits: 'First-time visitors who want shops, restaurants and shared taxis on the doorstep', note: 'The busiest, most central area; noisy in the evening and traffic is heavy.' },
+  { name: 'Laitumkhrah', suits: 'Cafés, colleges and the Don Bosco Museum', note: 'Lively student area a short drive east of Police Bazar.' },
+  { name: 'Ward\'s Lake and Polo', suits: 'Walks around Ward\'s Lake and the old colonial core', note: 'Central but calmer than Police Bazar.' },
+  { name: 'Upper Shillong', suits: 'Early starts to Elephant Falls, Shillong Peak and Laitlum', note: 'Higher, cooler and quieter, on the way out of town.' },
+  { name: 'New Shillong Township', suits: 'A quiet, green base near IIM Shillong, NIFT and NEIGRIHMS', note: 'About 12 km from Police Bazar; XTSY Travellers Hostel is on Mawdiangdiang Road here.' },
+];
 
 const HotelsInShillong = memo(() => {
   const structuredData = {
@@ -18,7 +31,7 @@ const HotelsInShillong = memo(() => {
     '@type': 'ItemList',
     name: 'Hotels in Shillong',
     description: 'Complete guide to hotels in Shillong — budget hotels, mid-range, and luxury stays in Meghalaya\'s capital.',
-    url: 'https://xtsy.one/hotels-in-shillong',
+    url: 'https://xtsy.one/stays/hotels-in-shillong',
     itemListElement: [
       {
         '@type': 'ListItem',
@@ -26,7 +39,7 @@ const HotelsInShillong = memo(() => {
         item: {
           '@type': 'LodgingBusiness',
           name: 'XTSY Travellers Hostel',
-          url: 'https://xtsy.one/best-hostel-in-shillong',
+          url: 'https://xtsy.one/stays/best-hostel-in-shillong',
           image: 'https://xtsy.one/xtsy-color-logo.png',
           telephone: '+91-8837317070',
           address: { '@type': 'PostalAddress', streetAddress: 'Mawdiangdiang Road, New Shillong Township', addressLocality: 'Shillong', addressRegion: 'Meghalaya', postalCode: '793018', addressCountry: 'IN' },
@@ -63,7 +76,15 @@ const HotelsInShillong = memo(() => {
         name: 'How much does a hotel room cost in Shillong?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Budget hotels start at ₹1,200-₹2,000/night. Mid-range hotels cost ₹2,500-₹4,500. Luxury stays range from ₹5,000-₹8,500. XTSY offers rooms across all budgets starting at ₹450 for dorms.',
+          text: `Typical ranges: budget hotels ₹1,200–₹2,000 a night, mid-range ₹2,500–₹4,500 and luxury ₹5,000 and up; prices rise in October–December and on long weekends. At XTSY, dorm beds start at ${DORM}, the King Room is ${KING} and the Triple Room ${TRIPLE} a night.`,
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can XTSY help me find a hotel outside Shillong?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. XTSY has its own stay only in New Shillong Township, but the desk helps guests find hotels through its accommodation network across Northeast India, and XTSY multi-day tours include hotels.',
         },
       },
     ],
@@ -96,11 +117,11 @@ const HotelsInShillong = memo(() => {
         <title>Hotels in Shillong from ₹450/night | XTSY</title>
         <meta name="description" content="Find the best hotels in Shillong — budget, mid-range, and luxury. Compare prices from ₹1,200 to ₹5,000+ a night. Book direct for best rates in Meghalaya's capital." />
         <meta name="keywords" content="hotel in Shillong, best hotel Shillong, budget hotel Shillong, luxury hotel Shillong, Shillong hotel booking, hotels near Police Bazaar, cheap hotel Shillong, 3 star hotel Shillong" />
-        <link rel="canonical" href="https://xtsy.one/hotels-in-shillong" />
+        <link rel="canonical" href="https://xtsy.one/stays/hotels-in-shillong" />
         <meta property="og:title" content="Best Hotels in Shillong 2026 — Budget to Luxury" />
         <meta property="og:description" content="Complete guide to hotels in Shillong. Compare budget, mid-range, and luxury options." />
         <meta property="og:type" content="article" />
-        <meta property="og:url" content="https://xtsy.one/hotels-in-shillong" />
+        <meta property="og:url" content="https://xtsy.one/stays/hotels-in-shillong" />
         <script type="application/ld+json">{JSON.stringify(structuredData)}</script>
         <script type="application/ld+json">{JSON.stringify(faqData)}</script>
       </Helmet>
@@ -114,8 +135,8 @@ const HotelsInShillong = memo(() => {
             <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight">
               Best Hotels in Shillong — Budget to Luxury
             </h1>
-            <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
-              Looking for a hotel in Shillong? Compare budget, mid-range, and luxury options — with honest pricing and tips to get the best deal in Meghalaya's capital.
+            <p className="mt-4 text-lg text-foreground max-w-3xl" data-quick-answer>
+              Shillong hotels typically cost ₹1,200–₹2,000 a night for budget rooms, ₹2,500–₹4,500 for mid-range and ₹5,000 and up for luxury. Stay in Police Bazar for shops and taxis, Laitumkhrah for cafés, or New Shillong Township for quiet: XTSY there has dorm beds from {DORM} and private rooms from {KING}.
             </p>
             </HeroSplit>
           </div>
@@ -148,16 +169,29 @@ const HotelsInShillong = memo(() => {
             </div>
           </section>
 
+          <section aria-labelledby="areas">
+            <h2 id="areas" className="text-2xl md:text-3xl font-bold text-foreground">Where to stay in Shillong: area by area</h2>
+            <dl className="mt-6 divide-y divide-border border-y border-border">
+              {AREAS.map((a) => (
+                <div key={a.name} className="py-4">
+                  <dt className="font-semibold text-foreground">{a.name}</dt>
+                  <dd className="mt-1 text-sm text-foreground">Best for: {a.suits}</dd>
+                  <dd className="mt-1 text-sm text-muted-foreground">{a.note}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+
           <section className="bg-muted/30 rounded-2xl p-6 md:p-8">
             <h2 className="text-2xl font-bold text-foreground">Why XTSY Beats Traditional Hotels</h2>
             <p className="mt-2 text-muted-foreground">Get hotel-quality rooms with hostel-community vibes — at better prices.</p>
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { icon: Hotel, title: 'Private Rooms', desc: 'Hotel-quality rooms from ₹1,200/night' },
-                { icon: Star, title: 'Experience by XTSY', desc: 'India\'s first panoramic luxury suite' },
+                { icon: Hotel, title: 'Private Rooms', desc: `King Room ${KING}, Triple Room ${TRIPLE} a night` },
+                { icon: Star, title: 'Experience by XTSY', desc: `India's Most Romantic Couple En-suite, ${GLAMP_NIGHT} a night` },
                 { icon: Wifi, title: 'Free WiFi & Hot Water', desc: 'Hotels charge extra — we don\'t' },
                 { icon: Shield, title: '24/7 Security', desc: 'Safe for solo, female & family travellers' },
-                { icon: MapPin, title: 'Tour Packages', desc: 'Curated Meghalaya tours from ₹7,999' },
+                { icon: MapPin, title: 'Tour Packages', desc: 'Curated Meghalaya tours with hotels included' },
                 { icon: Car, title: 'Transport Help', desc: 'Airport/station pickup coordination' },
               ].map((item) => (
                 <div key={item.title} className="flex items-start gap-3">

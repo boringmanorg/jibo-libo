@@ -1,5 +1,40 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Camp and Sohra search visibility — 21 December 2026
+- [x] Confirm both pages are indexed and review page-specific search queries.
+- [x] Keep House of XTSY 1011, Sohra as confirmed by owner; preserve URLs and prices.
+- [x] Improve property search wording, visible destination citations and structured property facts.
+- [ ] Verify desktop and phone pages, metadata and focused tests.
+- [x] Verify owner-supplied Airbnb property listing and label the Maps link as village directions, not a camp business listing.
+- [ ] Publish the updated property pages.
+
+## Hostel and dormitory search improvements — 19 December 2026
+- [x] Review existing pages against the Search Console findings; preserve URLs and catalogue prices.
+- [x] Improve branded hostel and dormitory search wording and reconcile room, locker and booking details.
+- [x] Desktop and phone checks confirm metadata, all four dorm rates, cross-page navigation and the booking-policy dialog; 14 focused tests pass.
+- [ ] Publish the updated search titles, descriptions and booking details.
+
+## Property name and final checks — 16 December 2026
+- [x] Rename the Sohra property to House of XTSY 1011, Sohra without changing its URL or booking terms.
+- [x] Desktop and phone checks confirm the new name, equal card dimensions, one cover photo, three room-page photos and renamed WhatsApp enquiry; three booking-term tests pass.
+- [x] Mobile All stays navigation closes the menu even when already on /stays; hostel booking remains unchanged.
+
+## Equal property cards and room page — 15 December 2026
+- [x] Equalise Shnonpedeng and Cherrapunji cards on homepage and /stays, with one cover photo each.
+- [x] Add See the rooms linking to Cherrapunji photos, amenities and confirmed booking terms.
+- [x] Verified equal dimensions, room-page navigation and photo loading at 1280px and 390px.
+
+## Compact stay cards and mobile discovery — 14 December 2026
+- [x] Compact Shnonpedeng and Cherrapunji cards on homepage and /stays; second Sohra photo is the cover, other photos stay inside the card.
+- [x] Add All stays to the mobile menu without changing hostel booking links.
+- [x] Verified cards and mobile navigation in the running preview at 1280px and 390px.
+
+## Cherrapunji accommodation launch — 13 December 2026
+- [x] Add authentic Sohra room photos, two-guest rates and 50% advance terms on homepage and /stays.
+- [x] Use WhatsApp availability checks for Sohra and Shnonpedeng, keeping hostel booking and live availability separate.
+- [x] Verified homepage and /stays at 390px and 1280px: all three photos, both rates, advance terms and correct WhatsApp messages; no overflow or page errors. Eight focused tests and automatic build pass.
+- [ ] Publish the accommodation launch.
+
 ## Vendor requests and floating UI — 9 December 2026
 - [x] Group browser vendors without pulling unrelated lazy pages into startup.
 - [x] Defer floating WhatsApp until after load or interaction; load booking-policy dialog on demand while preserving first-click interception.
@@ -248,3 +283,9 @@ Approved scope: **Part 0 + Part 7 quick wins (7a, 7b, 7c, 7d, 7f)** first, then 
 - [x] 28 more of the most visited pages are built at publish (38 in total); failing shared page store no longer retried.
 - [x] Startup script: validation library and pop-up message code moved out; logo no longer requested ahead of the main photo.
 - [ ] After the next publish, wait 7 days, then re-read visitor speed measurements (LCP, FCP, TTFB at the 75th percentile) and compare with 1–8 Dec: TTFB 2.0 s, FCP 3.7 s, LCP 3.7 s. Needs an owner request; nothing runs on its own.
+
+## Platform presence and Instagram — 17 December 2026
+- [x] Use Find us on and add the supplied Trip.com logo to shared presence strips.
+- [x] Booking.com has no reviews yet; Airbnb and MakeMyTrip are 4.4/5; Trip.com is presence-only.
+- [x] Update hostel and restaurant Instagram profiles in visible links and structured data.
+- [x] Desktop/phone display, supplied logo loading, ratings and both Instagram links verified; 10 focused tests passed.

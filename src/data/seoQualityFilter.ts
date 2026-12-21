@@ -14,6 +14,8 @@
  * To re-enable a category later, add it to `HIGH_QUALITY_CATEGORIES` and the
  * filter automatically picks it up across the SPA, prerender, and sitemap.
  */
+import { INDIA_DISCOVERY_SLUGS } from './indiaDiscovery';
+import { GLOBAL_DISCOVERY_SLUGS } from './globalDiscovery';
 import type { SEOPageData, SEOPageCategory } from './seoPages';
 import { RECOVERY_FILTERED_OUT, RECOVERY_LIVE_PAGES } from './seoAffectedSlugs';
 import { DINING_SPOKE_SLUGS } from './seoPagesDiningSpokes';
@@ -66,12 +68,19 @@ export const PER_CATEGORY_CAP: Record<string, number> = {
   'themed-trips': 40,
   'road-bike-trips': 20,
   'seasonal': 30,
-  international: 15,
+  international: 25, // 11 Nepal & Bhutan guides (10 Dec) + 6 more (11 Dec 2026)
 };
 
 // Slugs we ALWAYS keep regardless of category caps (pillar + brand pages
 // + GSC-flagged "Discovered – currently not indexed" recovery list).
 export const ALWAYS_KEEP_SLUGS: ReadonlySet<string> = new Set([
+  // All-India discovery pages and the Shillong hostel comparison (owner, 12 Dec 2026). They are
+  // appended after the filter, so listing them here changes nothing else; it keeps them out of the
+  // travel-guides and hostels cap counts.
+  ...INDIA_DISCOVERY_SLUGS,
+  // Global discovery pages (owner, 22 Dec 2026), appended after the filter in the same way.
+  ...GLOBAL_DISCOVERY_SLUGS,
+  'hostels-in-shillong-compared',
   // Institution cluster — the only coverage of the campuses and hospital that
   // drive weekday footfall in New Shillong Township.
   'restaurant-near-neigrims-shillong',

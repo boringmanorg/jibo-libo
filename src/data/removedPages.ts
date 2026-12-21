@@ -159,6 +159,78 @@ export const DROPPED_GUIDES_10DEC: Record<string, string> = {
   'north-indian-restaurant-shillong': BISTRO,
   'tripura-tour-packages': '/destinations/tripura',
 };
+/**
+ * Duplicate pages merged on 11 Dec 2026 (owner approved). Search Console showed Google splitting one
+ * query across several XTSY pages (e.g. "nohkalikai falls": 4 URLs, best position 11.8, no clicks).
+ * Each attraction's destination page (answer block, TouristAttraction schema) is now the only page;
+ * same-topic guide pairs keep the stronger page. Each address 301s to the page that stays.
+ */
+const D = (path: string) => `/destinations/meghalaya/${path}`;
+export const MERGED_DUPLICATES_11DEC: Record<string, string> = {
+  'nohkalikai-falls-guide': D('cherrapunji/nohkalikai-falls'),
+  'nohkalikai-falls-meghalaya': D('cherrapunji/nohkalikai-falls'),
+  'wei-sawdong-falls-guide': D('cherrapunji/wei-sawdong-falls'),
+  'wei-sawdong-falls-meghalaya': D('cherrapunji/wei-sawdong-falls'),
+  'rainbow-falls-guide': D('cherrapunji/rainbow-falls'),
+  'mawsmai-cave-cherrapunji': D('cherrapunji/mawsmai-cave'),
+  'krang-suri-falls-guide': D('jowai/krang-suri-falls'),
+  'krang-suri-falls-meghalaya': D('jowai/krang-suri-falls'),
+  'dawki-umngot-river-guide': D('dawki/dawki-umngot-river'),
+  'dawki-river-travel-guide': D('dawki/dawki-umngot-river'),
+  'dawki-guide': D('dawki'),
+  'elephant-falls-guide': D('shillong/elephant-falls'),
+  'elephant-falls-shillong': D('shillong/elephant-falls'),
+  'laitlum-canyons-guide': D('shillong/laitlum-canyons'),
+  'laitlum-canyons-shillong': D('shillong/laitlum-canyons'),
+  'umiam-lake-shillong': D('shillong/umiam-lake'),
+  'mawphlang-sacred-forest': D('shillong/mawphlang-sacred-forest'),
+  'shillong-peak-viewpoint': D('shillong/shillong-peak'),
+  'mawlynnong-guide': D('mawlynnong/mawlynnong-village'),
+  'mawlynnong-cleanest-village': D('mawlynnong/mawlynnong-village'),
+  'cherrapunji-guide': D('cherrapunji'),
+  'cherrapunji-travel-guide': D('cherrapunji'),
+  'shillong-guide': D('shillong'),
+  'shillong-travel-guide': D('shillong'),
+  'shnongpdeng-camping': '/guides/camping-in-shnongpdeng',
+  'shnongpdeng-camping-guide': '/guides/camping-in-shnongpdeng',
+  'places-to-visit-meghalaya': '/guides/places-to-visit-in-meghalaya',
+  'waterfalls-in-meghalaya': '/guides/meghalaya-waterfalls',
+  'meghalaya-itinerary-planning': '/guides/meghalaya-itinerary',
+  '2-day-meghalaya-itinerary': '/guides/2-day-meghalaya-trip',
+  '3-day-meghalaya-trip': '/guides/meghalaya-tour-package-3-days',
+  '4-day-meghalaya-trip': '/guides/4-day-meghalaya-itinerary',
+  'living-root-bridge-trek': '/guides/living-root-bridges-meghalaya',
+  // Same journey as the sourced transport reference, but with unverified fares; the reference stays.
+  'guwahati-to-shillong-transport': '/travel-guide/guwahati-to-shillong-transport',
+};
+/**
+ * Restaurant pages merged on 11 Dec 2026 (owner approved: "go ahead with 1-4"). About 30 near-duplicate
+ * dining guides shared roughly 2,600 impressions a month for 18 clicks. Twelve stay: the five campus
+ * pages, New Shillong Township, biryani & tandoor, Indo-Chinese, veg, breakfast, cafés and birthdays.
+ * Catering pages fold into /tab-bistro/catering; brand and cuisine duplicates into /tab-bistro.
+ * Police Bazar and Laitumkhrah food pages (TAB Bistro is ~12 km away) go to the Shillong city guide.
+ */
+const CATERING = '/tab-bistro/catering';
+export const MERGED_DINING_11DEC: Record<string, string> = {
+  'tab-bistro-by-xtsy-restaurant': BISTRO,
+  'best-restaurants-shillong': BISTRO,
+  'dinner-in-shillong': BISTRO,
+  'south-indian-restaurant-shillong': BISTRO,
+  'italian-restaurant-shillong': BISTRO,
+  'romantic-restaurant-shillong': BISTRO,
+  'pet-friendly-restaurant-shillong': BISTRO,
+  'takeaway-food-shillong': BISTRO,
+  'tandoor-restaurant-shillong': '/guides/biryani-in-shillong',
+  'healthy-food-restaurant-shillong': '/guides/pure-veg-restaurant-shillong',
+  'group-dining-shillong': '/guides/birthday-party-restaurant-shillong',
+  'family-restaurant-shillong': '/guides/birthday-party-restaurant-shillong',
+  'wedding-catering-services-shillong': CATERING,
+  'party-catering-shillong': CATERING,
+  'corporate-event-catering-shillong': CATERING,
+  'restaurants-in-police-bazar-shillong': D('shillong'),
+  'street-food-police-bazar': D('shillong'),
+  'restaurants-in-laitumkhrah': D('shillong'),
+};
 export const DROPPED_TOURS_10DEC: Record<string, string> = {
   ...Object.fromEntries(['himachal-yoga-retreat-program', 'kullu-valley-winter-adventure', 'dharamshala-mcleod-ganj-winter', 'nainital-winter-lake-serenity', 'char-dham-winter-pilgrimage-prep', 'spiti-valley-circuit-via-kinnaur', 'winter-spiti-snow-expedition', 'shimla-manali-solang-classic', 'vietnam-discovery-trail', 'thailand-nature-culture-escape', 'bali-wellness-culture-retreat', 'sri-lanka-heritage-wildlife-loop', 'turkey-history-landscape-route', 'morocco-culture-desert-caravan', 'georgia-wine-mountains-trail', 'manipur-loktak-lake-winter-discovery'].map((s) => [s, TOURS])),
   'wilderness-survival-camp-winter': '/tours/meghalaya-adventure-tour',
@@ -188,8 +260,22 @@ const GROUP_TOUR = /^(large-)?group-tour(-package)?(-|$)/;
  */
 export const isRemovedBeforeCaps = (slug: string) => slug in REMOVED_GUIDES || GROUP_TOUR.test(slug);
 
-export const isRemovedGuide = (slug: string) => slug in REMOVED_GUIDES || slug in MERGED_GUIDES || slug in DROPPED_GUIDES_10DEC || GROUP_TOUR.test(slug) || TIME_VARIANT_ELSEWHERE.test(slug);
+export const isRemovedGuide = (slug: string) => slug in REMOVED_GUIDES || slug in MERGED_GUIDES || slug in DROPPED_GUIDES_10DEC || slug in MERGED_DUPLICATES_11DEC || slug in MERGED_DINING_11DEC || GROUP_TOUR.test(slug) || TIME_VARIANT_ELSEWHERE.test(slug);
 
-/** Where a removed guide's address now goes, or null. */
-export const removedGuideTarget = (slug: string): string | null =>
-  REMOVED_GUIDES[slug] ?? MERGED_GUIDES[slug] ?? DROPPED_GUIDES_10DEC[slug] ?? (GROUP_TOUR.test(slug) ? TOURS : null) ?? timeVariantTarget(slug);
+const directTarget = (slug: string): string | null =>
+  REMOVED_GUIDES[slug] ?? MERGED_GUIDES[slug] ?? DROPPED_GUIDES_10DEC[slug] ?? MERGED_DUPLICATES_11DEC[slug] ?? MERGED_DINING_11DEC[slug] ?? (GROUP_TOUR.test(slug) ? TOURS : null) ?? timeVariantTarget(slug);
+
+/**
+ * Where a removed guide's address now goes, or null. Follows later merges, so an alias that pointed at a
+ * page merged afterwards (anniversary-dinner → romantic-restaurant → /tab-bistro) still redirects in one hop.
+ */
+export const removedGuideTarget = (slug: string): string | null => {
+  let target = directTarget(slug);
+  for (let i = 0; i < 5 && target; i++) {
+    const next = /^\/guides\/([a-z0-9-]+)$/.exec(target);
+    const onward = next && directTarget(next[1]);
+    if (!onward) break;
+    target = onward;
+  }
+  return target;
+};

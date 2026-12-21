@@ -30,7 +30,7 @@ const organizationSchema = {
   sameAs: [
     BRAND.coreDomains[1],
     'https://www.youtube.com/@XTSY_Voyage',
-    'https://www.instagram.com/xtsy.one',
+    'https://www.instagram.com/xtsy.shillong',
     'https://maps.google.com/maps?cid=8608608996389917352',
   ],
   // Brands it owns. The hostel and restaurant are franchise operations, so they are not listed as sub-organisations.

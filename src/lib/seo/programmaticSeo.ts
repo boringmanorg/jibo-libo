@@ -239,6 +239,8 @@ export function schemaFor(page: SEOPageData): Record<string, unknown>[] {
       about: { '@id': `${SITE}/#hostel` },
       primaryImageOfPage: { '@type': 'ImageObject', url: schemaImage(hero.src) },
       dateModified: SEO_CONTENT_UPDATED,
+      author: { '@type': 'Organization', name: 'XTSY Travel', url: SITE },
+      publisher: { '@id': `${SITE}/#organization` },
       mainEntity: { '@id': `${url}#main` },
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '[data-quick-answer]', '[data-key-facts]'] },
       abstract: quickAnswerFor(page),

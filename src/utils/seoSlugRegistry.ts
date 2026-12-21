@@ -27,6 +27,7 @@ export const STATIC_ROUTES: ReadonlyArray<string> = [
   '/tab-bistro',
   '/stays',
   '/stays/campsite-dawki',
+  '/stays/cherrapunji-homestay',
   '/about/privacy-policy',
   '/about/terms-of-service',
   '/about/pricing-cancellation-policy',

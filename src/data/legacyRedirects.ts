@@ -6,9 +6,10 @@ import { REMOVED_PATHS, removedGuideTarget } from './removedPages';
  * before rendering, so they need no page file and stay out of the editor page list.
  */
 const RETIRED: Record<string, string> = {
-  // Owner, 3–4 Dec 2026: no competitor comparisons on the site; retired comparison pages redirect to XTSY stays.
-  '/stays/xtsy-vs-zostel': '/stays',
-  '/guides/zostel-vs-xtsy-shillong': '/stays',
+  // Owner, 3–4 Dec 2026: no competitor comparisons; retired comparison pages redirect to XTSY stays.
+  // Owner, 12 Dec 2026: the one factual comparison, /guides/hostels-in-shillong-compared, takes the old Zostel addresses.
+  '/stays/xtsy-vs-zostel': '/guides/hostels-in-shillong-compared',
+  '/guides/zostel-vs-xtsy-shillong': '/guides/hostels-in-shillong-compared',
   '/guides/zion-backpackers-vs-xtsy': '/stays/best-hostel-in-shillong',
   '/zion-backpackers-vs-xtsy': '/stays/best-hostel-in-shillong',
   '/guides/isabella-hostel-vs-xtsy': '/stays/best-hostel-in-shillong',

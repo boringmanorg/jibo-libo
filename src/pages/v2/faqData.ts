@@ -2,7 +2,7 @@
  *  (bundled into every page) doesn't pull the whole FAQ page into the main chunk. */
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { PROPERTY_ADDRESS } from '@/data/brandFacts';
-import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
 
 export type Topic = { id: string; n: string; q: [string, string][] };
 
@@ -19,6 +19,8 @@ export function buildTopics(): Topic[] {
       ['What rooms do you have?', `6 and 8-bed mixed dorms from ${inr(lowestDormPrice())}, a 4-bed female-only dorm (${inr(female.now)}), King Room private rooms and Experience by XTSY, India’s Most Romantic Couple En-suite. Dorm prices are per bed; private-room prices are per room. The 4-bed mixed dorm is not available. Every bed has a locker, reading light and charging point.`],
       ['What are check-in and check-out times?', 'Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the desk with your arrival time; our arrival desk can help around the clock.'],
       ['Is it safe for solo women?', `XTSY offers a 4-bed women-only dorm at ${inr(female.now)} per bed per night, with secure access, personal lockers, CCTV in common areas and female staff support. The desk can help arrange trusted transport. No property can guarantee complete safety: secure your belongings and contact the desk immediately if you feel uncomfortable.`],
+      ['Can children stay at XTSY?', `${HOUSE_RULES_TEXT.children} ${HOUSE_RULES_TEXT.age}`],
+      ['Is smoking allowed?', HOUSE_RULES_TEXT.smoking],
       ['What are the quiet hours?', `Quiet hours are ${HOSTEL_POLICIES.quietHours}. Keep voices and phone calls low, use headphones, and avoid disturbing guests who are sleeping. The Safety & House Rules page has the full guest conduct rules.`],
       ['What should I bring to a hostel?', 'Bring your identification, booking or enquiry reference, personal toiletries and any medication you need. A padlock and earplugs can be useful; ask the desk about locker locks and any item you want to borrow before arrival.'],
       ['Are bathrooms shared?', 'Dorm guests use shared facilities. If a private bathroom is essential, check the exact room facilities with the desk before booking; Experience by XTSY has an ensuite washroom.'],

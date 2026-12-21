@@ -16,7 +16,8 @@ describe('destination authenticity', () => {
   });
   it('never puts Meghalaya-only sights on a guide about another state', () => {
     const meghalayaPlace = /meghalaya|shillong|cherrapunji|sohra|dawki|mawlynnong|mawsynram|jowai|tura|shnongpdeng|nongjrong|nongstoin|williamnagar|baghmara/;
-    const leaks = ALL_SEO_PAGES.filter((p) => regionFor(p.slug) && !meghalayaPlace.test(p.slug))
+    // "Weekend getaways from <city>" pages list trips in several states by design (12 Dec 2026).
+    const leaks = ALL_SEO_PAGES.filter((p) => regionFor(p.slug) && !meghalayaPlace.test(p.slug) && !p.slug.startsWith('weekend-getaways-from-'))
       // A section that explicitly describes XTSY's own Shillong property may name TAB Bistro.
       .filter((p) => MEGHALAYA_ONLY.test(JSON.stringify(p.sections.filter((s) => !/^Where XTSY/.test(s.heading))) + JSON.stringify(p.faqs)))
       .map((p) => p.slug);

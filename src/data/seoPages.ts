@@ -1,10 +1,16 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
+import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
+import { TRENDING_NE_PAGES, TRENDING_NB_PAGES } from './trendingPages';
+import { INDIA_DISCOVERY_PAGES } from './indiaDiscovery';
+import { HOSTEL_COMPARISON_PAGES } from './hostelComparison';
+import { GLOBAL_DISCOVERY_PAGES } from './globalDiscovery';
 import { NE_ITINERARY_NEW_PAGES } from './neItineraries';
 import { NEW_SHILLONG_NEW_PAGES } from './newShillong';
 import { NEPAL_BHUTAN_NEW_PAGES } from './nepalBhutan';
 import { EXPANSION_SEO_PAGES } from './seoPagesExpansion';
 import { publicRate } from './publicRates';
+import { BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from './hostelPolicies';
 const inr = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
 import { PILLAR_PAGES } from './seoPillarPages';
 import { DESTINATION_PAGES } from './seoDestinationPages';
@@ -42,6 +48,8 @@ export interface SEOSection {
   heading: string;
   content: string;
   listItems?: string[];
+  /** Optional internal links shown under the section (site paths only). */
+  links?: { to: string; label: string }[];
 }
 
 export interface SEOPageData {
@@ -142,7 +150,6 @@ const hostelPages: SEOPageData[] = [
     [
       { heading: 'Budget-Friendly Pricing', content: 'At XTSY, we believe great experiences shouldn\'t cost a fortune. Our competitive pricing makes Shillong accessible to every traveler.', listItems: ['Dorm beds from ₹450/night — the lowest in Shillong', 'No hidden charges — WiFi, hot water included', 'Weekly & monthly discounts available', 'Group booking discounts for 4+ guests'] },
       { heading: 'What You Get for ₹450', content: 'Every bed at XTSY comes with a comfortable mattress, clean linen, personal locker, reading light, charging point, and access to all common facilities including kitchen, lounge, and outdoor areas.' },
-      { heading: 'Compare Shillong Budget Stays', content: 'XTSY consistently offers the best value compared to other budget options in Shillong. While most hotels charge ₹1,500+ for basic rooms, our dorm beds provide a superior social experience at a fraction of the cost.' },
     ],
     [
       { question: 'What is the best budget-friendly room at XTSY?', answer: 'Our 8-bed mixed dormitory starts at ₹450 per night per bed, making it the most affordable option in Shillong.' },
@@ -153,18 +160,25 @@ const hostelPages: SEOPageData[] = [
     ['budget-friendly hostel shillong', 'best budget-friendly hostel in shillong', 'affordable hostel shillong', 'low budget stay shillong']
   ),
 
-  hostel('shillong-dormitory', 'Dormitory in Shillong: Mixed & Women-Only Dorm Beds | XTSY', '8-bed and 6-bed mixed dorms and a 4-bed women-only dorm in New Shillong Township. Lockers, reading lights, WiFi.', 'Dormitory Accommodation in Shillong', 'Looking for a dorm bed in Shillong? XTSY Travellers Hostel in New Shillong Township has three dorms: an 8-bed mixed dorm, a 6-bed mixed dorm and a 4-bed women-only dorm. Each bed has a personal locker, reading light, charging point and privacy curtain. Check-in is from 12 PM and check-out is by 11 AM; book on the booking page and the desk confirms on WhatsApp.',
+  { ...hostel('shillong-dormitory', 'Dormitory in Shillong: 4 Dorm Choices & Prices | XTSY', 'Dormitory in Shillong at XTSY: four mixed and women-only dorm choices in New Shillong Township. Compare per-bed rates, lockers and live availability online.', 'Dormitory in Shillong: Compare XTSY Dorm Beds', 'XTSY Travellers Hostel offers four dorm choices on Mawdiangdiang Road in New Shillong Township: 8-bed mixed, 6-bed standard, 6-bed mixed and 4-bed women-only. The standard dorm is a separate room type without lockers, not another name for the mixed dorm. Prices below are per person per night, so a group should budget for each bed and each night. Breakfast and payment gateway charges are excluded. Open the hostel’s ZimmerStack booking page to check live availability, the final total and the booking terms for your dates. The hostel is near NIFT Shillong and IIM Shillong, not in Police Bazaar; plan transport if you want to visit the city centre.',
     [
-      { heading: 'Dorm Options at XTSY', content: 'Choose from our carefully designed dormitories:', listItems: [`8-Bed Mixed Dorm — ${inr('8-bed-mixed-dorm')}/night, ideal for budget travelers`, `6-Bed Mixed Dorm — ${inr('6-bed-mixed-dorm')}/night, more space & comfort`, `4-Bed Female-Only Dorm — ${inr('4-bed-female-only-dorm')}/night, safe & secure`] },
-      { heading: 'Dorm Amenities', content: 'Every bed comes with premium amenities for a comfortable stay.', listItems: ['Personal locker with charging point', 'Privacy curtain & reading light', 'Fresh bed linen & towel', 'Hot shower in attached bathroom', 'Free stable business internet'] },
+      { heading: 'Dorm Options at XTSY', content: 'Compare the room type, facilities and nightly rate before booking. Each dorm booking is for one bed, not exclusive use of the room. The four-bed dorm is women-only; there is no four-bed mixed dorm. For exclusive group use, ask the desk before assuming all beds will be available together.', listItems: [`8-Bed Mixed Dorm — ${inr('8-bed-mixed-dorm')}/person/night, with locker`, `6-Bed Standard Dorm — ${inr('6-bed-standard-dorm')}/person/night, without lockers`, `6-Bed Mixed Dorm — ${inr('6-bed-mixed-dorm')}/person/night, with locker`, `4-Bed Women-Only Dorm — ${inr('4-bed-female-only-dorm')}/person/night, with locker`] },
+      { heading: 'Dorm Amenities and Locker Differences', content: 'The 8-bed mixed, 6-bed mixed and 4-bed women-only dorms have lockers, reading lights and charging points. The 6-bed standard dorm does not have lockers. Check the selected room description and ask the desk about lock arrangements or any facility essential to your stay before paying.', listItems: ['Fresh bed linen', 'Hot showers', 'Stable business internet', 'TAB Bistro on site; breakfast is not included in the bed rate'] },
+      // 21 Dec 2026: what people searching "dormitory in Shillong" weigh up beyond price.
+      { heading: 'Choosing a Dormitory in Shillong', content: 'Shillong’s dorms sit in two areas. Hostels around Police Bazaar and Laitumkhrah put you in the city centre, with cafés and shared taxis on the doorstep. XTSY is in New Shillong Township, in pine forest 12 km from Police Bazaar: quieter at night, closer to IIM Shillong, NIFT and NEIGRIHMS, and on the road out towards Sohra and Dawki. Before you book any dorm, compare:', listItems: ['Location: city centre, or a quieter base on the edge of town', 'Women-only dorm: XTSY has a 4-bed women-only dorm', 'Lockers: in every XTSY dorm except the 6-bed standard dorm', 'Food on site: TAB Bistro, with 10% off dine-in for in-house guests and everyone else', 'Group size: some hostels cap groups; XTSY takes groups of 4 to 20 or more'], links: [{ to: '/guides/hostels-in-shillong-compared', label: 'Shillong hostels compared side by side' }] },
+      { heading: 'Evenings at the Hostel', content: 'A bonfire runs every night for in-house guests and stays open late, which is where most dorm guests meet. TAB Bistro serves breakfast and dinner on site, so you do not need a cab into town to eat. Pets are welcome too: cats and birds, and dogs depending on breed and size; ask the desk about any extra charge.' },
+      { heading: 'Groups: Book a Whole Dorm', content: 'Travelling as a group of friends, a college trip or a team? Ask the desk to hold a whole dorm so your group sleeps together; groups of 4 to 20 or more can be split across dorms and private rooms. Share your dates and headcount on WhatsApp before booking.', links: [{ to: '/guides/group-stay-shillong', label: 'Group stays in Shillong' }] },
+      { heading: 'Getting to the Dorm', content: 'XTSY is on Mawdiangdiang Road, New Shillong Township: about 110 km from Guwahati by road and 12 km from Police Bazaar. Shared taxis from Guwahati run to Shillong all day; from Shillong, a local taxi takes you out to New Shillong Township. The desk can arrange a cab or a car with driver.', links: [{ to: '/travel-guide/guwahati-to-shillong-transport', label: 'Guwahati to Shillong: getting there' }] },
+      { heading: 'Check Availability and Book Your Dorm Bed', content: 'Use ZimmerStack to select dates, check live availability and review the final total before booking. The website’s listed prices are catalogue rates, not a guarantee of a bed for a particular night. Follow the booking confirmation and payment instructions on ZimmerStack; a WhatsApp conversation alone does not confirm a booking. Contact the desk for group arrangements or specific room questions.', links: [{ to: '/stays/best-hostel-in-shillong', label: 'See the hostel, private rooms and booking details' }, { to: '/about/faq', label: 'Read hostel booking and arrival FAQs' }] },
+      { heading: 'Arrival and Payment Terms', content: `Standard check-in is ${HOSTEL_POLICIES.checkIn}; check-out is strictly ${HOSTEL_POLICIES.checkOut}. Contact the desk in advance about early check-in or a late arrival; neither is guaranteed. ${BOOKING_POLICY_TEXT.payment} Review the full policy before continuing to ZimmerStack.` },
     ],
     [
-      { question: 'Do dorms have lockers?', answer: 'Yes, every bed has a personal locker. Bring your own lock or buy one at reception for ₹100.' },
+      { question: 'Do dorms have lockers?', answer: 'The 8-bed mixed, 6-bed mixed and 4-bed women-only dorms have lockers. The 6-bed standard dorm does not. Ask the desk about locks before arrival.' },
       { question: 'Are the dorms co-ed?', answer: 'We have both mixed (co-ed) dormitories and a dedicated female-only dormitory for solo women travelers.' },
     ],
-    ['backpacker-hostel-shillong', 'budget-hostels-shillong', 'budget-stay-shillong'],
-    ['dormitory in shillong', 'shillong dorm', 'mixed dormitory shillong', 'female dormitory shillong']
-  ),
+    ['hostels-in-shillong-compared', 'group-stay-shillong', 'private-rooms-in-shillong'],
+    ['dormitory in shillong', 'shillong dorm', 'mixed dormitory shillong', 'female dormitory shillong', 'dorms in shillong', 'shillong backpackers hostel']
+  ), quickAnswer: `XTSY Travellers Hostel in New Shillong Township offers four dorm choices: 8-bed mixed ${inr('8-bed-mixed-dorm')}, 6-bed standard ${inr('6-bed-standard-dorm')} without lockers, 6-bed mixed ${inr('6-bed-mixed-dorm')} and 4-bed women-only ${inr('4-bed-female-only-dorm')} per person per night. Breakfast and payment gateway charges are excluded. Check live availability and book on ZimmerStack. Standard check-in is 12 PM; check-out is 11 AM.` },
 
   hostel('budget-stay-shillong', 'Budget Stay in Shillong — From ₹450/Night | XTSY', 'Best budget stays & budget hotels in Shillong starting ₹450. Hostel dorms, private rooms & group accommodation. New Shillong Township location, all amenities included.', 'Budget Stay in Shillong — Affordable Hotels & Hostels', 'Planning a budget trip to Shillong? XTSY Travellers Hostel offers the best value accommodation with options ranging from ₹450 dorm beds to ₹2,600 King Room with Mountain Views. If you are searching for budget hotels in Shillong, our private rooms give you hotel-grade comfort at hostel prices — a quiet New Shillong Township location, free WiFi, hot water, and a vibrant travel community.',
     [
@@ -205,7 +219,7 @@ const hostelPages: SEOPageData[] = [
     ],
     [
       { question: 'Are there hostels in Cherrapunji?', answer: 'Currently, Shillong has the best hostel infrastructure. XTSY in Shillong serves as the ideal base for Cherrapunji day trips (2 hours away).' },
-      { question: 'What is the best hostel in Meghalaya?', answer: 'XTSY Travellers Hostel in New Shillong Township is one of the highest-rated hostels in Meghalaya, with 4.7 stars from 261 Google reviews.' },
+      { question: 'What is the best hostel in Meghalaya?', answer: 'XTSY Travellers Hostel in New Shillong Township is one of the highest-rated hostels in Meghalaya, with 4.7 stars from 267 Google reviews.' },
     ],
     ['backpacker-hostel-shillong', 'budget-hostels-shillong', 'budget-stay-shillong'],
     ['hostels in meghalaya', 'best hostels meghalaya', 'meghalaya hostel', 'backpacker hostel meghalaya']
@@ -339,17 +353,6 @@ const hotelPages: SEOPageData[] = [
     ],
     ['backpacker-hostel-shillong', 'budget-stay-shillong', 'luxury-glamping-shillong'],
     ['places to stay in shillong', 'where to stay shillong', 'best accommodation shillong', 'shillong stay options']
-  ),
-
-  hotel('oyo-rooms-shillong-alternative', 'Better Than OYO Rooms in Shillong — XTSY Hostel', 'Looking for OYO rooms in Shillong? Try XTSY instead. Better rooms, lower prices, real reviews. Private rooms from ₹2,600. No hidden fees.', 'OYO Alternative in Shillong — Why XTSY is Better', 'Searching for OYO rooms in Shillong? XTSY Travellers Hostel offers a superior experience with verified quality, no hidden charges, and real guest reviews. Private rooms from ₹2,600 with all amenities included.',
-    [
-      { heading: 'XTSY vs OYO Rooms', content: 'Why travelers prefer XTSY:', listItems: ['No hidden charges — price you see is what you pay', 'Real, verified Google reviews (4.7 stars from 261)', 'In-house restaurant (TAB Bistro)', 'Community atmosphere & social events', 'Consistent quality — not a franchise model', 'Direct booking = WhatsApp desk support and an invoice'] },
-    ],
-    [
-      { question: 'Is XTSY better than OYO in Shillong?', answer: 'XTSY consistently outperforms OYO properties in Shillong based on Google reviews, with better amenities, transparent pricing, and an in-house restaurant.' },
-    ],
-    ['budget-hotel-shillong', 'places-to-stay-shillong'],
-    ['oyo rooms shillong', 'oyo alternative shillong', 'better than oyo shillong']
   ),
 ];
 
@@ -679,7 +682,7 @@ const guidePages: SEOPageData[] = [
 
   guide('meghalaya-road-trip-guide', 'Meghalaya Road Trip Guide — Routes, Tips & Stops', 'Complete Meghalaya road trip guide. Best routes, road conditions, fuel stops, scenic viewpoints. Self-drive tips for Meghalaya highways.', 'Meghalaya Road Trip Guide — Drive Through the Clouds', 'A road trip through Meghalaya is one of India\'s most scenic driving experiences. Winding mountain roads, lush green valleys, dramatic waterfalls, and friendly villages make every kilometer memorable.',
     [
-      { heading: 'Best Road Trip Routes', content: 'Top driving routes in Meghalaya:', listItems: ['Guwahati → Shillong (NH6) — 100 km, 2.5 hrs, scenic Umiam Lake', 'Shillong → Cherrapunji (NH6) — 54 km, 2 hrs, waterfall route', 'Shillong → Dawki — 81 km, 2.5 hrs, valley views', 'Shillong → Jowai → Krang Suri — 64 km, 2 hrs', 'Shillong → Mawphlang — 25 km, 1 hr, forest drive'] },
+      { heading: 'Best Road Trip Routes', content: 'Top driving routes in Meghalaya:', listItems: ['Guwahati → Shillong (NH6) — 100 km, 2.5 hrs, scenic Umiam Lake', 'Shillong → Cherrapunji — 54 km, 2 hrs, waterfall route', 'Shillong → Dawki — 81 km, 2.5 hrs, valley views', 'Shillong → Jowai → Krang Suri — 64 km, 2 hrs', 'Shillong → Mawphlang — 25 km, 1 hr, forest drive'] },
       { heading: 'Road Conditions', content: 'What to expect on Meghalaya roads: Generally well-maintained on national highways. Some stretches to remote destinations have narrow, winding roads. Monsoon can cause temporary landslides. 4WD recommended for off-beat locations.' },
       { heading: 'Essential Road Trip Tips', content: 'Before you drive:', listItems: ['Carry extra fuel — petrol pumps are sparse on some routes', 'Start early — fog/cloud cover increases by afternoon', 'Drive slow on bends — local trucks share the road', 'Download offline maps — network can be patchy', 'Keep rain gear accessible — weather changes fast'] },
     ],
@@ -837,7 +840,7 @@ const destinationPages: SEOPageData[] = [
     ['shillong', 'shillong meghalaya', 'shillong city guide', 'visit shillong']
   ),
 
-  destination('cherrapunji-guide', 'Cherrapunji (Sohra) — Wettest Place on Earth | Guide', 'Complete Cherrapunji guide. Nohkalikai Falls, Root Bridges, caves. How to reach, where to stay, what to see. Day trip from Shillong.', 'Cherrapunji (Sohra) — Wettest Place on Earth', 'Cherrapunji, now officially known as Sohra, is famous as one of the wettest places on Earth. Home to India\'s tallest waterfall and ancient living root bridges.',
+  destination('cherrapunji-guide', 'Cherrapunji (Sohra) — Wettest Place on Earth | Guide', 'Complete Cherrapunji guide. Nohkalikai Falls, Root Bridges, caves. How to reach, where to stay, what to see. Day trip from Shillong.', 'Cherrapunji (Sohra) — Wettest Place on Earth', 'Cherrapunji, now officially known as Sohra, is famous as one of the wettest places on Earth. Home to India\'s tallest plunge waterfall and ancient living root bridges.',
     [
       { heading: 'Key Attractions', content: 'Top places in Cherrapunji:', listItems: ['Nohkalikai Falls — 340m, India\'s tallest plunge waterfall', 'Double Decker Root Bridge — Nongriat trek', 'Mawsmai Cave — Walk-through limestone cave', 'Seven Sisters Falls — Seasonal waterfall', 'Eco Park — Canyon viewpoints', 'Arwah Cave — Ancient fossil cave'] },
     ],
@@ -1192,7 +1195,8 @@ const enforceBrandFacts = (pages: SEOPageData[]): SEOPageData[] => {
   const introHasBrand = (s: string) => /NEITA|270°|XTSY (ONE )?Ventures/i.test(s);
   const why = whyXTSYSection();
   return pages.map(p => {
-    const intro = introHasBrand(p.intro) ? p.intro : `${BRAND_OPENER} ${p.intro}`;
+    // Answer first: the page's own answer leads; the brand line follows it.
+    const intro = introHasBrand(p.intro) ? p.intro : `${p.intro} ${BRAND_OPENER}`;
     const existing = new Set(p.sections.map(s => s.heading));
     const extras: SEOSection[] = [];
     if (!existing.has(why.heading)) extras.push(why);
@@ -1233,8 +1237,8 @@ const dedupeH1 = (pages: SEOPageData[]): SEOPageData[] => {
 
 export const ALL_SEO_PAGES: SEOPageData[] = dedupeH1(
   enforceBrandFacts(
-    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES])
-  ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)) })).map((page) => {
+    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES, ...TRENDING_NE_PAGES, ...TRENDING_NB_PAGES, ...INDIA_DISCOVERY_PAGES, ...HOSTEL_COMPARISON_PAGES, ...GLOBAL_DISCOVERY_PAGES])
+  ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)), sections: GUIDE_NEWS_SECTIONS[p.slug] ? [GUIDE_NEWS_SECTIONS[p.slug], ...p.sections] : p.sections })).map((page) => {
     if (page.category !== 'restaurants' && page.category !== 'food-dining') return normalizeSEOPage(page);
     const clean = (text: string) => removeExcludedCuisine(text);
     return normalizeSEOPage({

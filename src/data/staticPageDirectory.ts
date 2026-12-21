@@ -1,3 +1,5 @@
+import { CAMP_SEARCH } from './shnonpedengCamp';
+import { SOHRA_SEARCH } from './cherrapunjiHomestay';
 /** Verified public route-title snapshot, 12 Nov 2026. Refresh when a static route title changes. */
 import { BISTRO_HOURS_META } from './tabBistroHours';
 export const STATIC_PAGE_DIRECTORY = [
@@ -38,8 +40,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/best-hostel-in-shillong",
-    "title": "Hostels in Shillong from ₹450: Women-Only Dorm, 4.7★ | XTSY",
-    "description": "Stay among the pines of New Shillong Township at XTSY (4.7★, 261 Google reviews). Dorms from ₹450, a 4-bed women-only dorm, private rooms and TAB Bistro."
+    "title": "Best Hostel in Shillong: XTSY, 4.7★ from 267 Google Reviews",
+    "description": "A pine-forest hostel in New Shillong: mixed and women-only dorms, groups of 20 or more, pets welcome, a bonfire every night and TAB Bistro on site."
   },
   {
     "path": "/guides/best-time-to-visit-meghalaya",
@@ -105,7 +107,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/hostel-near-me",
     "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",
-    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 261 Google reviews."
+    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 267 Google reviews."
   },
   {
     "path": "/stays/hotels-in-shillong",
@@ -263,10 +265,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "Experience by XTSY, India's Most Romantic Couple En-suite: a 270° panoramic glass suite in New Shillong Township. Photos, what's included and rates. Book direct."
   },
   {
-    "path": "/stays/campsite-dawki",
-    "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
-    "description": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request."
+    "path": CAMP_SEARCH.path,
+    "title": CAMP_SEARCH.title,
+    "description": CAMP_SEARCH.description
   },
+  { path: SOHRA_SEARCH.path, title: SOHRA_SEARCH.title, description: SOHRA_SEARCH.description },
   {
     "path": "/tours/xtsy-rentals",
     "title": "Car & Bike Rentals in Assam & Meghalaya | XTSY",

@@ -45,17 +45,17 @@ export default function HomeHero() {
           {avifSrcSet(hero?.srcSet) && <source type="image/avif" srcSet={avifSrcSet(hero?.srcSet)!} sizes="100vw" />}
           <img src={hero?.src ?? HERO_IMAGE.src} srcSet={hero?.srcSet} sizes="100vw" width={hero?.w} height={hero?.h} alt={HERO_IMAGE.alt} className="h-full w-full object-cover sm:absolute sm:inset-0 sm:-z-20" style={{ objectPosition: HERO_IMAGE.position }} fetchPriority="high" decoding="async" />
         </picture>
-        <div className="absolute inset-0 -z-10 hidden bg-gradient-to-t from-xt-ink via-xt-ink/60 to-xt-ink/20 sm:block" />
+        <div className="absolute inset-0 -z-10 hidden bg-linear-to-r from-xt-ink/95 via-xt-ink/85 to-xt-ink/65 sm:block" />
         <div className="max-w-5xl">
           <p className="xt-eyebrow mb-4 text-sm uppercase text-[#F2B8C2]!">Best hostel in Shillong · New Shillong Township</p>
           {/* Fixed two-line box: the headline never changes the hero's height while the font loads (no layout shift). */}
           <h1 className="xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl">XTSY Travellers Hostel</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed">Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,400 per night.</p>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed sm:text-xl">Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,400 per night.</p>
           <div className="mt-7 flex flex-wrap gap-3">
             <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
             <Link to="/tours" className="xt-btn flex h-14 items-center rounded-full border-[1.5px] border-xt-paper px-7 text-[16px] font-extrabold text-xt-paper hover:text-xt-paper">Explore Northeast India</Link>
           </div>
-          <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Reviewed on" className="mt-5 gap-x-3 text-xt-paper" />
+          <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Find us on" className="mt-5 gap-x-3 text-xt-paper" />
         </div>
       </section>
       <section className="bg-xt-sand px-5 py-12 sm:px-8 lg:px-14">

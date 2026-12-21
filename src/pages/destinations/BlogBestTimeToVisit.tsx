@@ -7,6 +7,9 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { Calendar, Sun, CloudRain, Leaf, Snowflake } from 'lucide-react';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import PageFaq from '@/components/seo/PageFaq';
+import { MEGHALAYA_MONTHS, MONTH_ORDER, BEST_TIME_FOR } from '@/data/meghalayaMonths';
+
+const cap = (m: string) => m.charAt(0).toUpperCase() + m.slice(1);
 
 const BlogBestTimeToVisit = () => (
   <div className="min-h-screen bg-background">
@@ -21,12 +24,45 @@ const BlogBestTimeToVisit = () => (
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' }, { label: 'Best Time to Visit' }]} />
         <HeroSplit>
         <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">Best Time to Visit Meghalaya — Complete Month-by-Month Guide</h1>
-        <p className="mt-4 text-muted-foreground leading-relaxed">
-          Meghalaya's weather varies dramatically by season. The right timing can transform your trip — from crystal-clear rivers in winter to thundering waterfalls during monsoon. Here's everything you need to know to plan the perfect Meghalaya trip.
+        <p className="mt-4 text-foreground leading-relaxed" data-quick-answer>
+          The best time to visit Meghalaya is <strong>October to April</strong>: dry roads, clear skies, cool days (about 5–25°C in Shillong) and clear water at Dawki from November. Go in <strong>June to September</strong> if you want the waterfalls at full power and the lowest prices, and can live with heavy rain and slow roads. November adds the Shillong Cherry Blossom Festival; December adds Christmas in Shillong.
         </p>
         </HeroSplit>
 
-        <div className="mt-10 space-y-8">
+        <section className="mt-10" aria-labelledby="best-for">
+          <h2 id="best-for" className="text-2xl font-bold text-foreground">Best time for each experience</h2>
+          <dl className="mt-4 divide-y divide-border border-y border-border">
+            {BEST_TIME_FOR.map((b) => (
+              <div key={b.activity} className="grid gap-1 py-3 sm:grid-cols-[1fr_10rem]">
+                <dt className="font-semibold text-foreground">{b.activity}</dt>
+                <dd className="text-sm font-medium text-primary sm:text-right">{b.months}</dd>
+                <dd className="text-sm text-muted-foreground sm:col-span-2">{b.why}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <section className="mt-10" aria-labelledby="by-month">
+          <h2 id="by-month" className="text-2xl font-bold text-foreground">Meghalaya month by month</h2>
+          <div className="mt-4 overflow-x-auto">
+            <table className="w-full text-sm">
+              <thead><tr className="text-left text-muted-foreground"><th className="py-2 pr-3 font-medium">Month</th><th className="py-2 pr-3 font-medium">Weather</th><th className="py-2 pr-3 font-medium">Verdict</th><th className="py-2 font-medium">Highlight</th></tr></thead>
+              <tbody className="divide-y divide-border">
+                {MONTH_ORDER.map((m) => (
+                  <tr key={m}>
+                    <td className="py-2 pr-3"><Link to={`/guides/meghalaya-in-${m}`} className="text-primary hover:underline">{cap(m)}</Link></td>
+                    <td className="py-2 pr-3 text-muted-foreground">{MEGHALAYA_MONTHS[m].weather}</td>
+                    <td className="py-2 pr-3 text-foreground">{MEGHALAYA_MONTHS[m].verdict}</td>
+                    <td className="py-2 text-muted-foreground">{MEGHALAYA_MONTHS[m].highlights[0]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <h2 className="mt-12 text-2xl font-bold text-foreground">The four seasons</h2>
+        <div className="mt-6 space-y-8">
           {[
             { icon: Snowflake, season: 'Winter (October–February)', title: 'Best Overall Season', temp: '5°C – 20°C', desc: 'Clear skies, comfortable trekking weather, crystal-clear river water in Dawki. Best for: Root bridge treks, Dawki boating, sightseeing, photography. The Umngot River reaches peak transparency in December-January.' },
             { icon: Sun, season: 'Spring (March–May)', title: 'Pleasant & Green', temp: '15°C – 25°C', desc: 'Warm days with occasional showers. Flowers bloom across the hills. Best for: Nature walks, village visits, viewpoints. Less crowded than winter peak season.' },
@@ -37,7 +73,7 @@ const BlogBestTimeToVisit = () => (
               <div className="flex items-center gap-3">
                 <item.icon className="h-6 w-6 text-primary" />
                 <div>
-                  <h2 className="text-lg font-bold text-foreground">{item.season}</h2>
+                  <h3 className="text-lg font-bold text-foreground">{item.season}</h3>
                   <p className="text-sm text-muted-foreground">{item.title} · {item.temp}</p>
                 </div>
               </div>

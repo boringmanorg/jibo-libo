@@ -3,7 +3,6 @@
  * JSON-LD is rendered by the route head (server-side); this page shows the same
  * facts, prices (static owner-approved catalogue) and FAQs.
  */
-import { useState } from 'react';
 import { Link } from '@/lib/router-compat';
 import { COVERS, HERO_IMAGE, IMG, first } from '@/data/v2Images';
 import { cdn } from '@/data/cdnImages';
@@ -17,17 +16,19 @@ import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { Photo, PhotoCaption } from '@/components/v2/primitives';
 import { Reviews } from '@/components/v2/home/HomeReviews';
 import { BOOKING_URL } from '@/data/booking';
+import { HOSTEL_POLICIES, PAY_AT_HOTEL_POINTS } from '@/data/hostelPolicies';
+import { RATE_BASIS_LONG } from '@/data/publicRates';
+import { BISTRO_HOURS_SENTENCE } from '@/data/tabBistroHours';
 import { StaysPortfolio } from '@/components/v2/StaysPortfolio';
 
 function Faq({ q, a }: { q: string; a: string }) {
-  const [open, setOpen] = useState(false);
   return (
-    <div className="rounded-[18px] bg-white">
-      <button type="button" aria-expanded={open} onClick={() => setOpen(!open)} className="flex w-full items-center justify-between gap-4 bg-transparent px-6 py-5 text-left text-[16px] font-extrabold text-xt-ink">
-        <span>{q}</span><span aria-hidden="true" className="text-xt-crimson">{open ? '−' : '+'}</span>
-      </button>
-      <p className={open ? 'm-0 px-6 pb-5 text-[15px] leading-relaxed text-xt-mute' : 'sr-only'}>{a}</p>
-    </div>
+    <details className="group rounded-[18px] bg-white">
+      <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 text-left text-[16px] font-extrabold text-xt-ink">
+        <span>{q}</span><span aria-hidden="true" className="text-xt-crimson group-open:hidden">+</span><span aria-hidden="true" className="hidden text-xt-crimson group-open:inline">−</span>
+      </summary>
+      <p className="m-0 px-6 pb-5 text-[15px] leading-relaxed text-xt-mute">{a}</p>
+    </details>
   );
 }
 
@@ -83,7 +84,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
             <p className="m-0 text-[16px] leading-relaxed">{c.quick}</p>
           </div>
           <div className="flex flex-wrap gap-2">
-            <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Book a stay</Link>
+            <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">{variant === 'hostels' ? 'Check live availability' : 'Book a stay'}</Link>
             <Link to="/stays" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-ink px-6 text-[15px] font-extrabold text-xt-ink hover:text-xt-ink">All XTSY stays</Link>
           </div>
         </div>
@@ -97,7 +98,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
       <section className={`${PAD} grid gap-6 pb-14 lg:grid-cols-12`} aria-labelledby="at-a-glance">
         <div className="flex flex-col gap-3 lg:col-span-4">
           <h2 id="at-a-glance" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">XTSY at a glance</h2>
-          <p className="m-0 text-[15px] leading-relaxed text-xt-mute">The facts guests ask about most, in one place. Prices are the direct rates on the XTSY booking page; facts checked 5 December 2026.</p>
+          <p className="m-0 text-[15px] leading-relaxed text-xt-mute">The facts guests ask about most, in one place. Listed prices are catalogue rates; check ZimmerStack for the final total and availability for your dates.</p>
         </div>
         <dl className="m-0 overflow-hidden rounded-[22px] bg-white lg:col-span-8">
           {hostelFacts().map((f) => (
@@ -123,7 +124,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
       </section>
 
       <section className={`${PAD} flex flex-col gap-5 pb-14`}>
-        <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Rooms and today’s direct prices</h2>
+        <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Rooms and nightly rates</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {list.map((r) => (
             <Link key={r.id} to={r.id === 'xtsy-270' ? '/stays/experience-by-xtsy' : BOOKING_URL} className="xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
@@ -136,14 +137,21 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
             </Link>
           ))}
         </div>
-        <p className="m-0 text-[13px] text-xt-mute">Prices come from our booking engine and can change with dates; check-in 12 PM, check-out strictly 11 AM.{variant === 'hostels' && <> <Link to="/about/faq" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Hostel FAQs: booking, facilities and arrival</Link>.</>}</p>
+        <p className="m-0 text-[13px] text-xt-mute">Dorm rates are per person per night; private-room rates are per room per night. {RATE_BASIS_LONG} Check the final total and live availability on ZimmerStack; check-in {HOSTEL_POLICIES.checkIn}, check-out strictly {HOSTEL_POLICIES.checkOut}.{variant === 'hostels' && <> <Link to="/about/faq" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Hostel FAQs: booking, facilities and arrival</Link>.</>}</p>
       </section>
+
+      {variant === 'hostels' && <section className={`${PAD} flex flex-col gap-4 pb-14`} aria-labelledby="before-booking">
+        <h2 id="before-booking" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Before you book</h2>
+        <p className="m-0 text-[16px] leading-relaxed">Open ZimmerStack to choose dates, compare available beds or rooms and review the final total. A WhatsApp conversation is not a confirmed booking; follow the booking confirmation and payment instructions there.</p>
+        <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-3">{PAY_AT_HOTEL_POINTS.map((point) => <li key={point} className="rounded-2xl bg-white p-4 text-[15px] leading-relaxed">{point}</li>)}</ul>
+        <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Check-in is {HOSTEL_POLICIES.checkIn}; check-out is strictly {HOSTEL_POLICIES.checkOut}. Contact the desk in advance about early check-in or late arrival; neither is guaranteed. <Link to="/guides/shillong-dormitory" className="font-bold text-xt-crimson underline underline-offset-4">Compare all four dorm choices</Link>.</p>
+      </section>}
 
       <section className={`${PAD} grid gap-8 pb-14 lg:grid-cols-2`}>
         <div className="flex flex-col gap-4">
           <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Why guests pick XTSY</h2>
           <ul className="m-0 grid list-none gap-2.5 p-0 sm:grid-cols-2">
-            {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Privacy curtain, locker and charging point at every bunk', 'TAB Bistro restaurant downstairs (breakfast 8:45 AM–12 PM, dinner 5–11 PM)', 'Pet-friendly: cats & birds; dogs by breed and size', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
+            {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Lockers in mixed and women-only dorms; the 6-bed standard dorm has no lockers', `TAB Bistro restaurant downstairs. ${BISTRO_HOURS_SENTENCE}`, 'Pet-friendly: cats & birds; dogs by breed and size', 'A bonfire every night for in-house guests', 'Groups of 20 or more: book whole dorms', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
               <li key={x} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {x}</li>
             ))}
           </ul>
@@ -176,6 +184,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
             <li><strong className="text-xt-ink">Location for your trip:</strong> central Shillong for nightlife on foot; New Shillong for quiet, space and quicker waterfall starts.</li>
             <li><strong className="text-xt-ink">Safety:</strong> look for a women-only dorm, lockers and 24/7 arrival support.{variant === 'hostels' && <> Read <Link to="/about/safety-house-rules" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">XTSY hostel safety and house rules</Link> before your stay.</>}</li>
             <li><strong className="text-xt-ink">Food:</strong> an on-site kitchen or restaurant saves money and late-night hunting.</li>
+            <li><strong className="text-xt-ink">Groups, pets and extras:</strong> some hostels cap groups at 6, refuse pets or charge extra for the bonfire; check before you book.{variant === 'hostels' && <> See <Link to="/guides/hostels-in-shillong-compared" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Shillong hostels compared side by side</Link>.</>}</li>
             <li><strong className="text-xt-ink">Price you actually pay:</strong> compare the direct rate — OTAs add their commission.</li>
             <li><strong className="text-xt-ink">Trip help:</strong> a travel desk that knows real drive times saves whole days.</li>
           </ol>

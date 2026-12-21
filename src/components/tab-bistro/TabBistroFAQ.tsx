@@ -1,44 +1,8 @@
 import { memo } from "react";
 import { Helmet } from '@/lib/seo/helmet';
 
-export const tabBistroFaqs = [
-  {
-    q: "Does TAB Bistro serve breakfast in Shillong?",
-    a: "Yes. TAB Bistro by XTSY serves a multi-cuisine breakfast daily, 8:45 AM – 12 PM — Assam tea, espresso and cappuccino, omelettes, parathas, poha, masala dosa and pancakes, in a pine-forest setting.",
-  },
-  {
-    q: "Is TAB Bistro a rooftop restaurant in Shillong?",
-    a: "TAB Bistro is launching a rooftop dining deck with panoramic pine-valley views, alongside its forest dining and live tandoor.",
-  },
-  {
-    q: "What are the opening hours of TAB Bistro?",
-    a: "TAB Bistro is open every day in two windows: breakfast 8:45 AM – 12 PM, and evening & dinner 5 PM – 11 PM. We are closed for lunch, but lunch preorders are accepted.",
-  },
-  {
-    q: "What cuisines does TAB Bistro serve?",
-    a: "TAB Bistro is a multi-cuisine restaurant serving North Indian gravies and live tandoor, Indo-Chinese, XTSY dum biriyani, South Indian and hand-crafted pasta, with shakes, mojitos and fresh lemonades from the bar.",
-  },
-  {
-    q: "Can I work from the café at TAB Bistro?",
-    a: "Yes. TAB Bistro doubles as a café in Shillong with WiFi-friendly corners, espresso and cappuccino during both service windows — popular with remote workers and travellers.",
-  },
-  {
-    q: "Does TAB Bistro offer wedding catering and events?",
-    a: "Yes. TAB Bistro provides wedding catering and event catering across Shillong and Meghalaya, with custom menus. Enquire on WhatsApp +91 88373 17070.",
-  },
-  {
-    q: "Can I place bulk or party food orders in Shillong?",
-    a: "Yes. TAB Bistro by XTSY handles bulk food orders, party orders and large group dining in Shillong — multi-cuisine menus for birthdays, get-togethers and celebrations. Share your headcount and date on WhatsApp +91 88373 17070 for a quote.",
-  },
-  {
-    q: "Do you provide corporate and event catering in Shillong?",
-    a: "Absolutely. We cater corporate events, conferences, offsites and private functions across Shillong and Meghalaya with North Indian, tandoor, Indo-Chinese, biriyani and South Indian spreads, cooked to order and tailored to your budget.",
-  },
-  {
-    q: "What cuisines can I order from TAB Bistro?",
-    a: "TAB Bistro is a multi-cuisine restaurant serving North Indian, Tandoor, Indo-Chinese, XTSY dum biriyani, South Indian and hand-crafted pasta — all under the XTSY Specials menu.",
-  },
-];
+import { tabBistroFaqs } from '@/data/tabBistroFaqs';
+export { tabBistroFaqs };
 
 
 const TabBistroFAQ = memo(() => {

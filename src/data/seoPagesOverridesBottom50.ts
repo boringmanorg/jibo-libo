@@ -349,9 +349,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "content": "Hostels are the preferred choice for budget-conscious travellers in Shillong, offering a blend of affordability and social interaction.",
         "heading": "Top Benefits of Budget Hostels",
         "listItems": [
-          "Significant cost savings compared to luxury hotels",
           "Opportunities to meet fellow international travellers",
-          "Central access to public transport hubs",
           "Flexible check-in and luggage storage options",
           "Knowledgeable staff for local sightseeing tips"
         ]
@@ -1416,7 +1414,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "How far is Cherrapunji from Shillong?",
-        "answer": "Cherrapunji (Sohra) is roughly 53 km from Shillong — about a 1.5 to 2 hour scenic drive. This makes Shillong an ideal base: stay somewhere reliable tonight and day-trip into Sohra in the morning."
+        "answer": "Cherrapunji (Sohra) is roughly 54 km from Shillong — about a 1.5 to 2 hour scenic drive. This makes Shillong an ideal base: stay somewhere reliable tonight and day-trip into Sohra in the morning."
       },
       {
         "question": "Is XTSY in Shillong good for last-minute and late-night arrivals?",
@@ -1425,10 +1423,6 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       {
         "question": "Can I still visit Nohkalikai Falls and the root bridges from Shillong?",
         "answer": "Absolutely. From XTSY in Shillong you can reach Nohkalikai Falls, Seven Sisters Falls, Mawsmai Cave and the Double Decker Living Root Bridge trek on guided day trips. Our travel desk arranges the cab and itinerary, so you don't need to stay in Sohra to see its highlights."
-      },
-      {
-        "question": "What does a Cherrapunji homestay typically lack compared to a Shillong hostel?",
-        "answer": "Sohra homestays are usually small, family-run and basic — limited rooms, no dedicated reception, unreliable network, and no guaranteed hot water, Wi-Fi or social common areas. A dedicated hostel like XTSY in Shillong offers consistent amenities, a travel desk and a backpacker community that homestays can't match."
       },
       {
         "question": "How do I book a stay tonight quickly?",

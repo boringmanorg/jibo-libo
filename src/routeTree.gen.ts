@@ -51,6 +51,7 @@ import { Route as staysStaysIndexRouteImport } from './routes/(stays)/stays/inde
 import { Route as staysStaysBestHostelInShillongRouteImport } from './routes/(stays)/stays/best-hostel-in-shillong'
 import { Route as staysStaysBudgetHostelsShillongRouteImport } from './routes/(stays)/stays/budget-hostels-shillong'
 import { Route as staysStaysCampsiteDawkiRouteImport } from './routes/(stays)/stays/campsite-dawki'
+import { Route as staysStaysCherrapunjiHomestayRouteImport } from './routes/(stays)/stays/cherrapunji-homestay'
 import { Route as staysStaysExperienceByXtsyRouteImport } from './routes/(stays)/stays/experience-by-xtsy'
 import { Route as staysStaysFemaleTravellersRouteImport } from './routes/(stays)/stays/female-travellers'
 import { Route as staysStaysGroupBookingsMeghalayaRouteImport } from './routes/(stays)/stays/group-bookings-meghalaya'
@@ -315,6 +316,12 @@ const staysStaysCampsiteDawkiRoute = staysStaysCampsiteDawkiRouteImport.update({
   path: '/stays/campsite-dawki',
   getParentRoute: () => rootRouteImport,
 } as any)
+const staysStaysCherrapunjiHomestayRoute =
+  staysStaysCherrapunjiHomestayRouteImport.update({
+    id: '/(stays)/stays/cherrapunji-homestay',
+    path: '/stays/cherrapunji-homestay',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const staysStaysExperienceByXtsyRoute =
   staysStaysExperienceByXtsyRouteImport.update({
     id: '/(stays)/stays/experience-by-xtsy',
@@ -530,6 +537,7 @@ export interface FileRoutesByFullPath {
   '/stays/best-hostel-in-shillong': typeof staysStaysBestHostelInShillongRoute
   '/stays/budget-hostels-shillong': typeof staysStaysBudgetHostelsShillongRoute
   '/stays/campsite-dawki': typeof staysStaysCampsiteDawkiRoute
+  '/stays/cherrapunji-homestay': typeof staysStaysCherrapunjiHomestayRoute
   '/stays/experience-by-xtsy': typeof staysStaysExperienceByXtsyRoute
   '/stays/female-travellers': typeof staysStaysFemaleTravellersRoute
   '/stays/group-bookings-meghalaya': typeof staysStaysGroupBookingsMeghalayaRoute
@@ -605,6 +613,7 @@ export interface FileRoutesByTo {
   '/stays/best-hostel-in-shillong': typeof staysStaysBestHostelInShillongRoute
   '/stays/budget-hostels-shillong': typeof staysStaysBudgetHostelsShillongRoute
   '/stays/campsite-dawki': typeof staysStaysCampsiteDawkiRoute
+  '/stays/cherrapunji-homestay': typeof staysStaysCherrapunjiHomestayRoute
   '/stays/experience-by-xtsy': typeof staysStaysExperienceByXtsyRoute
   '/stays/female-travellers': typeof staysStaysFemaleTravellersRoute
   '/stays/group-bookings-meghalaya': typeof staysStaysGroupBookingsMeghalayaRoute
@@ -681,6 +690,7 @@ export interface FileRoutesById {
   '/(stays)/stays/best-hostel-in-shillong': typeof staysStaysBestHostelInShillongRoute
   '/(stays)/stays/budget-hostels-shillong': typeof staysStaysBudgetHostelsShillongRoute
   '/(stays)/stays/campsite-dawki': typeof staysStaysCampsiteDawkiRoute
+  '/(stays)/stays/cherrapunji-homestay': typeof staysStaysCherrapunjiHomestayRoute
   '/(stays)/stays/experience-by-xtsy': typeof staysStaysExperienceByXtsyRoute
   '/(stays)/stays/female-travellers': typeof staysStaysFemaleTravellersRoute
   '/(stays)/stays/group-bookings-meghalaya': typeof staysStaysGroupBookingsMeghalayaRoute
@@ -758,6 +768,7 @@ export interface FileRouteTypes {
     | '/stays/best-hostel-in-shillong'
     | '/stays/budget-hostels-shillong'
     | '/stays/campsite-dawki'
+    | '/stays/cherrapunji-homestay'
     | '/stays/experience-by-xtsy'
     | '/stays/female-travellers'
     | '/stays/group-bookings-meghalaya'
@@ -833,6 +844,7 @@ export interface FileRouteTypes {
     | '/stays/best-hostel-in-shillong'
     | '/stays/budget-hostels-shillong'
     | '/stays/campsite-dawki'
+    | '/stays/cherrapunji-homestay'
     | '/stays/experience-by-xtsy'
     | '/stays/female-travellers'
     | '/stays/group-bookings-meghalaya'
@@ -908,6 +920,7 @@ export interface FileRouteTypes {
     | '/(stays)/stays/best-hostel-in-shillong'
     | '/(stays)/stays/budget-hostels-shillong'
     | '/(stays)/stays/campsite-dawki'
+    | '/(stays)/stays/cherrapunji-homestay'
     | '/(stays)/stays/experience-by-xtsy'
     | '/(stays)/stays/female-travellers'
     | '/(stays)/stays/group-bookings-meghalaya'
@@ -984,6 +997,7 @@ export interface RootRouteChildren {
   staysStaysBestHostelInShillongRoute: typeof staysStaysBestHostelInShillongRoute
   staysStaysBudgetHostelsShillongRoute: typeof staysStaysBudgetHostelsShillongRoute
   staysStaysCampsiteDawkiRoute: typeof staysStaysCampsiteDawkiRoute
+  staysStaysCherrapunjiHomestayRoute: typeof staysStaysCherrapunjiHomestayRoute
   staysStaysExperienceByXtsyRoute: typeof staysStaysExperienceByXtsyRoute
   staysStaysFemaleTravellersRoute: typeof staysStaysFemaleTravellersRoute
   staysStaysGroupBookingsMeghalayaRoute: typeof staysStaysGroupBookingsMeghalayaRoute
@@ -1319,6 +1333,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof staysStaysCampsiteDawkiRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/(stays)/stays/cherrapunji-homestay': {
+      id: '/(stays)/stays/cherrapunji-homestay'
+      path: '/stays/cherrapunji-homestay'
+      fullPath: '/stays/cherrapunji-homestay'
+      preLoaderRoute: typeof staysStaysCherrapunjiHomestayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/(stays)/stays/experience-by-xtsy': {
       id: '/(stays)/stays/experience-by-xtsy'
       path: '/stays/experience-by-xtsy'
@@ -1586,6 +1607,7 @@ const rootRouteChildren: RootRouteChildren = {
   staysStaysBestHostelInShillongRoute: staysStaysBestHostelInShillongRoute,
   staysStaysBudgetHostelsShillongRoute: staysStaysBudgetHostelsShillongRoute,
   staysStaysCampsiteDawkiRoute: staysStaysCampsiteDawkiRoute,
+  staysStaysCherrapunjiHomestayRoute: staysStaysCherrapunjiHomestayRoute,
   staysStaysExperienceByXtsyRoute: staysStaysExperienceByXtsyRoute,
   staysStaysFemaleTravellersRoute: staysStaysFemaleTravellersRoute,
   staysStaysGroupBookingsMeghalayaRoute: staysStaysGroupBookingsMeghalayaRoute,

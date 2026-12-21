@@ -9,6 +9,7 @@ import { IMG, first } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, PAD } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
 import PageNotes from '@/components/PageNotes';
+import { DineInOffer } from '@/components/v2/DineInOffer';
 
 const KINDS = [
   { t: 'Wedding catering', d: 'Custom menus and live stations for your big day.', cls: 'bg-xt-crimson text-white' },
@@ -48,6 +49,8 @@ export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/ca
           actions={<><Btn to="#quote">Get a catering quote</Btn><Btn to="/tab-bistro" kind="outline">See the bistro menu</Btn></>}
           media={<Photo src={first(IMG.bistro)} alt="TAB Bistro by XTSY" eager tone="crimson" className="aspect-[628/520] rounded-[32px]" />}
         />
+        {/* The offer is for eating in at the bistro, not catering orders; the banner says so. */}
+        <div className={`${PAD} pt-4`}><DineInOffer compact /></div>
         <section className={`${PAD} grid gap-5 py-16 sm:grid-cols-2 lg:grid-cols-4`}>
           {KINDS.map((k) => (
             <div key={k.t} className={`xt-reveal xt-lift flex min-h-[180px] flex-col gap-2.5 rounded-3xl p-7 ${k.cls}`}>

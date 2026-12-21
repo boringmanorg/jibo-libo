@@ -84,3 +84,13 @@ export function campQuote(r: CampRequest): { lines: CampQuoteLine[]; total: numb
   // No GST is added (owner, 3 Dec 2026): the listed prices are the full price.
   return { lines, total: lines.reduce((s, l) => s + l.amount, 0) };
 }
+
+/** Search and citation facts shared with the property page; not live inventory. */
+export const CAMP_SEARCH = {
+  path: '/stays/campsite-dawki',
+  villageMap: 'https://maps.app.goo.gl/WHP3Ki362cBs8g989',
+  title: `${CAMP.name} | Umngot River`,
+  description: `${CAMP.name} on the Umngot: ₹${CAMP_PLANS.tent.price.toLocaleString('en-IN')}/tent for two or ₹${CAMP_PLANS.bed.price}/person nightly. Check availability on WhatsApp.`,
+  source: { label: 'Meghalaya Tourism: Shnongpdeng / Dawki', url: 'https://www.meghalayatourism.in/experiences/adventure-&-outdoor/water-based-adventures/shnongpdeng-dawki/' },
+  planning: 'Meghalaya Tourism describes Dawki as a gateway to the riverside camps of Shnongpdeng. Shnonpedeng Riverside Camping by XTSY is by the Umngot at Shnonpedeng; ask the desk for the camp directions before travelling.',
+} as const;

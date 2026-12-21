@@ -10,6 +10,8 @@ export const RENTAL_TERMS = {
   otherAreas: 'Pickup and drop in Shillong, Silchar or any other service area is charged; the desk quotes it when you book.',
   km: 'No kilometre limit.',
   damage: 'Any damage to the vehicle during the rental is borne by the guest.',
+  // Owner, 11 Dec 2026: XTSY is the service provider; partner rental agencies own the vehicles.
+  supplier: 'XTSY arranges the rental as a service provider. The vehicles are supplied by partner rental agencies; XTSY does not own the fleet.',
 } as const;
 
 const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;

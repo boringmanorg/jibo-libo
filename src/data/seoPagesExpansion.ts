@@ -3,6 +3,7 @@
 
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
+import { MEGHALAYA_MONTHS } from '@/data/meghalayaMonths';
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS, carLines, bikeLines, CAR_RANGE, SUV_FROM } from '@/data/rentalTerms';
 import { BIKE_FROM, CAR_FROM, SCOOTY_RATE } from '@/data/rentalFleet';
 
@@ -139,7 +140,7 @@ const transportPages: SEOPageData[] = [
     [
       { heading: 'How to Book', content: 'Simple 3-step booking:', listItems: ['Choose vehicle type & dates', 'Send booking request via WhatsApp', 'Get instant confirmation & pickup details'] },
       { heading: 'Pickup, drop and terms', content: 'How the rental works:', listItems: [RENTAL_TERMS.pickup, RENTAL_TERMS.otherAreas, RENTAL_TERMS.km, RENTAL_TERMS.damage] },
-      { heading: 'Why Book with XTSY', content: 'Advantages of booking through us:', listItems: ['No middlemen — direct pricing', 'Well-maintained, sanitized vehicles', '24/7 roadside assistance', 'Local driver option for mountain roads'] },
+      { heading: 'Why Book with XTSY', content: 'Advantages of booking through us:', listItems: ['One WhatsApp request; the desk confirms the vehicle, dates and total', 'Vehicles supplied by partner rental agencies', 'Driver option for mountain roads', 'Free pickup at Guwahati Railway Station or Airport'] },
     ],
     [
       { question: 'Where do I pick up the car?', answer: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
@@ -172,7 +173,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Best Travel Agency in Shillong', 'XTSY is Shillong\'s most trusted travel agency, offering end-to-end trip planning — from accommodation and transport to guided tours and curated experiences across Meghalaya.',
     [
       { heading: 'Our Services', content: 'Complete travel solutions:', listItems: ['Customized Meghalaya tour packages', 'Hotel & hostel bookings', 'Car & bike rentals', 'Airport/station transfers', 'Guided treks & adventure activities', 'Group & corporate travel planning'] },
-      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 261 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with our own hostel, restaurant, and transport fleet. Local expertise you can trust.' },
+      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 267 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with our own hostel, restaurant, and transport fleet. Local expertise you can trust.' },
       { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: ['3-Day Shillong Explorer — ₹8,999/person', '5-Day Meghalaya Circuit — ₹14,999/person', '7-Day Complete Meghalaya — ₹19,999/person', 'Custom packages available on request'] },
     ],
     [
@@ -204,7 +205,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Tour Operators in Shillong 2026 — Best Rated | XTSY', 'Find the best tour operators in Shillong. Customized packages, local expertise, 4.7★ rated. Book your Meghalaya tour with XTSY.',
     'Tour Operators in Shillong', 'XTSY is among Shillong\'s highest-rated tour operators, offering customized Meghalaya experiences. From budget backpacker tours to luxury getaways, we plan it all.',
     [
-      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['4.7★ Google rating with 261 Google reviews', 'Own hostel & restaurant in Shillong', 'Fleet of well-maintained vehicles', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
+      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['4.7★ Google rating with 267 Google reviews', 'Own hostel & restaurant in Shillong', 'Fleet of well-maintained vehicles', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
       { heading: 'Day Trips from Shillong', content: 'Popular day tours we organize:', listItems: ['Cherrapunji Day Trip — ₹2,500/person', 'Dawki & Mawlynnong — ₹2,800/person', 'Laitlum Canyon Trek — ₹1,500/person', 'Shillong City Tour — ₹1,200/person', 'Nongjrong Sunrise Trip — ₹3,000/person'] },
     ],
     [
@@ -352,7 +353,7 @@ const experiencePages: SEOPageData[] = [
 const accommodationExpansionPages: SEOPageData[] = [
   mkPage('stays-in-shillong', 'accommodation', 'LodgingBusiness',
     'Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY', 'Find the best stays in Shillong. Hostels from ₹450, private rooms from ₹2,600, luxury glasshouse ₹5,400. All at XTSY Travellers Hostel.',
-    'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 261 Google reviews, in New Shillong Township with in-house dining.',
+    'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 267 Google reviews, in New Shillong Township with in-house dining.',
     [
       { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹450/night', '6-Bed Mixed Dorm — ₹550/night', '4-Bed Female-Only Dorm — ₹650/night', 'King Room with Mountain View — ₹2,600/night', 'Experience by XTSY — ₹5,400/night'] },
       { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, lounge access, luggage storage, and 24/7 reception. In-house TAB Bistro restaurant for meals.' },
@@ -425,8 +426,6 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Guest House in Shillong — Rooms & Dorms | XTSY', 'Budget guest house stays in Shillong from ₹450. Clean rooms, free WiFi, hot water. Better than traditional guest houses. Book XTSY.',
     'Guest House in Shillong', 'Looking for a guest house in Shillong? XTSY Travellers Hostel offers guest house-style comfort at hostel prices — private rooms from ₹2,600 with all modern amenities.',
     [
-      { heading: 'Better Than a Guest House', content: 'XTSY offers more than a traditional guest house:', listItems: ['Private rooms from ₹2,600/night', 'All rooms with attached bathroom', 'Free WiFi & hot water', 'In-house restaurant (TAB Bistro)', 'Common lounge & kitchen', 'Tour desk & car rental'] },
-      { heading: 'Guest House vs XTSY', content: 'Typical Shillong guest houses offer basic rooms at ₹800-1,500 without extras. XTSY provides hotel-level amenities at guest house prices, plus a social atmosphere and travel services.' },
     ],
     [
       { question: 'Is XTSY a guest house or hostel?', answer: 'XTSY is a modern travellers hostel with both dormitories and private rooms. Our private rooms offer guest house-level privacy with hostel-level pricing and social atmosphere.' },
@@ -442,21 +441,7 @@ const accommodationExpansionPages: SEOPageData[] = [
 const seasonalPages: SEOPageData[] = [
   ...['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'].map((month, i) => {
     const monthCap = month.charAt(0).toUpperCase() + month.slice(1);
-    const seasons: Record<string, { weather: string; highlights: string[]; tip: string }> = {
-      january: { weather: 'Cold (5-15°C), dry, clear skies', highlights: ['Cherry blossom early signs', 'Clear mountain views', 'Low tourist crowds', 'Best waterfall photography'], tip: 'Pack warm layers, thermals, and a good jacket.' },
-      february: { weather: 'Cold to pleasant (7-18°C), dry', highlights: ['Cherry blossoms begin', 'Shillong Autumn Festival', 'Clear skies for trekking', 'Valentine getaway season'], tip: 'Perfect for outdoor activities with mild weather.' },
-      march: { weather: 'Pleasant (10-22°C), spring begins', highlights: ['Cherry blossoms peak', 'Spring festivals', 'Ideal trekking weather', 'Flower blooms everywhere'], tip: 'Best month for photography and cherry blossom viewing.' },
-      april: { weather: 'Warm (15-25°C), occasional showers', highlights: ['Lush green landscapes', 'Pre-monsoon waterfall flow', 'Nongkrem Dance Festival', 'Good for all activities'], tip: 'Light rain jacket recommended. Great all-round month.' },
-      may: { weather: 'Warm (18-25°C), pre-monsoon showers', highlights: ['Green landscapes', 'Good waterfall flow', 'Summer break crowd', 'Last window before monsoon'], tip: 'Book accommodation in advance — summer rush begins.' },
-      june: { weather: 'Warm (18-24°C), monsoon begins', highlights: ['Dramatic monsoon landscapes', 'Waterfalls at full power', 'Lush green everywhere', 'Lower hotel rates'], tip: 'Carry waterproof gear. Roads can be slippery.' },
-      july: { weather: 'Warm (18-23°C), heavy rainfall', highlights: ['Peak monsoon beauty', 'Cherrapunji at its wettest', 'Nohkalikai Falls spectacular', 'Misty mountain drives'], tip: 'Heavy rain expected. Book flexible itineraries.' },
-      august: { weather: 'Warm (18-23°C), heavy rain continues', highlights: ['Monsoon photography', 'Mushroom season', 'Budget-friendly rates', 'Fewer tourists'], tip: 'Best for budget travelers. Expect rain delays.' },
-      september: { weather: 'Pleasant (17-23°C), rain easing', highlights: ['Monsoon receding', 'Green landscapes remain', 'Waterfalls still flowing', 'Crowd-free exploration'], tip: 'Transition month — rain decreasing, landscapes still green.' },
-      october: { weather: 'Pleasant (13-22°C), post-monsoon', highlights: ['Shillong Autumn Festival', 'Perfect trekking weather', 'Clear skies return', 'Festival season begins'], tip: 'Best month to visit — perfect weather and festivals.' },
-      november: { weather: 'Cool (8-18°C), dry', highlights: ['Post-monsoon clarity', 'Excellent visibility', 'Music festivals', 'Comfortable trekking'], tip: 'Peak tourist season — book 2-3 weeks in advance.' },
-      december: { weather: 'Cold (4-14°C), dry, clear', highlights: ['Christmas celebrations', 'New Year parties', 'Clear winter skies', 'Bonfire nights at XTSY'], tip: 'Shillong celebrates Christmas grandly. Book early!' },
-    };
-    const s = seasons[month];
+    const s = MEGHALAYA_MONTHS[month];
     return mkPage(`meghalaya-in-${month}`, 'travel-guides' as SEOPageCategory, 'TravelGuide' as SchemaType,
       `Meghalaya in ${monthCap} 2026 — Weather & Guide | XTSY`,
       `Planning Meghalaya in ${monthCap}? Weather, best places, packing tips & things to do. Complete ${monthCap} travel guide by XTSY.`,
@@ -512,8 +497,8 @@ const destinationComboPages: SEOPageData[] = [
     'Shillong to Cherrapunji Road Trip Guide 2026 | XTSY', 'Complete Shillong to Cherrapunji road trip guide. Route, stops, waterfalls, caves, tips. 54 km scenic drive through Meghalaya.',
     'Shillong to Cherrapunji Road Trip', 'The Shillong to Cherrapunji road trip is one of India\'s most scenic drives — 54 km through cloud forests, past stunning viewpoints, to the wettest place on earth.',
     [
-      { heading: 'Route & Distance', content: '54 km from Shillong to Cherrapunji via NH6:', listItems: ['Duration: 1.5-2 hours', 'Road condition: Good, mostly paved', 'Elevation: 1,496m (Shillong) to 1,484m (Cherrapunji)', 'Multiple viewpoints along the way', 'Fuel up before leaving Shillong'] },
-      { heading: 'Must-Stop Points', content: 'Don\'t miss these stops:', listItems: ['Mawkdok Dympep Valley View', 'Nohkalikai Falls (tallest in India)', 'Seven Sisters Falls viewpoint', 'Mawsmai Cave', 'Nohsngithiang Falls', 'Double Decker Root Bridge'] },
+      { heading: 'Route & Distance', content: 'About 54 km from Shillong to Cherrapunji (Sohra) by road:', listItems: ['Duration: 1.5-2 hours', 'Road condition: Good, mostly paved', 'Multiple viewpoints along the way', 'Fuel up before leaving Shillong'] },
+      { heading: 'Must-Stop Points', content: 'Don\'t miss these stops:', listItems: ['Mawkdok Dympep Valley View', 'Nohkalikai Falls (India\'s tallest plunge waterfall)', 'Nohsngithiang (Seven Sisters) Falls', 'Mawsmai Cave', 'Arwah Cave', 'Double Decker Root Bridge'] },
     ],
     [
       { question: 'Can I do Cherrapunji as a day trip from Shillong?', answer: 'Yes! A day trip covers the major viewpoints and waterfalls. Start early (7 AM) and return by 6 PM. Rent a car from XTSY for flexibility.' },
@@ -795,7 +780,7 @@ const weddingExpansionPages: SEOPageData[] = [
     'Pre-Wedding Shoot in Meghalaya — Best Locations 2026', 'Best pre-wedding photoshoot locations in Meghalaya. Dawki river, waterfalls, root bridges. Photography packages by XTSY.',
     'Pre-Wedding Shoot in Meghalaya', 'Meghalaya offers India\'s most stunning pre-wedding shoot locations — from crystal-clear rivers to misty waterfalls and living root bridges.',
     [
-      { heading: 'Top Shoot Locations', content: 'Instagram-worthy locations:', listItems: ['Dawki — crystal clear river backdrop', 'Laitlum Canyon — dramatic cliffs', 'Living Root Bridges — unique natural arch', 'Nohkalikai Falls — tallest waterfall', 'Experience by XTSY — panoramic room', 'Cherry blossom avenues (March)'] },
+      { heading: 'Top Shoot Locations', content: 'Instagram-worthy locations:', listItems: ['Dawki — crystal clear river backdrop', 'Laitlum Canyon — dramatic cliffs', 'Living Root Bridges — unique natural arch', 'Nohkalikai Falls — India\'s tallest plunge waterfall', 'Experience by XTSY — panoramic room', 'Cherry blossom avenues (March)'] },
       { heading: 'XTSY Photography Packages', content: 'We connect you with local photographers and arrange:', listItems: ['Location permits & access', 'Transport to shoot locations', 'Accommodation during shoot days', 'Styling consultation', 'Customized shoot itinerary'] },
     ],
     [

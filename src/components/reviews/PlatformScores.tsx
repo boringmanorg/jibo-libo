@@ -13,7 +13,7 @@ export function PlatformScores() {
               {score.platform}
             </dt>
             <dd className="m-0 mt-2 text-2xl font-extrabold">
-              {score.value ? <>{score.value}<span className="text-sm font-normal text-xt-fog">/{score.scale}</span></> : <span className="text-sm text-xt-fog">Pending</span>}
+              {'value' in score ? <>{score.value}<span className="text-sm font-normal text-xt-fog">/{score.scale}</span></> : <span className="text-sm text-xt-fog">{score.status}</span>}
             </dd>
           </div>
         ))}
