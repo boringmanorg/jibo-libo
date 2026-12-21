@@ -40,8 +40,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/best-hostel-in-shillong",
-    "title": "XTSY Travellers Hostel Shillong: Dorms, Rooms & Booking",
-    "description": "XTSY Travellers Hostel in New Shillong Township: mixed and women-only dorms, private rooms and a glass suite. See rates and check live availability online."
+    "title": "Best Hostel in Shillong: XTSY, 4.7★ from 267 Google Reviews",
+    "description": "A pine-forest hostel in New Shillong: mixed and women-only dorms, groups of 20 or more, pets welcome, a bonfire every night and TAB Bistro on site."
   },
   {
     "path": "/guides/best-time-to-visit-meghalaya",

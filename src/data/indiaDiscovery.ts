@@ -173,7 +173,7 @@ function hubPage(): Page {
       { question: 'Where is good in India during the monsoon?', answer: 'Ladakh and Spiti stay dry in the rain shadow; the Valley of Flowers blooms; and Cherrapunji, Coorg and Munnar are at their greenest if you like rain.' },
     ],
     keywords: ['where to travel in india right now', 'where to travel in india now', 'best place to visit in india right now', 'where to go in india this month', 'best time to travel india'],
-    relatedSlugs: [monthSlug(1), monthSlug(2), SEASON_SLUG.winter, SEASON_SLUG.summer, SEASON_SLUG.monsoon],
+    relatedSlugs: ['where-to-go-in-india-2027', 'best-time-to-visit-india', monthSlug(1), SEASON_SLUG.winter, SEASON_SLUG.summer, SEASON_SLUG.monsoon],
     ctaText: 'Plan your trip on WhatsApp', ctaLink: WA,
   };
 }
