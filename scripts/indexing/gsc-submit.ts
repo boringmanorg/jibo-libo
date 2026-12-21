@@ -138,7 +138,8 @@ async function main() {
     } catch (e) { out.psi.push({ p, err: String(e).slice(0, 80) }); }
   }
   console.log('AUDIT_JSON_START');
-  console.log(JSON.stringify(out));
+  const b64 = Buffer.from(JSON.stringify(out)).toString('base64');
+  for (let i = 0; i < b64.length; i += 4000) console.log('B64 ' + b64.slice(i, i + 4000));
   console.log('AUDIT_JSON_END');
 }
 
