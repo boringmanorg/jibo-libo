@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-DV0o0AHr.js",
-      "totalBytes": 386989,
-      "mappedBytes": 369991,
-      "unmappedBytes": 16908,
+      "bundleName": ".output/public/assets/index-CVUCzswF.js",
+      "totalBytes": 387151,
+      "mappedBytes": 370137,
+      "unmappedBytes": 16924,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -375,7 +375,7 @@
           "size": 20
         },
         "../../../src/data/ctrHeadlines.ts": {
-          "size": 16460
+          "size": 16513
         },
         "../../../src/lib/seo-head.ts": {
           "size": 2320
@@ -396,7 +396,7 @@
           "size": 312
         },
         "../../../src/pages/v2/faqData.ts": {
-          "size": 7870
+          "size": 7963
         },
         "../../../src/routes/(company)/about/faq.tsx": {
           "size": 451
@@ -687,7 +687,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16908
+          "size": 16924
         },
         "[EOLs]": {
           "size": 90

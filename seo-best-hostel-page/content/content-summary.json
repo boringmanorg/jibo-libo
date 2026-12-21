@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 16793
+   "bytes": 16897
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 21257
+   "bytes": 21361
   }
  },
  "info": {
@@ -22,8 +22,8 @@
    "12p": 69
   },
   "info:check-out time seen": {
-   "11a": 72,
    "10p": 1,
+   "11a": 72,
    "12p": 1
   }
  },
@@ -37,8 +37,8 @@
     "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
-    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
-    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\""
+    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
+    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\""
    ]
   },
   "aeo:FAQ schema question not on page": {
@@ -59,18 +59,11 @@
     "/expeditions — "
    ]
   },
-  "placeholder:coming soon": {
-   "pages": 2,
-   "examples": [
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
-   ]
-  },
   "seo:description > 160 chars": {
    "pages": 2,
    "examples": [
-    "/stays — 179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…",
-    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
+    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
+    "/stays — 179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    ]
   },
   "aeo:no concise answer paragraph under H1": {
@@ -78,6 +71,13 @@
    "examples": [
     "/tours/xtsy-rentals — 83",
     "/stays/best-hostel-in-shillong — 112"
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "seo:title > 60 chars": {
@@ -97,7 +97,7 @@
   "policy:pets": {
    "pages": 2,
    "examples": [
-    "/guides/hostels-in-shillong-compared — SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Ask the desk. Zostel: 18+ o",
+    "/guides/hostels-in-shillong-compared — SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Main guest 18+; children in",
     "/guides/hostels-in-shillong-compared — y taxi. Does Zostel Shillong allow pets? + − No, its house rules say no pets. XTSY Travellers Hostel welcomes cats and "
    ]
   },

@@ -130,7 +130,7 @@
  {
   "url": "/about/faq",
   "status": 200,
-  "words": 1555,
+  "words": 1601,
   "findings": [],
   "seo": {
    "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
@@ -157,8 +157,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 34,
-   "questionHeadings": 35,
+   "faqSchemaQuestions": 36,
+   "questionHeadings": 37,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -307,7 +307,7 @@
  {
   "url": "/about/safety-house-rules",
   "status": 200,
-  "words": 666,
+  "words": 680,
   "findings": [],
   "seo": {
    "title": "Hostel Safety & House Rules | XTSY",
@@ -360,7 +360,7 @@
  {
   "url": "/about/terms-of-service",
   "status": 200,
-  "words": 1523,
+  "words": 1541,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -5473,7 +5473,7 @@
  {
   "url": "/guides/best-chinese-restaurant-in-shillong",
   "status": 200,
-  "words": 1285,
+  "words": 1293,
   "findings": [],
   "seo": {
    "title": "Indo-Chinese in Shillong: Chilli Chicken to Hakka Noodles",
@@ -6616,7 +6616,7 @@
  {
   "url": "/guides/birthday-party-restaurant-shillong",
   "status": 200,
-  "words": 1093,
+  "words": 1101,
   "findings": [],
   "seo": {
    "title": "Birthday & Group Dinners in Shillong: 10% Off Dine-In",
@@ -6660,7 +6660,7 @@
  {
   "url": "/guides/biryani-in-shillong",
   "status": 200,
-  "words": 1128,
+  "words": 1136,
   "findings": [],
   "seo": {
    "title": "Biryani & Tandoor in Shillong: 10% Off Dine-In | TAB Bistro",
@@ -6704,7 +6704,7 @@
  {
   "url": "/guides/breakfast-in-shillong",
   "status": 200,
-  "words": 1107,
+  "words": 1115,
   "findings": [],
   "seo": {
    "title": "Breakfast in Shillong From 8:45 AM: Dosa, Parathas, 10% Off",
@@ -6838,7 +6838,7 @@
  {
   "url": "/guides/cafes-in-shillong",
   "status": 200,
-  "words": 1307,
+  "words": 1315,
   "findings": [],
   "seo": {
    "title": "12 Best Cafés in Shillong (2026): Prices & One With 10% Off",
@@ -11986,7 +11986,7 @@
  {
   "url": "/guides/hostels-in-shillong-compared",
   "status": 200,
-  "words": 1473,
+  "words": 1478,
   "findings": [
    {
     "rule": "rating:review count",
@@ -11998,7 +11998,7 @@
    },
    {
     "rule": "policy:pets",
-    "detail": "SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Ask the desk. Zostel: 18+ o"
+    "detail": "SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Main guest 18+; children in"
    },
    {
     "rule": "policy:pets",
@@ -16045,7 +16045,7 @@
  {
   "url": "/guides/pre-wedding-shoot-venue-shillong",
   "status": 200,
-  "words": 1101,
+  "words": 1109,
   "findings": [],
   "seo": {
    "title": "Pre-Wedding Shoot Venue in Shillong | TAB Bistro",
@@ -16191,7 +16191,7 @@
  {
   "url": "/guides/pure-veg-restaurant-shillong",
   "status": 200,
-  "words": 1124,
+  "words": 1132,
   "findings": [],
   "seo": {
    "title": "Pure Veg & Vegetarian Food in Shillong: Where to Eat",
@@ -16327,7 +16327,7 @@
  {
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
-  "words": 1129,
+  "words": 1137,
   "findings": [],
   "seo": {
    "title": "Restaurant Near IIM Shillong: 3.1 km, 15% Off With Your ID",
@@ -16371,7 +16371,7 @@
  {
   "url": "/guides/restaurant-near-mlcu-shillong",
   "status": 200,
-  "words": 1125,
+  "words": 1133,
   "findings": [],
   "seo": {
    "title": "Restaurant Near MLCU: 9.6 km, 15% Off With Your ID",
@@ -16415,7 +16415,7 @@
  {
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
-  "words": 1129,
+  "words": 1137,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIAH: 1.2 km, 15% Off With Your ID",
@@ -16459,7 +16459,7 @@
  {
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
-  "words": 1128,
+  "words": 1136,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIGRIHMS: 2.2 km, 15% Off With Your ID",
@@ -16503,7 +16503,7 @@
  {
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
-  "words": 1145,
+  "words": 1153,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NIFT Shillong: 1.6 km, 15% Off With Your ID",
@@ -16547,7 +16547,7 @@
  {
   "url": "/guides/restaurants-in-new-shillong-township",
   "status": 200,
-  "words": 1143,
+  "words": 1151,
   "findings": [],
   "seo": {
    "title": "Restaurants in New Shillong Township: 10% Off Dine-In",
@@ -17567,7 +17567,7 @@
  {
   "url": "/guides/shillong-dormitory",
   "status": 200,
-  "words": 1400,
+  "words": 1816,
   "findings": [
    {
     "rule": "price:8-bed dorm",
@@ -17579,10 +17579,10 @@
    }
   ],
   "seo": {
-   "title": "Dormitory in Shillong: 4 Dorm Choices & Prices | XTSY",
-   "titleLen": 53,
-   "desc": "Dormitory in Shillong at XTSY: four mixed and women-only dorm choices in New Shillong Township. Compare per-bed rates, lockers and live availability online.",
-   "descLen": 156,
+   "title": "Dormitory in Shillong from ₹450 a Bed: Mixed & Women-Only",
+   "titleLen": 57,
+   "desc": "Four dorms in New Shillong Township: lockers, a women-only 4-bed dorm, a bonfire every night and TAB Bistro on site. Compare per-bed rates and live beds.",
+   "descLen": 153,
    "canonical": "https://xtsy.one/guides/shillong-dormitory",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -17610,8 +17610,8 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 6,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 8,
+   "questionHeadings": 9,
    "firstParagraphWords": 53,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20704,7 +20704,7 @@
  {
   "url": "/tab-bistro",
   "status": 200,
-  "words": 2552,
+  "words": 2560,
   "findings": [
    {
     "rule": "placeholder:coming soon",
@@ -20712,10 +20712,10 @@
    }
   ],
   "seo": {
-   "title": "TAB Bistro, New Shillong: 10% Off Dine-In, 15% With Your ID",
-   "titleLen": 59,
-   "desc": "Tandoor, dum biriyani, Indo-Chinese and breakfast among the pines near IIM, NIFT and NEIGRIHMS. 10% off dine-in, 15% with a nearby student or staff ID.",
-   "descLen": 151,
+   "title": "TAB Bistro Shillong: Café & Restaurant near IIM, 10% Off",
+   "titleLen": 56,
+   "desc": "Breakfast, tandoor, biryani and Indo-Chinese among the pines near IIM, NIFT and NEIGRIHMS. 10% off dine-in, 15% with a nearby student or staff ID.",
+   "descLen": 146,
    "canonical": "https://xtsy.one/tab-bistro",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
