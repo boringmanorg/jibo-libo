@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4763,
+  "words": 4773,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -20268,17 +20268,17 @@
  {
   "url": "/stays/campsite-dawki",
   "status": 200,
-  "words": 593,
+  "words": 729,
   "findings": [],
   "seo": {
    "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
    "titleLen": 52,
-   "desc": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request.",
-   "descLen": 148,
+   "desc": "Shnonpedeng Riverside Camping by XTSY on the Umngot: ₹1,400/tent for two or ₹700/person nightly. Check availability on WhatsApp.",
+   "descLen": 128,
    "canonical": "https://xtsy.one/stays/campsite-dawki",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Sleep beside the Umngot."
+    "Shnonpedeng Riverside Camping by XTSY"
    ],
    "ogImage": true,
    "imgs": 21,
@@ -20299,6 +20299,51 @@
    "faqSchemaQuestions": 5,
    "questionHeadings": 4,
    "firstParagraphWords": 40,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/stays/cherrapunji-homestay",
+  "status": 200,
+  "words": 545,
+  "findings": [
+   {
+    "rule": "schema:address",
+    "detail": "House of XTSY 1011, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
+   }
+  ],
+  "seo": {
+   "title": "House of XTSY 1011, Sohra | Cherrapunji Homestay",
+   "titleLen": 48,
+   "desc": "House of XTSY 1011, Sohra: Cherrapunji homestay for two. ₹2,600 stay only or ₹2,900 with breakfast per night; 50% advance. Availability on WhatsApp.",
+   "descLen": 148,
+   "canonical": "https://xtsy.one/stays/cherrapunji-homestay",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "House of XTSY 1011, Sohra"
+   ],
+   "ogImage": true,
+   "imgs": 17,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "LodgingBusiness",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 3,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false

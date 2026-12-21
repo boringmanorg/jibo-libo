@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
- "pages": 529,
- "pagesWithFindings": 23,
+ "pages": 530,
+ "pagesWithFindings": 24,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -46,17 +46,17 @@
    "examples": [
     "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
     "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
-    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
     "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
-    "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?"
+    "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?",
+    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?"
    ]
   },
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
     "/about/terms-of-service — ",
-    "/about/privacy-policy — ",
-    "/expeditions — "
+    "/expeditions — ",
+    "/about/privacy-policy — "
    ]
   },
   "seo:description > 160 chars": {
@@ -100,10 +100,10 @@
     "/tours/xtsy-rentals — 83"
    ]
   },
-  "location:wrong area": {
+  "schema:address": {
    "pages": 1,
    "examples": [
-    "/stays/hotels-in-shillong — Stay in Police Bazar for shops and taxis, Laitumkhrah for cafés, or New Shillong Township for quiet: XTSY there has dorm beds from ₹450 and private rooms from ₹2,600"
+    "/stays/cherrapunji-homestay — House of XTSY 1011, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
    ]
   },
   "price:8-bed dorm": {
@@ -116,6 +116,12 @@
    "pages": 1,
    "examples": [
     "/guides/shillong-dormitory — ₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm, per person per \""
+   ]
+  },
+  "location:wrong area": {
+   "pages": 1,
+   "examples": [
+    "/stays/hotels-in-shillong — Stay in Police Bazar for shops and taxis, Laitumkhrah for cafés, or New Shillong Township for quiet: XTSY there has dorm beds from ₹450 and private rooms from ₹2,600"
    ]
   }
  }
