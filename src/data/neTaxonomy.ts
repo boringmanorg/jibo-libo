@@ -222,7 +222,7 @@ export const EXPEDITION_ROUTES: ExpeditionRouteStub[] = [
     name: 'Guwahati to Shillong',
     types: ['motorbike', '4x4'],
     summary:
-      'The classic 100 km NH6 run from Guwahati airport up into the Khasi hills, past Umiam Lake, finishing in Shillong. No permits, ridable year round, doable in half a day.',
+      'The classic 100 km NH6 run from Guwahati up into the Khasi hills, past Umiam Lake, finishing in Shillong. No permits, ridable year round, doable in half a day.',
     distanceKm: 100,
     difficulty: 'Easy',
     bestSeason: 'October to April (clear skies, dry tarmac)',

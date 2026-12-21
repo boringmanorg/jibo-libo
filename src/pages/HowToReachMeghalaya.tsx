@@ -32,7 +32,7 @@ export default function HowToReachMeghalaya() {
         <section className="mb-10 rounded-xl border border-primary/20 bg-primary/5 p-5">
           <h2 className="text-xl font-bold mb-2">Quick answer</h2>
           <p className="text-foreground/90 leading-relaxed">
-            Fly into <strong>Guwahati Airport (GAU)</strong> in Assam, then travel <strong>100 km / 3–3.5 hours</strong> by
+            Fly into <strong>Guwahati Airport (GAU)</strong> in Assam, then travel <strong>about 128 km / 3–3.5 hours</strong> by
             road on NH6 to Shillong. Shared taxi Rs 400–600 per seat, private cab Rs 2,800–4,200, bus Rs 250–550.
             Shillong&apos;s own airport (SHL, Umroi) has very few flights, and Meghalaya has no passenger railway —
             the nearest railheads are Guwahati (GHY) and Kamakhya (KYQ).
@@ -48,7 +48,7 @@ export default function HowToReachMeghalaya() {
           <Card className="p-5">
             <Plane className="w-6 h-6 text-primary mb-2" />
             <h3 className="font-semibold mb-1">Shillong (SHL)</h3>
-            <p className="text-sm text-muted-foreground">Umroi • 30 km • limited ATR services</p>
+            <p className="text-sm text-muted-foreground">Umroi • 35 km • limited ATR services</p>
           </Card>
           <Card className="p-5">
             <Train className="w-6 h-6 text-primary mb-2" />
@@ -70,7 +70,7 @@ export default function HowToReachMeghalaya() {
             Bengaluru, Kolkata, Chennai and Hyderabad, plus regional connections across the Northeast.
           </p>
           <ul className="list-disc pl-6 space-y-2 text-foreground/90">
-            <li><strong>Distance to Shillong:</strong> 100 km via NH6, about 3–3.5 hours.</li>
+            <li><strong>Distance to Shillong:</strong> about 128 km via NH6, about 3–3.5 hours.</li>
             <li><strong>Airport transfer options:</strong> pre-paid shared taxi counter outside arrivals (Rs 500–600 per seat), private cab (Rs 2,800–4,200), or a pre-booked XTSY transfer at a fixed rate.</li>
             <li><strong>Last practical departure:</strong> shared taxis thin out after 5 PM; private cabs run later but the drive is unlit.</li>
           </ul>
@@ -85,7 +85,7 @@ export default function HowToReachMeghalaya() {
         <section className="mb-10">
           <h2 className="text-2xl font-bold mb-4">2. Shillong Airport (SHL, Umroi) — useful but limited</h2>
           <p className="text-foreground/90">
-            Shillong has its own airport at Umroi, 30 km from the city (about 45 minutes by road). It handles small
+            Shillong has its own airport at Umroi, about 35 km from the city (about 45 minutes by road). It handles small
             ATR aircraft on a thin schedule, mainly from Kolkata and Guwahati, and services are frequently rescheduled
             in monsoon. Book it only if the timing genuinely fits — otherwise treat Guwahati as your gateway and keep
             SHL as a bonus option on the return leg.

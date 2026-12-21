@@ -122,7 +122,7 @@ export default function AboutV2() {
               <p className="m-0 text-[14px] text-[#9EA6B8]">XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
             </div>
             <ul className="m-0 flex list-none flex-col gap-3 p-0 text-[15px] leading-relaxed text-xt-fog">
-              <li><strong className="text-xt-paper">By air:</strong> Fly to Guwahati (GAU), about 100 km / 2.5–3 hours by road. Shillong Airport (Umroi) also has limited flights. We arrange airport transfers.</li>
+              <li><strong className="text-xt-paper">By air:</strong> Fly to Guwahati (GAU), about 128 km / 3 hours by road. Shillong Airport (Umroi) also has limited flights. We arrange airport transfers.</li>
               <li><strong className="text-xt-paper">By train:</strong> Guwahati Railway Station, then shared taxis to Shillong from ISBT.</li>
               <li><strong className="text-xt-paper">By road:</strong> NH6 from Guwahati through the Ri-Bhoi pine forests.</li>
               <li className="pt-2"><Btn to="/about/contact" kind="light">Contact the desk</Btn></li>

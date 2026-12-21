@@ -56,7 +56,7 @@ export function buildTopics(): Topic[] {
       ['Do you help with pet travel?', 'Yes, with domestic and international pet paperwork, vet coordination and pet sitting.'],
     ] },
     { id: 'travel', n: 'Getting here', q: [
-      ['How do I reach XTSY from Guwahati?', 'About 100 km from Guwahati Airport, roughly 2.5 to 3 hours by road. We can arrange airport transfers.'],
+      ['How do I reach XTSY from Guwahati?', 'About 128 km from Guwahati Airport, roughly 2.5 to 3 hours by road. We can arrange airport transfers.'],
       ['When is the best time to visit?', 'October to April for clear skies. June to September for the waterfalls at full force.'],
       ['Is the Northeast safe for international tourists?', 'Yes, and people are welcoming. Some areas need permits for foreign nationals, which the XTSY desk helps with.'],
     ] },

@@ -124,7 +124,7 @@ export const NS_PLACES: NSPlace[] = [
   {
     id: 'airport', name: 'Shillong Airport (Umroi)', short: 'Shillong Airport', kind: 'transport', locality: 'Umroi, Ri Bhoi',
     status: 'open', roadKm: 42,
-    facts: ['Shillong Airport is at Umroi, about 30 km from Shillong city centre, with a 1,829 m runway.', 'Flights include Alliance Air, IndiGo and SpiceJet; Guwahati (GAU) has far more flights.'],
+    facts: ['Shillong Airport is at Umroi, about 35 km from Shillong city centre, with a 1,829 m runway.', 'Flights include Alliance Air, IndiGo and SpiceJet; Guwahati (GAU) has far more flights.'],
     sources: [{ label: 'Shillong Airport (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Shillong_Airport' }],
   },
 ];
