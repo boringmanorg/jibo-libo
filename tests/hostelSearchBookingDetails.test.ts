@@ -6,6 +6,7 @@ import { BOOKING_URL } from '@/data/booking';
 import { BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 import { buildRouteHead } from '@/lib/seo-head';
 import { programmaticPayload } from '@/lib/seo/guidePageData';
+import { ctrHeadlineFor } from '@/data/ctrHeadlines';
 
 const dormIds = ['8-bed-mixed-dorm', '6-bed-standard-dorm', '6-bed-mixed-dorm', '4-bed-female-only-dorm'];
 
@@ -39,8 +40,10 @@ describe('existing hostel and dormitory booking details', () => {
     expect(payload.status).toBe('ok');
     if (payload.status !== 'ok') throw new Error('Dormitory page is unavailable');
     const head = buildRouteHead(payload.head);
-    expect(head.meta).toContainEqual({ title: 'Dormitory in Shillong: 4 Dorm Choices & Prices | XTSY' });
+    // 21 Dec 2026: the search headline comes from ctrHeadlines (price and women-only dorm up front).
+    expect(head.meta).toContainEqual({ title: ctrHeadlineFor('/guides/shillong-dormitory')!.title });
+    expect(ctrHeadlineFor('/guides/shillong-dormitory')!.title).toMatch(/^Dormitory in Shillong from ₹\d+ a Bed/);
     expect(head.links).toContainEqual({ rel: 'canonical', href: 'https://xtsy.one/guides/shillong-dormitory' });
-    expect(head.meta).toContainEqual({ name: 'description', content: findSEOPage('shillong-dormitory')?.metaDescription });
+    expect(head.meta).toContainEqual({ name: 'description', content: ctrHeadlineFor('/guides/shillong-dormitory')!.description });
   });
 });
