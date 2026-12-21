@@ -107,7 +107,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/hostel-near-me",
     "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",
-    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 261 Google reviews."
+    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 267 Google reviews."
   },
   {
     "path": "/stays/hotels-in-shillong",

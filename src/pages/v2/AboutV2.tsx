@@ -11,6 +11,11 @@ import { Photo, Eyebrow, XtsyMark, SpinningMark } from '@/components/v2/primitiv
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { BRAND, HAPPY_GUESTS } from '@/data/brandFacts';
 import { BOOKING_URL } from '@/data/booking';
+import { hostelPlatformScores } from '@/data/hostelPlatformScores';
+
+/** 21 Dec 2026: replaces an unsupported "9.4 Booking.com" (Booking.com shows no review score yet). */
+const hw = hostelPlatformScores.find((p) => p.platform === 'Hostelworld');
+const HOSTELWORLD_SCORE = hw && 'value' in hw ? hw.value : '8.6';
 
 const ADDRESS = {
   '@type': 'PostalAddress',
@@ -25,7 +30,7 @@ const ABOUT_FAQS = [
   { q: 'Where is XTSY Travellers Hostel?', a: 'On Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018 — near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It is not in Police Bazar or central Shillong.' },
   { q: 'What is Experience by XTSY?', a: "India's Most Romantic Couple En-suite: a 270° panoramic glass suite at the same New Shillong Township property. It is booked directly with XTSY, at ₹5,400 a night." },
   { q: 'Does XTSY have properties outside Shillong?', a: "XTSY's own property is only in New Shillong Township. Across the rest of Meghalaya and Northeast India, XTSY plans tours, transport and rentals." },
-  { q: 'How highly rated is XTSY?', a: `XTSY Travellers Hostel is rated 4.7★ from 261 Google reviews and has hosted ${HAPPY_GUESTS.display} guests. TAB Bistro by XTSY has its own Google profile.` },
+  { q: 'How highly rated is XTSY?', a: `XTSY Travellers Hostel is rated 4.7★ from 267 Google reviews and has hosted ${HAPPY_GUESTS.display} guests. TAB Bistro by XTSY has its own Google profile.` },
 ];
 
 export default function AboutV2() {
@@ -60,7 +65,7 @@ export default function AboutV2() {
         />
 
         <section className={`${PAD} pt-16`}>
-          <StatRow stats={[{ v: HAPPY_GUESTS.display, l: 'Happy guests' }, { v: '4.7', l: 'Google rating (261)' }, { v: '9.4', l: 'Booking.com' }, { v: '30+', l: 'Tour packages' }]} />
+          <StatRow stats={[{ v: HAPPY_GUESTS.display, l: 'Happy guests' }, { v: '4.7', l: 'Google rating (267)' }, { v: HOSTELWORLD_SCORE, l: 'Hostelworld (out of 10)' }, { v: '30+', l: 'Tour packages' }]} />
         </section>
 
         <section className={`${PAD} pt-12`}>

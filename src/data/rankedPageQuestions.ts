@@ -109,6 +109,8 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'Does XTSY have a four-bed mixed dorm?', a: 'No. The four-bed bookable dorm is women-only. Mixed dorm options are the six-bed and eight-bed dorms.' },
     { q: 'What facilities are described for XTSY dorm beds?', a: 'The 8-bed mixed, 6-bed mixed and 4-bed women-only dorms have lockers, reading lights and charging points. The 6-bed standard dorm has no lockers. Check the chosen room on ZimmerStack and ask the desk about any specific requirements.' },
     { q: 'Where is the dormitory in Shillong?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong, rather than in Police Bazaar.' },
+    { q: 'Can a group book a whole dorm in Shillong?', a: 'Yes, at XTSY. Groups of 4 to 20 or more can ask the desk to hold a whole dorm, or split across dorms and private rooms. Share your dates and headcount on WhatsApp before booking.' },
+    { q: 'Is there anything to do in the evening at the dormitory?', a: 'Yes. A bonfire runs every night for in-house guests and stays open late, and TAB Bistro serves dinner on site with 10% off dine-in.' },
   ],
   // Dine-in questions (11 Dec 2026); the same list feeds /tab-bistro's FAQPage schema.
   '/tab-bistro': tabBistroFaqs,

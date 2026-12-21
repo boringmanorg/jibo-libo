@@ -27,7 +27,7 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   ],
   hasMap: XTSY_MAPS_URL,
   petsAllowed: true,
-  smokingAllowed: false,
+  smokingAllowed: true, // in private rooms only, never in dorms (owner, 21 Dec 2026)
   currenciesAccepted: "INR",
   paymentAccepted: "Cash, UPI, Credit Card, Debit Card",
   areaServed: ["Shillong", "Meghalaya", "Northeast India"],
