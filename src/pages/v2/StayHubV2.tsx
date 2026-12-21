@@ -151,7 +151,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <div className="flex flex-col gap-4">
           <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Why guests pick XTSY</h2>
           <ul className="m-0 grid list-none gap-2.5 p-0 sm:grid-cols-2">
-            {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Lockers in mixed and women-only dorms; the 6-bed standard dorm has no lockers', `TAB Bistro restaurant downstairs. ${BISTRO_HOURS_SENTENCE}`, 'Pet-friendly: cats & birds; dogs by breed and size', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
+            {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Lockers in mixed and women-only dorms; the 6-bed standard dorm has no lockers', `TAB Bistro restaurant downstairs. ${BISTRO_HOURS_SENTENCE}`, 'Pet-friendly: cats & birds; dogs by breed and size', 'A bonfire every night for in-house guests', 'Groups of 20 or more: book whole dorms', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
               <li key={x} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {x}</li>
             ))}
           </ul>
@@ -184,6 +184,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
             <li><strong className="text-xt-ink">Location for your trip:</strong> central Shillong for nightlife on foot; New Shillong for quiet, space and quicker waterfall starts.</li>
             <li><strong className="text-xt-ink">Safety:</strong> look for a women-only dorm, lockers and 24/7 arrival support.{variant === 'hostels' && <> Read <Link to="/about/safety-house-rules" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">XTSY hostel safety and house rules</Link> before your stay.</>}</li>
             <li><strong className="text-xt-ink">Food:</strong> an on-site kitchen or restaurant saves money and late-night hunting.</li>
+            <li><strong className="text-xt-ink">Groups, pets and extras:</strong> some hostels cap groups at 6, refuse pets or charge extra for the bonfire; check before you book.{variant === 'hostels' && <> See <Link to="/guides/hostels-in-shillong-compared" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Shillong hostels compared side by side</Link>.</>}</li>
             <li><strong className="text-xt-ink">Price you actually pay:</strong> compare the direct rate — OTAs add their commission.</li>
             <li><strong className="text-xt-ink">Trip help:</strong> a travel desk that knows real drive times saves whole days.</li>
           </ol>
