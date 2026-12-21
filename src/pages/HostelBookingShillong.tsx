@@ -43,7 +43,7 @@ const HostelBookingShillong = memo(() => {
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.7',
-      reviewCount: '261',
+      reviewCount: '267',
       bestRating: '5',
     },
     makesOffer: [
@@ -148,11 +148,11 @@ const HostelBookingShillong = memo(() => {
             </h1>
             <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-6">
               Enquire with XTSY Travellers Hostel direct. The desk confirms availability on WhatsApp;
-              one date change up to {HOSTEL_POLICIES.modificationCutoffDays} days before check-in, 4.7★ from 261 Google reviews.
+              one date change up to {HOSTEL_POLICIES.modificationCutoffDays} days before check-in, 4.7★ from 267 Google reviews.
             </p>
             <div className="flex items-center justify-center gap-1 mb-6">
               {[1,2,3,4,5].map(i => <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />)}
-              <span className="ml-2 text-sm text-muted-foreground">4.7 / 5 · 261 Google reviews</span>
+              <span className="ml-2 text-sm text-muted-foreground">4.7 / 5 · 267 Google reviews</span>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">

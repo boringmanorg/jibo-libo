@@ -33,7 +33,7 @@ describe('existing hostel and dormitory booking details', () => {
   it('preserves self-referencing URLs and emits the revised search titles and descriptions', () => {
     const copy = stayHubCopy('hostels');
     const hostelHead = buildRouteHead(copy);
-    expect(hostelHead.meta).toContainEqual({ title: 'XTSY Travellers Hostel Shillong: Dorms, Rooms & Booking' });
+    expect(hostelHead.meta).toContainEqual({ title: 'Best Hostel in Shillong: XTSY, 4.7★ from 267 Google Reviews' });
     expect(hostelHead.links).toContainEqual({ rel: 'canonical', href: 'https://xtsy.one/stays/best-hostel-in-shillong' });
     const payload = programmaticPayload('shillong-dormitory');
     expect(payload.status).toBe('ok');

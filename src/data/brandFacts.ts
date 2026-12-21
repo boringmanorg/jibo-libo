@@ -34,7 +34,8 @@ export const BRAND = {
 } as const;
 
 /** XTSY's Google rating — used for the hostel, tours, travel and the Dawki campsite (booked via XTSY). */
-export const GOOGLE_RATING = { value: '4.7', count: 261, label: '4.7★ · 261 Google reviews' } as const;
+/** Google Business Profile, checked 21 Dec 2026 (Google hotel results: 4.7, 267 reviews). */
+export const GOOGLE_RATING = { value: '4.7', count: 267, label: '4.7★ · 267 Google reviews' } as const;
 
 /** Owner-confirmed hosted guests; never calculated from website activity. */
 export const HAPPY_GUESTS = { count: 11116, display: '11,116', updateMode: 'owner-confirmed' } as const;
@@ -71,7 +72,7 @@ export const UPCOMING_PROPERTIES = [
 
 export const AWARDS = [
   'Nominated: Best Budget-Friendly Accommodation, Northeast India Tourism Awards (NEITA 2025)',
-  "Rated 4.7★ on Google from 261 reviews",
+  "Rated 4.7★ on Google from 267 reviews",
   "Experience by XTSY — India's Most Romantic Couple En-suite",
 ] as const;
 
@@ -125,7 +126,7 @@ export const whyXTSYSection = (): SEOSection => ({
     `XTSY is a Northeast Indian independent hospitality brand — Shillong-born, traveller-built, and having hosted ${HAPPY_GUESTS.display} guests through owned properties, curated tours, weddings, catering and rentals.`,
   listItems: [
     "Experience by XTSY — India's Most Romantic Couple En-suite",
-    'Rated 4.7★ on Google from 261 reviews',
+    'Rated 4.7★ on Google from 267 reviews',
     'Pluxee India partner — corporate stays via employee-benefit vouchers accepted',
     `24/7 WhatsApp booking & on-trip support — ${BRAND.whatsappDisplay}`,
     'Own stay in New Shillong Township; tours, transport and rentals across Northeast India',
