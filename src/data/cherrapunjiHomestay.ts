@@ -1,6 +1,7 @@
 import roomOne from '@/assets/cherrapunji-homestay-room-1.jpeg.asset.json';
 import roomTwo from '@/assets/cherrapunji-homestay-room-2.jpeg.asset.json';
 import roomThree from '@/assets/cherrapunji-homestay-room-3.jpeg.asset.json';
+import { HOSTEL_POLICIES } from './hostelPolicies';
 
 /** Owner-confirmed rates and photograph-supported facilities; not live inventory. */
 export const CHERRAPUNJI_HOMESTAY = {
@@ -20,6 +21,16 @@ export const CHERRAPUNJI_HOMESTAY = {
     { src: roomThree.url, alt: 'House of XTSY 1011, Sohra room with double bed, curtains and seating area' },
   ],
 } as const;
+
+/** House rules confirmed by the owner, 22 Dec 2026. Check-in and check-out follow XTSY Travellers Hostel. */
+export const SOHRA_HOUSE_RULES = [
+  { label: 'Check-in', value: `From ${HOSTEL_POLICIES.checkIn}` },
+  { label: 'Check-out', value: `By ${HOSTEL_POLICIES.checkOut}` },
+  { label: 'Children', value: 'Welcome. Children under 5 stay free.' },
+  { label: 'Pets', value: 'Allowed, with additional charges. Ask the desk before booking.' },
+  { label: 'Smoking', value: 'Allowed.' },
+  { label: 'Cancellation', value: 'The 50% advance is non-refundable.' },
+] as const;
 
 export const CHERRAPUNJI_AVAILABILITY_MESSAGE = `Hi XTSY! Please check availability for ${CHERRAPUNJI_HOMESTAY.name}. Check-in: … Check-out: … Guests: 2. Plan: stay only (₹2,600/night) or with breakfast (₹2,900/night). I understand a 50% advance is required to book.`;
 /** Property facts are owner supplied; the tourism source supports destination context only. */
@@ -78,5 +89,8 @@ export const SOHRA_FAQS = [
   { q: 'How far is Sohra from Shillong, and how do I get there?', a: 'Sohra is about 54 km from Shillong by road. Most guests come by taxi or their own car from Shillong. From Guwahati, travel to Shillong first and continue to Sohra.' },
   { q: 'When is the best time to stay in Sohra?', a: 'December to February are the driest months, with clear views and cool days. June and July are the wettest, when the waterfalls are fullest but clouds can hide the views. Sohra gets more than 10,000 mm of rain in an average year, so pack rain gear in any season.' },
   { q: 'What is close to the house?', a: 'Mawsmai Cave and Orange Roots restaurant are each about 3 km away. Nohkalikai Falls, Seven Sisters Falls, Arwah Cave, Dainthlen Falls and the Nongriat living root bridges are all in the Sohra area.' },
-  { q: 'What are the check-in times and house rules?', a: 'Ask the XTSY desk on WhatsApp for check-in and check-out times and house rules before you book. The desk confirms them along with your dates.' },
+  { q: 'What are the check-in and check-out times?', a: `Check-in is from ${HOSTEL_POLICIES.checkIn} and check-out is by ${HOSTEL_POLICIES.checkOut}, the same as XTSY Travellers Hostel.` },
+  { q: 'Are children and pets allowed?', a: 'Yes. Children are welcome, and children under 5 stay free. Pets are allowed with additional charges; ask the desk about your pet before booking.' },
+  { q: 'Is smoking allowed?', a: 'Yes, smoking is allowed at the house.' },
+  { q: 'What is the cancellation policy?', a: 'A 50% advance confirms the booking, and the advance is non-refundable.' },
 ];

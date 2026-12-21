@@ -2,7 +2,7 @@ import { createFileRoute } from '@tanstack/react-router';
 import { Breadcrumbs, Btn, PageShell, PAD, Section, H2, FaqList } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
 import { inr } from '@/components/v2/pricing';
-import { CHERRAPUNJI_HOMESTAY as STAY, CHERRAPUNJI_AVAILABILITY_MESSAGE, SOHRA_SEARCH, SOHRA_FAQS, SOHRA_GUIDE } from '@/data/cherrapunjiHomestay';
+import { CHERRAPUNJI_HOMESTAY as STAY, CHERRAPUNJI_AVAILABILITY_MESSAGE, SOHRA_SEARCH, SOHRA_FAQS, SOHRA_GUIDE, SOHRA_HOUSE_RULES } from '@/data/cherrapunjiHomestay';
 import { buildRouteHead } from '@/lib/seo-head';
 
 export const Route = createFileRoute('/(stays)/stays/cherrapunji-homestay')({
@@ -23,6 +23,7 @@ export const Route = createFileRoute('/(stays)/stays/cherrapunji-homestay')({
       name: STAY.name, description: SOHRA_SEARCH.description, telephone: '+918837317070',
       image: STAY.photos.map((photo) => photo.src),
       address: { '@type': 'PostalAddress', addressLocality: 'Sohra (Cherrapunji)', addressRegion: 'Meghalaya', addressCountry: 'IN' },
+      checkinTime: '12:00', checkoutTime: '11:00', petsAllowed: true,
       numberOfRooms: STAY.bedrooms,
       amenityFeature: ['Private bathroom', 'Wi-Fi', 'Free parking', 'Breakfast plan'].map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
       priceRange: STAY.plans.map((plan) => `₹${plan.price.toLocaleString('en-IN')}`).join('–'),
@@ -66,6 +67,8 @@ function CherrapunjiRooms() {
       <Section id="sohra-house">
         <H2 eyebrow="The house">Three bedrooms, each with its own bathroom</H2>
         <ul className="m-0 grid gap-3 p-0 text-[17px] leading-relaxed sm:grid-cols-2">{SOHRA_GUIDE.house.map((line) => <li key={line} className="list-none rounded-2xl bg-white p-5">{line}</li>)}</ul>
+        <h3 className="m-0 text-[22px] font-extrabold">House rules</h3>
+        <dl className="m-0 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{SOHRA_HOUSE_RULES.map((rule) => <div key={rule.label} className="rounded-2xl bg-white p-5"><dt className="text-[14px] font-bold text-xt-mute">{rule.label}</dt><dd className="m-0 mt-1 text-[17px] font-bold">{rule.value}</dd></div>)}</dl>
       </Section>
       <Section id="sohra-planning">
         <H2 eyebrow="Before you travel">Plan your Sohra stay</H2>
