@@ -17,7 +17,7 @@ const CATEGORY_GROUPS: {
   blurb: string;
   icon: typeof Waves;
 }[] = [
-  { category: 'waterfall', title: 'Waterfalls', blurb: 'From Nohkalikai to Krang Suri — the tallest and bluest falls in India.', icon: Waves },
+  { category: 'waterfall', title: 'Waterfalls', blurb: 'From Nohkalikai to Krang Suri — plunge falls, river pools and turquoise water.', icon: Waves },
   { category: 'village', title: 'Villages & Root Bridges', blurb: "Asia's cleanest village and the living-root bridges of Nongriat.", icon: Home },
   { category: 'lake', title: 'Lakes', blurb: 'Umiam (Barapani) and serene reservoirs framed by pine forest.', icon: Droplets },
   { category: 'cave', title: 'Caves', blurb: 'Mawsmai, Arwah and the longest cave systems in the subcontinent.', icon: Mountain },
@@ -94,7 +94,7 @@ const PlacesToVisitMeghalaya = () => {
           </h1>
           <p className="mt-4 max-w-3xl text-muted-foreground leading-relaxed">
             Meghalaya packs more natural wonders per kilometre than almost anywhere in India —
-            the world&apos;s tallest plunge waterfalls, living root bridges grown over centuries,
+            India&apos;s tallest plunge waterfall, living root bridges grown over centuries,
             glass-clear rivers and cloud-wrapped viewpoints. Here are the best places to visit,
             grouped by type, with a link to a full guide for each. Base yourself in Shillong and
             most are a comfortable day trip away.

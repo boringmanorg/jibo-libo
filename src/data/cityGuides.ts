@@ -32,7 +32,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     stay: `${HOSTEL}, with dorm beds and private rooms. Every day trip on this page starts from its gate.`,
   },
   'meghalaya/cherrapunji': {
-    gettingThere: 'Cherrapunji (Sohra) is about 55 km south of Shillong, roughly 2 hours by road past the Mawkdok valley viewpoint. There is no airport or railway, so travellers come by taxi or on a guided day tour from Shillong.',
+    gettingThere: 'Cherrapunji (Sohra) is about 54 km south of Shillong, roughly 2 hours by road past the Mawkdok valley viewpoint. There is no airport or railway, so travellers come by taxi or on a guided day tour from Shillong.',
     bestTime: 'The waterfalls peak from June to September. October to March gives the clearest views into the gorges and the driest trails down to the root bridges.',
     howLong: 'One full day covers Nohkalikai Falls, Seven Sisters Falls and Mawsmai Cave. The Nongriat double-decker root bridge is a steep walk of about 3,500 steps each way, so give it a second day.',
     stay: `Most guests visit as a day trip from ${HOSTEL}.`,

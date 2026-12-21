@@ -129,7 +129,7 @@ export function Stays() {
 export function CampsiteBanner() {
   return (
     <section className={`${PAD} pb-20 pt-10`} aria-label="Stays beyond Shillong">
-      <div className="mb-8"><SectionHead eyebrow="Stay a little longer" title="By the river. In the heart of Sohra." /></div>
+      <div className="mb-8"><SectionHead eyebrow="Stay a little longer" title="By the river. In Sohra." /></div>
       <div className="grid auto-rows-fr items-stretch gap-6 md:grid-cols-2">
       <ShnonpedengStayCard dark />
       <CherrapunjiStayCard />
