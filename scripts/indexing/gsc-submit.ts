@@ -51,17 +51,95 @@ const UAS: Record<string, string> = {
 };
 const PAGES = ['/', '/guides/meghalaya-travel-guide', '/destinations/meghalaya/cherrapunji/nohkalikai-falls', '/stays/best-hostel-in-shillong', '/guides/nepal-trip-from-india'];
 
+// THROWAWAY READ-ONLY AUDIT, 21 Dec 2026 (do not merge). No submissions, no writes.
+const TRENDING = ['christmas-in-shillong','meghalaya-permit-for-tourists','mechuka-travel-guide','haa-valley-bhutan','pashupatinath-temple-guide','janakpur-dham-guide','chitwan-national-park-guide','poon-hill-trek','kathmandu-to-pokhara'].map((s) => `/guides/${s}`);
+const DISCOVERY = ['where-to-travel-in-india-right-now','places-to-visit-in-india-in-december','places-to-visit-in-india-in-january','places-to-visit-in-india-in-winter','new-year-trips-in-india','long-weekends-2027-india-trips','best-solo-trips-in-india','best-trips-for-couples-in-india','weekend-getaways-from-guwahati','weekend-getaways-from-kolkata','weekend-getaways-from-delhi','weekend-getaways-from-bangalore','hostels-in-shillong-compared'].map((s) => `/guides/${s}`);
+const MERGED = ["nohkalikai-falls-guide", "nohkalikai-falls-meghalaya", "wei-sawdong-falls-guide", "wei-sawdong-falls-meghalaya", "rainbow-falls-guide", "mawsmai-cave-cherrapunji", "krang-suri-falls-guide", "krang-suri-falls-meghalaya", "dawki-umngot-river-guide", "dawki-river-travel-guide", "dawki-guide", "elephant-falls-guide", "elephant-falls-shillong", "laitlum-canyons-guide", "laitlum-canyons-shillong", "umiam-lake-shillong", "mawphlang-sacred-forest", "shillong-peak-viewpoint", "mawlynnong-guide", "mawlynnong-cleanest-village", "cherrapunji-guide", "cherrapunji-travel-guide", "shillong-guide", "shillong-travel-guide", "shnongpdeng-camping", "shnongpdeng-camping-guide", "places-to-visit-meghalaya", "waterfalls-in-meghalaya", "meghalaya-itinerary-planning", "2-day-meghalaya-itinerary", "3-day-meghalaya-trip", "4-day-meghalaya-trip", "living-root-bridge-trek", "guwahati-to-shillong-transport"].map((s) => `/guides/${s}`);
+const CORE = ['/', '/stays', '/stays/best-hostel-in-shillong', '/stays/experience-by-xtsy', '/tab-bistro', '/tours', '/tours/meghalaya-tour-packages', '/guides/things-to-do-in-meghalaya', '/guides/meghalaya-travel-guide', '/rentals'];
+const iso = (d: Date) => d.toISOString().slice(0, 10);
+const day = (n: number) => { const d = new Date(); d.setUTCDate(d.getUTCDate() - n); return iso(d); };
+
 async function main() {
-  // THROWAWAY: OSRM road distance/time for the weekend-getaway pages (do not merge).
-  const R: Record<string, [number, number, Record<string, [number, number]>]> = {"guwahati": [26.1445, 91.7362, {"shillong": [25.5788, 91.8933], "xtsy": [25.6025, 91.9449], "cherrapunji": [25.2702, 91.7323], "dawki": [25.1867, 92.0186], "kaziranga": [26.5775, 93.4006], "pobitora": [26.2397, 92.05], "manas": [26.6517, 90.9667], "haflong": [25.1694, 93.0167], "tezpur": [26.6338, 92.8008], "nameri": [26.93, 92.84]}], "kolkata": [22.5726, 88.3639, {"digha": [21.6266, 87.5074], "mandarmani": [21.66, 87.7], "shantiniketan": [23.68, 87.6855], "sundarbans-godkhali": [22.1167, 88.7333], "bishnupur": [23.0742, 87.32], "puri": [19.8135, 85.8312], "darjeeling": [27.041, 88.2663]}], "bangalore": [12.9716, 77.5946, {"mysore": [12.2958, 76.6394], "coorg-madikeri": [12.4244, 75.7382], "chikmagalur": [13.3153, 75.7754], "ooty": [11.4064, 76.6932], "hampi": [15.335, 76.46], "pondicherry": [11.9416, 79.8083], "wayanad-kalpetta": [11.6085, 76.083], "nandi-hills": [13.3702, 77.6835], "gokarna": [14.5479, 74.3188]}], "delhi": [28.6139, 77.209, {"agra": [27.1767, 78.0081], "jaipur": [26.9124, 75.7873], "rishikesh": [30.0869, 78.2676], "mussoorie": [30.4598, 78.0644], "nainital": [29.3803, 79.4636], "corbett-ramnagar": [29.3948, 79.1265], "shimla": [31.1048, 77.1734], "neemrana": [27.989, 76.3866]}], "mumbai": [19.076, 72.8777, {"lonavala": [18.7537, 73.4068], "alibaug": [18.6414, 72.8722], "igatpuri": [19.695, 73.56], "mahabaleshwar": [17.9307, 73.6477], "nashik": [19.9975, 73.7898], "matheran-dasturi": [18.9866, 73.2707], "kashid": [18.441, 72.91]}], "chennai": [13.0827, 80.2707, {"mahabalipuram": [12.6208, 80.1945], "pondicherry": [11.9416, 79.8083], "yelagiri": [12.5794, 78.64], "tirupati": [13.6288, 79.4192], "kanchipuram": [12.8342, 79.7036], "pulicat": [13.4167, 80.3167], "vellore": [12.9165, 79.1325]}], "hyderabad": [17.385, 78.4867, {"warangal": [17.9689, 79.5941], "srisailam": [16.0726, 78.8687], "bidar": [17.9133, 77.5301], "nagarjuna-sagar": [16.575, 79.311], "ananthagiri-hills": [17.315, 77.865], "hampi": [15.335, 76.46]}], "coimbatore": [11.0168, 76.9558, {"ooty": [11.4064, 76.6932], "coonoor": [11.353, 76.7959], "valparai": [10.327, 76.955], "munnar": [10.0889, 77.0595], "kodaikanal": [10.2381, 77.4892], "athirappilly": [10.2851, 76.57], "malampuzha": [10.83, 76.68]}]};
-  for (const [city, [lat, lon, dests]] of Object.entries(R)) for (const [d, [dl, dn]] of Object.entries(dests)) {
-    try {
-      const r = await fetch(`https://router.project-osrm.org/route/v1/driving/${lon},${lat};${dn},${dl}?overview=false`, { headers: { 'user-agent': 'xtsy-ci/1.0' } });
-      const j = await r.json() as any; const rt = j.routes?.[0];
-      console.log('OSRM', city, d, rt ? (rt.distance / 1000).toFixed(0) : 'NA', rt ? (rt.duration / 3600).toFixed(1) : 'NA');
-    } catch (e) { console.log('OSRM', city, d, 'ERR', String(e)); }
-    await new Promise((res) => setTimeout(res, 1100));
+  const sa = JSON.parse(process.env.GSC_SERVICE_ACCOUNT_JSON || '{}');
+  if (!sa.client_email) { console.log('NO GSC SECRET'); }
+  const tok = sa.client_email ? await token(sa) : '';
+  const H = { Authorization: `Bearer ${tok}`, 'Content-Type': 'application/json' };
+  const site = encodeURIComponent(SITE);
+  const q = async (body: any) => {
+    const r = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/searchAnalytics/query`, { method: 'POST', headers: H, body: JSON.stringify(body) });
+    const j = await r.json() as any; if (!r.ok) console.log('QERR', JSON.stringify(j).slice(0, 300)); return j.rows || [];
+  };
+  const out: any = {};
+  if (tok) {
+    // Latest date with data.
+    const daily = await q({ startDate: day(100), endDate: day(0), dimensions: ['date'], rowLimit: 200 });
+    out.daily = daily.map((r: any) => [r.keys[0], r.clicks, r.impressions, +r.position.toFixed(1)]);
+    const last = daily.length ? daily[daily.length - 1].keys[0] : day(3);
+    const end = new Date(last + 'T00:00:00Z');
+    const back = (n: number) => { const d = new Date(end); d.setUTCDate(d.getUTCDate() - n); return iso(d); };
+    out.lastDate = last;
+    const W = { cur: [back(27), last], prev: [back(55), back(28)] };
+    out.windows = W;
+    for (const [k, [a, b]] of Object.entries(W)) {
+      const t = await q({ startDate: a, endDate: b, rowLimit: 1 });
+      out[`total_${k}`] = t[0] ? { clicks: t[0].clicks, impressions: t[0].impressions, ctr: +(t[0].ctr * 100).toFixed(2), position: +t[0].position.toFixed(1) } : null;
+    }
+    const [a, b] = W.cur;
+    const rows = (r: any[]) => r.map((x: any) => [x.keys.join(' | '), x.clicks, x.impressions, +(x.ctr * 100).toFixed(1), +x.position.toFixed(1)]);
+    out.queries = rows(await q({ startDate: a, endDate: b, dimensions: ['query'], rowLimit: 250 }));
+    out.pages = rows(await q({ startDate: a, endDate: b, dimensions: ['page'], rowLimit: 250 }));
+    out.pagesPrev = rows(await q({ startDate: W.prev[0], endDate: W.prev[1], dimensions: ['page'], rowLimit: 250 }));
+    out.devices = rows(await q({ startDate: a, endDate: b, dimensions: ['device'] }));
+    out.countries = rows(await q({ startDate: a, endDate: b, dimensions: ['country'], rowLimit: 10 }));
+    out.appearance = rows(await q({ startDate: a, endDate: b, dimensions: ['searchAppearance'] }));
+    out.newPages = rows(await q({ startDate: back(9), endDate: last, dimensions: ['page'], rowLimit: 100, dimensionFilterGroups: [{ filters: [{ dimension: 'page', operator: 'includingRegex', expression: 'places-to-visit-in-india|where-to-travel|weekend-getaways|new-year-trips|long-weekends|best-solo|best-trips-for|best-family|hostels-in-shillong-compared|christmas-in-shillong|meghalaya-permit|mechuka|haa-valley|pashupatinath|janakpur|chitwan|poon-hill|kathmandu-to-pokhara' }] }] }));
+    out.brandZostel = rows(await q({ startDate: a, endDate: b, dimensions: ['query'], rowLimit: 100, dimensionFilterGroups: [{ filters: [{ dimension: 'query', operator: 'includingRegex', expression: 'zostel|hostel|dorm|backpack' }] }] }));
+    out.bistro = rows(await q({ startDate: a, endDate: b, dimensions: ['query'], rowLimit: 60, dimensionFilterGroups: [{ filters: [{ dimension: 'page', operator: 'contains', expression: 'tab-bistro' }] }] }));
+    // Sitemaps.
+    const sm = await fetch(`https://www.googleapis.com/webmasters/v3/sites/${site}/sitemaps`, { headers: H }).then((r) => r.json()) as any;
+    out.sitemaps = (sm.sitemap || []).map((x: any) => ({ path: x.path, lastSubmitted: x.lastSubmitted, lastDownloaded: x.lastDownloaded, errors: x.errors, warnings: x.warnings, contents: x.contents }));
+    // URL inspection.
+    const inspect = async (p: string) => {
+      const r = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { method: 'POST', headers: H, body: JSON.stringify({ inspectionUrl: `https://xtsy.one${p}`, siteUrl: SITE }) });
+      const j = await r.json() as any; const x = j.inspectionResult?.indexStatusResult;
+      return x ? [p, x.verdict, x.coverageState, x.lastCrawlTime?.slice(0, 10) ?? '-', x.googleCanonical ?? '-'] : [p, 'ERR', JSON.stringify(j).slice(0, 120)];
+    };
+    out.inspect = {};
+    for (const [k, list] of Object.entries({ core: CORE, trending: TRENDING, discovery: DISCOVERY, merged: MERGED })) {
+      out.inspect[k] = [];
+      for (const p of list) { out.inspect[k].push(await inspect(p)); await new Promise((r) => setTimeout(r, 300)); }
+    }
   }
+  // Live checks (status + key tags) as browser and as crawlers.
+  const live: any[] = [];
+  const grab = async (p: string, ua = UAS.browser) => {
+    try { const r = await fetch(`https://xtsy.one${p}`, { headers: { 'user-agent': ua }, redirect: 'manual' }); const t = r.status === 200 ? await r.text() : '';
+      return { p, s: r.status, loc: r.headers.get('location') || '', title: (t.match(/<title>([^<]*)/) || [])[1] || '', desc: (t.match(/name="description" content="([^"]*)/) || [])[1] || '', ld: (t.match(/application\/ld\+json/g) || []).length, types: [...new Set([...t.matchAll(/"@type":"([A-Za-z]+)"/g)].map((m) => m[1]))].slice(0, 14).join(','), robots: (t.match(/name="robots" content="([^"]*)/) || [])[1] || '', canon: (t.match(/rel="canonical" href="([^"]*)/) || [])[1] || '', bytes: t.length, h1: ((t.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '').replace(/<[^>]+>/g, '').slice(0, 90) }; }
+    catch (e) { return { p, s: 'ERR ' + String(e).slice(0, 60) }; }
+  };
+  for (const p of [...CORE, ...TRENDING, ...DISCOVERY, '/xtsy-vs-zostel', '/guides/nohkalikai-falls-guide', '/guides/tab-bistro-by-xtsy-restaurant']) live.push(await grab(p));
+  out.live = live;
+  out.bots = [];
+  for (const [n, ua] of Object.entries(UAS)) for (const p of ['/', '/guides/where-to-travel-in-india-right-now', '/stays/best-hostel-in-shillong']) { const g = await grab(p, ua); out.bots.push([n, p, g.s, g.bytes]); }
+  for (const f of ['/robots.txt', '/llms.txt', '/llms-full.txt', '/sitemap-guides.xml']) {
+    const r = await fetch(`https://xtsy.one${f}`, { headers: { 'user-agent': UAS.browser } }); const t = await r.text();
+    out[f] = { s: r.status, bytes: t.length, urls: (t.match(/<loc>/g) || []).length, head: f === '/robots.txt' ? t.slice(0, 3000) : t.slice(0, 200), hasDiscovery: t.includes('where-to-travel-in-india-right-now') };
+  }
+  // Sitemap URL total.
+  let total = 0; const idx = await (await fetch('https://xtsy.one/sitemap_index.xml')).text();
+  for (const m of idx.matchAll(/<loc>([^<]+)<\/loc>/g)) { const t = await (await fetch(m[1])).text(); const n = (t.match(/<url>/g) || []).length; total += n; console.log('SITEMAP', m[1], n); }
+  out.sitemapTotal = total;
+  // PageSpeed (mobile) for 3 pages, no key: may be rate limited.
+  out.psi = [];
+  for (const p of ['/', '/tab-bistro', '/guides/where-to-travel-in-india-right-now']) {
+    try { const j = await (await fetch(`https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=${encodeURIComponent('https://xtsy.one' + p)}&strategy=mobile&category=performance&category=seo`)).json() as any;
+      const L = j.lighthouseResult; const C = j.loadingExperience?.metrics || {};
+      out.psi.push({ p, perf: L?.categories?.performance?.score, seo: L?.categories?.seo?.score, lcp: L?.audits?.['largest-contentful-paint']?.displayValue, cls: L?.audits?.['cumulative-layout-shift']?.displayValue, tbt: L?.audits?.['total-blocking-time']?.displayValue, field: { lcp: C.LARGEST_CONTENTFUL_PAINT_MS?.category, inp: C.INTERACTION_TO_NEXT_PAINT?.category, cls: C.CUMULATIVE_LAYOUT_SHIFT_SCORE?.category }, err: j.error?.message?.slice(0, 120) });
+    } catch (e) { out.psi.push({ p, err: String(e).slice(0, 80) }); }
+  }
+  console.log('AUDIT_JSON_START');
+  console.log(JSON.stringify(out));
+  console.log('AUDIT_JSON_END');
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
