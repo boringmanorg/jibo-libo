@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-Dj3qrIMJ.js",
-      "totalBytes": 391080,
-      "mappedBytes": 374066,
+      "bundleName": ".output/public/assets/index-BME_-YMO.js",
+      "totalBytes": 391820,
+      "mappedBytes": 374806,
       "unmappedBytes": 16924,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 12837
+          "size": 12846
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -531,10 +531,10 @@
           "size": 804
         },
         "../../../src/data/cherrapunjiHomestay.ts": {
-          "size": 5920
+          "size": 6595
         },
         "../../../src/routes/(stays)/stays/cherrapunji-homestay.tsx": {
-          "size": 1203
+          "size": 1259
         },
         "../../../src/assets/xtsy-270-stargazing.jpeg": {
           "size": 47

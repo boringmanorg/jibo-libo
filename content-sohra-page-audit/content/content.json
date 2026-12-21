@@ -20321,7 +20321,7 @@
  {
   "url": "/stays/cherrapunji-homestay",
   "status": 200,
-  "words": 1102,
+  "words": 1186,
   "findings": [
    {
     "rule": "schema:address",
@@ -20355,14 +20355,23 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 9,
-   "questionHeadings": 10,
+   "faqSchemaQuestions": 12,
+   "questionHeadings": 13,
    "firstParagraphWords": 27,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
   },
-  "info": []
+  "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
+   }
+  ]
  },
  {
   "url": "/stays/experience-by-xtsy",
