@@ -3,7 +3,7 @@ import React from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Helmet } from '@/lib/seo/helmet';
-import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
 
 /**
  * Terms of Service page for XTSY
@@ -105,7 +105,7 @@ export const TermsOfService: React.FC = () => {
                 <li>A booking is confirmed only after payment is successfully processed</li>
                 <li>Room assignments are at our discretion unless a specific room is booked</li>
                 <li>Standard check-in is 12:00 PM and check-out is strictly 11:00 AM.</li>
-                <li>XTSY Travellers Hostel is adults only: every guest must be 18 or older</li>
+                <li>{HOUSE_RULES_TEXT.age} {HOUSE_RULES_TEXT.children}</li>
               </ul>
               
               <h3 className="text-xl font-medium mb-3 mt-4 text-foreground">4.2 Pricing</h3>
@@ -183,7 +183,7 @@ export const TermsOfService: React.FC = () => {
                 <li>Keep noise levels reasonable, especially during quiet hours (10 PM - 7 AM)</li>
                 <li>Not bring unauthorized guests or exceed room capacity</li>
                 <li>Follow all posted house rules and staff instructions</li>
-                <li>Not smoke in non-smoking areas</li>
+                <li>Not smoke in the dorms (smoking is allowed in private rooms)</li>
                 <li>Declare pets in advance (pet-friendly rooms only)</li>
               </ul>
               <p className="mt-4">
