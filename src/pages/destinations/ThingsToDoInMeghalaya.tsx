@@ -119,7 +119,7 @@ const ThingsToDoInMeghalaya = () => {
               Things to Do in Meghalaya: 50 Most Beautiful Places to Visit
             </h1>
             <p className="mt-4 text-lg text-white/80 max-w-3xl">
-              Meghalaya — the "Abode of Clouds" — is home to India's tallest waterfalls, crystal-clear rivers, living root bridges, and ancient caves. From the dramatic canyons near Shillong to the unexplored Garo Hills, here's your complete guide to the best experiences in Northeast India's most stunning state.
+              Meghalaya — the "Abode of Clouds" — is home to India's tallest plunge waterfall, crystal-clear rivers, living root bridges, and ancient caves. From the dramatic canyons near Shillong to the unexplored Garo Hills, here's your complete guide to the best experiences in Northeast India's most stunning state.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               {destinationCategories.map((cat) => (

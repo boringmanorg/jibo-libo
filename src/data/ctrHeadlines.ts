@@ -74,7 +74,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/destinations/meghalaya/cherrapunji/nohkalikai-falls': {
     title: 'Nohkalikai Falls: India’s Tallest Plunge Waterfall (340 m)',
-    description: 'At 340 m, Nohkalikai is India’s tallest plunge waterfall, 53–55 km from Shillong. Entry, timings, the best viewpoint, and why not to go down to the pool alone.',
+    description: 'At 340 m, Nohkalikai is India’s tallest plunge waterfall, near Sohra. Entry, timings, the best viewpoint, and why not to go down to the pool alone.',
   },
   '/destinations/meghalaya/shillong/umiam-lake': {
     title: 'Umiam Lake (Barapani): Sunrise Spots, Boating & Distance',

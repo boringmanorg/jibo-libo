@@ -497,8 +497,8 @@ const destinationComboPages: SEOPageData[] = [
     'Shillong to Cherrapunji Road Trip Guide 2026 | XTSY', 'Complete Shillong to Cherrapunji road trip guide. Route, stops, waterfalls, caves, tips. 54 km scenic drive through Meghalaya.',
     'Shillong to Cherrapunji Road Trip', 'The Shillong to Cherrapunji road trip is one of India\'s most scenic drives — 54 km through cloud forests, past stunning viewpoints, to the wettest place on earth.',
     [
-      { heading: 'Route & Distance', content: '54 km from Shillong to Cherrapunji via NH6:', listItems: ['Duration: 1.5-2 hours', 'Road condition: Good, mostly paved', 'Elevation: 1,496m (Shillong) to 1,484m (Cherrapunji)', 'Multiple viewpoints along the way', 'Fuel up before leaving Shillong'] },
-      { heading: 'Must-Stop Points', content: 'Don\'t miss these stops:', listItems: ['Mawkdok Dympep Valley View', 'Nohkalikai Falls (tallest in India)', 'Seven Sisters Falls viewpoint', 'Mawsmai Cave', 'Nohsngithiang Falls', 'Double Decker Root Bridge'] },
+      { heading: 'Route & Distance', content: 'About 54 km from Shillong to Cherrapunji (Sohra) by road:', listItems: ['Duration: 1.5-2 hours', 'Road condition: Good, mostly paved', 'Multiple viewpoints along the way', 'Fuel up before leaving Shillong'] },
+      { heading: 'Must-Stop Points', content: 'Don\'t miss these stops:', listItems: ['Mawkdok Dympep Valley View', 'Nohkalikai Falls (India\'s tallest plunge waterfall)', 'Nohsngithiang (Seven Sisters) Falls', 'Mawsmai Cave', 'Arwah Cave', 'Double Decker Root Bridge'] },
     ],
     [
       { question: 'Can I do Cherrapunji as a day trip from Shillong?', answer: 'Yes! A day trip covers the major viewpoints and waterfalls. Start early (7 AM) and return by 6 PM. Rent a car from XTSY for flexibility.' },
@@ -780,7 +780,7 @@ const weddingExpansionPages: SEOPageData[] = [
     'Pre-Wedding Shoot in Meghalaya — Best Locations 2026', 'Best pre-wedding photoshoot locations in Meghalaya. Dawki river, waterfalls, root bridges. Photography packages by XTSY.',
     'Pre-Wedding Shoot in Meghalaya', 'Meghalaya offers India\'s most stunning pre-wedding shoot locations — from crystal-clear rivers to misty waterfalls and living root bridges.',
     [
-      { heading: 'Top Shoot Locations', content: 'Instagram-worthy locations:', listItems: ['Dawki — crystal clear river backdrop', 'Laitlum Canyon — dramatic cliffs', 'Living Root Bridges — unique natural arch', 'Nohkalikai Falls — tallest waterfall', 'Experience by XTSY — panoramic room', 'Cherry blossom avenues (March)'] },
+      { heading: 'Top Shoot Locations', content: 'Instagram-worthy locations:', listItems: ['Dawki — crystal clear river backdrop', 'Laitlum Canyon — dramatic cliffs', 'Living Root Bridges — unique natural arch', 'Nohkalikai Falls — India\'s tallest plunge waterfall', 'Experience by XTSY — panoramic room', 'Cherry blossom avenues (March)'] },
       { heading: 'XTSY Photography Packages', content: 'We connect you with local photographers and arrange:', listItems: ['Location permits & access', 'Transport to shoot locations', 'Accommodation during shoot days', 'Styling consultation', 'Customized shoot itinerary'] },
     ],
     [

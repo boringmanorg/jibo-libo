@@ -1414,7 +1414,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "How far is Cherrapunji from Shillong?",
-        "answer": "Cherrapunji (Sohra) is roughly 53 km from Shillong — about a 1.5 to 2 hour scenic drive. This makes Shillong an ideal base: stay somewhere reliable tonight and day-trip into Sohra in the morning."
+        "answer": "Cherrapunji (Sohra) is roughly 54 km from Shillong — about a 1.5 to 2 hour scenic drive. This makes Shillong an ideal base: stay somewhere reliable tonight and day-trip into Sohra in the morning."
       },
       {
         "question": "Is XTSY in Shillong good for last-minute and late-night arrivals?",
