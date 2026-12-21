@@ -1,5 +1,13 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Camp and Sohra search visibility — 21 December 2026
+- [x] Confirm both pages are indexed and review page-specific search queries.
+- [x] Keep House of XTSY 1011, Sohra as confirmed by owner; preserve URLs and prices.
+- [x] Improve property search wording, visible destination citations and structured property facts.
+- [ ] Verify desktop and phone pages, metadata and focused tests.
+- [x] Verify owner-supplied Airbnb property listing and label the Maps link as village directions, not a camp business listing.
+- [ ] Publish the updated property pages.
+
 ## Hostel and dormitory search improvements — 19 December 2026
 - [x] Review existing pages against the Search Console findings; preserve URLs and catalogue prices.
 - [x] Improve branded hostel and dormitory search wording and reconcile room, locker and booking details.

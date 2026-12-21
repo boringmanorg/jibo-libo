@@ -1,3 +1,5 @@
+import { CAMP_SEARCH } from './shnonpedengCamp';
+import { SOHRA_SEARCH } from './cherrapunjiHomestay';
 /** Verified public route-title snapshot, 12 Nov 2026. Refresh when a static route title changes. */
 import { BISTRO_HOURS_META } from './tabBistroHours';
 export const STATIC_PAGE_DIRECTORY = [
@@ -263,10 +265,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "Experience by XTSY, India's Most Romantic Couple En-suite: a 270° panoramic glass suite in New Shillong Township. Photos, what's included and rates. Book direct."
   },
   {
-    "path": "/stays/campsite-dawki",
-    "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
-    "description": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request."
+    "path": CAMP_SEARCH.path,
+    "title": CAMP_SEARCH.title,
+    "description": CAMP_SEARCH.description
   },
+  { path: SOHRA_SEARCH.path, title: SOHRA_SEARCH.title, description: SOHRA_SEARCH.description },
   {
     "path": "/tours/xtsy-rentals",
     "title": "Car & Bike Rentals in Assam & Meghalaya | XTSY",
