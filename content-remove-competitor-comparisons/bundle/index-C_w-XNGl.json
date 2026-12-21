@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-D4mRV22v.js",
-      "totalBytes": 385782,
-      "mappedBytes": 368825,
-      "unmappedBytes": 16867,
+      "bundleName": ".output/public/assets/index-C_w-XNGl.js",
+      "totalBytes": 387151,
+      "mappedBytes": 370137,
+      "unmappedBytes": 16924,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -48,7 +48,7 @@
           "size": 16378
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/load-client.js": {
-          "size": 19414
+          "size": 19426
         },
         "../../../node_modules/seroval/dist/index.js": {
           "size": 24759
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 12796
+          "size": 12823
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -375,13 +375,13 @@
           "size": 20
         },
         "../../../src/data/ctrHeadlines.ts": {
-          "size": 16462
+          "size": 16513
         },
         "../../../src/lib/seo-head.ts": {
           "size": 2320
         },
         "../../../src/data/siteSchemas.ts": {
-          "size": 3278
+          "size": 3276
         },
         "../../../src/routes/index.tsx": {
           "size": 720
@@ -396,7 +396,7 @@
           "size": 312
         },
         "../../../src/pages/v2/faqData.ts": {
-          "size": 7870
+          "size": 7963
         },
         "../../../src/routes/(company)/about/faq.tsx": {
           "size": 451
@@ -519,7 +519,7 @@
           "size": 402
         },
         "../../../src/data/stayHub.ts": {
-          "size": 8452
+          "size": 9583
         },
         "../../../src/routes/(stays)/stays/best-hostel-in-shillong.tsx": {
           "size": 377
@@ -687,7 +687,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16867
+          "size": 16924
         },
         "[EOLs]": {
           "size": 90

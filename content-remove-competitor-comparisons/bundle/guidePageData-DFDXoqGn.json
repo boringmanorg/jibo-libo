@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-5DFebh0u.js",
-      "totalBytes": 1079153,
-      "mappedBytes": 1079153,
+      "bundleName": ".output/public/assets/guidePageData-DFDXoqGn.js",
+      "totalBytes": 1081290,
+      "mappedBytes": 1081290,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -21,7 +21,7 @@
           "size": 29379
         },
         "../../../src/data/hostelComparison.ts": {
-          "size": 5149
+          "size": 5188
         },
         "../../../src/data/neItineraries.ts": {
           "size": 26763
@@ -111,7 +111,7 @@
           "size": 300
         },
         "../../../src/data/seoPages.ts": {
-          "size": 120951
+          "size": 123049
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 13719

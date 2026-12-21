@@ -1,7 +1,7 @@
 {
  "site": "http://localhost:4174",
  "pages": 530,
- "pagesWithFindings": 24,
+ "pagesWithFindings": 25,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 16793
+   "bytes": 16897
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 21257
+   "bytes": 21361
   }
  },
  "info": {
@@ -22,7 +22,7 @@
    "12p": 69
   },
   "info:check-out time seen": {
-   "11a": 70,
+   "11a": 72,
    "10p": 1,
    "12p": 1
   }
@@ -59,18 +59,25 @@
     "/expeditions — "
    ]
   },
-  "placeholder:coming soon": {
-   "pages": 2,
-   "examples": [
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
-   ]
-  },
   "seo:description > 160 chars": {
    "pages": 2,
    "examples": [
     "/stays — 179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…",
     "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
+   ]
+  },
+  "aeo:no concise answer paragraph under H1": {
+   "pages": 2,
+   "examples": [
+    "/tours/xtsy-rentals — 83",
+    "/stays/best-hostel-in-shillong — 112"
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "seo:title > 60 chars": {
@@ -83,21 +90,15 @@
   "rating:review count": {
    "pages": 2,
    "examples": [
-    "/guides/hostels-in-shillong-compared — 201 (expected 261) — \"M / 10 AM. ✓ Ratings: XTSY: 4.7/5 on Google from 261 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 \"",
-    "/guides/hostels-in-shillong-compared — 25 (expected 261) — \" Google from 261 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Group trips: XTSY: Megha\""
+    "/guides/hostels-in-shillong-compared — 201 (expected 267) — \"M / 10 AM. ✓ Ratings: XTSY: 4.7/5 on Google from 267 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 \"",
+    "/guides/hostels-in-shillong-compared — 25 (expected 267) — \" Google from 267 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Group trips: XTSY: Megha\""
    ]
   },
   "policy:pets": {
    "pages": 2,
    "examples": [
-    "/guides/hostels-in-shillong-compared — SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Ask the desk. Zostel: 18+ o",
+    "/guides/hostels-in-shillong-compared — SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Main guest 18+; children in",
     "/guides/hostels-in-shillong-compared — y taxi. Does Zostel Shillong allow pets? + − No, its house rules say no pets. XTSY Travellers Hostel welcomes cats and "
-   ]
-  },
-  "aeo:no concise answer paragraph under H1": {
-   "pages": 1,
-   "examples": [
-    "/tours/xtsy-rentals — 83"
    ]
   },
   "schema:address": {
