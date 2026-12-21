@@ -14,6 +14,7 @@
  */
 import { GOOGLE_RATING } from './brandFacts';
 import { DINE_IN_DISCOUNT as D, ID_DINE_IN_DISCOUNT as ID } from './tabBistroOffer';
+import { publicRate } from './publicRates';
 
 export interface Headline { title: string; description: string }
 
@@ -21,6 +22,7 @@ export interface Headline { title: string; description: string }
 export const CAMPUS_KM = { iim: 3.1, nift: 1.6, neigrihms: 2.2, neiah: 1.2, mlcu: 9.6 } as const;
 
 const OFFER = `${D}% off dine-in, ${ID}% with a nearby student or staff ID`;
+const DORM_FROM = `₹${publicRate('8-bed-mixed-dorm').toLocaleString('en-IN')}`;
 const campus = (name: string, km: number, who: string): Headline => ({
   title: `Restaurant Near ${name}: ${km} km, ${ID}% Off With Your ID`,
   description: `TAB Bistro is ${km} km from ${name}: tandoor, biriyani, Indo-Chinese, breakfast. ${who} get ${ID}% off dine-in with an ID; everyone else ${D}%.`,
@@ -36,9 +38,11 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     title: 'Private Rooms in Shillong for Families & Couples, in the Pines',
     description: 'King and triple rooms with mountain views in New Shillong Township, TAB Bistro on site and a bonfire every night. Quieter than Police Bazar, 12 km away.',
   },
+  // 21 Dec 2026: "dormitory in shillong" 170 impressions at position 10, 0 clicks. Show the price
+  // and the women-only dorm in the title.
   '/guides/shillong-dormitory': {
-    title: 'Dormitory in Shillong: 4 Dorm Choices & Prices | XTSY',
-    description: 'Dormitory in Shillong at XTSY: four mixed and women-only dorm choices in New Shillong Township. Compare per-bed rates, lockers and live availability online.',
+    title: `Dormitory in Shillong from ${DORM_FROM} a Bed: Mixed & Women-Only`,
+    description: `Four dorms in New Shillong Township: lockers, a women-only 4-bed dorm, a bonfire every night and TAB Bistro on site. Compare per-bed rates and live beds.`,
   },
   '/stays/hotels-in-shillong': {
     title: 'Hotels in Shillong: Which Area Should You Stay In?',
@@ -228,9 +232,11 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
 
   // ── TAB Bistro and restaurant pages (dine-in offer) ───────────────────────────────────────────
+  // 21 Dec 2026: 807 impressions at position 12 and 1 click in 28 days. Searchers type "bistro
+  // shillong", "cafe near me", "best restaurants in shillong": lead with what the place is and where.
   '/tab-bistro': {
-    title: `TAB Bistro, New Shillong: ${D}% Off Dine-In, ${ID}% With Your ID`,
-    description: `Tandoor, dum biriyani, Indo-Chinese and breakfast among the pines near IIM, NIFT and NEIGRIHMS. ${OFFER}.`,
+    title: `TAB Bistro Shillong: Café & Restaurant near IIM, ${D}% Off`,
+    description: `Breakfast, tandoor, biryani and Indo-Chinese among the pines near IIM, NIFT and NEIGRIHMS. ${OFFER}.`,
   },
   '/tab-bistro/catering': {
     title: 'Catering in Shillong by TAB Bistro: Buffets & Live Stations',

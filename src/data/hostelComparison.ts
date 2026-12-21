@@ -65,7 +65,7 @@ const page: Omit<SEOPageData, 'category' | 'schemaType'> & { quickAnswer: string
     { question: 'Which Shillong hostel has a bonfire?', answer: 'XTSY has a bonfire every night for in-house guests; at Zostel Shillong a bonfire is a paid extra.' },
   ],
   keywords: ['zostel shillong', 'zostel shillong vs xtsy', 'hostels in shillong', 'best hostel in shillong', 'backpacker hostel shillong', 'shillong hostel comparison'],
-  relatedSlugs: ['hostel-near-zostel-shillong', 'group-stay-shillong', 'solo-travel-hostel-shillong', 'best-solo-trips-in-india'],
+  relatedSlugs: ['shillong-dormitory', 'hostel-near-zostel-shillong', 'group-stay-shillong', 'best-solo-trips-in-india'],
   ctaText: 'Check availability at XTSY', ctaLink: BOOKING_URL,
 };
 

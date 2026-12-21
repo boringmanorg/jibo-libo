@@ -9,7 +9,7 @@ describe('/stays showcase, no Zostel comparison', () => {
   it('the Stays menu opens /stays, which shows all three', () => {
     expect(readFileSync('src/components/v2/SiteHeader.tsx', 'utf8')).toContain("{ to: '/stays', label: 'Stays' }");
     const p = readFileSync('src/components/v2/StaysPortfolio.tsx', 'utf8');
-    for (const s of ['Flagship travellers hostel', 'XTSY Travellers Hostel', 'CAMP.name', 'Cherrapunji']) expect(p).toContain(s);
+    for (const s of ['Flagship travellers hostel', 'XTSY Travellers Hostel', 'ShnonpedengStayCard', 'Cherrapunji']) expect(p).toContain(s);
   });
   // Owner, 12 Dec 2026: one factual comparison page; the old Zostel comparison addresses forward to it.
   it('the old Zostel comparison addresses forward to the comparison page', () => {
