@@ -5,7 +5,7 @@ export const hostelPlatformScores = [
   { platform: 'Airbnb', value: '4.4', scale: 5 },
   { platform: 'Goibibo', value: '4.7', scale: 5 },
   { platform: 'MakeMyTrip', value: '4.4', scale: 5 },
-  { platform: 'Agoda', value: '8.4', scale: 10 },
+  { platform: 'Agoda', value: '8.3', scale: 10 }, // 34 reviews, checked 21 Dec 2026
   { platform: 'Tripadvisor', value: '5.0', scale: 5 },
   { platform: 'Expedia', value: '8.0', scale: 10 },
   { platform: 'Trip.com', status: 'Find us on Trip.com' },

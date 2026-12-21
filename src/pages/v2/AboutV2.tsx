@@ -11,6 +11,11 @@ import { Photo, Eyebrow, XtsyMark, SpinningMark } from '@/components/v2/primitiv
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { BRAND, HAPPY_GUESTS } from '@/data/brandFacts';
 import { BOOKING_URL } from '@/data/booking';
+import { hostelPlatformScores } from '@/data/hostelPlatformScores';
+
+/** 21 Dec 2026: replaces an unsupported "9.4 Booking.com" (Booking.com shows no review score yet). */
+const hw = hostelPlatformScores.find((p) => p.platform === 'Hostelworld');
+const HOSTELWORLD_SCORE = hw && 'value' in hw ? hw.value : '8.6';
 
 const ADDRESS = {
   '@type': 'PostalAddress',
@@ -60,7 +65,7 @@ export default function AboutV2() {
         />
 
         <section className={`${PAD} pt-16`}>
-          <StatRow stats={[{ v: HAPPY_GUESTS.display, l: 'Happy guests' }, { v: '4.7', l: 'Google rating (267)' }, { v: '9.4', l: 'Booking.com' }, { v: '30+', l: 'Tour packages' }]} />
+          <StatRow stats={[{ v: HAPPY_GUESTS.display, l: 'Happy guests' }, { v: '4.7', l: 'Google rating (267)' }, { v: HOSTELWORLD_SCORE, l: 'Hostelworld (out of 10)' }, { v: '30+', l: 'Tour packages' }]} />
         </section>
 
         <section className={`${PAD} pt-12`}>
