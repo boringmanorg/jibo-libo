@@ -2,7 +2,7 @@ import { ShieldCheck, Moon, Clock, Users, LockKeyhole, MessageCircle } from 'luc
 import { PageShell, PAD, Btn } from '@/components/v2/blocks';
 import { Photo, PhotoCaption, waLink } from "@/components/v2/primitives";
 import { COVERS } from '@/data/v2Images';
-import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
 import { PROPERTY_ADDRESS, BRAND } from '@/data/brandFacts';
 import { roomPrice, inr } from '@/components/v2/pricing';
 import { BOOKING_URL } from '@/data/booking';
@@ -11,7 +11,7 @@ export default function HostelSafetyV2() {
   const essentials = [
     { icon: Clock, title: 'Arrive & depart', text: `Check-in ${HOSTEL_POLICIES.checkIn}. Check-out strictly ${HOSTEL_POLICIES.checkOut}. Tell the desk your arrival time if you are arriving late; arrival support does not change standard check-in time.` },
     { icon: Moon, title: 'Quiet hours', text: `${HOSTEL_POLICIES.quietHours}. Keep voices and phone calls low, use headphones and respect sleeping guests. Follow posted rules and staff instructions.` },
-    { icon: Users, title: 'Shared dorms', text: 'Adults only: every guest must be 18 or older. Book one bed for each guest. The 6-bed and 8-bed dorms are mixed; the 4-bed dorm is women-only. Do not exceed room capacity or bring unauthorised visitors. The 4-bed mixed dorm is unavailable.' },
+    { icon: Users, title: 'Shared dorms', text: `${HOUSE_RULES_TEXT.dorms} ${HOUSE_RULES_TEXT.children} Book one bed for each guest. The 6-bed and 8-bed dorms are mixed; the 4-bed dorm is women-only. Do not exceed room capacity or bring unauthorised visitors. The 4-bed mixed dorm is unavailable.` },
     { icon: LockKeyhole, title: 'Look after your belongings', text: 'Use your personal locker and keep valuables secure. Do not leave belongings unattended. Tell the desk promptly about missing items or a security concern.' },
   ];
   return (
@@ -53,7 +53,7 @@ export default function HostelSafetyV2() {
           <ul className="space-y-4 pl-5 text-[16px] leading-relaxed text-xt-mute list-disc">
             <li>Treat staff and other guests with respect. Illegal activities are not permitted.</li>
             <li>Do not damage property or furnishings. Follow posted rules and staff instructions.</li>
-            <li>Do not smoke in non-smoking areas. Ask the desk where smoking is permitted.</li>
+            <li>{HOUSE_RULES_TEXT.smoking}</li>
             <li>Declare pets before arrival; pets are permitted only in suitable pet-friendly rooms with the desk’s approval.</li>
             <li>Rule violations can result in eviction without refund, and charges for damage, under the Terms of Service.</li>
           </ul>
