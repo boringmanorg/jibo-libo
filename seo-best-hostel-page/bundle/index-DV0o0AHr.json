@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-BxBXuJlF.js",
-      "totalBytes": 386920,
-      "mappedBytes": 369964,
-      "unmappedBytes": 16866,
+      "bundleName": ".output/public/assets/index-DV0o0AHr.js",
+      "totalBytes": 386989,
+      "mappedBytes": 369991,
+      "unmappedBytes": 16908,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 12796
+          "size": 12823
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -687,7 +687,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16866
+          "size": 16908
         },
         "[EOLs]": {
           "size": 90
