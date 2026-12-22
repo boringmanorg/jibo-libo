@@ -6,6 +6,8 @@
  * Terms confirmed by the owner (11 Dec 2026): dine-in only, during breakfast and dinner service; not on
  * Zomato or Swiggy orders, takeaway or catering; show the ID when ordering; one discount per bill
  * (the 15% replaces the 10%, it is not added on top).
+ * Payment (owner, 22 Dec 2026): the discount applies only when the bill is paid in cash or UPI; bills paid
+ * with Pluxee (or any other method) get no restaurant discount.
  */
 export const DINE_IN_DISCOUNT = 10;
 export const ID_DINE_IN_DISCOUNT = 15;
@@ -25,4 +27,5 @@ export const OFFER_SENTENCE =
 
 export const OFFER_TERMS =
   `Dine-in only, during breakfast and dinner service. Not on Zomato or Swiggy orders, takeaway or catering. ` +
-  `Show your ID when you order. One discount per bill: the ${ID_DINE_IN_DISCOUNT}% replaces the ${DINE_IN_DISCOUNT}%.`;
+  `Show your ID when you order. One discount per bill: the ${ID_DINE_IN_DISCOUNT}% replaces the ${DINE_IN_DISCOUNT}%. ` +
+  `Pay in cash or UPI to get the discount; bills paid with Pluxee or other methods are not discounted.`;

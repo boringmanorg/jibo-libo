@@ -240,6 +240,7 @@ export const DINING_SPOKE_PAGES: SEOPageData[] = [
     ],
     [
       { question: 'Does TAB Bistro accept Pluxee?', answer: 'Yes. TAB Bistro by XTSY accepts Pluxee cards (formerly Sodexo) for restaurant bills paid directly at the restaurant. Pluxee cannot be used on Zomato or Swiggy orders.' },
+      { question: 'Can I get the TAB Bistro dine-in discount when I pay with Pluxee?', answer: 'No. The 10% dine-in discount, and the 15% with a nearby student or staff ID, apply only when the bill is paid in cash or UPI. Bills paid with Pluxee are charged at the menu price.' },
       { question: 'Can I pay for my stay at XTSY Travellers Hostel with Pluxee?', answer: 'Yes, on direct bookings: dorm beds, private rooms and Experience by XTSY booked with the XTSY desk, on xtsy.one or at the hostel. Bookings made through online travel agents are paid on those platforms, so Pluxee does not apply to them.' },
       { question: 'Is Pluxee the same as Sodexo?', answer: 'Yes. Sodexo Benefits and Rewards Services was renamed Pluxee in 2023. Cards issued by your employer under the Sodexo name now carry the Pluxee name.' },
       { question: 'Can I use a Pluxee meal card for my room?', answer: "Your employer's Pluxee plan decides what each card can pay for. XTSY accepts Pluxee on direct room and restaurant bills; check your card's rules and balance in the Pluxee app before you pay." },

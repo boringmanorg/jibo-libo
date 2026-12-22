@@ -4,6 +4,7 @@
  * bookings only. Not on bookings or orders made through online travel agents or platforms.
  * Pluxee is the former Sodexo Benefits and Rewards Services (renamed 2023: Sodexo newsroom; Business
  * Standard), so many employees still search for "Sodexo card" or "Sodexo meal pass".
+ * Discounts (owner, 22 Dec 2026): Pluxee bills get no restaurant discount; the dine-in 10%/15% is for cash or UPI only.
  * Single source for every page, FAQ, schema line and llms.txt mention; change wording here only.
  */
 export const PLUXEE_PAGE = '/guides/pluxee-accepted-shillong';
@@ -19,6 +20,7 @@ export const PLUXEE_SENTENCE =
 export const PLUXEE_TERMS =
   `Direct bookings and bills only: booked with the XTSY desk, on xtsy.one or at the hostel and restaurant. ` +
   `Pluxee cannot be used for bookings or orders made through ${PLATFORMS_EXCLUDED}. ` +
+  `TAB Bistro's dine-in discount does not apply to bills paid with Pluxee; it is for cash or UPI payments only. ` +
   `Your employer's Pluxee plan decides what your card can be used for, so check its balance and rules in the Pluxee app.`;
 
 export const PLUXEE_FAQ = {
