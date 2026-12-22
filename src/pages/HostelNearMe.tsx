@@ -36,7 +36,7 @@ const HostelNearMe = memo(() => {
     email: 'booking@xtsy.one',
     priceRange: priceRange(),
     currenciesAccepted: 'INR',
-    paymentAccepted: 'Cash, UPI, Credit Card, Debit Card, Net Banking',
+    paymentAccepted: 'Cash, UPI, Credit Card, Debit Card, Net Banking, Pluxee (formerly Sodexo) cards on direct bills',
     image: [
       'https://storage.googleapis.com/gpt-engineer-file-uploads/1WJsBBRRZpg9MH8fICqqeJ2sC6q1/social-images/social-1765259372136-with_padding.png',
     ],

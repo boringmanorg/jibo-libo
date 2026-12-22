@@ -13,6 +13,7 @@
 //   • is force-kept indexable via DINING_SPOKE_SLUGS in seoQualityFilter.ts
 // ============================================================================
 import type { SEOPageData, SchemaType } from './seoPages';
+import { PLUXEE_SENTENCE, PLUXEE_TERMS, PLATFORMS_EXCLUDED } from './pluxee';
 
 const spoke = (
   slug: string,
@@ -68,6 +69,7 @@ export const DINING_SPOKE_SLUGS: string[] = [
   'wedding-catering-services-shillong',
   'party-catering-shillong',
   'corporate-event-catering-shillong',
+  'pluxee-accepted-shillong',
 ];
 
 export const DINING_SPOKE_PAGES: SEOPageData[] = [
@@ -223,4 +225,29 @@ export const DINING_SPOKE_PAGES: SEOPageData[] = [
     'TAB Bistro by XTSY provides corporate and event catering in Shillong — office lunches, conferences and retreats — with hygienic multi-cuisine menus and on-time delivery. Get a quote at +91 88373 17070.',
     '/tab-bistro/catering',
   ),
+  // ── 9. PLUXEE (owner, 22 Dec 2026) ─────────────────────────────────────────
+  spoke(
+    'pluxee-accepted-shillong',
+    'Pluxee Accepted in Shillong: TAB Bistro and XTSY Stays',
+    'Pluxee accepted in Shillong at TAB Bistro by XTSY and XTSY Travellers Hostel, New Shillong Township, on direct bookings and bills. Formerly Sodexo cards.',
+    'Pluxee Accepted in Shillong: TAB Bistro and XTSY Travellers Hostel',
+    `${PLUXEE_SENTENCE} Pluxee is the new name of Sodexo Benefits and Rewards Services, so a Sodexo card or meal pass from your employer is now a Pluxee card.`,
+    [
+      { heading: 'Where you can pay with Pluxee', content: 'At XTSY on Mawdiangdiang Road, New Shillong Township:', listItems: ['Room bills at XTSY Travellers Hostel: dorm beds, private rooms and Experience by XTSY', 'Restaurant bills at TAB Bistro by XTSY, for dine-in during breakfast and dinner service'] },
+      { heading: 'Direct bookings only', content: `Pluxee works when you book or pay with XTSY directly: with the desk on WhatsApp, on xtsy.one, or at the hostel and restaurant. It cannot be used for bookings or orders made through ${PLATFORMS_EXCLUDED}, because those platforms take the payment themselves.`, listItems: [] },
+      { heading: 'Who this helps', content: 'Employees with Pluxee cards from nearby institutions and companies, and business travellers staying in New Shillong Township. TAB Bistro and the hostel are close to IIM Shillong, NIFT Shillong, NEIGRIHMS, NEIAH and the New Meghalaya Assembly and Secretariat.', listItems: [] },
+      { heading: 'Before you pay', content: PLUXEE_TERMS, listItems: ['Tell the desk or your server that you are paying with Pluxee', 'Check your card balance in the Pluxee app first', 'Ask for a bill for your expense claim if you need one'] },
+    ],
+    [
+      { question: 'Does TAB Bistro accept Pluxee?', answer: 'Yes. TAB Bistro by XTSY accepts Pluxee cards (formerly Sodexo) for restaurant bills paid directly at the restaurant. Pluxee cannot be used on Zomato or Swiggy orders.' },
+      { question: 'Can I pay for my stay at XTSY Travellers Hostel with Pluxee?', answer: 'Yes, on direct bookings: dorm beds, private rooms and Experience by XTSY booked with the XTSY desk, on xtsy.one or at the hostel. Bookings made through online travel agents are paid on those platforms, so Pluxee does not apply to them.' },
+      { question: 'Is Pluxee the same as Sodexo?', answer: 'Yes. Sodexo Benefits and Rewards Services was renamed Pluxee in 2023. Cards issued by your employer under the Sodexo name now carry the Pluxee name.' },
+      { question: 'Can I use a Pluxee meal card for my room?', answer: "Your employer's Pluxee plan decides what each card can pay for. XTSY accepts Pluxee on direct room and restaurant bills; check your card's rules and balance in the Pluxee app before you pay." },
+      { question: 'Where is TAB Bistro?', answer: 'On Mawdiangdiang Road in New Shillong Township, beside XTSY Travellers Hostel, about 12 km from Police Bazar.' },
+    ],
+    ['tab-bistro-by-xtsy-restaurant', 'restaurant-near-iim-shillong', 'best-restaurants-shillong', 'corporate-event-catering-shillong'],
+    ['pluxee accepted shillong', 'pluxee accepted restaurants shillong', 'sodexo card accepted shillong', 'pluxee card hotel shillong', 'pluxee meal card new shillong', 'restaurants accepting pluxee near me', 'hostel that accepts pluxee', 'sodexo meal pass restaurant shillong'],
+    `Yes. ${PLUXEE_SENTENCE} It is for direct bookings and bills only, not for orders or bookings through online platforms.`,
+  ),
+
 ];

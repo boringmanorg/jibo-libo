@@ -92,7 +92,7 @@ const HostelBookingShillong = memo(() => {
     },
     {
       q: 'What payment methods are accepted?',
-      a: 'There is no payment integration on this site and no payment is taken when you send an enquiry. The XTSY desk confirms availability and tells you the applicable payment arrangements on WhatsApp.',
+      a: 'There is no payment integration on this site and no payment is taken when you send an enquiry. The XTSY desk confirms availability and tells you the applicable payment arrangements on WhatsApp. Pluxee cards (formerly Sodexo) are accepted on direct bookings, not on bookings made through online travel agents.',
     },
     {
       q: 'Can I cancel or modify my booking?',

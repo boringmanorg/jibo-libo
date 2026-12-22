@@ -4,6 +4,7 @@
  */
 import { DINE_IN_DISCOUNT, ID_DINE_IN_DISCOUNT, OFFER_SENTENCE, OFFER_TERMS } from '@/data/tabBistroOffer';
 import { waLink } from '@/components/v2/primitives';
+import { PLUXEE_PAGE, PLUXEE_SHORT } from '@/data/pluxee';
 
 /** TAB Bistro's own Google Business Profile short link (siteSchemas hasMap), review form. */
 const GOOGLE_REVIEW_URL = 'https://g.page/tabbistrobyxtsy/review';
@@ -21,6 +22,7 @@ export function DineInOffer({ className = '', compact = false }: { className?: s
           </p>
           {!compact && <p className="m-0 max-w-3xl text-[16px] leading-relaxed text-[#C8D6CC]">{OFFER_SENTENCE}</p>}
           <p className="m-0 text-[13px] leading-relaxed text-[#C8D6CC]">{OFFER_TERMS}</p>
+          <p className="m-0 text-[14px] font-bold"><a href={PLUXEE_PAGE} className="text-[#EAF0EA] underline underline-offset-2">{PLUXEE_SHORT}</a></p>
           {/* 21 Dec 2026: more Google reviews lift TAB Bistro in local results. */}
           {!compact && <p className="m-0 text-[14px] font-bold"><a href={GOOGLE_REVIEW_URL} target="_blank" rel="noopener" className="text-[#EAF0EA] underline underline-offset-2">Eaten with us? Review TAB Bistro on Google</a></p>}
         </div>

@@ -2,6 +2,7 @@
 import { BISTRO_GOOGLE_RATING, GOOGLE_RATING } from './brandFacts';
 import { priceRange } from './publicRates';
 import { BISTRO_BREAKFAST, BISTRO_EVENING } from './tabBistroHours';
+import { PAYMENT_ACCEPTED } from './pluxee';
 
 /** Owner-confirmed Google Maps pin for the gate of XTSY Travellers Hostel. */
 export const XTSY_MAPS_URL = 'https://maps.google.com/maps?cid=8608608996389917352';
@@ -29,7 +30,7 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   petsAllowed: true,
   smokingAllowed: true, // in private rooms only, never in dorms (owner, 21 Dec 2026)
   currenciesAccepted: "INR",
-  paymentAccepted: "Cash, UPI, Credit Card, Debit Card",
+  paymentAccepted: PAYMENT_ACCEPTED,
   areaServed: ["Shillong", "Meghalaya", "Northeast India"],
   amenityFeature: ["Free Wi-Fi", "On-site restaurant (TAB Bistro)", "Women-only dorm", "Lockers", "24/7 arrival support", "Pet friendly", "Parking", "Co-working desks", "Tour desk"].map((name) => ({ "@type": "LocationFeatureSpecification", name, value: true })),
   containsPlace: { "@id": "https://xtsy.one/tab-bistro#restaurant" },
@@ -92,6 +93,7 @@ export const RESTAURANT_SCHEMA: Record<string, unknown> = {
     closes,
   })),
   acceptsReservations: true,
+  paymentAccepted: PAYMENT_ACCEPTED,
   aggregateRating: {
     "@type": "AggregateRating",
     // TAB Bistro's own Google listing, never the hostel's (brandFacts.ts).
