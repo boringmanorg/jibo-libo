@@ -2,11 +2,11 @@
  {
   "route": "/",
   "status": 200,
-  "wallMs": 9339,
+  "wallMs": 9284,
   "ttfb": 156,
-  "fcp": 608,
+  "fcp": 600,
   "lcp": {
-   "t": 788,
+   "t": 748,
    "size": 85410,
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -15,7 +15,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 608,
+    "t": 600,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -23,7 +23,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 788,
+    "t": 748,
     "size": 85410,
     "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -35,7 +35,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2920,
+    "t": 2882,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",
@@ -85,7 +85,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-BA4qE_UR.js",
+    "url": "http://localhost:4174/assets/index-BQ_NiAIj.js",
     "type": "script",
     "bytes": 391969,
     "kb": 383
@@ -121,7 +121,7 @@
     "kb": 78
    },
    {
-    "url": "http://localhost:4174/assets/routes-CNLwVtCB.js",
+    "url": "http://localhost:4174/assets/routes-Co3Fvy6Y.js",
     "type": "script",
     "bytes": 44496,
     "kb": 43
@@ -145,7 +145,7 @@
     "kb": 32
    },
    {
-    "url": "http://localhost:4174/assets/rankedPageQuestions-DqfOV9vf.js",
+    "url": "http://localhost:4174/assets/rankedPageQuestions-C_f4bggr.js",
     "type": "script",
     "bytes": 28683,
     "kb": 28
@@ -161,11 +161,11 @@
  {
   "route": "/best-hostel-in-shillong",
   "status": 200,
-  "wallMs": 9109,
-  "ttfb": 307,
-  "fcp": 656,
+  "wallMs": 9115,
+  "ttfb": 314,
+  "fcp": 720,
   "lcp": {
-   "t": 656,
+   "t": 720,
    "size": 98427,
    "url": "",
    "tag": "P",
@@ -174,7 +174,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 656,
+    "t": 720,
     "size": 98427,
     "url": "",
     "tag": "P",
@@ -184,7 +184,7 @@
   ],
   "cls": 0,
   "shifts": [],
-  "requests": 73,
+  "requests": 71,
   "byType": {
    "document": {
     "n": 2,
@@ -195,8 +195,8 @@
     "kb": 23
    },
    "script": {
-    "n": 63,
-    "kb": 1410
+    "n": 61,
+    "kb": 1408
    },
    "stylesheet": {
     "n": 2,
@@ -209,7 +209,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-BA4qE_UR.js",
+    "url": "http://localhost:4174/assets/index-BQ_NiAIj.js",
     "type": "script",
     "bytes": 391969,
     "kb": 383
@@ -239,7 +239,7 @@
     "kb": 161
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-BbkL71-g.js",
+    "url": "http://localhost:4174/assets/HomeReviews-BsWO6lfD.js",
     "type": "script",
     "bytes": 161295,
     "kb": 158
@@ -263,7 +263,7 @@
     "kb": 33
    },
    {
-    "url": "http://localhost:4174/assets/rankedPageQuestions-DqfOV9vf.js",
+    "url": "http://localhost:4174/assets/rankedPageQuestions-C_f4bggr.js",
     "type": "script",
     "bytes": 28683,
     "kb": 28
@@ -285,11 +285,11 @@
  {
   "route": "/cheap-hostels-shillong",
   "status": 200,
-  "wallMs": 9119,
+  "wallMs": 9166,
   "ttfb": 308,
-  "fcp": 660,
+  "fcp": 672,
   "lcp": {
-   "t": 660,
+   "t": 672,
    "size": 58028,
    "url": "",
    "tag": "P",
@@ -298,7 +298,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 660,
+    "t": 672,
     "size": 58028,
     "url": "",
     "tag": "P",
@@ -310,7 +310,7 @@
   "shifts": [
    {
     "v": 0,
-    "t": 2877,
+    "t": 2930,
     "nodes": [
      "LI.flex items-center gap-1.5"
     ],
@@ -322,7 +322,7 @@
     ]
    }
   ],
-  "requests": 73,
+  "requests": 72,
   "byType": {
    "document": {
     "n": 2,
@@ -333,7 +333,7 @@
     "kb": 23
    },
    "script": {
-    "n": 62,
+    "n": 61,
     "kb": 1408
    },
    "font": {
@@ -347,7 +347,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-BA4qE_UR.js",
+    "url": "http://localhost:4174/assets/index-BQ_NiAIj.js",
     "type": "script",
     "bytes": 391969,
     "kb": 383
@@ -377,7 +377,7 @@
     "kb": 161
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-BbkL71-g.js",
+    "url": "http://localhost:4174/assets/HomeReviews-BsWO6lfD.js",
     "type": "script",
     "bytes": 161295,
     "kb": 158
@@ -401,7 +401,7 @@
     "kb": 33
    },
    {
-    "url": "http://localhost:4174/assets/rankedPageQuestions-DqfOV9vf.js",
+    "url": "http://localhost:4174/assets/rankedPageQuestions-C_f4bggr.js",
     "type": "script",
     "bytes": 28683,
     "kb": 28
@@ -423,11 +423,11 @@
  {
   "route": "/shillong-dormitory",
   "status": 200,
-  "wallMs": 9009,
-  "ttfb": 308,
-  "fcp": 616,
+  "wallMs": 9035,
+  "ttfb": 307,
+  "fcp": 628,
   "lcp": {
-   "t": 616,
+   "t": 628,
    "size": 92364,
    "url": "",
    "tag": "P",
@@ -436,7 +436,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 616,
+    "t": 628,
     "size": 92364,
     "url": "",
     "tag": "P",
@@ -448,7 +448,7 @@
   "shifts": [
    {
     "v": 0.0001,
-    "t": 2680,
+    "t": 2682,
     "nodes": [
      "#text."
     ],
@@ -502,7 +502,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-BA4qE_UR.js",
+    "url": "http://localhost:4174/assets/index-BQ_NiAIj.js",
     "type": "script",
     "bytes": 391969,
     "kb": 383
@@ -550,7 +550,7 @@
     "kb": 33
    },
    {
-    "url": "http://localhost:4174/assets/rankedPageQuestions-DqfOV9vf.js",
+    "url": "http://localhost:4174/assets/rankedPageQuestions-C_f4bggr.js",
     "type": "script",
     "bytes": 28683,
     "kb": 28
@@ -578,11 +578,11 @@
  {
   "route": "/xtsy-270",
   "status": 200,
-  "wallMs": 10742,
-  "ttfb": 313,
-  "fcp": 648,
+  "wallMs": 10787,
+  "ttfb": 307,
+  "fcp": 652,
   "lcp": {
-   "t": 648,
+   "t": 652,
    "size": 46170,
    "url": "",
    "tag": "H1",
@@ -591,7 +591,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 648,
+    "t": 652,
     "size": 46170,
     "url": "",
     "tag": "H1",
@@ -602,8 +602,8 @@
   "cls": 0.234,
   "shifts": [
    {
-    "v": 0.2278,
-    "t": 2917,
+    "v": 0.2279,
+    "t": 3207,
     "nodes": [
      "DIV.overflow-hidden relative mt-4 h-[280px] w-full sm:h-[580px]",
      "#text.",
@@ -628,7 +628,7 @@
    },
    {
     "v": 0.006,
-    "t": 3381,
+    "t": 3700,
     "nodes": [
      "#text.",
      "DIV.xt-in xt-d2 flex items-end gap-4",
@@ -646,11 +646,15 @@
     ]
    }
   ],
-  "requests": 95,
+  "requests": 93,
   "byType": {
    "document": {
     "n": 2,
     "kb": 172
+   },
+   "image": {
+    "n": 14,
+    "kb": 460
    },
    "script": {
     "n": 70,
@@ -663,19 +667,11 @@
    "stylesheet": {
     "n": 2,
     "kb": 171
-   },
-   "image": {
-    "n": 14,
-    "kb": 460
-   },
-   "other": {
-    "n": 2,
-    "kb": 0
    }
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-BA4qE_UR.js",
+    "url": "http://localhost:4174/assets/index-BQ_NiAIj.js",
     "type": "script",
     "bytes": 391969,
     "kb": 383
@@ -705,7 +701,7 @@
     "kb": 161
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-BbkL71-g.js",
+    "url": "http://localhost:4174/assets/HomeReviews-BsWO6lfD.js",
     "type": "script",
     "bytes": 161295,
     "kb": 158
@@ -751,11 +747,11 @@
  {
   "route": "https://xtsy.one/",
   "status": 200,
-  "wallMs": 9749,
-  "ttfb": 172,
-  "fcp": 608,
+  "wallMs": 9708,
+  "ttfb": 162,
+  "fcp": 636,
   "lcp": {
-   "t": 2312,
+   "t": 2276,
    "size": 85410,
    "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -764,7 +760,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 608,
+    "t": 636,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -772,7 +768,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 2312,
+    "t": 2276,
     "size": 85410,
     "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -784,7 +780,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2233,
+    "t": 2244,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",
@@ -805,7 +801,7 @@
     ]
    }
   ],
-  "requests": 84,
+  "requests": 83,
   "byType": {
    "document": {
     "n": 1,
@@ -830,10 +826,6 @@
    "stylesheet": {
     "n": 2,
     "kb": 171
-   },
-   "other": {
-    "n": 1,
-    "kb": 0
    }
   },
   "biggest": [

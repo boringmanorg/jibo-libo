@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-D7avy_aJ.js",
-      "totalBytes": 1130680,
-      "mappedBytes": 1130680,
+      "bundleName": ".output/public/assets/guidePageData-B5nOX79L.js",
+      "totalBytes": 1130948,
+      "mappedBytes": 1130948,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -87,7 +87,7 @@
           "size": 72032
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
-          "size": 28887
+          "size": 29155
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
           "size": 6782
