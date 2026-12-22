@@ -2,12 +2,12 @@
  {
   "url": "/",
   "status": 200,
-  "words": 2293,
+  "words": 2294,
   "findings": [],
   "seo": {
    "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
    "titleLen": 56,
-   "desc": "A pine-forest hostel in New Shillong Township, 4.7★ from 261 Google reviews: dorms, private rooms, a glass suite, a nightly bonfire and TAB Bistro on site.",
+   "desc": "A pine-forest hostel in New Shillong Township, 4.7★ from 267 Google reviews: dorms, private rooms, a glass suite, a nightly bonfire and TAB Bistro on site.",
    "descLen": 155,
    "canonical": "https://xtsy.one/",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -45,7 +45,7 @@
  {
   "url": "/about",
   "status": 200,
-  "words": 767,
+  "words": 770,
   "findings": [],
   "seo": {
    "title": "About XTSY — NEITA 2025-Nominated Hostel in Shillong",
@@ -130,7 +130,7 @@
  {
   "url": "/about/faq",
   "status": 200,
-  "words": 1555,
+  "words": 1748,
   "findings": [],
   "seo": {
    "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
@@ -157,8 +157,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 34,
-   "questionHeadings": 35,
+   "faqSchemaQuestions": 37,
+   "questionHeadings": 38,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -227,7 +227,7 @@
  {
   "url": "/about/pricing-cancellation-policy",
   "status": 200,
-  "words": 1099,
+  "words": 1126,
   "findings": [],
   "seo": {
    "title": "Pricing & Cancellation Policy | XTSY Shillong",
@@ -307,7 +307,7 @@
  {
   "url": "/about/safety-house-rules",
   "status": 200,
-  "words": 666,
+  "words": 680,
   "findings": [],
   "seo": {
    "title": "Hostel Safety & House Rules | XTSY",
@@ -360,7 +360,7 @@
  {
   "url": "/about/terms-of-service",
   "status": 200,
-  "words": 1523,
+  "words": 1562,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -1024,7 +1024,7 @@
  {
   "url": "/destinations/meghalaya",
   "status": 200,
-  "words": 1007,
+  "words": 1012,
   "findings": [],
   "seo": {
    "title": "Meghalaya Travel Guide — Places, Routes & Stays",
@@ -1482,8 +1482,8 @@
   "seo": {
    "title": "Nohkalikai Falls: India’s Tallest Plunge Waterfall (340 m)",
    "titleLen": 58,
-   "desc": "At 340 m, Nohkalikai is India’s tallest plunge waterfall, 53–55 km from Shillong. Entry, timings, the best viewpoint, and why not to go down to the pool alone.",
-   "descLen": 159,
+   "desc": "At 340 m, Nohkalikai is India’s tallest plunge waterfall, near Sohra. Entry, timings, the best viewpoint, and why not to go down to the pool alone.",
+   "descLen": 147,
    "canonical": "https://xtsy.one/destinations/meghalaya/cherrapunji/nohkalikai-falls",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -4137,7 +4137,7 @@
  {
   "url": "/expeditions/4x4/guwahati-to-shillong",
   "status": 200,
-  "words": 625,
+  "words": 624,
   "findings": [],
   "seo": {
    "title": "Guwahati to Shillong 4x4 Route | XTSY",
@@ -4167,7 +4167,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 1,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -4297,7 +4297,7 @@
  {
   "url": "/expeditions/motorbike/guwahati-to-shillong",
   "status": 200,
-  "words": 621,
+  "words": 620,
   "findings": [],
   "seo": {
    "title": "Guwahati to Shillong Motorbike Route | XTSY",
@@ -4327,7 +4327,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 1,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4773,
+  "words": 4312,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -4430,7 +4430,7 @@
     "Plan Shillong & Meghalaya."
    ],
    "ogImage": true,
-   "imgs": 35,
+   "imgs": 34,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -5473,7 +5473,7 @@
  {
   "url": "/guides/best-chinese-restaurant-in-shillong",
   "status": 200,
-  "words": 1285,
+  "words": 1328,
   "findings": [],
   "seo": {
    "title": "Indo-Chinese in Shillong: Chilli Chicken to Hakka Noodles",
@@ -5517,7 +5517,7 @@
  {
   "url": "/guides/best-family-trips-in-india",
   "status": 200,
-  "words": 1394,
+  "words": 1392,
   "findings": [],
   "seo": {
    "title": "Best Family Trips in India: 12 Places, Best Months",
@@ -5649,6 +5649,75 @@
   "info": []
  },
  {
+  "url": "/guides/best-time-to-visit-india",
+  "status": 200,
+  "words": 1703,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"REA’s analysis of CPCB data ranked it India’s cleanest city in August 2025. Book a stay Ask on WhatsApp The deta\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"t is consistently among the cleanest cities India monitors: ✓ August 2025: ranked India’s cleanest city, average P\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"g/m³ (CREA’s monthly snapshot of CPCB monitoring data) ✓ 25 November 2025: 5th cleanest city in India, AQI 17, \"Go\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \" quality: CREA Monthly Ambient Air Quality Snapshot for India, August 2025, as reported by Hub Network (8 Sep 2025)\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"ty Snapshot for India, August 2025, as reported by Hub Network (8 Sep 2025); CPCB/IQAir city rankings, 25 Nov 2025,\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"eported by Hub Network (8 Sep 2025); CPCB/IQAir city rankings, 25 Nov 2025, as reported by Adda247. Seasons: XTSY e\""
+   }
+  ],
+  "seo": {
+   "title": "Best Time to Visit India: Weather by Month and Where to Go",
+   "titleLen": 58,
+   "desc": "Best time to visit India, with the weather by month and where to go: winter plains, summer hills, the monsoon, and clean-air Shillong.",
+   "descLen": 134,
+   "canonical": "https://xtsy.one/guides/best-time-to-visit-india",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Best Time to Visit India, Month by Month"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 3,
+   "firstParagraphWords": 50,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/best-time-to-visit-meghalaya",
   "status": 200,
   "words": 1215,
@@ -5686,6 +5755,59 @@
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/best-time-to-visit-northeast-india",
+  "status": 200,
+  "words": 1423,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
+   }
+  ],
+  "seo": {
+   "title": "Best Time to Visit Northeast India: Month by Month",
+   "titleLen": 50,
+   "desc": "The best time to visit Northeast India is October to April. Month by month: festivals, Kaziranga’s season, snow at Tawang, and when Meghalaya’s waterfalls peak.",
+   "descLen": 160,
+   "canonical": "https://xtsy.one/guides/best-time-to-visit-northeast-india",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Best Time to Visit Northeast India"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 3,
+   "firstParagraphWords": 35,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
   },
   "info": []
  },
@@ -5736,7 +5858,7 @@
  {
   "url": "/guides/bhutan-trip-from-india",
   "status": 200,
-  "words": 1170,
+  "words": 1221,
   "findings": [],
   "seo": {
    "title": "Bhutan Trip from India: Permit, SDF ₹1,200 & Routes",
@@ -5780,7 +5902,7 @@
  {
   "url": "/guides/bike-trip-agartala",
   "status": 200,
-  "words": 1464,
+  "words": 1470,
   "findings": [],
   "seo": {
    "title": "Bike Trip Agartala 2026 — Route, Permits & Stays",
@@ -5824,7 +5946,7 @@
  {
   "url": "/guides/bike-trip-aizawl",
   "status": 200,
-  "words": 1496,
+  "words": 1502,
   "findings": [],
   "seo": {
    "title": "Bike Trip Aizawl 2026 — Route, Permits & Stays",
@@ -5868,7 +5990,7 @@
  {
   "url": "/guides/bike-trip-arunachal-pradesh",
   "status": 200,
-  "words": 1467,
+  "words": 1472,
   "findings": [],
   "seo": {
    "title": "Bike Trip Arunachal Pradesh 2026",
@@ -5912,7 +6034,7 @@
  {
   "url": "/guides/bike-trip-assam",
   "status": 200,
-  "words": 1421,
+  "words": 1427,
   "findings": [],
   "seo": {
    "title": "Bike Trip Assam 2026 — Route, Permits & Stays",
@@ -5956,7 +6078,7 @@
  {
   "url": "/guides/bike-trip-cherrapunji",
   "status": 200,
-  "words": 1519,
+  "words": 1525,
   "findings": [],
   "seo": {
    "title": "Bike Trip Cherrapunji 2026 — Route, Permits & Stays",
@@ -6000,7 +6122,7 @@
  {
   "url": "/guides/bike-trip-dawki",
   "status": 200,
-  "words": 1542,
+  "words": 1548,
   "findings": [],
   "seo": {
    "title": "Bike Trip Dawki 2026 — Route, Permits & Stays",
@@ -6044,7 +6166,7 @@
  {
   "url": "/guides/bike-trip-guwahati",
   "status": 200,
-  "words": 1504,
+  "words": 1510,
   "findings": [],
   "seo": {
    "title": "Bike Trip Guwahati 2026 — Route, Permits & Stays",
@@ -6088,7 +6210,7 @@
  {
   "url": "/guides/bike-trip-imphal",
   "status": 200,
-  "words": 1475,
+  "words": 1481,
   "findings": [],
   "seo": {
    "title": "Bike Trip Imphal 2026 — Route, Permits & Stays",
@@ -6132,7 +6254,7 @@
  {
   "url": "/guides/bike-trip-jowai",
   "status": 200,
-  "words": 1505,
+  "words": 1511,
   "findings": [],
   "seo": {
    "title": "Bike Trip Jowai 2026 — Route, Permits & Stays",
@@ -6176,7 +6298,7 @@
  {
   "url": "/guides/bike-trip-kaziranga",
   "status": 200,
-  "words": 1523,
+  "words": 1529,
   "findings": [],
   "seo": {
    "title": "Bike Trip Kaziranga 2026 — Route, Permits & Stays",
@@ -6220,7 +6342,7 @@
  {
   "url": "/guides/bike-trip-kohima",
   "status": 200,
-  "words": 1498,
+  "words": 1504,
   "findings": [],
   "seo": {
    "title": "Bike Trip Kohima 2026 — Route, Permits & Stays",
@@ -6264,7 +6386,7 @@
  {
   "url": "/guides/bike-trip-mawlynnong",
   "status": 200,
-  "words": 1537,
+  "words": 1543,
   "findings": [],
   "seo": {
    "title": "Bike Trip Mawlynnong 2026 — Route, Permits & Stays",
@@ -6308,7 +6430,7 @@
  {
   "url": "/guides/bike-trip-meghalaya",
   "status": 200,
-  "words": 1434,
+  "words": 1440,
   "findings": [],
   "seo": {
    "title": "Bike Trip Meghalaya 2026 — Route, Permits & Stays",
@@ -6352,7 +6474,7 @@
  {
   "url": "/guides/bike-trip-nongjrong",
   "status": 200,
-  "words": 1501,
+  "words": 1507,
   "findings": [],
   "seo": {
    "title": "Bike Trip Nongjrong 2026 — Route, Permits & Stays",
@@ -6396,7 +6518,7 @@
  {
   "url": "/guides/bike-trip-shillong",
   "status": 200,
-  "words": 1431,
+  "words": 1437,
   "findings": [],
   "seo": {
    "title": "Bike Trip Shillong 2026 — Route, Permits & Stays",
@@ -6440,7 +6562,7 @@
  {
   "url": "/guides/bike-trip-shnongpdeng",
   "status": 200,
-  "words": 1529,
+  "words": 1535,
   "findings": [],
   "seo": {
    "title": "Bike Trip Shnongpdeng 2026 — Route, Permits & Stays",
@@ -6484,7 +6606,7 @@
  {
   "url": "/guides/bike-trip-tawang",
   "status": 200,
-  "words": 1577,
+  "words": 1583,
   "findings": [],
   "seo": {
    "title": "Bike Trip Tawang 2026 — Route, Permits & Stays",
@@ -6528,7 +6650,7 @@
  {
   "url": "/guides/bike-trip-ziro",
   "status": 200,
-  "words": 1554,
+  "words": 1560,
   "findings": [],
   "seo": {
    "title": "Bike Trip Ziro 2026 — Route, Permits & Stays",
@@ -6616,7 +6738,7 @@
  {
   "url": "/guides/birthday-party-restaurant-shillong",
   "status": 200,
-  "words": 1093,
+  "words": 1132,
   "findings": [],
   "seo": {
    "title": "Birthday & Group Dinners in Shillong: 10% Off Dine-In",
@@ -6660,7 +6782,7 @@
  {
   "url": "/guides/biryani-in-shillong",
   "status": 200,
-  "words": 1128,
+  "words": 1169,
   "findings": [],
   "seo": {
    "title": "Biryani & Tandoor in Shillong: 10% Off Dine-In | TAB Bistro",
@@ -6704,7 +6826,7 @@
  {
   "url": "/guides/breakfast-in-shillong",
   "status": 200,
-  "words": 1107,
+  "words": 1149,
   "findings": [],
   "seo": {
    "title": "Breakfast in Shillong From 8:45 AM: Dosa, Parathas, 10% Off",
@@ -6748,7 +6870,7 @@
  {
   "url": "/guides/budget-stay-shillong",
   "status": 200,
-  "words": 1538,
+  "words": 1523,
   "findings": [],
   "seo": {
    "title": "Hostels & Dorm Beds in Shillong from ₹450 | XTSY",
@@ -6838,7 +6960,7 @@
  {
   "url": "/guides/cafes-in-shillong",
   "status": 200,
-  "words": 1307,
+  "words": 1353,
   "findings": [],
   "seo": {
    "title": "12 Best Cafés in Shillong (2026): Prices & One With 10% Off",
@@ -7145,191 +7267,15 @@
   "info": []
  },
  {
-  "url": "/guides/company-offsite-cherrapunji",
-  "status": 200,
-  "words": 1540,
-  "findings": [],
-  "seo": {
-   "title": "Company Offsite Cherrapunji 2026 – Custom Itineraries by…",
-   "titleLen": 57,
-   "desc": "Company Offsite packages in Cherrapunji for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 149,
-   "canonical": "https://xtsy.one/guides/company-offsite-cherrapunji",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Company Offsite in Cherrapunji — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/company-offsite-dawki",
-  "status": 200,
-  "words": 1564,
-  "findings": [],
-  "seo": {
-   "title": "Company Offsite Dawki 2026 – Custom Itineraries by XTSY",
-   "titleLen": 55,
-   "desc": "Company Offsite packages in Dawki for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 143,
-   "canonical": "https://xtsy.one/guides/company-offsite-dawki",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Company Offsite in Dawki — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/company-offsite-mawlynnong",
-  "status": 200,
-  "words": 1558,
-  "findings": [],
-  "seo": {
-   "title": "Company Offsite Mawlynnong 2026 – Custom Itineraries by XTSY",
-   "titleLen": 60,
-   "desc": "Company Offsite packages in Mawlynnong for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 148,
-   "canonical": "https://xtsy.one/guides/company-offsite-mawlynnong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Company Offsite in Mawlynnong — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/company-offsite-shillong",
-  "status": 200,
-  "words": 1453,
-  "findings": [],
-  "seo": {
-   "title": "Company Offsite Shillong 2026 – Custom Itineraries by XTSY",
-   "titleLen": 58,
-   "desc": "Company Offsite packages in Shillong for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 146,
-   "canonical": "https://xtsy.one/guides/company-offsite-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Company Offsite in Shillong — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/corporate-retreat-aizawl",
   "status": 200,
-  "words": 1494,
+  "words": 1518,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Aizawl 2026 – XTSY",
    "titleLen": 39,
-   "desc": "Plan a corporate retreat in Aizawl with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 143,
+   "desc": "Plan a corporate retreat in Aizawl with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 149,
    "canonical": "https://xtsy.one/guides/corporate-retreat-aizawl",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7357,7 +7303,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7367,13 +7313,13 @@
  {
   "url": "/guides/corporate-retreat-assam",
   "status": 200,
-  "words": 1329,
+  "words": 1353,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Assam 2026 – XTSY",
    "titleLen": 38,
-   "desc": "Plan a corporate retreat in Assam with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 142,
+   "desc": "Plan a corporate retreat in Assam with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 148,
    "canonical": "https://xtsy.one/guides/corporate-retreat-assam",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7401,7 +7347,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7411,13 +7357,13 @@
  {
   "url": "/guides/corporate-retreat-dawki",
   "status": 200,
-  "words": 1532,
+  "words": 1556,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Dawki 2026 – XTSY",
    "titleLen": 38,
-   "desc": "Plan a corporate retreat in Dawki with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 142,
+   "desc": "Plan a corporate retreat in Dawki with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 148,
    "canonical": "https://xtsy.one/guides/corporate-retreat-dawki",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7445,7 +7391,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7455,13 +7401,13 @@
  {
   "url": "/guides/corporate-retreat-guwahati",
   "status": 200,
-  "words": 1494,
+  "words": 1518,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Guwahati 2026 – XTSY",
    "titleLen": 41,
-   "desc": "Plan a corporate retreat in Guwahati with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 145,
+   "desc": "Plan a corporate retreat in Guwahati with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 151,
    "canonical": "https://xtsy.one/guides/corporate-retreat-guwahati",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7489,7 +7435,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7499,13 +7445,13 @@
  {
   "url": "/guides/corporate-retreat-jowai",
   "status": 200,
-  "words": 1494,
+  "words": 1518,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Jowai 2026 – XTSY",
    "titleLen": 38,
-   "desc": "Plan a corporate retreat in Jowai with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 142,
+   "desc": "Plan a corporate retreat in Jowai with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 148,
    "canonical": "https://xtsy.one/guides/corporate-retreat-jowai",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7533,7 +7479,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7543,13 +7489,13 @@
  {
   "url": "/guides/corporate-retreat-kaziranga",
   "status": 200,
-  "words": 1513,
+  "words": 1537,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Kaziranga 2026 – XTSY",
    "titleLen": 42,
-   "desc": "Plan a corporate retreat in Kaziranga with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 146,
+   "desc": "Plan a corporate retreat in Kaziranga with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 152,
    "canonical": "https://xtsy.one/guides/corporate-retreat-kaziranga",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7577,51 +7523,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/corporate-retreat-meghalaya",
-  "status": 200,
-  "words": 1342,
-  "findings": [],
-  "seo": {
-   "title": "Corporate Retreat in Meghalaya 2026 – XTSY",
-   "titleLen": 42,
-   "desc": "Plan a corporate retreat in Meghalaya with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 146,
-   "canonical": "https://xtsy.one/guides/corporate-retreat-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Corporate Retreat in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Article",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7631,13 +7533,13 @@
  {
   "url": "/guides/corporate-retreat-nongjrong",
   "status": 200,
-  "words": 1409,
+  "words": 1433,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Nongjrong 2026 – XTSY",
    "titleLen": 42,
-   "desc": "Plan a corporate retreat in Nongjrong with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 146,
+   "desc": "Plan a corporate retreat in Nongjrong with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 152,
    "canonical": "https://xtsy.one/guides/corporate-retreat-nongjrong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7665,7 +7567,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7719,13 +7621,13 @@
  {
   "url": "/guides/corporate-retreat-shnongpdeng",
   "status": 200,
-  "words": 1437,
+  "words": 1461,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Shnongpdeng 2026 – XTSY",
    "titleLen": 44,
-   "desc": "Plan a corporate retreat in Shnongpdeng with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 148,
+   "desc": "Plan a corporate retreat in Shnongpdeng with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 154,
    "canonical": "https://xtsy.one/guides/corporate-retreat-shnongpdeng",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7753,7 +7655,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7763,13 +7665,13 @@
  {
   "url": "/guides/corporate-retreat-tawang",
   "status": 200,
-  "words": 1564,
+  "words": 1588,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Tawang 2026 – XTSY",
    "titleLen": 39,
-   "desc": "Plan a corporate retreat in Tawang with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp +918837317070 for a quote.",
-   "descLen": 143,
+   "desc": "Plan a corporate retreat in Tawang with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp +918837317070 for a quote.",
+   "descLen": 149,
    "canonical": "https://xtsy.one/guides/corporate-retreat-tawang",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7797,7 +7699,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7984,98 +7886,6 @@
   "info": []
  },
  {
-  "url": "/guides/digital-nomad-stay-meghalaya",
-  "status": 200,
-  "words": 1442,
-  "findings": [],
-  "seo": {
-   "title": "Digital Nomad Stay in Meghalaya 2026 – Long-Stay by XTSY",
-   "titleLen": 56,
-   "desc": "Digital Nomad Stay stays in Meghalaya for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates.…",
-   "descLen": 157,
-   "canonical": "https://xtsy.one/guides/digital-nomad-stay-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Digital Nomad Stay in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 35,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/digital-nomad-stay-shillong",
-  "status": 200,
-  "words": 1444,
-  "findings": [],
-  "seo": {
-   "title": "Digital Nomad Stay in Shillong 2026 – Long-Stay by XTSY",
-   "titleLen": 55,
-   "desc": "Digital Nomad Stay stays in Shillong for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates.…",
-   "descLen": 156,
-   "canonical": "https://xtsy.one/guides/digital-nomad-stay-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Digital Nomad Stay in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 35,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/dorms-in-shillong",
   "status": 200,
   "words": 1475,
@@ -8124,7 +7934,7 @@
  {
   "url": "/guides/everest-base-camp-trek",
   "status": 200,
-  "words": 1059,
+  "words": 1053,
   "findings": [],
   "seo": {
    "title": "Everest Base Camp Trek: Route, Days, Altitude & Season",
@@ -8159,1414 +7969,6 @@
    "faqSchemaQuestions": 4,
    "questionHeadings": 2,
    "firstParagraphWords": 41,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-agartala",
-  "status": 200,
-  "words": 1463,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Agartala 2026 – Custom by XTSY",
-   "titleLen": 42,
-   "desc": "Custom family tour in Agartala: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 138,
-   "canonical": "https://xtsy.one/guides/family-tour-agartala",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Agartala"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-aizawl",
-  "status": 200,
-  "words": 1495,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Aizawl 2026 – Custom by XTSY",
-   "titleLen": 40,
-   "desc": "Custom family tour in Aizawl: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 136,
-   "canonical": "https://xtsy.one/guides/family-tour-aizawl",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Aizawl"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-assam",
-  "status": 200,
-  "words": 1420,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Assam 2026 – Custom by XTSY",
-   "titleLen": 39,
-   "desc": "Custom family tour in Assam: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 135,
-   "canonical": "https://xtsy.one/guides/family-tour-assam",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Assam"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-bomdila",
-  "status": 200,
-  "words": 1579,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Bomdila 2026 – Custom by XTSY",
-   "titleLen": 41,
-   "desc": "Custom family tour in Bomdila: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 137,
-   "canonical": "https://xtsy.one/guides/family-tour-bomdila",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Bomdila"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-champhai",
-  "status": 200,
-  "words": 1414,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Champhai 2026 – Custom by XTSY",
-   "titleLen": 42,
-   "desc": "Custom family tour in Champhai: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 138,
-   "canonical": "https://xtsy.one/guides/family-tour-champhai",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Champhai"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-cherrapunji",
-  "status": 200,
-  "words": 1519,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Cherrapunji 2026 – Custom by XTSY",
-   "titleLen": 45,
-   "desc": "Custom family tour in Cherrapunji: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 141,
-   "canonical": "https://xtsy.one/guides/family-tour-cherrapunji",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Cherrapunji"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-dawki",
-  "status": 200,
-  "words": 1542,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Dawki 2026 – Custom by XTSY",
-   "titleLen": 39,
-   "desc": "Custom family tour in Dawki: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 135,
-   "canonical": "https://xtsy.one/guides/family-tour-dawki",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Dawki"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-dzukou-valley",
-  "status": 200,
-  "words": 1505,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Dzukou Valley 2026 – Custom by XTSY",
-   "titleLen": 47,
-   "desc": "Custom family tour in Dzukou Valley: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 143,
-   "canonical": "https://xtsy.one/guides/family-tour-dzukou-valley",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Dzukou Valley"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-guwahati",
-  "status": 200,
-  "words": 1504,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Guwahati 2026 – Custom by XTSY",
-   "titleLen": 42,
-   "desc": "Custom family tour in Guwahati: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 138,
-   "canonical": "https://xtsy.one/guides/family-tour-guwahati",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Guwahati"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-haflong",
-  "status": 200,
-  "words": 1426,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Haflong 2026 – Custom by XTSY",
-   "titleLen": 41,
-   "desc": "Custom family tour in Haflong: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 137,
-   "canonical": "https://xtsy.one/guides/family-tour-haflong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Haflong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-imphal",
-  "status": 200,
-  "words": 1475,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Imphal 2026 – Custom by XTSY",
-   "titleLen": 40,
-   "desc": "Custom family tour in Imphal: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 136,
-   "canonical": "https://xtsy.one/guides/family-tour-imphal",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Imphal"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-itanagar",
-  "status": 200,
-  "words": 1447,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Itanagar 2026 – Custom by XTSY",
-   "titleLen": 42,
-   "desc": "Custom family tour in Itanagar: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 138,
-   "canonical": "https://xtsy.one/guides/family-tour-itanagar",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Itanagar"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-jorhat",
-  "status": 200,
-  "words": 1425,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Jorhat 2026 – Custom by XTSY",
-   "titleLen": 40,
-   "desc": "Custom family tour in Jorhat: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 136,
-   "canonical": "https://xtsy.one/guides/family-tour-jorhat",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Jorhat"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-jowai",
-  "status": 200,
-  "words": 1504,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Jowai 2026 – Custom by XTSY",
-   "titleLen": 39,
-   "desc": "Custom family tour in Jowai: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 135,
-   "canonical": "https://xtsy.one/guides/family-tour-jowai",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Jowai"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-kaziranga",
-  "status": 200,
-  "words": 1523,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Kaziranga 2026 – Custom by XTSY",
-   "titleLen": 43,
-   "desc": "Custom family tour in Kaziranga: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 139,
-   "canonical": "https://xtsy.one/guides/family-tour-kaziranga",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Kaziranga"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-kohima",
-  "status": 200,
-  "words": 1499,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Kohima 2026 – Custom by XTSY",
-   "titleLen": 40,
-   "desc": "Custom family tour in Kohima: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 136,
-   "canonical": "https://xtsy.one/guides/family-tour-kohima",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Kohima"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-loktak-lake",
-  "status": 200,
-  "words": 1491,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Loktak Lake 2026 – Custom by XTSY",
-   "titleLen": 45,
-   "desc": "Custom family tour in Loktak Lake: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 141,
-   "canonical": "https://xtsy.one/guides/family-tour-loktak-lake",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Loktak Lake"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-majuli",
-  "status": 200,
-  "words": 1502,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Majuli 2026 – Custom by XTSY",
-   "titleLen": 40,
-   "desc": "Custom family tour in Majuli: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 136,
-   "canonical": "https://xtsy.one/guides/family-tour-majuli",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Majuli"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-mawlynnong",
-  "status": 200,
-  "words": 1537,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Mawlynnong 2026 – Custom by XTSY",
-   "titleLen": 44,
-   "desc": "Custom family tour in Mawlynnong: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 140,
-   "canonical": "https://xtsy.one/guides/family-tour-mawlynnong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Mawlynnong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-mawsynram",
-  "status": 200,
-  "words": 1520,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Mawsynram 2026 – Custom by XTSY",
-   "titleLen": 43,
-   "desc": "Custom family tour in Mawsynram: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 139,
-   "canonical": "https://xtsy.one/guides/family-tour-mawsynram",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Mawsynram"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-meghalaya",
-  "status": 200,
-  "words": 1433,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Meghalaya 2026 – Custom by XTSY",
-   "titleLen": 43,
-   "desc": "Custom family tour in Meghalaya: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 139,
-   "canonical": "https://xtsy.one/guides/family-tour-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-mokokchung",
-  "status": 200,
-  "words": 1386,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Mokokchung 2026 – Custom by XTSY",
-   "titleLen": 44,
-   "desc": "Custom family tour in Mokokchung: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 140,
-   "canonical": "https://xtsy.one/guides/family-tour-mokokchung",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Mokokchung"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-nongjrong",
-  "status": 200,
-  "words": 1500,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Nongjrong 2026 – Custom by XTSY",
-   "titleLen": 43,
-   "desc": "Custom family tour in Nongjrong: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 139,
-   "canonical": "https://xtsy.one/guides/family-tour-nongjrong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Nongjrong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-pasighat",
-  "status": 200,
-  "words": 1447,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Pasighat 2026 – Custom by XTSY",
-   "titleLen": 42,
-   "desc": "Custom family tour in Pasighat: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 138,
-   "canonical": "https://xtsy.one/guides/family-tour-pasighat",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Pasighat"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-reiek",
-  "status": 200,
-  "words": 1414,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Reiek 2026 – Custom by XTSY",
-   "titleLen": 39,
-   "desc": "Custom family tour in Reiek: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 135,
-   "canonical": "https://xtsy.one/guides/family-tour-reiek",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Reiek"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-shillong",
-  "status": 200,
-  "words": 1431,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Shillong 2026 – Custom by XTSY",
-   "titleLen": 42,
-   "desc": "Custom family tour in Shillong: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 138,
-   "canonical": "https://xtsy.one/guides/family-tour-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-shnongpdeng",
-  "status": 200,
-  "words": 1528,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Shnongpdeng 2026 – Custom by XTSY",
-   "titleLen": 45,
-   "desc": "Custom family tour in Shnongpdeng: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 141,
-   "canonical": "https://xtsy.one/guides/family-tour-shnongpdeng",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Shnongpdeng"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-tawang",
-  "status": 200,
-  "words": 1579,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Tawang 2026 – Custom by XTSY",
-   "titleLen": 40,
-   "desc": "Custom family tour in Tawang: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 136,
-   "canonical": "https://xtsy.one/guides/family-tour-tawang",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Tawang"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-tezpur",
-  "status": 200,
-  "words": 1425,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Tezpur 2026 – Custom by XTSY",
-   "titleLen": 40,
-   "desc": "Custom family tour in Tezpur: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 136,
-   "canonical": "https://xtsy.one/guides/family-tour-tezpur",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Tezpur"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-tura",
-  "status": 200,
-  "words": 1531,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Tura 2026 – Custom by XTSY",
-   "titleLen": 38,
-   "desc": "Custom family tour in Tura: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 134,
-   "canonical": "https://xtsy.one/guides/family-tour-tura",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Tura"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-unakoti",
-  "status": 200,
-  "words": 1459,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Unakoti 2026 – Custom by XTSY",
-   "titleLen": 41,
-   "desc": "Custom family tour in Unakoti: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 137,
-   "canonical": "https://xtsy.one/guides/family-tour-unakoti",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Unakoti"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/family-tour-ziro",
-  "status": 200,
-  "words": 1556,
-  "findings": [],
-  "seo": {
-   "title": "Family Tour Ziro 2026 – Custom by XTSY",
-   "titleLen": 38,
-   "desc": "Custom family tour in Ziro: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 134,
-   "canonical": "https://xtsy.one/guides/family-tour-ziro",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Family Tour in Ziro"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11206,13 +9608,13 @@
  {
   "url": "/guides/honeymoon-package-meghalaya",
   "status": 200,
-  "words": 1430,
+  "words": 1410,
   "findings": [],
   "seo": {
    "title": "Honeymoon Package Meghalaya 2026 – Custom by XTSY",
    "titleLen": 49,
-   "desc": "Custom honeymoon package in Meghalaya: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 145,
+   "desc": "Custom honeymoon package in Meghalaya: the XTSY desk plans stays, transport and day trips for you. Get a quote on WhatsApp +918837317070.",
+   "descLen": 137,
    "canonical": "https://xtsy.one/guides/honeymoon-package-meghalaya",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -11240,7 +9642,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 30,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11250,13 +9652,13 @@
  {
   "url": "/guides/honeymoon-package-shillong",
   "status": 200,
-  "words": 1428,
+  "words": 1408,
   "findings": [],
   "seo": {
    "title": "Honeymoon Package Shillong 2026 – Custom by XTSY",
    "titleLen": 48,
-   "desc": "Custom honeymoon package in Shillong: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 144,
+   "desc": "Custom honeymoon package in Shillong: the XTSY desk plans stays, transport and day trips for you. Get a quote on WhatsApp +918837317070.",
+   "descLen": 136,
    "canonical": "https://xtsy.one/guides/honeymoon-package-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -11284,7 +9686,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 24,
+   "firstParagraphWords": 30,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11986,19 +10388,19 @@
  {
   "url": "/guides/hostels-in-shillong-compared",
   "status": 200,
-  "words": 1473,
+  "words": 1478,
   "findings": [
    {
     "rule": "rating:review count",
-    "detail": "201 (expected 261) — \"M / 10 AM. ✓ Ratings: XTSY: 4.7/5 on Google from 261 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 \""
+    "detail": "201 (expected 267) — \"M / 10 AM. ✓ Ratings: XTSY: 4.7/5 on Google from 267 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 \""
    },
    {
     "rule": "rating:review count",
-    "detail": "25 (expected 261) — \" Google from 261 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Group trips: XTSY: Megha\""
+    "detail": "25 (expected 267) — \" Google from 267 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Group trips: XTSY: Megha\""
    },
    {
     "rule": "policy:pets",
-    "detail": "SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Ask the desk. Zostel: 18+ o"
+    "detail": "SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Main guest 18+; children in"
    },
    {
     "rule": "policy:pets",
@@ -12434,7 +10836,7 @@
  {
   "url": "/guides/how-to-reach-shillong",
   "status": 200,
-  "words": 1455,
+  "words": 1456,
   "findings": [],
   "seo": {
    "title": "How to Reach Shillong — Flights, Trains, Buses & Taxis",
@@ -12469,6 +10871,209 @@
    "faqSchemaQuestions": 3,
    "questionHeadings": 3,
    "firstParagraphWords": 50,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/india-itinerary-2-weeks",
+  "status": 200,
+  "words": 1360,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"oad distances: OSRM. Shillong air: CREA snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\""
+   }
+  ],
+  "seo": {
+   "title": "India Itinerary 2 Weeks: Delhi, Meghalaya and the Northeast",
+   "titleLen": 59,
+   "desc": "India itinerary for 2 weeks beyond the usual circuit: Delhi and Agra, then Meghalaya’s root bridges and waterfalls, Kaziranga and Majuli.",
+   "descLen": 137,
+   "canonical": "https://xtsy.one/guides/india-itinerary-2-weeks",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "India in Two Weeks: Delhi, Meghalaya and the Northeast"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
+   "firstParagraphWords": 39,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/india-itinerary-3-weeks",
+  "status": 200,
+  "words": 1353,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
+   }
+  ],
+  "seo": {
+   "title": "India Itinerary 3 Weeks: Delhi, Meghalaya, Assam and Tawang",
+   "titleLen": 59,
+   "desc": "India itinerary for 3 weeks with the Northeast at its heart: Delhi and Agra, Meghalaya, Kaziranga, Majuli, then Tawang and Sela Pass.",
+   "descLen": 133,
+   "canonical": "https://xtsy.one/guides/india-itinerary-3-weeks",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "India in Three Weeks: Delhi to the Eastern Himalaya"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 3,
+   "firstParagraphWords": 28,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/india-to-nepal-by-road",
+  "status": 200,
+  "words": 1455,
+  "findings": [],
+  "seo": {
+   "title": "India to Nepal by Road: Border Crossings, Documents, Routes",
+   "titleLen": 59,
+   "desc": "India to Nepal by road: the main border crossings, where foreigners get a Nepal visa, documents Indians need, and the route from the Northeast.",
+   "descLen": 143,
+   "canonical": "https://xtsy.one/guides/india-to-nepal-by-road",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "India to Nepal by Road: Border Crossings"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 3,
+   "firstParagraphWords": 37,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/is-northeast-india-safe-for-tourists",
+  "status": 200,
+  "words": 1578,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"ents advise Official advice, as published: ✓ United States (16 June 2025): Manipur Level 4, do not travel; Northe\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"ources Advisories: US State Department India Travel Advisory (16 Jun 2025); UK FCDO India travel advice (updated 7\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
+   }
+  ],
+  "seo": {
+   "title": "Is Northeast India Safe for Tourists? 2026–27 Guide",
+   "titleLen": 51,
+   "desc": "Is Northeast India safe? What the US and UK advise state by state, why Manipur is the exception, and tips on roads, monsoon and women travellers.",
+   "descLen": 145,
+   "canonical": "https://xtsy.one/guides/is-northeast-india-safe-for-tourists",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Is Northeast India Safe for Tourists?"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 4,
+   "firstParagraphWords": 54,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12796,98 +11401,6 @@
   ]
  },
  {
-  "url": "/guides/long-stay-meghalaya",
-  "status": 200,
-  "words": 1436,
-  "findings": [],
-  "seo": {
-   "title": "Long Stay in Meghalaya 2026 – Long-Stay by XTSY",
-   "titleLen": 47,
-   "desc": "Long Stay stays in Meghalaya for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates. WhatsApp…",
-   "descLen": 157,
-   "canonical": "https://xtsy.one/guides/long-stay-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Long Stay in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 34,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/long-stay-shillong",
-  "status": 200,
-  "words": 1435,
-  "findings": [],
-  "seo": {
-   "title": "Long Stay in Shillong 2026 – Long-Stay by XTSY",
-   "titleLen": 46,
-   "desc": "Long Stay stays in Shillong for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates. WhatsApp…",
-   "descLen": 156,
-   "canonical": "https://xtsy.one/guides/long-stay-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Long Stay in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 34,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/long-weekends-2027-india-trips",
   "status": 200,
   "words": 1788,
@@ -13033,7 +11546,7 @@
  {
   "url": "/guides/luxury-stays-in-india",
   "status": 200,
-  "words": 995,
+  "words": 996,
   "findings": [],
   "seo": {
    "title": "Luxury Stays in India — Unique Experiences | XTSY",
@@ -14148,7 +12661,7 @@
  {
   "url": "/guides/meghalaya-road-trip-guide",
   "status": 200,
-  "words": 1513,
+  "words": 1512,
   "findings": [],
   "seo": {
    "title": "Meghalaya Road Trip Guide — Routes, Tips & Stops",
@@ -14624,98 +13137,6 @@
   "info": []
  },
  {
-  "url": "/guides/monthly-stay-meghalaya",
-  "status": 200,
-  "words": 1437,
-  "findings": [],
-  "seo": {
-   "title": "Monthly Stay in Meghalaya 2026 – Long-Stay by XTSY",
-   "titleLen": 50,
-   "desc": "Long stay Meghalaya: Monthly Stay stays in Meghalaya for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans,",
-   "descLen": 156,
-   "canonical": "https://xtsy.one/guides/monthly-stay-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Monthly Stay in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 34,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/monthly-stay-shillong",
-  "status": 200,
-  "words": 1437,
-  "findings": [],
-  "seo": {
-   "title": "Monthly Stay in Shillong 2026 – Long-Stay by XTSY",
-   "titleLen": 49,
-   "desc": "Long stay Shillong: Monthly Stay stays in Shillong for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans,",
-   "descLen": 154,
-   "canonical": "https://xtsy.one/guides/monthly-stay-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Monthly Stay in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 34,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/muktinath-yatra",
   "status": 200,
   "words": 1042,
@@ -14806,7 +13227,7 @@
  {
   "url": "/guides/nepal-trip-from-india",
   "status": 200,
-  "words": 1157,
+  "words": 1155,
   "findings": [],
   "seo": {
    "title": "Nepal Trip from India: Documents, Routes & Best Time",
@@ -15033,6 +13454,165 @@
   "info": []
  },
  {
+  "url": "/guides/northeast-india-itinerary-10-days",
+  "status": 200,
+  "words": 1491,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
+   }
+  ],
+  "seo": {
+   "title": "Northeast India Itinerary 10 Days: Meghalaya to Majuli",
+   "titleLen": 54,
+   "desc": "Northeast India itinerary, 10 days from Guwahati: Shillong, Cherrapunji, the root bridges, Dawki, Kaziranga and Majuli, with no permits needed.",
+   "descLen": 143,
+   "canonical": "https://xtsy.one/guides/northeast-india-itinerary-10-days",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Northeast India Itinerary: 10 Days"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 4,
+   "firstParagraphWords": 37,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/northeast-india-itinerary-2-weeks",
+  "status": 200,
+  "words": 1488,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
+   }
+  ],
+  "seo": {
+   "title": "Northeast India Itinerary 2 Weeks: Meghalaya, Assam, Tawang",
+   "titleLen": 59,
+   "desc": "Northeast India itinerary for 2 weeks: Meghalaya, Kaziranga, Tawang and Sela Pass, and Majuli, with permits, road times and the best months.",
+   "descLen": 140,
+   "canonical": "https://xtsy.one/guides/northeast-india-itinerary-2-weeks",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Northeast India Itinerary: 2 Weeks"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 3,
+   "firstParagraphWords": 36,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/northeast-india-travel-guide-for-first-timers",
+  "status": 200,
+  "words": 1577,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"aiver). Advisories: US State Department India Travel Advisory (16 Jun 2025); UK FCDO India travel advice (updated 7\""
+   }
+  ],
+  "seo": {
+   "title": "Northeast India Travel Guide for First-Timers",
+   "titleLen": 45,
+   "desc": "Northeast India travel guide for first-timers: where to start, which states need permits, getting around, when to go, and a first route.",
+   "descLen": 136,
+   "canonical": "https://xtsy.one/guides/northeast-india-travel-guide-for-first-timers",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Northeast India for First-Timers"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
+   "firstParagraphWords": 37,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/offbeat-meghalaya",
   "status": 200,
   "words": 1448,
@@ -15070,6 +13650,55 @@
    "faqSchemaQuestions": 3,
    "questionHeadings": 4,
    "firstParagraphWords": 49,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/offbeat-places-in-india-2027",
+  "status": 200,
+  "words": 1455,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
+   }
+  ],
+  "seo": {
+   "title": "Offbeat Places in India 2027: Northeast Hidden Gems",
+   "titleLen": 51,
+   "desc": "Offbeat places in India for 2027, Meghalaya and the Northeast first: Nongjrong, Shnongpdeng, Jakrem, Mechuka, Dzükou, Majuli, Unakoti, and trending Rupsi.",
+   "descLen": 154,
+   "canonical": "https://xtsy.one/guides/offbeat-places-in-india-2027",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Offbeat Places in India for 2027"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 3,
+   "firstParagraphWords": 44,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -15871,7 +14500,7 @@
  {
   "url": "/guides/places-to-visit-in-meghalaya",
   "status": 200,
-  "words": 1259,
+  "words": 1258,
   "findings": [],
   "seo": {
    "title": "Places to Visit in Meghalaya: 25 Spots Worth the Drive",
@@ -15903,10 +14532,54 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 3,
-   "firstParagraphWords": 60,
+   "firstParagraphWords": 59,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/pluxee-accepted-shillong",
+  "status": 200,
+  "words": 1358,
+  "findings": [],
+  "seo": {
+   "title": "Pluxee Accepted in Shillong: TAB Bistro and XTSY Stays",
+   "titleLen": 54,
+   "desc": "Pluxee accepted in Shillong at TAB Bistro by XTSY and XTSY Travellers Hostel, New Shillong Township, on direct bookings and bills. Formerly Sodexo cards.",
+   "descLen": 153,
+   "canonical": "https://xtsy.one/guides/pluxee-accepted-shillong",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Pluxee Accepted in Shillong: TAB Bistro and XTSY Travellers Hostel"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Restaurant",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 2,
+   "firstParagraphWords": 47,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
   },
   "info": []
  },
@@ -16001,7 +14674,7 @@
  {
   "url": "/guides/pre-wedding-shoot-meghalaya",
   "status": 200,
-  "words": 921,
+  "words": 923,
   "findings": [],
   "seo": {
    "title": "Pre-Wedding Shoot in Meghalaya — Best Locations 2026",
@@ -16045,7 +14718,7 @@
  {
   "url": "/guides/pre-wedding-shoot-venue-shillong",
   "status": 200,
-  "words": 1101,
+  "words": 1145,
   "findings": [],
   "seo": {
    "title": "Pre-Wedding Shoot Venue in Shillong | TAB Bistro",
@@ -16191,7 +14864,7 @@
  {
   "url": "/guides/pure-veg-restaurant-shillong",
   "status": 200,
-  "words": 1124,
+  "words": 1165,
   "findings": [],
   "seo": {
    "title": "Pure Veg & Vegetarian Food in Shillong: Where to Eat",
@@ -16233,101 +14906,9 @@
   "info": []
  },
  {
-  "url": "/guides/remote-work-stay-meghalaya",
-  "status": 200,
-  "words": 1441,
-  "findings": [],
-  "seo": {
-   "title": "Remote Work Stay in Meghalaya 2026 – Long-Stay by XTSY",
-   "titleLen": 54,
-   "desc": "Long stay Meghalaya: Remote Work Stay stays in Meghalaya for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly",
-   "descLen": 153,
-   "canonical": "https://xtsy.one/guides/remote-work-stay-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Remote Work Stay in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 35,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/remote-work-stay-shillong",
-  "status": 200,
-  "words": 1442,
-  "findings": [],
-  "seo": {
-   "title": "Remote Work Stay in Shillong 2026 – Long-Stay by XTSY",
-   "titleLen": 53,
-   "desc": "Long stay Shillong: Remote Work Stay stays in Shillong for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans,",
-   "descLen": 158,
-   "canonical": "https://xtsy.one/guides/remote-work-stay-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Remote Work Stay in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 35,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
-  "words": 1129,
+  "words": 1168,
   "findings": [],
   "seo": {
    "title": "Restaurant Near IIM Shillong: 3.1 km, 15% Off With Your ID",
@@ -16371,7 +14952,7 @@
  {
   "url": "/guides/restaurant-near-mlcu-shillong",
   "status": 200,
-  "words": 1125,
+  "words": 1167,
   "findings": [],
   "seo": {
    "title": "Restaurant Near MLCU: 9.6 km, 15% Off With Your ID",
@@ -16415,7 +14996,7 @@
  {
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
-  "words": 1129,
+  "words": 1168,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIAH: 1.2 km, 15% Off With Your ID",
@@ -16459,7 +15040,7 @@
  {
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
-  "words": 1128,
+  "words": 1167,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIGRIHMS: 2.2 km, 15% Off With Your ID",
@@ -16503,7 +15084,7 @@
  {
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
-  "words": 1145,
+  "words": 1184,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NIFT Shillong: 1.6 km, 15% Off With Your ID",
@@ -16547,7 +15128,7 @@
  {
   "url": "/guides/restaurants-in-new-shillong-township",
   "status": 200,
-  "words": 1143,
+  "words": 1187,
   "findings": [],
   "seo": {
    "title": "Restaurants in New Shillong Township: 10% Off Dine-In",
@@ -16582,94 +15163,6 @@
    "faqSchemaQuestions": 4,
    "questionHeadings": 2,
    "firstParagraphWords": 37,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/romantic-getaway-meghalaya",
-  "status": 200,
-  "words": 1422,
-  "findings": [],
-  "seo": {
-   "title": "Romantic Getaway Meghalaya 2026 – Custom by XTSY",
-   "titleLen": 48,
-   "desc": "Custom romantic getaway in Meghalaya: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 144,
-   "canonical": "https://xtsy.one/guides/romantic-getaway-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Romantic Getaway in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/romantic-getaway-shillong",
-  "status": 200,
-  "words": 1422,
-  "findings": [],
-  "seo": {
-   "title": "Romantic Getaway Shillong 2026 – Custom by XTSY",
-   "titleLen": 47,
-   "desc": "Custom romantic getaway in Shillong: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp +918837317070.",
-   "descLen": 143,
-   "canonical": "https://xtsy.one/guides/romantic-getaway-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Romantic Getaway in Shillong"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -17424,6 +15917,55 @@
   ]
  },
  {
+  "url": "/guides/safest-places-in-india-for-solo-female-travellers",
+  "status": 200,
+  "words": 1412,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"exists. Advisories: US State Department India Travel Advisory (16 Jun 2025); UK FCDO India travel advice (updated 7\""
+   }
+  ],
+  "seo": {
+   "title": "Safest Places in India for Solo Female Travellers: 10 Picks",
+   "titleLen": 59,
+   "desc": "Safest places in India for solo female travellers: Meghalaya first, then Kerala, Pondicherry, Rishikesh and Udaipur, with tips and women-only dorms.",
+   "descLen": 148,
+   "canonical": "https://xtsy.one/guides/safest-places-in-india-for-solo-female-travellers",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Places in India for Solo Female Travellers"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 3,
+   "firstParagraphWords": 42,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/scooty-rental-shillong",
   "status": 200,
   "words": 1153,
@@ -17567,7 +16109,7 @@
  {
   "url": "/guides/shillong-dormitory",
   "status": 200,
-  "words": 1400,
+  "words": 1816,
   "findings": [
    {
     "rule": "price:8-bed dorm",
@@ -17579,10 +16121,10 @@
    }
   ],
   "seo": {
-   "title": "Dormitory in Shillong: 4 Dorm Choices & Prices | XTSY",
-   "titleLen": 53,
-   "desc": "Dormitory in Shillong at XTSY: four mixed and women-only dorm choices in New Shillong Township. Compare per-bed rates, lockers and live availability online.",
-   "descLen": 156,
+   "title": "Dormitory in Shillong from ₹450 a Bed: Mixed & Women-Only",
+   "titleLen": 57,
+   "desc": "Four dorms in New Shillong Township: lockers, a women-only 4-bed dorm, a bonfire every night and TAB Bistro on site. Compare per-bed rates and live beds.",
+   "descLen": 153,
    "canonical": "https://xtsy.one/guides/shillong-dormitory",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -17610,8 +16152,8 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 6,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 8,
+   "questionHeadings": 9,
    "firstParagraphWords": 53,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -17765,7 +16307,7 @@
  {
   "url": "/guides/shillong-to-cherrapunji-road-trip",
   "status": 200,
-  "words": 1685,
+  "words": 1681,
   "findings": [],
   "seo": {
    "title": "Shillong to Cherrapunji: Distance, Stops & Best Route",
@@ -18706,358 +17248,6 @@
   "info": []
  },
  {
-  "url": "/guides/team-outing-cherrapunji",
-  "status": 200,
-  "words": 1540,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Cherrapunji 2026 – Custom Itineraries by XTSY",
-   "titleLen": 57,
-   "desc": "Team Outing packages in Cherrapunji for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 145,
-   "canonical": "https://xtsy.one/guides/team-outing-cherrapunji",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Cherrapunji — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/team-outing-dawki",
-  "status": 200,
-  "words": 1564,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Dawki 2026 – Custom Itineraries by XTSY",
-   "titleLen": 51,
-   "desc": "Team Outing packages in Dawki for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 139,
-   "canonical": "https://xtsy.one/guides/team-outing-dawki",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Dawki — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/team-outing-jowai",
-  "status": 200,
-  "words": 1526,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Jowai 2026 – Custom Itineraries by XTSY",
-   "titleLen": 51,
-   "desc": "Team Outing packages in Jowai for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 139,
-   "canonical": "https://xtsy.one/guides/team-outing-jowai",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Jowai — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/team-outing-mawlynnong",
-  "status": 200,
-  "words": 1558,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Mawlynnong 2026 – Custom Itineraries by XTSY",
-   "titleLen": 56,
-   "desc": "Team Outing packages in Mawlynnong for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 144,
-   "canonical": "https://xtsy.one/guides/team-outing-mawlynnong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Mawlynnong — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 4,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/team-outing-meghalaya",
-  "status": 200,
-  "words": 1453,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Meghalaya 2026 – Custom Itineraries by XTSY",
-   "titleLen": 55,
-   "desc": "Team Outing packages in Meghalaya for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 143,
-   "canonical": "https://xtsy.one/guides/team-outing-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Meghalaya — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/team-outing-nongjrong",
-  "status": 200,
-  "words": 1523,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Nongjrong 2026 – Custom Itineraries by XTSY",
-   "titleLen": 55,
-   "desc": "Team Outing packages in Nongjrong for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 143,
-   "canonical": "https://xtsy.one/guides/team-outing-nongjrong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Nongjrong — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/team-outing-shillong",
-  "status": 200,
-  "words": 1453,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Shillong 2026 – Custom Itineraries by XTSY",
-   "titleLen": 54,
-   "desc": "Team Outing packages in Shillong for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 142,
-   "canonical": "https://xtsy.one/guides/team-outing-shillong",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Shillong — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/team-outing-shnongpdeng",
-  "status": 200,
-  "words": 1555,
-  "findings": [],
-  "seo": {
-   "title": "Team Outing Shnongpdeng 2026 – Custom Itineraries by XTSY",
-   "titleLen": 57,
-   "desc": "Team Outing packages in Shnongpdeng for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp +918837317070.",
-   "descLen": 145,
-   "canonical": "https://xtsy.one/guides/team-outing-shnongpdeng",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Team Outing in Shnongpdeng — 2026"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 25,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
   "url": "/guides/thimphu-travel-guide",
   "status": 200,
   "words": 930,
@@ -19104,7 +17294,7 @@
  {
   "url": "/guides/things-to-do-in-meghalaya",
   "status": 200,
-  "words": 2192,
+  "words": 2193,
   "findings": [],
   "seo": {
    "title": "Things to Do in Meghalaya: 20 Ideas | XTSY",
@@ -19136,7 +17326,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 4,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 47,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -19421,7 +17611,7 @@
  {
   "url": "/guides/weekend-getaways-from-bangalore",
   "status": 200,
-  "words": 1240,
+  "words": 1230,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Bangalore: 8 Trips by Road",
@@ -19465,7 +17655,7 @@
  {
   "url": "/guides/weekend-getaways-from-chennai",
   "status": 200,
-  "words": 1238,
+  "words": 1230,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Chennai: 7 Trips by Road",
@@ -19509,7 +17699,7 @@
  {
   "url": "/guides/weekend-getaways-from-coimbatore",
   "status": 200,
-  "words": 1274,
+  "words": 1264,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Coimbatore: 7 Trips by Road",
@@ -19553,7 +17743,7 @@
  {
   "url": "/guides/weekend-getaways-from-delhi",
   "status": 200,
-  "words": 1242,
+  "words": 1229,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Delhi: 8 Trips by Road",
@@ -19597,7 +17787,7 @@
  {
   "url": "/guides/weekend-getaways-from-guwahati",
   "status": 200,
-  "words": 1429,
+  "words": 1424,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Guwahati: 7 Trips by Road",
@@ -19641,7 +17831,7 @@
  {
   "url": "/guides/weekend-getaways-from-hyderabad",
   "status": 200,
-  "words": 1222,
+  "words": 1213,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Hyderabad: 6 Trips by Road",
@@ -19685,7 +17875,7 @@
  {
   "url": "/guides/weekend-getaways-from-kolkata",
   "status": 200,
-  "words": 1235,
+  "words": 1229,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Kolkata: 7 Trips by Road",
@@ -19729,7 +17919,7 @@
  {
   "url": "/guides/weekend-getaways-from-mumbai",
   "status": 200,
-  "words": 1259,
+  "words": 1249,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Mumbai: 7 Trips by Road",
@@ -19815,9 +18005,58 @@
   "info": []
  },
  {
+  "url": "/guides/where-to-go-in-india-2027",
+  "status": 200,
+  "words": 1539,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\""
+   }
+  ],
+  "seo": {
+   "title": "Where to Go in India in 2027: Destination of the Year Picks",
+   "titleLen": 59,
+   "desc": "Travel + Leisure named India its Destination of the Year 2027. Where to go: their picks, the trending places of 2027, and Meghalaya and the Northeast.",
+   "descLen": 150,
+   "canonical": "https://xtsy.one/guides/where-to-go-in-india-2027",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Where to Go in India in 2027"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
+   "firstParagraphWords": 43,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/where-to-travel-in-india-right-now",
   "status": 200,
-  "words": 3001,
+  "words": 3009,
   "findings": [],
   "seo": {
    "title": "Where to Travel in India Right Now: This Month’s Best Picks",
@@ -19861,13 +18100,13 @@
  {
   "url": "/guides/wifi-stay-for-nomads-meghalaya",
   "status": 200,
-  "words": 1444,
+  "words": 1378,
   "findings": [],
   "seo": {
    "title": "Wifi Stay For Nomads in Meghalaya 2026 – Long-Stay by XTSY",
    "titleLen": 58,
-   "desc": "Long stay Meghalaya: Wifi Stay For Nomads stays in Meghalaya for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly",
-   "descLen": 157,
+   "desc": "Wifi Stay For Nomads in Meghalaya: long stays at XTSY Travellers Hostel, New Shillong Township, with Wi-Fi and weekly or monthly rates. WhatsApp +918837317070.",
+   "descLen": 159,
    "canonical": "https://xtsy.one/guides/wifi-stay-for-nomads-meghalaya",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19897,7 +18136,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 36,
+   "firstParagraphWords": 29,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -19907,13 +18146,13 @@
  {
   "url": "/guides/wifi-stay-for-nomads-shillong",
   "status": 200,
-  "words": 1445,
+  "words": 1378,
   "findings": [],
   "seo": {
    "title": "Wifi Stay For Nomads in Shillong 2026 – Long-Stay by XTSY",
    "titleLen": 57,
-   "desc": "Long stay Shillong: Wifi Stay For Nomads stays in Shillong for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly",
-   "descLen": 155,
+   "desc": "Wifi Stay For Nomads in Shillong: long stays at XTSY Travellers Hostel, New Shillong Township, with Wi-Fi and weekly or monthly rates. WhatsApp +918837317070.",
+   "descLen": 158,
    "canonical": "https://xtsy.one/guides/wifi-stay-for-nomads-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19943,53 +18182,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 3,
-   "firstParagraphWords": 36,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/workation-meghalaya",
-  "status": 200,
-  "words": 1439,
-  "findings": [],
-  "seo": {
-   "title": "Workation in Meghalaya 2026 – Long-Stay by XTSY",
-   "titleLen": 47,
-   "desc": "Workation stays in Meghalaya for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates. WhatsApp…",
-   "descLen": 157,
-   "canonical": "https://xtsy.one/guides/workation-meghalaya",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Workation in Meghalaya"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "Hostel",
-    "GeoCoordinates",
-    "Offer",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 8,
-   "questionHeadings": 3,
-   "firstParagraphWords": 33,
+   "firstParagraphWords": 29,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -19999,13 +18192,13 @@
  {
   "url": "/guides/workation-shillong",
   "status": 200,
-  "words": 1243,
+  "words": 1191,
   "findings": [],
   "seo": {
    "title": "Workation in Shillong 2026 – Long-Stay by XTSY",
    "titleLen": 46,
-   "desc": "Workation stays in Shillong for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates. WhatsApp…",
-   "descLen": 156,
+   "desc": "Workation in Shillong: long stays at XTSY Travellers Hostel, New Shillong Township, with Wi-Fi and weekly or monthly rates. WhatsApp +918837317070.",
+   "descLen": 147,
    "canonical": "https://xtsy.one/guides/workation-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20035,7 +18228,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 6,
-   "firstParagraphWords": 33,
+   "firstParagraphWords": 26,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -20089,7 +18282,7 @@
  {
   "url": "/stays",
   "status": 200,
-  "words": 747,
+  "words": 749,
   "findings": [
    {
     "rule": "seo:description > 160 chars",
@@ -20120,7 +18313,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 1,
-   "firstParagraphWords": 36,
+   "firstParagraphWords": 34,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20130,17 +18323,22 @@
  {
   "url": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "words": 2787,
-  "findings": [],
+  "words": 3024,
+  "findings": [
+   {
+    "rule": "aeo:no concise answer paragraph under H1",
+    "detail": "112"
+   }
+  ],
   "seo": {
-   "title": "XTSY Travellers Hostel Shillong: Dorms, Rooms & Booking",
-   "titleLen": 55,
-   "desc": "XTSY Travellers Hostel in New Shillong Township: mixed and women-only dorms, private rooms and a glass suite. See rates and check live availability online.",
-   "descLen": 155,
+   "title": "Best Hostel in Shillong: XTSY, 4.7★ from 267 Google Reviews",
+   "titleLen": 59,
+   "desc": "A pine-forest hostel in New Shillong: mixed and women-only dorms, groups of 20 or more, pets welcome, a bonfire every night and TAB Bistro on site.",
+   "descLen": 147,
    "canonical": "https://xtsy.one/stays/best-hostel-in-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "XTSY Travellers Hostel in Shillong"
+    "XTSY Travellers Hostel: a top-rated hostel in Shillong"
    ],
    "ogImage": true,
    "imgs": 43,
@@ -20166,9 +18364,9 @@
     "Answer",
     "BreadcrumbList"
    ],
-   "faqSchemaQuestions": 12,
+   "faqSchemaQuestions": 14,
    "questionHeadings": 6,
-   "firstParagraphWords": 68,
+   "firstParagraphWords": 112,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20197,13 +18395,17 @@
    {
     "rule": "info:check-out time seen",
     "detail": "11a"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
    }
   ]
  },
  {
   "url": "/stays/budget-hostels-shillong",
   "status": 200,
-  "words": 2521,
+  "words": 2699,
   "findings": [],
   "seo": {
    "title": "Hostel Beds in Shillong from ₹450 | XTSY",
@@ -20239,7 +18441,7 @@
     "Answer",
     "BreadcrumbList"
    ],
-   "faqSchemaQuestions": 13,
+   "faqSchemaQuestions": 15,
    "questionHeadings": 3,
    "firstParagraphWords": 50,
    "mentionsBrand": true,
@@ -20254,6 +18456,10 @@
    {
     "rule": "info:check-in time seen",
     "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
    },
    {
     "rule": "info:check-out time seen",
@@ -20308,7 +18514,7 @@
  {
   "url": "/stays/cherrapunji-homestay",
   "status": 200,
-  "words": 545,
+  "words": 1186,
   "findings": [
    {
     "rule": "schema:address",
@@ -20337,18 +18543,28 @@
     "ContactPoint",
     "WebPage",
     "LodgingBusiness",
+    "LocationFeatureSpecification",
     "FAQPage",
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
-   "questionHeadings": 3,
-   "firstParagraphWords": 21,
+   "faqSchemaQuestions": 12,
+   "questionHeadings": 13,
+   "firstParagraphWords": 27,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
   },
-  "info": []
+  "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
+   }
+  ]
  },
  {
   "url": "/stays/experience-by-xtsy",
@@ -20476,12 +18692,12 @@
  {
   "url": "/stays/hostel-near-me",
   "status": 200,
-  "words": 1512,
+  "words": 1510,
   "findings": [],
   "seo": {
    "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",
    "titleLen": 56,
-   "desc": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 261 Google reviews.",
+   "desc": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 267 Google reviews.",
    "descLen": 148,
    "canonical": "https://xtsy.one/stays/hostel-near-me",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -20691,7 +18907,7 @@
  {
   "url": "/tab-bistro",
   "status": 200,
-  "words": 2552,
+  "words": 2738,
   "findings": [
    {
     "rule": "placeholder:coming soon",
@@ -20699,10 +18915,10 @@
    }
   ],
   "seo": {
-   "title": "TAB Bistro, New Shillong: 10% Off Dine-In, 15% With Your ID",
-   "titleLen": 59,
-   "desc": "Tandoor, dum biriyani, Indo-Chinese and breakfast among the pines near IIM, NIFT and NEIGRIHMS. 10% off dine-in, 15% with a nearby student or staff ID.",
-   "descLen": 151,
+   "title": "TAB Bistro Shillong: Café & Restaurant near IIM, 10% Off",
+   "titleLen": 56,
+   "desc": "Breakfast, tandoor, biryani and Indo-Chinese among the pines near IIM, NIFT and NEIGRIHMS. 10% off dine-in, 15% with a nearby student or staff ID.",
+   "descLen": 146,
    "canonical": "https://xtsy.one/tab-bistro",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20731,8 +18947,8 @@
     "MenuItem",
     "Offer"
    ],
-   "faqSchemaQuestions": 12,
-   "questionHeadings": 14,
+   "faqSchemaQuestions": 13,
+   "questionHeadings": 15,
    "firstParagraphWords": 37,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20743,7 +18959,7 @@
  {
   "url": "/tab-bistro/catering",
   "status": 200,
-  "words": 604,
+  "words": 635,
   "findings": [],
   "seo": {
    "title": "Catering in Shillong by TAB Bistro: Buffets & Live Stations",
@@ -20779,7 +18995,7 @@
  {
   "url": "/tours",
   "status": 200,
-  "words": 3344,
+  "words": 3364,
   "findings": [],
   "seo": {
    "title": "Meghalaya, Northeast India & Beyond Tour Packages | XTSY",
@@ -23344,13 +21560,13 @@
  {
   "url": "/tours/tri-nation-himalayan-motorbike-expedition",
   "status": 200,
-  "words": 929,
+  "words": 1525,
   "findings": [],
   "seo": {
    "title": "Tri-Nation Himalayan Motorbike Expedition | XTSY Tours",
    "titleLen": 54,
-   "desc": "Experience the ultimate cross-border adventure on a Royal Enfield Himalayan through Northeast India, Nepal, and Bhutan.",
-   "descLen": 119,
+   "desc": "A 12–15 day Royal Enfield ride through Arunachal Pradesh and Nagaland, with border sightseeing at Bumla Pass on the India–China border and at the Bhutan gate",
+   "descLen": 157,
    "canonical": "https://xtsy.one/tours/tri-nation-himalayan-motorbike-expedition",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -23367,16 +21583,17 @@
     "PostalAddress",
     "ContactPoint",
     "TouristTrip",
+    "ItemList",
+    "ListItem",
     "Offer",
     "BreadcrumbList",
-    "ListItem",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -23524,7 +21741,7 @@
  {
   "url": "/tours/xtsy-solo-traveller-pass-meghalaya",
   "status": 200,
-  "words": 868,
+  "words": 1111,
   "findings": [],
   "seo": {
    "title": "XTSY Solo Traveller Pass — Meghalaya — 5 Days | XTSY",
@@ -23547,9 +21764,10 @@
     "PostalAddress",
     "ContactPoint",
     "TouristTrip",
+    "ItemList",
+    "ListItem",
     "Offer",
     "BreadcrumbList",
-    "ListItem",
     "FAQPage",
     "Question",
     "Answer",
@@ -23608,7 +21826,7 @@
  {
   "url": "/travel-guide/how-to-reach-meghalaya",
   "status": 200,
-  "words": 1238,
+  "words": 1243,
   "findings": [],
   "seo": {
    "title": "How to Reach Shillong: Fly to Guwahati or Shillong Airport?",
@@ -23650,7 +21868,7 @@
  {
   "url": "/travel-guide/meghalaya-for-international-tourists",
   "status": 200,
-  "words": 1105,
+  "words": 1106,
   "findings": [],
   "seo": {
    "title": "Do You Need a Passport for Meghalaya? Rules for Visitors",
