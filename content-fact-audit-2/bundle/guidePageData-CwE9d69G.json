@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-xDDn6fga.js",
-      "totalBytes": 1127071,
-      "mappedBytes": 1127071,
+      "bundleName": ".output/public/assets/guidePageData-CwE9d69G.js",
+      "totalBytes": 1127368,
+      "mappedBytes": 1127368,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -111,7 +111,7 @@
           "size": 10513
         },
         "../../../src/data/seoIndexPolicy.ts": {
-          "size": 300
+          "size": 597
         },
         "../../../src/data/seoPages.ts": {
           "size": 123073

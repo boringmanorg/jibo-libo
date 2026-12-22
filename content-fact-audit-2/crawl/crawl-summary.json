@@ -1,8 +1,8 @@
 {
  "site": "http://localhost:4174",
- "crawled": 545,
- "ok": 544,
- "sitemapUrls": 538,
+ "crawled": 489,
+ "ok": 488,
+ "sitemapUrls": 482,
  "broken": 0,
  "internalRedirects": 1,
  "orphans": 0,
@@ -10,7 +10,7 @@
   "0": 1,
   "1": 60,
   "2": 154,
-  "3": 329
+  "3": 273
  },
  "deepPages": [],
  "unreachableFromHome": 0,

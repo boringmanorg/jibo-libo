@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T22:03:01.444Z",
+ "checkedAt": "2026-12-22T05:33:23.664Z",
  "site": "http://localhost:4174",
  "sitemaps": [
   {
@@ -20,7 +20,7 @@
   {
    "sitemap": "https://xtsy.one/sitemap-tours.xml",
    "status": 200,
-   "urls": 53
+   "urls": 52
   },
   {
    "sitemap": "https://xtsy.one/sitemap-destinations.xml",
@@ -35,7 +35,7 @@
   {
    "sitemap": "https://xtsy.one/sitemap-programmatic.xml",
    "status": 200,
-   "urls": 71
+   "urls": 16
   },
   {
    "sitemap": "https://xtsy.one/sitemap-dining.xml",
@@ -53,16 +53,16 @@
    "urls": 2
   }
  ],
- "urlsChecked": 538,
- "healthy": 536,
+ "urlsChecked": 482,
+ "healthy": 480,
  "withIssues": 2,
  "byIssue": {
   "long title": 2
  },
- "medianMs": 59,
- "p95Ms": 124,
- "withStructuredData": 538,
- "withQuickAnswer": 370,
+ "medianMs": 39,
+ "p95Ms": 81,
+ "withStructuredData": 482,
+ "withQuickAnswer": 314,
  "extra": {
   "robots": 200,
   "llms": 200,
