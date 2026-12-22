@@ -12,6 +12,63 @@ export interface ItineraryDay {
 }
 
 export const tourItineraries: Record<number, ItineraryDay[]> = {
+  // ── ID 701: XTSY Solo Traveller Pass — Meghalaya (sample plan; the desk sets the final route) ──
+  701: [
+    {
+      day: "Day 1",
+      title: "Guwahati → New Shillong",
+      route: "About 3 hours by road from Guwahati airport",
+      activities: [
+        "Sample plan: your dates, pace and stops are set with the XTSY desk on WhatsApp",
+        "Pickup from Guwahati on request; stop at Umiam Lake on the way up",
+        "Check in at XTSY Travellers Hostel, New Shillong Township (dorm, female-only dorm or private room)",
+        "Meet other travellers at the evening bonfire for in-house guests"
+      ],
+      overnight: "XTSY Travellers Hostel, New Shillong"
+    },
+    {
+      day: "Day 2",
+      title: "Shillong with your local buddy",
+      route: "Shillong",
+      activities: [
+        "Ward's Lake and Police Bazar in central Shillong",
+        "Laitlum Canyons for the valley views (best on a clear afternoon)",
+        "Evening back at the hostel; TAB Bistro on site for dinner (paid separately)"
+      ],
+      overnight: "XTSY Travellers Hostel, New Shillong"
+    },
+    {
+      day: "Day 3",
+      title: "Shillong → Sohra (Cherrapunji)",
+      route: "About 54 km by road",
+      activities: [
+        "Nohkalikai Falls, India's tallest plunge waterfall",
+        "Mawsmai Cave and the Seven Sisters (Nohsngithiang) Falls viewpoint",
+        "Night in a stay from XTSY's accommodation network near Sohra"
+      ],
+      overnight: "Network stay near Sohra"
+    },
+    {
+      day: "Day 4",
+      title: "Sohra → Dawki side",
+      route: "Sohra → Mawlynnong → Dawki / Shnongpdeng",
+      activities: [
+        "Mawlynnong village on the way",
+        "The Umngot river at Dawki and Shnongpdeng, clearest from October to March",
+        "Night in a stay from XTSY's accommodation network near Dawki"
+      ],
+      overnight: "Network stay near Dawki"
+    },
+    {
+      day: "Day 5",
+      title: "Dawki → Shillong → Guwahati",
+      route: "Long road day",
+      activities: [
+        "Drive back via Shillong to Guwahati for your onward journey",
+        "Allow a full day; hill roads are slower after dark"
+      ],
+    },
+  ],
   // ── ID 202: Wilderness Survival Winter Camp (FROM PDF) ──
   202: [
     {

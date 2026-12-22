@@ -73,7 +73,7 @@ const REGIONAL_STAYS: StayLink[] = [
 export const STATE_CONTENT: Record<string, StateContent> = {
   meghalaya: {
     quickAnswer:
-      'Meghalaya is best visited between September and April, entered via Guwahati airport (GAU, ~100 km from Shillong), and is known for Nohkalikai Falls, the Umngot river at Dawki, living root bridges and Mawlynnong village. No permit is required for Indian travellers.',
+      'Meghalaya is best visited between September and April, entered via Guwahati airport (GAU, about 3 hours by road from Shillong), and is known for Nohkalikai Falls, the Umngot river at Dawki, living root bridges and Mawlynnong village. No permit is required for Indian travellers.',
     overview: [
       'Meghalaya — "the abode of clouds" — sits on a plateau above the Assam plains and holds the two rainiest inhabited places on earth, Mawsynram and Cherrapunji. The state splits into the Khasi, Jaintia and Garo hills, each with its own language, cuisine and matrilineal traditions.',
       'Most trips are built around Shillong as a base, with day runs to Cherrapunji for waterfalls and caves, Dawki and Shnongpdeng for the glass-clear Umngot river, and Mawlynnong and Nongriat for villages and living root bridges. A comfortable first trip is 4–6 days.',

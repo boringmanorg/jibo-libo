@@ -112,7 +112,7 @@ const HostelNearMe = memo(() => {
     },
     {
       q: 'Which is the closest hostel to Guwahati airport (GAU)?',
-      a: 'From GAU, XTSY Shillong is the closest verified backpacker hostel with a direct pickup service — 124 km, ~3 hours via NH6. Pre-book a shared cab (₹700/seat) or private sedan (₹3,500) at the time of booking.',
+      a: 'From GAU, XTSY Travellers Hostel in New Shillong offers a pickup service; the drive is about 3–3.5 hours via NH6. Pre-book a shared cab (₹700/seat) or private sedan (₹3,500) at the time of booking.',
     },
     {
       q: 'Is XTSY near Police Bazar?',

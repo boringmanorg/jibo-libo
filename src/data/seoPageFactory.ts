@@ -580,14 +580,14 @@ const eightFaqs = (
   intent: string,
   ctaLabel: string,
 ): SEOFaq[] => [
-  { question: `What does an XTSY ${intent} in ${scope} include?`, answer: `Curated stays, ground transport, local guides, key activities and 24/7 on-trip support across ${scope}. Custom itineraries built on WhatsApp ${WA}.` },
+  { question: `What does an XTSY ${intent} in ${scope} include?`, answer: `Stays, transport and day trips planned by the XTSY desk, with support on WhatsApp during the trip. What is included is listed in your quote; ask on WhatsApp ${WA}.` },
   { question: `How many people can join a ${intent} in ${scope}?`, answer: `Group size is quoted per trip. Send your numbers and dates on WhatsApp ${WA} and the XTSY desk confirms what partners can host in ${scope}.` },
   { question: `What is the best month for a ${intent} in ${scope}?`, answer: `October to April delivers the most reliable weather across Northeast India. Monsoon (Jun–Sep) is dramatic but plan buffer days for landslides on hill routes.` },
   { question: `How early should I book a ${intent} in ${scope}?`, answer: `Lock dates 4–8 weeks ahead in peak season (Oct–Mar). Off-season groups can confirm in 7–10 days. Last-minute bookings handled on WhatsApp.` },
   { question: `Are XTSY ${intent} packages customisable for ${scope}?`, answer: `Yes — every itinerary is rebuilt around your group size, dates, budget and pace. Send your brief on WhatsApp ${WA} for a quote.` },
   { question: `Do you handle inner-line permits for ${scope}?`, answer: regionFor(scope)?.permit ? `${regionFor(scope)!.state} needs this: ${regionFor(scope)!.permit} The XTSY desk helps with the application; share IDs well before travel.` : `Indian visitors do not need an inner-line permit for ${scope}. Foreign nationals should check current rules before travel.` },
-  { question: `What kind of stays does XTSY use for a ${intent} in ${scope}?`, answer: `A mix of vetted hostels, boutique homestays, glamping camps and 3-star hotels — chosen by group profile and route, and confirmed with you before you travel.` },
-  { question: `How do I confirm a ${intent} for ${scope}?`, answer: `Send your dates, group size and intent on WhatsApp ${WA}. We reply with a quote within an hour and ${ctaLabel.toLowerCase()} once confirmed.` },
+  { question: `What kind of stays does XTSY use for a ${intent} in ${scope}?`, answer: `Stays are booked through XTSY's accommodation network across Northeast India, chosen for your group and route and confirmed with you before you travel.` },
+  { question: `How do I confirm a ${intent} for ${scope}?`, answer: `Send your dates, group size and intent on WhatsApp ${WA}. The desk replies with a quote and will ${ctaLabel.toLowerCase()} once you confirm.` },
 ];
 
 const groupHighlightsSection = (scope: string, intent: string): SEOSection => {
@@ -611,14 +611,13 @@ const groupHighlightsSection = (scope: string, intent: string): SEOSection => {
 
 const corporateInclusionsSection = (scope: string): SEOSection => ({
   heading: `What's Included in a Corporate Retreat in ${scope}`,
-  content: `Standard XTSY corporate packages bundle accommodation, meeting space, F&B, ground transport and curated team experiences. AV and conference setup added on request.`,
+  content: `The XTSY desk quotes each corporate trip to your group: stays, transport and team days out. Meeting space and meals depend on the venue chosen and are confirmed in the quote.`,
   listItems: [
-    `Twin-share rooms with attached bath, hot water, stable business internet`,
-    `Conference / breakout space with projector and whiteboard`,
-    `Three meals + tea/coffee, vegetarian and Jain options`,
-    `Branded transport from Guwahati airport (GAU) onwards`,
-    `1–2 curated team-building experiences (caving, river day, root-bridge trek)`,
-    `Dedicated trip lead + bookkeeping invoice`,
+    `Stays booked through XTSY's accommodation network across Northeast India`,
+    `Transport from Guwahati or Shillong, quoted per route`,
+    `Team days out such as caves, river days and root-bridge walks`,
+    `Meeting space and meals confirmed per venue in the quote`,
+    `Single point of contact at the XTSY desk on WhatsApp`,
   ],
 });
 
@@ -641,26 +640,24 @@ const workationInclusionsSection = (scope: string): SEOSection => ({
 
 const workationLifeSection = (scope: string): SEOSection => ({
   heading: `What a Workation in ${scope} Is Really Like`,
-  content: `A workation in ${scope} blends focused remote-work days with weekends spent exploring Northeast India. Mornings are quiet and cool — ideal for deep work — while evenings open up to forest walks, bonfires and a community of other long-stay travellers. XTSY is built for nomads who want stable business internet and a proper desk without giving up the mountains outside the window.`,
+  content: `A workation in ${scope} blends focused remote-work days with weekends spent exploring Northeast India. Mornings are quiet and cool — ideal for deep work — while evenings open up to forest walks, bonfires and a community of other long-stay travellers. XTSY Travellers Hostel in New Shillong Township is the base, with Wi-Fi and space to work.`,
   listItems: [
     `Cool, low-distraction mornings perfect for deep work`,
-    `Power backup so calls and deadlines never drop`,
-    `Walkable to cafés, viewpoints and weekend trailheads`,
-    `Flexible weekly and monthly rates — stay 7 nights or 3 months`,
-    `Pet-friendly and solo-female-friendly long stays`,
+    `Weekly and monthly rates quoted on WhatsApp`,
+    `Pets welcome: cats and birds; dogs depending on breed and size`,
     `Easy weekend trips to waterfalls, living root bridges and lakes`,
   ],
 });
 
 const workationFaqs = (scope: string, intentLabel: string): SEOFaq[] => [
-  { question: `Is ${scope} good for a workation?`, answer: `Yes — ${scope} offers cool weather, low cost of living and calm surroundings that suit remote work. XTSY adds stable business internet, desks and quiet hours so you can work reliably. WhatsApp ${WA}.` },
-  { question: `Is the internet good enough for remote work in ${scope}?`, answer: `XTSY Travellers Hostel in New Shillong Township has stable business internet, so video calls and uploads stay steady through the day.` },
-  { question: `What are the monthly workation rates in ${scope}?`, answer: `Long-stay rates are billed weekly or monthly with no hidden fees and drop the longer you stay. Share your dates on WhatsApp ${WA} for live monthly pricing.` },
-  { question: `What is the minimum stay for a ${intentLabel} in ${scope}?`, answer: `Workation stays start from 7 nights, with discounted weekly and monthly rates for stays of a month or more. Flexible check-in and check-out on request.` },
-  { question: `Is there a dedicated workspace or quiet zone?`, answer: `Yes — workation guests get a desk in the co-working area and a quiet zone for focused work, with printing and scanning on site.` },
+  { question: `Is ${scope} good for a workation?`, answer: `Many remote workers like the cool weather and calm surroundings. XTSY Travellers Hostel in New Shillong Township has Wi-Fi and space to work, with quiet hours at night. WhatsApp ${WA}.` },
+  { question: `Is the internet good enough for remote work in ${scope}?`, answer: `XTSY Travellers Hostel in New Shillong Township has Wi-Fi for guests. If your work depends on heavy uploads, ask the desk about the connection before you book.` },
+  { question: `What are the monthly workation rates in ${scope}?`, answer: `Weekly and monthly rates are quoted on WhatsApp ${WA}. Share your dates and length of stay for a quote.` },
+  { question: `What is the minimum stay for a ${intentLabel} in ${scope}?`, answer: `Ask the desk on WhatsApp ${WA}: share your dates and the desk confirms availability and the weekly or monthly rate.` },
+  { question: `Is there a dedicated workspace or quiet zone?`, answer: `The hostel has space to work and quiet hours at night. Ask the desk on WhatsApp ${WA} what suits your work setup before booking.` },
   { question: `What is the best time for a workation in ${scope}?`, answer: `October to April is ideal — clear skies, cool days and great weekend exploring. Monsoon (Jun–Sep) is greener and more affordable, with reliable indoor work setups.` },
   { question: `Can digital nomads explore on weekends?`, answer: `Absolutely. ${scope} puts waterfalls, living root bridges, lakes and viewpoints within easy reach — XTSY can arrange weekend trips so you switch off fully between work weeks.` },
-  { question: `How do I book a ${intentLabel} in ${scope}?`, answer: `Send your dates and expected length of stay on WhatsApp ${WA}. We reply with availability and a weekly/monthly quote within an hour.` },
+  { question: `How do I book a ${intentLabel} in ${scope}?`, answer: `Send your dates and expected length of stay on WhatsApp ${WA}. The desk replies with availability and a weekly or monthly quote.` },
 ];
 
 
@@ -677,8 +674,8 @@ export function buildGroupTourPage(slug: string): SEOPageData {
   const scopeLabel = slugToLabel(scope);
   const intentLabel = slugToLabel(intent);
   const title = clamp(`${intentLabel} ${scopeLabel} ${YEAR} – Custom Itineraries by XTSY`, 35, 60);
-  const metaDescription = clamp(`${intentLabel} packages in ${scopeLabel} for groups of 6–60. Curated stays, transport, guides and 24/7 support. Get a quote on WhatsApp ${WA}.`, 130, 160);
-  const quickAnswer = clamp(`XTSY runs custom ${intentLabel.toLowerCase()} programmes in ${scopeLabel} for 6–60 people, covering stays, transport, permits and curated experiences end-to-end. Get a quote on WhatsApp ${WA}.`, 40, 240);
+  const metaDescription = clamp(`${intentLabel} in ${scopeLabel}: the XTSY desk plans custom group trips with stays, transport and day trips. Get a quote on WhatsApp ${WA}.`, 130, 160);
+  const quickAnswer = clamp(`The XTSY desk in New Shillong plans custom ${intentLabel.toLowerCase()} trips in ${scopeLabel}: stays from its accommodation network, transport and day trips. Get a quote on WhatsApp ${WA}.`, 40, 240);
 
   return buildPage({
     slug,
@@ -686,7 +683,7 @@ export function buildGroupTourPage(slug: string): SEOPageData {
     title,
     metaDescription,
     h1: `${intentLabel} in ${scopeLabel} — ${YEAR}`,
-    intro: `XTSY operates curated ${intentLabel.toLowerCase()} packages across ${scopeLabel} with on-ground operations in Shillong, Guwahati and Tawang. Every itinerary is rebuilt around your group size, dates and pace — stays, transport, permits and guides are handled in-house, not outsourced.`,
+    intro: `XTSY is based in New Shillong Township, Meghalaya. For a ${intentLabel.toLowerCase()} in ${scopeLabel}, the XTSY desk plans a custom trip around your group size, dates and pace, booking stays through its accommodation network across Northeast India. XTSY does not run fixed-departure group tours; every plan is quoted and confirmed on WhatsApp.`,
     sections: [
       groupHighlightsSection(scopeLabel, intent),
       thingsToDoSection(scope.split('-')[0]),
@@ -720,8 +717,8 @@ export function buildCorporateRetreatPage(slug: string): SEOPageData {
   const intentLabel = slugToLabel(intent);
   const durLabel = duration ? `${duration.replace('-', ' ')} ` : '';
   const title = clamp(`${durLabel}${intentLabel} in ${scopeLabel} ${YEAR} – XTSY`, 35, 60);
-  const metaDescription = clamp(`Plan a ${durLabel}${intentLabel.toLowerCase()} in ${scopeLabel} with XTSY: stays, conference space, transport, F&B and team experiences. WhatsApp ${WA} for a quote.`, 130, 160);
-  const quickAnswer = clamp(`XTSY plans ${durLabel}${intentLabel.toLowerCase()} programmes in ${scopeLabel} with conference space, twin-share stays, transport, F&B and curated team experiences. Get a quote on WhatsApp ${WA}.`, 40, 240);
+  const metaDescription = clamp(`Plan a ${durLabel}${intentLabel.toLowerCase()} in ${scopeLabel} with the XTSY desk: stays, transport and team day trips, quoted to your group. WhatsApp ${WA} for a quote.`, 130, 160);
+  const quickAnswer = clamp(`The XTSY desk plans ${durLabel}${intentLabel.toLowerCase()} trips in ${scopeLabel}: stays, transport and team day trips, quoted to your group size and dates. Get a quote on WhatsApp ${WA}.`, 40, 240);
 
   return buildPage({
     slug,
@@ -729,7 +726,7 @@ export function buildCorporateRetreatPage(slug: string): SEOPageData {
     title,
     metaDescription,
     h1: `${durLabel}${intentLabel} in ${scopeLabel}`,
-    intro: `XTSY designs ${intentLabel.toLowerCase()} programmes in ${scopeLabel} that combine productive offsite time with high-recall team experiences — caving, river days, root-bridge treks and Khasi cultural sessions. Conference space, AV and bookkeeping invoices included.`,
+    intro: `The XTSY desk in New Shillong Township plans ${intentLabel.toLowerCase()} trips in ${scopeLabel}, combining offsite time with team days out such as caves, river days and root-bridge walks. Stays are booked through XTSY's accommodation network; meeting space and meals are quoted per venue.`,
     sections: [
       corporateInclusionsSection(scopeLabel),
       groupHighlightsSection(scopeLabel, intent),
@@ -758,8 +755,8 @@ export function buildWorkationPage(slug: string): SEOPageData {
   const scopeLabel = slugToLabel(scope);
   const intentLabel = slugToLabel(intent);
   const title = clamp(`${intentLabel} in ${scopeLabel} ${YEAR} – Long-Stay by XTSY`, 35, 60);
-  const metaDescription = clamp(`${intentLabel} stays in ${scopeLabel} for remote workers and digital nomads. Stable business internet, breakfast on weekly and monthly plans, monthly rates. WhatsApp ${WA}.`, 130, 160);
-  const quickAnswer = clamp(`XTSY offers ${intentLabel.toLowerCase()} stays in ${scopeLabel} with stable business internet, breakfast from the TAB Bistro menu on weekly and monthly plans, and monthly rates for remote workers. WhatsApp ${WA} and we confirm availability.`, 40, 240);
+  const metaDescription = clamp(`${intentLabel} in ${scopeLabel}: long stays at XTSY Travellers Hostel, New Shillong Township, with Wi-Fi and weekly or monthly rates. WhatsApp ${WA}.`, 130, 160);
+  const quickAnswer = clamp(`For a ${intentLabel.toLowerCase()} in ${scopeLabel}, XTSY Travellers Hostel in New Shillong Township offers long stays with Wi-Fi and weekly or monthly rates quoted on WhatsApp ${WA}.`, 40, 240);
 
   return buildPage({
     slug,
@@ -767,7 +764,7 @@ export function buildWorkationPage(slug: string): SEOPageData {
     title,
     metaDescription,
     h1: `${intentLabel} in ${scopeLabel}`,
-    intro: `XTSY runs purpose-built ${intentLabel.toLowerCase()} stays in ${scopeLabel} for remote workers, founders and digital nomads. Stable business internet, desks, quiet hours and a community of long-stay guests — billed weekly or monthly with no hidden fees.`,
+    intro: `XTSY's own stay is XTSY Travellers Hostel in New Shillong Township, Meghalaya. Remote workers and digital nomads can book long stays there with Wi-Fi and space to work, and the XTSY desk quotes weekly or monthly rates on WhatsApp.`,
     sections: [
       workationInclusionsSection(scopeLabel),
       workationLifeSection(scopeLabel),
@@ -797,8 +794,8 @@ export function buildThemedTripPage(slug: string): SEOPageData {
   const scopeLabel = slugToLabel(scope);
   const intentLabel = slugToLabel(intent);
   const title = clamp(`${intentLabel} ${scopeLabel} ${YEAR} – Custom by XTSY`, 35, 60);
-  const metaDescription = clamp(`Custom ${intentLabel.toLowerCase()} in ${scopeLabel}: vetted stays, transport, guides and curated experiences. Quote in under an hour on WhatsApp ${WA}.`, 130, 160);
-  const quickAnswer = clamp(`XTSY plans custom ${intentLabel.toLowerCase()} itineraries in ${scopeLabel} with vetted stays, transport, guides and on-trip support. Quote in under an hour on WhatsApp ${WA}.`, 40, 240);
+  const metaDescription = clamp(`Custom ${intentLabel.toLowerCase()} in ${scopeLabel}: the XTSY desk plans stays, transport and day trips for you. Get a quote on WhatsApp ${WA}.`, 130, 160);
+  const quickAnswer = clamp(`The XTSY desk in New Shillong plans custom ${intentLabel.toLowerCase()} itineraries in ${scopeLabel}, with stays from its accommodation network, transport and on-trip WhatsApp support. Get a quote on WhatsApp ${WA}.`, 40, 240);
 
   return buildPage({
     slug,

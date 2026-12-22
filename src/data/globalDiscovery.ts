@@ -179,7 +179,7 @@ const firstTimers: Page = {
     src(`${SRC_PERMITS} ${SRC_ADVISORY}`),
   ],
   faqs: [
-    { question: 'Which Northeast state is best for a first visit?', answer: 'Meghalaya: no permit, about 100 km from Guwahati airport, and the most varied sights within a day’s drive.' },
+    { question: 'Which Northeast state is best for a first visit?', answer: 'Meghalaya: no permit, about 3 hours by road from Guwahati airport, and the most varied sights within a day’s drive.' },
     { question: 'Do Indians need a permit for Northeast India?', answer: 'Only for Arunachal Pradesh, Nagaland, Mizoram and Manipur (an Inner Line Permit, applied for online). Assam, Meghalaya and Tripura need none.' },
     { question: 'Can foreigners visit Northeast India?', answer: 'Yes. Assam, Meghalaya and Tripura need no extra permit. Arunachal Pradesh, Nagaland, Mizoram and Manipur need a Protected Area Permit, usually through a registered tour operator.' },
   ],
@@ -487,7 +487,7 @@ const soloWomen: Page = {
       'Use app cabs or taxis your stay arranges, especially at night',
       'Dress for the place: covered shoulders and knees at temples and in villages',
     ] },
-    { heading: 'In the Northeast', content: 'Meghalaya is the easiest start: no permits, and about 100 km from Guwahati airport. Read the advice for the region before planning further.', listItems: [], links: [{ to: g('is-northeast-india-safe-for-tourists'), label: 'Is Northeast India safe?' }, { to: g('best-solo-trips-in-india'), label: 'Best solo trips in India' }] },
+    { heading: 'In the Northeast', content: 'Meghalaya is the easiest start: no permits, and about 3 hours by road from Guwahati airport. Read the advice for the region before planning further.', listItems: [], links: [{ to: g('is-northeast-india-safe-for-tourists'), label: 'Is Northeast India safe?' }, { to: g('best-solo-trips-in-india'), label: 'Best solo trips in India' }] },
     PLAN,
     src('XTSY editorial; no official ranking of destination safety exists. ' + SRC_ADVISORY),
   ],

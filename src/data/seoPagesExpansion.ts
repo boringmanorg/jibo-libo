@@ -567,7 +567,7 @@ const destinationComboPages: SEOPageData[] = [
     'How to Reach Shillong 2026 — By Air, Road, Rail', 'Complete guide on how to reach Shillong. By flight, train, bus, taxi from Delhi, Kolkata, Guwahati. Transport options & costs by XTSY.',
     'How to Reach Shillong', 'Planning your journey to Shillong? Here\'s a comprehensive guide covering all transport options from major Indian cities — by air, rail, and road.',
     [
-      { heading: 'By Air', content: 'Nearest airports:', listItems: ['Shillong Airport (SHL): 30 km, limited flights', 'Guwahati Airport (GAU): 126 km, well-connected', 'Flights from Delhi, Kolkata, Mumbai to Guwahati', 'Then taxi/bus to Shillong (2.5-3 hrs)'] },
+      { heading: 'By Air', content: 'Nearest airports:', listItems: ['Shillong Airport (SHL): about 35 km, limited flights', 'Guwahati Airport (GAU): about 128 km, well-connected', 'Flights from Delhi, Kolkata, Mumbai to Guwahati', 'Then taxi/bus to Shillong (2.5-3 hrs)'] },
       { heading: 'By Train', content: 'Nearest railway station:', listItems: ['Guwahati Railway Station — well-connected', 'Trains from Delhi (28 hrs), Kolkata (18 hrs)', 'Then shared taxi to Shillong (₹500, 2.5 hrs)'] },
       { heading: 'By Road', content: 'Driving to Shillong:', listItems: ['From Guwahati: 98 km via NH6 (2.5 hrs)', 'From Siliguri: 430 km (10-12 hrs)', 'From Kolkata: 1,100 km (22-24 hrs)', 'Self-drive cars available from XTSY'] },
     ],
