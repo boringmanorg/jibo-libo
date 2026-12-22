@@ -890,6 +890,17 @@ const _soloAndBikeTours: TourPackage[] = [
     highlights: ["XTSY Travellers Hostel base in New Shillong", "Vetted stays from XTSY's accommodation network", "Local Buddy on the Road", "24/7 WhatsApp Support", "Female-only Dorm Option", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
     groupSize: "Solo (1 person)",
+    inclusions: [
+      "Nights at XTSY Travellers Hostel, New Shillong Township: dorm bed, female-only dorm or private room",
+      "Nights further out, for example near Cherrapunji or Dawki, in stays from XTSY's accommodation network",
+      "A local buddy on the road",
+      "The XTSY desk on WhatsApp 24/7 through the trip",
+    ],
+    exclusions: [
+      "Flights or trains to and from Guwahati",
+      "Meals and drinks unless your quote says otherwise",
+      "Entry tickets and personal expenses",
+    ],
     faqs: [
       { q: "Is the Solo Traveller Pass a group tour?", a: "No. It is planned for one traveller and runs on your dates. You can meet other travellers at the hostel and around the nightly bonfire, but you are not tied to a group." },
       { q: "Where do I stay?", a: "In New Shillong at XTSY Travellers Hostel, in a dorm bed or a private room (there is a female-only dorm). Nights further out, for example near Cherrapunji or Dawki, are in stays from XTSY's accommodation network, arranged by the desk." },
