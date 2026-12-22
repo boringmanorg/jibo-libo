@@ -36,7 +36,7 @@ const XTSY_STAYS: StayLink[] = [
     note: 'Mixed dorms from ₹450 per bed/night plus private rooms, in New Shillong Township.',
   },
   {
-    label: 'XTSY 270 — glamping & private stays',
+    label: 'Experience by XTSY — glass suite & private stays',
     href: '/stays/experience-by-xtsy',
     note: 'Valley-view glamping and premium rooms for couples and small groups.',
   },

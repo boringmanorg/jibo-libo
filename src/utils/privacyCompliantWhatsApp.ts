@@ -80,11 +80,11 @@ export const generateXTSY270Message = (params: {
   mobile: string;
   email: string;
 }): string => {
-  return `🏔️ *XTSY Experience by XTSY Inquiry* 🏔️
+  return `🏔️ *Experience by XTSY Inquiry* 🏔️
 
 Hi XTSY Team! ✨
 
-I'm interested in reserving the XTSY 270° - India's first panoramic glass house experience!
+I'm interested in reserving Experience by XTSY, the panoramic glass suite.
 
 👤 *My Details:*
 State: ${params.state}

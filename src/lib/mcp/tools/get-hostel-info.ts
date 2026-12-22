@@ -14,10 +14,10 @@ const HOSTEL_INFO = {
         "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe, 24/7 check-in.",
     },
     {
-      name: "Experience by XTSY (XTSY 270°)",
-      tagline: "India's Most Romantic Couple En-suite",
+      name: "Experience by XTSY",
+      tagline: "A panoramic glass suite for couples",
       about:
-        "A first-of-its-kind panoramic glass suite designed for stargazing, anniversaries and slow luxury — built and operated in Shillong.",
+        "A panoramic glass suite for couples, anniversaries and slow stays at XTSY Travellers Hostel, New Shillong Township. Sky views depend on the weather and are not guaranteed.",
     },
   ],
   awards: [
