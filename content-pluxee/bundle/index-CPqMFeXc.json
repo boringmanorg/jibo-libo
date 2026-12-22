@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-BQ_NiAIj.js",
-      "totalBytes": 391969,
-      "mappedBytes": 374939,
+      "bundleName": ".output/public/assets/index-CPqMFeXc.js",
+      "totalBytes": 392014,
+      "mappedBytes": 374984,
       "unmappedBytes": 16940,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 12846
+          "size": 12855
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -324,7 +324,7 @@
           "size": 1003
         },
         "../../../src/lib/analyticsSessionToken.ts": {
-          "size": 776
+          "size": 812
         },
         "../../../src/hooks/useEnhancedAnalytics.tsx": {
           "size": 4099

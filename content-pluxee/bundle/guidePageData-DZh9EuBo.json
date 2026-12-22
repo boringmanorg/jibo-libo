@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-B5nOX79L.js",
-      "totalBytes": 1130948,
-      "mappedBytes": 1130948,
+      "bundleName": ".output/public/assets/guidePageData-DZh9EuBo.js",
+      "totalBytes": 1130743,
+      "mappedBytes": 1130743,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -33,10 +33,10 @@
           "size": 26130
         },
         "../../../src/data/nepalBhutan.ts": {
-          "size": 30575
+          "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 80386
+          "size": 80405
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 56569
@@ -54,7 +54,7 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37119
+          "size": 37130
         },
         "../../../scripts/generate-seo-slugs.ts": {
           "size": 6325
@@ -114,7 +114,7 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 123073
+          "size": 123062
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 13722
