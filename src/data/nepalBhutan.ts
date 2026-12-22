@@ -18,7 +18,6 @@ export const NB_CHECKED = '10 Dec 2026';
 const WA = 'https://wa.me/918837317070?text=Hi%2C%20I%27d%20like%20help%20planning%20a%20Nepal%20or%20Bhutan%20trip';
 const NEPAL_TOUR = '/tours/nepal-himalayan-culture-trek-lite';
 const BHUTAN_TOUR = '/tours/bhutan-mindful-kingdom-journey';
-const TRI = '/tours/tri-nation-himalayan-motorbike-expedition';
 
 const NEPAL_DOCS = 'Indian citizens need no visa for Nepal. Carry an original Indian passport or Voter ID card; children carry a passport or birth certificate. Rules change, so confirm with the airline or the border post before you travel.';
 const BHUTAN_DOCS = 'Indian citizens need no visa for Bhutan. Carry an original Indian passport (valid at least six months) or Voter ID, and two passport photos; children under 18 carry a birth certificate in English or a passport and travel with a guardian. You get an entry permit on arrival, pay the Sustainable Development Fee of ₹1,200 per person per night (under-6s free, 6–12 half), and stay in hotels certified by Bhutan\'s Department of Tourism.';
@@ -50,7 +49,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
         'Pokhara: Phewa Lake, Sarangkot sunrise and the Annapurna views',
         'Annapurna Base Camp and the Annapurna Circuit treks',
       ] },
-      tours([NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite (7 days)'], [TRI, 'Tri-Nation Himalayan motorbike expedition (India, Nepal, Bhutan)']),
+      tours([NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite (7 days)']),
       { heading: 'Sources', content: `Embassy of India, Kathmandu; Wikipedia (Lumbini); route distances from OSRM. Checked ${NB_CHECKED}.`, listItems: [] },
     ],
     faqs: [
@@ -109,7 +108,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
       { heading: 'Fitness and altitude', content: 'No climbing skills are needed, but you walk 5–7 hours a day for nearly two weeks at high altitude. Altitude sickness is the main risk: follow the rest days, climb slowly, drink water and turn back if symptoms worsen.', listItems: [] },
       { heading: 'Permits and documents', content: `${NEPAL_DOCS} The trek needs a Sagarmatha National Park entry permit and the local Khumbu area permit; a registered trekking agency or guide arranges them.`, listItems: [] },
       { heading: 'When to go', content: 'March–May and October–November. Lukla flights are often delayed by weather, so keep a spare day or two at the end.', listItems: [] },
-      tours([TRI, 'Tri-Nation Himalayan motorbike expedition'], [NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite, for a gentler first trip']),
+      tours([NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite, for a gentler first trip']),
       { heading: 'Sources', content: `Wikipedia (Everest base camps). Checked ${NB_CHECKED}.`, listItems: [] },
     ],
     faqs: [
@@ -256,7 +255,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
         'Paro and Tiger\'s Nest (Paro Taktsang) monastery',
         'Punakha: Punakha Dzong and the Dochula pass on the way',
       ] },
-      tours([BHUTAN_TOUR, 'Bhutan Mindful Kingdom Journey (Paro, Thimphu and Punakha, 6 days)'], [TRI, 'Tri-Nation Himalayan motorbike expedition']),
+      tours([BHUTAN_TOUR, 'Bhutan Mindful Kingdom Journey (Paro, Thimphu and Punakha, 6 days)']),
       { heading: 'Sources', content: `Consulate General of India, Phuentsholing: Guidelines for Indians visiting Bhutan; Embassy of India, Thimphu: travel information for Indians (checked 22 Dec 2026); Wikipedia (Visa policy of Bhutan); road distances from OSRM. Checked ${NB_CHECKED}.`, listItems: [] },
     ],
     faqs: [

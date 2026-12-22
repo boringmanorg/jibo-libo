@@ -12,6 +12,23 @@ export interface ItineraryDay {
 }
 
 export const tourItineraries: Record<number, ItineraryDay[]> = {
+  // ── ID 500: Tri-Nation Himalayan Motorbike Expedition (owner route, 22 Dec 2026; order may change with passes and permits) ──
+  500: [
+    { day: "Day 1", title: "Arrive in Guwahati", route: "Guwahati", activities: ["Arrive by air or rail", "Bike handover, fit check and riding briefing", "Permit documents checked by the road captain"], overnight: "Guwahati" },
+    { day: "Day 2", title: "Guwahati → Bhutan border → Tezpur", route: "Guwahati → Darranga (Samdrup Jongkhar gate) → Tezpur", activities: ["Ride to the Assam–Bhutan border at Darranga", "Border sightseeing at the Samdrup Jongkhar gate (entry into Bhutan is not part of the ride)", "Continue east to Tezpur on the Brahmaputra"], overnight: "Tezpur" },
+    { day: "Day 3", title: "Tezpur → Dirang", route: "Tezpur → Bhalukpong → Bomdila → Dirang", activities: ["Arunachal Inner Line Permit check at Bhalukpong", "Climb through Bomdila to the Dirang valley"], overnight: "Dirang" },
+    { day: "Day 4", title: "Dirang → Sela Pass → Tawang", route: "Dirang → Sela Pass (about 13,700 ft) → Jaswantgarh → Tawang", activities: ["Sela Pass and Sela Lake", "Jaswantgarh war memorial", "Arrive in Tawang; apply for the Bumla clearance"], overnight: "Tawang" },
+    { day: "Day 5", title: "Tawang", route: "Tawang", activities: ["Tawang Monastery", "Tawang War Memorial", "Rest day for the altitude"], overnight: "Tawang" },
+    { day: "Day 6", title: "Bumla Pass: India–China border", route: "Tawang → Bumla Pass (about 15,000 ft, 37 km) → Tawang", activities: ["Border sightseeing at Bumla Pass with the Army clearance", "Sangestar (Madhuri) Lake if the clearance covers it", "Back to Tawang; if Bumla is closed, sights around Tawang instead"], overnight: "Tawang" },
+    { day: "Day 7", title: "Tawang → Dirang", route: "Tawang → Sela Pass → Dirang", activities: ["Ride back over Sela", "Evening in the Dirang valley"], overnight: "Dirang" },
+    { day: "Day 8", title: "Dirang → Tezpur", route: "Dirang → Bomdila → Bhalukpong → Tezpur", activities: ["Descend to the plains of Assam"], overnight: "Tezpur" },
+    { day: "Day 9", title: "Tezpur → Jorhat", route: "Tezpur → Kaziranga → Jorhat", activities: ["Ride east along the Kaziranga highway"], overnight: "Jorhat" },
+    { day: "Day 10", title: "Jorhat → Mokokchung", route: "Jorhat → Mokokchung", activities: ["Nagaland Inner Line Permit check on entry", "Ao Naga hill town of Mokokchung"], overnight: "Mokokchung" },
+    { day: "Day 11", title: "Mokokchung → Kohima", route: "Mokokchung → Kohima", activities: ["Long hill ride to Kohima"], overnight: "Kohima" },
+    { day: "Day 12", title: "Kohima and Khonoma", route: "Kohima → Khonoma → Kohima", activities: ["Kohima War Cemetery", "Khonoma village", "Option: walk to the Dzukou Valley viewpoint if time and weather allow"], overnight: "Kohima" },
+    { day: "Day 13", title: "Kohima → Dimapur", route: "Kohima → Dimapur", activities: ["Short ride down to Dimapur", "Spare day for weather or closed passes"], overnight: "Dimapur" },
+    { day: "Day 14", title: "Dimapur → Guwahati", route: "Dimapur → Guwahati", activities: ["Ride back to Guwahati", "Bike return and goodbye"] },
+  ],
   // ── ID 701: XTSY Solo Traveller Pass — Meghalaya (sample plan; the desk sets the final route) ──
   701: [
     {
