@@ -121,7 +121,7 @@ export const TermsOfService: React.FC = () => {
                 <li>Bookings are made on the XTSY booking page, run for XTSY by ZimmerStack</li>
                 <li>You pay at the hotel. For bookings of {FULL_PAYMENT_LIMIT} or less in total, the property may collect the full amount; above {FULL_PAYMENT_LIMIT}, it may collect a {HOSTEL_POLICIES.advanceAbove} advance to confirm the booking, and the rest is paid at the hotel</li>
                 <li>The booking amount and all advance payments are strictly non-refundable</li>
-                <li>We accept major credit/debit cards, UPI, and net banking</li>
+                <li>We accept major credit/debit cards, UPI, and net banking, and Pluxee (formerly Sodexo) cards on direct bookings and TAB Bistro bills (not on bookings or orders made through online platforms)</li>
               </ul>
             </section>
 

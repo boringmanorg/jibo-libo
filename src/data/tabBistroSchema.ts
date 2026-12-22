@@ -1,6 +1,7 @@
 import { menuSections } from "./tabBistroMenu";
 import { BISTRO_COVER } from "./bistroCover";
 import { BISTRO_BREAKFAST, BISTRO_EVENING } from "./tabBistroHours";
+import { PAYMENT_ACCEPTED } from './pluxee';
 
 /**
  * Structured-data helpers for TAB Bistro by XTSY.
@@ -99,6 +100,7 @@ export function buildRestaurantSchema(opts: {
     servesCuisine: TAB_BISTRO_CUISINES,
     priceRange: "₹₹",
     acceptsReservations: "True",
+    paymentAccepted: PAYMENT_ACCEPTED,
     address: {
       "@type": "PostalAddress",
       streetAddress: "Mawdiangdiang Road, New Shillong Township",

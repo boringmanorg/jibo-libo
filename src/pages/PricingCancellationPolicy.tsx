@@ -251,6 +251,7 @@ export const PricingCancellationPolicy: React.FC = () => {
                 <li><strong>Net Banking:</strong> All major Indian banks</li>
                 <li><strong>Wallets:</strong> Paytm Wallet, PhonePe Wallet</li>
                 <li><strong>EMI:</strong> Available on select cards (subject to bank terms)</li>
+                <li><strong>Pluxee (formerly Sodexo):</strong> accepted for room and TAB Bistro bills on direct bookings only, not on bookings or orders made through online travel agents, Zomato or Swiggy</li>
               </ul>
               <p className="mt-4 text-foreground/80">
                 All payments are processed through RBI-compliant, PCI-DSS certified payment gateways.
