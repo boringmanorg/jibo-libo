@@ -709,7 +709,7 @@ const guidePages: SEOPageData[] = [
 
   guide('how-to-reach-shillong', 'How to Reach Shillong — Flights, Trains, Buses & Taxis', 'Complete guide on how to reach Shillong from anywhere in India. Flight routes, train options, bus services, taxi booking & travel tips.', 'How to Reach Shillong — Complete Transport Guide', 'Planning to visit Shillong? Here\'s everything you need to know about reaching Meghalaya\'s capital, whether you\'re coming from Delhi, Kolkata, Mumbai, or nearby Guwahati.',
     [
-      { heading: 'By Air', content: 'Flight options to reach Shillong:', listItems: ['Nearest major airport: LGBI Airport, Guwahati (124 km)', 'Shillong Airport (Umroi) — limited flights from Kolkata', 'Helicopter service: Guwahati to Shillong (30 min)', 'Airlines: IndiGo, SpiceJet, Air India from major cities'] },
+      { heading: 'By Air', content: 'Flight options to reach Shillong:', listItems: ['Nearest major airport: LGBI Airport, Guwahati (about 128 km)', 'Shillong Airport (Umroi) — limited flights from Kolkata', 'Helicopter service: Guwahati to Shillong (30 min)', 'Airlines: IndiGo, SpiceJet, Air India from major cities'] },
       { heading: 'By Road from Guwahati', content: 'Most common route:', listItems: ['Distance: 100 km via NH6', 'Shared Sumo/Taxi: ₹500/person (3 hours)', 'Private Taxi: ₹3,000-3,500 (2.5 hours)', 'XTSY Airport Pickup: ₹3,500 (door-to-door)', 'Meghalaya Transport buses: ₹250 (4 hours)'] },
       { heading: 'By Train', content: 'Nearest railway station is Guwahati. Trains from Delhi (Rajdhani Express), Kolkata, and other major cities arrive at Guwahati. From there, take a taxi to Shillong.' },
     ],

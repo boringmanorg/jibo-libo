@@ -33,7 +33,7 @@ export default function MeghalayaForInternationalTourists() {
           <h2 className="text-xl font-bold mb-2">Quick answer</h2>
           <p className="text-foreground/90 leading-relaxed">
             International tourists need only a valid <strong>Indian e-Visa</strong> to visit Meghalaya — there is
-            <strong> no Inner Line Permit</strong>. Fly into <strong>Guwahati (GAU)</strong>, transfer 100 km by road
+            <strong> no Inner Line Permit</strong>. Fly into <strong>Guwahati (GAU)</strong>, transfer about 128 km by road
             (3–3.5 hours) to Shillong, and have your accommodation file the routine Form C registration. English is
             widely spoken and Meghalaya is one of India's safest states for solo travellers.
           </p>

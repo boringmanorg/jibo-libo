@@ -331,7 +331,7 @@ export { HomeReviewsLite as Reviews } from './HomeReviewsLite';
 
 export const HOME_FAQS: [string, string][] = [
   ['What is the best time to visit Shillong, Meghalaya?', 'October to May brings clear skies and pleasant weather. June to September is monsoon, when Cherrapunji’s waterfalls are at full force. XTSY is open all year.'],
-  ['How do I reach Shillong from Guwahati?', 'Shillong is about 100 km from Guwahati Airport (GAU), roughly 2.5–3 hours by road via NH6. Shared taxis leave ISBT Guwahati regularly, and XTSY can arrange airport transfers.'],
+  ['How do I reach Shillong from Guwahati?', 'Shillong is about 128 km from Guwahati Airport (GAU), roughly 3 hours by road via NH6. Shared taxis leave ISBT Guwahati regularly, and XTSY can arrange airport transfers.'],
   ['Where exactly is XTSY?', 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It’s a calm, green part of Shillong, away from the city centre.'],
   ['Can I bring my pet?', 'Yes. Cats and birds are most welcome; dogs depending on breed and size. Please contact the XTSY desk about any additional charges.'],
   ['Does XTSY have stays in other towns?', 'Alongside XTSY Travellers Hostel in New Shillong Township, you can check Shnonpedeng riverside camping and House of XTSY 1011, Sohra through the XTSY desk on WhatsApp. Only the hostel has an online booking engine with live availability.'],

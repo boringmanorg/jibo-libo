@@ -26,7 +26,7 @@ const PARTNER = (where: string) => `XTSY has no stay here. On an XTSY tour, a ${
 export const CITY_GUIDES: Record<string, CityGuide> = {
   // Meghalaya
   'meghalaya/shillong': {
-    gettingThere: 'Fly into Guwahati and drive up to Shillong in about 3 hours, or fly into Shillong Airport at Umroi, about 30 km north of the city. Shared taxis to Shillong also leave from Guwahati through the day.',
+    gettingThere: 'Fly into Guwahati and drive up to Shillong in about 3 hours, or fly into Shillong Airport at Umroi, about 35 km north of the city. Shared taxis to Shillong also leave from Guwahati through the day.',
     bestTime: 'October to May brings clear skies and cool days. June to September is the monsoon: wetter roads, but the waterfalls around the city are at their fullest.',
     howLong: 'Two days covers Umiam Lake, Shillong Peak, Elephant Falls and Laitlum. Add a day each for Cherrapunji and for Dawki and Mawlynnong, which are day trips from the city.',
     stay: `${HOSTEL}, with dorm beds and private rooms. Every day trip on this page starts from its gate.`,

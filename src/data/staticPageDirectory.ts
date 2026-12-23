@@ -247,7 +247,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/travel-guide/how-to-reach-meghalaya",
     "title": "How to Reach Meghalaya & Shillong (2026 Guide)",
-    "description": "Flights, trains and road transfers into Meghalaya: fly Guwahati (GAU), 100 km / 3.5 hrs to Shillong. 2026 taxi and bus fares, timings and arrival tips."
+    "description": "Flights, trains and road transfers into Meghalaya: fly Guwahati (GAU), about 3 hours by road to Shillong. 2026 taxi and bus fares, timings and arrival tips."
   },
   {
     "path": "/travel-guide/meghalaya-for-international-tourists",

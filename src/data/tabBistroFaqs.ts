@@ -13,6 +13,7 @@
  */
 import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_LAST_ORDER, BISTRO_LUNCH_DETAILS } from './tabBistroHours';
 import { OFFER_SENTENCE, OFFER_TERMS } from './tabBistroOffer';
+import { PLUXEE_FAQ } from './pluxee';
 
 export interface BistroFaq { q: string; a: string }
 
@@ -44,6 +45,7 @@ export const tabBistroFaqs: BistroFaq[] = [
     q: 'Is there a discount at TAB Bistro?',
     a: `Yes. ${OFFER_SENTENCE} ${OFFER_TERMS}`,
   },
+  { q: PLUXEE_FAQ.q, a: PLUXEE_FAQ.a },
   {
     q: 'Is TAB Bistro open for lunch?',
     a: 'There is no walk-in lunch. You can preorder lunch: choose “Lunch — preorder only” in the table form or message us on WhatsApp, and the team confirms the order and price before you come. Lunch preorders are not an extra table-service window.',

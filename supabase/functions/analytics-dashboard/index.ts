@@ -59,6 +59,13 @@ Deno.serve(async (req) => {
 
     switch (endpoint) {
       case 'realtime': {
+        // Housekeeping runs here, behind the admin check above, never from the public tracker.
+        const { error: staleError } = await supabase
+          .from('analytics_realtime')
+          .delete()
+          .lt('last_seen_at', new Date(Date.now() - 5 * 60 * 1000).toISOString());
+        if (staleError) console.warn('[Analytics Dashboard] Realtime cleanup failed - code: RC001');
+
         const { data: realtime } = await supabase
           .from('analytics_realtime')
           .select('*')

@@ -7,7 +7,7 @@ import {
   initLovableSessionDetection, 
   cleanAnalyticsUrl 
 } from '@/utils/analyticsFilters';
-import { newAnalyticsSessionId, rememberSessionToken, withSessionToken } from '@/lib/analyticsSessionToken';
+import { newAnalyticsSessionId, rememberSessionToken, withSessionToken, SESSION_PROOF_ENDPOINTS } from '@/lib/analyticsSessionToken';
 
 // Check if this is a Lovable admin session - skip all tracking if so
 let isAdminSession: boolean | null = null;
@@ -155,7 +155,7 @@ const sendAnalytics = async (endpoint: string, data: Record<string, unknown>) =>
     const { data: res } = await supabase.functions.invoke('track-analytics', {
       body: { endpoint, data: withSessionToken(endpoint, data) },
     });
-    if (endpoint === 'realtime') rememberSessionToken(data.sessionId, res);
+    if (SESSION_PROOF_ENDPOINTS.has(endpoint)) rememberSessionToken(data.sessionId, res);
   } catch (error) {
     // Silent fail - analytics should never break the app
     console.debug('Analytics error:', error);

@@ -3,6 +3,7 @@
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { PROPERTY_ADDRESS } from '@/data/brandFacts';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
+import { PLUXEE_FAQ } from '@/data/pluxee';
 
 export type Topic = { id: string; n: string; q: [string, string][] };
 
@@ -43,7 +44,8 @@ export function buildTopics(): Topic[] {
     ] },
     { id: 'booking', n: 'Booking & payments', q: [
       ['What is your cancellation policy?', `${BOOKING_POLICY_ANSWER} Full details are on the Pricing & Cancellation Policy page.`],
-      ['What payment methods work?', 'UPI, bank transfers, cards and cash. International guests can pay by PayPal or wire transfer.'],
+      ['What payment methods work?', `UPI, bank transfers, cards and cash. International guests can pay by PayPal or wire transfer. Pluxee cards (formerly Sodexo) work on direct bookings and TAB Bistro bills, not on bookings through online platforms.`],
+      [PLUXEE_FAQ.q, PLUXEE_FAQ.a],
       ['Is airport pickup available?', 'Yes, from Guwahati Airport and Shillong Airport (Umroi). Ask the desk when you book.'],
       ['Do groups get discounts?', 'Groups of 6+ get special rates on stays and tours. Colleges, corporates and clubs: message us for a quote.'],
     ] },
@@ -56,7 +58,7 @@ export function buildTopics(): Topic[] {
       ['Do you help with pet travel?', 'Yes, with domestic and international pet paperwork, vet coordination and pet sitting.'],
     ] },
     { id: 'travel', n: 'Getting here', q: [
-      ['How do I reach XTSY from Guwahati?', 'About 100 km from Guwahati Airport, roughly 2.5 to 3 hours by road. We can arrange airport transfers.'],
+      ['How do I reach XTSY from Guwahati?', 'About 128 km from Guwahati Airport, roughly 2.5 to 3 hours by road. We can arrange airport transfers.'],
       ['When is the best time to visit?', 'October to April for clear skies. June to September for the waterfalls at full force.'],
       ['Is the Northeast safe for international tourists?', 'Yes, and people are welcoming. Some areas need permits for foreign nationals, which the XTSY desk helps with.'],
     ] },
