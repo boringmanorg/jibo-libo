@@ -220,8 +220,8 @@ const hostelPages: SEOPageData[] = [
   hostel('hostels-in-meghalaya', 'Best Hostels in Meghalaya 2026 — Top Rated | XTSY', 'Discover the best hostels in Meghalaya. From Shillong to Cherrapunji, find budget dorms & backpacker hostels. Top-rated stays for solo & group travel.', 'Best Hostels in Meghalaya — Complete Guide', 'Meghalaya is emerging as a top backpacker destination in India, and hostels are the best way to explore this beautiful state on a budget. Here\'s your complete guide to hostels across Meghalaya.',
     [
       { heading: 'Top Hostels in Meghalaya', content: 'XTSY Travellers Hostel in Shillong leads the hostel scene in Meghalaya with modern facilities, social atmosphere, and the best location for day trips.', listItems: ['XTSY Travellers Hostel, Shillong — From ₹450', 'New Shillong Township location', 'In-house restaurant (TAB Bistro)', 'Tour desk for Cherrapunji, Dawki trips'] },
-      { heading: 'Why Choose Hostels in Meghalaya', content: 'Hostels offer the perfect base for Meghalaya exploration:', listItems: ['Meet fellow travelers for group trips', 'Local travel advice from staff', 'Shared transport to save costs', 'Social events & bonfire nights', 'Affordable long-stay options'] },
-      { heading: 'Hostel Tips for Meghalaya', content: 'Book in advance during peak season (October-April). Carry warm clothes as Shillong gets cold. Most hostels provide lockers — bring a padlock. Join group trips organized by the hostel to save on transport costs.' },
+      { heading: 'Why Choose Hostels in Meghalaya', content: 'Hostels offer the perfect base for Meghalaya exploration:', listItems: ['Meet fellow travelers', 'Local travel advice from staff', 'Shared transport to save costs', 'Social events & bonfire nights', 'Affordable long-stay options'] },
+      { heading: 'Hostel Tips for Meghalaya', content: 'Book in advance during peak season (October-April). Carry warm clothes as Shillong gets cold. Most hostels provide lockers — bring a padlock. Split a cab with other guests to save on transport costs.' },
     ],
     [
       { question: 'Are there hostels in Cherrapunji?', answer: 'Currently, Shillong has the best hostel infrastructure. XTSY in Shillong serves as the ideal base for Cherrapunji day trips (2 hours away).' },
@@ -259,12 +259,12 @@ const hostelPages: SEOPageData[] = [
 
   hostel('solo-travel-hostel-shillong', 'Solo Travel Hostel in Shillong | Meet Travelers | XTSY', 'Best hostel in Shillong for solo travelers. Social atmosphere, group activities, female-only dorms. Safe & affordable from ₹450/night.', 'Solo Travel Hostel in Shillong', 'Shillong is one of the best solo travel destinations in India, and XTSY is designed to make solo travelers feel at home. Meet fellow travelers, join group activities, and explore Meghalaya with new friends.',
     [
-      { heading: 'Why Solo Travelers Choose XTSY', content: 'Our hostel is built for social connections:', listItems: ['Social lounge for meeting fellow travelers', 'Organized group trips & treks', 'Community dinners & bonfire nights', 'Safe female-only dormitories', 'Local travel advice from experienced staff', 'WhatsApp community for trip planning'] },
-      { heading: 'Solo Travel Tips for Shillong', content: 'Shillong is safe for solo travelers, including women. Use shared taxis, join hostel group trips, try local food at Police Bazaar, and don\'t miss the live music scene. XTSY staff can help plan your entire itinerary.' },
+      { heading: 'Why Solo Travelers Choose XTSY', content: 'Our hostel is built for social connections:', listItems: ['Social lounge for meeting fellow travelers', 'Help planning private trips and treks', 'Community dinners & bonfire nights', 'Safe female-only dormitories', 'Local travel advice from experienced staff', 'WhatsApp community for trip planning'] },
+      { heading: 'Solo Travel Tips for Shillong', content: 'Shillong is safe for solo travelers, including women. Use shared taxis, try local food at Police Bazaar, and don\'t miss the live music scene. XTSY staff can help plan your entire itinerary.' },
     ],
     [
       { question: 'Is Shillong safe for solo travelers?', answer: 'Yes! Shillong is one of the safest cities in India for solo travelers. The locals are friendly and helpful, and XTSY provides a safe, social environment.' },
-      { question: 'Can I join group trips from the hostel?', answer: 'Absolutely! We organize daily group trips to Cherrapunji, Dawki, Mawlynnong, and other destinations. You can join other travelers and split costs.' },
+      { question: 'Does the hostel run group trips?', answer: 'No. XTSY plans private trips on your dates. Guests who meet at the hostel often split a cab to Cherrapunji, Dawki or Mawlynnong.' },
     ],
     ['backpacker-hostel-shillong', 'budget-hostels-shillong'],
     ['solo travel hostel shillong', 'solo traveler shillong', 'shillong solo trip', 'solo backpacking meghalaya']
@@ -494,7 +494,7 @@ const rentalPages: SEOPageData[] = [
     ['car rental northeast india', 'car hire northeast india', 'road trip northeast india car']
   ),
 
-  rental('tempo-traveller-shillong', 'Tempo Traveller Rental Shillong — 12-26 Seater', 'Book tempo traveller in Shillong for group tours. 12, 17, 20 & 26 seater available. Meghalaya sightseeing, airport transfers. From ₹6,000/day.', 'Tempo Traveller Rental in Shillong', 'Traveling with a large group to Meghalaya? Rent a tempo traveller in Shillong for comfortable group travel to Cherrapunji, Dawki, Mawlynnong, and other destinations.',
+  rental('tempo-traveller-shillong', 'Tempo Traveller Rental Shillong — 12-26 Seater', 'Book tempo traveller in Shillong for your group. 12, 17, 20 & 26 seater available. Meghalaya sightseeing, airport transfers. From ₹6,000/day.', 'Tempo Traveller Rental in Shillong', 'Traveling with a large group to Meghalaya? Rent a tempo traveller in Shillong for comfortable group travel to Cherrapunji, Dawki, Mawlynnong, and other destinations.',
     [
       { heading: 'Tempo Traveller Options', content: 'Group vehicle fleet:', listItems: ['12-Seater Tempo — ₹6,000/day', '17-Seater Tempo — ₹7,500/day', '20-Seater Mini Bus — ₹9,000/day', '26-Seater Bus — ₹12,000/day', 'AC & Non-AC options available'] },
     ],
@@ -662,11 +662,11 @@ const guidePages: SEOPageData[] = [
   guide('meghalaya-backpacking-guide', 'Meghalaya Backpacking Guide 2026 — Budget Tips & Routes', 'Complete backpacking guide to Meghalaya. Budget tips, routes, hostels, local transport. Explore Meghalaya on ₹1,500/day. Backpacker tested.', 'Meghalaya Backpacking Guide — Budget Travel', 'Meghalaya is emerging as one of India\'s top backpacking destinations. This guide covers everything you need to know about budget travel in Meghalaya — from ₹450 hostel beds to shared transport hacks and free attractions.',
     [
       { heading: 'Daily Budget Breakdown', content: 'Meghalaya on a budget:', listItems: ['Hostel dorm bed: ₹450–600/night', 'Food (local restaurants): ₹300-500/day', 'Local transport (shared): ₹200-400/day', 'Entry fees: ₹50-200/attraction', 'Total: ₹1,200-1,800/day'] },
-      { heading: 'Budget Travel Tips', content: 'Save money while exploring:', listItems: ['Stay at XTSY — best budget-friendly quality hostel in Shillong', 'Use shared Sumo/taxi instead of private cars', 'Cook at the hostel common kitchen', 'Join group trips organized by XTSY', 'Visit free attractions: Laitlum, Sacred Forest, viewpoints', 'Travel in shoulder season (March-May) for lower prices'] },
+      { heading: 'Budget Travel Tips', content: 'Save money while exploring:', listItems: ['Stay at XTSY — best budget-friendly quality hostel in Shillong', 'Use shared Sumo/taxi instead of private cars', 'Cook at the hostel common kitchen', 'Split a cab with other guests', 'Visit free attractions: Laitlum, Sacred Forest, viewpoints', 'Travel in shoulder season (March-May) for lower prices'] },
       { heading: 'Best Backpacking Routes', content: 'Tested routes for backpackers:', listItems: ['Route 1: Guwahati → Shillong → Cherrapunji → Dawki (5 days)', 'Route 2: Shillong → Jowai → Krang Suri → Dawki (4 days)', 'Route 3: Shillong → Nongriat Trek → Shillong (3 days)', 'Route 4: Full Circuit including Tura & Garo Hills (10 days)'] },
     ],
     [
-      { question: 'Can I backpack Meghalaya solo?', answer: 'Absolutely! Meghalaya is very safe for solo backpackers. XTSY Hostel in Shillong is the perfect base to meet fellow travelers and join group trips.' },
+      { question: 'Can I backpack Meghalaya solo?', answer: 'Absolutely! Meghalaya is very safe for solo backpackers. XTSY Hostel in Shillong is the perfect base to meet fellow travelers.' },
       { question: 'Is public transport available in Meghalaya?', answer: 'Shared Sumos (jeeps) connect major towns. From Shillong, shared transport goes to Cherrapunji, Dawki, and Jowai. For remote areas, hiring a car is recommended.' },
     ],
     ['budget-trip-meghalaya', 'backpacking-northeast-india', 'places-to-visit-meghalaya'],

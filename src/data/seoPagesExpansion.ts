@@ -291,7 +291,7 @@ const experiencePages: SEOPageData[] = [
     'Group Booking in Shillong', 'Planning a group trip to Shillong? XTSY offers special group rates for colleges, corporates, friend groups, and travel clubs. Accommodation for 4 to 50+ guests.',
     [
       { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹449/bed/night', 'Travel Clubs: Special monthly rates', 'Includes common area & event space access'] },
-      { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Guided group tours available', 'Private rooms + dorms combo for mixed groups'] },
+      { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Private guided trips for your group', 'Private rooms + dorms combo for mixed groups'] },
     ],
     [
       { question: 'Do you offer discounts for large groups?', answer: 'Yes! Groups of 10+ get special rates starting at ₹450/bed/night. Contact us on WhatsApp for a custom quote.' },

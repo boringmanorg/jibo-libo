@@ -8,7 +8,6 @@ import { Check, Star, Calendar, Users, MapPin } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
 import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
-import { SATURDAY_GROUP_TOUR as T } from '@/data/saturdayGroupTour';
 
 const packages = [
   {
@@ -56,10 +55,10 @@ const MeghalayaTourPackages = () => {
           ]} />
           <HeroSplit>
           <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">
-            Meghalaya Group Tour from Guwahati and Private Packages
+            Private Meghalaya Tour Packages from Guwahati
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
-            Join the Saturday group tour if you are travelling alone or as a small group, or book a private package on your own dates. The group tour starts and ends in Guwahati.
+            Private tours for you and your own companions, on your dates, with pick-up and drop in Guwahati. XTSY does not run group tours that you join with strangers.
           </p>
           </HeroSplit>
           <p className="mt-4 text-muted-foreground max-w-3xl">
@@ -72,50 +71,10 @@ const MeghalayaTourPackages = () => {
           <section aria-label="In short" className="mt-8 rounded-xl border-l-4 border-primary bg-muted/40 p-6">
             <p className="text-xs font-bold tracking-wider text-muted-foreground">IN SHORT</p>
             <p className="mt-2 text-foreground leading-relaxed">
-              XTSY's Meghalaya group tour is {T.duration} and costs ₹{T.pricePerPerson.toLocaleString('en-IN')} per person, departing on the {T.schedule} with a minimum of {T.minGroup} guests — ₹{T.groupTotal.toLocaleString('en-IN')} for a group of {T.minGroup}. You are picked up in Guwahati and stay all 3 nights at XTSY Travellers Hostel in New Shillong Township, covering Cherrapunji and Jowai, with transport and breakfast included.
+              XTSY runs private Meghalaya tours of 3 to 7 days from Guwahati, covering Shillong, Cherrapunji, Dawki and Mawlynnong. You choose the dates and travel only with your own group. Prices are per person, and the desk confirms what is included before you pay. Travelling alone? See the{' '}
+              <Link to="/tours/xtsy-solo-traveller-pass-meghalaya" className="text-primary underline">Solo Traveller Pass</Link>.
             </p>
           </section>
-
-          <section className="mt-8 rounded-xl border border-border p-6">
-            <h2 className="text-2xl font-bold text-foreground">Saturday Group Tour: {T.duration}</h2>
-            <p className="mt-2 text-3xl font-bold text-foreground">₹{T.pricePerPerson.toLocaleString('en-IN')}<span className="text-sm font-normal text-muted-foreground"> / person (₹{T.pricePerDay.toLocaleString('en-IN')} per day)</span></p>
-            <ul className="mt-4 space-y-2">
-              {T.includes.map((h) => (
-                <li key={h} className="flex items-start gap-2 text-sm text-muted-foreground"><Check className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />{h}</li>
-              ))}
-            </ul>
-            <h3 className="mt-6 text-lg font-semibold text-foreground">Day-by-day itinerary</h3>
-            <p className="mt-2 text-sm text-muted-foreground">{T.route}</p>
-            <ol className="mt-4 space-y-4">
-              {T.itinerary.map((d) => (
-                <li key={d.day}>
-                  <p className="text-sm font-semibold text-foreground">Day {d.day} — {d.title}{d.overnight ? ` · overnight in ${d.overnight}` : ''}</p>
-                  <ul className="mt-1 space-y-1">
-                    {d.stops.map((stop) => (
-                      <li key={stop} className="flex items-start gap-2 text-sm text-muted-foreground"><Check className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />{stop}</li>
-                    ))}
-                  </ul>
-                </li>
-              ))}
-            </ol>
-            <h3 className="mt-6 text-lg font-semibold text-foreground">Not included</h3>
-            <p className="mt-2 text-sm text-muted-foreground">Flights or trains to Guwahati, lunch and dinner, entry and camera fees, boat or cruise tickets, and personal spending. Ask the desk about anything you are unsure of before you pay.</p>
-            <h3 className="mt-6 text-lg font-semibold text-foreground">Is it right for you?</h3>
-            <ul className="mt-2 space-y-2">
-              {[
-                'Good for: first visits, solo travellers and friends who want transport sorted',
-                'Unpack once: all three nights are at the same hostel',
-                `It runs when at least ${T.minGroup} guests have booked, so ask the desk about your date before buying flights`,
-                'Not on this route: Dawki, Mawlynnong and the double-decker root bridge trek. For those, book a private package',
-                'Day 1 starts at 5 AM in Guwahati, so arrive the evening before',
-              ].map((t) => (
-                <li key={t} className="flex items-start gap-2 text-sm text-muted-foreground"><Check className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />{t}</li>
-              ))}
-            </ul>
-            <p className="mt-4 text-sm text-muted-foreground">{T.cancellation}</p>
-          </section>
-
-          <div className="mt-8"><StayAndTourCTA showDates /></div>
 
           <h2 className="mt-12 text-2xl font-bold text-foreground">Private Meghalaya tour packages</h2>
           <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -149,6 +108,8 @@ const MeghalayaTourPackages = () => {
               </div>
             ))}
           </div>
+
+          <div className="mt-12"><StayAndTourCTA /></div>
 
           <nav className="mt-12 border-t border-border pt-8">
             <h2 className="text-lg font-semibold text-foreground mb-4">Related Pages</h2>

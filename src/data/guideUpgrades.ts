@@ -6,18 +6,16 @@
  * Fares are the ranges checked in the fact audit (#213); drive times match src/lib/travel/routing.ts.
  */
 import type { SEOPageData } from './seoPages';
-import { SATURDAY_GROUP_TOUR as T } from './saturdayGroupTour';
 
 type Upgrade = Pick<SEOPageData, 'slug' | 'title' | 'metaDescription' | 'h1' | 'intro' | 'sections' | 'faqs' | 'keywords' | 'relatedSlugs'> & { quickAnswer: string };
 const g = (slug: string) => `/guides/${slug}`;
 const src = (t: string) => ({ heading: 'Sources', content: `${t} Checked 23 December 2026.`, listItems: [] as string[] });
-const TOUR = `₹${T.pricePerPerson.toLocaleString('en-IN')}`;
 const GUIDE_RULE = 'Since July 2025, a registered guide is compulsory for treks in East Khasi Hills district, which includes Nongriat.';
-const SATURDAY = {
-  heading: 'Prefer to join a tour?',
-  content: `XTSY’s Saturday group tour covers Guwahati, Shillong, Cherrapunji and Jowai in ${T.duration.toLowerCase()} for ${TOUR} per person, on the ${T.schedule}, with a minimum of ${T.minGroup} guests. Transport, three hostel nights and breakfast are included.`,
+const PRIVATE_TOUR = {
+  heading: 'Prefer someone else to plan it?',
+  content: 'XTSY plans private Meghalaya tours from Guwahati for you and your own companions, on your dates, with a car and driver. We do not run group departures.',
   listItems: [] as string[],
-  links: [{ to: '/tours/meghalaya-tour-packages', label: 'Saturday group tour' }],
+  links: [{ to: '/tours/meghalaya-tour-packages', label: 'Private Meghalaya tours' }],
 };
 
 export const GUIDE_UPGRADES: Upgrade[] = [
@@ -57,7 +55,7 @@ export const GUIDE_UPGRADES: Upgrade[] = [
         'Guwahati to Shillong private cab: ₹2,400–4,500',
         'Guwahati to Shillong bus: ₹150–350',
       ], links: [{ to: g('guwahati-to-shillong'), label: 'Guwahati to Shillong' }] },
-      SATURDAY,
+      PRIVATE_TOUR,
       src('Opening days and fares: XTSY fact audit, December 2026, two sources each. Trekking rule: KRC Times and Virthli, 1 July 2025. Drive times are planning estimates.'),
     ],
     faqs: [

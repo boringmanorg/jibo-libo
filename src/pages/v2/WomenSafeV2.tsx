@@ -13,7 +13,7 @@ import PageNotes from '@/components/PageNotes';
 const FAQS = [
   { q: 'Do you have a women-only dorm?', a: 'Yes. The 4-bed female-only dorm has secure access, individual bed curtains and personal lockers.' },
   { q: 'What safety measures do you have?', a: '24/7 security, CCTV in common areas, secure female dorm access, well-lit premises and female staff available round the clock.' },
-  { q: 'Is Shillong safe to explore solo?', a: 'Meghalaya is one of India’s safer regions for women travellers. Our staff share local tips, safe routes and trusted transport, and group trips are available if you’d rather explore with others.' },
+  { q: 'Is Shillong safe to explore solo?', a: 'Meghalaya is one of India’s safer regions for women travellers. Our staff share local tips, safe routes and trusted transport, and the desk can plan a private trip on your dates.' },
   { q: 'Where is the hostel?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, near NIFT Shillong and IIM Shillong — a quiet, green part of the city.' },
 ];
 
@@ -69,7 +69,7 @@ export default function WomenSafeV2() {
           notes={[
             { h: 'Getting to the hostel', p: 'Most travellers fly into Guwahati and reach Shillong in about 3 hours by road. Tell the desk your arrival time and we can book a trusted cab for you, including from the airport.' },
             { h: 'Booking the female dorm', p: `The 4-bed female-only dorm is ${price} a night. Book it online like any other room; the female dorm is only for women guests.` },
-            { h: 'Day trips with company', p: 'Cherrapunji, Dawki and Mawlynnong are full-day trips from the hostel. Ask at the desk to share a cab with other guests, or join an XTSY group tour if you would rather travel with others.' },
+            { h: 'Day trips with company', p: 'Cherrapunji, Dawki and Mawlynnong are full-day trips from the hostel. Ask at the desk about sharing a cab with other guests, or book a private trip on your dates.' },
             { h: 'Before you head out', p: 'The desk shares local tips, safe routes and the timings for shared taxis. Carry photo ID, keep the desk number on WhatsApp, and start long day trips early so you are back before dark.' },
           ]}
         />

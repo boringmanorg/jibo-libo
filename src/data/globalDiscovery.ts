@@ -20,7 +20,6 @@
  */
 import type { SEOPageData } from './seoPages';
 import { DESTINATIONS, MONTHS, SEASON_OF_MONTH, XTSY_REGIONS, type Destination } from './indiaDiscoveryCatalogue';
-import { SATURDAY_GROUP_TOUR } from './saturdayGroupTour';
 import { GOOGLE_RATING } from './brandFacts';
 
 type Page = Omit<SEOPageData, 'category' | 'schemaType'> & { quickAnswer: string };
@@ -38,7 +37,7 @@ const PLAN = {
   heading: 'Plan it with XTSY',
   content: `XTSY Travellers Hostel in New Shillong Township is a base for Meghalaya (${GOOGLE_RATING.value}★ from ${GOOGLE_RATING.count} Google reviews), and the XTSY desk plans Northeast India trips with transport and hotels from its network. Message the desk with your dates.`,
   listItems: [
-    `Meghalaya & Guwahati Saturday group tour: ${SATURDAY_GROUP_TOUR.duration}, ₹${SATURDAY_GROUP_TOUR.pricePerPerson.toLocaleString('en-IN')} per person, ${SATURDAY_GROUP_TOUR.schedule} (minimum ${SATURDAY_GROUP_TOUR.minGroup} guests)`,
+    'Private Meghalaya tours from Guwahati, on your own dates',
     'Multi-day Northeast tours with a car and driver, hotels included',
     'Car and bike rentals from Guwahati through licensed partner agencies',
   ],

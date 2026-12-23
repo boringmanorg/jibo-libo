@@ -125,7 +125,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "heading": "Nearby Attractions from Shillong Hostels"
       },
       {
-        "content": "Planning your Meghalaya itinerary is easier when staying in dorms, as these hubs often curate group treks and shared transportation for guests.",
+        "content": "Planning your Meghalaya itinerary is easier when staying in dorms, because you can meet other guests and split a cab.",
         "listItems": [
           "Customised Meghalaya tour packages",
           "Shared taxi bookings to Dawki and Sohra",
@@ -385,7 +385,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "Eat at local 'Jadoh' stalls for authentic food",
           "Book your hostel stay during the mid-week days",
           "Visit free natural landmarks and public parks",
-          "Join group tours for expensive site excursions"
+          "Split a cab with other guests for day trips"
         ]
       },
       {
@@ -428,7 +428,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Are there entry fees for Meghalaya waterfalls?",
-        "answer": "Entry fees for most waterfalls in Meghalaya range from INR 20 to INR 100 per person. Group tours and guided treks can be booked via WhatsApp +91 8837317070."
+        "answer": "Entry fees for most waterfalls in Meghalaya range from INR 20 to INR 100 per person. Private trips and guided treks can be booked via WhatsApp +91 8837317070."
       },
       {
         "question": "Are Meghalaya waterfalls difficult to reach?",
@@ -563,7 +563,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "7-Day Explorer: Including offbeat Jaintia Hills and deep treks.",
           "Weekend Special: Quick getaway from Guwahati or Shillong.",
           "Custom Duration: Bespoke plans tailored to specific arrival times.",
-          "Group Expeditions: Pre-fixed departure dates for solo travellers."
+          "Solo travellers: private trips on your own dates."
         ],
         "heading": "Popular Itinerary Durations",
         "content": "We offer varied durations to fit your holiday schedule, from quick weekend breaks to extended explorations."
@@ -715,7 +715,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "Customisable Meghalaya tour packages for schools",
           "Airport transfers for large batches from Guwahati"
         ],
-        "heading": "Group Tours and Transport Logistics",
+        "heading": "Private Group Trips and Transport",
         "content": "We simplify your planning by offering complete travel logistics alongside your group accommodation."
       },
       {
