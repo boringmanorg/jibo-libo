@@ -3,6 +3,7 @@
  * previous page (₹5,400 / ₹22,999 / ₹64,999).
  */
 import SEOHead from '@/components/SEOHead';
+import { WORKATION_PLANS as PLANS } from '@/data/workationPlans';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, PriceCards, StatRow, FaqList, PAD } from '@/components/v2/blocks';
@@ -10,13 +11,6 @@ import { Photo, LiveDot, waLink } from '@/components/v2/primitives';
 import { menuSections } from '@/data/tabBistroMenu';
 import { BISTRO_BREAKFAST } from '@/data/tabBistroHours';
 
-const PLANS = [
-  // Owner, 3 and 4 Dec 2026: weekly and monthly plans include breakfast, chosen from the TAB Bistro
-  // breakfast menu (shown below with its menu prices); stays are otherwise room only.
-  { t: 'Weekly', total: 5400, nights: 7, inc: ['7 nights stay', 'Unlimited Wi-Fi', 'Co-working access', 'Breakfast from the TAB Bistro menu'] },
-  { t: 'Monthly', total: 22999, nights: 30, hot: true, inc: ['30 nights stay', 'Unlimited Wi-Fi', 'Common workspace', 'Breakfast from the TAB Bistro menu', 'Laundry service'] },
-  { t: 'Quarterly', total: 64999, nights: 90, inc: ['90 nights stay, room only', 'Unlimited Wi-Fi', 'Common workspace', 'Priority support', 'Storage space'] },
-];
 const rupee = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 /** The TAB Bistro breakfast menu, straight from the menu data so prices never drift. */
 const BREAKFAST_MENU = menuSections.find((s) => s.id === 'breakfast')?.categories ?? [];
