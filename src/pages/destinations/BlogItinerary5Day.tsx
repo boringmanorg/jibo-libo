@@ -27,11 +27,11 @@ const BlogItinerary5Day = () => (
 
         <div className="mt-8 space-y-6">
           {[
-            { day: 'Day 1', title: 'Guwahati to Shillong', places: ['About 3 hours by road, or 3¼ hours from Guwahati airport', 'Stop at Umiam Lake', 'Check in, then Ward’s Lake or Police Bazar in the evening', 'Sleep in Shillong'] },
+            { day: 'Day 1', title: 'Guwahati to Shillong', places: ['3 to 4 hours by road', 'Stop at Umiam Lake', 'Check in, then Ward’s Lake or Police Bazar in the evening', 'Sleep in Shillong'] },
             { day: 'Day 2', title: 'Cherrapunji (Sohra)', places: ['About 2 hours from New Shillong', 'Nohkalikai Falls viewpoint', 'Mawsmai Cave', 'Seven Sisters Falls viewpoint', 'Sleep in Sohra, close to the trek start'] },
             { day: 'Day 3', title: 'Double-decker root bridge trek', places: ['Start from Tyrna by 7 or 8 AM with a registered guide', 'About 3,500 steps down to Nongriat, and the same back up', 'Allow 5 to 7 hours; Rainbow Falls needs extra time', 'Sleep in Sohra, or in Nongriat village'] },
             { day: 'Day 4', title: 'Dawki and Mawlynnong', places: ['Umngot River boating at Dawki, clearest from November to April', 'Mawlynnong village and the short walk to the Riwai root bridge', 'Avoid Sundays: Mawlynnong is closed to day visitors', 'Back to Shillong for the night'] },
-            { day: 'Day 5', title: 'Laitlum and departure', places: ['Laitlum Canyons early, before the cloud builds', 'Elephant Falls or Shillong Peak if time allows (the Peak is closed on Wednesdays)', 'Leave Shillong by midday for a flight after 6 PM', 'About 3¼ hours to Guwahati airport'] },
+            { day: 'Day 5', title: 'Laitlum and departure', places: ['Laitlum Canyons early, before the cloud builds', 'Elephant Falls or Shillong Peak if time allows (the Peak is closed on Wednesdays)', 'Leave Shillong by midday for a flight after 6 PM', 'Allow up to 4 hours to Guwahati airport'] },
           ].map(item => (
             <div key={item.day} className="border border-border rounded-xl p-6">
               <h2 className="text-lg font-bold text-foreground flex items-center gap-2">

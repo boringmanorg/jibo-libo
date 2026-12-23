@@ -74,9 +74,9 @@ const routes: Page = {
   metaDescription: 'Northeast India road trip routes from Guwahati and Shillong: distances, realistic drive times, permits and seasons for Meghalaya, Tawang, Kohima and more.',
   h1: 'Northeast India Road Trip Routes',
   intro: 'Distances in the Northeast look short on a map and take far longer on the road. Nearly every trip starts in Guwahati, which has the region’s busiest airport and railway station. These are the main routes from there and from Shillong, with driving times you can plan around.',
-  quickAnswer: 'From Guwahati, allow about 3 hours to Shillong (100 km), 4.5 hours to Kaziranga (195 km), 6.5 hours to Dimapur (280 km) and two days to Tawang. On hill roads plan for 25 to 35 km an hour, start early, and do not drive after dark.',
+  quickAnswer: 'From Guwahati, allow 3 to 4 hours to Shillong (100 km), 4.5 hours to Kaziranga (195 km), 6.5 hours to Dimapur (280 km) and two days to Tawang. On hill roads plan for 25 to 35 km an hour, start early, and do not drive after dark.',
   keyFacts: [
-    { k: 'Guwahati to Shillong', v: 'About 100 km, 3 hours' },
+    { k: 'Guwahati to Shillong', v: 'About 100 km, 3 to 4 hours' },
     { k: 'Shillong to Cherrapunji', v: 'About 55 km, 1¾ hours' },
     { k: 'Shillong to Dawki', v: 'About 80 km, 2¾ hours' },
     { k: 'Guwahati to Kaziranga', v: 'About 195 km, 4½ hours' },
@@ -84,8 +84,8 @@ const routes: Page = {
     { k: 'Dimapur to Kohima', v: 'About 75 km, 2½ hours' },
   ],
   sections: [
-    { heading: 'Route 1: Meghalaya loop, 5 to 7 days', content: 'The easiest first trip, with no permits. Every leg is under three hours.', listItems: [
-      'Guwahati to Shillong: about 100 km, 3 hours, past Umiam Lake',
+    { heading: 'Route 1: Meghalaya loop, 5 to 7 days', content: 'The easiest first trip, with no permits. Apart from the drive up from Guwahati, every leg is under three hours.', listItems: [
+      'Guwahati to Shillong: about 100 km, 3 to 4 hours, past Umiam Lake',
       'Shillong to Cherrapunji (Sohra): about 55 km, 1¾ hours',
       'Shillong to Dawki: about 80 km, 2¾ hours; Mawlynnong is on the way',
       'Dawki to Jowai: about 60 km, 2 hours, for Krang Suri Falls',

@@ -30,7 +30,7 @@ export const GUIDE_UPGRADES: Upgrade[] = [
     quickAnswer: 'Five days suits most first visits: day 1 Guwahati to Shillong, day 2 Cherrapunji’s waterfalls and cave, day 3 the double-decker root bridge trek, day 4 Dawki and Mawlynnong, day 5 Laitlum and back to Guwahati. With three days, skip the trek; with seven, add Krang Suri and Mawphlang.',
     sections: [
       { heading: '3 days: Shillong and Cherrapunji', content: 'A long weekend without the trek. Sleep in Shillong both nights.', listItems: [
-        'Day 1: Guwahati to Shillong, about 3 hours. Umiam Lake on the way, Ward’s Lake or Police Bazar in the evening',
+        'Day 1: Guwahati to Shillong, 3 to 4 hours. Umiam Lake on the way, Ward’s Lake or Police Bazar in the evening',
         'Day 2: Cherrapunji (Sohra), about 2 hours each way. Nohkalikai Falls, Mawsmai Cave, Seven Sisters Falls viewpoint',
         'Day 3: Laitlum Canyons in the morning, then Elephant Falls and back to Guwahati',
       ] },
@@ -73,10 +73,10 @@ export const GUIDE_UPGRADES: Upgrade[] = [
   {
     slug: 'guwahati-to-shillong',
     title: 'Guwahati to Shillong: Taxi, Bus, Fares and Time (2026)',
-    metaDescription: 'Guwahati to Shillong is about 100 km and 3 hours by road. Shared taxi ₹400–700, cab ₹2,400–4,500, bus ₹150–350, plus airport and night travel tips.',
+    metaDescription: 'Guwahati to Shillong is about 100 km, 3 to 4 hours by road. Shared taxi ₹400–700, cab ₹2,400–4,500, bus ₹150–350, plus airport and night travel tips.',
     h1: 'Guwahati to Shillong: Taxi, Bus, Fares and Time',
     intro: 'Shillong has no railway station and only a small airport, so most visitors arrive in Guwahati and finish the trip by road. It is about 100 km on NH-6, climbing into the hills after Jorabat. Here is what each option costs and who it suits.',
-    quickAnswer: 'Guwahati to Shillong is about 100 km and takes around 3 hours by road. A shared taxi costs ₹400–700 a seat, a private cab ₹2,400–4,500 and a bus ₹150–350. There is no train to Shillong. From Guwahati airport allow about 3¼ hours.',
+    quickAnswer: 'Guwahati to Shillong is about 100 km and takes 3 to 4 hours by road. A shared taxi costs ₹400–700 a seat, a private cab ₹2,400–4,500 and a bus ₹150–350. There is no train to Shillong. From Guwahati airport allow up to 4 hours.',
     sections: [
       { heading: 'Ways to travel, with fares', content: 'Fares move with season, fuel and time of day. Agree the price and the drop-off point before you leave.', listItems: [
         'Shared taxi or Sumo: ₹400–700 a seat, leaves when full; from Paltan Bazar and the airport',
@@ -84,7 +84,7 @@ export const GUIDE_UPGRADES: Upgrade[] = [
         'Bus: ₹150–350, slower but the cheapest; from Paltan Bazar and ISBT',
         'Helicopter: about ₹2,200, few seats, and flights depend on the weather',
       ] },
-      { heading: 'From Guwahati airport', content: 'The airport is west of the city, so allow about 3¼ hours to Shillong, and more in the evening.  If you land after about 5 PM, book a cab in advance: shared taxis thin out as it gets dark.', listItems: [] },
+      { heading: 'From Guwahati airport', content: 'The airport is west of the city, so allow up to 4 hours to Shillong, and more in the evening.  If you land after about 5 PM, book a cab in advance: shared taxis thin out as it gets dark.', listItems: [] },
       { heading: 'From Guwahati railway station', content: 'Shared taxis and buses leave from Paltan Bazar, beside the station. Trains from Delhi, Kolkata and other cities end or stop in Guwahati; none goes to Shillong.', listItems: [] },
       { heading: 'Stops on the way', content: 'With your own cab, Umiam Lake is the easy stop, about 15 km before Shillong. Nongpoh, around halfway, is the usual break for food and toilets.', listItems: [] },
       { heading: 'Do you need a permit?', content: 'No. Carry original photo ID. A visitor registration point at Umling, on this road, was announced in July 2026, but reports in mid-November 2026 said it had not started.', listItems: [], links: [{ to: g('meghalaya-permit-for-tourists'), label: 'Meghalaya entry rules' }] },
@@ -93,7 +93,7 @@ export const GUIDE_UPGRADES: Upgrade[] = [
     ],
     faqs: [
       { question: 'What is the distance from Guwahati to Shillong?', answer: 'About 100 km by road from the city, and about 120 km from Guwahati airport.' },
-      { question: 'How long does Guwahati to Shillong take?', answer: 'About 3 hours in normal traffic. Allow more in rain, fog, and on weekend evenings.' },
+      { question: 'How long does Guwahati to Shillong take?', answer: '3 to 4 hours in normal traffic. Allow more in rain, fog, and on weekend evenings.' },
       { question: 'What is the taxi fare from Guwahati to Shillong?', answer: 'A shared taxi seat is ₹400–700. A private cab is ₹2,400–4,500, depending on the car and season.' },
       { question: 'Is there a train from Guwahati to Shillong?', answer: 'No. Shillong has no railway station. Guwahati is the railhead, and you continue by road.' },
       { question: 'Can I travel from Guwahati to Shillong at night?', answer: 'The road stays open, but fog and trucks make it slower. Book a cab with a driver who knows the route instead of relying on shared taxis.' },
@@ -143,12 +143,12 @@ export const GUIDE_UPGRADES: Upgrade[] = [
   {
     slug: 'how-to-reach-shillong',
     title: 'How to Reach Shillong by Air, Train and Road (2026)',
-    metaDescription: 'How to reach Shillong: fly or take a train to Guwahati, then 3 hours by road. Shillong’s own airport, fares, and routes from Delhi, Kolkata and Sylhet.',
+    metaDescription: 'How to reach Shillong: fly or take a train to Guwahati, then 3 to 4 hours by road. Shillong’s own airport, fares, and routes from Delhi, Kolkata and Sylhet.',
     h1: 'How to Reach Shillong by Air, Train and Road',
-    intro: 'There is no train to Shillong, and its own airport has few flights. For almost everyone the answer is the same: get to Guwahati, then travel three hours by road.',
-    quickAnswer: 'Fly or take a train to Guwahati, then continue about 100 km by road to Shillong, around 3 hours. A shared taxi costs ₹400–700 a seat and a private cab ₹2,400–4,500. Shillong Airport at Umroi has a few flights, so check it first if you are coming from Kolkata.',
+    intro: 'There is no train to Shillong, and its own airport has few flights. For almost everyone the answer is the same: get to Guwahati, then travel three to four hours by road.',
+    quickAnswer: 'Fly or take a train to Guwahati, then continue about 100 km by road to Shillong, 3 to 4 hours. A shared taxi costs ₹400–700 a seat and a private cab ₹2,400–4,500. Shillong Airport at Umroi has a few flights, so check it first if you are coming from Kolkata.',
     sections: [
-      { heading: 'By air', content: 'Guwahati airport (GAU) has direct flights from most big Indian cities and is about 3¼ hours from Shillong by road. Shillong Airport (SHL) at Umroi is much closer but has few flights, and hill weather cancels some of them.', listItems: [
+      { heading: 'By air', content: 'Guwahati airport (GAU) has direct flights from most big Indian cities and is 3 to 4 hours from Shillong by road. Shillong Airport (SHL) at Umroi is much closer but has few flights, and hill weather cancels some of them.', listItems: [
         'Guwahati airport to Shillong: about 120 km',
         'Shillong Airport to XTSY in New Shillong Township: 42 km',
         'Keep at least 5 hours between leaving Shillong and a flight from Guwahati',
