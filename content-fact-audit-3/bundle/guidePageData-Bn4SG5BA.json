@@ -1,0 +1,143 @@
+{
+  "results": [
+    {
+      "bundleName": ".output/public/assets/guidePageData-Bn4SG5BA.js",
+      "totalBytes": 1131358,
+      "mappedBytes": 1131358,
+      "unmappedBytes": 0,
+      "eolBytes": 0,
+      "sourceMapCommentBytes": 0,
+      "files": {
+        "[no source]": {
+          "size": 1559
+        },
+        "../../../src/data/trendingPages.ts": {
+          "size": 31166
+        },
+        "../../../src/data/indiaDiscoveryCatalogue.ts": {
+          "size": 19570
+        },
+        "../../../src/data/indiaDiscovery.ts": {
+          "size": 29429
+        },
+        "../../../src/data/hostelComparison.ts": {
+          "size": 5188
+        },
+        "../../../src/data/globalDiscovery.ts": {
+          "size": 45540
+        },
+        "../../../src/data/neItineraries.ts": {
+          "size": 26763
+        },
+        "../../../src/data/newShillong.ts": {
+          "size": 26130
+        },
+        "../../../src/data/nepalBhutan.ts": {
+          "size": 30351
+        },
+        "../../../src/data/seoPagesExpansion.ts": {
+          "size": 80405
+        },
+        "../../../src/data/seoPillarPages.ts": {
+          "size": 56591
+        },
+        "../../../src/data/seoDestinationPages.ts": {
+          "size": 39914
+        },
+        "../../../src/data/seoLastMinutePages.ts": {
+          "size": 11860
+        },
+        "../../../src/utils/seoDate.ts": {
+          "size": 79
+        },
+        "../../../src/data/destinationGeography.ts": {
+          "size": 6155
+        },
+        "../../../src/data/seoPageFactory.ts": {
+          "size": 37130
+        },
+        "../../../scripts/generate-seo-slugs.ts": {
+          "size": 6325
+        },
+        "../../../src/data/seoPagesRoutes.ts": {
+          "size": 20
+        },
+        "../../../src/data/seoPagesIntent.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesInstitutions.ts": {
+          "size": 144
+        },
+        "../../../src/data/seoPagesActivities.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesDurations.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesGlobalNE.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesNortheastExpansion.ts": {
+          "size": 253
+        },
+        "../../../src/data/seoPagesDining.ts": {
+          "size": 21982
+        },
+        "../../../src/data/seoPagesDiningExpansion.ts": {
+          "size": 72032
+        },
+        "../../../src/data/seoPagesDiningSpokes.ts": {
+          "size": 29155
+        },
+        "../../../src/data/seoPagesDiningInstitutions.ts": {
+          "size": 6782
+        },
+        "../../../src/data/seoAffectedSlugs.ts": {
+          "size": 10037
+        },
+        "../../../src/data/seoQualityFilter.ts": {
+          "size": 1499
+        },
+        "../../../src/data/seoPagesFestivals.ts": {
+          "size": 4906
+        },
+        "../../../src/data/seoPagesOverridesBottom50.ts": {
+          "size": 194651
+        },
+        "../../../src/data/seoPagesOverrides.ts": {
+          "size": 157361
+        },
+        "../../../src/data/seoNormalize.ts": {
+          "size": 10513
+        },
+        "../../../src/data/seoIndexPolicy.ts": {
+          "size": 597
+        },
+        "../../../src/data/seoPages.ts": {
+          "size": 123159
+        },
+        "../../../src/data/staticPageDirectory.ts": {
+          "size": 13722
+        },
+        "../../../src/lib/seo/programmaticSeo.ts": {
+          "size": 10697
+        },
+        "../../../src/data/seoLinkingWheel.ts": {
+          "size": 4781
+        },
+        "../../../src/data/guideDepth.ts": {
+          "size": 12393
+        },
+        "../../../src/lib/seo/guidePageData.ts": {
+          "size": 2455
+        },
+        "[sourceMappingURL]": {
+          "size": 0
+        },
+        "[unmapped]": {
+          "size": 0
+        }
+      }
+    }
+  ]
+}
