@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-DbqtCmrq.js",
-      "totalBytes": 392014,
-      "mappedBytes": 374984,
+      "bundleName": ".output/public/assets/index-DqXxp4gi.js",
+      "totalBytes": 392006,
+      "mappedBytes": 374976,
       "unmappedBytes": 16940,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -375,7 +375,7 @@
           "size": 20
         },
         "../../../src/data/ctrHeadlines.ts": {
-          "size": 16499
+          "size": 16491
         },
         "../../../src/lib/seo-head.ts": {
           "size": 2320
