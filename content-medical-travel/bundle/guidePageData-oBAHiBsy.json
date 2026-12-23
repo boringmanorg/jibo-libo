@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-XC1XRITv.js",
-      "totalBytes": 1181997,
-      "mappedBytes": 1181997,
+      "bundleName": ".output/public/assets/guidePageData-oBAHiBsy.js",
+      "totalBytes": 1180104,
+      "mappedBytes": 1180104,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1515
+          "size": 1574
         },
         "../../../src/data/medicalTravel.ts": {
           "size": 20335
@@ -24,10 +24,10 @@
           "size": 29325
         },
         "../../../src/data/hostelComparison.ts": {
-          "size": 5085
+          "size": 5087
         },
         "../../../src/data/globalDiscovery.ts": {
-          "size": 45436
+          "size": 45438
         },
         "../../../src/data/northeastPlanning.ts": {
           "size": 12144
@@ -42,10 +42,10 @@
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 81470
+          "size": 81426
         },
         "../../../src/data/seoPillarPages.ts": {
-          "size": 56523
+          "size": 55976
         },
         "../../../src/data/seoDestinationPages.ts": {
           "size": 39969
@@ -60,10 +60,10 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37063
+          "size": 37070
         },
         "../../../scripts/generate-seo-slugs.ts": {
-          "size": 6328
+          "size": 6331
         },
         "../../../src/data/seoPagesRoutes.ts": {
           "size": 20
@@ -93,7 +93,7 @@
           "size": 72032
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
-          "size": 29155
+          "size": 29157
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
           "size": 6782
@@ -114,7 +114,7 @@
           "size": 17602
         },
         "../../../src/data/seoPagesOverrides.ts": {
-          "size": 156269
+          "size": 155080
         },
         "../../../src/data/seoNormalize.ts": {
           "size": 10522
@@ -123,10 +123,10 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 123138
+          "size": 122991
         },
         "../../../src/data/staticPageDirectory.ts": {
-          "size": 13722
+          "size": 13681
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
           "size": 11515

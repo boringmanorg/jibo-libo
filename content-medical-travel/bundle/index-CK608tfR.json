@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-DAFMh2vO.js",
-      "totalBytes": 391920,
-      "mappedBytes": 374929,
-      "unmappedBytes": 16901,
+      "bundleName": ".output/public/assets/index-CK608tfR.js",
+      "totalBytes": 392025,
+      "mappedBytes": 374998,
+      "unmappedBytes": 16937,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 12837
+          "size": 12888
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -441,7 +441,7 @@
           "size": 330
         },
         "../../../src/routes/(guides)/guides/index.tsx": {
-          "size": 996
+          "size": 999
         },
         "../../../src/routes/(guides)/guides/$slug.tsx": {
           "size": 560
@@ -591,7 +591,7 @@
           "size": 449
         },
         "../../../src/routes/(tours)/tours/$slug.tsx": {
-          "size": 598
+          "size": 601
         },
         "../../../src/routes/(tours)/tours/3-day-meghalaya-itinerary.tsx": {
           "size": 630
@@ -633,7 +633,7 @@
           "size": 433
         },
         "../../../src/routes/(tours)/tours/shillong-tour-package.tsx": {
-          "size": 620
+          "size": 632
         },
         "../../../src/routes/(tours)/tours/travel.tsx": {
           "size": 302
@@ -687,7 +687,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16901
+          "size": 16937
         },
         "[EOLs]": {
           "size": 90

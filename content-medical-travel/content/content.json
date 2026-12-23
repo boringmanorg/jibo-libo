@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4360,
+  "words": 4365,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -5209,7 +5209,7 @@
  {
   "url": "/guides/7-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2282,
+  "words": 2319,
   "findings": [],
   "seo": {
    "title": "7-Day Meghalaya Itinerary 2026: The XTSY Deep Dive",
@@ -7137,7 +7137,7 @@
  {
   "url": "/guides/cherrapunji-tour-package",
   "status": 200,
-  "words": 2251,
+  "words": 2255,
   "findings": [],
   "seo": {
    "title": "Cherrapunji Tour Package 2026: XTSY Root Bridge Tours",
@@ -12723,13 +12723,18 @@
  {
   "url": "/guides/meghalaya-tour-package-3-days",
   "status": 200,
-  "words": 1281,
-  "findings": [],
+  "words": 1316,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \"nd trek guide fees Pricing ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Prices are per \""
+   }
+  ],
   "seo": {
-   "title": "3 Day Meghalaya Tour Package — ₹7,999 | XTSY",
-   "titleLen": 44,
-   "desc": "Best 3-day Meghalaya tour package at ₹7,999/person. Shillong, Elephant Falls, Laitlum Canyons. Stay, meals & transport included.",
-   "descLen": 128,
+   "title": "3 Day Meghalaya Tour Package with Stay and Cab | XTSY",
+   "titleLen": 53,
+   "desc": "3 day Meghalaya tour package: Private 3-day Meghalaya tour from Guwahati: Shillong, Elephant Falls and Laitlum Canyons, with stay, car and driver.",
+   "descLen": 146,
    "canonical": "https://xtsy.one/guides/meghalaya-tour-package-3-days",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -12757,7 +12762,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 2,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 48,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12767,13 +12772,13 @@
  {
   "url": "/guides/meghalaya-tour-package-5-days",
   "status": 200,
-  "words": 1299,
+  "words": 1344,
   "findings": [],
   "seo": {
-   "title": "5 Day Meghalaya Tour Package — ₹13,999 | XTSY",
-   "titleLen": 45,
-   "desc": "Complete 5-day Meghalaya tour at ₹13,999. Shillong + Cherrapunji + Dawki + Mawlynnong. All meals, stays & transport included.",
-   "descLen": 125,
+   "title": "5 Day Meghalaya Tour Package with Stay and Cab | XTSY",
+   "titleLen": 53,
+   "desc": "Private 5-day Meghalaya tour from Guwahati: Shillong, Cherrapunji, Dawki and Mawlynnong, with stays, car and driver. Minimum 4 guests.",
+   "descLen": 134,
    "canonical": "https://xtsy.one/guides/meghalaya-tour-package-5-days",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -12801,7 +12806,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 1,
-   "firstParagraphWords": 51,
+   "firstParagraphWords": 53,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12811,13 +12816,13 @@
  {
   "url": "/guides/meghalaya-tour-package-7-days",
   "status": 200,
-  "words": 1342,
+  "words": 1250,
   "findings": [],
   "seo": {
-   "title": "7 Day Meghalaya Tour Package — ₹22,999 | XTSY",
-   "titleLen": 45,
-   "desc": "Ultimate 7-day Meghalaya tour at ₹22,999. Every major attraction covered. Nongriat trek, Dawki camping, Cherrapunji waterfalls. All inclusive.",
-   "descLen": 142,
+   "title": "7 Day Meghalaya Tour Package with Stays and Cab | XTSY",
+   "titleLen": 54,
+   "desc": "Private 7-day Meghalaya tour from Guwahati: root bridge trek, Cherrapunji, Krang Suri and a riverside tent night, with car and driver. Minimum 4 guests.",
+   "descLen": 152,
    "canonical": "https://xtsy.one/guides/meghalaya-tour-package-7-days",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -12843,7 +12848,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
+   "faqSchemaQuestions": 2,
    "questionHeadings": 1,
    "firstParagraphWords": 53,
    "mentionsBrand": true,
@@ -16708,13 +16713,22 @@
  {
   "url": "/guides/shillong-tour-package-2-days",
   "status": 200,
-  "words": 1218,
-  "findings": [],
+  "words": 1274,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹2550 — \" → Departure Package Price ₹3,300 per person with private rooms, or ₹2,550 with dorm beds in Shillong. It includes one\""
+   },
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \"and Mawphlang Sacred Forest: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Can XTSY help \""
+   }
+  ],
   "seo": {
-   "title": "Shillong Tour Package 2 Days — ₹4,999 | XTSY",
-   "titleLen": 44,
-   "desc": "Shillong tour package 2 days: Quick 2-day Shillong tour at ₹4,999. Shillong Peak, Elephant Falls, Police Bazaar, Ward's Lake. Stay & meals at XTSY included.",
-   "descLen": 156,
+   "title": "Shillong Tour Package 2 Days with Stay and Cab | XTSY",
+   "titleLen": 53,
+   "desc": "Shillong tour package 2 days: Private 2-day Shillong tour: Shillong Peak, Elephant Falls, Police Bazaar and Ward's Lake, with a night at XTSY, car and driver.",
+   "descLen": 158,
    "canonical": "https://xtsy.one/guides/shillong-tour-package-2-days",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -16742,7 +16756,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 51,
+   "firstParagraphWords": 52,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -17737,8 +17751,13 @@
  {
   "url": "/guides/travel-agency-shillong",
   "status": 200,
-  "words": 1271,
-  "findings": [],
+  "words": 1303,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \": ✓ 3-day Shillong weekend: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong ✓ 5-day Shillon\""
+   }
+  ],
   "seo": {
    "title": "Best Travel Agency in Shillong 2026 | XTSY Travel",
    "titleLen": 49,
@@ -19264,7 +19283,7 @@
  {
   "url": "/tours",
   "status": 200,
-  "words": 3360,
+  "words": 3375,
   "findings": [],
   "seo": {
    "title": "Meghalaya, Northeast India & Beyond Tour Packages | XTSY",
@@ -19340,7 +19359,7 @@
  {
   "url": "/tours/4n-5d-shillong-meghalaya-tour",
   "status": 200,
-  "words": 905,
+  "words": 1052,
   "findings": [],
   "seo": {
    "title": "4 Nights 5 Days Shillong Meghalaya Tour | XTSY Tours",
@@ -19372,8 +19391,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 7,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19420,7 +19439,7 @@
  {
   "url": "/tours/5-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1102,
+  "words": 1127,
   "findings": [],
   "seo": {
    "title": "5 Day Meghalaya Itinerary: Route, Cost, Stays | XTSY",
@@ -19461,13 +19480,13 @@
  {
   "url": "/tours/5n-6d-meghalaya-holiday-package",
   "status": 200,
-  "words": 861,
+  "words": 1014,
   "findings": [],
   "seo": {
    "title": "5 Nights 6 Days Meghalaya Holiday Package | XTSY Tours",
    "titleLen": 54,
-   "desc": "An upgraded holiday experience across Meghalaya with comfortable stays and a richer, slower itinerary. Explore the 5 Nights / 6 Days itinerary and send your",
-   "descLen": 156,
+   "desc": "A six-day circuit with nights in Shillong, Cherrapunjee and a riverside tent at Shnonpedeng. Explore the 5 Nights / 6 Days itinerary and send your travel",
+   "descLen": 153,
    "canonical": "https://xtsy.one/tours/5n-6d-meghalaya-holiday-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19493,8 +19512,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19593,7 +19612,7 @@
  {
   "url": "/tours/6d-shillong-meghalaya-tour",
   "status": 200,
-  "words": 870,
+  "words": 1018,
   "findings": [],
   "seo": {
    "title": "6 Days Shillong Meghalaya Tour — 5 Nights / 6 Days | XTSY",
@@ -19625,8 +19644,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19681,7 +19700,7 @@
  {
   "url": "/tours/6n-7d-meghalaya-tour",
   "status": 200,
-  "words": 931,
+  "words": 1081,
   "findings": [],
   "seo": {
    "title": "6 Nights 7 Days Meghalaya Tour — 6 Nights / 7 Days | XTSY",
@@ -19713,8 +19732,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20031,7 +20050,7 @@
  {
   "url": "/tours/bhutan-mindful-kingdom-journey",
   "status": 200,
-  "words": 1058,
+  "words": 1061,
   "findings": [],
   "seo": {
    "title": "Bhutan Mindful Kingdom Journey — 6 Days from ₹84,999 | XTSY",
@@ -20203,8 +20222,13 @@
  {
   "url": "/tours/dawki-crystal-waters-winter-escape",
   "status": 200,
-  "words": 1028,
-  "findings": [],
+  "words": 1100,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4250 — \" tour in Meghalaya priced at ₹5,000 per person with private rooms, or ₹4,250 with dorm beds on the Shillong nights (mini\""
+   }
+  ],
   "seo": {
    "title": "Dawki Crystal Waters Winter Escape — 3 Days | XTSY",
    "titleLen": 50,
@@ -21017,7 +21041,7 @@
  {
   "url": "/tours/meghalaya-tour-packages",
   "status": 200,
-  "words": 678,
+  "words": 966,
   "findings": [],
   "seo": {
    "title": "Meghalaya Tour Packages from Guwahati: Private Trips | XTSY",
@@ -21046,8 +21070,8 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 4,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 6,
    "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21613,13 +21637,22 @@
  {
   "url": "/tours/shillong-tour-package",
   "status": 200,
-  "words": 852,
-  "findings": [],
+  "words": 956,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \"ook the 3-day Shillong tour ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong . Includes your \""
+   },
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \" The 3-day Shillong tour is ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. The 5-day tour \""
+   }
+  ],
   "seo": {
    "title": "Shillong Tour Package with Stay & Cab | XTSY",
    "titleLen": 44,
-   "desc": "Shillong tour packages including hostel or private stay, cab, guide and key sightseeing, priced per person with no hidden extras. Book direct with XTSY.",
-   "descLen": 152,
+   "desc": "Shillong tour packages with a private room or dorm stay, a private cab with driver and key sightseeing, priced per person for 4 guests. Book direct with XTSY.",
+   "descLen": 158,
    "canonical": "https://xtsy.one/tours/shillong-tour-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21654,11 +21687,16 @@
  {
   "url": "/tours/shillong-winter-cultural-sojourn",
   "status": 200,
-  "words": 1005,
-  "findings": [],
+  "words": 1092,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,100 with dorm beds on the Shillong nights (mini\""
+   }
+  ],
   "seo": {
-   "title": "Shillong Winter Cultural Sojourn — 2 Days from ₹4,800 | XTSY",
-   "titleLen": 60,
+   "title": "Shillong Winter Cultural Sojourn — 2 Nights / 3 Days | XTSY",
+   "titleLen": 59,
    "desc": "Immerse in the Scotland of East during crisp winter months — explore colonial heritage, vibrant markets, and traditional Khasi culture.",
    "descLen": 135,
    "canonical": "https://xtsy.one/tours/shillong-winter-cultural-sojourn",
