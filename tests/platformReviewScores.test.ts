@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { GOOGLE_RATING, BISTRO_GOOGLE_RATING } from '../src/data/brandFacts';
-import { hostelPlatformScores } from '../src/data/hostelPlatformScores';
+import { hostelPlatformScores, SUITE_AIRBNB_SCORE } from '../src/data/hostelPlatformScores';
 import { hostelOtaReviews } from '../src/data/hostelOtaReviews';
 import { bistroGoogleReviews } from '../src/data/bistroGoogleReviews';
 
@@ -18,11 +18,12 @@ describe('Separate listing scores', () => {
   });
   it('keeps Goibibo and MakeMyTrip as separate rows and leaves Google to the headline', () => {
     expect(hostelPlatformScores.find((r) => r.platform === 'Goibibo')).toEqual({ platform: 'Goibibo', value: '4.7', scale: 5 });
-    expect(hostelPlatformScores.find((r) => r.platform === 'MakeMyTrip')).toEqual({ platform: 'MakeMyTrip', value: '4.4', scale: 5 });
+    expect(hostelPlatformScores.find((r) => r.platform === 'MakeMyTrip')).toEqual({ platform: 'MakeMyTrip', value: '4.1', scale: 5 });
     expect(hostelPlatformScores.some((r) => r.platform === 'Google')).toBe(false);
   });
-  it('shows the hostel Airbnb score, not the suite listing', () => {
-    expect(hostelPlatformScores.find((r) => r.platform === 'Airbnb')).toMatchObject({ value: '4.4', scale: 5 });
+  it('keeps the Airbnb score for Experience by XTSY only (owner, 23 Dec 2026)', () => {
+    expect(hostelPlatformScores.some((r) => (r.platform as string) === 'Airbnb')).toBe(false);
+    expect(SUITE_AIRBNB_SCORE).toEqual({ platform: 'Airbnb', value: '4.4', scale: 5 });
     expect(hostelOtaReviews.filter((r) => r.source === 'Airbnb')).toHaveLength(3);
   });
   it('adds Trip.com presence without inventing a score', () => {
