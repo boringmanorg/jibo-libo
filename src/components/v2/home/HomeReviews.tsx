@@ -60,13 +60,15 @@ export type ReviewShowcaseProps = {
   description?: string;
   /** Extra verbatim reviews shown first (e.g. Airbnb reviews for one listing). */
   extra?: R[];
+  /** One-line rating for a single listing, shown instead of the hostel platform scores. */
+  scoreLine?: string;
   /** Render only the pop-ups (lazy-loaded from the homepage's light showcase). */
   dialogOnly?: boolean;
   initialOpen?: R | null;
   initialAll?: boolean;
 };
 
-export function Reviews({ extra = [], match, bistro, hostel, badge = 'Guest reviews', title = `${GOOGLE_RATING.value} on Google from ${GOOGLE_RATING.count} reviews`, description = 'Real words from guests of XTSY Travellers Hostel and TAB Bistro by XTSY, with hostel reviews from Airbnb and Agoda.', dialogOnly, initialOpen = null, initialAll = false }: ReviewShowcaseProps = {}) {
+export function Reviews({ extra = [], scoreLine, match, bistro, hostel, badge = 'Guest reviews', title = `${GOOGLE_RATING.value} on Google from ${GOOGLE_RATING.count} reviews`, description = 'Real words from guests of XTSY Travellers Hostel and TAB Bistro by XTSY, with hostel reviews from Airbnb and Agoda.', dialogOnly, initialOpen = null, initialAll = false }: ReviewShowcaseProps = {}) {
   const reviews = useMemo(() => {
     const all = allReviews().filter((r) => !hostel || r.property === 'XTSY Travellers Hostel');
     if (!match) return [...extra, ...all];
@@ -127,7 +129,7 @@ export function Reviews({ extra = [], match, bistro, hostel, badge = 'Guest revi
           <span className="rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.18em]">{badge}</span>
           <h2 className="xt-display m-0 text-[42px] leading-[0.95] sm:text-[64px] lg:text-[76px]">{title}</h2>
           <p className="m-0 max-w-[620px] text-[16px] leading-relaxed text-xt-fog sm:text-[18px]">{description}</p>
-          {bistro ? <p className="m-0 font-bold text-xt-paper">{rating.value} on Google from {rating.count} reviews · TAB Bistro by XTSY</p> : !extra.length && <PlatformScores />}
+          {bistro ? <p className="m-0 font-bold text-xt-paper">{rating.value} on Google from {rating.count} reviews · TAB Bistro by XTSY</p> : scoreLine ? <p className="m-0 font-bold text-xt-paper">{scoreLine}</p> : !extra.length && <PlatformScores />}
           <Button type="button" onClick={() => setAll(true)} className="xt-btn mt-2 flex h-14 items-center gap-2 rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-xt-paper hover:bg-xt-crimson/90">
             Read guest reviews <ArrowRight className="h-5 w-5" />
           </Button>
