@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-BuubBgMM.js",
-      "totalBytes": 1183775,
-      "mappedBytes": 1183775,
+      "bundleName": ".output/public/assets/guidePageData-DUctjZzL.js",
+      "totalBytes": 1183828,
+      "mappedBytes": 1183828,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -12,7 +12,7 @@
           "size": 1569
         },
         "../../../src/data/medicalTravel.ts": {
-          "size": 20332
+          "size": 20335
         },
         "../../../src/data/trendingPages.ts": {
           "size": 31162
@@ -30,7 +30,7 @@
           "size": 45542
         },
         "../../../src/data/northeastPlanning.ts": {
-          "size": 12096
+          "size": 12144
         },
         "../../../src/data/neItineraries.ts": {
           "size": 26763
@@ -111,7 +111,7 @@
           "size": 194651
         },
         "../../../src/data/guideUpgrades.ts": {
-          "size": 17622
+          "size": 17624
         },
         "../../../src/data/seoPagesOverrides.ts": {
           "size": 157406
