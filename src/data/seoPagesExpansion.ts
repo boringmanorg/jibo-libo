@@ -1,6 +1,7 @@
 // SEO Pages Expansion — 230+ new keyword-targeted pages
 // Competitor capture, transport, travel agency, experience, accommodation, long-tail tourism
 
+import { priceLine } from './meghalayaRates';
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
 import { MEGHALAYA_MONTHS } from '@/data/meghalayaMonths';
@@ -174,7 +175,7 @@ const travelAgencyPages: SEOPageData[] = [
     [
       { heading: 'Our Services', content: 'Complete travel solutions:', listItems: ['Customized Meghalaya tour packages', 'Hotel & hostel bookings', 'Car & bike rentals', 'Airport/station transfers', 'Guided treks & adventure activities', 'Group & corporate travel planning'] },
       { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 267 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with our own hostel, restaurant, and transport fleet. Local expertise you can trust.' },
-      { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: ['3-Day Shillong Explorer — ₹8,999/person', '5-Day Meghalaya Circuit — ₹14,999/person', '7-Day Complete Meghalaya — ₹19,999/person', 'Custom packages available on request'] },
+      { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: [`3-day Shillong weekend: ${priceLine('3d')}`, `5-day Shillong and Meghalaya: ${priceLine('5d')}`, `7-day circuit with the root bridge trek: ${priceLine('7d')}`] },
     ],
     [
       { question: 'Can you customize a tour package?', answer: 'Yes! We specialize in customized packages. Tell us your dates, budget, and interests, and we\'ll create the perfect Meghalaya itinerary.' },

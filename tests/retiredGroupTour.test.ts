@@ -14,12 +14,10 @@ describe('Retired Saturday group departure', () => {
   // package and did not quietly inherit the retired Saturday departure's shape:
   // it keeps a minimum group and has no fixed departure dates.
   //
-  // Owner instruction, 16 Nov 2026: Meghalaya private tours cost Rs 2,400
-  // per person per day, minimum four guests. Seven days therefore cost Rs 16,800.
-  // Keep the concrete total so an accidental catalogue price change fails.
+  // Priced from the owner's rates of 24 Dec 2026 (tests/meghalayaRates.test.ts).
   it('preserves the private seven-day package, and its owner-set rate', () => {
     const tour = getSignaturePackageBySlug('6n-7d-meghalaya-tour');
-    expect(tour?.pricePerPerson).toBe(16800);
+    expect(tour?.pricePerPerson).toBe(14200);
     expect(tour?.days).toBe(7);
     expect(tour?.minGroup).toBe(4);
     expect(tour?.departures).toBeUndefined();

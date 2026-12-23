@@ -1,6 +1,7 @@
 // Pillar Pages — 12 high-authority pages with 1500-2500 word content
 // These are the topical authority anchors for the entire SEO architecture
 
+import { PACKAGE_TERMS, priceLine } from './meghalayaRates';
 import type { SEOPageData } from './seoPages';
 
 const pillar = (
@@ -224,18 +225,18 @@ export const PILLAR_PAGES: SEOPageData[] = [
   // Remaining pillar pages with shorter but still substantial content
   pillar('meghalaya-tour-packages-pillar',
     'Meghalaya Tour Packages 2026 — Curated by Local Experts',
-    'Book curated Meghalaya tour packages from ₹4,999. 3-day, 5-day, 7-day options. All-inclusive with accommodation, transport & guide.',
+    'Private Meghalaya tour packages of 3, 5 and 7 days from Guwahati, with stays, a car and driver. Minimum 4 guests; meal plans on request.',
     'Meghalaya Tour Packages — Curated by XTSY',
     'Explore Meghalaya with expertly curated tour packages from XTSY. Based in Shillong with 5 years of local expertise, we design trips that cover the best of Meghalaya while supporting local communities and sustainable tourism. Choose from our popular packages or customize your own itinerary.',
     [
-      { heading: 'Popular Tour Packages', content: 'Our most booked packages, designed for different trip lengths and interests:', listItems: ['3-Day Shillong Express — ₹4,999/person: Shillong sightseeing + Cherrapunji day trip + Laitlum Canyons', '5-Day Meghalaya Highlights — ₹8,999/person: Shillong + Cherrapunji + Dawki/Mawlynnong + Root Bridge Trek', '7-Day Complete Meghalaya — ₹12,999/person: All highlights + Jaintia Hills + Shnongpdeng camping', '3-Day Honeymoon Package — ₹14,999/couple: Experience by XTSY + Dawki boating + Cherrapunji sunset', 'Custom Package — Price varies: Tell us your interests and duration, we\'ll design the perfect trip'] },
-      { heading: 'What\'s Included', content: 'All XTSY tour packages include:', listItems: ['Accommodation at XTSY Travellers Hostel (upgradeable to private room/glasshouse)', 'Transport in comfortable vehicle with experienced local driver', 'English-speaking local guide for all sightseeing days', 'Breakfast daily at TAB Bistro', 'All entry fees and permits', 'Emergency support and 24/7 contact', 'WhatsApp group for real-time trip coordination'] },
+      { heading: 'Popular Tour Packages', content: 'Our most booked packages, designed for different trip lengths and interests:', listItems: [`3-day Shillong weekend: ${priceLine('3d')}`, `5-day Shillong, Cherrapunji, Dawki and Mawlynnong: ${priceLine('5d')}`, `7-day circuit with the root bridge trek and a tent night: ${priceLine('7d')}`, 'Custom Package — Price varies: Tell us your interests and duration, we\'ll design the perfect trip'] },
+      { heading: 'What\'s Included', content: 'All XTSY tour packages include:', listItems: ['Private rooms or dorm beds in Shillong, and the stays on your route', 'Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Emergency support and 24/7 contact', 'WhatsApp group for real-time trip coordination'] },
       { heading: 'Why Book with XTSY', content: 'Unlike large tour operators, XTSY packages are designed by locals who live in Meghalaya. We visit every destination ourselves, know the best times and angles for photography, recommend the best local eateries, and ensure our tours benefit local communities rather than extracting value from them.', listItems: ['Local expertise — team based in Shillong since 2024', 'Verified guides — all guides personally vetted', 'Flexible itineraries — customize any package', 'Fair pricing — no hidden costs or markups', 'Responsible tourism — supporting local communities'] },
     ],
     [
-      { question: 'How much does a Meghalaya tour package cost?', answer: 'Our packages start at ₹4,999/person for a 3-day trip. The popular 5-day package is ₹8,999/person all-inclusive.' },
+      { question: 'How much does a Meghalaya tour package cost?', answer: `The 3-day tour is ${priceLine('3d')}. The 5-day tour is ${priceLine('5d')}. ${PACKAGE_TERMS}` },
       { question: 'Can I customize a tour package?', answer: 'Absolutely! Contact us on WhatsApp and we\'ll design a custom itinerary based on your interests, budget, and duration.' },
-      { question: 'Are meals included in tour packages?', answer: 'Daily breakfast at TAB Bistro is included. Lunch and dinner are at your own expense, but our guides recommend the best local eateries at every destination.' },
+      { question: 'Are meals included in tour packages?', answer: 'No. Meal plans can be added on request.' },
     ],
     ['meghalaya-travel-guide', 'meghalaya-itinerary', 'cherrapunji-tour-package', 'dawki-tour-package'],
     ['meghalaya tour packages', 'meghalaya trip package', 'meghalaya holiday package', 'book meghalaya tour', 'meghalaya tourism package']

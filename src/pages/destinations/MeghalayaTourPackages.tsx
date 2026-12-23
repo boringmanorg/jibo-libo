@@ -7,35 +7,23 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { Check, Star, Calendar, Users, MapPin } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
+import { PACKAGE_TERMS, planPrice, priceLine, rupees } from '@/data/meghalayaRates';
 import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
 
+const plan = (id: Parameters<typeof planPrice>[0], title: string, duration: string, highlights: string[], tag: string, to?: string) => {
+  const p = planPrice(id);
+  return { title, duration, highlights, tag, to, price: rupees(p.room), unit: 'per person, private rooms', dorm: rupees(p.dorm) as string | undefined };
+};
+
 const packages = [
+  plan('5d', '5-Day Shillong and Meghalaya', '5 Days / 4 Nights', ['Shillong and Umiam Lake', 'Cherrapunji waterfalls and Mawsmai Cave', 'Dawki and Mawlynnong', 'All 4 nights in New Shillong'], 'Most Popular', '/tours/4n-5d-shillong-meghalaya-tour'),
+  plan('3d', '3-Day Shillong Weekend', '3 Days / 2 Nights', ['Umiam Lake and Ward’s Lake', 'Elephant Falls and Shillong Peak', 'Laitlum Canyons and Mawphlang', 'Both nights in New Shillong'], 'Short break', '/tours/shillong-tour-package'),
+  plan('6d-circuit', '6-Day Meghalaya Circuit', '6 Days / 5 Nights', ['3 nights in New Shillong', '1 night in Cherrapunji', '1 night in a riverside tent at Shnonpedeng', 'Laitlum and Mawlynnong'], 'Stay along the way', '/tours/5n-6d-meghalaya-holiday-package'),
+  plan('7d', '7-Day Meghalaya with the Root Bridge Trek', '7 Days / 6 Nights', ['Double-decker root bridge trek', '3 nights in New Shillong, 2 in Cherrapunji', '1 night in a riverside tent at Shnonpedeng', 'Krang Suri Falls and Mawphlang'], 'Most complete', '/tours/6n-7d-meghalaya-tour'),
   {
-    title: '5-Day Meghalaya Explorer',
-    price: '₹13,999',
+    title: 'Couple Romantic Getaway', price: '₹18,999', unit: 'per couple', dorm: undefined, to: '/tours/meghalaya-couple-tour-package',
     duration: '5 Days / 4 Nights',
-    highlights: ['Shillong city tour', 'Cherrapunji waterfalls', 'Dawki boating', 'Mawlynnong village', 'All meals included'],
-    tag: 'Most Popular',
-  },
-  {
-    title: '3-Day Shillong Weekend',
-    price: '₹7,999',
-    duration: '3 Days / 2 Nights',
-    highlights: ['Shillong Peak & Umiam Lake', 'Elephant Falls', 'Laitlum Canyons', 'Stay at XTSY Hostel', 'Breakfast included'],
-    tag: 'Short break',
-  },
-  {
-    title: '7-Day Complete Meghalaya',
-    price: '₹22,999',
-    duration: '7 Days / 6 Nights',
-    highlights: ['Nongriat trek & Root Bridges', 'All Cherrapunji attractions', 'Dawki & Shnongpdeng camping', 'Mawryngkhang bamboo trail', 'All meals + transfers'],
-    tag: 'Best Value',
-  },
-  {
-    title: 'Couple Romantic Getaway',
-    price: '₹18,999',
-    duration: '5 Days / 4 Nights',
-    highlights: ['Experience by XTSY at XTSY', 'Private Dawki boating', 'Sunset at Laitlum', 'Candlelight dinner at TAB Bistro', 'All transfers'],
+    highlights: ['Experience by XTSY', 'Private Dawki boating', 'Sunset at Laitlum', 'Candlelight dinner at TAB Bistro', 'All transfers'],
     tag: 'For Couples',
   },
 ];
@@ -71,12 +59,13 @@ const MeghalayaTourPackages = () => {
           <section aria-label="In short" className="mt-8 rounded-xl border-l-4 border-primary bg-muted/40 p-6">
             <p className="text-xs font-bold tracking-wider text-muted-foreground">IN SHORT</p>
             <p className="mt-2 text-foreground leading-relaxed">
-              XTSY runs private Meghalaya tours of 3 to 7 days from Guwahati, covering Shillong, Cherrapunji, Dawki and Mawlynnong. You choose the dates and travel only with your own group. Prices are per person, and the desk confirms what is included before you pay. Travelling alone? See the{' '}
+              XTSY runs private Meghalaya tours of 3 to 7 days from Guwahati, covering Shillong, Cherrapunji, Dawki and Mawlynnong. You choose the dates and travel only with your own group. The 5-day tour is {priceLine('5d')}. {PACKAGE_TERMS} Travelling alone? See the{' '}
               <Link to="/tours/xtsy-solo-traveller-pass-meghalaya" className="text-primary underline">Solo Traveller Pass</Link>.
             </p>
           </section>
 
           <h2 className="mt-12 text-2xl font-bold text-foreground">Private Meghalaya tour packages</h2>
+          <p className="mt-2 text-sm text-muted-foreground">Included: a private 5-seater car with driver, pickup and drop in Guwahati, and your stays. Not included: meals, entry tickets, boating and trek guide fees.</p>
           <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
             {packages.map((pkg) => (
               <div key={pkg.title} className="rounded-xl border border-border p-6 hover:border-primary/30 transition-colors">
@@ -89,7 +78,8 @@ const MeghalayaTourPackages = () => {
                 <div className="flex items-center gap-4 mt-2 text-muted-foreground text-sm">
                   <span className="flex items-center gap-1"><Calendar className="h-4 w-4" />{pkg.duration}</span>
                 </div>
-                <p className="mt-4 text-3xl font-bold text-foreground">{pkg.price}<span className="text-sm font-normal text-muted-foreground"> / person</span></p>
+                <p className="mt-4 text-3xl font-bold text-foreground">{pkg.price}<span className="text-sm font-normal text-muted-foreground"> {pkg.unit}</span></p>
+                {pkg.dorm && <p className="mt-1 text-sm font-semibold text-foreground">{pkg.dorm} per person with dorm beds in Shillong</p>}
                 <ul className="mt-4 space-y-2">
                   {pkg.highlights.map((h, i) => (
                     <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
@@ -98,6 +88,7 @@ const MeghalayaTourPackages = () => {
                     </li>
                   ))}
                 </ul>
+                {pkg.to && <Link to={pkg.to} className="mt-4 inline-block text-sm font-semibold text-primary underline">See the full plan</Link>}
                 <button
                   type="button"
                   onClick={() => openWhatsApp(`Hi, I'm interested in the ${pkg.title} package.`)}

@@ -117,8 +117,8 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
     keywords: "places to visit Meghalaya, Meghalaya tourist places, Meghalaya tourism, best time visit Meghalaya",
   },
   tours: {
-    title: "Northeast India Tours from ₹7,999 | XTSY",
-    description: "30+ curated tours across Meghalaya, Nagaland, Assam, Arunachal Pradesh & Sikkim. Living root bridges, safaris, tribal festivals. From ₹7,999.",
+    title: "Northeast India Tours | XTSY",
+    description: "30+ curated tours across Meghalaya, Nagaland, Assam, and Arunachal Pradesh. Living root bridges, safaris, tribal festivals.",
     keywords: "Northeast India tours, Meghalaya tour packages, Nagaland tours, Assam safari, Arunachal Pradesh trips, Sikkim tours",
   },
 };

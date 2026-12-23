@@ -1,3 +1,4 @@
+import { PACKAGE_TERMS, priceLine } from '@/data/meghalayaRates';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -16,8 +17,8 @@ const ShillongTourPackage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Shillong Tour Package 2026 — 3 Days from ₹7,999 | XTSY</title>
-        <meta name="description" content="Explore Shillong with a 3-day curated tour package. Umiam Lake, Shillong Peak, Elephant Falls, Laitlum Canyons. Stay at XTSY Hostel. Starting ₹7,999." />
+        <title>Shillong Tour Package 2026 — 3 Days with Stay and Cab | XTSY</title>
+        <meta name="description" content="Explore Shillong with a 3-day curated tour package. Umiam Lake, Shillong Peak, Elephant Falls, Laitlum Canyons. Stay at XTSY Hostel." />
         <meta name="keywords" content="Shillong tour package, Shillong trip, things to do in Shillong, Shillong hostel, weekend trip Shillong" />
         <link rel="canonical" href="https://xtsy.one/shillong-tour-package" />
       </Helmet>
@@ -63,8 +64,8 @@ const ShillongTourPackage = () => {
           </div>
 
           <section className="mt-12 bg-primary/10 rounded-2xl p-8 text-center">
-            <h2 className="text-2xl font-bold text-foreground">Book Shillong Tour — Starting ₹7,999</h2>
-            <p className="mt-2 text-muted-foreground">Includes stay at XTSY, breakfast, guided tours, and transfers.</p>
+            <h2 className="text-2xl font-bold text-foreground">Book the 3-day Shillong tour</h2>
+            <p className="mt-2 text-muted-foreground">{priceLine('3d')}. Includes your stay, a private 5-seater car with driver, and pickup and drop in Guwahati. {PACKAGE_TERMS}</p>
             <button
               type="button"
               onClick={() => openWhatsApp("Hi, I'm interested in the Shillong tour package.")}

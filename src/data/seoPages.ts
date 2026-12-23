@@ -1,4 +1,5 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
+import { PACKAGE_TERMS, priceLine } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
 import { TRENDING_NE_PAGES, TRENDING_NB_PAGES } from './trendingPages';
@@ -511,11 +512,11 @@ const rentalPages: SEOPageData[] = [
 // ============================================================================
 
 const tourPages: SEOPageData[] = [
-  tour('meghalaya-tour-package-3-days', '3 Day Meghalaya Tour Package — ₹7,999 | XTSY', 'Best 3-day Meghalaya tour package at ₹7,999/person. Shillong, Elephant Falls, Laitlum Canyons. Stay, meals & transport included.', '3-Day Meghalaya Tour Package', 'Short on time? Our 3-day Meghalaya package covers Shillong\'s best attractions with comfortable stay at XTSY, meals at TAB Bistro, and guided sightseeing.',
+  tour('meghalaya-tour-package-3-days', '3 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 3-day Meghalaya tour from Guwahati: Shillong, Elephant Falls and Laitlum Canyons, with stay, car and driver. Minimum 4 guests.', '3-Day Meghalaya Tour Package', 'Short on time? Our 3-day Meghalaya package covers Shillong\'s best attractions with two nights at XTSY and a private car with driver.',
     [
       { heading: 'Day-by-Day Itinerary', content: 'A compact but complete Meghalaya experience:', listItems: ['Day 1: Arrive Shillong → Umiam Lake → XTSY check-in → Police Bazaar evening', 'Day 2: Shillong Peak → Elephant Falls → Laitlum Canyons → Bonfire', 'Day 3: Ward\'s Lake → Don Bosco Museum → Departure'] },
-      { heading: 'What\'s Included', content: 'Everything you need:', listItems: ['2 nights at XTSY Hostel/Private Room', 'All meals (breakfast, lunch, dinner)', 'Local transport & sightseeing', 'English-speaking guide', 'Airport/station pickup & drop'] },
-      { heading: 'Pricing', content: 'Starting from ₹7,999 per person (twin sharing). Solo travelers: ₹9,999. Group discounts available for 6+ travelers.' },
+      { heading: 'What\'s Included', content: 'Everything you need:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: private rooms or dorm beds in Shillong', 'Not included: meals, entry tickets, boating and trek guide fees'] },
+      { heading: 'Pricing', content: `${priceLine('3d')}. ${PACKAGE_TERMS}` },
     ],
     [
       { question: 'Is 3 days enough for Meghalaya?', answer: 'Three days covers Shillong\'s highlights well. For Cherrapunji and Dawki, we recommend our 5-day or 7-day packages.' },
@@ -525,11 +526,11 @@ const tourPages: SEOPageData[] = [
     ['3 day meghalaya tour package', 'meghalaya 3 day trip', 'short trip meghalaya', 'weekend meghalaya package']
   ),
 
-  tour('meghalaya-tour-package-5-days', '5 Day Meghalaya Tour Package — ₹13,999 | XTSY', 'Complete 5-day Meghalaya tour at ₹13,999. Shillong + Cherrapunji + Dawki + Mawlynnong. All meals, stays & transport included.', '5-Day Meghalaya Tour Package — Complete Experience', 'Our most popular package! 5 days covering Shillong, Cherrapunji waterfalls, Dawki river, and Mawlynnong village. All-inclusive with stays at XTSY, meals, transport, and guided tours.',
+  tour('meghalaya-tour-package-5-days', '5 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 5-day Meghalaya tour from Guwahati: Shillong, Cherrapunji, Dawki and Mawlynnong, with stays, car and driver. Minimum 4 guests.', '5-Day Meghalaya Tour Package — Complete Experience', 'Our most popular package! 5 days covering Shillong, Cherrapunji waterfalls, Dawki river, and Mawlynnong village. It includes four nights at XTSY and a private car with driver.',
     [
       { heading: 'Complete Itinerary', content: 'The perfect Meghalaya exploration:', listItems: ['Day 1: Guwahati → Shillong, Umiam Lake, Police Bazaar', 'Day 2: Shillong Peak, Elephant Falls, Laitlum Canyons', 'Day 3: Cherrapunji — Nohkalikai Falls, Mawsmai Cave, Seven Sisters', 'Day 4: Dawki boating, Mawlynnong village, Living Root Bridge', 'Day 5: Local market shopping, departure'] },
-      { heading: 'Package Includes', content: 'All-inclusive pricing:', listItems: ['4 nights XTSY accommodation', 'All meals & snacks', 'Private transport throughout', 'Entry fees to all attractions', 'Local guide for all excursions', 'Airport pickup & drop'] },
-      { heading: 'Pricing', content: '₹13,999/person (twin sharing). Solo: ₹16,999. Family (4 pax): ₹12,999/person.' },
+      { heading: 'Package Includes', content: 'What the price covers:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: private rooms or dorm beds in Shillong', 'Not included: meals, entry tickets, boating and trek guide fees'] },
+      { heading: 'Pricing', content: `${priceLine('5d')}. ${PACKAGE_TERMS}` },
     ],
     [
       { question: 'Is this package suitable for families?', answer: 'Yes! We have family-friendly vehicles, kid-safe accommodations, and adjustable activity levels.' },
@@ -539,27 +540,27 @@ const tourPages: SEOPageData[] = [
     ['5 day meghalaya tour', 'meghalaya 5 day package', 'meghalaya tour 5 days', 'complete meghalaya tour']
   ),
 
-  tour('meghalaya-tour-package-7-days', '7 Day Meghalaya Tour Package — ₹22,999 | XTSY', 'Ultimate 7-day Meghalaya tour at ₹22,999. Every major attraction covered. Nongriat trek, Dawki camping, Cherrapunji waterfalls. All inclusive.', '7-Day Complete Meghalaya Tour Package', 'The ultimate Meghalaya experience! 7 days covering every major destination including the Nongriat trek to Double Decker Root Bridge, Dawki camping, Shnongpdeng adventures, and all Cherrapunji waterfalls.',
+  tour('meghalaya-tour-package-7-days', '7 Day Meghalaya Tour Package with Stays and Cab | XTSY', 'Private 7-day Meghalaya tour from Guwahati: root bridge trek, Cherrapunji, Krang Suri and a riverside tent night, with car and driver. Minimum 4 guests.', '7-Day Complete Meghalaya Tour Package', 'The ultimate Meghalaya experience! 7 days covering every major destination including the Nongriat trek to Double Decker Root Bridge, Dawki camping, Shnongpdeng adventures, and all Cherrapunji waterfalls.',
     [
-      { heading: 'Full 7-Day Itinerary', content: 'The complete Meghalaya circuit:', listItems: ['Day 1: Arrive Shillong, Umiam Lake, evening exploration', 'Day 2: Shillong sightseeing — Peak, Elephant Falls, Cathedral', 'Day 3: Cherrapunji — Nohkalikai, Seven Sisters, Mawsmai Cave', 'Day 4: Nongriat Trek — Double Decker Root Bridge (overnight)', 'Day 5: Return from Nongriat, Eco Park, rest', 'Day 6: Dawki + Shnongpdeng — boating, camping, cliff jumping', 'Day 7: Mawlynnong + departure'] },
-      { heading: 'Adventure Highlights', content: 'This package includes thrilling experiences:', listItems: ['Nongriat trek (3,500 steps!) to Double Decker Root Bridge', 'Crystal-clear Umngot River boating at Dawki', 'Cliff jumping & zip-lining at Shnongpdeng', 'Mawryngkhang bamboo trail (optional)', 'Night camping under stars'] },
-      { heading: 'Pricing Details', content: '₹22,999/person (twin sharing). Includes everything: stay, all meals, transport, guide, entry fees, camping gear.' },
+      { heading: 'Full 7-Day Itinerary', content: 'The complete Meghalaya circuit:', listItems: ['Day 1: Guwahati to Shillong, Umiam Lake', 'Day 2: Shillong and Mawphlang Sacred Forest', 'Day 3: Cherrapunji: Nohkalikai Falls, Mawsmai Cave; night in Cherrapunji', 'Day 4: Double-decker root bridge trek; night in Cherrapunji', 'Day 5: Krang Suri Falls and Dawki; night in a riverside tent at Shnonpedeng', 'Day 6: Mawlynnong, then back to Shillong', 'Day 7: Shillong to Guwahati'] },
+      { heading: 'Adventure Highlights', content: 'This package includes thrilling experiences:', listItems: ['Nongriat trek (3,500 steps each way) to the double-decker root bridge, with a registered guide', 'Boating on the Umngot River at Dawki (paid at the river)', 'Krang Suri Falls', 'A night in a riverside tent'] },
+      { heading: 'Pricing Details', content: `${priceLine('7d')}. It includes a private car with driver, pickup and drop in Guwahati, your stays and the tent night. ${PACKAGE_TERMS}` },
     ],
     [
-      { question: 'Is the Nongriat trek difficult?', answer: 'The trek involves 3,500 steps down and up. It requires moderate fitness. We provide guides and can adjust the pace. Not recommended for elderly or those with knee issues.' },
+      { question: 'Is the Nongriat trek difficult?', answer: 'The trek involves 3,500 steps down and up. It requires moderate fitness. A registered guide is compulsory and costs around ₹800 one way. Not recommended for elderly or those with knee issues.' },
       { question: 'Is camping at Shnongpdeng safe?', answer: 'Yes! We use professional camping gear, and our guides are experienced. The campsite is well-maintained with basic sanitation facilities.' },
     ],
     ['meghalaya-tour-package-5-days', 'nongjrong-tour-package', 'meghalaya-adventure-package'],
     ['7 day meghalaya tour', 'meghalaya week trip', 'complete meghalaya package', 'meghalaya 7 day itinerary']
   ),
 
-  tour('shillong-tour-package-2-days', 'Shillong Tour Package 2 Days — ₹4,999 | XTSY', 'Quick 2-day Shillong tour at ₹4,999. Shillong Peak, Elephant Falls, Police Bazaar, Ward\'s Lake. Stay & meals at XTSY included.', '2-Day Shillong Tour Package — Weekend Getaway', 'Perfect for a quick weekend escape! Our 2-day Shillong package covers the city\'s best attractions with comfortable stay at XTSY and meals at TAB Bistro.',
+  tour('shillong-tour-package-2-days', 'Shillong Tour Package 2 Days with Stay and Cab | XTSY', 'Private 2-day Shillong tour: Shillong Peak, Elephant Falls, Police Bazaar and Ward\'s Lake, with a night at XTSY, car and driver. Minimum 4 guests.', '2-Day Shillong Tour Package — Weekend Getaway', 'Perfect for a quick weekend escape! Our 2-day Shillong package covers the city\'s best attractions with a night at XTSY and a private car with driver.',
     [
       { heading: 'Weekend Itinerary', content: 'Pack the best of Shillong in 2 days:', listItems: ['Day 1: Arrive → Shillong Peak → Elephant Falls → Police Bazaar', 'Day 2: Ward\'s Lake → Cathedral → Don Bosco Museum → Departure'] },
-      { heading: 'Package Price', content: '₹4,999/person including 1 night XTSY stay, all meals, local transport, and guide.' },
+      { heading: 'Package Price', content: `${priceLine('2d')}. It includes one night at XTSY and a private car with driver. ${PACKAGE_TERMS}` },
     ],
     [
-      { question: 'Can I extend to 3 days?', answer: 'Yes! Add a day trip to Laitlum Canyons and Mawphlang Sacred Forest for just ₹2,500 more.' },
+      { question: 'Can I extend to 3 days?', answer: `Yes. The 3-day tour adds Laitlum Canyons and Mawphlang Sacred Forest: ${priceLine('3d')}.` },
     ],
     ['meghalaya-tour-package-3-days', 'shillong-weekend-trip'],
     ['shillong tour package 2 days', '2 day shillong trip', 'shillong weekend getaway', 'quick shillong tour']

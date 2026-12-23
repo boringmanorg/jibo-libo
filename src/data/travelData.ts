@@ -3,6 +3,7 @@
 // All tour packages, types, and constants
 // ============================================
 
+import { PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, planPrice, rupees } from './meghalayaRates';
 import { tourItineraries } from "./tourItineraries";
 import { isDroppedTourSlug } from "./removedPages";
 import { indiaExpansionTours } from "./indiaExpansionTours";
@@ -86,6 +87,8 @@ export interface TourPackage {
   faqs?: { q: string; a: string }[];
   /** Fixed per-person price flag — disables currency multiplier on detail page. */
   fixedPrice?: boolean;
+  /** Price per person with dorm beds on the Shillong nights (Meghalaya packages, minimum 4 guests). */
+  dormPrice?: string;
 }
 
 export type TravelTheme = "all" | "adventure" | "cultural" | "leisure" | "educational";
@@ -225,7 +228,11 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Three days at Dawki in the dry months, when the Umngot runs clear enough to see the riverbed from the boats: the boat ride, the old suspension bridge, the Tamabil border, and a night by the river at Shnonpedeng.",
       duration: "3 Days",
       difficulty: "Easy",
-    price: "₹7,200",
+    price: rupees(planPrice('3d-dawki').room),
+      dormPrice: rupees(planPrice('3d-dawki').dorm),
+      fixedPrice: true,
+      inclusions: PACKAGE_INCLUSIONS,
+      exclusions: PACKAGE_EXCLUSIONS,
       image: dawkiCrystalClearImg,
       rating: 4.7,
       category: "leisure",
@@ -253,9 +260,13 @@ export const northeastTours: Record<string, TourPackage[]> = {
       id: 5,
       title: "Shillong Winter Cultural Sojourn",
       description: "Immerse in the Scotland of East during crisp winter months — explore colonial heritage, vibrant markets, and traditional Khasi culture.",
-      duration: "2 Days",
+      duration: "2 Nights / 3 Days",
       difficulty: "Easy",
-    price: "₹4,800",
+    price: rupees(planPrice('3d').room),
+      dormPrice: rupees(planPrice('3d').dorm),
+      fixedPrice: true,
+      inclusions: PACKAGE_INCLUSIONS,
+      exclusions: PACKAGE_EXCLUSIONS,
       image: shillongCherryBlossomImg,
       rating: 4.7,
       category: "cultural",
