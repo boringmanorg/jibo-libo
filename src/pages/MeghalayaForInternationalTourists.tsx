@@ -132,12 +132,12 @@ export default function MeghalayaForInternationalTourists() {
             <Card className="p-5">
               <Car className="w-5 h-5 text-primary mb-2" />
               <h3 className="font-semibold mb-1">Shared Sumo</h3>
-              <p className="text-sm text-muted-foreground">Rs 400–600 per seat from Paltan Bazaar · departs until roughly 5 PM.</p>
+              <p className="text-sm text-muted-foreground">About Rs 400–700 per seat from Paltan Bazaar · departs until roughly 5 PM.</p>
             </Card>
             <Card className="p-5">
               <Car className="w-5 h-5 text-primary mb-2" />
               <h3 className="font-semibold mb-1">Bus</h3>
-              <p className="text-sm text-muted-foreground">Rs 250–550 from Guwahati ISBT · 4–5 hrs · best budget-friendly option.</p>
+              <p className="text-sm text-muted-foreground">About Rs 150–350 from Guwahati · 3.5–4 hrs · best budget-friendly option.</p>
             </Card>
           </div>
           <p className="text-sm text-muted-foreground mt-3">

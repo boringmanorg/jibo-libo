@@ -920,7 +920,7 @@ export const meghalayaDestinations: MeghalayaDestination[] = [
     region: 'Jaintia Hills',
     category: 'waterfall',
     bestTimeToVisit: 'June to September. The falls are fullest then; October to March brings dry paths and clear days.',
-    howToReach: 'On the Shillong–Jowai road (NH6), about 5 km before Jowai. Jowai is about 66 km from Shillong.',
+    howToReach: 'On the Shillong–Jowai road (NH6), about 5 km before Jowai. Jowai is about 64 km from Shillong.',
     travelTips: ['Stay on the stone path through the fields', 'Combine with Ialong Park and Thadlaskein Lake in one Jowai day', 'Rocks near the water are slippery'],
     thingsToDo: ['Waterfall viewpoint', 'Walk across the rice fields', 'Ialong Park views over the Pynthorwah valley'],
     nearbyAttractions: ['Thadlaskein Lake', 'Nartiang Monoliths', 'Krang Suri Falls'],

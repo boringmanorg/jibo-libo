@@ -28,7 +28,7 @@ const BlogItinerary5Day = () => (
         <div className="mt-8 space-y-6">
           {[
             { day: 'Day 1', title: 'Shillong Arrival', places: ['Guwahati Airport → Shillong', 'Umiam Lake stop', 'XTSY check-in', 'Police Bazaar walk', 'TAB Bistro dinner'] },
-            { day: 'Day 2', title: 'Shillong Sightseeing', places: ['Shillong Peak sunrise', 'Elephant Falls', 'Laitlum Canyons', 'Mawphlang Sacred Forest', 'Don Bosco Museum'] },
+            { day: 'Day 2', title: 'Shillong Sightseeing', places: ['Shillong Peak viewpoint (opens 9 AM)', 'Elephant Falls', 'Laitlum Canyons', 'Mawphlang Sacred Forest', 'Don Bosco Museum'] },
             { day: 'Day 3', title: 'Cherrapunji Day', places: ['Drive to Cherrapunji', 'Nohkalikai Falls', 'Mawsmai Cave', 'Seven Sisters Falls viewpoint', 'Eco Park Sohra', 'Return to Shillong or stay at Cherrapunji'] },
             { day: 'Day 4', title: 'Nongriat Trek', places: ['Tyrna village start', 'Descend 3,500 steps', 'Double Decker Living Root Bridge', 'Swim in rock pools', 'Rainbow Falls', 'Overnight in Nongriat or climb back'] },
             { day: 'Day 5', title: 'Dawki & Departure', places: ['Drive to Dawki', 'Crystal-clear Umngot River boating', 'Mawlynnong cleanest village', 'Bamboo skywalk', 'Return to Shillong for departure'] },

@@ -66,7 +66,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   // ── Attractions (destination pages) ───────────────────────────────────────────────────────────
   '/destinations/meghalaya/dawki/dawki-umngot-river': {
     title: 'Dawki River: When Boats Look Like They Float (Best Months)',
-    description: 'The Umngot at Dawki is 95 km (about 3 hours) from Shillong. The water is clearest November to February and murky in the monsoon. Boating, the bridge and tips.',
+    description: 'The Umngot at Dawki is about 80 km (3 hours) from Shillong. The water is clearest November to February and murky in the monsoon. Boating, the bridge and tips.',
   },
   '/destinations/meghalaya/shillong/elephant-falls': {
     title: 'Elephant Falls Shillong: Entry Fee, Timings & All 3 Tiers',
@@ -122,7 +122,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/destinations/meghalaya/dawki/dawki-suspension-bridge': {
     title: 'Dawki Bridge: The British-Era Span Over a Glass-Clear River',
-    description: 'The British-era suspension bridge over the Umngot in Dawki town, 95 km from Shillong. The water is clearest November to February. Photo tips and nearby stops.',
+    description: 'The British-era bridge over the Umngot in Dawki town, about 80 km from Shillong. The water is clearest November to February. Photo tips, nearby stops.',
   },
   '/destinations/meghalaya/mawsynram/mawjymbuin-cave': {
     title: 'Mawjymbuin Cave: The Natural Shiva Lingam Near Mawsynram',
@@ -224,7 +224,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/guides/shillong-to-dawki-trip': {
     title: 'Shillong to Dawki Day Trip: Timing It for Clear Water',
-    description: 'Plan a Shillong to Dawki day trip: 95 km and about 3 hours each way, with the clearest water from November to February. Route, timing and boating.',
+    description: 'Plan a Shillong to Dawki day trip: about 80 km and 3 hours each way, with the clearest water from November to February. Route, timing and boating.',
   },
   '/guides/meghalaya-in-january': {
     title: 'Meghalaya in January: Cold, Clear and Worth It?',
