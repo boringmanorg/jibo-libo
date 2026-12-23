@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-CcDFpDtC.js",
-      "totalBytes": 1183869,
-      "mappedBytes": 1183869,
+      "bundleName": ".output/public/assets/guidePageData-XC1XRITv.js",
+      "totalBytes": 1181997,
+      "mappedBytes": 1181997,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1569
+          "size": 1515
         },
         "../../../src/data/medicalTravel.ts": {
           "size": 20335
@@ -21,13 +21,13 @@
           "size": 19570
         },
         "../../../src/data/indiaDiscovery.ts": {
-          "size": 29429
+          "size": 29325
         },
         "../../../src/data/hostelComparison.ts": {
-          "size": 5194
+          "size": 5085
         },
         "../../../src/data/globalDiscovery.ts": {
-          "size": 45542
+          "size": 45436
         },
         "../../../src/data/northeastPlanning.ts": {
           "size": 12144
@@ -42,10 +42,10 @@
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 81465
+          "size": 81470
         },
         "../../../src/data/seoPillarPages.ts": {
-          "size": 56603
+          "size": 56523
         },
         "../../../src/data/seoDestinationPages.ts": {
           "size": 39969
@@ -60,10 +60,10 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37131
+          "size": 37063
         },
         "../../../scripts/generate-seo-slugs.ts": {
-          "size": 6331
+          "size": 6328
         },
         "../../../src/data/seoPagesRoutes.ts": {
           "size": 20
@@ -93,7 +93,7 @@
           "size": 72032
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
-          "size": 29157
+          "size": 29155
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
           "size": 6782
@@ -108,22 +108,22 @@
           "size": 4906
         },
         "../../../src/data/seoPagesOverridesBottom50.ts": {
-          "size": 194651
+          "size": 194606
         },
         "../../../src/data/guideUpgrades.ts": {
-          "size": 17747
+          "size": 17602
         },
         "../../../src/data/seoPagesOverrides.ts": {
-          "size": 157324
+          "size": 156269
         },
         "../../../src/data/seoNormalize.ts": {
-          "size": 10542
+          "size": 10522
         },
         "../../../src/data/seoIndexPolicy.ts": {
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 123224
+          "size": 123138
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 13722

@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-IEbV62Eb.js",
-      "totalBytes": 392006,
-      "mappedBytes": 374976,
-      "unmappedBytes": 16940,
+      "bundleName": ".output/public/assets/index-DAFMh2vO.js",
+      "totalBytes": 391920,
+      "mappedBytes": 374929,
+      "unmappedBytes": 16901,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 12855
+          "size": 12837
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -441,7 +441,7 @@
           "size": 330
         },
         "../../../src/routes/(guides)/guides/index.tsx": {
-          "size": 999
+          "size": 996
         },
         "../../../src/routes/(guides)/guides/$slug.tsx": {
           "size": 560
@@ -618,7 +618,7 @@
           "size": 644
         },
         "../../../src/routes/(tours)/tours/meghalaya-tour-packages.tsx": {
-          "size": 841
+          "size": 815
         },
         "../../../src/routes/(tours)/tours/motorbike-expedition-northeast-india.tsx": {
           "size": 734
@@ -687,7 +687,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16940
+          "size": 16901
         },
         "[EOLs]": {
           "size": 90
