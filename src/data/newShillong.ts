@@ -181,7 +181,7 @@ function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: s
       ...extraFaq,
     ],
     keywords: [`hostel near ${p.short.toLowerCase()}`, `stay near ${p.short.toLowerCase()}`, `rooms near ${p.short.toLowerCase()}`, 'new shillong township stay'],
-    relatedSlugs: related(slug),
+    relatedSlugs: related(slug, p.id === 'neigrihms' ? ['neigrihms-medical-travel-assistance', 'neigrihms-opd-timings-and-departments'] : []),
     ctaText: 'Check rooms and book', ctaLink: BOOKING_URL,
   };
 }
@@ -246,7 +246,7 @@ function roomsPage(p: NSPlace): Page {
       { question: 'Can I stay for a week or a month?', answer: 'Yes. The workation plans at XTSY include breakfast from the TAB Bistro menu, stable business internet and daily housekeeping.' },
     ],
     keywords: [`private room near ${p.short.toLowerCase()}`, `rooms near ${p.short.toLowerCase()}`, `family room near ${p.short.toLowerCase()}`, `stay near ${p.short.toLowerCase()}`, `accommodation near ${p.short.toLowerCase()}`],
-    relatedSlugs: related(slug, [p.id === 'airport' ? 'hostel-near-shillong-airport' : '']).filter(Boolean),
+    relatedSlugs: related(slug, p.id === 'neigrihms' ? ['neigrihms-medical-travel-assistance', 'neigrihms-opd-timings-and-departments', 'neigrihms-international-patients'] : [p.id === 'airport' ? 'hostel-near-shillong-airport' : '']).filter(Boolean),
     ctaText: 'Check rooms and book', ctaLink: BOOKING_URL,
   };
 }

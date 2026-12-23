@@ -35,6 +35,7 @@ export const TOP20_SEO_OVERRIDES: SEOOverride[] = [
 import { BOTTOM50_SEO_REWRITES } from './seoPagesOverridesBottom50';
 import { NE_ITINERARY_PAGES } from './neItineraries';
 import { NEW_SHILLONG_PAGES } from './newShillong';
+import { GUIDE_UPGRADES } from './guideUpgrades';
 
 // Top-20 wins on conflicts (curated > auto-rewrite).
 const OVERRIDE_MAP: Record<string, SEOOverride> = {
@@ -44,6 +45,8 @@ const OVERRIDE_MAP: Record<string, SEOOverride> = {
   ...Object.fromEntries(NE_ITINERARY_PAGES.map(o => [o.slug, o])),
   // New Shillong cluster built from the place records in newShillong.ts (5 Dec 2026).
   ...Object.fromEntries(NEW_SHILLONG_PAGES.map(o => [o.slug, o])),
+  // Rewritten Meghalaya guides, facts checked 23 Dec 2026.
+  ...Object.fromEntries(GUIDE_UPGRADES.map(o => [o.slug, o])),
 };
 
 export function applySEOOverrides(pages: SEOPageData[]): SEOPageData[] {

@@ -56,10 +56,10 @@ const MeghalayaTourPackages = () => {
           ]} />
           <HeroSplit>
           <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">
-            Meghalaya Tour Packages 2026
+            Meghalaya Group Tour from Guwahati and Private Packages
           </h1>
           <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
-            Curated tour packages combining stays at XTSY Hostel Shillong, guided tours to Meghalaya's best destinations, and dining at TAB Bistro. Everything included — just pack your bags.
+            Join the Saturday group tour if you are travelling alone or as a small group, or book a private package on your own dates. The group tour starts and ends in Guwahati.
           </p>
           </HeroSplit>
           <p className="mt-4 text-muted-foreground max-w-3xl">
@@ -98,6 +98,20 @@ const MeghalayaTourPackages = () => {
                 </li>
               ))}
             </ol>
+            <h3 className="mt-6 text-lg font-semibold text-foreground">Not included</h3>
+            <p className="mt-2 text-sm text-muted-foreground">Flights or trains to Guwahati, lunch and dinner, entry and camera fees, boat or cruise tickets, and personal spending. Ask the desk about anything you are unsure of before you pay.</p>
+            <h3 className="mt-6 text-lg font-semibold text-foreground">Is it right for you?</h3>
+            <ul className="mt-2 space-y-2">
+              {[
+                'Good for: first visits, solo travellers and friends who want transport sorted',
+                'Unpack once: all three nights are at the same hostel',
+                `It runs when at least ${T.minGroup} guests have booked, so ask the desk about your date before buying flights`,
+                'Not on this route: Dawki, Mawlynnong and the double-decker root bridge trek. For those, book a private package',
+                'Day 1 starts at 5 AM in Guwahati, so arrive the evening before',
+              ].map((t) => (
+                <li key={t} className="flex items-start gap-2 text-sm text-muted-foreground"><Check className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />{t}</li>
+              ))}
+            </ul>
             <p className="mt-4 text-sm text-muted-foreground">{T.cancellation}</p>
           </section>
 

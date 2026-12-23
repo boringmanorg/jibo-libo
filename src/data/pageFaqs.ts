@@ -60,6 +60,9 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'Can you arrange a surprise or celebration?', a: 'Yes. Tell the XTSY desk before you arrive and the Experience by XTSY decoration add-on can be arranged for an anniversary, proposal or birthday, at ₹2,500, once per stay.' },
   ],
   '/tours/meghalaya-tour-packages': [
+    { q: 'How much is the Meghalaya group tour from Guwahati?', a: '₹9,000 per person for 4 days and 3 nights, which is ₹2,250 a day. It includes transport with a driver, three nights at XTSY Travellers Hostel and breakfast.' },
+    { q: 'When does the Saturday group tour leave?', a: 'On the 1st and 3rd Saturday of every month, from Guwahati at 5 AM, when at least 4 guests have booked.' },
+    { q: 'Which places does the group tour visit?', a: 'Kamakhya Temple, Umiam Lake, Elephant Falls, Cherrapunji, Phe Phe Falls and Krang Suri Falls, returning to Guwahati on day 4. Dawki and the double-decker root bridge are not on this route.' },
     { q: 'How many days do I need for Meghalaya?', a: 'Five to seven days covers Shillong, Sohra, Dawki, Mawlynnong and a root-bridge trek. Shorter trips work if you focus on Shillong and Sohra.' },
     { q: 'Can I join a group if I am travelling alone?', a: TOUR_OPTIONS },
     { q: 'Where do the tours start?', a: 'XTSY tours pick up and drop in Guwahati, at the airport or railway station.' },

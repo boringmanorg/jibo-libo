@@ -21,17 +21,17 @@ const BlogItinerary5Day = () => (
       <div className="container mx-auto px-4 max-w-4xl py-12">
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do', href: '/guides/things-to-do-in-meghalaya' }, { label: '5-Day Itinerary' }]} />
         <HeroSplit>
-        <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">5-Day Meghalaya Itinerary — The Complete Trip</h1>
-        <p className="mt-4 text-muted-foreground">Covering Shillong, Cherrapunji, the Living Root Bridge trek, and Dawki — this is the definitive Meghalaya travel plan.</p>
+        <h1 className="mt-6 text-3xl md:text-4xl font-bold text-foreground">5-Day Meghalaya Itinerary from Guwahati</h1>
+        <p className="mt-4 text-foreground leading-relaxed" data-quick-answer>Day 1 Guwahati to Shillong, day 2 Cherrapunji, day 3 the double-decker root bridge trek, day 4 Dawki and Mawlynnong, day 5 Laitlum and back to Guwahati. The trek gets a full day because it is about 3,500 steps each way. Best from October to April.</p>
         </HeroSplit>
 
         <div className="mt-8 space-y-6">
           {[
-            { day: 'Day 1', title: 'Shillong Arrival', places: ['Guwahati Airport → Shillong', 'Umiam Lake stop', 'XTSY check-in', 'Police Bazaar walk', 'TAB Bistro dinner'] },
-            { day: 'Day 2', title: 'Shillong Sightseeing', places: ['Shillong Peak viewpoint (opens 9 AM)', 'Elephant Falls', 'Laitlum Canyons', 'Mawphlang Sacred Forest', 'Don Bosco Museum'] },
-            { day: 'Day 3', title: 'Cherrapunji Day', places: ['Drive to Cherrapunji', 'Nohkalikai Falls', 'Mawsmai Cave', 'Seven Sisters Falls viewpoint', 'Eco Park Sohra', 'Return to Shillong or stay at Cherrapunji'] },
-            { day: 'Day 4', title: 'Nongriat Trek', places: ['Tyrna village start', 'Descend 3,500 steps', 'Double Decker Living Root Bridge', 'Swim in rock pools', 'Rainbow Falls', 'Overnight in Nongriat or climb back'] },
-            { day: 'Day 5', title: 'Dawki & Departure', places: ['Drive to Dawki', 'Crystal-clear Umngot River boating', 'Mawlynnong cleanest village', 'Bamboo skywalk', 'Return to Shillong for departure'] },
+            { day: 'Day 1', title: 'Guwahati to Shillong', places: ['About 3 hours by road, or 3¼ hours from Guwahati airport', 'Stop at Umiam Lake', 'Check in, then Ward’s Lake or Police Bazar in the evening', 'Sleep in Shillong'] },
+            { day: 'Day 2', title: 'Cherrapunji (Sohra)', places: ['About 2 hours from New Shillong', 'Nohkalikai Falls viewpoint', 'Mawsmai Cave', 'Seven Sisters Falls viewpoint', 'Sleep in Sohra, close to the trek start'] },
+            { day: 'Day 3', title: 'Double-decker root bridge trek', places: ['Start from Tyrna by 7 or 8 AM with a registered guide', 'About 3,500 steps down to Nongriat, and the same back up', 'Allow 5 to 7 hours; Rainbow Falls needs extra time', 'Sleep in Sohra, or in Nongriat village'] },
+            { day: 'Day 4', title: 'Dawki and Mawlynnong', places: ['Umngot River boating at Dawki, clearest from November to April', 'Mawlynnong village and the short walk to the Riwai root bridge', 'Avoid Sundays: Mawlynnong is closed to day visitors', 'Back to Shillong for the night'] },
+            { day: 'Day 5', title: 'Laitlum and departure', places: ['Laitlum Canyons early, before the cloud builds', 'Elephant Falls or Shillong Peak if time allows (the Peak is closed on Wednesdays)', 'Leave Shillong by midday for a flight after 6 PM', 'About 3¼ hours to Guwahati airport'] },
           ].map(item => (
             <div key={item.day} className="border border-border rounded-xl p-6">
               <h2 className="text-lg font-bold text-foreground flex items-center gap-2">
@@ -53,10 +53,10 @@ const BlogItinerary5Day = () => (
           id="five-day-notes"
           title="Before you set out"
           notes={[
-            { h: 'The root bridge trek', p: 'The walk from Tyrna down to the double-decker root bridge at Nongriat is about 3,500 steps each way. Start early, wear shoes with grip, carry water and a light bag, and allow a full day.' },
-            { h: 'Getting around', p: 'Shillong is the base for Days 1 to 3. Hire a taxi for the Cherrapunji and Dawki days, share one with other travellers, or join an XTSY tour so the driving is arranged for you.' },
+            { h: 'The root bridge trek', p: 'The walk from Tyrna down to the double-decker root bridge at Nongriat is about 3,500 steps each way. Start early, wear shoes with grip, carry water and a light bag, and allow a full day. A registered guide has been compulsory for treks in East Khasi Hills since July 2025.' },
+            { h: 'Getting around', p: 'Hire a taxi for the Cherrapunji and Dawki days, share one with other travellers, or join an XTSY tour so the driving is arranged for you.' },
             { h: 'When to go', p: 'October to April is best for the trek and for a clear Umngot river at Dawki. In the monsoon, June to September, the waterfalls are spectacular but the steps are slippery and Dawki boating can stop after heavy rain.' },
-            { h: 'Where to stay', p: 'Stay at XTSY Travellers Hostel in New Shillong Township on the Shillong nights. If you stay down in Nongriat after the trek, the village has simple homestays.' },
+            { h: 'Where to stay', p: 'Sleep in Shillong on nights 1 and 4 and in Sohra on nights 2 and 3. XTSY Travellers Hostel is in New Shillong Township, and House of XTSY 1011 is in Sohra.' },
           ]}
         />
 

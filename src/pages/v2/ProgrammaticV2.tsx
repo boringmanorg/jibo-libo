@@ -158,7 +158,7 @@ export default function ProgrammaticV2() {
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-xt-crimson font-display text-[20px] text-white" aria-hidden="true">X</span>
               <div className="flex flex-col gap-1 text-[14px] text-xt-mute">
                 <span className="font-extrabold text-xt-ink">Written by the XTSY travel team, New Shillong Township</span>
-                <span>{discovery
+                <span>{page.authorNote ? <>{page.authorNote} Last reviewed {updated}.</> : discovery
                   ? <>We run XTSY Travellers Hostel and plan trips in Northeast India, Nepal, Bhutan, Kerala and Tamil Nadu. Seasonal advice here is our editorial view; check weather, park and road status before you travel. Sources are listed on the page. Last reviewed {updated}.</>
                   : <>We run XTSY Travellers Hostel and plan Northeast India trips every day. Prices on this page come from our live booking engine; drive times are checked against our own trips. Last reviewed {updated}.</>}</span>
               </div>
