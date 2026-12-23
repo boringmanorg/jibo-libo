@@ -2,11 +2,11 @@
  {
   "route": "/",
   "status": 200,
-  "wallMs": 9266,
-  "ttfb": 157,
-  "fcp": 584,
+  "wallMs": 9378,
+  "ttfb": 156,
+  "fcp": 676,
   "lcp": {
-   "t": 816,
+   "t": 832,
    "size": 85410,
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -15,7 +15,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 584,
+    "t": 676,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -23,7 +23,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 816,
+    "t": 832,
     "size": 85410,
     "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -35,7 +35,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2912,
+    "t": 2972,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",
@@ -56,15 +56,15 @@
     ]
    }
   ],
-  "requests": 83,
+  "requests": 81,
   "byType": {
-   "document": {
-    "n": 1,
-    "kb": 208
-   },
    "image": {
     "n": 12,
     "kb": 93
+   },
+   "document": {
+    "n": 1,
+    "kb": 207
    },
    "script": {
     "n": 61,
@@ -77,15 +77,11 @@
    "stylesheet": {
     "n": 2,
     "kb": 171
-   },
-   "other": {
-    "n": 2,
-    "kb": 0
    }
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-_tsF5shN.js",
+    "url": "http://localhost:4174/assets/index-IEbV62Eb.js",
     "type": "script",
     "bytes": 392006,
     "kb": 383
@@ -99,8 +95,8 @@
    {
     "url": "http://localhost:4174/",
     "type": "document",
-    "bytes": 212645,
-    "kb": 208
+    "bytes": 212270,
+    "kb": 207
    },
    {
     "url": "http://localhost:4174/assets/cdnImages-DmEKkul1.js",
@@ -121,7 +117,7 @@
     "kb": 78
    },
    {
-    "url": "http://localhost:4174/assets/routes-BtmsxNkv.js",
+    "url": "http://localhost:4174/assets/routes-C2Fg_ax5.js",
     "type": "script",
     "bytes": 44496,
     "kb": 43
@@ -161,11 +157,11 @@
  {
   "route": "/best-hostel-in-shillong",
   "status": 200,
-  "wallMs": 9065,
-  "ttfb": 316,
-  "fcp": 700,
+  "wallMs": 9093,
+  "ttfb": 313,
+  "fcp": 724,
   "lcp": {
-   "t": 700,
+   "t": 724,
    "size": 98427,
    "url": "",
    "tag": "P",
@@ -174,7 +170,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 700,
+    "t": 724,
     "size": 98427,
     "url": "",
     "tag": "P",
@@ -184,7 +180,7 @@
   ],
   "cls": 0,
   "shifts": [],
-  "requests": 72,
+  "requests": 71,
   "byType": {
    "document": {
     "n": 2,
@@ -195,7 +191,7 @@
     "kb": 23
    },
    "script": {
-    "n": 62,
+    "n": 61,
     "kb": 1408
    },
    "stylesheet": {
@@ -209,7 +205,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-_tsF5shN.js",
+    "url": "http://localhost:4174/assets/index-IEbV62Eb.js",
     "type": "script",
     "bytes": 392006,
     "kb": 383
@@ -223,7 +219,7 @@
    {
     "url": "http://localhost:4174/stays/best-hostel-in-shillong",
     "type": "document",
-    "bytes": 198865,
+    "bytes": 198427,
     "kb": 194
    },
    {
@@ -239,9 +235,9 @@
     "kb": 161
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-Bsu91mAz.js",
+    "url": "http://localhost:4174/assets/HomeReviews-DXhpbZN4.js",
     "type": "script",
-    "bytes": 161295,
+    "bytes": 161377,
     "kb": 158
    },
    {
@@ -285,11 +281,11 @@
  {
   "route": "/cheap-hostels-shillong",
   "status": 200,
-  "wallMs": 9073,
-  "ttfb": 307,
-  "fcp": 664,
+  "wallMs": 9144,
+  "ttfb": 308,
+  "fcp": 716,
   "lcp": {
-   "t": 664,
+   "t": 716,
    "size": 58028,
    "url": "",
    "tag": "P",
@@ -298,7 +294,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 664,
+    "t": 716,
     "size": 58028,
     "url": "",
     "tag": "P",
@@ -310,7 +306,7 @@
   "shifts": [
    {
     "v": 0,
-    "t": 2844,
+    "t": 2920,
     "nodes": [
      "LI.flex items-center gap-1.5"
     ],
@@ -347,7 +343,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-_tsF5shN.js",
+    "url": "http://localhost:4174/assets/index-IEbV62Eb.js",
     "type": "script",
     "bytes": 392006,
     "kb": 383
@@ -361,7 +357,7 @@
    {
     "url": "http://localhost:4174/stays/budget-hostels-shillong",
     "type": "document",
-    "bytes": 193955,
+    "bytes": 193454,
     "kb": 189
    },
    {
@@ -377,9 +373,9 @@
     "kb": 161
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-Bsu91mAz.js",
+    "url": "http://localhost:4174/assets/HomeReviews-DXhpbZN4.js",
     "type": "script",
-    "bytes": 161295,
+    "bytes": 161377,
     "kb": 158
    },
    {
@@ -423,11 +419,11 @@
  {
   "route": "/shillong-dormitory",
   "status": 200,
-  "wallMs": 8978,
-  "ttfb": 310,
-  "fcp": 620,
+  "wallMs": 9029,
+  "ttfb": 307,
+  "fcp": 636,
   "lcp": {
-   "t": 620,
+   "t": 636,
    "size": 92364,
    "url": "",
    "tag": "P",
@@ -436,7 +432,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 620,
+    "t": 636,
     "size": 92364,
     "url": "",
     "tag": "P",
@@ -448,7 +444,7 @@
   "shifts": [
    {
     "v": 0.0001,
-    "t": 2667,
+    "t": 2657,
     "nodes": [
      "#text."
     ],
@@ -461,7 +457,7 @@
    },
    {
     "v": 0.0001,
-    "t": 2782,
+    "t": 2770,
     "nodes": [
      "LI.flex items-center gap-1.5"
     ],
@@ -473,7 +469,7 @@
     ]
    }
   ],
-  "requests": 71,
+  "requests": 70,
   "byType": {
    "document": {
     "n": 2,
@@ -494,15 +490,11 @@
    "stylesheet": {
     "n": 2,
     "kb": 172
-   },
-   "other": {
-    "n": 1,
-    "kb": 0
    }
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-_tsF5shN.js",
+    "url": "http://localhost:4174/assets/index-IEbV62Eb.js",
     "type": "script",
     "bytes": 392006,
     "kb": 383
@@ -578,11 +570,11 @@
  {
   "route": "/xtsy-270",
   "status": 200,
-  "wallMs": 10796,
-  "ttfb": 312,
-  "fcp": 652,
+  "wallMs": 10756,
+  "ttfb": 307,
+  "fcp": 688,
   "lcp": {
-   "t": 652,
+   "t": 688,
    "size": 46170,
    "url": "",
    "tag": "H1",
@@ -591,7 +583,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 652,
+    "t": 688,
     "size": 46170,
     "url": "",
     "tag": "H1",
@@ -602,8 +594,8 @@
   "cls": 0.234,
   "shifts": [
    {
-    "v": 0.2279,
-    "t": 3208,
+    "v": 0.2278,
+    "t": 3089,
     "nodes": [
      "DIV.overflow-hidden relative mt-4 h-[280px] w-full sm:h-[580px]",
      "#text.",
@@ -628,7 +620,7 @@
    },
    {
     "v": 0.006,
-    "t": 3711,
+    "t": 3604,
     "nodes": [
      "#text.",
      "DIV.xt-in xt-d2 flex items-end gap-4",
@@ -671,7 +663,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-_tsF5shN.js",
+    "url": "http://localhost:4174/assets/index-IEbV62Eb.js",
     "type": "script",
     "bytes": 392006,
     "kb": 383
@@ -691,7 +683,7 @@
    {
     "url": "http://localhost:4174/stays/experience-by-xtsy",
     "type": "document",
-    "bytes": 176214,
+    "bytes": 176412,
     "kb": 172
    },
    {
@@ -701,9 +693,9 @@
     "kb": 161
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-Bsu91mAz.js",
+    "url": "http://localhost:4174/assets/HomeReviews-DXhpbZN4.js",
     "type": "script",
-    "bytes": 161295,
+    "bytes": 161377,
     "kb": 158
    },
    {
@@ -747,11 +739,11 @@
  {
   "route": "https://xtsy.one/",
   "status": 200,
-  "wallMs": 9872,
-  "ttfb": 305,
-  "fcp": 748,
+  "wallMs": 9841,
+  "ttfb": 252,
+  "fcp": 764,
   "lcp": {
-   "t": 2444,
+   "t": 2424,
    "size": 85410,
    "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -760,7 +752,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 748,
+    "t": 764,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -768,7 +760,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 2444,
+    "t": 2424,
     "size": 85410,
     "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -780,7 +772,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2343,
+    "t": 2324,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",

@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-DUctjZzL.js",
-      "totalBytes": 1183828,
-      "mappedBytes": 1183828,
+      "bundleName": ".output/public/assets/guidePageData-CcDFpDtC.js",
+      "totalBytes": 1183869,
+      "mappedBytes": 1183869,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -111,10 +111,10 @@
           "size": 194651
         },
         "../../../src/data/guideUpgrades.ts": {
-          "size": 17624
+          "size": 17747
         },
         "../../../src/data/seoPagesOverrides.ts": {
-          "size": 157406
+          "size": 157324
         },
         "../../../src/data/seoNormalize.ts": {
           "size": 10542
