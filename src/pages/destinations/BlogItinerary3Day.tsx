@@ -22,7 +22,7 @@ const BlogItinerary3Day = () => (
         <div className="mt-8 space-y-6">
           {[
             { day: 'Day 1', title: 'Arrive in Shillong', places: ['Arrive at Guwahati Airport → Drive to Shillong (about 3 hrs)', 'Stop at Umiam Lake for photos', 'Check in at XTSY Hostel', 'Evening walk at Police Bazaar', 'Dinner at TAB Bistro'] },
-            { day: 'Day 2', title: 'Waterfalls & Canyons', places: ['Sunrise at Shillong Peak', 'Elephant Falls (3 tiers)', 'Laitlum Canyons (cloud views)', 'Mawphlang Sacred Forest', 'Evening bonfire at XTSY'] },
+            { day: 'Day 2', title: 'Waterfalls & Canyons', places: ['Shillong Peak (from 9 AM)', 'Elephant Falls (3 tiers)', 'Laitlum Canyons (cloud views)', 'Mawphlang Sacred Forest', 'Evening bonfire at XTSY'] },
             { day: 'Day 3', title: 'Hidden Gems & Departure', places: ['Sweet Falls & Bishop Falls', 'Spread Eagle Falls', 'Local market shopping', 'Departure to Guwahati Airport'] },
           ].map(item => (
             <div key={item.day} className="border border-border rounded-xl p-6">

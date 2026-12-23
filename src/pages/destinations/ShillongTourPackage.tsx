@@ -43,7 +43,7 @@ const ShillongTourPackage = () => {
             <div className="mt-4 space-y-4">
               {[
                 { day: 'Day 1', title: 'Arrival & Shillong Sightseeing', desc: 'Check in at XTSY → Umiam Lake viewpoint → Ward\'s Lake → Police Bazaar → Dinner at TAB Bistro' },
-                { day: 'Day 2', title: 'Waterfalls & Canyons', desc: 'Elephant Falls → Shillong Peak (sunrise) → Laitlum Canyons → Mawphlang Sacred Forest → Bonfire at XTSY' },
+                { day: 'Day 2', title: 'Waterfalls & Canyons', desc: 'Elephant Falls → Shillong Peak (from 9 AM) → Laitlum Canyons → Mawphlang Sacred Forest → Bonfire at XTSY' },
                 { day: 'Day 3', title: 'Hidden Gems & Departure', desc: 'Sweet Falls → Spread Eagle Falls → Local Khasi market → Departure' },
               ].map(item => (
                 <div key={item.day} className="flex gap-4">

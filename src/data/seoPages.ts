@@ -881,7 +881,7 @@ const destinationPages: SEOPageData[] = [
 const attractionPages: SEOPageData[] = [
   attraction('nohkalikai-falls-guide', 'Nohkalikai Falls — India\'s Tallest Waterfall | Guide', 'Complete guide to Nohkalikai Falls, India\'s tallest plunge waterfall (340m). How to visit, best time, entry fee, viewpoint tips.', 'Nohkalikai Falls — India\'s Tallest Plunge Waterfall', 'At 340 meters, Nohkalikai Falls is India\'s tallest plunge waterfall, plunging into a stunning turquoise pool. Located near Cherrapunji, it\'s one of Meghalaya\'s most iconic attractions.',
     [
-      { heading: 'Visitor Information', content: 'Plan your visit:', listItems: ['Location: 7 km from Cherrapunji town', 'Entry fee: ₹50/person', 'Best time: Post-monsoon (Oct-Dec) for best flow', 'Time needed: 1-2 hours', 'Viewpoint is well-maintained & accessible', 'Photography tip: Visit in morning for best light'] },
+      { heading: 'Visitor Information', content: 'Plan your visit:', listItems: ['Location: 7 km from Cherrapunji town', 'Entry fee: small, reported at ₹20–50 per person, plus a camera charge', 'Best time: Post-monsoon (Oct-Dec) for best flow', 'Time needed: 1-2 hours', 'Viewpoint is well-maintained & accessible', 'Photography tip: Visit in morning for best light'] },
     ],
     [
       { question: 'Can you swim at Nohkalikai Falls?', answer: 'No, swimming is not possible at the base. The falls plunge into a deep pool far below the viewpoint. You can view from the top viewpoint.' },
@@ -915,7 +915,7 @@ const attractionPages: SEOPageData[] = [
 
   attraction('krang-suri-falls-guide', 'Krang Suri Falls — Blue Lagoon of Meghalaya | Guide', 'Krang Suri Falls travel guide. Swimming in blue lagoon, how to reach from Shillong, entry fee, best time. Hidden gem of Jaintia Hills.', 'Krang Suri Falls — Meghalaya\'s Blue Lagoon', 'Krang Suri Falls in Jaintia Hills is famous for its stunning turquoise blue pool where visitors can swim. One of Meghalaya\'s most beautiful and Instagram-worthy attractions.',
     [
-      { heading: 'Visitor Information', content: 'Plan your Krang Suri visit:', listItems: ['Location: Jaintia Hills, 85 km from Shillong', 'Entry fee: ₹50 + ₹20 camera fee', 'Drive time: 2.5 hours from Shillong', 'Swimming: Allowed in the blue lagoon pool', 'Best time: October-April (clear water)', 'Time needed: 2-3 hours'] },
+      { heading: 'Visitor Information', content: 'Plan your Krang Suri visit:', listItems: ['Location: Jaintia Hills, 85 km from Shillong', 'Entry fee: about ₹50 per person; life jackets for swimming are rented separately', 'Drive time: 2.5 hours from Shillong', 'Swimming: Allowed in the blue lagoon pool', 'Best time: October-April (clear water)', 'Time needed: 2-3 hours'] },
     ],
     [
       { question: 'Can you swim at Krang Suri Falls?', answer: 'Yes! Swimming is the highlight. The blue lagoon pool beneath the falls is safe for swimming. Life jackets are available for rent.' },

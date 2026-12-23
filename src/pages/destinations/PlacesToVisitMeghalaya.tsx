@@ -21,7 +21,7 @@ const CATEGORY_GROUPS: {
   { category: 'village', title: 'Villages & Root Bridges', blurb: "Asia's cleanest village and the living-root bridges of Nongriat.", icon: Home },
   { category: 'lake', title: 'Lakes', blurb: 'Umiam (Barapani) and serene reservoirs framed by pine forest.', icon: Droplets },
   { category: 'cave', title: 'Caves', blurb: 'Mawsmai, Arwah and the longest cave systems in the subcontinent.', icon: Mountain },
-  { category: 'viewpoint', title: 'Viewpoints & Peaks', blurb: 'Laitlum canyons, Shillong Peak and sunrise over the clouds.', icon: Eye },
+  { category: 'viewpoint', title: 'Viewpoints & Peaks', blurb: 'Laitlum canyons, Shillong Peak for the view over the city.', icon: Eye },
   { category: 'river', title: 'Rivers', blurb: "Boat over the glass-clear Umngot at Dawki and Shnongpdeng.", icon: Trees },
 ];
 

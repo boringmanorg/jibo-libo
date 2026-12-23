@@ -86,7 +86,7 @@ const neItin10: Page = {
   sections: [
     { heading: 'Day by day', content: 'Road distances are from Guwahati by the usual routes (OSRM); hill roads are slow, so allow more time than the distance suggests.', listItems: [
       'Day 1: Guwahati to Shillong (about 100 km). Ward’s Lake and Police Bazaar in the evening',
-      'Day 2: Shillong: Laitlum Canyons at sunrise, Elephant Falls, Shillong Peak',
+      'Day 2: Shillong: Laitlum Canyons at sunrise, Elephant Falls, Shillong Peak (not on Wednesdays)',
       'Day 3: To Cherrapunji (Sohra): Nohkalikai Falls, Mawsmai Cave, Seven Sisters Falls',
       'Day 4: Trek down to Nongriat for the double-decker living root bridge and Rainbow Falls (thousands of steps each way; allow a full day)',
       'Day 5: Dawki and Shnongpdeng for the clear Umngot River, then Mawlynnong village; back to Shillong',
