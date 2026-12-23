@@ -122,7 +122,7 @@ const transportPages: SEOPageData[] = [
     'Guwahati to Shillong — Transport Guide 2026 | XTSY', 'Complete guide: Guwahati to Shillong by taxi, bus, self-drive. Compare prices, timings & best options. Book transfers via XTSY.',
     'Guwahati to Shillong Transport Guide', 'Planning your journey from Guwahati to Shillong? Here\'s your complete transport guide with all options — shared taxis, private cabs, buses, and self-drive cars.',
     [
-      { heading: 'Transport Options Compared', content: 'Choose the best way to travel:', listItems: ['Shared Taxi (Sumo/Xylo) — ₹500/person, 2.5 hrs', 'Private Taxi — ₹2,500-3,500, 2.5 hrs', 'ASTC Bus — ₹200, 3.5 hrs', `XTSY self-drive car — ${CAR_RANGE}, free pickup at Guwahati Railway Station or Airport`, 'Helicopter (seasonal) — ₹3,500, 30 min'] },
+      { heading: 'Transport Options Compared', content: 'Choose the best way to travel:', listItems: ['Shared Taxi (Sumo) — about ₹400–700 per seat, 3–3.5 hrs', 'Private Taxi — about ₹2,400–4,500, about 3 hrs', 'ASTC / MTC Bus — about ₹150–350, 3.5–4 hrs', `XTSY self-drive car — ${CAR_RANGE}, free pickup at Guwahati Railway Station or Airport`, 'MTC helicopter (select days) — ₹2,200 per person, about 25 min'] },
       { heading: 'Route & Stops', content: 'The Guwahati-Shillong highway (NH6) passes through Nongpoh. Key stops:', listItems: ['Umiam Lake viewpoint — km 78', 'Nongpoh town — food & fuel stop', 'Barapani — Umiam Lake boating', 'Total distance: 98 km, mostly uphill'] },
       { heading: 'From Other Cities', content: 'Reaching Shillong from other Northeast cities:', listItems: ['Siliguri: 430 km, 10-12 hrs by road', 'Dimapur: 340 km, 8-9 hrs', 'Kohima: 370 km, 9-10 hrs', 'Tawang: 680 km, 16-18 hrs (via Guwahati)'] },
     ],
@@ -395,14 +395,14 @@ const accommodationExpansionPages: SEOPageData[] = [
 
   mkPage('homestay-in-mawlynnong', 'homestays', 'LodgingBusiness',
     'Homestay in Mawlynnong — Asia\'s Cleanest Village', 'Book homestays in Mawlynnong, Asia\'s cleanest village. Experience Khasi village life. Day trips from Shillong. Plan with XTSY.',
-    'Homestay in Mawlynnong', 'Experience authentic Khasi village life at a homestay in Mawlynnong — Asia\'s cleanest village. Located 90km from Shillong, Mawlynnong offers a unique cultural immersion.',
+    'Homestay in Mawlynnong', 'Experience authentic Khasi village life at a homestay in Mawlynnong — Asia\'s cleanest village. Located about 76 km from Shillong, Mawlynnong offers a unique cultural immersion.',
     [
       { heading: 'Mawlynnong Homestay Experience', content: 'What to expect:', listItems: ['Traditional Khasi bamboo houses', 'Home-cooked Khasi meals', 'Clean, eco-friendly village', 'Living root bridge nearby', 'Stunning Bangladesh viewpoint', 'Community-managed tourism'] },
       { heading: 'How to Visit', content: 'Best ways to experience Mawlynnong:', listItems: ['Day trip from Shillong (2.5 hrs each way)', 'Combine with Dawki trip (30 km away)', 'Stay overnight for full experience', 'XTSY arranges guided trips', 'Best season: October-April'] },
     ],
     [
       { question: 'Can I stay overnight in Mawlynnong?', answer: 'Yes! Several community-run homestays offer overnight stays. Alternatively, stay at XTSY in Shillong and visit Mawlynnong on a day trip.' },
-      { question: 'How do I reach Mawlynnong from Shillong?', answer: 'Mawlynnong is 90km from Shillong, about 2.5 hours by car. XTSY offers day trips or you can rent a car from our rental desk.' },
+      { question: 'How do I reach Mawlynnong from Shillong?', answer: 'Mawlynnong is about 76 km from Shillong, about 2.5 hours by car. XTSY offers day trips or you can rent a car from our rental desk.' },
     ],
     ['dawki-travel-guide', 'meghalaya-tour-package', 'backpacker-hostel-shillong'],
     ['homestay in mawlynnong', 'mawlynnong accommodation', 'cleanest village homestay', 'mawlynnong stay']
@@ -511,7 +511,7 @@ const destinationComboPages: SEOPageData[] = [
     'Dawki to Mawlynnong Day Trip Guide 2026 | XTSY', 'Combine Dawki and Mawlynnong in one day trip from Shillong. Crystal river, cleanest village, root bridge. Complete guide by XTSY.',
     'Dawki to Mawlynnong Day Trip Guide', 'Combine two of Meghalaya\'s top attractions in one epic day trip — Dawki\'s crystal-clear river and Mawlynnong, Asia\'s cleanest village.',
     [
-      { heading: 'Route Plan', content: 'Optimal day trip route from Shillong:', listItems: ['Shillong → Dawki: 82 km, 2.5-3 hrs', 'Dawki → Mawlynnong: 30 km, 45 min', 'Mawlynnong → Shillong: 90 km, 2.5 hrs', 'Total driving: ~6 hrs', 'Sightseeing time: 4-5 hrs'] },
+      { heading: 'Route Plan', content: 'Optimal day trip route from Shillong:', listItems: ['Shillong → Dawki: about 80 km, 2.5-3 hrs', 'Dawki → Mawlynnong: 30 km, 45 min', 'Mawlynnong → Shillong: about 76 km, 2.5 hrs', 'Total driving: ~6 hrs', 'Sightseeing time: 4-5 hrs'] },
       { heading: 'What to See', content: 'Highlights of both destinations:', listItems: ['Dawki: Umngot River boating (₹800/boat)', 'Dawki: India-Bangladesh border viewpoint', 'Mawlynnong: Asia\'s cleanest village walk', 'Mawlynnong: Living root bridge', 'Mawlynnong: Bangladesh viewpoint from tree house'] },
     ],
     [

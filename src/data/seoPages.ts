@@ -431,7 +431,7 @@ const rentalPages: SEOPageData[] = [
     [
       { heading: 'Available Bikes', content: 'Choose your ride:', listItems: ['Honda Activa/Dio — ₹500/day (city rides)', 'Royal Enfield Classic 350 — ₹800/day', 'Royal Enfield Himalayan — ₹1,200/day', 'KTM Duke 200 — ₹1,000/day', 'Bajaj Avenger — ₹700/day'] },
       { heading: 'What\'s Included', content: 'Every bike rental comes with helmet, riding raincoat, basic tool kit, phone mount, and 24/7 roadside assistance within Shillong.' },
-      { heading: 'Best Bike Routes in Meghalaya', content: 'Top routes for biking:', listItems: ['Shillong to Cherrapunji — 54 km, scenic waterfalls', 'Shillong to Dawki — 81 km, river valley views', 'Shillong to Laitlum Canyons — 22 km, canyon drive', 'Shillong to Mawphlang Sacred Forest — 25 km', 'Upper Shillong Loop — 15 km, forest ride'] },
+      { heading: 'Best Bike Routes in Meghalaya', content: 'Top routes for biking:', listItems: ['Shillong to Cherrapunji — 54 km, scenic waterfalls', 'Shillong to Dawki — about 80 km, river valley views', 'Shillong to Laitlum Canyons — about 24 km, canyon drive', 'Shillong to Mawphlang Sacred Forest — 25 km', 'Upper Shillong Loop — 15 km, forest ride'] },
     ],
     [
       { question: 'Do I need a license to rent a bike?', answer: 'Yes, a valid Indian two-wheeler driving license is required. International visitors need an International Driving Permit.' },
@@ -682,7 +682,7 @@ const guidePages: SEOPageData[] = [
 
   guide('meghalaya-road-trip-guide', 'Meghalaya Road Trip Guide — Routes, Tips & Stops', 'Complete Meghalaya road trip guide. Best routes, road conditions, fuel stops, scenic viewpoints. Self-drive tips for Meghalaya highways.', 'Meghalaya Road Trip Guide — Drive Through the Clouds', 'A road trip through Meghalaya is one of India\'s most scenic driving experiences. Winding mountain roads, lush green valleys, dramatic waterfalls, and friendly villages make every kilometer memorable.',
     [
-      { heading: 'Best Road Trip Routes', content: 'Top driving routes in Meghalaya:', listItems: ['Guwahati → Shillong (NH6) — 100 km, 2.5 hrs, scenic Umiam Lake', 'Shillong → Cherrapunji — 54 km, 2 hrs, waterfall route', 'Shillong → Dawki — 81 km, 2.5 hrs, valley views', 'Shillong → Jowai → Krang Suri — 64 km, 2 hrs', 'Shillong → Mawphlang — 25 km, 1 hr, forest drive'] },
+      { heading: 'Best Road Trip Routes', content: 'Top driving routes in Meghalaya:', listItems: ['Guwahati → Shillong (NH6) — 100 km, 2.5 hrs, scenic Umiam Lake', 'Shillong → Cherrapunji — 54 km, 2 hrs, waterfall route', 'Shillong → Dawki — about 80 km, 2.5 hrs, valley views', 'Shillong → Jowai → Krang Suri — about 90 km, 2.5–3 hrs', 'Shillong → Mawphlang — 25 km, 1 hr, forest drive'] },
       { heading: 'Road Conditions', content: 'What to expect on Meghalaya roads: Generally well-maintained on national highways. Some stretches to remote destinations have narrow, winding roads. Monsoon can cause temporary landslides. 4WD recommended for off-beat locations.' },
       { heading: 'Essential Road Trip Tips', content: 'Before you drive:', listItems: ['Carry extra fuel — petrol pumps are sparse on some routes', 'Start early — fog/cloud cover increases by afternoon', 'Drive slow on bends — local trucks share the road', 'Download offline maps — network can be patchy', 'Keep rain gear accessible — weather changes fast'] },
     ],
@@ -902,9 +902,9 @@ const attractionPages: SEOPageData[] = [
     ['living root bridge trek', 'double decker root bridge', 'nongriat trek', 'root bridge meghalaya']
   ),
 
-  attraction('laitlum-canyons-guide', 'Laitlum Canyons — Shillong\'s Best Viewpoint | Guide', 'Complete Laitlum Canyons guide. How to reach, best time for sunrise, trekking route. Free entry, 22 km from Shillong. Photography tips.', 'Laitlum Canyons — The End of Hills', 'Laitlum, meaning "end of hills" in Khasi, offers some of the most dramatic cliff-edge views in Northeast India. This free attraction is just 22 km from Shillong and is a must for every Meghalaya visitor.',
+  attraction('laitlum-canyons-guide', 'Laitlum Canyons — Shillong\'s Best Viewpoint | Guide', 'Complete Laitlum Canyons guide. How to reach, best time for sunrise, trekking route. Free entry, about 24 km from Shillong. Photography tips.', 'Laitlum Canyons — The End of Hills', 'Laitlum, meaning "end of hills" in Khasi, offers some of the most dramatic cliff-edge views in Northeast India. This free attraction is just 22 km from Shillong and is a must for every Meghalaya visitor.',
     [
-      { heading: 'Visiting Laitlum', content: 'Everything you need to know:', listItems: ['Distance from Shillong: 22 km (1 hour)', 'Entry fee: Free', 'Best time: Sunrise or late afternoon', 'Trekking: Optional 2-hour canyon trek', 'Photography: Stunning cloud & valley views', 'Food: Small shops near viewpoint'] },
+      { heading: 'Visiting Laitlum', content: 'Everything you need to know:', listItems: ['Distance from Shillong: about 24 km (1 hour)', 'Entry fee: Free', 'Best time: Sunrise or late afternoon', 'Trekking: Optional 2-hour canyon trek', 'Photography: Stunning cloud & valley views', 'Food: Small shops near viewpoint'] },
     ],
     [
       { question: 'Is Laitlum Canyons free?', answer: 'Yes! Laitlum Canyons has no entry fee, making it one of the best free attractions in Meghalaya.' },
@@ -915,7 +915,7 @@ const attractionPages: SEOPageData[] = [
 
   attraction('krang-suri-falls-guide', 'Krang Suri Falls — Blue Lagoon of Meghalaya | Guide', 'Krang Suri Falls travel guide. Swimming in blue lagoon, how to reach from Shillong, entry fee, best time. Hidden gem of Jaintia Hills.', 'Krang Suri Falls — Meghalaya\'s Blue Lagoon', 'Krang Suri Falls in Jaintia Hills is famous for its stunning turquoise blue pool where visitors can swim. One of Meghalaya\'s most beautiful and Instagram-worthy attractions.',
     [
-      { heading: 'Visitor Information', content: 'Plan your Krang Suri visit:', listItems: ['Location: Jaintia Hills, 85 km from Shillong', 'Entry fee: about ₹50 per person; life jackets for swimming are rented separately', 'Drive time: 2.5 hours from Shillong', 'Swimming: Allowed in the blue lagoon pool', 'Best time: October-April (clear water)', 'Time needed: 2-3 hours'] },
+      { heading: 'Visitor Information', content: 'Plan your Krang Suri visit:', listItems: ['Location: Jaintia Hills, about 90 km from Shillong', 'Entry fee: about ₹50 per person; life jackets for swimming are rented separately', 'Drive time: 2.5 hours from Shillong', 'Swimming: Allowed in the blue lagoon pool', 'Best time: October-April (clear water)', 'Time needed: 2-3 hours'] },
     ],
     [
       { question: 'Can you swim at Krang Suri Falls?', answer: 'Yes! Swimming is the highlight. The blue lagoon pool beneath the falls is safe for swimming. Life jackets are available for rent.' },

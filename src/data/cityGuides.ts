@@ -50,12 +50,12 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     ],
     faqs: [
       { q: 'When is the Umngot river clear at Dawki?', a: 'Usually November to April. In the monsoon (June to September) the water turns cloudy and boating can stop after heavy rain.' },
-      { q: 'How far is Dawki from Shillong?', a: 'About 95 km, roughly 3 hours by road. From XTSY in New Shillong it is a long day trip, often combined with Mawlynnong.' },
+      { q: 'How far is Dawki from Shillong?', a: 'About 80 km, roughly 3 hours by road. From XTSY in New Shillong it is a long day trip, often combined with Mawlynnong.' },
       { q: 'Can I stay by the river at Dawki?', a: 'Yes, at the XTSY franchise camp at Shnonpedeng, a short drive upstream, or come for the day from XTSY Travellers Hostel in New Shillong.' },
     ],
   },
   'meghalaya/mawlynnong': {
-    gettingThere: 'Mawlynnong is about 90 km from Shillong, around 2.5 hours by car. The Riwai single-decker root bridge is a short walk from the village, and Dawki is under an hour further on.',
+    gettingThere: 'Mawlynnong is about 76 km from Shillong, around 2.5 hours by car. The Riwai single-decker root bridge is a short walk from the village, and Dawki is under an hour further on.',
     bestTime: 'October to April for dry paths and clear views from the bamboo Sky View platform. The village is green and lush, but wet, from June to September.',
     howLong: 'Two to three hours is enough for the village walk and the Riwai root bridge. Most travellers pair it with Dawki in one day.',
     stay: `Most guests visit as a day trip from ${HOSTEL}.`,
@@ -66,7 +66,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
       { name: 'Balancing rock', detail: 'A large boulder resting on a small stone, a few minutes from the village.' },
     ],
     faqs: [
-      { q: 'How far is Mawlynnong from Shillong?', a: 'About 90 km, around 2.5 hours by car. Dawki is under an hour further, so most people see both in one day.' },
+      { q: 'How far is Mawlynnong from Shillong?', a: 'About 76 km, around 2.5 hours by car. Dawki is under an hour further, so most people see both in one day.' },
       { q: 'Is there an entry fee at Mawlynnong?', a: 'The village and the Sky View platform charge small entry and parking fees that change from time to time; carry cash.' },
       { q: 'Is Mawlynnong worth visiting?', a: 'Yes for a short stop: the village walk, the Riwai root bridge and the Sky View take two to three hours. Go early to avoid the midday tour crowds.' },
     ],
