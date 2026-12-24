@@ -463,6 +463,13 @@
       "when": 1798139735637,
       "tag": "0065_tighten_inventory_reads_and_booking_transitions",
       "breakpoints": true
+    },
+    {
+      "idx": 66,
+      "version": "7",
+      "when": 1798143477777,
+      "tag": "0066_tighten_public_availability_and_tour_pricing_reads",
+      "breakpoints": true
     }
   ]
 }
