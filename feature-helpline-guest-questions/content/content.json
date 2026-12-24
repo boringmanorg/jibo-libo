@@ -2,7 +2,7 @@
  {
   "url": "/",
   "status": 200,
-  "words": 2287,
+  "words": 2327,
   "findings": [],
   "seo": {
    "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
@@ -15,7 +15,7 @@
     "XTSY Travellers Hostel"
    ],
    "ogImage": true,
-   "imgs": 41,
+   "imgs": 42,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -410,7 +410,7 @@
  {
   "url": "/about/xtsy-facts",
   "status": 200,
-  "words": 1003,
+  "words": 1012,
   "findings": [],
   "seo": {
    "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4365,
+  "words": 4398,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -18857,7 +18857,7 @@
  {
   "url": "/stays/experience-by-xtsy",
   "status": 200,
-  "words": 1204,
+  "words": 1240,
   "findings": [],
   "seo": {
    "title": "Experience by XTSY | Glass Glamping for Two, New Shillong",
@@ -18870,7 +18870,7 @@
     "Experience by XTSY: The Romantic Couple Stay in India is now at New Shillong, Meghalaya"
    ],
    "ogImage": true,
-   "imgs": 85,
+   "imgs": 86,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -20010,7 +20010,7 @@
   "words": 1114,
   "findings": [],
   "seo": {
-   "title": "Assam Wildlife & Tea Heritage — 6 Days from ₹33,299 | XTSY",
+   "title": "Assam Wildlife & Tea Heritage — 6 Days from ₹28,999 | XTSY",
    "titleLen": 58,
    "desc": "Winter wildlife safaris in Kaziranga followed by aromatic tea garden tours — perfect weather for rhino spotting.",
    "descLen": 112,
@@ -20315,9 +20315,134 @@
   "info": []
  },
  {
+  "url": "/tours/destination-wedding-dawki",
+  "status": 200,
+  "words": 1078,
+  "findings": [],
+  "seo": {
+   "title": "Dawki Wedding, Meghalaya: Vows by the Umngot | XTSY",
+   "titleLen": 51,
+   "desc": "Plan a riverside wedding at Dawki, Meghalaya, with a boat arrival on the clear Umngot. Travel, stays, food, décor and film by XTSY, from ₹6 lakh.",
+   "descLen": 145,
+   "canonical": "https://xtsy.one/tours/destination-wedding-dawki",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Where Love Floats"
+   ],
+   "ogImage": true,
+   "imgs": 20,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "Service",
+    "Place",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 9,
+   "firstParagraphWords": 34,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/destination-wedding-meghalaya",
+  "status": 200,
+  "words": 1153,
+  "findings": [],
+  "seo": {
+   "title": "Destination Wedding in Meghalaya: Places and Cost | XTSY",
+   "titleLen": 56,
+   "desc": "Get married in Meghalaya: sunrise vows at Nongjrong, a riverside wedding at Dawki or pine hills in New Shillong. Costs, best months and stays, from ₹6 lakh.",
+   "descLen": 156,
+   "canonical": "https://xtsy.one/tours/destination-wedding-meghalaya",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Get married in Meghalaya"
+   ],
+   "ogImage": true,
+   "imgs": 18,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "Service",
+    "Place",
+    "Offer",
+    "PriceSpecification",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 8,
+   "questionHeadings": 12,
+   "firstParagraphWords": 32,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/destination-wedding-nongjrong",
+  "status": 200,
+  "words": 1093,
+  "findings": [],
+  "seo": {
+   "title": "Nongjrong Wedding, Meghalaya: Vows Above the Clouds | XTSY",
+   "titleLen": 58,
+   "desc": "Plan a sunrise wedding at Nongjrong, Meghalaya, about 60 km from Shillong. Travel, stays, food, décor and film by XTSY, from ₹6 lakh.",
+   "descLen": 133,
+   "canonical": "https://xtsy.one/tours/destination-wedding-nongjrong",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Above the Clouds"
+   ],
+   "ogImage": true,
+   "imgs": 17,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "Service",
+    "Place",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 9,
+   "firstParagraphWords": 30,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
   "url": "/tours/destination-wedding-shillong",
   "status": 200,
-  "words": 712,
+  "words": 860,
   "findings": [],
   "seo": {
    "title": "Destination Wedding Venue in Shillong | XTSY",
@@ -20330,7 +20455,7 @@
     "Say yes in the hills."
    ],
    "ogImage": true,
-   "imgs": 15,
+   "imgs": 18,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -20566,6 +20691,50 @@
    "faqSchemaQuestions": 4,
    "questionHeadings": 6,
    "firstParagraphWords": 10,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/kerala-honeymoon-munnar-thekkady-houseboat",
+  "status": 200,
+  "words": 1033,
+  "findings": [],
+  "seo": {
+   "title": "Kerala Honeymoon: Munnar, Thekkady & Houseboat | XTSY Tours",
+   "titleLen": 59,
+   "desc": "Six unhurried days for two: Munnar’s tea hills, Thekkady’s spice gardens, a private houseboat night at Alleppey and a last evening by the sea at Marari.",
+   "descLen": 152,
+   "canonical": "https://xtsy.one/tours/kerala-honeymoon-munnar-thekkady-houseboat",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Kerala Honeymoon: Munnar, Thekkady & Houseboat"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
+   "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false

@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-CnSv_6SK.js",
-      "totalBytes": 392851,
-      "mappedBytes": 375723,
-      "unmappedBytes": 17038,
+      "bundleName": ".output/public/assets/index-DanB_Dnh.js",
+      "totalBytes": 404257,
+      "mappedBytes": 386800,
+      "unmappedBytes": 17367,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 13021
+          "size": 13628
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -608,6 +608,18 @@
         "../../../src/routes/(tours)/tours/budget-trip-to-meghalaya.tsx": {
           "size": 617
         },
+        "../../../src/data/weddings.ts": {
+          "size": 8843
+        },
+        "../../../src/routes/(tours)/tours/destination-wedding-dawki.tsx": {
+          "size": 296
+        },
+        "../../../src/routes/(tours)/tours/destination-wedding-meghalaya.tsx": {
+          "size": 504
+        },
+        "../../../src/routes/(tours)/tours/destination-wedding-nongjrong.tsx": {
+          "size": 308
+        },
         "../../../src/routes/(tours)/tours/destination-wedding-shillong.tsx": {
           "size": 488
         },
@@ -666,7 +678,7 @@
           "size": 1424
         },
         "../../../src/routeTree.gen.ts": {
-          "size": 10374
+          "size": 10893
         },
         "../../../src/router.tsx": {
           "size": 624
@@ -687,7 +699,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 17038
+          "size": 17367
         },
         "[EOLs]": {
           "size": 90

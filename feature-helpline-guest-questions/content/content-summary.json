@@ -1,6 +1,6 @@
 {
  "site": "http://localhost:4174",
- "pages": 501,
+ "pages": 505,
  "pagesWithFindings": 48,
  "siteFiles": {
   "/robots.txt": {
@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 20301
+   "bytes": 20811
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 24765
+   "bytes": 25275
   }
  },
  "info": {
@@ -22,8 +22,8 @@
    "12p": 70
   },
   "info:check-out time seen": {
-   "10p": 1,
    "11a": 74,
+   "10p": 1,
    "12p": 1
   }
  },
@@ -38,8 +38,8 @@
     "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
-    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
+    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/where-to-go-in-india-2027 — 2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\"",
     "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
     "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
@@ -64,16 +64,16 @@
    "examples": [
     "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
     "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
-    "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
     "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
+    "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
     "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?"
    ]
   },
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/terms-of-service — ",
     "/about/privacy-policy — ",
+    "/about/terms-of-service — ",
     "/expeditions — "
    ]
   },

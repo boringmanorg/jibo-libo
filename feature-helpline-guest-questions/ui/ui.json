@@ -5,7 +5,22 @@
   "status": 200,
   "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
   "design": "v2",
-  "axe": [],
+  "axe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "count": 2,
+    "examples": [
+     ".border-current.text-inherit.h-14:nth-child(2)",
+     ".border-current.text-inherit.h-14:nth-child(3)"
+    ],
+    "detail": [
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+    ]
+   }
+  ],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,
@@ -45,7 +60,22 @@
   "status": 200,
   "title": "Experience by XTSY | Glass Glamping for Two, New Shillong",
   "design": "v2",
-  "axe": [],
+  "axe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "count": 2,
+    "examples": [
+     ".sm\\:p-12 > .flex-wrap.gap-3.flex > .border-current.text-inherit.border-\\[1\\.5px\\]:nth-child(2)",
+     ".border-current.text-inherit.border-\\[1\\.5px\\]:nth-child(3)"
+    ],
+    "detail": [
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+    ]
+   }
+  ],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,
@@ -369,7 +399,22 @@
   "status": 200,
   "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
   "design": "v2",
-  "axe": [],
+  "axe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "count": 2,
+    "examples": [
+     ".border-current.text-inherit.h-14:nth-child(2)",
+     ".border-current.text-inherit.h-14:nth-child(3)"
+    ],
+    "detail": [
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+    ]
+   }
+  ],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,
@@ -706,7 +751,24 @@
   "status": 200,
   "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
   "design": "v2",
-  "axe": [],
+  "axe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "count": 4,
+    "examples": [
+     ".max-w-\\[900px\\]",
+     ".max-w-\\[600px\\]",
+     ".border-current.text-inherit.h-14:nth-child(2)"
+    ],
+    "detail": [
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 60.0pt (80px), font weight: normal). Expected contrast ratio of 3:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 14.3pt (19px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+    ]
+   }
+  ],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,
@@ -746,7 +808,24 @@
   "status": 200,
   "title": "Experience by XTSY | Glass Glamping for Two, New Shillong",
   "design": "v2",
-  "axe": [],
+  "axe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "count": 4,
+    "examples": [
+     ".text-\\[48px\\]",
+     ".max-w-\\[600px\\]",
+     ".sm\\:p-12 > .flex-wrap.gap-3.flex > .border-current.text-inherit.border-\\[1\\.5px\\]:nth-child(2)"
+    ],
+    "detail": [
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 60.0pt (80px), font weight: normal). Expected contrast ratio of 3:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 14.3pt (19px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+    ]
+   }
+  ],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,
@@ -1057,7 +1136,24 @@
   "status": 200,
   "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
   "design": "v2",
-  "axe": [],
+  "axe": [
+   {
+    "id": "color-contrast",
+    "impact": "serious",
+    "help": "Elements must meet minimum color contrast ratio thresholds",
+    "count": 4,
+    "examples": [
+     ".max-w-\\[900px\\]",
+     ".max-w-\\[600px\\]",
+     ".border-current.text-inherit.h-14:nth-child(2)"
+    ],
+    "detail": [
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 60.0pt (80px), font weight: normal). Expected contrast ratio of 3:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 14.3pt (19px), font weight: normal). Expected contrast ratio of 4.5:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #f4efe8, background color: #f6f1ea, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+    ]
+   }
+  ],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,

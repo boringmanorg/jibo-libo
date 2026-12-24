@@ -1,14 +1,14 @@
 {
  "site": "http://localhost:4174",
- "crawled": 505,
- "ok": 504,
- "sitemapUrls": 497,
+ "crawled": 508,
+ "ok": 507,
+ "sitemapUrls": 501,
  "broken": 0,
  "internalRedirects": 1,
  "orphans": 0,
  "depthHistogram": {
   "0": 1,
-  "1": 60,
+  "1": 63,
   "2": 165,
   "3": 278
  },
@@ -63,7 +63,7 @@
   "/tab-bistro",
   "/tab-bistro/catering",
   "/about/merch",
-  "/tours/destination-wedding-shillong",
+  "/tours/destination-wedding-meghalaya",
   "/stays",
   "/guides/meghalaya-festivals",
   "/about",
