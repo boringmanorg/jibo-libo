@@ -29,7 +29,7 @@ export interface WeddingPlace {
   description: string;
 }
 
-const COST = 'XTSY weddings start from ₹6 lakh for 2–15 guests and from ₹8 lakh for 30–50 guests. The desk quotes each one around the place, guest list and season.';
+export const WEDDING_COST = 'XTSY weddings start from ₹6 lakh for 2–15 guests and from ₹8 lakh for 30–50 guests. The desk quotes each one around the place, guest list and season.';
 const PERMISSION = 'Outdoor ceremonies need the village’s permission. The XTSY desk asks for it, and tells you the local rules on music, lights and timing, before you fix a date.';
 
 export const WEDDING_PLACES: WeddingPlace[] = [
@@ -67,7 +67,7 @@ export const WEDDING_PLACES: WeddingPlace[] = [
     faqs: [
       { q: 'Can you get married at Nongjrong?', a: `Yes, as a small outdoor ceremony. ${PERMISSION}` },
       { q: 'Which month is best for a Nongjrong wedding?', a: 'November to February has the best chance of a sea of clouds at sunrise. Clouds are never guaranteed. Avoid June to September, when rain is heavy.' },
-      { q: 'How much does a wedding at Nongjrong cost?', a: COST },
+      { q: 'How much does a wedding at Nongjrong cost?', a: WEDDING_COST },
       { q: 'Where do guests stay?', a: 'Most guests stay in New Shillong, at XTSY Travellers Hostel or hotels the desk arranges, and drive up before dawn. The couple can stay in Experience by XTSY.' },
       { q: 'What if it rains?', a: 'We agree a covered backup with you while planning, usually at the New Shillong property, so the day goes ahead.' },
     ],
@@ -112,7 +112,7 @@ export const WEDDING_PLACES: WeddingPlace[] = [
     faqs: [
       { q: 'Can you have a wedding at Dawki?', a: `Yes, on the riverbank at Shnonpedeng near Dawki. ${PERMISSION}` },
       { q: 'Which month is best for a Dawki wedding?', a: 'November to April, when the Umngot is clearest and rain is light. Avoid June to September.' },
-      { q: 'How much does a wedding at Dawki cost?', a: COST },
+      { q: 'How much does a wedding at Dawki cost?', a: WEDDING_COST },
       { q: 'Where do guests stay near Dawki?', a: `At Shnonpedeng Riverside Camping by XTSY, a franchise partner camp by the river, where a tent for two is ${rupees(RATES.campTent)} a night. The desk can also arrange hotels, or rooms in New Shillong.` },
       { q: 'Can the couple arrive by boat?', a: 'Yes, when the river is calm. Boatmen decide on the day if it is safe, and life jackets are worn on board.' },
     ],
@@ -146,7 +146,7 @@ export const WEDDING_PRICES = [
 export const MEGHALAYA_WEDDING_FAQS = [
   { q: 'Is Meghalaya good for a destination wedding?', a: 'Yes, for a small wedding outdoors. Sunrise ridges, a clear river and pine hills are within about 3 hours of Shillong, and the days are cool and mostly dry from October to April.' },
   { q: 'What are the best places for a wedding in Meghalaya?', a: 'Nongjrong for a sunrise ceremony above the clouds, Dawki for a riverside wedding on the Umngot, and New Shillong for a celebration where guests can stay on site.' },
-  { q: 'How much does a destination wedding in Meghalaya cost?', a: COST },
+  { q: 'How much does a destination wedding in Meghalaya cost?', a: WEDDING_COST },
   { q: 'Which month is best for a wedding in Meghalaya?', a: 'October to April. November to February suits Nongjrong, and November to April suits Dawki. June to September is the monsoon.' },
   { q: 'How do wedding guests reach Meghalaya?', a: 'Most fly or take a train to Guwahati. Shillong is 3 to 4 hours away by road, and XTSY arranges cars for guests. Indian visitors need no Inner Line Permit for Meghalaya.' },
   { q: 'Where does the couple stay?', a: `Experience by XTSY, a 270° glass suite for two in New Shillong. It is ${rupees(RATES.suite)} a night, or ${rupees(RATES.suiteWithBreakfast)} with breakfast, and decoration is ₹2,500 once per stay.` },

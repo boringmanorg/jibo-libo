@@ -1,4 +1,4 @@
-/** XTSY AI Helpline: wording and limits shared by the chat panel and the server handler. Browser-safe. */
+/** XTSY AI Helpline: wording, limits and types shared by the chat panel and the server. Browser-safe. */
 export const HELPLINE_NAME = 'XTSY AI Helpline';
 export const HELPLINE_ENDPOINT = '/api/public/helpline';
 
@@ -6,20 +6,12 @@ export const HELPLINE_ENDPOINT = '/api/public/helpline';
 export const DESK_MESSAGE = 'I cannot help with this. Kindly reach out to Help desk on WhatsApp directly!';
 
 export const MAX_QUESTION_CHARS = 600;
-/** Messages of the conversation sent with each question. */
-export const MAX_HISTORY = 10;
+/** The guest's own questions sent along, so "and for 3 nights?" is understood. Answers are never sent back. */
+export const MAX_QUESTIONS = 6;
 
-/** proof: the server's signature on an answer it wrote; the panel sends it back so the server can tell its own answers from made-up ones. */
-export type HelplineMessage = { role: 'user' | 'assistant'; content: string; proof?: string };
-/** desk: show the WhatsApp Help desk button under this answer. proof: see HelplineMessage. */
-export type HelplineReply = { reply: string; desk: boolean; proof?: string };
-
-/** The last few messages, always starting with a guest question. */
-export function recentHistory(messages: HelplineMessage[]): HelplineMessage[] {
-  const recent = messages.slice(-MAX_HISTORY);
-  while (recent.length && recent[0].role !== 'user') recent.shift();
-  return recent;
-}
+export type HelplineCard = { title: string; note?: string; price?: string; unit?: string; to?: string };
+/** desk: show the WhatsApp Help desk button. link: the main page or booking button. suggestions: tappable next questions. */
+export type HelplineReply = { reply: string; desk: boolean; cards?: HelplineCard[]; link?: { label: string; to: string }; suggestions?: string[] };
 
 const ALLOWED_HOSTS = new Set(['xtsy.one', 'www.xtsy.one', 'xtsy-travellers-hostel.zimmerstack.site', 'wa.me', 'maps.google.com', 'maps.app.goo.gl']);
 

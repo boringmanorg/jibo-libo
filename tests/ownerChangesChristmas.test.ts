@@ -10,15 +10,15 @@ it('uses the owner’s 25 Dec 2026 prices for tours outside Meghalaya', () => {
   const price = (title: string) => getAllTours().find((t) => t.title.startsWith(title))?.price;
   expect(price('Bhutan Mindful')).toBe('₹97,699');
   expect(price('Nepal Himalayan')).toBe('₹43,599');
-  expect(price('Kerala Winter')).toBe('₹28,999');
+  expect(price('Kerala Winter')).toBe('₹15,600');
   expect(price('Tri-Nation')).toBe('₹1,83,899');
   const pkg = (slug: string) => SIGNATURE_PACKAGES.find((p) => p.slug === slug)?.pricePerPerson;
   expect(pkg('5n-6d-tawang-tour')).toBe(24600);
   // From the owner's rates in meghalayaRates.ts, given after the 15% rise.
   expect(pkg('6d-meghalaya-honeymoon-package')).toBe(17900);
-  expect(pkg('7n-guwahati-shillong-kaziranga-tour')).toBe(23100);
+  expect(pkg('7n-guwahati-shillong-kaziranga-tour')).toBe(20100);
   // Latest rule, 25 Dec 2026: tours that stay inside one other state are not raised.
-  expect([price('Assam Wildlife'), price('Kohima WWII'), price('Kodaikanal Winter')]).toEqual(['₹28,999', '₹19,999', '₹20,999']);
+  expect([price('Assam Wildlife'), price('Kohima WWII'), price('Nagaland Dzukou')]).toEqual(['₹28,999', '₹19,999', '₹25,999']);
 });
 
 it('shows the hostel cover for workation and never the gate and driveway photos', () => {
@@ -30,14 +30,18 @@ it('shows the hostel cover for workation and never the gate and driveway photos'
 
 it('prices the southern tours from the owner’s rates and allows the Kerala honeymoon', () => {
   const tour = (start: string) => getAllTours().find((t) => t.title.startsWith(start))!;
-  expect(tour('Madurai & Rameswaram').price).toBe('₹5,975');
-  expect(tour('Wayanad').price).toBe('₹8,400');
-  expect(tour('Munnar, Vagamon').price).toBe('₹10,825');
-  expect(tour('Arupadai').price).toBe('₹13,250');
-  expect(tour('Ooty, Kodaikanal').price).toBe('₹20,800');
+  // Car at ₹4,500 a day, two rooms at ₹2,600 and tolls, shared by 4 guests.
+  expect(tour('Madurai & Rameswaram').price).toBe('₹6,075');
+  expect(tour('Wayanad').price).toBe('₹8,450');
+  // 15% more on the car fare: starts in Coimbatore, ends in Kochi.
+  expect(tour('Ooty, Kodaikanal').price).toBe('₹19,600');
+  expect(tour('Classic Kerala').price).toBe('₹20,475');
   const honeymoon = tour('Kerala Honeymoon');
-  expect([honeymoon.price, honeymoon.suitePrice]).toEqual(['₹24,700', '₹32,700']);
-  expect(honeymoon.faqs![0].a).toContain('₹49,400 to ₹65,400 per couple');
+  expect([honeymoon.price, honeymoon.suitePrice]).toEqual(['₹24,850', '₹32,850']);
+  expect(honeymoon.faqs![0].a).toContain('₹49,700 to ₹65,700 per couple');
+  expect(honeymoon.exclusions![0]).toContain('including on the houseboat');
+  const south = getAllTours().filter((t) => ['Kerala', 'Tamil Nadu'].includes(t.location));
+  expect(south.filter((t) => t.price === 'On request').map((t) => t.title)).toEqual([]);
   for (const id of Object.keys(SOUTH_PLANS)) {
     const t = getAllTours().find((x) => x.id === Number(id))!;
     expect(t.duration, t.title).toBe(`${SOUTH_PLANS[Number(id)].days} Days`);

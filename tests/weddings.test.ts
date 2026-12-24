@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { answer } from '@/lib/helpline/brain/answer.server';
 import { MEGHALAYA_WEDDING_FAQS, WEDDING_HUB, WEDDING_INCLUDED, WEDDING_PLACES, WEDDING_PRICES } from '@/data/weddings';
 
 const pages = ['src/pages/v2/WeddingsMeghalaya.tsx', 'src/pages/v2/WeddingPlacePage.tsx', 'src/pages/v2/WeddingsV2.tsx', 'src/components/v2/weddings.tsx'];
@@ -20,5 +21,11 @@ describe('destination wedding pages (owner, 25 Dec 2026)', () => {
   });
   it('never sells stars, claims a first, or implies past weddings', () => {
     expect(all).not.toMatch(/stargaz|milky way|under the stars|most popular|first destination wedding|our past weddings|couples we have married/i);
+  });
+  it('lets the helpline answer wedding questions', () => {
+    const ask = (content: string) => JSON.stringify(answer([content]));
+    expect(ask('Can we get married at Dawki?')).toMatch(/riverside ceremony on the Umngot.*destination-wedding-dawki/);
+    expect(ask('How much does a wedding cost?')).toContain('₹6 lakh');
+    expect(ask('wedding in Meghalaya')).toContain('/tours/destination-wedding-meghalaya');
   });
 });

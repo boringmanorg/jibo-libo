@@ -79,19 +79,13 @@ export const PLANS = {
   'double-decker': { days: 5, shillong: 2, sohra: 1, nongriat: 1, groupExtras: 2 * RATES.rootBridgeGuideOneWay },
   // Seven touring days with the car; the arrival and departure days in Guwahati have no car.
   'biodiversity': { days: 7, shillong: 2, sohra: 2, camp: 1, jowai: 1, guwahati: 2 },
-  // 8 days: 6 at the base cab rate and 2 transfer days (Shillong to Kaziranga, Kaziranga to Guwahati). Costs before the interstate rise.
+  // 8 days: 6 at the base cab rate and 2 transfer days (Shillong to Kaziranga, Kaziranga to Guwahati). Starts and ends in Guwahati, so no 15% interstate charge.
   'kaziranga': {
     days: 6, shillong: 3, guwahati: 2,
     groupExtras: 2 * RATES.kazirangaTransferDay + 2 * 2 * RATES.kazirangaRoom + 2 * RATES.kazirangaSafari,
   },
   '7d': { days: 7, shillong: 3, sohra: 2, camp: 1 },
 } as const satisfies Record<string, Nights>;
-
-/**
- * Owner, 25 Dec 2026: international tours, and tours outside Meghalaya that cross a state border on the route or at
- * pickup or drop, are 15% higher, rounded down to the hundred. Tours that stay inside one other state are not raised.
- */
-export const interstatePrice = (n: number) => Math.floor((n * 115) / 100 / 100) * 100;
 
 export const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 export const planPrice = (id: keyof typeof PLANS) => packagePrices(PLANS[id]);

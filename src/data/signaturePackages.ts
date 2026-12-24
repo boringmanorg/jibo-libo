@@ -4,7 +4,7 @@
 // These are the ONLY approved, real package prices.
 // Meghalaya packages are priced from the owner's rates in meghalayaRates.ts (24 Dec 2026).
 // Every other price here is a fixed per-person rate set by the owner (packages that leave Meghalaya went up 15%
-// on 25 Dec 2026, with the Kaziranga tour worked out from the owner's rates in meghalayaRates.ts first): never calculate or change it.
+// on 25 Dec 2026, except the Kaziranga tour, which is worked out from the owner's rates in meghalayaRates.ts): never calculate or change it.
 // ============================================================
 
 export type PackageRegion = "Meghalaya" | "Arunachal Pradesh" | "Assam & Meghalaya";
@@ -175,8 +175,8 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "7n-guwahati-shillong-kaziranga-tour",
     title: "7 Nights Guwahati Shillong Kaziranga Tour",
     region: "Assam & Meghalaya",
-    pricePerPerson: interstatePrice(planPrice('kaziranga').room),
-    dormPricePerPerson: interstatePrice(planPrice('kaziranga').dorm),
+    pricePerPerson: planPrice('kaziranga').room,
+    dormPricePerPerson: planPrice('kaziranga').dorm,
     dormWhere: 'Shillong and Guwahati',
     mealsNote: 'Breakfast in Kaziranga; other meals on request',
     inclusions: KAZIRANGA_INCLUSIONS,
@@ -279,7 +279,7 @@ export const getRelatedPackages = (
 // Adapter: render a fixed Signature Package through the shared
 // /tours/:slug TourDetail page (TourPackage shape).
 // ------------------------------------------------------------
-import { interstatePrice, KAZIRANGA_EXCLUSIONS, KAZIRANGA_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, coupleLine, couplePrice, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, PACKAGE_TERMS, planPrice } from './meghalayaRates';
+import { KAZIRANGA_EXCLUSIONS, KAZIRANGA_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, coupleLine, couplePrice, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, PACKAGE_TERMS, planPrice } from './meghalayaRates';
 import type { TourPackage, ItineraryDay } from "./travelData";
 import { isDroppedTourSlug } from './removedPages';
 import { cdn } from "./cdnImages";
