@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 import { Breadcrumbs, Btn, FaqList, H2, PAD, PageShell, Section } from '@/components/v2/blocks';
 import { EnquiryForm } from '@/components/v2/EnquiryForm';
 import { Photo } from '@/components/v2/primitives';
-import { weddingWa, WeddingDay, WeddingHero, WeddingIncluded, WeddingPlaceCards, WeddingPrices, WeddingSuite } from '@/components/v2/weddings';
+import { weddingWa, WeddingDay, WeddingFilm, WeddingHero, WeddingIncluded, WeddingPlaceCards, WeddingPrices, WeddingSuite } from '@/components/v2/weddings';
 import { WEDDING_HUB, weddingPlace, type WeddingPlace } from '@/data/weddings';
 
 export default function WeddingPlacePage({ slug }: { slug: WeddingPlace['slug'] }) {
@@ -49,6 +49,7 @@ export default function WeddingPlacePage({ slug }: { slug: WeddingPlace['slug'] 
         )}
 
         <WeddingDay place={p.place} day={p.day} />
+        <WeddingFilm title={p.film.title} text={p.film.text} />
         <WeddingSuite />
 
         <Section>

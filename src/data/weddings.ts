@@ -22,6 +22,8 @@ export interface WeddingPlace {
   /** Short facts for couples comparing places. */
   facts: { l: string; v: string }[];
   story: { title: string; text: string };
+  /** Film section (owner, 25 Dec 2026: "A wedding to remember", never "the first wedding in Nongjrong"). */
+  film: { title: string; text: string };
   day: { when: string; t: string; d: string }[];
   plan: { t: string; d: string }[];
   faqs: { q: string; a: string }[];
@@ -52,6 +54,7 @@ export const WEDDING_PLACES: WeddingPlace[] = [
       title: 'A ridge, a sunrise and the people you love',
       text: 'No ballroom and no city lights. Guests reach the hilltop in the dark, wrapped in shawls. The sky turns gold, the valley fills with cloud, and the ceremony begins as the sun comes up.',
     },
+    film: { title: 'A wedding to remember', text: 'We can turn your Nongjrong wedding into a 30-minute film: the drive in the dark, the first light on the ridge, your vows and the people around you.' },
     day: [
       { when: 'Before dawn', t: 'The drive to the ridge', d: 'Cars leave Shillong early, with hot tea waiting at the top.' },
       { when: 'Sunrise', t: 'The vows', d: 'A short ceremony at the edge of the hills, in your own tradition.' },
@@ -97,6 +100,7 @@ export const WEDDING_PLACES: WeddingPlace[] = [
       title: 'Vows by water you can see through',
       text: 'In the dry months the Umngot is so clear that boats seem to float on air. There is no banquet hall here, only a quiet river, a sandy bank and hills on every side.',
     },
+    film: { title: 'Your day, told like a film', text: 'We can turn your Dawki wedding into a 30-minute film: the boat arriving, your vows by the water and the evening on the riverbank.' },
     day: [
       { when: 'Morning', t: 'The boat procession', d: 'The couple arrives in a flower-decked boat.' },
       { when: 'Afternoon', t: 'Vows by the water', d: 'A riverbank ceremony, with the hills as witnesses.' },

@@ -3,7 +3,7 @@ import { Helmet } from '@/lib/seo/helmet';
 import { Link } from '@/lib/router-compat';
 import { Breadcrumbs, Btn, FaqList, H2, PAD, PageShell, Section } from '@/components/v2/blocks';
 import { EnquiryForm } from '@/components/v2/EnquiryForm';
-import { weddingWa, WeddingHero, WeddingIncluded, WeddingPlaceCards, WeddingPrices, WeddingSuite } from '@/components/v2/weddings';
+import { weddingWa, WeddingFilm, WeddingHero, WeddingIncluded, WeddingPlaceCards, WeddingPrices, WeddingSuite } from '@/components/v2/weddings';
 import { MEGHALAYA_WEDDING_FAQS, WEDDING_HUB, WEDDING_PLACES } from '@/data/weddings';
 
 const WHY = [
@@ -58,6 +58,7 @@ export default function WeddingsMeghalaya() {
           </div>
         </section>
 
+        <WeddingFilm title="A wedding to remember" text="We can turn your day into a 30-minute film of your story, from the first arrival to the last song." />
         <WeddingSuite />
 
         <Section>

@@ -22,6 +22,9 @@ describe('destination wedding pages (owner, 25 Dec 2026)', () => {
   it('never sells stars, claims a first, or implies past weddings', () => {
     expect(all).not.toMatch(/stargaz|milky way|under the stars|most popular|first destination wedding|our past weddings|couples we have married/i);
   });
+  it('calls Nongjrong a wedding to remember', () => {
+    expect(WEDDING_PLACES[0].film.title).toBe('A wedding to remember');
+  });
   it('lets the helpline answer wedding questions', () => {
     const ask = (content: string) => JSON.stringify(answer([content]));
     expect(ask('Can we get married at Dawki?')).toMatch(/riverside ceremony on the Umngot.*destination-wedding-dawki/);

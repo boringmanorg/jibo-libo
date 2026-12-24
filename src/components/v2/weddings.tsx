@@ -56,6 +56,7 @@ export function WeddingSuite() {
       <div className="xt-reveal flex flex-col gap-5">
         <h2 className="xt-display m-0 text-[48px] leading-[0.94] sm:text-[72px]">Your wedding night, in glass</h2>
         <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[19px]">Experience by XTSY is a 270° glass suite in the pines of New Shillong. One suite, one couple a night. Get ready here in the morning and come back to it after the celebration.</p>
+        <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[19px]">On foggy days, white mist gathers around the glass and the pines fade into it. Fog comes and goes with the weather.</p>
         <ul className="m-0 grid list-none gap-3 p-0 text-[16px] font-semibold sm:grid-cols-2">
           <li>Queen bed and private washroom</li><li>Flower wall and terrace seating</li><li>Room decoration for ₹2,500</li><li>Dinner by TAB Bistro on request</li>
         </ul>
@@ -99,8 +100,17 @@ export function WeddingIncluded() {
           </div>
         ))}
       </dl>
-      <p className="m-0 max-w-[760px] text-[17px] leading-relaxed">We can also turn the day into a 30-minute film of your story. It is yours to keep, and we share it only if you say yes.</p>
     </Section>
+  );
+}
+
+/** The film: a keepsake for the couple, shared only if they agree. */
+export function WeddingFilm({ title, text }: { title: string; text: string }) {
+  return (
+    <section className={cn(PAD, 'grid items-end gap-8 bg-xt-crimson py-16 text-white lg:grid-cols-[1.3fr_1fr] lg:gap-16 lg:py-24')}>
+      <h2 className="xt-reveal xt-display m-0 text-[56px] leading-[0.9] sm:text-[96px]">{title}</h2>
+      <p className="xt-reveal m-0 text-[18px] leading-relaxed sm:text-[20px]">{text} The film is yours to keep, and we share it only if you say yes.</p>
+    </section>
   );
 }
 
