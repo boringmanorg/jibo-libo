@@ -3589,5 +3589,465 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Mary_Help_of_Christians_Cathedral,_Shillong_(3).jpg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-94": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-94-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-94-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-94-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-94-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-94-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-94-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-94-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-94-1280.avif"
+   ]
+  ],
+  "alt": "Tea gardens of Munnar, Kerala",
+  "by": "Joydeep Chakraborty",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Munnar_tea_garden_Nov-2026_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-97": {
+  "w": 1280,
+  "h": 720,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-97-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-97-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-97-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-97-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-97-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-97-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-97-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-97-1280.avif"
+   ]
+  ],
+  "alt": "Bekal Fort, North Kerala",
+  "by": "Vijayanrajapuram",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Bekal_fort_kasaragod_21.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-98": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-98-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-98-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-98-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-98-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-98-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-98-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-98-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-98-1280.avif"
+   ]
+  ],
+  "alt": "Athirappilly Falls, Kerala",
+  "by": "LiteraryDP",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Athirappilly_Waterfalls_during_monsoon_in_Kerala_India.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-100": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-100-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-100-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-100-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-100-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-100-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-100-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-100-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-100-1280.avif"
+   ]
+  ],
+  "alt": "Tea gardens of the Nilgiris near Ooty",
+  "by": "Niranjan Ramamurthy",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Tea_estates_at_Hubbathalai_near_Coonoor,_Nilgiris.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-102": {
+  "w": 1280,
+  "h": 853,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-102-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-102-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-102-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-102-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-102-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-102-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-102-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-102-1280.avif"
+   ]
+  ],
+  "alt": "Arunachaleswarar Temple, Tiruvannamalai",
+  "by": "KARTY JazZ",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Thiruvannamalai_Annamalaiyar_Temple_Gopuram_and_Mandapam_View.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-104": {
+  "w": 1280,
+  "h": 768,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-104-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-104-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-104-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-104-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-104-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-104-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-104-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-104-1280.avif"
+   ]
+  ],
+  "alt": "Murugan temple by the sea, Tiruchendur",
+  "by": "Ssriram mt",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Thiruchendur11.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-95": {
+  "w": 1280,
+  "h": 721,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-95-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-95-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-95-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-95-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-95-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-95-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-95-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-95-1280.avif"
+   ]
+  ],
+  "alt": "Hills seen from Banasura Sagar Dam, Wayanad",
+  "by": "Dinesh Valke from Thane, India",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:View_from_Banasura_Sagar_Dam_(49110374682).jpg",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "tour-96": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-96-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-96-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-96-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-96-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-96-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-96-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-96-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-96-1280.avif"
+   ]
+  ],
+  "alt": "Thangalpara, Vagamon, Kerala",
+  "by": "Manukrishnan80",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Thangalpara_at_Vagamon_(58647).jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-101": {
+  "w": 1280,
+  "h": 848,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-101-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-101-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-101-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-101-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-101-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-101-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-101-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-101-1280.avif"
+   ]
+  ],
+  "alt": "Pamban Bridge, Rameswaram",
+  "by": "Praveen.ece120@gmail.com",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Pamban_Bridge_4.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tour-103": {
+  "w": 1280,
+  "h": 960,
+  "srcs": [
+   [
+    480,
+    "/img/pl/tour-103-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/tour-103-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/tour-103-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/tour-103-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/tour-103-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/tour-103-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/tour-103-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/tour-103-1280.avif"
+   ]
+  ],
+  "alt": "Rockfort temple above Tiruchirappalli",
+  "by": "Adam Jones Adam63",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Rock_Fortress_-_Tiruchirappalli_-_India.JPG",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  }
 };

@@ -353,9 +353,9 @@ function buildSearchIndex(): SearchEntry[] {
       keywords: ['bike ride', 'royal enfield', 'motorcycle', 'road trip', 'biking northeast'],
     },
     // Beyond the Northeast (listed after Meghalaya and Northeast tours everywhere on the site)
-    { title: 'Kerala tours', description: 'Munnar tea hills, Alleppey houseboats, Varkala cliffs and Kerala temples', category: 'tours', icon: '🌴', url: '/tours?group=kerala', location: 'Kerala', keywords: ['kerala', 'munnar', 'alleppey', 'alappuzha', 'houseboat', 'backwaters', 'kumarakom', 'varkala', 'kovalam', 'kochi', 'thekkady', 'guruvayur'] },
+    { title: 'Kerala tours', description: 'Munnar, Wayanad, Alleppey houseboats, honeymoon trips, North Kerala and temples', category: 'tours', icon: '🌴', url: '/tours?group=kerala', location: 'Kerala', keywords: ['kerala', 'munnar', 'alleppey', 'alappuzha', 'houseboat', 'backwaters', 'kumarakom', 'varkala', 'kovalam', 'kochi', 'thekkady', 'guruvayur', 'wayanad', 'vagamon', 'kannur', 'bekal', 'theyyam', 'kozhikode', 'athirappilly', 'honeymoon'] },
     { title: 'Tamil Nadu & Kodaikanal tours', description: 'Kodaikanal, Ooty toy train, Mahabalipuram and Pondicherry', category: 'tours', icon: '🛕', url: '/tours?group=tamil-nadu', location: 'Tamil Nadu', keywords: ['tamil nadu', 'kodaikanal', 'kodai', 'ooty', 'coonoor', 'nilgiri', 'madurai', 'mahabalipuram', 'pondicherry', 'chennai'] },
-    { title: 'Temple circuits of South India', description: 'Madurai–Rameswaram–Kanyakumari, Chola temples, Pancha Bhoota Sthalam, Kerala temples', category: 'tours', icon: '🪔', url: '/tours?group=temples', location: 'South India', keywords: ['temple', 'temples', 'pilgrimage', 'rameswaram', 'kanyakumari', 'meenakshi', 'thanjavur', 'navagraha', 'pancha bhoota', 'padmanabhaswamy', 'tirupati', 'char dham'] },
+    { title: 'Temple circuits of South India', description: 'Madurai–Rameswaram–Kanyakumari, Chola temples, Pancha Bhoota Sthalam, Kerala temples', category: 'tours', icon: '🪔', url: '/tours?group=temples', location: 'South India', keywords: ['temple', 'temples', 'pilgrimage', 'rameswaram', 'kanyakumari', 'meenakshi', 'thanjavur', 'navagraha', 'pancha bhoota', 'padmanabhaswamy', 'tiruvannamalai', 'girivalam', 'murugan', 'arupadai veedu', 'palani', 'tiruchendur', 'velankanni', 'trichy'] },
   ];
 
   tourEntries.forEach((t, i) => {
