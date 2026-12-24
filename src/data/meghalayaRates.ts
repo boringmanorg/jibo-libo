@@ -31,8 +31,8 @@ export const RATES = {
   guwahatiBed: 500,
   /** Kaziranga (owner, 25 Dec 2026): resort room for two with breakfast, a night. */
   kazirangaRoom: 3600,
-  /** 5-seater with driver on the Kaziranga days, a day. */
-  kazirangaCabPerDay: 5500,
+  /** 5-seater with driver on the day it drives to Kaziranga and the day it leaves (to Guwahati, Shillong or Arunachal). Days near Kaziranga stay at cabPerDay. */
+  kazirangaTransferDay: 5500,
   /** One private jeep safari for the group, with hotel pickup and drop. */
   kazirangaSafari: 2500,
   /** Experience by XTSY for two, a night: stay only, and with breakfast. */
@@ -79,10 +79,10 @@ export const PLANS = {
   'double-decker': { days: 5, shillong: 2, sohra: 1, nongriat: 1, groupExtras: 2 * RATES.rootBridgeGuideOneWay },
   // Seven touring days with the car; the arrival and departure days in Guwahati have no car.
   'biodiversity': { days: 7, shillong: 2, sohra: 2, camp: 1, jowai: 1, guwahati: 2 },
-  // 8 days: 5 at the Meghalaya cab rate, 3 (Shillong to Kaziranga, safari day, Kaziranga to Guwahati) at the Kaziranga rate.
+  // 8 days: 6 at the base cab rate and 2 transfer days (Shillong to Kaziranga, Kaziranga to Guwahati). Starts and ends in Guwahati, so no 15% interstate charge.
   'kaziranga': {
-    days: 5, shillong: 3, guwahati: 2,
-    groupExtras: 3 * RATES.kazirangaCabPerDay + 2 * 2 * RATES.kazirangaRoom + 2 * RATES.kazirangaSafari,
+    days: 6, shillong: 3, guwahati: 2,
+    groupExtras: 2 * RATES.kazirangaTransferDay + 2 * 2 * RATES.kazirangaRoom + 2 * RATES.kazirangaSafari,
   },
   '7d': { days: 7, shillong: 3, sohra: 2, camp: 1 },
 } as const satisfies Record<string, Nights>;

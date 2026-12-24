@@ -69,6 +69,21 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "Reach XTSY Travellers Hostel Shillong on +91 8837317070, message us on WhatsApp, or find directions to New Shillong Township for check-in and group enquiries."
   },
   {
+    "path": "/tours/destination-wedding-meghalaya",
+    "title": "Destination Wedding in Meghalaya: Places and Cost | XTSY",
+    "description": "Get married in Meghalaya: sunrise vows at Nongjrong, a riverside wedding at Dawki or pine hills in New Shillong. Costs, best months and stays, from ₹6 lakh."
+  },
+  {
+    "path": "/tours/destination-wedding-nongjrong",
+    "title": "Nongjrong Wedding, Meghalaya: Vows Above the Clouds | XTSY",
+    "description": "Plan a sunrise wedding at Nongjrong, Meghalaya, about 60 km from Shillong. Travel, stays, food, décor and film by XTSY, from ₹6 lakh."
+  },
+  {
+    "path": "/tours/destination-wedding-dawki",
+    "title": "Dawki Wedding, Meghalaya: Vows by the Umngot | XTSY",
+    "description": "Plan a riverside wedding at Dawki, Meghalaya, with a boat arrival on the clear Umngot. Travel, stays, food, décor and film by XTSY, from ₹6 lakh."
+  },
+  {
     "path": "/tours/destination-wedding-shillong",
     "title": "Destination Wedding Venue in Shillong | XTSY",
     "description": "Host an intimate destination wedding in Shillong with XTSY: mountain-view venues, group accommodation, TAB Bistro catering and full event coordination."

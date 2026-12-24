@@ -9,7 +9,7 @@ import { PAGE_FAQS } from '@/data/pageFaqs';
 
 describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
   it('keeps the owner-set rates', () => {
-    expect(RATES).toEqual({ cabPerDay: 4000, shillongRoom: 2600, shillongBed: 550, sohraRoom: 2600, jowaiRoom: 2600, jowaiRoomWithBreakfast: 2900, campTent: 1400, nongriatPerPerson: 1400, rootBridgeGuideOneWay: 800, guwahatiRoom: 2600, guwahatiRoomWithBreakfast: 2900, guwahatiBed: 500, kazirangaRoom: 3600, kazirangaCabPerDay: 5500, kazirangaSafari: 2500, suite: 5400, suiteWithBreakfast: 6000 });
+    expect(RATES).toEqual({ cabPerDay: 4000, shillongRoom: 2600, shillongBed: 550, sohraRoom: 2600, jowaiRoom: 2600, jowaiRoomWithBreakfast: 2900, campTent: 1400, nongriatPerPerson: 1400, rootBridgeGuideOneWay: 800, guwahatiRoom: 2600, guwahatiRoomWithBreakfast: 2900, guwahatiBed: 500, kazirangaRoom: 3600, kazirangaTransferDay: 5500, kazirangaSafari: 2500, suite: 5400, suiteWithBreakfast: 6000 });
     expect(MIN_GUESTS).toBe(4);
   });
 
@@ -18,7 +18,7 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
       '2d': [3300, 2550], '3d': [5600, 4100], '3d-dawki': [5000, 4250], '5d': [10200, 7200],
       '6d-shillong': [12500, 8750], '6d-circuit': [11900, 9650], '7d': [14200, 11950],
       'krang-suri': [3300, 3300], 'phe-phe': [5600, 4850], waterfalls: [5600, 5600], khaddum: [9175, 7675],
-      'double-decker': [10700, 9200], biodiversity: [16800, 13700], kaziranga: [20475, 16625],
+      'double-decker': [10700, 9200], biodiversity: [16800, 13700], kaziranga: [20100, 16250],
     });
   });
 
