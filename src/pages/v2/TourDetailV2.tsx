@@ -12,6 +12,7 @@ import TourBookingModal from '@/components/TourBookingModal';
 import TourPermitAdvisory from '@/components/TourPermitAdvisory';
 import { getAllTours, mergeItinerary, type TourPackage } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage, upcomingDepartures, type SignaturePackage } from '@/data/signaturePackages';
+import { mealsExtra } from '@/data/meghalayaRates';
 import { partnerStaysFor } from '@/data/partnerStays';
 import { useApp } from '@/contexts/AppContext';
 import { photoFor } from '@/data/v2TourImages';
@@ -65,7 +66,7 @@ export default function TourDetailV2() {
     'Flights or trains to and from the start point',
     'Personal expenses, tips and travel insurance',
   ];
-  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop : undefined);
+  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop : tour.pickupDrop);
 
   const tourUrl = `https://xtsy.one/tours/${slug}`;
   const numericPrice = parseInt(tour.price.replace(/[^\d]/g, '')) || undefined;
@@ -98,10 +99,12 @@ export default function TourDetailV2() {
     mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
-  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : tour.dormPrice ? `priced at ${displayPrice} per person with private rooms, or ${tour.dormPrice} with dorm beds on the Shillong nights (minimum 4 guests, meals extra)` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
+  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : tour.dormPrice ? `priced at ${displayPrice} per person with private rooms, or ${tour.dormPrice} with dorm beds on the Shillong nights (minimum 4 guests, meals extra)` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
-    ...(tour.dormPrice ? [{ label: 'With dorm beds in Shillong', value: tour.dormPrice }, { label: 'Meals', value: 'Not included; add on request' }] : []),
+    ...(tour.dormPrice ? [{ label: 'With dorm beds in Shillong', value: tour.dormPrice }] : []),
+    ...(mealsExtra(tour.exclusions) ? [{ label: 'Meals', value: 'Not included; add on request' }] : []),
+    ...(tour.pickupDrop ? [{ label: 'Starts and ends in', value: tour.pickupDrop }] : []),
     { label: 'Duration', value: tour.duration },
     { label: 'Location', value: tour.location },
     { label: 'Difficulty', value: tour.difficulty },

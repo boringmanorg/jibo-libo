@@ -16,6 +16,7 @@ import {
 import { useApp } from "@/contexts/AppContext";
 import { createTourEnquiry } from "@/services/tourBookingService";
 import { toast } from "sonner";
+import { mealsExtra } from "@/data/meghalayaRates";
 
 interface TourPackage {
   id: number;
@@ -31,6 +32,7 @@ interface TourPackage {
   bestSeason: string;
   location: string;
   groupSize?: string;
+  exclusions?: string[];
   /** Price per person with dorm beds on the Shillong nights. */
   dormPrice?: string;
 }
@@ -157,7 +159,8 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
         `Location: ${tourPackage.location}`,
         `Preferred date: ${format(preferredDate, 'dd MMM yyyy')}`,
         `Travellers: ${travellers}${minFour ? '' : ` (${groupType})`}`,
-        tourPackage.dormPrice ? `Shillong nights: ${stay === 'dorm' ? 'dorm beds' : 'private rooms'} (meals not included)` : '',
+        tourPackage.dormPrice ? `Shillong nights: ${stay === 'dorm' ? 'dorm beds' : 'private rooms'}` : '',
+        mealsExtra(tourPackage.exclusions) ? 'Meals: not included' : '',
         `Per person: Rs ${perPersonPrice.toLocaleString('en-IN')}`,
         `Total: Rs ${totalAmount.toLocaleString('en-IN')}`,
         specialRequests.trim() ? `\nRequests: ${specialRequests.trim()}` : '',
@@ -229,7 +232,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
               </div>
 
               {minFour && (
-                <p className="text-sm text-muted-foreground">Priced for 4 guests, the minimum for this tour. For 5 or more, message the desk for a quote. {tourPackage.dormPrice ? 'Meals can be added on request.' : ''}</p>
+                <p className="text-sm text-muted-foreground">Priced for 4 guests, the minimum for this tour. For 5 or more, message the desk for a quote. {mealsExtra(tourPackage.exclusions) ? 'Meals can be added on request.' : ''}</p>
               )}
               {tourPackage.dormPrice && (
                 <div className="space-y-2">
