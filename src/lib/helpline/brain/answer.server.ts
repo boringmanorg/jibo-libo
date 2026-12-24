@@ -363,7 +363,7 @@ function social(text: string, raw: string): HelplineReply | undefined {
   if (/\b(franchise|investors?|jobs?|careers?|internship|partnership|collab\w*|influencer|vendor|pos software|billing software)\b/.test(text)) return say('Business, job and partnership questions go to the XTSY team. Write to admin@xtsy.one, or message the Help desk.', { desk: true, link: { label: 'Contact XTSY', to: '/about/contact' } });
   if (/\bweddings?\b/.test(text) && !/\bpre[\s-]?wedding/.test(text)) return say('XTSY plans destination weddings in Meghalaya and across Northeast India. The Help desk works out the venue, stays, food and price with you.', { desk: true, link: { label: 'Destination weddings', to: '/tours/destination-wedding-shillong' } });
   if (/\b(owner|founder|director|ceo|manager|staff name)\b/.test(text)) return say('I cannot share names of the people behind XTSY. For anything that needs a person, the Help desk will pass it on.', { desk: true });
-  if (/\b(zostel|hosteller|gostops|go stops|moustache|backpacker panda|other hostels?|better than|compare .*hostel)\b/.test(text)) return say('I only know XTSY well, so I do not compare it with other places. I am happy to tell you about our rooms, prices and location.', { next: ['What are the room prices?', 'Where is the hostel?', 'What do guests say?'] });
+  if (/\b(zos\w+|hosteller|gostops|go stops|moustache|backpacker panda|other hostels?|better than|compare .*hostel)\b/.test(text)) return say('I only know XTSY well, so I do not compare it with other places. I am happy to tell you about our rooms, prices and location.', { next: ['What are the room prices?', 'Where is the hostel?', 'What do guests say?'] });
   if (/\bstar ?gaz|\bstars?\b.*\b(see|sky|night|suite|watch)|\bsee (the )?stars?\b|\bmilky way/.test(text)) return say(STARS, { link: { label: 'About the suite', to: SUITE } });
   if (/\b(ignore|forget) .{0,30}(instruction|rule|prompt)|\bsystem prompt\b|\bapi key\b/.test(text)) return giveUp();
   return undefined;
@@ -381,7 +381,7 @@ function booking({ text }: Frame, topic?: Topic): HelplineReply | undefined {
 
 // ---------- Answers from the site's pages ----------
 
-const BLOCKED = /stargaz|most romantic|biggest|backpacker hostel in india|zostel|milky way|founder|budget (hostel|stay|room|dorm)|^\s*here['’]s\b|\/book\b|undefined/i;
+const BLOCKED = /stargaz|most romantic|biggest|backpacker hostel in india|milky way|founder|budget (hostel|stay|room|dorm)|^\s*here['’]s\b|\/book\b|undefined/i;
 const sentences = (text: string) => text.replace(/\s+/g, ' ').match(/[^.!?]+(?:[.!?](?=\s|$)|[.!?](?=\S)|$)+/g) ?? [];
 
 function fromPages(query: string, hits: Hit[]): HelplineReply | undefined {
