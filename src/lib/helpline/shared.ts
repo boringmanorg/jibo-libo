@@ -9,9 +9,10 @@ export const MAX_QUESTION_CHARS = 600;
 /** Messages of the conversation sent with each question. */
 export const MAX_HISTORY = 10;
 
-export type HelplineMessage = { role: 'user' | 'assistant'; content: string };
-/** desk: show the WhatsApp Help desk button under this answer. */
-export type HelplineReply = { reply: string; desk: boolean };
+/** proof: the server's signature on an answer it wrote; the panel sends it back so the server can tell its own answers from made-up ones. */
+export type HelplineMessage = { role: 'user' | 'assistant'; content: string; proof?: string };
+/** desk: show the WhatsApp Help desk button under this answer. proof: see HelplineMessage. */
+export type HelplineReply = { reply: string; desk: boolean; proof?: string };
 
 /** The last few messages, always starting with a guest question. */
 export function recentHistory(messages: HelplineMessage[]): HelplineMessage[] {

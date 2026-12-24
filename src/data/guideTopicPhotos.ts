@@ -29,7 +29,7 @@ const TOPICS: Record<string, GuideTopicPhoto> = {
   Rentals: { ...RENTAL_VEHICLE_PHOTO, caption: 'Rental vehicle · fleet photo' },
   'Road & bike trips': scene(IMG.bumla, 'Bum La Pass road, Arunachal Pradesh'),
   Transport: scene(PX.windingRoad, 'Waterfall near Cherrapunji, Meghalaya'),
-  Workation: property(COVERS.workation, 'Workation space'),
+  Workation: property(COVERS.workation, 'Guest property'),
   'Weddings & events': { src: COVERS.wedding, alt: 'Experience by XTSY suite', caption: 'Experience by XTSY · New Shillong' },
   Events: scene(PX.umiamBoats, 'Umiam Lake in Meghalaya'),
   'Corporate offsites': property(COVERS.commonRoom, 'Shared guest space'),

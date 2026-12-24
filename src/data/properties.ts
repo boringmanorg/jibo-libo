@@ -40,8 +40,6 @@ export interface Property {
 // Property gallery image keys (uploaded to storage, rehosted on the Lovable CDN)
 const PROPERTY_IMAGE_KEYS = [
   'xtsy/Property Image 1.jpg',
-  'xtsy/Property Images 2.jpg',
-  'xtsy/Property Images 3.jpg',
   'xtsy/Property Images 4.jpg',
   'xtsy/Property Images 5.jpg',
   'xtsy/Property Images 6.jpg',

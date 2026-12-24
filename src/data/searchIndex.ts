@@ -1,5 +1,4 @@
 import { CAMP_PLANS } from './shnonpedengCamp';
-import { planPrice, rupees } from './meghalayaRates';
 /**
  * Centralized Searchable Index for XTSY Intelligent Search Console
  * Includes: properties, rooms, experiences, locations, tours, pages, SEO keywords, synonyms
@@ -278,7 +277,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🔬',
       url: '/tours/meghalaya-biodiversity-research-expedition',
-      price: rupees(planPrice('biodiversity').room),
       location: 'Meghalaya',
       keywords: ['biodiversity', 'wildlife', 'research', 'conservation', 'ecology', 'meghalaya tour'],
     },
@@ -288,7 +286,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🧗',
       url: '/tours/wari-chora-hidden-gem-of-meghalaya',
-      price: 'On request',
       location: 'Meghalaya',
       keywords: ['wari chora', 'trek meghalaya', 'waterfall rappelling', 'adventure trek', 'canyoning'],
     },
@@ -298,7 +295,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🦇',
       url: '/tours/khaddum-expedition-krem-chympe',
-      price: rupees(planPrice('khaddum').room),
       location: 'Meghalaya',
       keywords: ['cave expedition', 'caving', 'krem chympe', 'speleology', 'underground river'],
     },
@@ -308,7 +304,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🌉',
       url: '/tours/double-decker-root-bridge-cherrapunji',
-      price: rupees(planPrice('double-decker').room),
       location: 'Meghalaya',
       keywords: ['dawki', 'living root bridge', 'crystal clear river', 'double decker bridge', 'nongriat'],
     },
@@ -318,7 +313,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🏕️',
       url: '/tours',
-      price: '₹24,999',
       location: 'Northeast India',
       keywords: ['survival camp', 'wilderness training', 'bushcraft', 'camping', 'outdoor skills'],
     },
@@ -328,7 +322,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🏔️',
       url: '/tours/tawang-monastery-exploration',
-      price: '₹28,999',
       location: 'Arunachal Pradesh',
       keywords: ['tawang', 'monastery', 'arunachal pradesh', 'bumla pass', 'buddhist monastery'],
     },
@@ -338,7 +331,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🏔️',
       url: '/tours',
-      price: '₹32,999',
       location: 'Sikkim',
       keywords: ['sikkim', 'gurudongmar', 'kanchenjunga', 'high altitude', 'gangtok', 'pelling'],
     },
@@ -348,7 +340,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🚢',
       url: '/tours/kerala-winter-backwaters-paradise',
-      price: '₹26,999',
       location: 'Kerala',
       keywords: ['kerala', 'backwaters', 'houseboat', 'alleppey', 'munnar', 'thekkady'],
     },
@@ -358,7 +349,6 @@ function buildSearchIndex(): SearchEntry[] {
       category: 'tours',
       icon: '🏍️',
       url: '/tours',
-      price: '₹34,999',
       location: 'Northeast India',
       keywords: ['bike ride', 'royal enfield', 'motorcycle', 'road trip', 'biking northeast'],
     },
