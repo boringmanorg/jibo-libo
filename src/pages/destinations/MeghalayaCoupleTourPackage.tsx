@@ -84,7 +84,7 @@ const MeghalayaCoupleTourPackage = () => (
             { h: 'Getting there', p: 'Pickup and drop in Guwahati are included. Shillong is about 3 to 4 hours away by road, so plan to arrive before mid-afternoon.' },
             { h: 'Where you stay', p: `All four nights are at XTSY Travellers Hostel in New Shillong Township, so you never change towns. A private room is ${rupees(RATES.shillongRoom)} a night. Experience by XTSY, the glass suite for two, is ${rupees(RATES.suite)} a night, or ${rupees(RATES.suiteWithBreakfast)} with breakfast. You can also mix the two; the desk works out the price.` },
             { h: 'When to go', p: 'November to April is best: the Umngot at Dawki runs clear for the boat ride and Laitlum sunsets are rarely lost to cloud. In the monsoon the Cherrapunji waterfalls are at their fullest.' },
-            { h: 'Booking', p: 'Message the XTSY desk on WhatsApp with your dates. The booking amount is non-refundable once confirmed, and the plan can be adjusted for a special occasion such as an anniversary or a birthday. Candlelight dinner, decoration and meal plans can be added; ask for a quote when you book.' },
+            { h: 'Booking', p: 'Message the XTSY desk on WhatsApp with your dates. The booking amount is non-refundable once confirmed, and the plan can be adjusted for a special occasion such as an anniversary or a birthday. Candlelight dinner and meal plans can be added; ask for a quote when you book.' },
           ]}
         />
 

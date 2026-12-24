@@ -169,7 +169,8 @@ export const COUPLE_INCLUSIONS = [
 export const COUPLE_EXCLUSIONS = [
   MEALS_EXTRA,
   `Breakfast with Experience by XTSY: ${rupees(RATES.suiteWithBreakfast - RATES.suite)} per couple a night`,
-  'Candlelight dinner, room decoration and photography; ask the desk for a quote',
+  'Decoration in Experience by XTSY: ₹2,500 once per stay',
+  'Candlelight dinner and photography; ask the desk for a quote',
   'Entry tickets, boating, cruise tickets and trek guide fees',
   'Flights or trains to and from Guwahati',
   'Personal expenses and tips',

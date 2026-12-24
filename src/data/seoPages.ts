@@ -570,7 +570,7 @@ const tourPages: SEOPageData[] = [
     [
       { heading: 'Five-Day Plan', content: 'All four nights are in New Shillong, so you unpack once:', listItems: ['Day 1: Guwahati to Shillong, with a stop at Umiam Lake', 'Day 2: Shillong viewpoints and sunset at Laitlum', 'Day 3: Dawki and Mawlynnong day trip', 'Day 4: Cherrapunji waterfalls day trip', 'Day 5: Shillong to Guwahati'] },
       { heading: 'Honeymoon Prices per Couple', content: 'Prices are for two guests and cover the car, driver and stays:', listItems: [`5 days, all nights in Shillong: ${coupleLine('5d')}`, `6 days with Cherrapunji and a riverside tent: ${coupleLine('6d-honeymoon')}`, `7 days with the root bridge trek: ${coupleLine('7d')}`] },
-      { heading: 'Add-Ons', content: 'Ask the desk for a quote:', listItems: ['Meal plans', 'Candlelight dinner', 'Room decoration', 'Photography', 'Boat ride on the Umngot'] },
+      { heading: 'Add-Ons', content: 'Ask the desk for a quote:', listItems: ['Meal plans', 'Candlelight dinner', 'Decoration in Experience by XTSY (₹2,500 once per stay)', 'Photography', 'Boat ride on the Umngot'] },
     ],
     [
       { question: 'How much does a honeymoon in Meghalaya cost?', answer: `With XTSY, a private 5-day trip is ${coupleLine('5d')}. Meals, entry tickets and boating are extra.` },
