@@ -2312,7 +2312,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Drive to Alleppey — Venice of the East",
         "Board traditional Kerala houseboat (kettuvallam)",
         "Cruise through palm-fringed canals",
-        "Fresh Kerala lunch onboard — fish curry & appam",
+        "Kerala lunch on board, on request",
         "Village stops along the canals",
         "Sunset over Vembanad Lake"
       ],

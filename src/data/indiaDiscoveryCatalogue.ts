@@ -106,7 +106,7 @@ export const DESTINATIONS: Destination[] = [
     avoid: { months: [6, 7, 8], why: 'rough monsoon seas' }, types: ['solo', 'couple'] },
   { id: 'wayanad', name: 'Wayanad', state: 'Kerala', region: 'kerala', months: [10, 11, 12, 1, 2, 3, 4, 5],
     why: { winter: 'Cool forest hills, Edakkal caves and coffee estates.', summer: 'A hill escape from the coastal heat.', postmonsoon: 'Waterfalls at full flow and green estates.' },
-    types: ['family', 'couple', 'adventure'] },
+    types: ['family', 'couple', 'adventure'], link: '/tours/wayanad-hills-kozhikode-coast' },
 
   // ── Tamil Nadu ─────────────────────────────────────────────────────────────────────────────────
   { id: 'ooty', name: 'Ooty & Coonoor', state: 'Tamil Nadu', region: 'tamil-nadu', months: [3, 4, 5, 6, 10, 11, 12],
@@ -196,7 +196,7 @@ export const DESTINATIONS: Destination[] = [
     types: ['couple', 'honeymoon', 'family'] },
   { id: 'athirappilly', name: 'Athirappilly Falls', state: 'Kerala', region: 'kerala', months: [6, 7, 8, 9, 10],
     why: { monsoon: 'Kerala’s best-known waterfall at full force, with Vazhachal falls just upstream.', postmonsoon: 'Still full in October, with easier access.' },
-    types: ['family', 'couple'] },
+    types: ['family', 'couple'], link: '/tours/kochi-athirappilly-guruvayur-short-break' },
 
   // ── Islands ────────────────────────────────────────────────────────────────────────────────────
   { id: 'andaman', name: 'Andaman Islands', state: 'Andaman & Nicobar Islands', region: 'islands', months: [11, 12, 1, 2, 3, 4],

@@ -2,13 +2,15 @@ import { execFileSync } from 'node:child_process';
 import { expect, it } from 'vitest';
 import { COVERS } from '@/data/v2Images';
 import { getAllTours } from '@/data/travelData';
+import { hasDriver } from '@/data/drivingHours';
+import { SOUTH_PLANS } from '@/data/southRates';
 import { SIGNATURE_PACKAGES } from '@/data/signaturePackages';
 
 it('uses the owner’s 25 Dec 2026 prices for tours outside Meghalaya', () => {
   const price = (title: string) => getAllTours().find((t) => t.title.startsWith(title))?.price;
   expect(price('Bhutan Mindful')).toBe('₹97,699');
   expect(price('Nepal Himalayan')).toBe('₹43,599');
-  expect(price('Kerala Winter')).toBe('₹33,299');
+  expect(price('Kerala Winter')).toBe('₹15,600');
   expect(price('Tri-Nation')).toBe('₹1,83,899');
   const pkg = (slug: string) => SIGNATURE_PACKAGES.find((p) => p.slug === slug)?.pricePerPerson;
   expect(pkg('5n-6d-tawang-tour')).toBe(24600);
@@ -22,4 +24,26 @@ it('shows the hostel cover for workation and never the gate and driveway photos'
   let used = '';
   try { used = execFileSync('git', ['grep', '-lIE', 'property-images-[23][-.]|Property Images [23]\\b', '--', 'src/data/cdnImageMap.ts', 'src/data/optimizedImages.ts', 'src/data/properties.ts', 'src/components', 'src/pages', 'src/routes', 'public'], { encoding: 'utf8' }); } catch { /* no matches */ }
   expect(used).toBe('');
+});
+
+it('prices the southern tours from the owner’s rates and allows the Kerala honeymoon', () => {
+  const tour = (start: string) => getAllTours().find((t) => t.title.startsWith(start))!;
+  // Car at ₹4,500 a day, two rooms at ₹2,600 and tolls, shared by 4 guests.
+  expect(tour('Madurai & Rameswaram').price).toBe('₹6,075');
+  expect(tour('Wayanad').price).toBe('₹8,450');
+  // 15% more on the car fare: starts in Coimbatore, ends in Kochi.
+  expect(tour('Ooty, Kodaikanal').price).toBe('₹19,600');
+  expect(tour('Classic Kerala').price).toBe('₹20,475');
+  const honeymoon = tour('Kerala Honeymoon');
+  expect([honeymoon.price, honeymoon.suitePrice]).toEqual(['₹24,850', '₹32,850']);
+  expect(honeymoon.faqs![0].a).toContain('₹49,700 to ₹65,700 per couple');
+  expect(honeymoon.exclusions![0]).toContain('including on the houseboat');
+  const south = getAllTours().filter((t) => ['Kerala', 'Tamil Nadu'].includes(t.location));
+  expect(south.filter((t) => t.price === 'On request').map((t) => t.title)).toEqual([]);
+  for (const id of Object.keys(SOUTH_PLANS)) {
+    const t = getAllTours().find((x) => x.id === Number(id))!;
+    expect(t.duration, t.title).toBe(`${SOUTH_PLANS[Number(id)].days} Days`);
+    expect(JSON.stringify(t.faqs), t.title).not.toMatch(/on request: the cost/);
+  }
+  expect(hasDriver('Bumla Pass Bike Expedition')).toBe(false);
 });

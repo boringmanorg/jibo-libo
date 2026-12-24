@@ -162,7 +162,7 @@ export const PrivacyPolicy: React.FC = () => {
                 <li><strong>Hosting &amp; Database:</strong> Lovable Cloud for website hosting and storing enquiries you submit</li>
                 <li><strong>Analytics Providers:</strong> To understand website usage (anonymized data)</li>
                 <li><strong>Communication Platforms:</strong> WhatsApp for customer support (user-initiated)</li>
-                <li><strong>AI Assistant:</strong> Messages you type in the XTSY AI Helpline are sent to Google, the provider of the Gemini AI model, to write the answer. Google may use these messages to improve its products, and its reviewers may read them. XTSY does not store these chats. Please do not share ID, payment or other sensitive details in the chat.</li>
+                <li><strong>AI Assistant:</strong> Messages you type in the XTSY AI Helpline are answered by XTSY’s own software on this website. They are not sent to any outside AI company, and XTSY does not store these chats. Please do not share ID, payment or other sensitive details in the chat.</li>
               </ul>
               
               <h3 className="text-xl font-medium mb-3 mt-4 text-foreground">5.2 Legal Requirements</h3>

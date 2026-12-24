@@ -7,6 +7,7 @@ import { BIODIVERSITY_EXCLUSIONS, BIODIVERSITY_INCLUSIONS, COUPLE_EXCLUSIONS, CO
 import { tourItineraries } from "./tourItineraries";
 import { isDroppedTourSlug } from "./removedPages";
 import { indiaExpansionTours } from "./indiaExpansionTours";
+import { withSouthPrice } from './southRates';
 
 // Image imports — Domestic
 import meghalayaBiodiversityAuthenticImg from "@/assets/meghalaya-biodiversity-authentic.jpg";
@@ -93,6 +94,8 @@ export interface TourPackage {
   dormWhere?: string;
   /** Couple trips: per-person price with Experience by XTSY on the Shillong nights. */
   suitePrice?: string;
+  /** What suitePrice buys, when it is not Experience by XTSY on the Shillong nights. */
+  suiteOption?: { name: string; nights: string; standard: string };
   /** What meals the price covers, when there are some. */
   mealsNote?: string;
   /** Where the tour starts and ends, when it is not Guwahati. */
@@ -597,7 +600,7 @@ export const heartlandTours: Record<string, TourPackage[]> = {
     {
       id: 81,
       title: "Grand Tamil Nadu Temple Circuit — Premium Heritage",
-      description: "Ultimate 10-day spiritual odyssey through Tamil Nadu's magnificent Dravidian temples — from Madurai's towering gopurams to Chidambaram's cosmic dance.",
+      description: "Ten days through Tamil Nadu's great temples: Kanchipuram, Mahabalipuram, Chidambaram, Thanjavur, Srirangam, Madurai and Rameswaram.",
       duration: "10 Days",
       difficulty: "Moderate",
     price: "₹60,899",
@@ -605,14 +608,14 @@ export const heartlandTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "cultural",
       location: "Tamil Nadu",
-      highlights: ["Meenakshi Temple Madurai", "Brihadeeswara Temple Thanjavur", "Rameswaram Sacred Pilgrimage", "Temple Architecture Workshops", "Classical Bharatanatyam Performances", "Traditional Temple Cuisine"],
+      highlights: ["Meenakshi Temple Madurai", "Brihadeeswara Temple Thanjavur", "Rameswaram", "Shore Temple Mahabalipuram", "Srirangam", "Pondicherry stop"],
       bestSeason: "Oct-Mar"
     },
     {
       id: 82,
       title: "Sacred Temples of South India — 9 Day Spiritual Journey",
       h1: "A 9-Day Spiritual Journey Through South India's Sacred Temples",
-      description: "Immersive winter pilgrimage through Tamil Nadu's holiest shrines — witness ancient rituals, experience temple festivals.",
+      description: "Nine days across South India's sacred temples: Tirupati, Kanchipuram, Mahabalipuram, Chidambaram, Thanjavur, Kumbakonam, Madurai and Rameswaram.",
       duration: "9 Days",
       difficulty: "Easy",
     price: "₹53,999",
@@ -620,13 +623,13 @@ export const heartlandTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "cultural",
       location: "Tamil Nadu",
-      highlights: ["Kanchipuram 1000 Pillar Temple", "Tirupati Venkateswara Darshan", "Mahabalipuram Shore Temple Sunrise", "Vedic Chanting Ceremonies", "Temple Priest Interactions", "Sacred Kaveri River Rituals"],
+      highlights: ["Tirupati Venkateswara Temple", "Kanchipuram temples", "Mahabalipuram Shore Temple", "Brihadeeswara Temple Thanjavur", "Meenakshi Temple Madurai", "Rameswaram"],
       bestSeason: "Oct-Mar"
     },
     {
       id: 84,
       title: "Dravidian Architecture Masterclass",
-      description: "Exclusive deep dive into Tamil temple architecture with expert archaeologists — decode ancient inscriptions and Chola engineering genius.",
+      description: "Ten days following Tamil temple architecture from the Pallavas to the Pandyas. A specialist architecture guide can be arranged and is quoted separately.",
       duration: "10 Days",
       difficulty: "Moderate",
     price: "₹63,199",
@@ -634,13 +637,13 @@ export const heartlandTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "educational",
       location: "Tamil Nadu",
-      highlights: ["UNESCO World Heritage Temples", "Bronze Sculpture Museums", "Ancient Inscription Study", "Gopuram Architecture Analysis", "Chola Art History Lectures", "Heritage Conservation Insights"],
+      highlights: ["UNESCO World Heritage temples", "Mahabalipuram rock-cut monuments", "Kanchipuram Pallava temples", "Thanjavur, Darasuram and Gangaikonda Cholapuram", "Madurai gopurams", "Specialist guide on request"],
       bestSeason: "Oct-Mar"
     },
     {
       id: 83,
       title: "Kodaikanal Winter Hill Retreat",
-      description: "Misty winter mornings and cool Western Ghats climate — romantic hill station escape with lakes and viewpoints.",
+      description: "Three days in Kodaikanal from Madurai: the lake, Coaker's Walk, Pillar Rocks and the pine forests of the Palani hills.",
       duration: "3 Days",
       difficulty: "Easy",
     price: "₹24,099",
@@ -648,7 +651,7 @@ export const heartlandTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "leisure",
       location: "Tamil Nadu",
-      highlights: ["Kodai Lake Cycling", "Coaker's Walk Sunset", "Bryant Park Florals", "Pillar Rocks Vista", "Pine Forest Trails", "Homemade Chocolate Factory"],
+      highlights: ["Kodai Lake", "Coaker's Walk", "Bryant Park", "Pillar Rocks", "Pine forest", "Homemade chocolate shops"],
       bestSeason: "Oct-Mar"
     },
   ],
@@ -656,7 +659,7 @@ export const heartlandTours: Record<string, TourPackage[]> = {
     {
       id: 71,
       title: "Kerala Winter Backwaters Paradise",
-      description: "Luxurious houseboat cruises through tranquil winter backwaters — perfect weather for palm-fringed canal exploration.",
+      description: "Five days from Kochi: Fort Kochi, a private houseboat night at Alleppey, the Kumarakom backwaters and Munnar's tea hills.",
       duration: "5 Days",
       difficulty: "Easy",
     price: "₹33,299",
@@ -664,13 +667,13 @@ export const heartlandTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "leisure",
       location: "Kerala",
-      highlights: ["Traditional Houseboat Stay", "Coconut Lagoon Cruises", "Authentic Kerala Cuisine", "Ayurvedic Spa Treatments", "Village Canoe Rides", "Sunset Photography"],
+      highlights: ["Private houseboat night at Alleppey", "Fort Kochi walk", "Kumarakom Bird Sanctuary", "Munnar tea hills", "Vembanad Lake sunset", "Village canals"],
       bestSeason: "Oct-Mar"
     },
     {
       id: 73,
       title: "Thekkady Wildlife & Spice Winter",
-      description: "Periyar tiger reserve safaris and aromatic winter spice plantations — ideal season for wildlife and harvest tours.",
+      description: "Three days in Thekkady: Periyar Lake, spice gardens and forest walks in the cardamom hills. Boat rides and guided walks are booked for you and paid for separately.",
       duration: "3 Days",
       difficulty: "Easy",
     price: "₹22,899",
@@ -678,7 +681,7 @@ export const heartlandTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "leisure",
       location: "Kerala",
-      highlights: ["Periyar Lake Boat Safari", "Spice Plantation Tours", "Elephant Encounters", "Cardamom & Pepper Trails", "Bamboo Rafting", "Tribal Heritage Center"],
+      highlights: ["Periyar Lake", "Spice plantation walk", "Cardamom and pepper trails", "Forest walks, on request", "Spice market"],
       bestSeason: "Oct-Mar"
     },
   ],
@@ -1094,7 +1097,7 @@ export const sortToursForDisplay = (tours: TourPackage[]): TourPackage[] =>
 
 export const getAllTours = (): TourPackage[] => {
   const northeast = Object.values(northeastTours).flat().map(mergeItinerary);
-  const heartland = Object.values(heartlandTours).flat().map(mergeItinerary);
+  const heartland = Object.values(heartlandTours).flat().map(mergeItinerary).map(withSouthPrice);
   const international = Object.values(internationalTours).flat().map(mergeItinerary);
   const expansion = indiaExpansionTours.map(mergeItinerary);
   // Owner, 10 Dec 2026: out-of-region tours dropped (removedPages.ts); their addresses 301.
