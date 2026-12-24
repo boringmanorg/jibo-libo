@@ -1,6 +1,6 @@
 /** Optional analytics, ads and personalisation require explicit consent. */
 
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { Switch } from '@/components/ui/switch';
 import { Lock } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -23,6 +23,17 @@ export function ConsentModal() {
     return () => clearTimeout(timer);
   }, []);
 
+  // Other bottom-of-screen controls (the AI Helpline) sit above the banner while it is open.
+  const banner = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const el = banner.current;
+    if (!isVisible || !el) return;
+    const root = document.documentElement;
+    const observer = new ResizeObserver(() => root.style.setProperty('--consent-height', `${el.offsetHeight}px`));
+    observer.observe(el);
+    return () => { observer.disconnect(); root.style.removeProperty('--consent-height'); };
+  }, [isVisible]);
+
   const saveConsent = useCallback((choice: { analytics: boolean; marketing: boolean; personalization: boolean }) => {
     void consentManager.setPreferences(choice);
     setIsVisible(false);
@@ -34,6 +45,7 @@ export function ConsentModal() {
 
   return (
     <section
+      ref={banner}
       role="region"
       aria-label="Privacy and cookies"
       className="fixed inset-x-0 bottom-0 z-[2147483000] border-t border-xt-line bg-xt-paper text-xt-ink shadow-[0_-8px_24px_rgba(31,34,48,0.12)]"
