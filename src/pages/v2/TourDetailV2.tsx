@@ -115,7 +115,7 @@ export default function TourDetailV2() {
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
     ...(alt ? [{ label: alt.label, value: alt.price }] : []),
     ...(mealsExtra(tour.exclusions) ? [{ label: 'Meals', value: mealsLine }] : []),
-    ...(tour.pickupDrop ? [{ label: 'Starts and ends in', value: tour.pickupDrop }] : []),
+    ...(tour.pickupDrop ? [{ label: /^Starts/.test(tour.pickupDrop) ? 'Route' : 'Starts and ends in', value: tour.pickupDrop }] : []),
     ...(driver ? [{ label: 'Driving hours', value: `${DRIVING_HOURS}; earlier or later may cost extra` }] : []),
     { label: 'Duration', value: tour.duration },
     { label: 'Location', value: tour.location },

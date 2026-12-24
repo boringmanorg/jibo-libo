@@ -2,8 +2,8 @@
  * Tours beyond the Northeast: Kerala, Himachal Pradesh & Spiti, Tamil Nadu & Kodaikanal,
  * and South India's temple circuits.
  *
- * - The tours added on 25 Dec 2026 are priced from the owner's rates in southRates.ts (see withSouthPrice).
- * - The older ones are priced on request (price: "On request"): every trip is private and quoted for the
+ * - Kerala and Tamil Nadu tours are priced from the owner's rates in southRates.ts (see withSouthPrice).
+ * - Others are priced on request (price: "On request"): every trip is private and quoted for the
  *   traveller's dates, group size and hotel category. Cards and pages show "Price on request"
  *   and an Enquire / Get a quote button instead of a per-person price.
  * - XTSY's own property is only in New Shillong Township; on these tours stays, vehicles and
@@ -12,8 +12,7 @@
  *   (see sortToursForDisplay in travelData.ts).
  */
 import type { TourPackage, ItineraryDay } from './travelData';
-import { rupees } from './meghalayaRates';
-import { HONEYMOON_EXCLUSIONS, HONEYMOON_INCLUSIONS, KERALA_HONEYMOON, KERALA_HONEYMOON_ID, keralaHoneymoonLine, SOUTH_EXCLUSIONS, SOUTH_INCLUSIONS, SOUTH_PLANS, southPrice } from './southRates';
+import { withSouthPrice } from './southRates';
 
 const ON_REQUEST = 'On request';
 
@@ -97,7 +96,7 @@ const kerala: TourPackage[] = [
       day(3, 'Munnar tea hills', ['Eravikulam National Park for Nilgiri tahr (when open)', 'Tea Museum', 'Mattupetty Dam and Echo Point', 'Kundala Lake'], 'Munnar'),
       day(4, 'Munnar to Thekkady', ['Drive through cardamom country (about 3 hours)', 'Spice plantation walk', 'Optional Kalaripayattu martial-arts show in the evening'], 'Thekkady', 'Munnar → Thekkady'),
       day(5, 'Periyar and on to Kumarakom', ['Morning boat ride on Periyar lake', 'Optional nature walk in Periyar Tiger Reserve', 'Drive to Kumarakom by Vembanad lake (about 4 hours)'], 'Kumarakom', 'Thekkady → Kumarakom'),
-      day(6, 'Alleppey houseboat', ['Board a houseboat at Alleppey (Alappuzha) around noon', 'Cruise the Kuttanad canals and paddy fields', 'Lunch, dinner and breakfast on board', 'Sunset over the backwaters'], 'Houseboat, Alleppey'),
+      day(6, 'Alleppey houseboat', ['Board a houseboat at Alleppey (Alappuzha) around noon', 'Cruise the Kuttanad canals and paddy fields', 'Meals on board on request', 'Sunset over the backwaters'], 'Houseboat, Alleppey'),
       day(7, 'Departure', ['Disembark after breakfast', 'Drive to Kochi airport or station (about 2 hours)', 'Trip concludes']),
     ],
   },
@@ -133,11 +132,10 @@ const kerala: TourPackage[] = [
     location: 'Kerala',
     highlights: ['Private houseboat night', 'Kuttanad paddy canals', 'Kumarakom Bird Sanctuary', 'Vembanad lake sunset', 'Village canoe ride'],
     bestSeason: 'Sep–Mar',
-    inclusions: [...PARTNER_INCLUSIONS, 'Lunch, dinner and breakfast on the houseboat'],
     faqs: faqs('September to March for pleasant weather; the monsoon (June–August) is lush and quiet but wet.'),
     itinerary: [
       day(1, 'Kochi to Kumarakom', ['Pickup from Kochi airport or station', 'Kumarakom Bird Sanctuary walk', 'Sunset by Vembanad lake'], 'Kumarakom', 'Kochi → Kumarakom (about 2 hours)'),
-      day(2, 'Houseboat day', ['Board a private houseboat at Alleppey around noon', 'Cruise past paddy fields farmed below sea level', 'Lunch, dinner and breakfast on board'], 'Houseboat, Alleppey'),
+      day(2, 'Houseboat day', ['Board a private houseboat at Alleppey around noon', 'Cruise past paddy fields farmed below sea level', 'Meals on board on request'], 'Houseboat, Alleppey'),
       day(3, 'Departure', ['Disembark after breakfast', 'Optional village canoe ride', 'Drive to Kochi', 'Trip concludes']),
     ],
   },
@@ -178,7 +176,7 @@ const kerala: TourPackage[] = [
       day(1, 'Kochi to Munnar', ['Pickup from Kochi airport or station', 'Cheeyappara and Valara waterfalls on the way', 'Evening at leisure in the tea hills'], 'Munnar', 'Kochi → Munnar (about 4 hours)'),
       day(2, 'Munnar', ['Tea estate walk and Tea Museum', 'Eravikulam National Park (when open)', 'Mattupetty Dam and Kundala Lake'], 'Munnar'),
       day(3, 'Munnar to Thekkady', ['Drive through cardamom country', 'Spice garden walk', 'Optional Kathakali or Kalaripayattu show'], 'Thekkady', 'Munnar → Thekkady (about 3 hours)'),
-      day(4, 'Private houseboat', ['Drive to Alleppey', 'Board a private houseboat around noon', 'Lunch, dinner and breakfast on board'], 'Houseboat, Alleppey', 'Thekkady → Alleppey (about 4 hours)'),
+      day(4, 'Private houseboat', ['Drive to Alleppey', 'Board a private houseboat around noon', 'Meals on board on request'], 'Houseboat, Alleppey', 'Thekkady → Alleppey (about 4 hours)'),
       day(5, 'Marari Beach', ['Disembark after breakfast', 'Short drive to Marari', 'Free afternoon and sunset on the beach'], 'Marari'),
       day(6, 'Departure', ['Drive to Kochi (about 1.5 hours)', 'Trip concludes']),
     ],
@@ -610,33 +608,3 @@ const temples: TourPackage[] = [
 
 /** Display order inside the expansion: Kerala, Himachal & Spiti, Tamil Nadu & Kodaikanal, then temple circuits. */
 export const indiaExpansionTours: TourPackage[] = [...kerala, ...himachal, ...tamilNadu, ...temples].map(withSouthPrice);
-
-/** Puts the owner's rates, inclusions and price answers on the tours in southRates.ts; leaves the others as they are. */
-function withSouthPrice(tour: TourPackage): TourPackage {
-  const plan = SOUTH_PLANS[tour.id];
-  const forTwo = tour.id === KERALA_HONEYMOON_ID;
-  if (!plan && !forTwo) return tour;
-  const price = forTwo ? rupees(KERALA_HONEYMOON.from / 2) : rupees(southPrice(plan.days));
-  const cost = forTwo
-    ? `${keralaHoneymoonLine}. That covers the car, four room nights and the houseboat night. Other meals are extra.`
-    : `${price} per person for 4 guests, the minimum for this tour. That covers the car, driver and a private room for two each night. Meals are extra. For a different number of guests, ask the desk for a quote.`;
-  return {
-    ...tour,
-    price,
-    fixedPrice: true,
-    pickupDrop: forTwo ? 'Kochi' : plan.from,
-    groupSize: forTwo ? '2 people (Couples only)' : 'Min 4 travellers',
-    inclusions: forTwo ? HONEYMOON_INCLUSIONS : SOUTH_INCLUSIONS,
-    exclusions: forTwo ? HONEYMOON_EXCLUSIONS : SOUTH_EXCLUSIONS,
-    ...(forTwo && {
-      suitePrice: rupees(KERALA_HONEYMOON.to / 2),
-      suiteOption: { name: 'the top houseboat type', nights: 'Houseboat night', standard: 'Standard houseboat' },
-      mealsNote: 'All meals on the houseboat; other meals on request',
-    }),
-    faqs: [
-      { q: forTwo ? 'How much does it cost for a couple?' : 'How much does this tour cost?', a: cost },
-      { q: 'Can the itinerary be changed?', a: 'Yes. Every trip is private, so days, stays and pace can be adjusted. The price changes with the number of days.' },
-      ...(tour.faqs ?? []).filter((f) => !/^(How much|Who runs|Can the itinerary)/.test(f.q)),
-    ],
-  };
-}
