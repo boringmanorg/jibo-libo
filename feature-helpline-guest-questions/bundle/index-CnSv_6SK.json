@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-u34MfgN4.js",
-      "totalBytes": 392501,
-      "mappedBytes": 375381,
-      "unmappedBytes": 17030,
+      "bundleName": ".output/public/assets/index-CnSv_6SK.js",
+      "totalBytes": 392851,
+      "mappedBytes": 375723,
+      "unmappedBytes": 17038,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -396,7 +396,7 @@
           "size": 312
         },
         "../../../src/pages/v2/faqData.ts": {
-          "size": 8094
+          "size": 8464
         },
         "../../../src/routes/(company)/about/faq.tsx": {
           "size": 451
@@ -582,7 +582,7 @@
           "size": 593
         },
         "../../../src/routes/(stays)/stays/workation.tsx": {
-          "size": 578
+          "size": 550
         },
         "../../../src/routes/(tours)/expeditions/index.tsx": {
           "size": 708
@@ -687,7 +687,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 17030
+          "size": 17038
         },
         "[EOLs]": {
           "size": 90

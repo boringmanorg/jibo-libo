@@ -130,7 +130,7 @@
  {
   "url": "/about/faq",
   "status": 200,
-  "words": 1748,
+  "words": 1948,
   "findings": [],
   "seo": {
    "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
@@ -157,8 +157,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 37,
-   "questionHeadings": 38,
+   "faqSchemaQuestions": 46,
+   "questionHeadings": 47,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -307,7 +307,7 @@
  {
   "url": "/about/safety-house-rules",
   "status": 200,
-  "words": 680,
+  "words": 721,
   "findings": [],
   "seo": {
    "title": "Hostel Safety & House Rules | XTSY",
@@ -6870,7 +6870,7 @@
  {
   "url": "/guides/budget-stay-shillong",
   "status": 200,
-  "words": 1523,
+  "words": 1519,
   "findings": [],
   "seo": {
    "title": "Hostels & Dorm Beds in Shillong from ₹450 | XTSY",
@@ -7888,7 +7888,7 @@
  {
   "url": "/guides/dorms-in-shillong",
   "status": 200,
-  "words": 1471,
+  "words": 1468,
   "findings": [],
   "seo": {
    "title": "Dorms in Shillong | Best Hostels & Budget Stays",
@@ -8354,7 +8354,7 @@
  {
   "url": "/guides/group-stay-shillong",
   "status": 200,
-  "words": 1534,
+  "words": 1530,
   "findings": [],
   "seo": {
    "title": "Group Stay in Shillong — 4 to 20 Guests | XTSY",
@@ -16854,7 +16854,7 @@
  {
   "url": "/guides/solo-travel-hostel-shillong",
   "status": 200,
-  "words": 1970,
+  "words": 1956,
   "findings": [],
   "seo": {
    "title": "Solo Travel Hostel in Shillong 2026: Why XTSY is Safest",
@@ -19159,13 +19159,13 @@
  {
   "url": "/stays/workation",
   "status": 200,
-  "words": 1369,
+  "words": 1365,
   "findings": [],
   "seo": {
    "title": "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY",
    "titleLen": 52,
-   "desc": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, power backup, quiet hours and discounted weekly and monthly long-stay rates.",
-   "descLen": 141,
+   "desc": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and discounted weekly and monthly long-stay rates.",
+   "descLen": 127,
    "canonical": "https://xtsy.one/stays/workation",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19185,7 +19185,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 3,
-   "firstParagraphWords": 30,
+   "firstParagraphWords": 27,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -19195,7 +19195,7 @@
  {
   "url": "/tab-bistro",
   "status": 200,
-  "words": 2738,
+  "words": 2790,
   "findings": [
    {
     "rule": "placeholder:coming soon",
@@ -19235,8 +19235,8 @@
     "MenuItem",
     "Offer"
    ],
-   "faqSchemaQuestions": 13,
-   "questionHeadings": 15,
+   "faqSchemaQuestions": 15,
+   "questionHeadings": 17,
    "firstParagraphWords": 37,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22409,7 +22409,7 @@
  {
   "url": "/tours/xtsy-rentals",
   "status": 200,
-  "words": 1007,
+  "words": 1025,
   "findings": [
    {
     "rule": "seo:description > 160 chars",
@@ -22447,7 +22447,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 10,
+   "faqSchemaQuestions": 11,
    "questionHeadings": 8,
    "firstParagraphWords": 83,
    "mentionsBrand": true,
