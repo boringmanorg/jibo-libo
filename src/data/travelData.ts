@@ -93,6 +93,8 @@ export interface TourPackage {
   dormWhere?: string;
   /** Couple trips: per-person price with Experience by XTSY on the Shillong nights. */
   suitePrice?: string;
+  /** What suitePrice buys, when it is not Experience by XTSY on the Shillong nights. */
+  suiteOption?: { name: string; nights: string; standard: string };
   /** What meals the price covers, when there are some. */
   mealsNote?: string;
   /** Where the tour starts and ends, when it is not Guwahati. */

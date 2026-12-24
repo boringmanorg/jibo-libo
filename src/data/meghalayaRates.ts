@@ -4,6 +4,8 @@
  * The owner confirmed these are final rates: nothing is added on top. No meals are in any package except
  * the Nongriat night; meal plans are added on request.
  */
+import { DRIVING_TERMS } from './drivingHours';
+
 export const RATES = {
   /** 5-seater with driver, all inclusive, a day (4 guests + driver). */
   cabPerDay: 4000,
@@ -106,7 +108,7 @@ export const PACKAGE_EXCLUSIONS = [
   'Flights or trains to and from Guwahati',
   'Personal expenses and tips',
 ];
-export const PACKAGE_TERMS = 'Prices are per person for 4 guests, the minimum for a tour package. For more guests, ask the desk for a quote. Meals are not included; meal plans can be added on request.';
+export const PACKAGE_TERMS = `Prices are per person for 4 guests, the minimum for a tour package. For more guests, ask the desk for a quote. Meals are not included; meal plans can be added on request. ${DRIVING_TERMS}`;
 
 const MEALS_EXTRA = PACKAGE_EXCLUSIONS[0];
 /** True for the packages sold without meals. */

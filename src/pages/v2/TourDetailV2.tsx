@@ -13,6 +13,7 @@ import TourPermitAdvisory from '@/components/TourPermitAdvisory';
 import { getAllTours, mergeItinerary, type TourPackage } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage, upcomingDepartures, type SignaturePackage } from '@/data/signaturePackages';
 import { mealsExtra } from '@/data/meghalayaRates';
+import { DRIVING_EXCLUSION, DRIVING_HOURS, hasDriver } from '@/data/drivingHours';
 import { partnerStaysFor } from '@/data/partnerStays';
 import { useApp } from '@/contexts/AppContext';
 import { photoFor } from '@/data/v2TourImages';
@@ -60,12 +61,13 @@ export default function TourDetailV2() {
     'Vehicle with driver for the itinerary',
     'Trip planning and WhatsApp support from the XTSY desk',
   ];
-  const exclusions = tour.exclusions ?? [
+  const driver = hasDriver(tour.title);
+  const exclusions = [...(tour.exclusions ?? [
     'Lunch and dinner, unless listed',
     'Entry tickets, permits and activity fees, unless listed',
     'Flights or trains to and from the start point',
     'Personal expenses, tips and travel insurance',
-  ];
+  ]), ...(driver ? [DRIVING_EXCLUSION] : [])];
   const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop : tour.pickupDrop);
 
   const tourUrl = `https://xtsy.one/tours/${slug}`;
@@ -101,17 +103,20 @@ export default function TourDetailV2() {
 
   // The second price: dorm beds for groups of 4, or Experience by XTSY for couples.
   const alt = tour.suitePrice
-    ? { price: tour.suitePrice, short: 'with Experience by XTSY', label: 'With Experience by XTSY in Shillong', base: 'Private rooms, 2 guests' }
+    ? tour.suiteOption
+      ? { price: tour.suitePrice, short: `with ${tour.suiteOption.name}`, label: `With ${tour.suiteOption.name}`, base: `${tour.suiteOption.standard}, 2 guests` }
+      : { price: tour.suitePrice, short: 'with Experience by XTSY', label: 'With Experience by XTSY in Shillong', base: 'Private rooms, 2 guests' }
     : tour.dormPrice
       ? { price: tour.dormPrice, short: 'with dorm beds', label: `With dorm beds in ${tour.dormWhere ?? 'Shillong'}`, base: 'Private rooms, 4 guests' }
       : undefined;
   const mealsLine = tour.mealsNote ? tour.mealsNote : 'Not included; add on request';
-  const answerBlock = `${tour.title} is ${/^(8|11|18)\b/.test(tour.duration) ? "an" : "a"} ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : alt ? `priced at ${displayPrice} per person with private rooms, or ${alt.price} ${tour.suitePrice ? 'with Experience by XTSY on the Shillong nights (2 guests' : `with dorm beds on the ${tour.dormWhere ?? 'Shillong'} nights (minimum 4 guests`}, ${tour.mealsNote ? `meals: ${tour.mealsNote[0].toLowerCase()}${tour.mealsNote.slice(1)}` : 'meals extra'})` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
+  const answerBlock = `${tour.title} is ${/^(8|11|18)\b/.test(tour.duration) ? "an" : "a"} ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : alt ? `priced at ${displayPrice} per person with private rooms, or ${alt.price} ${tour.suiteOption ? `${alt.short} (2 guests` : tour.suitePrice ? 'with Experience by XTSY on the Shillong nights (2 guests' : `with dorm beds on the ${tour.dormWhere ?? 'Shillong'} nights (minimum 4 guests`}, ${tour.mealsNote ? `meals: ${tour.mealsNote[0].toLowerCase()}${tour.mealsNote.slice(1)}` : 'meals extra'})` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
     ...(alt ? [{ label: alt.label, value: alt.price }] : []),
     ...(mealsExtra(tour.exclusions) ? [{ label: 'Meals', value: mealsLine }] : []),
     ...(tour.pickupDrop ? [{ label: 'Starts and ends in', value: tour.pickupDrop }] : []),
+    ...(driver ? [{ label: 'Driving hours', value: `${DRIVING_HOURS}; earlier or later may cost extra` }] : []),
     { label: 'Duration', value: tour.duration },
     { label: 'Location', value: tour.location },
     { label: 'Difficulty', value: tour.difficulty },
@@ -261,7 +266,7 @@ export default function TourDetailV2() {
               </div>
             </div>
 
-            <p className="m-0 text-[13px] text-xt-mute">XTSY’s own stay is in New Shillong Township. Hotels, vehicles and guides elsewhere on this tour are included, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
+            <p className="m-0 text-[13px] text-xt-mute">XTSY’s own stay is in New Shillong Township. What this tour covers is listed under Inclusions, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
           </div>
 
           <aside className="lg:col-span-4">

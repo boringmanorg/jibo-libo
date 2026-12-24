@@ -2,7 +2,8 @@
  * Tours beyond the Northeast: Kerala, Himachal Pradesh & Spiti, Tamil Nadu & Kodaikanal,
  * and South India's temple circuits.
  *
- * - Priced on request (price: "On request"): every trip is private and quoted for the
+ * - The tours added on 25 Dec 2026 are priced from the owner's rates in southRates.ts (see withSouthPrice).
+ * - The older ones are priced on request (price: "On request"): every trip is private and quoted for the
  *   traveller's dates, group size and hotel category. Cards and pages show "Price on request"
  *   and an Enquire / Get a quote button instead of a per-person price.
  * - XTSY's own property is only in New Shillong Township; on these tours stays, vehicles and
@@ -11,6 +12,8 @@
  *   (see sortToursForDisplay in travelData.ts).
  */
 import type { TourPackage, ItineraryDay } from './travelData';
+import { rupees } from './meghalayaRates';
+import { HONEYMOON_EXCLUSIONS, HONEYMOON_INCLUSIONS, KERALA_HONEYMOON, KERALA_HONEYMOON_ID, keralaHoneymoonLine, SOUTH_EXCLUSIONS, SOUTH_INCLUSIONS, SOUTH_PLANS, southPrice } from './southRates';
 
 const ON_REQUEST = 'On request';
 
@@ -161,8 +164,8 @@ const kerala: TourPackage[] = [
   {
     ...base,
     id: 94,
-    title: 'Munnar, Thekkady & Private Houseboat',
-    description: 'Six unhurried days: Munnar’s tea hills, Thekkady’s spice gardens, a private houseboat night at Alleppey and a last evening by the sea at Marari.',
+    title: 'Kerala Honeymoon: Munnar, Thekkady & Houseboat',
+    description: 'Six unhurried days for two: Munnar’s tea hills, Thekkady’s spice gardens, a private houseboat night at Alleppey and a last evening by the sea at Marari.',
     duration: '6 Days',
     difficulty: 'Easy',
     image: img(94),
@@ -170,7 +173,6 @@ const kerala: TourPackage[] = [
     location: 'Kerala',
     highlights: ['Two nights in Munnar', 'Tea estate walk', 'Periyar lake boat ride', 'Private houseboat night', 'Marari Beach'],
     bestSeason: 'Sep–Mar',
-    inclusions: [...PARTNER_INCLUSIONS, 'Lunch, dinner and breakfast on the private houseboat'],
     faqs: faqs('September to March, with the driest, coolest days from December to February. Hotels fill early around Christmas and New Year.'),
     itinerary: [
       day(1, 'Kochi to Munnar', ['Pickup from Kochi airport or station', 'Cheeyappara and Valara waterfalls on the way', 'Evening at leisure in the tea hills'], 'Munnar', 'Kochi → Munnar (about 4 hours)'),
@@ -607,4 +609,34 @@ const temples: TourPackage[] = [
 ];
 
 /** Display order inside the expansion: Kerala, Himachal & Spiti, Tamil Nadu & Kodaikanal, then temple circuits. */
-export const indiaExpansionTours: TourPackage[] = [...kerala, ...himachal, ...tamilNadu, ...temples];
+export const indiaExpansionTours: TourPackage[] = [...kerala, ...himachal, ...tamilNadu, ...temples].map(withSouthPrice);
+
+/** Puts the owner's rates, inclusions and price answers on the tours in southRates.ts; leaves the others as they are. */
+function withSouthPrice(tour: TourPackage): TourPackage {
+  const plan = SOUTH_PLANS[tour.id];
+  const forTwo = tour.id === KERALA_HONEYMOON_ID;
+  if (!plan && !forTwo) return tour;
+  const price = forTwo ? rupees(KERALA_HONEYMOON.from / 2) : rupees(southPrice(plan.days));
+  const cost = forTwo
+    ? `${keralaHoneymoonLine}. That covers the car, four room nights and the houseboat night. Other meals are extra.`
+    : `${price} per person for 4 guests, the minimum for this tour. That covers the car, driver and a private room for two each night. Meals are extra. For a different number of guests, ask the desk for a quote.`;
+  return {
+    ...tour,
+    price,
+    fixedPrice: true,
+    pickupDrop: forTwo ? 'Kochi' : plan.from,
+    groupSize: forTwo ? '2 people (Couples only)' : 'Min 4 travellers',
+    inclusions: forTwo ? HONEYMOON_INCLUSIONS : SOUTH_INCLUSIONS,
+    exclusions: forTwo ? HONEYMOON_EXCLUSIONS : SOUTH_EXCLUSIONS,
+    ...(forTwo && {
+      suitePrice: rupees(KERALA_HONEYMOON.to / 2),
+      suiteOption: { name: 'the top houseboat type', nights: 'Houseboat night', standard: 'Standard houseboat' },
+      mealsNote: 'All meals on the houseboat; other meals on request',
+    }),
+    faqs: [
+      { q: forTwo ? 'How much does it cost for a couple?' : 'How much does this tour cost?', a: cost },
+      { q: 'Can the itinerary be changed?', a: 'Yes. Every trip is private, so days, stays and pace can be adjusted. The price changes with the number of days.' },
+      ...(tour.faqs ?? []).filter((f) => !/^(How much|Who runs|Can the itinerary)/.test(f.q)),
+    ],
+  };
+}

@@ -38,6 +38,7 @@ interface TourPackage {
   dormWhere?: string;
   /** Couple trips: price per person with Experience by XTSY on the Shillong nights. */
   suitePrice?: string;
+  suiteOption?: { name: string; nights: string; standard: string };
   mealsNote?: string;
 }
 
@@ -107,8 +108,9 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
   const forTwo = Boolean(tourPackage.suitePrice);
   const fixedParty = minFour || forTwo;
   const altPrice = tourPackage.suitePrice ?? tourPackage.dormPrice;
-  const altLabel = forTwo ? 'Experience by XTSY' : 'Dorm beds';
-  const nightsLabel = `${tourPackage.dormWhere ?? 'Shillong'} nights`;
+  const roomLabel = tourPackage.suiteOption?.standard ?? 'Private rooms';
+  const altLabel = tourPackage.suiteOption ? 'Top houseboat type' : forTwo ? 'Experience by XTSY' : 'Dorm beds';
+  const nightsLabel = tourPackage.suiteOption?.nights ?? `${tourPackage.dormWhere ?? 'Shillong'} nights`;
   const altChosen = Boolean(altPrice) && stay === 'alt';
   const basePrice = parseInt((altChosen ? altPrice! : tourPackage.price).replace(/[^\d]/g, ''));
   const config = forTwo ? FOR_TWO : minFour ? MIN_FOUR : GROUP_CONFIG[groupType];
@@ -170,7 +172,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
         `Location: ${tourPackage.location}`,
         `Preferred date: ${format(preferredDate, 'dd MMM yyyy')}`,
         `Travellers: ${travellers}${fixedParty ? '' : ` (${groupType})`}`,
-        altPrice ? `${nightsLabel}: ${altChosen ? altLabel : 'private rooms'}` : '',
+        altPrice ? `${nightsLabel}: ${altChosen ? altLabel : roomLabel.toLowerCase()}` : '',
         mealsExtra(tourPackage.exclusions) ? `Meals: ${tourPackage.mealsNote ?? 'not included'}` : '',
         `Per person: Rs ${perPersonPrice.toLocaleString('en-IN')}`,
         `Total: Rs ${totalAmount.toLocaleString('en-IN')}`,
@@ -252,7 +254,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
                 <div className="space-y-2">
                   <Label className="text-sm font-semibold text-foreground">{nightsLabel}</Label>
                   <div className="grid grid-cols-2 gap-2">
-                    {([['room', 'Private rooms', tourPackage.price], ['alt', altLabel, altPrice]] as const).map(([key, label, price]) => (
+                    {([['room', roomLabel, tourPackage.price], ['alt', altLabel, altPrice]] as const).map(([key, label, price]) => (
                       <button
                         key={key}
                         type="button"

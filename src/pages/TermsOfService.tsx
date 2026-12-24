@@ -112,6 +112,7 @@ export const TermsOfService: React.FC = () => {
               <ul className="list-disc pl-6 space-y-2">
                 <li>All prices are displayed in Indian Rupees (INR) unless otherwise stated</li>
                 <li>The price you see is the full price. No GST is added to stays, breakfast, meals or tours booked with XTSY</li>
+                <li>On tours with a car and driver, driving is from 8 AM to 8 PM. Driving earlier or later may cost extra. This does not apply to self-drive rentals</li>
                 <li>Online payments may carry the payment provider's convenience fee and the provider's GST on that fee; it is shown before you pay</li>
                 <li>We reserve the right to modify pricing at any time; confirmed bookings are not affected</li>
               </ul>
