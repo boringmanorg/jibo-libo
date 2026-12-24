@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-oBAHiBsy.js",
-      "totalBytes": 1180104,
-      "mappedBytes": 1180104,
+      "bundleName": ".output/public/assets/guidePageData-BV7h7Ijj.js",
+      "totalBytes": 1180099,
+      "mappedBytes": 1180099,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1574
+          "size": 1569
         },
         "../../../src/data/medicalTravel.ts": {
           "size": 20335
