@@ -360,7 +360,7 @@
  {
   "url": "/about/terms-of-service",
   "status": 200,
-  "words": 1562,
+  "words": 1591,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4364,
+  "words": 4365,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -5209,7 +5209,7 @@
  {
   "url": "/guides/7-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2319,
+  "words": 2338,
   "findings": [],
   "seo": {
    "title": "7-Day Meghalaya Itinerary 2026: The XTSY Deep Dive",
@@ -5341,7 +5341,7 @@
  {
   "url": "/guides/arunachal-pradesh-tour-packages",
   "status": 200,
-  "words": 1451,
+  "words": 1450,
   "findings": [],
   "seo": {
    "title": "Tour packages Arunachal Pradesh (2026) | XTSY",
@@ -5385,7 +5385,7 @@
  {
   "url": "/guides/assam-tour-packages",
   "status": 200,
-  "words": 1428,
+  "words": 1427,
   "findings": [],
   "seo": {
    "title": "Tour packages Assam (2026) | XTSY",
@@ -7844,12 +7844,12 @@
  {
   "url": "/guides/dawki-tour-package",
   "status": 200,
-  "words": 2248,
+  "words": 2259,
   "findings": [],
   "seo": {
    "title": "Dawki Tour Package 2026: Clear River & Camping | XTSY",
    "titleLen": 53,
-   "desc": "Book your Dawki tour package with XTSY. Experience the clear Umngot river, boating, and stay at our riverside campsite (tents from ₹699). Day trips available!",
+   "desc": "Book your Dawki tour package with XTSY. Experience the clear Umngot river, boating, and stay at our riverside campsite (tents from ₹900). Day trips available!",
    "descLen": 158,
    "canonical": "https://xtsy.one/guides/dawki-tour-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -11308,7 +11308,7 @@
  {
   "url": "/guides/living-root-bridges-meghalaya",
   "status": 200,
-  "words": 1835,
+  "words": 1858,
   "findings": [
    {
     "rule": "stale:year",
@@ -11504,7 +11504,7 @@
  {
   "url": "/guides/luxury-resorts-for-couples-shillong",
   "status": 200,
-  "words": 1010,
+  "words": 1009,
   "findings": [],
   "seo": {
    "title": "Luxury Resorts for Couples in Shillong | Experience by XTSY",
@@ -11614,7 +11614,7 @@
  {
   "url": "/guides/manipur-tour-packages",
   "status": 200,
-  "words": 1486,
+  "words": 1485,
   "findings": [],
   "seo": {
    "title": "Tour packages Manipur (2026) | XTSY",
@@ -11879,14 +11879,14 @@
   "words": 1308,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Honeymoon Package — ₹18,999/Couple | XTSY",
-   "titleLen": 51,
-   "desc": "Romantic Meghalaya honeymoon package for couples. Experience by XTSY stay, private Dawki boating, candlelight dinner. 5 days ₹18,999.",
+   "title": "Meghalaya Honeymoon Package: Prices for Couples | XTSY",
+   "titleLen": 54,
+   "desc": "Meghalaya honeymoon package: Private 5-day Meghalaya honeymoon from Guwahati: ₹30,400 per couple, or ₹41,600 with Experience by XTSY.",
    "descLen": 133,
    "canonical": "https://xtsy.one/guides/meghalaya-honeymoon-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Meghalaya Honeymoon Package — Romantic Getaway"
+    "Meghalaya Honeymoon Package for Couples"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -11910,7 +11910,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 1,
-   "firstParagraphWords": 54,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12723,7 +12723,7 @@
  {
   "url": "/guides/meghalaya-tour-package-3-days",
   "status": 200,
-  "words": 1316,
+  "words": 1334,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -12772,7 +12772,7 @@
  {
   "url": "/guides/meghalaya-tour-package-5-days",
   "status": 200,
-  "words": 1344,
+  "words": 1361,
   "findings": [],
   "seo": {
    "title": "5 Day Meghalaya Tour Package with Stay and Cab | XTSY",
@@ -12816,7 +12816,7 @@
  {
   "url": "/guides/meghalaya-tour-package-7-days",
   "status": 200,
-  "words": 1250,
+  "words": 1272,
   "findings": [],
   "seo": {
    "title": "7 Day Meghalaya Tour Package with Stays and Cab | XTSY",
@@ -12948,7 +12948,7 @@
  {
   "url": "/guides/meghalaya-trip-cost",
   "status": 200,
-  "words": 1439,
+  "words": 1440,
   "findings": [],
   "seo": {
    "title": "Meghalaya Trip Cost 2026 — Complete Budget Breakdown",
@@ -13118,7 +13118,7 @@
  {
   "url": "/guides/mizoram-tour-packages",
   "status": 200,
-  "words": 1508,
+  "words": 1507,
   "findings": [],
   "seo": {
    "title": "Tour packages Mizoram (2026) | XTSY",
@@ -13206,7 +13206,7 @@
  {
   "url": "/guides/nagaland-tour-packages",
   "status": 200,
-  "words": 1388,
+  "words": 1387,
   "findings": [],
   "seo": {
    "title": "Tour packages Nagaland (2026) | XTSY",
@@ -16713,7 +16713,7 @@
  {
   "url": "/guides/shillong-tour-package-2-days",
   "status": 200,
-  "words": 1274,
+  "words": 1292,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -16900,7 +16900,7 @@
  {
   "url": "/guides/solo-trip-meghalaya",
   "status": 200,
-  "words": 1474,
+  "words": 1477,
   "findings": [],
   "seo": {
    "title": "Solo Trip to Meghalaya 2026 — Complete Guide | XTSY",
@@ -18762,13 +18762,13 @@
  {
   "url": "/stays/campsite-dawki",
   "status": 200,
-  "words": 729,
+  "words": 715,
   "findings": [],
   "seo": {
    "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
    "titleLen": 52,
-   "desc": "Shnonpedeng Riverside Camping by XTSY on the Umngot: ₹1,400/tent for two or ₹700/person nightly. Check availability on WhatsApp.",
-   "descLen": 128,
+   "desc": "Shnonpedeng Riverside Camping by XTSY on the Umngot: ₹1,400/tent for two or ₹900/tent for one, nightly. Check availability on WhatsApp.",
+   "descLen": 135,
    "canonical": "https://xtsy.one/stays/campsite-dawki",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18857,7 +18857,7 @@
  {
   "url": "/stays/experience-by-xtsy",
   "status": 200,
-  "words": 1197,
+  "words": 1204,
   "findings": [],
   "seo": {
    "title": "Experience by XTSY | Glass Glamping for Two, New Shillong",
@@ -19283,7 +19283,7 @@
  {
   "url": "/tours",
   "status": 200,
-  "words": 3858,
+  "words": 3954,
   "findings": [],
   "seo": {
    "title": "Meghalaya, Northeast India & Beyond Tour Packages | XTSY",
@@ -19359,7 +19359,7 @@
  {
   "url": "/tours/4n-5d-shillong-meghalaya-tour",
   "status": 200,
-  "words": 1055,
+  "words": 1106,
   "findings": [],
   "seo": {
    "title": "4 Nights 5 Days Shillong Meghalaya Tour | XTSY Tours",
@@ -19439,7 +19439,7 @@
  {
   "url": "/tours/5-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1131,
+  "words": 1150,
   "findings": [],
   "seo": {
    "title": "5 Day Meghalaya Itinerary: Route, Cost, Stays | XTSY",
@@ -19480,7 +19480,7 @@
  {
   "url": "/tours/5n-6d-meghalaya-holiday-package",
   "status": 200,
-  "words": 1017,
+  "words": 1068,
   "findings": [],
   "seo": {
    "title": "5 Nights 6 Days Meghalaya Holiday Package | XTSY Tours",
@@ -19524,7 +19524,7 @@
  {
   "url": "/tours/5n-6d-tawang-tour",
   "status": 200,
-  "words": 1048,
+  "words": 1072,
   "findings": [],
   "seo": {
    "title": "5 Nights 6 Days Tawang Tour — 5 Nights / 6 Days | XTSY",
@@ -19568,13 +19568,13 @@
  {
   "url": "/tours/6d-meghalaya-honeymoon-package",
   "status": 200,
-  "words": 843,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "6 Days Meghalaya Honeymoon Package | XTSY Tours",
    "titleLen": 47,
-   "desc": "A romantic six-day Meghalaya honeymoon with handpicked stays, scenic drives and private experiences for two. Explore the 5 Nights / 6 Days itinerary and send",
-   "descLen": 157,
+   "desc": "A private six-day Meghalaya honeymoon with your own car, private rooms, and Experience by XTSY as an option for the Shillong nights.",
+   "descLen": 132,
    "canonical": "https://xtsy.one/tours/6d-meghalaya-honeymoon-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19600,8 +19600,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 4,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19612,7 +19612,7 @@
  {
   "url": "/tours/6d-shillong-meghalaya-tour",
   "status": 200,
-  "words": 1021,
+  "words": 1072,
   "findings": [],
   "seo": {
    "title": "6 Days Shillong Meghalaya Tour — 5 Nights / 6 Days | XTSY",
@@ -19656,7 +19656,7 @@
  {
   "url": "/tours/6n-7d-arunachal-pradesh-tour",
   "status": 200,
-  "words": 973,
+  "words": 997,
   "findings": [],
   "seo": {
    "title": "6 Nights 7 Days Arunachal Pradesh Tour | XTSY Tours",
@@ -19700,7 +19700,7 @@
  {
   "url": "/tours/6n-7d-meghalaya-tour",
   "status": 200,
-  "words": 1084,
+  "words": 1135,
   "findings": [],
   "seo": {
    "title": "6 Nights 7 Days Meghalaya Tour — 6 Nights / 7 Days | XTSY",
@@ -19744,7 +19744,7 @@
  {
   "url": "/tours/7n-8d-tawang-tour",
   "status": 200,
-  "words": 1090,
+  "words": 1114,
   "findings": [],
   "seo": {
    "title": "7 Nights 8 Days Tawang Tour — 7 Nights / 8 Days | XTSY",
@@ -19788,13 +19788,13 @@
  {
   "url": "/tours/7n-guwahati-shillong-kaziranga-tour",
   "status": 200,
-  "words": 903,
+  "words": 1164,
   "findings": [],
   "seo": {
    "title": "7 Nights Guwahati Shillong Kaziranga Tour | XTSY Tours",
    "titleLen": 54,
-   "desc": "A combined Assam & Meghalaya grand tour pairing Shillong's hills with Kaziranga's one-horned rhino safari. Explore the 7 Nights / 8 Days itinerary and send",
-   "descLen": 155,
+   "desc": "Eight private days in Assam and Meghalaya: Shillong, Cherrapunji and Dawki, then two nights in a Kaziranga resort with two jeep safaris to look for one-horned",
+   "descLen": 158,
    "canonical": "https://xtsy.one/tours/7n-guwahati-shillong-kaziranga-tour",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19820,8 +19820,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19832,7 +19832,7 @@
  {
   "url": "/tours/alleppey-houseboat-kumarakom-backwaters",
   "status": 200,
-  "words": 862,
+  "words": 887,
   "findings": [],
   "seo": {
    "title": "Alleppey Houseboat & Kumarakom Backwaters — 3 Days | XTSY",
@@ -19875,7 +19875,7 @@
  {
   "url": "/tours/arunachal-bike-expedition-solo-friendly",
   "status": 200,
-  "words": 978,
+  "words": 976,
   "findings": [],
   "seo": {
    "title": "Arunachal Bike Expedition — Solo Friendly — 8 Days | XTSY",
@@ -19918,7 +19918,7 @@
  {
   "url": "/tours/arunachal-winter-cultural-festival",
   "status": 200,
-  "words": 1159,
+  "words": 1183,
   "findings": [],
   "seo": {
    "title": "Arunachal Winter Cultural Festival — 6 Days | XTSY",
@@ -19962,7 +19962,7 @@
  {
   "url": "/tours/arupadai-veedu-six-abodes-of-murugan",
   "status": 200,
-  "words": 1029,
+  "words": 1041,
   "findings": [],
   "seo": {
    "title": "Arupadai Veedu: Six Abodes of Murugan — 6 Days | XTSY",
@@ -19987,14 +19987,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 6,
-   "questionHeadings": 8,
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 7,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20005,7 +20006,7 @@
  {
   "url": "/tours/assam-wildlife-tea-heritage",
   "status": 200,
-  "words": 1090,
+  "words": 1114,
   "findings": [],
   "seo": {
    "title": "Assam Wildlife & Tea Heritage — 6 Days from ₹33,299 | XTSY",
@@ -20093,7 +20094,7 @@
  {
   "url": "/tours/bhutan-mindful-kingdom-journey",
   "status": 200,
-  "words": 1061,
+  "words": 1085,
   "findings": [],
   "seo": {
    "title": "Bhutan Mindful Kingdom Journey — 6 Days from ₹97,699 | XTSY",
@@ -20178,7 +20179,7 @@
  {
   "url": "/tours/bumla-pass-bike-expedition",
   "status": 200,
-  "words": 1361,
+  "words": 1359,
   "findings": [],
   "seo": {
    "title": "Bumla Pass Bike Expedition — 8 Days from ₹53,999 | XTSY",
@@ -20222,7 +20223,7 @@
  {
   "url": "/tours/classic-kerala-kochi-munnar-thekkady-alleppey",
   "status": 200,
-  "words": 1016,
+  "words": 1041,
   "findings": [],
   "seo": {
    "title": "Classic Kerala: Kochi, Munnar, Thekkady & Alleppey | XTSY",
@@ -20265,7 +20266,7 @@
  {
   "url": "/tours/dawki-crystal-waters-winter-escape",
   "status": 200,
-  "words": 1117,
+  "words": 1149,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -20352,13 +20353,13 @@
  {
   "url": "/tours/double-decker-root-bridge-cherrapunji",
   "status": 200,
-  "words": 1111,
+  "words": 1304,
   "findings": [],
   "seo": {
-   "title": "Double Decker Root Bridge & Cherrapunji — 5 Days | XTSY",
-   "titleLen": 55,
-   "desc": "Trek through pristine winter forests to discover 500-year-old living bridges crafted by nature and tribal wisdom.",
-   "descLen": 113,
+   "title": "Double Decker Root Bridge & Cherrapunji | XTSY Tours",
+   "titleLen": 52,
+   "desc": "Five days from Guwahati with a night in Nongriat, beside the double-decker living root bridge, plus Cherrapunji, Dawki and Shillong. The guide, and dinner and",
+   "descLen": 158,
    "canonical": "https://xtsy.one/tours/double-decker-root-bridge-cherrapunji",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20396,7 +20397,7 @@
  {
   "url": "/tours/dravidian-architecture-masterclass",
   "status": 200,
-  "words": 1174,
+  "words": 1198,
   "findings": [],
   "seo": {
    "title": "Dravidian Architecture Masterclass — 10 Days | XTSY",
@@ -20440,7 +20441,7 @@
  {
   "url": "/tours/grand-tamil-nadu-temple-circuit-premium-heritage",
   "status": 200,
-  "words": 1214,
+  "words": 1238,
   "findings": [],
   "seo": {
    "title": "Grand Tamil Nadu Temple Circuit — Premium Heritage | XTSY",
@@ -20484,7 +20485,7 @@
  {
   "url": "/tours/great-living-chola-temples-navagraha-circuit",
   "status": 200,
-  "words": 941,
+  "words": 965,
   "findings": [],
   "seo": {
    "title": "Great Living Chola Temples & Navagraha Circuit | XTSY Tours",
@@ -20527,7 +20528,7 @@
  {
   "url": "/tours/kannur-bekal-theyyam-north-kerala",
   "status": 200,
-  "words": 931,
+  "words": 943,
   "findings": [],
   "seo": {
    "title": "Kannur, Bekal & Theyyam: North Kerala — 5 Days | XTSY",
@@ -20552,14 +20553,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20570,7 +20572,7 @@
  {
   "url": "/tours/kerala-temple-trail-guruvayur-to-padmanabhaswamy",
   "status": 200,
-  "words": 929,
+  "words": 953,
   "findings": [],
   "seo": {
    "title": "Kerala Temple Trail: Guruvayur to Padmanabhaswamy | XTSY",
@@ -20613,7 +20615,7 @@
  {
   "url": "/tours/kerala-winter-backwaters-paradise",
   "status": 200,
-  "words": 989,
+  "words": 1013,
   "findings": [],
   "seo": {
    "title": "Kerala Winter Backwaters Paradise — 5 Days | XTSY",
@@ -20657,7 +20659,7 @@
  {
   "url": "/tours/khaddum-expedition-krem-chympe",
   "status": 200,
-  "words": 1278,
+  "words": 1310,
   "findings": [],
   "seo": {
    "title": "Khaddum Expedition — Krem Chympe — 3 Nights / 4 Days | XTSY",
@@ -20701,7 +20703,7 @@
  {
   "url": "/tours/kochi-athirappilly-guruvayur-short-break",
   "status": 200,
-  "words": 923,
+  "words": 930,
   "findings": [],
   "seo": {
    "title": "Kochi, Athirappilly & Guruvayur Short Break — 4 Days | XTSY",
@@ -20726,14 +20728,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20744,7 +20747,7 @@
  {
   "url": "/tours/kodaikanal-madurai-hills-and-temples",
   "status": 200,
-  "words": 958,
+  "words": 982,
   "findings": [],
   "seo": {
    "title": "Kodaikanal & Madurai: Hills and Temples — 5 Days | XTSY",
@@ -20787,7 +20790,7 @@
  {
   "url": "/tours/kodaikanal-winter-hill-retreat",
   "status": 200,
-  "words": 929,
+  "words": 953,
   "findings": [],
   "seo": {
    "title": "Kodaikanal Winter Hill Retreat — 3 Days from ₹24,099 | XTSY",
@@ -20831,7 +20834,7 @@
  {
   "url": "/tours/kohima-wwii-heritage-tribal-culture",
   "status": 200,
-  "words": 1089,
+  "words": 1113,
   "findings": [],
   "seo": {
    "title": "Kohima WWII Heritage & Tribal Culture — 4 Days | XTSY",
@@ -20875,7 +20878,7 @@
  {
   "url": "/tours/krang-suri-waterfall-budget-getaway",
   "status": 200,
-  "words": 962,
+  "words": 992,
   "findings": [],
   "seo": {
    "title": "Krang Suri Waterfall Budget Getaway | XTSY Tours",
@@ -20919,7 +20922,7 @@
  {
   "url": "/tours/madurai-rameswaram-kanyakumari-temple-trail",
   "status": 200,
-  "words": 978,
+  "words": 1002,
   "findings": [],
   "seo": {
    "title": "Madurai, Rameswaram & Kanyakumari Temple Trail | XTSY Tours",
@@ -20962,7 +20965,7 @@
  {
   "url": "/tours/madurai-rameswaram-short-pilgrimage",
   "status": 200,
-  "words": 911,
+  "words": 918,
   "findings": [],
   "seo": {
    "title": "Madurai & Rameswaram Short Pilgrimage — 3 Days | XTSY",
@@ -20987,14 +20990,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21005,7 +21009,7 @@
  {
   "url": "/tours/mahabalipuram-pondicherry-chennai-heritage-coast",
   "status": 200,
-  "words": 928,
+  "words": 952,
   "findings": [],
   "seo": {
    "title": "Mahabalipuram, Pondicherry & Chennai Heritage Coast | XTSY",
@@ -21048,13 +21052,13 @@
  {
   "url": "/tours/meghalaya-adventure-couple-circuit",
   "status": 200,
-  "words": 1690,
+  "words": 1852,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Adventure Couple Circuit — 7 Days | XTSY",
-   "titleLen": 50,
-   "desc": "For adventurous couples — Experience by XTSY as your base, with double decker root bridge trek, caving, and jungle camping.",
-   "descLen": 123,
+   "title": "Meghalaya Adventure Couple Circuit | XTSY Tours",
+   "titleLen": 47,
+   "desc": "Seven private days for two who like to walk: the double-decker root bridge trek, Mawsmai Cave, a riverside tent and the Jaintia Hills waterfalls. Stay in a",
+   "descLen": 155,
    "canonical": "https://xtsy.one/tours/meghalaya-adventure-couple-circuit",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21128,13 +21132,13 @@
  {
   "url": "/tours/meghalaya-biodiversity-research-expedition",
   "status": 200,
-  "words": 1245,
+  "words": 1442,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Biodiversity Research Expedition — 7 Days | XTSY",
-   "titleLen": 58,
-   "desc": "Comprehensive winter field study of Northeast's unique ecosystems with conservation experts and naturalist guides.",
-   "descLen": 114,
+   "title": "Meghalaya Biodiversity Research Expedition | XTSY Tours",
+   "titleLen": 55,
+   "desc": "A private nature trip through Meghalaya: sacred forests, root bridges, caves, the Umngot River and the Jaintia Hills, with two nights in Guwahati. Specialist",
+   "descLen": 157,
    "canonical": "https://xtsy.one/tours/meghalaya-biodiversity-research-expedition",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21172,7 +21176,7 @@
  {
   "url": "/tours/meghalaya-couple-tour-package",
   "status": 200,
-  "words": 844,
+  "words": 963,
   "findings": [],
   "seo": {
    "title": "Meghalaya Couple Tour Package | XTSY Travel",
@@ -21203,7 +21207,7 @@
    ],
    "faqSchemaQuestions": 9,
    "questionHeadings": 12,
-   "firstParagraphWords": 23,
+   "firstParagraphWords": 34,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -21213,7 +21217,7 @@
  {
   "url": "/tours/meghalaya-tour-packages",
   "status": 200,
-  "words": 966,
+  "words": 1018,
   "findings": [],
   "seo": {
    "title": "Meghalaya Tour Packages from Guwahati: Private Trips | XTSY",
@@ -21254,7 +21258,7 @@
  {
   "url": "/tours/meghalaya-waterfalls-budget-circuit",
   "status": 200,
-  "words": 973,
+  "words": 1003,
   "findings": [],
   "seo": {
    "title": "Meghalaya Waterfalls Budget Circuit | XTSY Tours",
@@ -21334,7 +21338,7 @@
  {
   "url": "/tours/munnar-tea-hills-eravikulam",
   "status": 200,
-  "words": 885,
+  "words": 910,
   "findings": [],
   "seo": {
    "title": "Munnar Tea Hills & Eravikulam — 4 Days | XTSY",
@@ -21375,52 +21379,9 @@
   "info": []
  },
  {
-  "url": "/tours/munnar-thekkady-private-houseboat",
-  "status": 200,
-  "words": 941,
-  "findings": [],
-  "seo": {
-   "title": "Munnar, Thekkady & Private Houseboat — 6 Days | XTSY",
-   "titleLen": 52,
-   "desc": "Six unhurried days: Munnar’s tea hills, Thekkady’s spice gardens, a private houseboat night at Alleppey and a last evening by the sea at Marari.",
-   "descLen": 144,
-   "canonical": "https://xtsy.one/tours/munnar-thekkady-private-houseboat",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "Munnar, Thekkady & Private Houseboat"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "TouristTrip",
-    "ItemList",
-    "ListItem",
-    "BreadcrumbList",
-    "FAQPage",
-    "Question",
-    "Answer",
-    "WebPage"
-   ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
-   "firstParagraphWords": 11,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": false
-  },
-  "info": []
- },
- {
   "url": "/tours/munnar-vagamon-thekkady-hills",
   "status": 200,
-  "words": 901,
+  "words": 908,
   "findings": [],
   "seo": {
    "title": "Munnar, Vagamon & Thekkady Hills — 5 Days | XTSY",
@@ -21445,14 +21406,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21463,7 +21425,7 @@
  {
   "url": "/tours/nagaland-dzukou-valley-kohima-heritage",
   "status": 200,
-  "words": 1123,
+  "words": 1147,
   "findings": [],
   "seo": {
    "title": "Nagaland Dzukou Valley & Kohima Heritage — 5 Days | XTSY",
@@ -21507,7 +21469,7 @@
  {
   "url": "/tours/ne-india-solo-bike-circuit-meghalaya",
   "status": 200,
-  "words": 894,
+  "words": 895,
   "findings": [],
   "seo": {
    "title": "NE India Solo Bike Circuit — Meghalaya — 6 Days | XTSY",
@@ -21550,7 +21512,7 @@
  {
   "url": "/tours/nepal-himalayan-culture-trek-lite",
   "status": 200,
-  "words": 1046,
+  "words": 1073,
   "findings": [],
   "seo": {
    "title": "Nepal Himalayan Culture & Trek Lite — 7 Days | XTSY",
@@ -21594,7 +21556,7 @@
  {
   "url": "/tours/northeast-ecological-immersion",
   "status": 200,
-  "words": 1187,
+  "words": 1214,
   "findings": [],
   "seo": {
    "title": "Northeast Ecological Immersion — 8 Days from ₹42,499 | XTSY",
@@ -21638,7 +21600,7 @@
  {
   "url": "/tours/ooty-coonoor-nilgiri-mountain-railway",
   "status": 200,
-  "words": 889,
+  "words": 913,
   "findings": [],
   "seo": {
    "title": "Ooty & Coonoor: Nilgiri Mountain Railway — 5 Days | XTSY",
@@ -21681,7 +21643,7 @@
  {
   "url": "/tours/ooty-kodaikanal-munnar-three-hill-stations",
   "status": 200,
-  "words": 1012,
+  "words": 1022,
   "findings": [],
   "seo": {
    "title": "Ooty, Kodaikanal & Munnar: Three Hill Stations | XTSY Tours",
@@ -21706,14 +21668,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21724,7 +21687,7 @@
  {
   "url": "/tours/pancha-bhoota-sthalam-the-five-elements-temples",
   "status": 200,
-  "words": 978,
+  "words": 1002,
   "findings": [],
   "seo": {
    "title": "Pancha Bhoota Sthalam: The Five Elements Temples | XTSY",
@@ -21767,7 +21730,7 @@
  {
   "url": "/tours/phe-phe-moopun-waterfalls-adventure",
   "status": 200,
-  "words": 1075,
+  "words": 1104,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -21855,13 +21818,13 @@
  {
   "url": "/tours/romantic-meghalaya-escape",
   "status": 200,
-  "words": 1517,
+  "words": 1678,
   "findings": [],
   "seo": {
-   "title": "Romantic Meghalaya Escape — 6 Days from ₹29,999 | XTSY",
-   "titleLen": 54,
-   "desc": "Meghalaya Honeymoon Circuit — Experience by XTSY stay, Cherrapunji waterfalls, Dawki sunrise kayaking, Mawlynnong village, candlelight dinner & Brahmaputra",
-   "descLen": 155,
+   "title": "Romantic Meghalaya Escape — 5 Nights / 6 Days | XTSY",
+   "titleLen": 52,
+   "desc": "Six private days for two: Shillong, the Cherrapunji waterfalls, Mawlynnong, a riverside tent by the Umngot and a last night in Guwahati. Stay in a private",
+   "descLen": 154,
    "canonical": "https://xtsy.one/tours/romantic-meghalaya-escape",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21899,7 +21862,7 @@
  {
   "url": "/tours/sacred-temples-of-south-india-9-day-spiritual-journey",
   "status": 200,
-  "words": 1126,
+  "words": 1150,
   "findings": [],
   "seo": {
    "title": "Sacred Temples of South India — 9 Day Spiritual Journey",
@@ -21943,7 +21906,7 @@
  {
   "url": "/tours/shillong-tour-package",
   "status": 200,
-  "words": 956,
+  "words": 994,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -21993,7 +21956,7 @@
  {
   "url": "/tours/shillong-winter-cultural-sojourn",
   "status": 200,
-  "words": 1112,
+  "words": 1138,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -22042,7 +22005,7 @@
  {
   "url": "/tours/solo-female-traveller-ne-cultural-trail",
   "status": 200,
-  "words": 896,
+  "words": 920,
   "findings": [],
   "seo": {
    "title": "Solo Female Traveller — NE Cultural Trail — 5 Days | XTSY",
@@ -22085,7 +22048,7 @@
  {
   "url": "/tours/tawang-monastery-exploration",
   "status": 200,
-  "words": 1281,
+  "words": 1305,
   "findings": [],
   "seo": {
    "title": "Tawang Monastery Exploration — 6 Days from ₹38,999 | XTSY",
@@ -22129,7 +22092,7 @@
  {
   "url": "/tours/thekkady-wildlife-spice-winter",
   "status": 200,
-  "words": 919,
+  "words": 943,
   "findings": [],
   "seo": {
    "title": "Thekkady Wildlife & Spice Winter — 3 Days | XTSY",
@@ -22173,7 +22136,7 @@
  {
   "url": "/tours/tiruvannamalai-kanchipuram-mahabalipuram",
   "status": 200,
-  "words": 981,
+  "words": 988,
   "findings": [],
   "seo": {
    "title": "Tiruvannamalai, Kanchipuram & Mahabalipuram — 4 Days | XTSY",
@@ -22198,14 +22161,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 6,
-   "questionHeadings": 8,
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 7,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22216,7 +22180,7 @@
  {
   "url": "/tours/tri-nation-himalayan-motorbike-expedition",
   "status": 200,
-  "words": 1528,
+  "words": 1529,
   "findings": [],
   "seo": {
    "title": "Tri-Nation Himalayan Motorbike Expedition | XTSY Tours",
@@ -22260,11 +22224,11 @@
  {
   "url": "/tours/trichy-thanjavur-velankanni",
   "status": 200,
-  "words": 954,
+  "words": 962,
   "findings": [],
   "seo": {
-   "title": "Trichy, Thanjavur & Velankanni — 4 Days | XTSY",
-   "titleLen": 46,
+   "title": "Trichy, Thanjavur & Velankanni — 4 Days from ₹8,400 | XTSY",
+   "titleLen": 58,
    "desc": "River-delta temples and a coastal shrine: Srirangam and the Rockfort at Trichy, Thanjavur’s Big Temple, then the Basilica of Our Lady at Velankanni and Nagore",
    "descLen": 158,
    "canonical": "https://xtsy.one/tours/trichy-thanjavur-velankanni",
@@ -22285,14 +22249,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 12,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22303,7 +22268,7 @@
  {
   "url": "/tours/varkala-cliffs-kovalam-trivandrum",
   "status": 200,
-  "words": 937,
+  "words": 962,
   "findings": [],
   "seo": {
    "title": "Varkala Cliffs, Kovalam & Trivandrum — 4 Days | XTSY",
@@ -22346,7 +22311,7 @@
  {
   "url": "/tours/wari-chora-hidden-gem-of-meghalaya",
   "status": 200,
-  "words": 1102,
+  "words": 1129,
   "findings": [],
   "seo": {
    "title": "Wari Chora — Hidden Gem of Meghalaya — 3 Days | XTSY",
@@ -22389,11 +22354,11 @@
  {
   "url": "/tours/wayanad-hills-kozhikode-coast",
   "status": 200,
-  "words": 927,
+  "words": 934,
   "findings": [],
   "seo": {
-   "title": "Wayanad Hills & Kozhikode Coast — 4 Days | XTSY",
-   "titleLen": 47,
+   "title": "Wayanad Hills & Kozhikode Coast — 4 Days from ₹8,400 | XTSY",
+   "titleLen": 59,
    "desc": "North Kerala’s green plateau and its old spice port: Kozhikode beach and food streets, the hairpin climb to Wayanad, Pookode Lake, Banasura Sagar Dam and the",
    "descLen": 157,
    "canonical": "https://xtsy.one/tours/wayanad-hills-kozhikode-coast",
@@ -22414,14 +22379,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22482,7 +22448,7 @@
  {
   "url": "/tours/xtsy-solo-traveller-pass-meghalaya",
   "status": 200,
-  "words": 1114,
+  "words": 1141,
   "findings": [],
   "seo": {
    "title": "XTSY Solo Traveller Pass — Meghalaya — 5 Days | XTSY",

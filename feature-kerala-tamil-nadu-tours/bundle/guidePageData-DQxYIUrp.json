@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-BydIx3V3.js",
-      "totalBytes": 1180198,
-      "mappedBytes": 1180198,
+      "bundleName": ".output/public/assets/guidePageData-DQxYIUrp.js",
+      "totalBytes": 1180617,
+      "mappedBytes": 1180617,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1569
+          "size": 1605
         },
         "../../../src/data/medicalTravel.ts": {
           "size": 20335
@@ -36,13 +36,13 @@
           "size": 26763
         },
         "../../../src/data/newShillong.ts": {
-          "size": 26362
+          "size": 26373
         },
         "../../../src/data/nepalBhutan.ts": {
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 81426
+          "size": 81465
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 55976
@@ -60,10 +60,10 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37070
+          "size": 37064
         },
         "../../../scripts/generate-seo-slugs.ts": {
-          "size": 6331
+          "size": 6328
         },
         "../../../src/data/seoPagesRoutes.ts": {
           "size": 20
@@ -93,7 +93,7 @@
           "size": 72032
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
-          "size": 29157
+          "size": 29155
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
           "size": 6782
@@ -111,10 +111,10 @@
           "size": 194606
         },
         "../../../src/data/guideUpgrades.ts": {
-          "size": 17602
+          "size": 17720
         },
         "../../../src/data/seoPagesOverrides.ts": {
-          "size": 155080
+          "size": 155157
         },
         "../../../src/data/seoNormalize.ts": {
           "size": 10522
@@ -123,7 +123,7 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 122991
+          "size": 123140
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 13681
