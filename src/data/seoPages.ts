@@ -426,7 +426,7 @@ const rentalPages: SEOPageData[] = [
       { heading: 'Rental Packages', content: 'Multi-day packages for popular routes:', listItems: ['Shillong Local — ₹2,500/day', 'Shillong-Cherrapunji — ₹3,500/day', 'Shillong-Dawki-Mawlynnong — ₹4,000/day', 'Full Meghalaya Circuit (5 days) — ₹15,000', 'Airport Transfer (Guwahati-Shillong) — ₹3,500 one way'] },
     ],
     [
-      { question: 'Can I rent a self-drive car in Shillong?', answer: 'Yes! We offer self-drive cars with Indian driving license. Minimum age 21, valid license required. ₹5,000 security deposit (refundable).' },
+      { question: 'Can I rent a self-drive car in Shillong?', answer: 'Yes! We offer self-drive cars with Indian driving license. Minimum age 18, valid license required. ₹5,000 security deposit (refundable).' },
       { question: 'Is it safe to self-drive in Meghalaya?', answer: 'Roads in Meghalaya can be narrow and winding. If you\'re experienced with hill driving, self-drive is fine. Otherwise, our local chauffeur-drivers are recommended.' },
       { question: 'Do you offer airport pickup?', answer: 'Yes! Guwahati Airport to Shillong transfer costs ₹3,500 one way (2.5-hour drive). We also offer Shillong Helipad transfers.' },
     ],
@@ -451,7 +451,7 @@ const rentalPages: SEOPageData[] = [
   rental('self-drive-car-shillong', 'Self Drive Car Rental Shillong — From ₹2,500/Day', 'Self-drive car rental in Shillong. Sedan & SUV available from ₹2,500/day. Explore Meghalaya at your pace. Easy booking via WhatsApp.', 'Self Drive Car Rental in Shillong', 'Want the freedom to explore Meghalaya on your own schedule? XTSY self-drive car rentals let you pick up a vehicle in Shillong and drive to Cherrapunji, Dawki, Mawlynnong, and beyond.',
     [
       { heading: 'Self-Drive Benefits', content: 'Freedom to explore at your pace:', listItems: ['No schedule constraints', 'Stop anywhere for photos', 'Explore off-beat destinations', 'Cost-effective for couples/small groups', 'GPS navigation included'] },
-      { heading: 'Requirements', content: 'To rent a self-drive car:', listItems: ['Valid Indian driving license', 'Minimum age: 21 years', 'Security deposit: ₹5,000 (refundable)', 'Aadhar/Passport ID verification', 'Fuel at your own cost'] },
+      { heading: 'Requirements', content: 'To rent a self-drive car:', listItems: ['Valid Indian driving license', 'Minimum age: 18 years', 'Security deposit: ₹5,000 (refundable)', 'Aadhar/Passport ID verification', 'Fuel at your own cost'] },
     ],
     [
       { question: 'Is self-drive available for out-of-state visitors?', answer: 'Yes! Any valid Indian driving license works. We also accept International Driving Permits for foreign visitors.' },

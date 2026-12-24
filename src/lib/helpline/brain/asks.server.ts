@@ -8,10 +8,13 @@
 import { BRAND } from '@/data/brandFacts';
 import { PANORAMA_DECORATION } from '@/data/panoramaPricing';
 import { BISTRO_BREAKFAST } from '@/data/tabBistroHours';
+import { HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
+import { RENTAL_TERMS } from '@/data/rentalTerms';
 import { inr } from './catalogue.server';
 
 export type Ask = { when: RegExp; not?: RegExp; next?: string[]; desk?: boolean } & ({ at: [path: string, heading: RegExp]; /** Only the sentences and list lines that match, when the section covers more than was asked. */ pick?: RegExp } | { say: string; link?: { label: string; to: string } });
 
+const RULES = { label: 'House rules', to: '/about/safety-house-rules' };
 const g = (slug: string) => `/guides/${slug}`;
 const HOSTEL = g('best-hostel-in-shillong');
 const COUPLES = g('couples-hostel-shillong');
@@ -47,7 +50,6 @@ export const ASKS: Ask[] = [
   { when: /\b(mixed|coed)\b.*\b(mean|women|men|boys|together)\b/, not: /\bstandard\b|\bprice\b/, say: 'Yes, a mixed dorm is shared by men and women. If you prefer, there is a 4-bed dorm for women only.', next: ['Women-only dorm price', 'What are the room prices?'] },
   { when: /\bprint\w*\b.*\bbooking\b|\bbooking\b.*\bprint\w*/, say: 'The site does not ask for a printed booking. Keep it on your phone and carry an original government photo ID.' },
   { when: /\bdriver\b.*\b(stay|sleep|room|accommodation)\b/, say: notYet('a rule on rooms for drivers'), desk: true },
-  { when: /\bpark (my|our|the|a)\b/, say: notYet('the parking details'), desk: true },
   { when: /\bpassword\b/, say: 'The team at the hostel will give you the Wi-Fi password when you check in. I cannot share it here.' },
   { when: /\b(arrange|make|apply|get)\b.*\bpassport\b/, say: 'XTSY does not arrange passports. The Help desk can explain which documents a trip needs.', desk: true },
   { when: /\bshillong peak\b.*\b(open|close\w*|timing|time|wednesday)\b/, at: [g('meghalaya-itinerary'), /^Closed days/], pick: /Shillong Peak/ },
@@ -66,15 +68,20 @@ export const ASKS: Ask[] = [
   { when: /\bopen\b.*\b(christmas|new year|holi|diwali|25 dec\w*|holidays?)\b/, say: notYet('the holiday opening plan'), desk: true },
 
   // ---- Hostel
-  { when: /\bpower (backup|cut)\b|\bgenerator\b|\binverter\b|\btv\b|\btelevision\b|\bbalcony\b|\blift\b|\belevator\b|\bwheelchair\b|\bbath ?tub\b|\broom size\b|\bsquare feet\b|\bhair ?dryer\b|\biron\b|\bgym\b|\bswimming pool\b|\bpool\b/, not: /\bfalls?\b|\brainbow\b/, say: notYet('that detail about the property'), desk: true },
+  { when: /\bpower (backup|cuts?)\b|\bgenerator\b|\binverter\b|\belectricity\b/, at: ['/about/faq', /power backup/] },
+  { when: /\btv\b|\btelevision\b/, at: ['/about/faq', /a TV in/] },
+  { when: /\bbalcon(y|ies)\b/, at: ['/about/faq', /have a balcony/] },
+  { when: /\bparking\b|\bpark (my|our|the|a)\b/, not: /\b(fee|laitlum|falls|dawki|houseofxtsy|sohra)\b|\bhyatt/, at: ['/about/faq', /^Is there parking/] },
+  { when: /\blift\b|\belevator\b|\bwheelchair\b|\bbath ?tub\b|\broom size\b|\bsquare feet\b|\bhair ?dryer\b|\biron\b|\bgym\b|\bswimming pool\b|\bpool\b/, not: /\bfalls?\b|\brainbow\b/, say: notYet('that detail about the property'), desk: true },
   { when: /\btowels?\b|\bblankets?\b|\bpillows?\b|\bbed ?sheets?\b|\blinens?\b/, not: /\btents?\b|\bcamp/, at: [HOSTEL, /towels and lockers/], pick: /linens|Towels/ },
   { when: /\bpad ?lock\b|\b(own|bring|need) .*\block\b/, at: [HOSTEL, /towels and lockers/], pick: /padlock/ },
   { when: /\blockers?\b/, at: [g('shillong-dormitory'), /Dorm Amenities and Locker/i] },
   { when: /\bcurfew\b|\bgates?\b.*\b(close|shut|lock|open)\w*|\bcome (back|in) late\b/, not: AWAY, say: `Reception is staffed round the clock and quiet hours are 10 PM to 7 AM. The site does not mention a gate closing time, so please ask the Help desk if you plan a late night out.`, desk: true },
-  { when: /\bvisitors?\b|\boutside guests?\b|\bfriends?\b.*\b(visit|come to|meet me|room)\b/, not: /\b\d+ friends?\b|\bprice\b|\bstay\b|\btour|\btrip/, say: notYet('a rule on outside visitors'), desk: true },
-  { when: /\blocal (id|guests?|people|resident)\b|\bfrom shillong\b.*\bstay\b|\bshillong id\b/, say: 'Every guest needs an original government photo ID, and the main guest must be 18 or older. The site does not say anything about local IDs, so please check with the Help desk before you book.', desk: true },
+  { when: /\bvisitors?\b|\boutside guests?\b|\bfriends?\b.*\b(visit|come to|meet me|room)\b/, not: /\b\d+ friends?\b|\bprice\b|\bstay\b|\btour|\btrip/, say: `${HOUSE_RULES_TEXT.visitors} To stay the night, each person needs their own booking, and a room cannot take more than its limit.`, link: RULES },
+  { when: /\blocal (id|guests?|people|resident)\b|\bfrom shillong\b.*\bstay\b|\bshillong id\b/, say: `${HOUSE_RULES_TEXT.localGuests} Tell the Help desk the reason for your stay when you book.`, link: RULES, desk: true },
   { when: /\bpan card\b|\bcollege id\b|\b(which|what) id\b/, say: 'Please carry an original government photo ID, such as Aadhaar, Voter ID, passport or driving licence. If you only have another card, check with the Help desk first. Do not send your ID in this chat.' },
-  { when: /\balcohol\b|\bbeers?\b|\bwine\b|\bliquor\b|\bdrink(ing)?\b.*\b(allow|room|hostel)\w*|\bcan (we|i) drink\b/, not: /\bdrinking water\b/, say: notYet('a rule on alcohol'), desk: true },
+  { when: /\b(alcohol|beers?|wine|liquor|byob)\b.*\b(houseofxtsy|sohra|camp\w*|tents?)\b|\b(houseofxtsy|sohra|camp\w*|tents?)\b.*\b(alcohol|beers?|wine|liquor|byob)\b/, say: notYet('a rule on alcohol for that stay'), desk: true },
+  { when: /\balcohol\b|\bbeers?\b|\bwine\b|\bliquor\b|\bbyob\b|\bbar\b|\bdrink(ing)?\b.*\b(allow|room|hostel)\w*|\bcan (we|i) drink\b/, not: /\bdrinking water\b|\bcold drink\b|\bhouseofxtsy\b|\bsohra\b|\btents?\b|\bcamp/, say: HOUSE_RULES_TEXT.alcohol, link: RULES },
   { when: /\bcommon (area|room)\b|\blounge\b|\bmeet (people|other|traveller)\w*|\bmake friends\b|\bboard games\b/, not: AWAY, at: [g('solo-travel-hostel-shillong'), /^Community/], pick: /common area/ },
   { when: /\bromantic\b/, at: [COUPLES, /^Romantic Things/] },
   { when: /\b(good|best|suitable|nice)\b.*\bsolo\b|\bsolo\b.*\b(good|suitable|hostel|stay)\b/, not: /\btour|\btrip|\bpackage|\bjoin/, at: [g('solo-travel-hostel-shillong'), /^The Ultimate Guide/] },
@@ -83,7 +90,8 @@ export const ASKS: Ask[] = [
   { when: /\bhot water\b|\bgeysers?\b|\bhot showers?\b|\bkitchen\b|\bcan i cook\b|\bself cook\w*|\bluggage\b|\b(keep|store|leave)\b.*\bbags?\b/, not: AWAY, at: [g('stays-in-shillong'), /^What's Included/] },
   { when: /\b(rent|quiet|noisy|noise|loud)\b.*\b(noisy|noise|quiet|loud)\b|\bnoisy\b/, say: 'Quiet hours are 10 PM to 7 AM. The hostel is in New Shillong Township, away from the city centre, and the private rooms are quieter than the dorms.' },
   { when: /\bwashing machine\b|\blaundry\b|\bwash clothes\b/, say: 'Laundry is a paid extra at the hostel, and it is included in the monthly workation plan. Please ask the Help desk for the price.', desk: true },
-  { when: /\bextra (bed|mattress|person|guest)\b|\b(double|single|queen|king size|twin) bed\b|\bbed (double|size|type)\b|\bbed is\b/, not: /\bsuite\b/, say: 'The King Room is for up to 2 guests and the Triple Room for up to 3. The site does not cover extra beds or bed sizes, so please ask the Help desk before you book.', desk: true },
+  { when: /\bextra (bed|mattress|person|guest)\b/, not: /\btour|\bhouseofxtsy|\bsohra/, at: ['/about/faq', /extra bed/] },
+  { when: /\b(double|single|queen|king size|twin) bed\b|\bbed (double|size|type)\b|\bbed is\b/, not: /\bsuite\b/, say: 'The King Room is for up to 2 guests and the Triple Room for up to 3. The site does not list bed sizes, so please ask the Help desk before you book.', desk: true },
   { when: /\b(reach\w*|arriv\w*|land\w*)\b.*\bin the morning\b|\bcheckin\b.*\b([1-9]|10|11) ?(:\d\d)? ?am\b|\b(reach|arriv\w*|come|coming)\b.*\b([1-9]|10|11) ?am\b|\b(6|7|8|9) in the morning\b/, not: /\btours?\b|\bdriver\b/, say: 'Check-in starts at 12 PM, and I cannot promise a room earlier. Reception is staffed round the clock and you can leave your bags with us until your room is ready. Tell the Help desk your arrival time.', desk: true },
   { when: /\b(reach|arriv\w*|come|coming|checkin)\b.*\b(late|midnight|night|\d{1,2} ?pm)\b|\blate night\b|\b24 ?(x|\/|hours?)\b.*\b(reception|checkin|desk)\b|\breception\b/, not: /\bguwahati\b|\btaxi\b|\btrek/, at: [g('solo-travel-hostel-shillong'), /arrive late at night/] },
   { when: /\bhourly\b|\b(1|2|3|4|few|some) hours?\b.*\b(room|stay|book)\b|\b(room|stay|book)\b.*\b(1|2|3|4|few) hours?\b|\bday use\b/, not: /\bcheckout\b/, say: 'Rooms and beds are priced per night, and the site has no hourly rate. Please ask the Help desk if you only need a few hours.', desk: true },
@@ -93,7 +101,8 @@ export const ASKS: Ask[] = [
   { when: /\battached (bath\w*|wash\w*|toilet)|\bprivate (bath\w*|wash\w*)\b|\b(bath|wash)room in (the )?(room|king)/, not: /\bsuite\b|\bdorm|\bhouseofxtsy|\bsohra/, at: [COUPLES, /attached washrooms/] },
   { when: /\bunmarried\b|\bcouple friendly\b|\bnot married\b/, at: [COUPLES, /unmarried couples/] },
   { when: /\bfamily room\b|\bparents\b|\bfamily\b.*\broom|\broom.*\bfamily\b/, not: /\b\d+ nights?\b|\bprice\b/, at: [g('private-rooms-in-shillong'), /family room/] },
-  { when: /\b(local|near\w*|walking distance)\b.*\b(atm|market|shop|medical|pharmacy|hospital|petrol)\b|\bnearest (atm|market|shop|pharmacy)\b/, say: notYet('the shops and ATMs near the hostel'), desk: true },
+  { when: /\b(local|near\w*|walking distance)\b.*\b(atm|medical|pharmacy|chemist|hospital)\b|\b(atm|pharmacy|chemist|medical (shop|store))\b.*\b(near\w*|close|hostel)\b/, not: /\bneigrihms\b/, at: ['/about/faq', /ATMs and medical shops/] },
+  { when: /\bnear\w*\b.*\b(market|shop|petrol)\b/, say: notYet('the markets and shops near the hostel'), desk: true },
   { when: /\bwhat (is|are) (there )?near\b.*\b(hostel|you|xtsy)\b|\bnearby\b.*\bhostel\b/, at: ['/about/faq', /^Where exactly is XTSY/] },
   { when: /\b(birthday|anniversary|propos\w*|surprise|romantic (stay|dinner|room|night)|candle ?light)\b/, not: /\bbistro\b|\btable\b|\bcake\b|\btour|\bpackage|\btrip/, say: `For a celebration for two, Experience by XTSY can be decorated for ${inr(PANORAMA_DECORATION)}, once per stay. Ask at least 48 hours ahead. For a dinner or a bigger group, TAB Bistro can plan a set menu.`, link: { label: 'About the suite', to: '/stays/experience-by-xtsy' }, desk: true, next: ['Suite price with decoration?', 'Group dinner at TAB Bistro'] },
   { when: /\bnew year\b.*\b(party|event|celebrat\w*)|\b(party|event)\b.*\bnew year\b|\blive music\b|\bparty\b|\bdj\b/, say: 'There is a bonfire every night for in-house guests. XTSY has no regular live music, but a private party or music event can be arranged if it is booked ahead. Please ask the Help desk.', desk: true },
@@ -101,7 +110,8 @@ export const ASKS: Ask[] = [
 
   // ---- Food
   { when: /\bjadoh\b|\bkhasi food\b|\b(local|famous|traditional) (food|dish\w*|cuisine)\b|\bfood of meghalaya\b|\bwhat to eat\b/, at: [HOSTEL, /best local food/] },
-  { when: /\bhalal\b|\bbuffet\b|\boutside food\b|\broom service\b|\bfood in (my |the )?room\b/, say: notYet('that detail about TAB Bistro'), desk: true, },
+  { when: /\bhalal\b/, at: ['/tab-bistro', /halal/], desk: true },
+  { when: /\bbuffet\b|\boutside food\b|\broom service\b|\bfood in (my |the )?room\b/, say: notYet('that detail about TAB Bistro'), desk: true },
   { when: /\bcater\w*\b/, at: ['/about/faq', /^Do you cater events/], desk: true },
   { when: /\bcake\b|\btable for (1\d|[2-9]\d)\b|\bgroup dinner\b/, at: ['/tab-bistro', /birthday or a group dinner/], desk: true },
   { when: /\btable for\b|\bbook (a )?table\b/, at: ['/tab-bistro', /book a table/], desk: true },
@@ -113,8 +123,9 @@ export const ASKS: Ask[] = [
   { when: /\b(bike|scooty|car)\b.*\bto (tawang|arunachal|nagaland|sohra|dawki|cherrapunji)\b|\btake (the )?(bike|scooty|car)\b/, not: /\bprice\b/, say: 'The scooty is best kept to Shillong city. Bikes and cars have no kilometre limit, and longer routes such as Tawang also need an Inner Line Permit. Tell the Help desk your route so the right vehicle and papers are arranged.', desk: true, link: { label: 'XTSY Rentals', to: '/tours/xtsy-rentals' } },
   { when: /\bfuel\b|\bpetrol\b/, not: /\bpump\b|\bdiesel\b/, at: [CAR, /fuel included/] },
   { when: /\b(security )?deposit\b|\bdocuments?\b|\bpapers\b/, not: /\bvisa\b|\bbhutan\b|\bnepal\b|\bpatient|\bneigrihms|\bhostel|\broom|\bcheckin/, at: [CAR, /What documents/] },
-  { when: /\blicen[cs]e\b/, at: [g('self-drive-car-guwahati'), /special license/] },
-  { when: /\bbreak ?down\b|\bbreaks down\b|\bpuncture\b|\binsurance\b|\bage limit\b|\bminimum age\b.*\brent/, not: /\bnerv/, say: `${notYet('the rules for breakdowns, insurance or driver age on rentals').replace('Kindly', 'Any damage during the rental is borne by the guest. Kindly')}`, desk: true, link: { label: 'Rental terms', to: '/tours/xtsy-rentals' } },
+  { when: /\blicen[cs]e\b/, say: `${RENTAL_TERMS.driverAge} International visitors need an International Driving Permit.`, link: { label: 'Rental terms', to: '/tours/xtsy-rentals' } },
+  { when: /\b(age limit|minimum age|how old)\b.*\b(rent\w*|bike|car|scooty|drive)\b|\b(rent\w*|bike|car|scooty)\b.*\b(age limit|minimum age|years old)\b/, say: RENTAL_TERMS.driverAge, link: { label: 'Rental terms', to: '/tours/xtsy-rentals' } },
+  { when: /\bbreak ?down\b|\bbreaks down\b|\bpuncture\b|\binsurance\b/, not: /\bnerv/, say: `${notYet('the insurance and breakdown rules for rentals').replace('Kindly', `${RENTAL_TERMS.damage} Kindly`)}`, desk: true, link: { label: 'Rental terms', to: '/tours/xtsy-rentals' } },
   { when: /\b(car|innova|cab|taxi|ertiga|suv)\b.*\bdriver\b|\bchauffeur\b|\bdriver\b.*\b(price|hire|car)\b/, not: /\btours?\b|\bpackage|\bcan (the )?driver/, at: [CAR, /^Rental Options/], pick: /Driver on request/, desk: true },
   { when: /\b(caravan|camper ?van|urbania|tempo|traveller for \d+|mini ?bus|\d+ seater bus)\b/, say: 'Vans, tempo travellers, a Force Urbania and a caravan are arranged on request. Send the Help desk your dates, route and number of people for a price.', desk: true, link: { label: 'XTSY Rentals', to: '/tours/xtsy-rentals' } },
   { when: /\bpickup\b.*\b(included|free)\b|\bairport pickup\b/, not: VEHICLE, say: 'Meghalaya tour prices include pickup and drop in Guwahati, at the airport or railway station. Without a tour, the Help desk can arrange a paid cab from Guwahati or Shillong airport.', desk: true },

@@ -105,7 +105,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       {
         "heading": "Essential Amenities in Budget Hostels",
         "listItems": [
-          "Wi-Fi and power backups",
+          "Wi-Fi",
           "Individual lockers with padlock facility回",
           "Hot water geysers in shared bathrooms",
           "Common lounge areas and board games",
@@ -363,7 +363,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "Secure lockers for personal guest belongings",
           "Clean linens and well-maintained washrooms",
           "Common kitchen areas for meal preparation",
-          "Power backup for uninterrupted electricity access"
+          "Free parking"
         ]
       },
       {
@@ -689,7 +689,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "Stable business internet for remote work and coordination",
           "Spacious communal lounge for group meetings",
           "Dedicated luggage storage for early arrivals",
-          "Power backup to ensure uninterrupted comfort",
+          "Free parking",
           "In-house kitchen for bulk meal preparations",
           "Filtered drinking water stations on every floor"
         ]

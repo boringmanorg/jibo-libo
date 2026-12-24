@@ -16,7 +16,7 @@ const rupee = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 const BREAKFAST_MENU = menuSections.find((s) => s.id === 'breakfast')?.categories ?? [];
 
 const FAQS = [
-  { q: 'What is the internet like?', a: 'Stable business internet across the property, with power backup for cuts, so calls don’t drop.' },
+  { q: 'What is the internet like?', a: 'Stable business internet across the property. Power backup covers the restaurant area only, so work from TAB Bistro during a power cut.' },
   { q: 'How’s the weather for working?', a: 'Around 15–25°C most of the year. Monsoon (June–September) brings heavy rain, but the workspaces are covered and powered.' },
   { q: 'Does food delivery work there?', a: 'Swiggy and Zomato deliver, and TAB Bistro by XTSY is on site for meals and coffee.' },
   { q: 'Can I explore on weekends?', a: 'Yes. The XTSY desk plans weekend trips to Cherrapunji, Dawki and Mawlynnong, and your things stay safe at the hostel.' },
@@ -37,13 +37,13 @@ export default function WorkationV2() {
           bg="#E4E7EE"
           eyebrow={<span className="flex items-center gap-2.5"><LiveDot />Workation · stable business internet</span>}
           title="Work from the pines."
-          text="Stable business internet with backup power, a real workspace and breakfast every morning. Shillong stays around 15–25°C most of the year, so the only thing running hot is your laptop."
+          text="Stable business internet, a real workspace and breakfast every morning. Shillong stays around 15–25°C most of the year, so the only thing running hot is your laptop."
           actions={<><Btn to="#plans">See plans</Btn><Btn to={wa()} kind="outline">Ask about dates</Btn></>}
           media={<Photo src={COVERS.workation} alt="XTSY Travellers Hostel, New Shillong Township" eager tone="slate" className="aspect-[628/560] rounded-[32px]" />}
         />
 
         <section className={`${PAD} pt-16`}>
-          <StatRow stats={[{ v: 'Stable', l: 'Business internet' }, { v: '24/7', l: 'Power backup' }, { v: '15–25°C', l: 'Most of the year' }, { v: '4.7', l: 'Google rating' }]} />
+          <StatRow stats={[{ v: 'Stable', l: 'Business internet' }, { v: 'Free', l: 'Parking' }, { v: '15–25°C', l: 'Most of the year' }, { v: '4.7', l: 'Google rating' }]} />
         </section>
 
         <Section id="plans">

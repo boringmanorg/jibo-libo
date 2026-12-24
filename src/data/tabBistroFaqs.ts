@@ -66,6 +66,12 @@ export const tabBistroFaqs: BistroFaq[] = [
     q: 'Are there vegetarian options at TAB Bistro?',
     a: `Yes. Veg dishes include paneer tikka ${p['Tandoori Paneer Tikka']}, veg or egg biriyani ${p['XTSY Veg/Egg Biriyani (Serves 1)']}, dal makhani ${p['XTSY Spl. Dal Makhani']}, kadhai paneer ${p['Kadhai Paneer']}, veg Manchurian and hakka noodles, and masala dosa and parathas at breakfast. The kitchen also cooks non-veg, so it is not a pure-veg restaurant.`,
   },
+  // Owner, 25 Dec 2026.
+  {
+    q: 'Is the food at TAB Bistro halal?',
+    a: 'TAB Bistro is not a halal restaurant. The kitchen prefers halal meat when it is available, but supply varies, so we cannot promise it for a given day. Please ask before you order.',
+  },
+  { q: 'Does TAB Bistro serve alcohol?', a: 'No, TAB Bistro does not serve alcohol.' },
   {
     q: 'How do I book a table at TAB Bistro?',
     a: 'Use Book a table on this page or message +91 88373 17070 on WhatsApp with your date, time and number of people. The team confirms on WhatsApp. Walk-ins are welcome during service hours when tables are free.',
