@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-eRtH6tUY.js",
-      "totalBytes": 403536,
-      "mappedBytes": 386087,
+      "bundleName": ".output/public/assets/index-u-5ZTlx3.js",
+      "totalBytes": 403907,
+      "mappedBytes": 386458,
       "unmappedBytes": 17359,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -609,7 +609,7 @@
           "size": 617
         },
         "../../../src/data/weddings.ts": {
-          "size": 8472
+          "size": 8843
         },
         "../../../src/routes/(tours)/tours/destination-wedding-dawki.tsx": {
           "size": 296
