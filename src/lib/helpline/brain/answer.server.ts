@@ -247,7 +247,7 @@ function tourDetail(t: Tour, f: Frame): HelplineReply {
   const link = { label: 'Open this tour', to: t.path };
   const next = ['What is included?', 'Show me the day plan', 'What are the driving hours?'];
   const meals = t.exclusions?.find((e) => /^meals?\b/i.test(e));
-  if (meals && /\b(food|meals?|breakfast|lunch|dinner)\b/.test(f.text)) return say(`No, meals are not part of the price of ${t.title}${/houseboat/i.test(meals) ? ', and that includes meals on the houseboat' : ''}. Meal plans can be added; ask the Help desk for the cost.`, { desk: true, link, next: ['What is included?', 'Show me the day plan'] });
+  if (meals && /\b(food|meals?|breakfast|lunch|dinner)\b/.test(f.text)) return say(`No, meals are not part of the price of ${t.title}${/houseboat/i.test(meals) ? '. Meals on the houseboat are extra too' : ''}. Meal plans can be added; ask the Help desk for the cost.`, { desk: true, link, next: ['What is included?', 'Show me the day plan'] });
   if (/\binclu\w*|\bcover(s|ed)?\b|\bmeals?\b|\btoll|\bexclu/.test(f.text) && (t.inclusions || t.exclusions)) {
     return say(`**${t.title}**\nIncluded:\n${bullets(t.inclusions ?? [])}${t.exclusions?.length ? `\nNot included:\n${bullets(t.exclusions)}` : ''}`, { link, next: ['Show me the day plan', 'How much for 4 people?'] });
   }

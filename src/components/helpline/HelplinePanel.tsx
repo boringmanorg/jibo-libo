@@ -208,7 +208,7 @@ export default function HelplinePanel({ entries, setEntries, busy, setBusy, onCl
             onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); void ask(draft); } }}
             className="max-h-32 min-h-11 flex-1 resize-none border-0 bg-transparent py-2.5 text-[16px] leading-snug text-xt-ink placeholder:text-xt-mute focus:outline-none focus:ring-0 [field-sizing:content]"
           />
-          <button type="submit" disabled={busy || !draft.trim()} aria-label="Send question" className={`flex h-11 max-h-11 min-h-11 w-11 shrink-0 items-center justify-center rounded-full bg-xt-crimson p-0 text-white hover:bg-xt-crimson-dark disabled:bg-xt-stone ${FOCUS}`}>
+          <button type="submit" disabled={busy || !draft.trim()} aria-label="Send question" className={`flex h-11 w-11 max-md:h-12 max-md:w-12 shrink-0 items-center justify-center rounded-full bg-xt-crimson p-0 text-white hover:bg-xt-crimson-dark disabled:bg-xt-stone ${FOCUS}`}>
             <ArrowUp className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>

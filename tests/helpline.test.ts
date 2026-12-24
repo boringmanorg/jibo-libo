@@ -35,7 +35,7 @@ describe('XTSY AI Helpline: the brain', () => {
   });
   it('remembers what the conversation is about', () => {
     expect(text('room price', 'for 2 people 3 nights', 'what about 4 nights')).toContain('2 beds × 4 nights');
-    expect(text('kerala honeymoon price', 'is houseboat food included?')).toContain('includes meals on the houseboat');
+    expect(text('kerala honeymoon price', 'is houseboat food included?')).toContain('Meals on the houseboat are extra too');
     expect(text('kerala tour under 12000', 'Kerala honeymoon, is houseboat food included?')).toContain('Kerala Honeymoon');
     expect(text('cherrapunji stay', 'are pets allowed there?')).toContain('House of XTSY, Sohra');
     expect(text('kerala tour', 'munnar one')).toContain('Munnar Tea Hills');
