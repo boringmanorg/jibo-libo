@@ -1,3 +1,4 @@
+import { WeddingBand } from '@/components/v2/weddings';
 import { memo } from "react";
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead, { getSEOConfig } from "@/components/SEOHead";
@@ -60,6 +61,7 @@ const Index = memo(() => {
           <CampsiteBanner />
           <StateExplorer />
           <GlampFeature />
+          <WeddingBand />
           <BistroFeature />
           <ToursRow />
           <TonightDeals />

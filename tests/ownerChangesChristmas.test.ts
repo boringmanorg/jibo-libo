@@ -16,7 +16,9 @@ it('uses the owner’s 25 Dec 2026 prices for tours outside Meghalaya', () => {
   expect(pkg('5n-6d-tawang-tour')).toBe(24600);
   // From the owner's rates in meghalayaRates.ts, given after the 15% rise.
   expect(pkg('6d-meghalaya-honeymoon-package')).toBe(17900);
-  expect(pkg('7n-guwahati-shillong-kaziranga-tour')).toBe(20475);
+  expect(pkg('7n-guwahati-shillong-kaziranga-tour')).toBe(20100);
+  // Latest rule, 25 Dec 2026: tours that stay inside one other state are not raised.
+  expect([price('Assam Wildlife'), price('Kohima WWII'), price('Nagaland Dzukou')]).toEqual(['₹28,999', '₹19,999', '₹25,999']);
 });
 
 it('shows the hostel cover for workation and never the gate and driveway photos', () => {

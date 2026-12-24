@@ -7,20 +7,21 @@ import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, FeatureCards, PriceCards, FaqList, PAD } from '@/components/v2/blocks';
 import { EnquiryForm } from '@/components/v2/EnquiryForm';
 import { Photo, waLink } from '@/components/v2/primitives';
+import { WeddingPlaceCards, WeddingSuite } from '@/components/v2/weddings';
 
 const FAQS = [
-  { q: 'Can I have a destination wedding in Shillong?', a: 'Yes! Shillong is emerging as a top destination wedding location in India. XTSY offers intimate wedding packages with mountain backdrops, forest dining by TAB Bistro, guest accommodation, and event coordination for up to 100 guests.' },
+  { q: 'Can I have a destination wedding in Shillong?', a: 'Yes. XTSY offers intimate wedding packages with mountain backdrops, forest dining by TAB Bistro, guest accommodation, and event coordination for up to 100 guests.' },
   { q: 'How much does a destination wedding in Meghalaya cost?', a: 'A destination wedding at XTSY Shillong starts from ₹6 lakh, covering the venue, guest accommodation, TAB Bistro catering, décor and day-of coordination. A full celebration for 30–50 guests typically sits in the ₹8 lakh range, and larger multi-day events are quoted individually. Every wedding is planned around your guest list and the season rather than sold from a fixed package.' },
   { q: 'What is the best time for a destination wedding in Meghalaya?', a: 'October to April is the ideal season for a Meghalaya destination wedding — clear skies, golden light, and pleasant 15-22°C weather perfect for open-air ceremonies and photography. We recommend avoiding the June-September monsoon for outdoor events, though our covered spaces can host year-round.' },
   { q: 'How many guests can XTSY host for a wedding?', a: 'XTSY specialises in intimate weddings of 20-100 guests. With on-site dorms, private rooms, and Experience by XTSY for the couple, most of your guests can stay on-property — making it a true multi-day wedding experience rather than a single-day event.' },
-  { q: 'Does XTSY offer event catering in Shillong?', a: 'Yes. TAB Bistro by XTSY provides full-service catering for weddings, corporate events, birthday parties, and private gatherings. Multi-cuisine menu including Indian, Continental, Chinese, and Northeast specialties.' },
+  { q: 'Does XTSY offer event catering in Shillong?', a: 'Yes. TAB Bistro by XTSY provides full-service catering for weddings, corporate events, birthday parties, and private gatherings. The menu covers Indian, Continental and Chinese dishes.' },
   { q: 'Can we combine the wedding with a honeymoon in Meghalaya?', a: "Absolutely. Many couples extend their stay into a honeymoon, exploring Dawki's crystal-clear Umngot River, the living root bridges of Cherrapunji, and Mawlynnong — Asia's cleanest village. XTSY can arrange a curated post-wedding tour for the couple." },
 ];
 
 const STEPS = [
   { t: 'Pick your dates', d: 'Aim for October–April for clear skies and golden light. Lock dates 3–6 months ahead for the best Experience by XTSY and room availability.' },
   { t: 'Choose your guest count', d: 'Our sweet spot is 20–100 guests. Tell us the number and we map the right ceremony space and on-site accommodation mix.' },
-  { t: 'Build your menu with TAB Bistro', d: 'Indian, Continental, Chinese and Khasi specialties — customisable for veg, Jain and dietary needs, as plated dinners or live counters.' },
+  { t: 'Build your menu with TAB Bistro', d: 'Indian, Continental and Chinese dishes, customisable for veg, Jain and dietary needs, as plated dinners or live counters.' },
   { t: 'Add décor, music & shoots', d: 'Floral and light décor, sound, and pre-wedding shoots across Experience by XTSY, the mountain terrace and the pine-forest trail.' },
   { t: 'Leave the logistics to us', d: 'Airport transfers from Guwahati, guest check-in, day-of coordination, and an optional post-wedding honeymoon tour to Dawki and Cherrapunji.' },
 ];
@@ -31,7 +32,7 @@ export default function WeddingsV2() {
     '@type': 'EventVenue',
     name: 'XTSY — Destination Wedding & Event Venue Shillong',
     description: 'Intimate destination weddings and events at XTSY Travellers Hostel, New Shillong Township, Meghalaya. Mountain backdrop, forest dining and full-service catering by TAB Bistro.',
-    url: 'https://xtsy.one/destination-wedding-shillong',
+    url: 'https://xtsy.one/tours/destination-wedding-shillong',
     telephone: '+918837317070',
     address: { '@type': 'PostalAddress', streetAddress: 'Mawdiangdiang Road, New Shillong Township', addressLocality: 'Shillong', addressRegion: 'Meghalaya', postalCode: '793018', addressCountry: 'IN' },
     amenityFeature: ['Mountain Views', 'In-house Catering', 'Accommodation'].map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
@@ -42,7 +43,7 @@ export default function WeddingsV2() {
         title="Destination Wedding in Shillong — Intimate Mountain Weddings | XTSY"
         description="Plan your destination wedding in Shillong, Meghalaya. Mountain venue, TAB Bistro catering, guest accommodation, and Experience by XTSY for the couple. Intimate weddings for 20-100 guests."
         keywords="destination wedding shillong, wedding venue shillong, meghalaya destination wedding, intimate wedding northeast india"
-        canonicalUrl="https://xtsy.one/destination-wedding-shillong"
+        canonicalUrl="https://xtsy.one/tours/destination-wedding-shillong"
       />
       <Helmet><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>
       <PageShell bar={{ label: 'Get a quote', to: waLink('Hi XTSY! We are planning a wedding in Shillong. Dates: … Guests: …', 'weddings') }} cta={{ title: 'Say yes in the hills.', sub: 'Share your dates and guest count on WhatsApp and we’ll send a first plan.' }}>
@@ -61,7 +62,7 @@ export default function WeddingsV2() {
             cols={3}
             items={[
               { t: 'Mountain venue', d: 'Open-air ceremony with a Khasi Hills backdrop. Pine forests, misty mornings, golden sunsets.' },
-              { t: 'TAB Bistro catering', d: 'Indian, Continental, Chinese and Northeast specials, customisable for any dietary need.' },
+              { t: 'TAB Bistro catering', d: 'Indian, Continental and Chinese dishes, adjusted for dietary needs.' },
               { t: 'Guest accommodation', d: 'Dorms, private rooms, and Experience by XTSY for the couple — guests stay on-site.' },
               { t: 'Photo-ready spaces', d: 'Experience by XTSY, the mountain terrace and the forest trail.' },
               { t: 'Event coordination', d: 'Décor, music, lighting, seating and day-of coordination.' },
@@ -70,12 +71,14 @@ export default function WeddingsV2() {
           />
         </Section>
 
+        <WeddingSuite />
+
         <Section className="bg-xt-cream">
           <H2 eyebrow="Starting points · fully customisable">Wedding packages</H2>
           <PriceCards
             cards={[
               { t: 'Intimate elopement', price: 'From ₹6 lakh', per: '2–15 guests', text: 'Just the two of you (and your closest few). Experience by XTSY stay, private ceremony setup, couple photography and a curated dinner.', cta: <Btn to="#enquire" kind="outline" className="w-full">Enquire</Btn> },
-              { t: 'Classic mountain wedding', price: 'From ₹8 lakh', per: '30–50 guests', text: 'Open-air ceremony, TAB Bistro catering, guest accommodation, décor and day-of coordination.', hot: true, badge: 'MOST POPULAR', cta: <Btn to="#enquire" className="w-full">Enquire</Btn> },
+              { t: 'Classic mountain wedding', price: 'From ₹8 lakh', per: '30–50 guests', text: 'Open-air ceremony, TAB Bistro catering, guest accommodation, décor and day-of coordination.', hot: true, cta: <Btn to="#enquire" className="w-full">Enquire</Btn> },
               { t: 'Grand celebration', price: 'Custom quote', per: '50–100 guests', text: 'Multi-day mehendi, sangeet, ceremony and reception across the property, full event production and stays for all guests.', cta: <Btn to="#enquire" kind="outline" className="w-full">Enquire</Btn> },
             ]}
           />
@@ -103,6 +106,12 @@ export default function WeddingsV2() {
             travellersLabel="GUESTS"
           />
         </section>
+
+        <Section className="bg-xt-cream">
+          <H2>Or marry somewhere only Meghalaya has</H2>
+          <WeddingPlaceCards />
+          <div><Btn to="/tours/destination-wedding-meghalaya" kind="outline">All Meghalaya weddings</Btn></div>
+        </Section>
 
         <FaqList faqs={FAQS} />
       </PageShell>

@@ -1,3 +1,4 @@
+import { WeddingBand } from '@/components/v2/weddings';
 import { responsiveImage } from '@/data/cdnImages';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 import { suiteAirbnbReviews } from '@/data/suiteAirbnbReviews';
@@ -156,6 +157,7 @@ export default function ExperienceByXtsy() {
         )}
 
         <ReviewShowcase extra={suiteAirbnbReviews} scoreLine={`${SUITE_AIRBNB_SCORE.value}/${SUITE_AIRBNB_SCORE.scale} on Airbnb · Experience by XTSY`} match={/glass|stargaz|watching the stars|dome|cabin|glamp/i} badge="Glass suite reviews" title="Nights under the glass" description="Guests on the glass suite, the stars and the terrace, word for word from Airbnb and Google reviews." />
+        <WeddingBand />
         <FaqList faqs={FAQS} />
       </PageShell>
       <B2BBookingForm isOpen={b2bOpen} onClose={() => setB2bOpen(false)} customTitle="Will it be yours? - Experience by XTSY" customDescription="India's Most Romantic Couple En-suite - Exclusive luxury experience" maxGuests={2} fixedGuests isCoupleFocused />

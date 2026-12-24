@@ -20,6 +20,7 @@ import { SOUTH_RATES } from '@/data/southRates';
 import { MIN_GUESTS, PACKAGE_TERMS } from '@/data/meghalayaRates';
 import { WORKATION_PLANS } from '@/data/workationPlans';
 import { MEDICAL_ASSISTANCE } from '@/data/medicalTravel';
+import { WEDDING_COST, WEDDING_HUB, WEDDING_PLACES } from '@/data/weddings';
 import { XTSY_MAPS_URL } from '@/data/siteSchemas';
 import { meghalayaDestinations } from '@/data/meghalayaDestinations';
 import { destinationPath, NE_STATES } from '@/data/neTaxonomy';
@@ -414,7 +415,13 @@ function social(text: string, raw: string): HelplineReply | undefined {
   if (/\b(human|real person|agent|call me|talk to|speak to|speak with|phone number|contact|customer care|whatsapp number|help ?desk)\b/.test(text) && !/\bpermit|\btravel agent/.test(text)) return say(`You can reach the Help desk on WhatsApp or phone at ${BRAND.whatsappDisplay}, or write to booking@xtsy.one.`, { desk: true });
   if (/\bwhat('s| is) xtsy\b|\babout xtsy\b|\btell me about (xtsy|you)\b/.test(text)) return say('XTSY is a travel and stay brand. In New Shillong Township it runs XTSY Travellers Hostel, the glass suite Experience by XTSY and the restaurant TAB Bistro. There is also House of XTSY, Sohra and a riverside camp at Shnonpedeng, plus private tours and car and bike rentals.', { link: { label: 'About XTSY', to: '/about' }, next: ['What are the room prices?', 'Show me Meghalaya tours', 'When is TAB Bistro open?'] });
   if (/\b(franchise|investors?|jobs?|hiring|vacancy|careers?|internship|partnership|collab\w*|influencer|vendor|pos software|billing software)\b/.test(text)) return say('Business, job and partnership questions go to the XTSY team. Write to admin@xtsy.one, or message the Help desk.', { desk: true, link: { label: 'Contact XTSY', to: '/about/contact' } });
-  if (/\bweddings?\b/.test(text) && !/\bpre[\s-]?wedding/.test(text)) return say('XTSY plans destination weddings in Meghalaya and across Northeast India. The Help desk works out the venue, stays, food and price with you.', { desk: true, link: { label: 'Destination weddings', to: '/tours/destination-wedding-shillong' } });
+  if (/\b(weddings?|get married|marry|elope\w*)\b/.test(text) && !/\bpre[\s-]?wedding/.test(text)) {
+    const asked = WEDDING_PLACES.find((p) => new RegExp(`\\b${p.slug}\\b`).test(text));
+    const next = ['How much does a wedding cost?', 'Can we marry at Nongjrong?', 'Can we marry at Dawki?'];
+    const link = asked ? { label: `${asked.place} wedding`, to: asked.path } : { label: 'Meghalaya weddings', to: WEDDING_HUB };
+    if (/\b(costs?|prices?|budget|how much|charges?|rates?|packages?)\b/.test(text)) return say(WEDDING_COST, { desk: true, link, next });
+    return say(asked?.answer ?? 'XTSY plans small destination weddings in Meghalaya: at sunrise above the clouds in Nongjrong, by the clear river at Dawki, or in New Shillong. The couple can stay in Experience by XTSY. Weddings start from ₹6 lakh.', { desk: true, link, next });
+  }
   if (/\b(owner|founder|director|ceo|manager|staff name)\b/.test(text)) return say('I cannot share names of the people behind XTSY. For anything that needs a person, the Help desk will pass it on.', { desk: true });
   if (/\b(zos\w+|hosteller|gostops|go stops|moustache|backpacker panda|other hostels?|better than|compare .*hostel)\b/.test(text)) return say('I only know XTSY well, so I do not compare it with other places. I am happy to tell you about our rooms, prices and location.', { next: ['What are the room prices?', 'Where is the hostel?', 'What do guests say?'] });
   if (/\bstar ?gaz|\bstars?\b.*\b(see|sky|night|suite|watch)|\bsee (the )?stars?\b|\bmilky way/.test(text)) return say(STARS, { link: { label: 'About the suite', to: SUITE } });

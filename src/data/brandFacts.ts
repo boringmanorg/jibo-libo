@@ -92,7 +92,7 @@ export const GROUP_VENTURES = [
   },
   {
     name: 'XTSY Destination Weddings',
-    summary: 'End-to-end destination weddings in Meghalaya and Northeast India.',
+    summary: 'Destination weddings in Meghalaya, at Nongjrong, Dawki and New Shillong, and elsewhere in Northeast India on request.',
   },
   {
     name: 'TAB Bistro & Catering',
