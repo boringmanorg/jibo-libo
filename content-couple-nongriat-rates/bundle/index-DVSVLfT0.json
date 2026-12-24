@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-CkjPWJXe.js",
-      "totalBytes": 392531,
-      "mappedBytes": 375427,
+      "bundleName": ".output/public/assets/index-DVSVLfT0.js",
+      "totalBytes": 392485,
+      "mappedBytes": 375381,
       "unmappedBytes": 17014,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -384,7 +384,7 @@
           "size": 3261
         },
         "../../../src/routes/index.tsx": {
-          "size": 720
+          "size": 715
         },
         "../../../src/routes/(company)/about.index.tsx": {
           "size": 368
@@ -516,7 +516,7 @@
           "size": 84
         },
         "../../../src/routes/(stays)/stays/index.tsx": {
-          "size": 402
+          "size": 394
         },
         "../../../src/data/stayHub.ts": {
           "size": 9583
@@ -531,7 +531,7 @@
           "size": 804
         },
         "../../../src/data/cherrapunjiHomestay.ts": {
-          "size": 6595
+          "size": 6562
         },
         "../../../src/routes/(stays)/stays/cherrapunji-homestay.tsx": {
           "size": 1259

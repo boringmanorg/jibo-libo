@@ -2,7 +2,7 @@
  {
   "url": "/",
   "status": 200,
-  "words": 2290,
+  "words": 2287,
   "findings": [],
   "seo": {
    "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
@@ -266,7 +266,7 @@
  {
   "url": "/about/privacy-policy",
   "status": 200,
-  "words": 1419,
+  "words": 1434,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4366,
+  "words": 4365,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -18570,18 +18570,18 @@
  {
   "url": "/stays",
   "status": 200,
-  "words": 749,
+  "words": 744,
   "findings": [
    {
     "rule": "seo:description > 160 chars",
-    "detail": "179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
+    "detail": "174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    }
   ],
   "seo": {
-   "title": "XTSY Stays: Shillong Hostel, Sohra Homestay & Camp",
-   "titleLen": 50,
-   "desc": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House of XTSY 1011, Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.",
-   "descLen": 179,
+   "title": "XTSY Stays: Hostel, Camp & House of XTSY, Sohra",
+   "titleLen": 47,
+   "desc": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House of XTSY, Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.",
+   "descLen": 174,
    "canonical": "https://xtsy.one/stays",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18601,7 +18601,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 1,
-   "firstParagraphWords": 34,
+   "firstParagraphWords": 33,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -18611,7 +18611,7 @@
  {
   "url": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "words": 3020,
+  "words": 3018,
   "findings": [
    {
     "rule": "aeo:no concise answer paragraph under H1",
@@ -18693,7 +18693,7 @@
  {
   "url": "/stays/budget-hostels-shillong",
   "status": 200,
-  "words": 2695,
+  "words": 2693,
   "findings": [],
   "seo": {
    "title": "Hostel Beds in Shillong from ₹450 | XTSY",
@@ -18802,22 +18802,22 @@
  {
   "url": "/stays/cherrapunji-homestay",
   "status": 200,
-  "words": 1186,
+  "words": 1182,
   "findings": [
    {
     "rule": "schema:address",
-    "detail": "House of XTSY 1011, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
+    "detail": "House of XTSY, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
    }
   ],
   "seo": {
-   "title": "House of XTSY 1011, Sohra | Cherrapunji Homestay",
-   "titleLen": 48,
-   "desc": "House of XTSY 1011, Sohra: Cherrapunji homestay for two. ₹2,600 stay only or ₹2,900 with breakfast per night; 50% advance. Availability on WhatsApp.",
-   "descLen": 148,
+   "title": "House of XTSY, Sohra | Cherrapunji Homestay",
+   "titleLen": 43,
+   "desc": "House of XTSY, Sohra: Cherrapunji homestay for two. ₹2,600 stay only or ₹2,900 with breakfast per night; 50% advance. Availability on WhatsApp.",
+   "descLen": 143,
    "canonical": "https://xtsy.one/stays/cherrapunji-homestay",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "House of XTSY 1011, Sohra"
+    "House of XTSY, Sohra"
    ],
    "ogImage": true,
    "imgs": 17,
@@ -19439,7 +19439,7 @@
  {
   "url": "/tours/5-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1127,
+  "words": 1131,
   "findings": [],
   "seo": {
    "title": "5 Day Meghalaya Itinerary: Route, Cost, Stays | XTSY",
@@ -19965,7 +19965,7 @@
   "words": 1090,
   "findings": [],
   "seo": {
-   "title": "Assam Wildlife & Tea Heritage — 6 Days from ₹28,999 | XTSY",
+   "title": "Assam Wildlife & Tea Heritage — 6 Days from ₹33,299 | XTSY",
    "titleLen": 58,
    "desc": "Winter wildlife safaris in Kaziranga followed by aromatic tea garden tours — perfect weather for rhino spotting.",
    "descLen": 112,
@@ -20053,7 +20053,7 @@
   "words": 1061,
   "findings": [],
   "seo": {
-   "title": "Bhutan Mindful Kingdom Journey — 6 Days from ₹84,999 | XTSY",
+   "title": "Bhutan Mindful Kingdom Journey — 6 Days from ₹97,699 | XTSY",
    "titleLen": 59,
    "desc": "The last Shangri-La — Paro's Tiger's Nest, Thimphu's fortress monasteries, and Punakha's river valleys in the world's happiest country.",
    "descLen": 135,
@@ -20138,7 +20138,7 @@
   "words": 1361,
   "findings": [],
   "seo": {
-   "title": "Bumla Pass Bike Expedition — 8 Days from ₹46,999 | XTSY",
+   "title": "Bumla Pass Bike Expedition — 8 Days from ₹53,999 | XTSY",
    "titleLen": 55,
    "desc": "Epic motorcycle journey to the Indo-China border at 15,200 feet — conquer high-altitude mountain passes through breathtaking Himalayan landscapes.",
    "descLen": 146,
@@ -20661,7 +20661,7 @@
   "words": 929,
   "findings": [],
   "seo": {
-   "title": "Kodaikanal Winter Hill Retreat — 3 Days from ₹20,999 | XTSY",
+   "title": "Kodaikanal Winter Hill Retreat — 3 Days from ₹24,099 | XTSY",
    "titleLen": 59,
    "desc": "Misty winter mornings and cool Western Ghats climate — romantic hill station escape with lakes and viewpoints.",
    "descLen": 110,
@@ -21339,7 +21339,7 @@
   "words": 1190,
   "findings": [],
   "seo": {
-   "title": "Northeast Ecological Immersion — 8 Days from ₹36,999 | XTSY",
+   "title": "Northeast Ecological Immersion — 8 Days from ₹42,499 | XTSY",
    "titleLen": 59,
    "desc": "Winter biodiversity program exploring endemic species, conservation science, and climate research with expert ecologists. Small groups only.",
    "descLen": 140,
@@ -21787,7 +21787,7 @@
   "words": 1281,
   "findings": [],
   "seo": {
-   "title": "Tawang Monastery Exploration — 6 Days from ₹33,999 | XTSY",
+   "title": "Tawang Monastery Exploration — 6 Days from ₹38,999 | XTSY",
    "titleLen": 57,
    "desc": "Discover the spiritual heart of Arunachal Pradesh — ancient monasteries, Bumla Pass at the India-China border, Sela Pass at 13,700 ft, and Monpa tribal",
    "descLen": 151,
