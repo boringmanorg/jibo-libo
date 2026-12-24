@@ -53,7 +53,7 @@ function CherrapunjiRooms() {
           <p className="m-0 font-bold">{STAY.advancePercent}% advance payment required for booking.</p>
           <p className="m-0 text-[15px] leading-relaxed text-xt-mute">The desk confirms availability on WhatsApp. This homestay does not have online booking or live availability; only XTSY Travellers Hostel uses the booking engine.</p>
           <Btn to={waLink(CHERRAPUNJI_AVAILABILITY_MESSAGE)} className="h-auto min-h-12 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn>
-          <Btn to={SOHRA_SEARCH.listingUrl} kind="outline" className="h-auto min-h-12 whitespace-normal py-3">Find House of XTSY 1011 on Airbnb</Btn>
+          <Btn to={SOHRA_SEARCH.listingUrl} kind="outline" className="h-auto min-h-12 whitespace-normal py-3">Find House of XTSY, Sohra on Airbnb</Btn>
           <p className="m-0 text-[14px] leading-relaxed text-xt-mute">Airbnb is a separate listing with its own booking terms. The rates above apply to enquiries with the XTSY desk; confirm availability on WhatsApp.</p>
           <Btn to="/stays" kind="outline" className="h-12">All stays</Btn>
         </div>
@@ -95,7 +95,7 @@ function CherrapunjiRooms() {
           <Btn to="/stays/campsite-dawki" kind="outline" className="h-auto min-h-12 whitespace-normal py-3">Explore Shnonpedeng riverside camping</Btn>
         </div>
       </Section>
-      <FaqList faqs={SOHRA_FAQS} schema={false} title="Sohra homestay booking questions" />
+      <FaqList faqs={SOHRA_FAQS} schema={false} title="House of XTSY, Sohra: booking questions" />
     </PageShell>
   );
 }

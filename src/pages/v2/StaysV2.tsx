@@ -10,7 +10,7 @@ import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 
 export default function StaysV2() {
   return (
-    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'Book XTSY Travellers Hostel online, or check the camp and House of XTSY 1011, Sohra on WhatsApp.', bookTo: BOOKING_URL, bookLabel: 'Book now' }}>
+    <PageShell cta={{ title: 'Your bed in the pines is waiting.', sub: 'Book XTSY Travellers Hostel online, or check the camp and House of XTSY, Sohra on WhatsApp.', bookTo: BOOKING_URL, bookLabel: 'Book now' }}>
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Stays' }]} />
       <StaysPortfolio heading="XTSY stays" as="h1" />
       <PageNotes
@@ -21,7 +21,7 @@ export default function StaysV2() {
           { h: 'Staying by the river at Dawki', p: `${CAMP.name} is an XTSY franchise camp beside the Umngot. A tent for two is ${inr(CAMP_PLANS.tent.price)} a night and a single bed space is ${inr(CAMP_PLANS.bed.price)}. The partner runs the camp and its meals, and the XTSY desk takes the booking on WhatsApp.` },
           { h: 'Staying in Cherrapunji', p: `${SOHRA.name} is in Sohra (Cherrapunji). For ${SOHRA.guests} guests, stay only is ${inr(SOHRA.plans[0].price)} a night, or ${inr(SOHRA.plans[1].price)} with breakfast. A ${SOHRA.advancePercent}% advance is required. Check availability through the XTSY desk on WhatsApp; there is no online booking engine for this stay.` },
           { h: 'Staying elsewhere in the Northeast', p: 'Multi-day XTSY tours include hotels, and the desk stays your single point of contact on WhatsApp.' },
-          { h: 'How booking and payment work', p: `Only XTSY Travellers Hostel offers online booking and live availability. The camp and House of XTSY 1011, Sohra are confirmed on WhatsApp. Hostel policy: ${PAY_AT_HOTEL_POINTS.join(' ')}` },
+          { h: 'How booking and payment work', p: `Only XTSY Travellers Hostel offers online booking and live availability. The camp and House of XTSY, Sohra are confirmed on WhatsApp. Hostel policy: ${PAY_AT_HOTEL_POINTS.join(' ')}` },
         ]}
       />
     </PageShell>
