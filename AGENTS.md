@@ -56,3 +56,4 @@
 - Keep ranking streak evaluation in the existing weekly tracker's pure helper; latest-per-Monday snapshots and strict weekly gaps prevent ad-hoc runs from inflating alerts.
 - Keep the Guwahati–Tezpur reference shared by copy and route facts; intercity guides must not use origin-name attraction matches.
 - Group vendors only in the client; defer contact UI and policy dialog, not booking interception, to protect first-click policy checks.
+- Date-limited greetings live in `src/data/celebration.ts` and are decided in the browser after mount, never on the server, because some pages are prerendered; the greeting replaces the announcement strip at the same height so nothing shifts.
