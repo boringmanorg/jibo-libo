@@ -9,6 +9,7 @@ import xtsyLogo from '@/assets/xtsy-color-logo.webp';
 import { cn } from '@/lib/utils';
 import { XtsyMark, WHATSAPP_DISPLAY, waLink } from './primitives';
 import { BOOKING_URL } from '@/data/booking';
+import { GreetingStrip, useGreeting } from './Celebration';
 import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
 
 const IntelligentSearchOverlay = lazy(() => import('@/components/IntelligentSearchOverlay'));
@@ -69,6 +70,7 @@ const MENU_GROUPS = [
 ];
 
 export default function SiteHeader() {
+  const greeting = useGreeting();
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const location = useLocation();
@@ -91,7 +93,8 @@ export default function SiteHeader() {
   return (
     <>
     <div className="xt sticky top-0 z-50">
-      <div className="flex h-9 items-center justify-center gap-3 overflow-hidden bg-xt-slate px-4 text-[12px] font-semibold text-xt-paper sm:h-10 sm:text-[14px]">
+      {greeting && <GreetingStrip text={greeting.strip} />}
+      <div className={greeting ? 'hidden' : 'flex h-9 items-center justify-center gap-3 overflow-hidden bg-xt-slate px-4 text-[12px] font-semibold text-xt-paper sm:h-10 sm:text-[14px]'}>
         {/* Owner, 12 Dec 2026: the strip features the two other XTSY brands instead of the dorm price. */}
         <Link to="/tours" className="flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">
           <span className="font-extrabold">Voyage by XTSY</span><span className="hidden opacity-80 sm:inline">tours &amp; rentals across the Northeast</span>

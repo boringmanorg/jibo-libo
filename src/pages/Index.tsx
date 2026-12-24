@@ -4,6 +4,7 @@ import SEOHead, { getSEOConfig } from "@/components/SEOHead";
 import { useScrollDepthTracking } from "@/hooks/useScrollDepthTracking";
 import SiteHeader from "@/components/v2/SiteHeader";
 import SiteFooter from "@/components/v2/SiteFooter";
+import { CelebrationBand } from "@/components/v2/Celebration";
 import CtaBand from "@/components/v2/CtaBand";
 import HomeHero from "@/components/v2/home/HomeHero";
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
@@ -49,6 +50,7 @@ const Index = memo(() => {
         <main>
           <HomeHero />
           <StatsStrip />
+          <CelebrationBand />
           <PromiseMarquee />
           <BrandStory />
           <Trending />

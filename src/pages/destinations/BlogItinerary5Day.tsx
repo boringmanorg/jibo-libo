@@ -56,7 +56,7 @@ const BlogItinerary5Day = () => (
             { h: 'The root bridge trek', p: 'The walk from Tyrna down to the double-decker root bridge at Nongriat is about 3,500 steps each way. Start early, wear shoes with grip, carry water and a light bag, and allow a full day. A registered guide has been compulsory for treks in East Khasi Hills since July 2025.' },
             { h: 'Getting around', p: 'Hire a taxi for the Cherrapunji and Dawki days, share one with other travellers, or join an XTSY tour so the driving is arranged for you.' },
             { h: 'When to go', p: 'October to April is best for the trek and for a clear Umngot river at Dawki. In the monsoon, June to September, the waterfalls are spectacular but the steps are slippery and Dawki boating can stop after heavy rain.' },
-            { h: 'Where to stay', p: 'Sleep in Shillong on nights 1 and 4 and in Sohra on nights 2 and 3. XTSY Travellers Hostel is in New Shillong Township, and House of XTSY 1011 is in Sohra.' },
+            { h: 'Where to stay', p: 'Sleep in Shillong on nights 1 and 4 and in Sohra on nights 2 and 3. XTSY Travellers Hostel is in New Shillong Township, and House of XTSY, Sohra is about 3 km from Mawsmai Cave.' },
           ]}
         />
 

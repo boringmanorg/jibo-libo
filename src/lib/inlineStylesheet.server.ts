@@ -20,6 +20,7 @@ import { pruneCss } from './cssPrune';
 // their class names are kept in the first-paint styles so they never show unstyled.
 import consentSrc from '../components/consent/ConsentModal.tsx?raw';
 import whatsappSrc from '../components/FloatingWhatsApp.tsx?raw';
+import celebrationSrc from '../components/v2/Celebration.tsx?raw';
 import helplineSrc from '../components/helpline/HelplineLauncher.tsx?raw';
 import waAnchorSrc from '../components/WaAnchor.tsx?raw';
 import buttonSrc from '../components/ui/button.tsx?raw';
@@ -27,7 +28,7 @@ import switchSrc from '../components/ui/switch.tsx?raw';
 
 /** Classes kept in every page's first-paint styles: start-up UI plus classes scripts put on the page. */
 export const ALWAYS_KEEP: ReadonlySet<string> = new Set(
-  [consentSrc, whatsappSrc, helplineSrc, waAnchorSrc, buttonSrc, switchSrc, 'hydrated dark public-design initial-load']
+  [consentSrc, whatsappSrc, celebrationSrc, helplineSrc, waAnchorSrc, buttonSrc, switchSrc, 'hydrated dark public-design initial-load']
     .flatMap((text) => text.split(/[\s"'`{}()]+/))
     .filter((t) => t.length > 1 && t.length < 80),
 );
