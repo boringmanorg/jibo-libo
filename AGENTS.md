@@ -60,3 +60,4 @@
 - The Sohra property is always written "House of XTSY, Sohra" (owner, 24 Dec 2026): no "1011" and never "Sohra house"; use `CHERRAPUNJI_HOMESTAY.name` where possible. The page address stays /stays/cherrapunji-homestay.
 - Tour prices (owner, 25 Dec 2026): every priced tour that leaves Meghalaya went up 15%, rounded down; Meghalaya-only trips keep the rates in meghalayaRates.ts. Search entries carry no typed tour price, so they cannot go out of date.
 - Photos (owner, 25 Dec 2026): Property Images 2 and 3 (the gate and driveway) are deleted and must not return. Workation always uses the hostel cover photo, never the terrace seating.
+- After running scripts/generateTourPackageSitemap.ts, remove the Sikkim tours (including pelling-kanchenjunga-winter-views) and meghalaya-honeymoon-cloud-retreat again: they stay out of the sitemap. Honeymoon trips are Meghalaya only, so no Kerala or Tamil Nadu tour is called a honeymoon.

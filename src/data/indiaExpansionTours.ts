@@ -161,8 +161,8 @@ const kerala: TourPackage[] = [
   {
     ...base,
     id: 94,
-    title: 'Kerala Honeymoon: Munnar, Thekkady & Houseboat',
-    description: 'Six unhurried days for two: Munnar’s tea hills, Thekkady’s spice gardens, a private houseboat night at Alleppey and a last evening by the sea at Marari.',
+    title: 'Munnar, Thekkady & Private Houseboat',
+    description: 'Six unhurried days: Munnar’s tea hills, Thekkady’s spice gardens, a private houseboat night at Alleppey and a last evening by the sea at Marari.',
     duration: '6 Days',
     difficulty: 'Easy',
     image: img(94),
@@ -171,7 +171,7 @@ const kerala: TourPackage[] = [
     highlights: ['Two nights in Munnar', 'Tea estate walk', 'Periyar lake boat ride', 'Private houseboat night', 'Marari Beach'],
     bestSeason: 'Sep–Mar',
     inclusions: [...PARTNER_INCLUSIONS, 'Lunch, dinner and breakfast on the private houseboat'],
-    faqs: faqs('September to March, with the driest, coolest days from December to February. Hotels fill early around Christmas, New Year and Valentine’s week.'),
+    faqs: faqs('September to March, with the driest, coolest days from December to February. Hotels fill early around Christmas and New Year.'),
     itinerary: [
       day(1, 'Kochi to Munnar', ['Pickup from Kochi airport or station', 'Cheeyappara and Valara waterfalls on the way', 'Evening at leisure in the tea hills'], 'Munnar', 'Kochi → Munnar (about 4 hours)'),
       day(2, 'Munnar', ['Tea estate walk and Tea Museum', 'Eravikulam National Park (when open)', 'Mattupetty Dam and Kundala Lake'], 'Munnar'),
