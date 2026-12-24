@@ -58,3 +58,5 @@
 - Group vendors only in the client; defer contact UI and policy dialog, not booking interception, to protect first-click policy checks.
 - Date-limited greetings live in `src/data/celebration.ts` and are decided in the browser after mount, never on the server, because some pages are prerendered; the greeting replaces the announcement strip at the same height so nothing shifts.
 - The Sohra property is always written "House of XTSY, Sohra" (owner, 24 Dec 2026): no "1011" and never "Sohra house"; use `CHERRAPUNJI_HOMESTAY.name` where possible. The page address stays /stays/cherrapunji-homestay.
+- Tour prices (owner, 25 Dec 2026): every priced tour that leaves Meghalaya went up 15%, rounded down; Meghalaya-only trips keep the rates in meghalayaRates.ts. Search entries carry no typed tour price, so they cannot go out of date.
+- Photos (owner, 25 Dec 2026): Property Images 2 and 3 (the gate and driveway) are deleted and must not return. Workation always uses the hostel cover photo, never the terrace seating.

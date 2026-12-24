@@ -3,7 +3,8 @@
 // ------------------------------------------------------------
 // These are the ONLY approved, real package prices.
 // Meghalaya packages are priced from the owner's rates in meghalayaRates.ts (24 Dec 2026).
-// Every other price here is a verified, fixed, per-person rate: never calculate or change it.
+// Every other price here is a fixed per-person rate set by the owner (packages that leave Meghalaya went up 15%
+// on 25 Dec 2026): never calculate or change it.
 // ============================================================
 
 export type PackageRegion = "Meghalaya" | "Arunachal Pradesh" | "Assam & Meghalaya";
@@ -166,7 +167,7 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "7n-guwahati-shillong-kaziranga-tour",
     title: "7 Nights Guwahati Shillong Kaziranga Tour",
     region: "Assam & Meghalaya",
-    pricePerPerson: 29300,
+    pricePerPerson: 33600,
     duration: "7 Nights / 8 Days",
     nights: 7,
     days: 8,
@@ -186,7 +187,7 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "5n-6d-tawang-tour",
     title: "5 Nights 6 Days Tawang Tour",
     region: "Arunachal Pradesh",
-    pricePerPerson: 21400,
+    pricePerPerson: 24600,
     duration: "5 Nights / 6 Days",
     nights: 5,
     days: 6,
@@ -205,7 +206,7 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "6n-7d-arunachal-pradesh-tour",
     title: "6 Nights 7 Days Arunachal Pradesh Tour",
     region: "Arunachal Pradesh",
-    pricePerPerson: 22800,
+    pricePerPerson: 26200,
     duration: "6 Nights / 7 Days",
     nights: 6,
     days: 7,
@@ -224,7 +225,7 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "7n-8d-tawang-tour",
     title: "7 Nights 8 Days Tawang Tour",
     region: "Arunachal Pradesh",
-    pricePerPerson: 24100,
+    pricePerPerson: 27700,
     duration: "7 Nights / 8 Days",
     nights: 7,
     days: 8,
