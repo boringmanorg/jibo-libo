@@ -273,7 +273,7 @@ function buildSearchIndex(): SearchEntry[] {
   const tourEntries: Omit<SearchEntry, 'id'>[] = [
     {
       title: 'Meghalaya Biodiversity Expedition',
-      description: 'Research expedition exploring endemic species & conservation',
+      description: 'Private nature trip: sacred forests, root bridges, rivers',
       category: 'tours',
       icon: '🔬',
       url: '/tours/meghalaya-biodiversity-research-expedition',
@@ -282,7 +282,7 @@ function buildSearchIndex(): SearchEntry[] {
     },
     {
       title: 'Wari Chora Expedition',
-      description: 'Extreme wilderness trek through Meghalaya\'s hidden gem',
+      description: 'Canyon trek and boat ride in the Garo Hills',
       category: 'tours',
       icon: '🧗',
       url: '/tours/wari-chora-hidden-gem-of-meghalaya',
@@ -294,16 +294,16 @@ function buildSearchIndex(): SearchEntry[] {
       description: 'Underground adventure in India\'s 5th longest cave',
       category: 'tours',
       icon: '🦇',
-      url: '/tours',
+      url: '/tours/khaddum-expedition-krem-chympe',
       location: 'Meghalaya',
       keywords: ['cave expedition', 'caving', 'krem chympe', 'speleology', 'underground river'],
     },
     {
       title: 'Dawki & Living Root Bridges',
-      description: 'Crystal clear rivers and UNESCO living root bridges',
+      description: 'Crystal clear rivers and living root bridges',
       category: 'tours',
       icon: '🌉',
-      url: '/tours',
+      url: '/tours/double-decker-root-bridge-cherrapunji',
       location: 'Meghalaya',
       keywords: ['dawki', 'living root bridge', 'crystal clear river', 'double decker bridge', 'nongriat'],
     },

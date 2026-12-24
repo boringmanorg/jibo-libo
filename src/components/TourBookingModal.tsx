@@ -35,6 +35,10 @@ interface TourPackage {
   exclusions?: string[];
   /** Price per person with dorm beds on the Shillong nights. */
   dormPrice?: string;
+  dormWhere?: string;
+  /** Couple trips: price per person with Experience by XTSY on the Shillong nights. */
+  suitePrice?: string;
+  mealsNote?: string;
 }
 
 interface TourBookingModalProps {
@@ -54,6 +58,8 @@ const GROUP_CONFIG: Record<GroupType, { label: string; discount: number; min: nu
 
 /** One 5-seater car: 4 guests and the driver. */
 const MIN_FOUR = { label: '4 guests', discount: 0, min: 4, max: 4 };
+/** Trips priced for one couple in one car. */
+const FOR_TWO = { label: '2 guests', discount: 0, min: 2, max: 2 };
 
 const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, tourPackage }) => {
   const { formatPrice } = useApp();
@@ -65,7 +71,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
   // Step 1 state
   const [groupType, setGroupType] = useState<GroupType>("solo");
   const [partySize, setTravellers] = useState(1);
-  const [stay, setStay] = useState<'room' | 'dorm'>('room');
+  const [stay, setStay] = useState<'room' | 'alt'>('room');
   const [preferredDate, setPreferredDate] = useState<Date>();
 
   // Step 2 state
@@ -98,11 +104,16 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
 
   // Packages priced for a 4-guest minimum: no group discount, no booking for fewer, larger parties are quoted.
   const minFour = /^min 4/i.test(tourPackage.groupSize ?? '');
-  const inDorm = Boolean(tourPackage.dormPrice) && stay === 'dorm';
-  const basePrice = parseInt((inDorm ? tourPackage.dormPrice! : tourPackage.price).replace(/[^\d]/g, ''));
-  const config = minFour ? MIN_FOUR : GROUP_CONFIG[groupType];
+  const forTwo = Boolean(tourPackage.suitePrice);
+  const fixedParty = minFour || forTwo;
+  const altPrice = tourPackage.suitePrice ?? tourPackage.dormPrice;
+  const altLabel = forTwo ? 'Experience by XTSY' : 'Dorm beds';
+  const nightsLabel = `${tourPackage.dormWhere ?? 'Shillong'} nights`;
+  const altChosen = Boolean(altPrice) && stay === 'alt';
+  const basePrice = parseInt((altChosen ? altPrice! : tourPackage.price).replace(/[^\d]/g, ''));
+  const config = forTwo ? FOR_TWO : minFour ? MIN_FOUR : GROUP_CONFIG[groupType];
   const perPersonPrice = Math.round(basePrice * (1 - config.discount));
-  const travellers = minFour ? 4 : partySize;
+  const travellers = forTwo ? 2 : minFour ? 4 : partySize;
   const totalAmount = perPersonPrice * travellers;
 
   const handleGroupChange = (type: GroupType) => {
@@ -126,7 +137,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
       packageLocation: tourPackage.location,
       travellers,
       preferredDate: format(preferredDate, 'yyyy-MM-dd'),
-      groupType,
+      groupType: forTwo ? 'couple' : groupType,
       perPersonPrice,
       totalAmount,
       guestName: guestName.trim(),
@@ -158,9 +169,9 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
         `Duration: ${tourPackage.duration}`,
         `Location: ${tourPackage.location}`,
         `Preferred date: ${format(preferredDate, 'dd MMM yyyy')}`,
-        `Travellers: ${travellers}${minFour ? '' : ` (${groupType})`}`,
-        tourPackage.dormPrice ? `Shillong nights: ${stay === 'dorm' ? 'dorm beds' : 'private rooms'}` : '',
-        mealsExtra(tourPackage.exclusions) ? 'Meals: not included' : '',
+        `Travellers: ${travellers}${fixedParty ? '' : ` (${groupType})`}`,
+        altPrice ? `${nightsLabel}: ${altChosen ? altLabel : 'private rooms'}` : '',
+        mealsExtra(tourPackage.exclusions) ? `Meals: ${tourPackage.mealsNote ?? 'not included'}` : '',
         `Per person: Rs ${perPersonPrice.toLocaleString('en-IN')}`,
         `Total: Rs ${totalAmount.toLocaleString('en-IN')}`,
         specialRequests.trim() ? `\nRequests: ${specialRequests.trim()}` : '',
@@ -234,11 +245,14 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
               {minFour && (
                 <p className="text-sm text-muted-foreground">Priced for 4 guests, the minimum for this tour. For 5 or more, message the desk for a quote. {mealsExtra(tourPackage.exclusions) ? 'Meals can be added on request.' : ''}</p>
               )}
-              {tourPackage.dormPrice && (
+              {forTwo && (
+                <p className="text-sm text-muted-foreground">Priced for two guests with a private car. Meals can be added on request.</p>
+              )}
+              {altPrice && (
                 <div className="space-y-2">
-                  <Label className="text-sm font-semibold text-foreground">Shillong nights</Label>
+                  <Label className="text-sm font-semibold text-foreground">{nightsLabel}</Label>
                   <div className="grid grid-cols-2 gap-2">
-                    {([['room', 'Private rooms', tourPackage.price], ['dorm', 'Dorm beds', tourPackage.dormPrice]] as const).map(([key, label, price]) => (
+                    {([['room', 'Private rooms', tourPackage.price], ['alt', altLabel, altPrice]] as const).map(([key, label, price]) => (
                       <button
                         key={key}
                         type="button"
@@ -255,7 +269,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
               )}
 
               {/* Group Type */}
-              {!minFour && <div className="space-y-2">
+              {!fixedParty && <div className="space-y-2">
                 <Label className="text-sm font-semibold text-foreground">Group Type</Label>
                 <div className="grid grid-cols-2 gap-2">
                   {(Object.entries(GROUP_CONFIG) as [GroupType, typeof GROUP_CONFIG[GroupType]][]).map(([key, val]) => (
@@ -279,7 +293,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
               </div>}
 
               {/* Traveller Count */}
-              {!minFour && (groupType === "group4" || groupType === "group6") && (
+              {!fixedParty && (groupType === "group4" || groupType === "group6") && (
                 <div className="space-y-2">
                   <Label className="text-sm font-semibold text-foreground">Number of Travellers</Label>
                   <div className="flex items-center gap-3">

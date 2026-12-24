@@ -12,13 +12,13 @@ const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 const FAQS = [
   { q: 'Where is the camp?', a: `${CAMP.where}. Tell the XTSY desk your dates and it shares directions, or arranges a ride from New Shillong.` },
   { q: 'Who runs the camp?', a: `${CAMP.name} is an XTSY franchise accommodation partner. The partner runs the camp and its meals; it is not run by TAB Bistro or XTSY Travellers Hostel. You book through the XTSY desk, which stays your contact.` },
-  { q: 'What does a tent cost?', a: `A full tent for two is ${inr(CAMP_PLANS.tent.price)} a night, with camping and bonfire. A solo traveller can take one bed space in a shared two-person tent for ${inr(CAMP_PLANS.bed.price)} a person a night.` },
+  { q: 'What does a tent cost?', a: `A full tent for two is ${inr(CAMP_PLANS.tent.price)} a night, with camping and bonfire. A tent for one is ${inr(CAMP_PLANS.bed.price)} a night.` },
   { q: 'Can I add meals?', a: `Yes, add them with your booking. Choose a breakfast and dinner combo at ${inr(CAMP_MEALS.combo.price)}, breakfast only at ${inr(CAMP_MEALS.breakfast.price)}, or vegetarian dinner only at ${inr(CAMP_MEALS.dinnerVeg.price)}, per person. The partner prepares the meals.` },
   { q: 'What is the cancellation policy?', a: 'Bookings are non-refundable. You can change your dates once, if you ask at least 14 days before check-in, subject to availability.' },
 ];
 
 export default function CampsiteV2() {
-  const wa = waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: … Meals: breakfast & dinner combo / breakfast only / veg dinner only`);
+  const wa = waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Tents for two: … Tents for one: … Meals: breakfast & dinner combo / breakfast only / veg dinner only`);
   return (
     <>
       <PageShell bar={{ label: 'Check availability on WhatsApp', to: wa, note: CAMP.name }} cta={{ title: 'Pitch up by the Umngot.', sub: 'Pick your tent and meals, then send the request to the desk on WhatsApp.', bookTo: wa, bookLabel: 'Check availability on WhatsApp' }}>
@@ -60,7 +60,7 @@ export default function CampsiteV2() {
         <Section id="camp-planning">
           <H2 eyebrow="Before you travel">Shnonpedeng camping near Dawki</H2>
           <p className="text-[17px] leading-relaxed text-xt-mute">{CAMP_SEARCH.planning}</p>
-          <p className="text-[15px] leading-relaxed text-xt-mute">Availability is checked by the XTSY desk on WhatsApp, not shown live online. Send your dates, full tents or bed spaces and meal choices. River activities are not listed as included in the tent price.</p>
+          <p className="text-[15px] leading-relaxed text-xt-mute">Availability is checked by the XTSY desk on WhatsApp, not shown live online. Send your dates, the tents you need and meal choices. River activities are not listed as included in the tent price.</p>
           <p className="text-[15px] leading-relaxed"><a className="inline-flex min-h-12 items-center font-bold underline" href={CAMP_SEARCH.source.url} target="_blank" rel="noopener noreferrer">{CAMP_SEARCH.source.label}</a>. This source describes the destination, not an endorsement or listing of this camp. Property prices and photographs are supplied by XTSY and the camp partner.</p>
           <p className="text-[15px] leading-relaxed"><a className="inline-flex min-h-12 items-center font-bold underline" href={CAMP_SEARCH.villageMap} target="_blank" rel="noopener noreferrer">Shnongpdeng village on Google Maps</a>. This pin marks the village, not the exact tent location. Ask the XTSY desk for the camp pin before arrival.</p>
           <Btn to="/stays" kind="outline">Compare XTSY stays</Btn>

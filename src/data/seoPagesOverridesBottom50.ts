@@ -343,7 +343,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       "affordable lodging shillong"
     ],
     "h1": "Budget Stay in Shillong: Best Hostels & Low-Cost Rooms",
-    "quickAnswer": "A budget stay in Shillong typically costs between ₹450 for a dorm bed and ₹1,999 for a private room. XTSY is in New Shillong Township, on Mawdiangdiang Road.",
+    "quickAnswer": "A budget stay in Shillong typically costs between ₹450 for a dorm bed and ₹2,600 for a private room. XTSY is in New Shillong Township, on Mawdiangdiang Road.",
     "sections": [
       {
         "content": "Hostels are the preferred choice for budget-conscious travellers in Shillong, offering a blend of affordability and social interaction.",

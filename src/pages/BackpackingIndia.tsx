@@ -321,7 +321,7 @@ const BackpackingIndia = memo(() => {
                 { name: '8-Bed Mixed Dorm', price: '₹450', note: 'Best budget-friendly bed, best for long stays' },
                 { name: '6-Bed Mixed Dorm', price: '₹469', note: 'More space, most popular with backpackers' },
                 { name: 'Female-only Dorm', price: '₹550', note: 'Privacy curtains, keycard access' },
-                { name: 'Private Double Room', price: '₹2,500', note: 'For couples and rest days' },
+                { name: 'Private Double Room', price: '₹2,600', note: 'For couples and rest days' },
               ].map((r) => (
                 <Card key={r.name} className="border-border/50 bg-background">
                   <CardContent className="p-5 flex items-start justify-between gap-4">

@@ -61,7 +61,7 @@ export const OWN_PROPERTIES = [
     tagline: 'Riverside camping beside the Umngot',
     city: 'Shnonpedeng, Meghalaya',
     description:
-      'An XTSY franchise-held riverside camp with two-person tents and shared bed spaces. The franchise partner runs the camp and its kitchen; the XTSY desk handles bookings and guest contact.',
+      'An XTSY franchise-held riverside camp with tents for one or two guests. The franchise partner runs the camp and its kitchen; the XTSY desk handles bookings and guest contact.',
   },
 ] as const;
 

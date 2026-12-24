@@ -1,5 +1,5 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
-import { PACKAGE_TERMS, priceLine } from './meghalayaRates';
+import { coupleLine, couplePrice, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
 import { TRENDING_NE_PAGES, TRENDING_NB_PAGES } from './trendingPages';
@@ -547,7 +547,7 @@ const tourPages: SEOPageData[] = [
       { heading: 'Pricing Details', content: `${priceLine('7d')}. It includes a private car with driver, pickup and drop in Guwahati, your stays and the tent night. ${PACKAGE_TERMS}` },
     ],
     [
-      { question: 'Is the Nongriat trek difficult?', answer: 'The trek involves 3,500 steps down and up. It requires moderate fitness. A registered guide is compulsory and costs around ₹800 one way. Not recommended for elderly or those with knee issues.' },
+      { question: 'Is the Nongriat trek difficult?', answer: 'The trek involves 3,500 steps down and up. It requires moderate fitness. A registered guide is compulsory and costs around ₹800 one way for the whole group. Not recommended for elderly or those with knee issues.' },
       { question: 'Is camping at Shnongpdeng safe?', answer: 'Yes! We use professional camping gear, and our guides are experienced. The campsite is well-maintained with basic sanitation facilities.' },
     ],
     ['meghalaya-tour-package-5-days', 'nongjrong-tour-package', 'meghalaya-adventure-package'],
@@ -566,15 +566,16 @@ const tourPages: SEOPageData[] = [
     ['shillong tour package 2 days', '2 day shillong trip', 'shillong weekend getaway', 'quick shillong tour']
   ),
 
-  tour('meghalaya-honeymoon-package', 'Meghalaya Honeymoon Package — ₹18,999/Couple | XTSY', 'Romantic Meghalaya honeymoon package for couples. Experience by XTSY stay, private Dawki boating, candlelight dinner. 5 days ₹18,999.', 'Meghalaya Honeymoon Package — Romantic Getaway', 'Celebrate your love amidst Meghalaya\'s stunning landscapes! Our honeymoon package features a stay in the iconic Experience by XTSY, private Dawki boating, sunset at Laitlum, and candlelight dinner.',
+  tour('meghalaya-honeymoon-package', 'Meghalaya Honeymoon Package: Prices for Couples | XTSY', `Private 5-day Meghalaya honeymoon from Guwahati: ${rupees(couplePrice('5d').room)} per couple, or ${rupees(couplePrice('5d').suite)} with Experience by XTSY.`, 'Meghalaya Honeymoon Package for Couples', `A private honeymoon in Meghalaya with your own car and driver. Five days from Guwahati cost ${coupleLine('5d')}. Meals are extra and can be added on request.`,
     [
-      { heading: 'Romantic Itinerary', content: '5 days of romance in Meghalaya:', listItems: ['Day 1: Arrive → Experience by XTSY check-in → Welcome dinner', 'Day 2: Shillong viewpoints → Sunset at Laitlum → Bonfire evening', 'Day 3: Private Dawki boating → Shnongpdeng beach', 'Day 4: Cherrapunji waterfalls → Candlelight dinner', 'Day 5: Leisure morning → Departure'] },
-      { heading: 'Romantic Experiences', content: 'Special couple experiences:', listItems: ['Experience by XTSY with panoramic views', 'Private Umngot River boating (crystal-clear water)', 'Candlelight dinner at TAB Bistro', 'Couples photography at scenic viewpoints', 'Sunrise breakfast in bed'] },
-      { heading: 'Pricing', content: '₹18,999 per couple for 5 days/4 nights. Includes premium accommodation, all meals, private transport, and romantic add-ons.' },
+      { heading: 'Five-Day Plan', content: 'All four nights are in New Shillong, so you unpack once:', listItems: ['Day 1: Guwahati to Shillong, with a stop at Umiam Lake', 'Day 2: Shillong viewpoints and sunset at Laitlum', 'Day 3: Dawki and Mawlynnong day trip', 'Day 4: Cherrapunji waterfalls day trip', 'Day 5: Shillong to Guwahati'] },
+      { heading: 'Honeymoon Prices per Couple', content: 'Prices are for two guests and cover the car, driver and stays:', listItems: [`5 days, all nights in Shillong: ${coupleLine('5d')}`, `6 days with Cherrapunji and a riverside tent: ${coupleLine('6d-honeymoon')}`, `7 days with the root bridge trek: ${coupleLine('7d')}`] },
+      { heading: 'Add-Ons', content: 'Ask the desk for a quote:', listItems: ['Meal plans', 'Candlelight dinner', 'Decoration in Experience by XTSY (₹2,500 once per stay)', 'Photography', 'Boat ride on the Umngot'] },
     ],
     [
-      { question: 'Is Meghalaya good for honeymoon?', answer: 'Meghalaya is one of India\'s most romantic destinations with pristine nature, pleasant weather, and unique experiences like Experience by XTSY — perfect for couples.' },
-      { question: 'What is Experience by XTSY?', answer: 'It\'s India\'s first 270-degree glass-walled suite offering panoramic forest views and stargazing. A truly unique romantic experience.' },
+      { question: 'How much does a honeymoon in Meghalaya cost?', answer: `With XTSY, a private 5-day trip is ${coupleLine('5d')}. Meals, entry tickets and boating are extra.` },
+      { question: 'Is Meghalaya good for honeymoon?', answer: 'Yes. It has quiet viewpoints, waterfalls, clear rivers in the dry months and cool weather. October to April is the easiest time to travel.' },
+      { question: 'What is Experience by XTSY?', answer: `It is a 270-degree glass suite for two at XTSY Travellers Hostel in New Shillong. It costs ${rupees(RATES.suite)} a night, or ${rupees(RATES.suiteWithBreakfast)} with breakfast. Sky views depend on the weather.` },
     ],
     ['meghalaya-tour-package-5-days', 'luxury-glamping-shillong', 'couples-hostel-shillong'],
     ['meghalaya honeymoon package', 'honeymoon in meghalaya', 'romantic trip meghalaya', 'couples meghalaya trip']
@@ -677,7 +678,7 @@ const guidePages: SEOPageData[] = [
   guide('meghalaya-trip-cost', 'Meghalaya Trip Cost 2026 — Complete Budget Breakdown', 'How much does a Meghalaya trip cost? Complete budget breakdown for 3, 5, 7-day trips. Transport, stay, food, activities. Budget to luxury.', 'Meghalaya Trip Cost — Budget Breakdown 2026', 'Planning your Meghalaya trip budget? Here\'s a detailed cost breakdown covering accommodation, transport, food, and activities for different trip durations and travel styles.',
     [
       { heading: 'Trip Cost by Duration', content: 'Average per-person costs:', listItems: ['3-Day Trip: ₹5,000-12,000 (budget to comfort)', '5-Day Trip: ₹8,000-20,000 (budget to comfort)', '7-Day Trip: ₹12,000-30,000 (budget to comfort)', '10-Day Trip: ₹18,000-45,000 (budget to luxury)'] },
-      { heading: 'Accommodation Costs', content: 'Stay options and pricing:', listItems: ['Hostel dorm (XTSY): ₹450–600/night', 'Hostel private room: ₹2,600-1,999/night', 'Budget hotel: ₹1,000-2,500/night', 'Mid-range hotel: ₹2,500-5,000/night', 'Luxury/Glamping: ₹5,000-15,000/night'] },
+      { heading: 'Accommodation Costs', content: 'Stay options and pricing:', listItems: ['Hostel dorm (XTSY): ₹450–600/night', 'Hostel private room: from ₹2,600/night', 'Budget hotel: ₹1,000-2,500/night', 'Mid-range hotel: ₹2,500-5,000/night', 'Luxury/Glamping: ₹5,000-15,000/night'] },
       { heading: 'Transport Costs', content: 'Getting around Meghalaya:', listItems: ['Guwahati to Shillong (shared): ₹500/person', 'Guwahati to Shillong (private): ₹3,500', 'Shillong to Cherrapunji (shared): ₹300', 'Full-day car rental: ₹2,500-5,000', 'Bike rental: ₹500-1,200/day'] },
     ],
     [
