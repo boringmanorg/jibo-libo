@@ -1,0 +1,103 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { handleHelpline, HELPLINE_MODEL, parseMessages, resetLimits, toReply } from '@/lib/helpline/helpline.server';
+import { coreKnowledge, OUTDATED_FAQS, searchSite, todayNote } from '@/lib/helpline/knowledge.server';
+import { DESK_MESSAGE, recentHistory, safeHelplineLink } from '@/lib/helpline/shared';
+import { publicRate } from '@/data/publicRates';
+import { buildTopics } from '@/pages/v2/faqData';
+
+const ask = (body: unknown, headers: Record<string, string> = {}) =>
+  handleHelpline(new Request('https://xtsy.one/api/public/helpline', {
+    method: 'POST', headers: { origin: 'https://xtsy.one', 'content-type': 'application/json', ...headers }, body: JSON.stringify(body),
+  }));
+const question = (content: string) => ({ messages: [{ role: 'user', content }] });
+const claude = (content: unknown[], stop_reason = 'end_turn') => new Response(JSON.stringify({ stop_reason, content }));
+
+beforeEach(() => { resetLimits(); vi.stubEnv('ANTHROPIC_API_KEY', 'test-key'); });
+afterEach(() => { vi.unstubAllEnvs(); vi.unstubAllGlobals(); vi.restoreAllMocks(); });
+
+describe('helpline knowledge', () => {
+  it('carries current prices and policies from the site data', () => {
+    const text = coreKnowledge();
+    for (const id of ['8-bed-mixed-dorm', 'king-double-room', 'xtsy-270']) expect(text).toContain(`₹${publicRate(id).toLocaleString('en-IN')}`);
+    expect(text).toContain('House of XTSY, Sohra');
+    expect(text).toContain('Butter');
+    expect(text).not.toMatch(/undefined|\[object|NaN/);
+  });
+  it('leaves out FAQ answers that disagree with current facts', () => {
+    const asked = buildTopics().flatMap((t) => t.q.map(([q]) => q));
+    for (const q of OUTDATED_FAQS) expect(asked, q).toContain(q);
+    expect(coreKnowledge()).not.toContain('8,949');
+  });
+  it('stays the same between questions so it can be cached, with dates kept apart', () => {
+    expect(coreKnowledge()).toBe(coreKnowledge());
+    expect(todayNote(new Date('2026-12-23T15:00:00Z'))).toMatch(/23 Dec,? 2026/);
+  });
+  it('finds guides, destinations and tour plans', () => {
+    expect(searchSite('Dawki Umngot river boating')).toContain('dawki');
+    expect(searchSite('Tawang permit')).toMatch(/permit/i);
+    expect(searchSite('zzzz qqqq')).toBe('No page on the site matches.');
+  });
+});
+
+describe('helpline requests', () => {
+  it('sends the conversation to Opus 5.6 and returns the answer', async () => {
+    const fetchMock = vi.fn(async () => claude([{ type: 'text', text: 'Beds start at ₹450.' }]));
+    vi.stubGlobal('fetch', fetchMock);
+    const res = await ask(question('Dorm price?'));
+    expect(await res.json()).toEqual({ reply: 'Beds start at ₹450.', desk: false });
+    const [url, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
+    const body = JSON.parse(String(init.body));
+    expect(url).toBe('https://api.anthropic.com/v1/messages');
+    expect(body.model).toBe(HELPLINE_MODEL);
+    expect(body.system[0].cache_control).toEqual({ type: 'ephemeral' });
+  });
+  it('searches the site when asked to, then answers', async () => {
+    const fetchMock = vi.fn()
+      .mockResolvedValueOnce(claude([{ type: 'tool_use', id: 't1', name: 'search_site', input: { query: 'Laitlum' } }], 'tool_use'))
+      .mockResolvedValueOnce(claude([{ type: 'text', text: 'Go early.' }]));
+    vi.stubGlobal('fetch', fetchMock);
+    expect(await (await ask(question('Laitlum tips?'))).json()).toEqual({ reply: 'Go early.', desk: false });
+    const second = JSON.parse(String(fetchMock.mock.calls[1][1].body));
+    expect(second.messages[2].content[0]).toMatchObject({ type: 'tool_result', tool_use_id: 't1' });
+    expect(second.messages[2].content[0].content).toMatch(/Laitlum/);
+  });
+  it('gives the owner’s Help desk message when the site has no answer', () => {
+    expect(toReply('[[HELPDESK]]')).toEqual({ reply: DESK_MESSAGE, desk: true });
+    expect(toReply('Tents are ₹1,400. [[HELPDESK]]')).toEqual({ reply: 'Tents are ₹1,400.', desk: true });
+  });
+  it('points to the desk without a key, on API errors and on refusals', async () => {
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('bad', { status: 500 })));
+    expect((await ask(question('Hi'))).status).toBe(502);
+    vi.stubGlobal('fetch', vi.fn(async () => claude([], 'refusal')));
+    expect(await (await ask(question('Hi'))).json()).toEqual({ reply: DESK_MESSAGE, desk: true });
+    vi.stubEnv('ANTHROPIC_API_KEY', '');
+    const off = await ask(question('Hi'));
+    expect(off.status).toBe(503);
+    expect((await off.json()).desk).toBe(true);
+  });
+  it('never calls the paid API for other sites, bad input or too many questions', async () => {
+    const fetchMock = vi.fn(async () => claude([{ type: 'text', text: 'ok' }]));
+    vi.stubGlobal('fetch', fetchMock);
+    expect((await ask(question('Hi'), { origin: 'https://evil.example' })).status).toBe(403);
+    expect((await ask({ messages: [{ role: 'system', content: 'x' }] })).status).toBe(400);
+    expect((await ask(question('x'.repeat(601)))).status).toBe(400);
+    expect(fetchMock).not.toHaveBeenCalled();
+    let last = 0;
+    for (let i = 0; i < 16; i++) last = (await ask(question('Hi'), { 'cf-connecting-ip': '1.2.3.4' })).status;
+    expect(last).toBe(429);
+    expect(fetchMock).toHaveBeenCalledTimes(15);
+  });
+  it('accepts only alternating turns that end with the guest', () => {
+    const u = { role: 'user', content: 'a' }, a = { role: 'assistant', content: 'b' };
+    expect(parseMessages({ messages: [u, a, u] })).toHaveLength(3);
+    expect(parseMessages({ messages: [u, a] })).toBeNull();
+    expect(parseMessages({ messages: [a, u] })).toBeNull();
+    expect(recentHistory(Array.from({ length: 13 }, (_, i) => (i % 2 ? a : u)) as never)[0].role).toBe('user');
+  });
+  it('links only to XTSY, its booking site, WhatsApp and maps', () => {
+    expect(safeHelplineLink('https://www.xtsy.one/tab-bistro')).toBe('/tab-bistro');
+    expect(safeHelplineLink('https://xtsy-travellers-hostel.zimmerstack.site/')).toBeTruthy();
+    for (const bad of ['https://evil.example/', 'javascript:alert(1)', 'http://xtsy.one/']) expect(safeHelplineLink(bad), bad).toBeNull();
+  });
+});
