@@ -87,7 +87,7 @@ export default function HelplinePanel({ entries, setEntries, busy, setBusy, onCl
     if (!question || busy) return;
     // A question that got no answer is left out, so questions and answers always alternate.
     const answered = entries.filter((e, i) => !e.failed && !entries[i + 1]?.failed);
-    const history = recentHistory([...answered.map(({ role, content }) => ({ role, content })), { role: 'user', content: question }]);
+    const history = recentHistory([...answered.map(({ role, content, proof }) => (proof ? { role, content, proof } : { role, content })), { role: 'user', content: question }]);
     setEntries((prev) => [...prev, { role: 'user', content: question }]);
     setDraft('');
     setBusy(true);
@@ -95,7 +95,7 @@ export default function HelplinePanel({ entries, setEntries, busy, setBusy, onCl
     try {
       const res = await fetch(HELPLINE_ENDPOINT, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ messages: history }) });
       const data = (await res.json()) as HelplineReply;
-      answer = { role: 'assistant', content: data.reply || OFFLINE, desk: data.desk, failed: !res.ok };
+      answer = { role: 'assistant', content: data.reply || OFFLINE, desk: data.desk, failed: !res.ok, ...(data.proof && { proof: data.proof }) };
     } catch {
       answer = { role: 'assistant', content: OFFLINE, desk: true, failed: true };
     }

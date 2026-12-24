@@ -84,9 +84,36 @@ export function parseMessages(body: unknown): HelplineMessage[] | null {
     const content = typeof m?.content === 'string' ? m.content.trim() : '';
     if (role !== (i % 2 === 0 ? 'user' : 'assistant') || !content) return null;
     if (content.length > (role === 'user' ? MAX_QUESTION_CHARS : MAX_ANSWER_CHARS)) return null;
-    out.push({ role, content });
+    const proof = role === 'assistant' && typeof m?.proof === 'string' && m.proof.length <= 64 ? m.proof : undefined;
+    out.push(proof ? { role, content, proof } : { role, content });
   }
   return out[out.length - 1].role === 'user' ? out : null;
+}
+
+/** Signature on an answer this server wrote. The key is derived from the server secret and never leaves the server. */
+export async function signAnswer(content: string, secret: string): Promise<string> {
+  const enc = new TextEncoder();
+  const key = await crypto.subtle.importKey('raw', enc.encode(`xtsy-helpline-answer:${secret}`), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = new Uint8Array(await crypto.subtle.sign('HMAC', key, enc.encode(content)));
+  return btoa(String.fromCharCode(...sig)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+
+/**
+ * The conversation the model may see: the guest's questions, and only those earlier answers this server
+ * signed. An answer without a valid signature is dropped together with the question it followed, so a
+ * caller cannot put words in the helpline's mouth.
+ */
+export async function trustedHistory(messages: HelplineMessage[], secret: string): Promise<HelplineMessage[]> {
+  const out: HelplineMessage[] = [];
+  for (let i = 0; i + 1 < messages.length; i += 2) {
+    const question = messages[i], answer = messages[i + 1];
+    if (answer.proof && answer.proof === await signAnswer(answer.content, secret)) {
+      out.push({ role: 'user', content: question.content }, { role: 'assistant', content: answer.content });
+    }
+  }
+  const last = messages[messages.length - 1];
+  out.push({ role: 'user', content: last.content });
+  return out;
 }
 
 function sameSite(request: Request): boolean {
@@ -183,7 +210,8 @@ export async function handleHelpline(request: Request): Promise<Response> {
     return desk('You have asked many questions in a short time. Please try again in a few minutes, or reach out to Help desk on WhatsApp directly!', 429);
   }
   try {
-    return json(await askGemini(messages, apiKey));
+    const answer = await askGemini(await trustedHistory(messages, apiKey), apiKey);
+    return json({ ...answer, proof: await signAnswer(answer.reply, apiKey) });
   } catch (error) {
     console.error('[helpline]', error instanceof Error ? error.message : error);
     if (error instanceof GeminiError && error.status === 429) return desk('The helpline is very busy right now. Please try again later, or reach out to Help desk on WhatsApp directly!', 503);
