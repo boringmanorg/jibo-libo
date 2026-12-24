@@ -88,7 +88,7 @@
    "pages": 2,
    "examples": [
     "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
-    "/stays — 179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
+    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    ]
   },
   "aeo:no concise answer paragraph under H1": {
@@ -122,7 +122,7 @@
   "schema:address": {
    "pages": 1,
    "examples": [
-    "/stays/cherrapunji-homestay — House of XTSY 1011, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
+    "/stays/cherrapunji-homestay — House of XTSY, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
    ]
   },
   "location:wrong area": {
