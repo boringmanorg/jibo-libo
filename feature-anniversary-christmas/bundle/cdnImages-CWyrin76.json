@@ -1,18 +1,18 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/cdnImages-DmEKkul1.js",
-      "totalBytes": 180386,
-      "mappedBytes": 180386,
+      "bundleName": ".output/public/assets/cdnImages-CWyrin76.js",
+      "totalBytes": 179570,
+      "mappedBytes": 179570,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "../../../src/data/cdnImageMap.ts": {
-          "size": 12000
+          "size": 11776
         },
         "../../../src/data/optimizedImages.ts": {
-          "size": 28617
+          "size": 28025
         },
         "../../../src/data/pexelsPhotos.ts": {
           "size": 27643

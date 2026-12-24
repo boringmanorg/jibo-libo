@@ -2,11 +2,11 @@
  {
   "route": "/",
   "status": 200,
-  "wallMs": 9234,
-  "ttfb": 155,
-  "fcp": 604,
+  "wallMs": 9389,
+  "ttfb": 158,
+  "fcp": 692,
   "lcp": {
-   "t": 780,
+   "t": 812,
    "size": 85410,
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -15,7 +15,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 604,
+    "t": 692,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -23,7 +23,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 780,
+    "t": 812,
     "size": 85410,
     "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -35,7 +35,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2927,
+    "t": 2954,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",
@@ -56,7 +56,7 @@
     ]
    }
   ],
-  "requests": 84,
+  "requests": 83,
   "byType": {
    "image": {
     "n": 12,
@@ -68,7 +68,7 @@
    },
    "script": {
     "n": 63,
-    "kb": 1291
+    "kb": 1290
    },
    "font": {
     "n": 5,
@@ -77,15 +77,11 @@
    "stylesheet": {
     "n": 2,
     "kb": 173
-   },
-   "other": {
-    "n": 1,
-    "kb": 0
    }
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CPqaO9qP.js",
+    "url": "http://localhost:4174/assets/index-DDv-u0cK.js",
     "type": "script",
     "bytes": 392485,
     "kb": 383
@@ -103,10 +99,10 @@
     "kb": 208
    },
    {
-    "url": "http://localhost:4174/assets/cdnImages-DmEKkul1.js",
+    "url": "http://localhost:4174/assets/cdnImages-CWyrin76.js",
     "type": "script",
-    "bytes": 180386,
-    "kb": 176
+    "bytes": 179570,
+    "kb": 175
    },
    {
     "url": "http://localhost:4174/assets/styles-G0QtSIIU.css",
@@ -115,13 +111,13 @@
     "kb": 164
    },
    {
-    "url": "http://localhost:4174/assets/meghalayaDestinations-Dcuj2ubg.js",
+    "url": "http://localhost:4174/assets/meghalayaDestinations-CO8I3tSx.js",
     "type": "script",
     "bytes": 80307,
     "kb": 78
    },
    {
-    "url": "http://localhost:4174/assets/routes-BIA41LRB.js",
+    "url": "http://localhost:4174/assets/routes-DQbKW7zp.js",
     "type": "script",
     "bytes": 44439,
     "kb": 43
@@ -161,11 +157,11 @@
  {
   "route": "/best-hostel-in-shillong",
   "status": 200,
-  "wallMs": 9017,
-  "ttfb": 316,
-  "fcp": 716,
+  "wallMs": 9108,
+  "ttfb": 315,
+  "fcp": 744,
   "lcp": {
-   "t": 716,
+   "t": 744,
    "size": 98427,
    "url": "",
    "tag": "P",
@@ -174,7 +170,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 716,
+    "t": 744,
     "size": 98427,
     "url": "",
     "tag": "P",
@@ -196,7 +192,7 @@
    },
    "script": {
     "n": 63,
-    "kb": 1415
+    "kb": 1414
    },
    "stylesheet": {
     "n": 2,
@@ -209,7 +205,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CPqaO9qP.js",
+    "url": "http://localhost:4174/assets/index-DDv-u0cK.js",
     "type": "script",
     "bytes": 392485,
     "kb": 383
@@ -227,10 +223,10 @@
     "kb": 194
    },
    {
-    "url": "http://localhost:4174/assets/cdnImages-DmEKkul1.js",
+    "url": "http://localhost:4174/assets/cdnImages-CWyrin76.js",
     "type": "script",
-    "bytes": 180386,
-    "kb": 176
+    "bytes": 179570,
+    "kb": 175
    },
    {
     "url": "http://localhost:4174/assets/styles-G0QtSIIU.css",
@@ -239,13 +235,13 @@
     "kb": 164
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-k-TM2H6-.js",
+    "url": "http://localhost:4174/assets/HomeReviews-BTWrR9Ym.js",
     "type": "script",
     "bytes": 161377,
     "kb": 158
    },
    {
-    "url": "http://localhost:4174/assets/meghalayaDestinations-Dcuj2ubg.js",
+    "url": "http://localhost:4174/assets/meghalayaDestinations-CO8I3tSx.js",
     "type": "script",
     "bytes": 80307,
     "kb": 78
@@ -285,11 +281,11 @@
  {
   "route": "/cheap-hostels-shillong",
   "status": 200,
-  "wallMs": 9176,
-  "ttfb": 309,
-  "fcp": 656,
+  "wallMs": 9192,
+  "ttfb": 313,
+  "fcp": 704,
   "lcp": {
-   "t": 656,
+   "t": 704,
    "size": 58028,
    "url": "",
    "tag": "P",
@@ -298,7 +294,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 656,
+    "t": 704,
     "size": 58028,
     "url": "",
     "tag": "P",
@@ -310,7 +306,7 @@
   "shifts": [
    {
     "v": 0,
-    "t": 2892,
+    "t": 2972,
     "nodes": [
      "LI.flex items-center gap-1.5"
     ],
@@ -322,7 +318,7 @@
     ]
    }
   ],
-  "requests": 76,
+  "requests": 74,
   "byType": {
    "document": {
     "n": 2,
@@ -333,8 +329,8 @@
     "kb": 23
    },
    "script": {
-    "n": 65,
-    "kb": 1418
+    "n": 63,
+    "kb": 1414
    },
    "font": {
     "n": 5,
@@ -347,7 +343,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CPqaO9qP.js",
+    "url": "http://localhost:4174/assets/index-DDv-u0cK.js",
     "type": "script",
     "bytes": 392485,
     "kb": 383
@@ -365,10 +361,10 @@
     "kb": 189
    },
    {
-    "url": "http://localhost:4174/assets/cdnImages-DmEKkul1.js",
+    "url": "http://localhost:4174/assets/cdnImages-CWyrin76.js",
     "type": "script",
-    "bytes": 180386,
-    "kb": 176
+    "bytes": 179570,
+    "kb": 175
    },
    {
     "url": "http://localhost:4174/assets/styles-G0QtSIIU.css",
@@ -377,13 +373,13 @@
     "kb": 164
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-k-TM2H6-.js",
+    "url": "http://localhost:4174/assets/HomeReviews-BTWrR9Ym.js",
     "type": "script",
     "bytes": 161377,
     "kb": 158
    },
    {
-    "url": "http://localhost:4174/assets/meghalayaDestinations-Dcuj2ubg.js",
+    "url": "http://localhost:4174/assets/meghalayaDestinations-CO8I3tSx.js",
     "type": "script",
     "bytes": 80307,
     "kb": 78
@@ -423,11 +419,11 @@
  {
   "route": "/shillong-dormitory",
   "status": 200,
-  "wallMs": 8965,
-  "ttfb": 308,
-  "fcp": 620,
+  "wallMs": 9075,
+  "ttfb": 309,
+  "fcp": 660,
   "lcp": {
-   "t": 620,
+   "t": 660,
    "size": 92364,
    "url": "",
    "tag": "P",
@@ -436,7 +432,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 620,
+    "t": 660,
     "size": 92364,
     "url": "",
     "tag": "P",
@@ -448,7 +444,7 @@
   "shifts": [
    {
     "v": 0.0001,
-    "t": 2670,
+    "t": 2718,
     "nodes": [
      "#text."
     ],
@@ -461,7 +457,7 @@
    },
    {
     "v": 0.0001,
-    "t": 2765,
+    "t": 2835,
     "nodes": [
      "LI.flex items-center gap-1.5"
     ],
@@ -473,7 +469,7 @@
     ]
    }
   ],
-  "requests": 74,
+  "requests": 72,
   "byType": {
    "document": {
     "n": 2,
@@ -485,24 +481,20 @@
    },
    "script": {
     "n": 62,
-    "kb": 1240
+    "kb": 1239
    },
    "font": {
     "n": 4,
-    "kb": 77
+    "kb": 83
    },
    "stylesheet": {
     "n": 2,
-    "kb": 174
-   },
-   "other": {
-    "n": 2,
-    "kb": 0
+    "kb": 173
    }
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CPqaO9qP.js",
+    "url": "http://localhost:4174/assets/index-DDv-u0cK.js",
     "type": "script",
     "bytes": 392485,
     "kb": 383
@@ -514,10 +506,10 @@
     "kb": 214
    },
    {
-    "url": "http://localhost:4174/assets/cdnImages-DmEKkul1.js",
+    "url": "http://localhost:4174/assets/cdnImages-CWyrin76.js",
     "type": "script",
-    "bytes": 180386,
-    "kb": 176
+    "bytes": 179570,
+    "kb": 175
    },
    {
     "url": "http://localhost:4174/assets/styles-G0QtSIIU.css",
@@ -532,7 +524,7 @@
     "kb": 144
    },
    {
-    "url": "http://localhost:4174/assets/meghalayaDestinations-Dcuj2ubg.js",
+    "url": "http://localhost:4174/assets/meghalayaDestinations-CO8I3tSx.js",
     "type": "script",
     "bytes": 80307,
     "kb": 78
@@ -556,6 +548,12 @@
     "kb": 28
    },
    {
+    "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3aZQNVED7rKGKxtqIqX5EUDXx4.woff2",
+    "type": "font",
+    "bytes": 28528,
+    "kb": 28
+   },
+   {
     "url": "http://localhost:4174/assets/utils-D0T3A-kS.js",
     "type": "script",
     "bytes": 27564,
@@ -566,23 +564,17 @@
     "type": "font",
     "bytes": 24836,
     "kb": 24
-   },
-   {
-    "url": "https://fonts.gstatic.com/l/font?kit=Qw38ZQNVED7rKGKxtqIqX5E-AVSJrOCfjY46_GbQPspJ3txw4lvBEJKhGu_T7fE&skey=22ddf758bcf1d5cd&v=v34",
-    "type": "font",
-    "bytes": 22668,
-    "kb": 22
    }
   ]
  },
  {
   "route": "/xtsy-270",
   "status": 200,
-  "wallMs": 10860,
-  "ttfb": 309,
-  "fcp": 652,
+  "wallMs": 10920,
+  "ttfb": 308,
+  "fcp": 692,
   "lcp": {
-   "t": 652,
+   "t": 692,
    "size": 46170,
    "url": "",
    "tag": "H1",
@@ -591,7 +583,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 652,
+    "t": 692,
     "size": 46170,
     "url": "",
     "tag": "H1",
@@ -603,7 +595,7 @@
   "shifts": [
    {
     "v": 0.2278,
-    "t": 3242,
+    "t": 3271,
     "nodes": [
      "DIV.overflow-hidden relative mt-4 h-[280px] w-full sm:h-[580px]",
      "#text.",
@@ -628,7 +620,7 @@
    },
    {
     "v": 0.006,
-    "t": 3752,
+    "t": 3762,
     "nodes": [
      "#text.",
      "DIV.xt-in xt-d2 flex items-end gap-4",
@@ -658,7 +650,7 @@
    },
    "script": {
     "n": 73,
-    "kb": 1482
+    "kb": 1481
    },
    "font": {
     "n": 5,
@@ -671,7 +663,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CPqaO9qP.js",
+    "url": "http://localhost:4174/assets/index-DDv-u0cK.js",
     "type": "script",
     "bytes": 392485,
     "kb": 383
@@ -683,10 +675,10 @@
     "kb": 214
    },
    {
-    "url": "http://localhost:4174/assets/cdnImages-DmEKkul1.js",
+    "url": "http://localhost:4174/assets/cdnImages-CWyrin76.js",
     "type": "script",
-    "bytes": 180386,
-    "kb": 176
+    "bytes": 179570,
+    "kb": 175
    },
    {
     "url": "http://localhost:4174/stays/experience-by-xtsy",
@@ -701,13 +693,13 @@
     "kb": 164
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-k-TM2H6-.js",
+    "url": "http://localhost:4174/assets/HomeReviews-BTWrR9Ym.js",
     "type": "script",
     "bytes": 161377,
     "kb": 158
    },
    {
-    "url": "http://localhost:4174/assets/meghalayaDestinations-Dcuj2ubg.js",
+    "url": "http://localhost:4174/assets/meghalayaDestinations-CO8I3tSx.js",
     "type": "script",
     "bytes": 80307,
     "kb": 78
@@ -747,11 +739,11 @@
  {
   "route": "https://xtsy.one/",
   "status": 200,
-  "wallMs": 9837,
-  "ttfb": 215,
-  "fcp": 676,
+  "wallMs": 9813,
+  "ttfb": 209,
+  "fcp": 716,
   "lcp": {
-   "t": 2356,
+   "t": 2404,
    "size": 85410,
    "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -760,7 +752,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 676,
+    "t": 716,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -768,7 +760,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 2356,
+    "t": 2404,
     "size": 85410,
     "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -780,7 +772,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2307,
+    "t": 2351,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",
@@ -801,19 +793,19 @@
     ]
    }
   ],
-  "requests": 84,
+  "requests": 83,
   "byType": {
    "document": {
     "n": 1,
     "kb": 208
    },
-   "script": {
-    "n": 62,
-    "kb": 1316
-   },
    "image": {
     "n": 12,
     "kb": 93
+   },
+   "script": {
+    "n": 62,
+    "kb": 1316
    },
    "font": {
     "n": 5,
@@ -826,10 +818,6 @@
    "stylesheet": {
     "n": 2,
     "kb": 171
-   },
-   "other": {
-    "n": 1,
-    "kb": 0
    }
   },
   "biggest": [
