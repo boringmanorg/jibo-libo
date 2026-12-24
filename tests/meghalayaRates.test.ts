@@ -9,7 +9,7 @@ import { PAGE_FAQS } from '@/data/pageFaqs';
 
 describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
   it('keeps the owner-set rates', () => {
-    expect(RATES).toEqual({ cabPerDay: 4000, shillongRoom: 2600, shillongBed: 550, sohraRoom: 2600, jowaiRoom: 2600, jowaiRoomWithBreakfast: 2900, campTent: 1400, nongriatPerPerson: 1400, rootBridgeGuideOneWay: 800, guwahatiRoom: 2600, guwahatiRoomWithBreakfast: 2900, guwahatiBed: 500, suite: 5400, suiteWithBreakfast: 6000 });
+    expect(RATES).toEqual({ cabPerDay: 4000, shillongRoom: 2600, shillongBed: 550, sohraRoom: 2600, jowaiRoom: 2600, jowaiRoomWithBreakfast: 2900, campTent: 1400, nongriatPerPerson: 1400, rootBridgeGuideOneWay: 800, guwahatiRoom: 2600, guwahatiRoomWithBreakfast: 2900, guwahatiBed: 500, kazirangaRoom: 3600, kazirangaCabPerDay: 5500, kazirangaSafari: 2500, suite: 5400, suiteWithBreakfast: 6000 });
     expect(MIN_GUESTS).toBe(4);
   });
 
@@ -18,12 +18,12 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
       '2d': [3300, 2550], '3d': [5600, 4100], '3d-dawki': [5000, 4250], '5d': [10200, 7200],
       '6d-shillong': [12500, 8750], '6d-circuit': [11900, 9650], '7d': [14200, 11950],
       'krang-suri': [3300, 3300], 'phe-phe': [5600, 4850], waterfalls: [5600, 5600], khaddum: [9175, 7675],
-      'double-decker': [10700, 9200], biodiversity: [16800, 13700],
+      'double-decker': [10700, 9200], biodiversity: [16800, 13700], kaziranga: [20475, 16625],
     });
   });
 
   it('prices each package on the nights its itinerary really has', () => {
-    const priced = SIGNATURE_PACKAGES.filter((p) => p.dormPricePerPerson);
+    const priced = SIGNATURE_PACKAGES.filter((p) => p.dormPricePerPerson && p.region === 'Meghalaya');
     expect(priced.length).toBeGreaterThanOrEqual(4);
     for (const p of priced) {
       const nights = (getPackageItinerary(p.slug) ?? []).map((d) => d.overnight ?? '');
@@ -93,5 +93,12 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
     const dawki = JSON.stringify(ALL_SEO_PAGES.find((p) => p.slug === 'dawki-tour-package'));
     expect(dawki).toContain(`₹${((2 * RATES.cabPerDay + 2 * RATES.campTent) / MIN_GUESTS).toLocaleString('en-IN')} per person for 4 guests`);
     expect(dawki).not.toMatch(/bed space|₹(699|700|1,999)\b/i);
+  });
+
+  it('prices the Kaziranga tour on the nights and safaris in its plan', () => {
+    const plan = getPackageItinerary('7n-guwahati-shillong-kaziranga-tour')!;
+    const count = (re: RegExp) => plan.filter((d) => re.test(d.overnight ?? '')).length;
+    expect([plan.length, count(/^Guwahati/), count(/^Shillong/), count(/^Kaziranga/)]).toEqual([8, 2, 3, 2]);
+    expect(JSON.stringify(plan).match(/safari[^"]*\(included\)/g)).toHaveLength(2);
   });
 });
