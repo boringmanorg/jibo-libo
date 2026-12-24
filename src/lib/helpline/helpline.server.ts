@@ -1,18 +1,26 @@
 /**
- * XTSY AI Helpline (owner, 23 Dec 2026): answers guests' questions from the site's own information with
- * Claude. It never books, holds or changes anything and stores no messages. Off until ANTHROPIC_API_KEY
- * is set as a server secret; until then, and on any failure, guests are pointed to the WhatsApp desk.
+ * XTSY AI Helpline (owner, 23 Dec 2026; on Gemini since 24 Dec 2026): answers guests' questions from the
+ * site's own information with Google Gemini. It never books, holds or changes anything and stores no
+ * messages. Off until GEMINI_API_KEY is set as a server secret; until then, and on any failure, guests are
+ * pointed to the WhatsApp desk.
  */
 import { DESK_MESSAGE, MAX_HISTORY, MAX_QUESTION_CHARS, type HelplineMessage, type HelplineReply } from './shared';
 
-const API_URL = 'https://api.anthropic.com/v1/messages';
-export const HELPLINE_MODEL = 'claude-opus-5-6';
+const API_URL = 'https://generativelanguage.googleapis.com/v1beta/models';
+/** Tried in order. Each has its own free daily limit, so the second takes over when the first is used up or down. */
+export const HELPLINE_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'];
+/**
+ * Google's terms allow only a paid key for visitors in the EEA, Switzerland and the UK. They get the WhatsApp
+ * desk unless GEMINI_BILLING is "paid" (set it once billing is on for the key's Google project).
+ */
+const PAID_ONLY = new Set('AT BE BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT NL NO PL PT RO SK SI ES SE CH GB'.split(' '));
 /** The model writes this when the site has no answer; it becomes the owner's wording and the WhatsApp button. */
 const DESK_TAG = '[[HELPDESK]]';
 const MAX_BODY_BYTES = 24_000;
 const MAX_ANSWER_CHARS = 4_000;
 const MAX_SEARCH_ROUNDS = 2;
 const TIME_LIMIT_MS = 40_000;
+const REGION_MESSAGE = 'The AI helpline is not available in your region yet. Kindly reach out to Help desk on WhatsApp directly!';
 
 const INSTRUCTIONS = `You are the XTSY AI Helpline, the chat assistant on xtsy.one. You answer guests' questions about XTSY: the hostel, the glass suite, the camp, the stay named "House of XTSY, Sohra", TAB Bistro, tours, rentals, policies, and travel in the places the site covers.
 
@@ -41,11 +49,11 @@ When you cannot help
 
 XTSY INFORMATION`;
 
-const TOOLS = [{
+const TOOLS = [{ functionDeclarations: [{
   name: 'search_site',
   description: 'Search the guides, destinations and tour plans on xtsy.one and return extracts of the best matching pages.',
-  input_schema: { type: 'object', properties: { query: { type: 'string', description: 'Short English keywords, e.g. "Dawki boating best months"' } }, required: ['query'] },
-}];
+  parameters: { type: 'object', properties: { query: { type: 'string', description: 'Short English keywords, e.g. "Dawki boating best months"' } }, required: ['query'] },
+}] }];
 
 // ---------- Request checks ----------
 
@@ -54,7 +62,7 @@ const PER_VISITOR = 15;
 const PER_SERVER = 200;
 const visits = new Map<string, number[]>();
 
-/** Simple brake on repeated use, per server instance. The hard cost cap is the spend limit in the Claude Console. */
+/** Simple brake on repeated use, per server instance. A free key has no cost; for a paid key, set a spend cap in Google AI Studio. */
 export function overLimit(visitor: string, now = Date.now()): boolean {
   for (const [k, times] of visits) if (times[times.length - 1] < now - WINDOW_MS) visits.delete(k);
   const recent = (key: string) => (visits.get(key) ?? []).filter((t) => t > now - WINDOW_MS);
@@ -100,47 +108,60 @@ export function toReply(text: string): HelplineReply {
   return reply ? { reply: reply.slice(0, MAX_ANSWER_CHARS), desk } : { reply: DESK_MESSAGE, desk: true };
 }
 
-type Block = { type: string; text?: string; id?: string; name?: string; input?: { query?: unknown } };
-type ApiMessage = { role: 'user' | 'assistant'; content: unknown };
+type Part = { text?: string; thought?: boolean; functionCall?: { id?: string; name: string; args?: { query?: unknown } } };
+type Content = { role: string; parts: unknown[] };
+type Answer = { candidates?: { content?: { role?: string; parts?: Part[] } }[] };
 
-async function askClaude(history: HelplineMessage[], apiKey: string): Promise<HelplineReply> {
+class GeminiError extends Error {
+  constructor(public status: number, text: string) { super(`Gemini API answered ${status}: ${text.slice(0, 300)}`); }
+}
+
+async function askModel(model: string, history: HelplineMessage[], apiKey: string, signal: AbortSignal): Promise<HelplineReply> {
   const { coreKnowledge, searchSite, todayNote } = await import('./knowledge.server');
-  const messages: ApiMessage[] = [...history];
-  const signal = AbortSignal.timeout(TIME_LIMIT_MS);
+  const contents: Content[] = history.map((m) => ({ role: m.role === 'user' ? 'user' : 'model', parts: [{ text: m.content }] }));
 
   for (let round = 0; ; round++) {
-    const res = await fetch(API_URL, {
+    const res = await fetch(`${API_URL}/${model}:generateContent`, {
       method: 'POST',
       signal,
-      headers: { 'content-type': 'application/json', 'x-api-key': apiKey, 'anthropic-version': '2023-06-01' },
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
       body: JSON.stringify({
-        model: HELPLINE_MODEL,
-        max_tokens: 3000,
-        output_config: { effort: 'low' },
-        system: [
-          // Identical for every question, so repeat questions read it from the cache at a fraction of the price.
-          { type: 'text', text: `${INSTRUCTIONS}\n\n${coreKnowledge()}`, cache_control: { type: 'ephemeral' } },
-          { type: 'text', text: todayNote() },
-        ],
+        systemInstruction: { parts: [{ text: `${INSTRUCTIONS}\n\n${coreKnowledge()}\n\n${todayNote()}` }] },
+        contents,
         tools: TOOLS,
-        tool_choice: { type: round < MAX_SEARCH_ROUNDS ? 'auto' : 'none' },
-        messages,
+        toolConfig: { functionCallingConfig: { mode: round < MAX_SEARCH_ROUNDS ? 'AUTO' : 'NONE' } },
+        generationConfig: { maxOutputTokens: 3000, thinkingConfig: { thinkingLevel: 'low' } },
       }),
     });
-    if (!res.ok) throw new Error(`Claude API answered ${res.status}: ${(await res.text()).slice(0, 300)}`);
-    const data = (await res.json()) as { stop_reason: string; content: Block[] };
-
-    const searches = data.content.filter((b) => b.type === 'tool_use');
-    if (data.stop_reason === 'tool_use' && searches.length) {
-      messages.push({ role: 'assistant', content: data.content }, {
+    if (!res.ok) throw new GeminiError(res.status, await res.text());
+    // A blocked question has no candidate; toReply('') then gives the Help desk message.
+    const content = ((await res.json()) as Answer).candidates?.[0]?.content;
+    const parts = content?.parts ?? [];
+    const calls = parts.flatMap((p) => (p.functionCall ? [p.functionCall] : []));
+    if (calls.length && round < MAX_SEARCH_ROUNDS) {
+      // The model's turn goes back untouched: Gemini rejects the request if its thoughtSignature is missing.
+      contents.push({ role: 'model', parts }, {
         role: 'user',
-        content: searches.map((b) => ({ type: 'tool_result', tool_use_id: b.id, content: searchSite(String(b.input?.query ?? '').slice(0, 200)) })),
+        parts: calls.map((c) => ({ functionResponse: { ...(c.id && { id: c.id }), name: c.name, response: { result: searchSite(String(c.args?.query ?? '').slice(0, 200)) } } })),
       });
       continue;
     }
-    if (data.stop_reason === 'refusal') return { reply: DESK_MESSAGE, desk: true };
-    return toReply(data.content.filter((b) => b.type === 'text').map((b) => b.text ?? '').join('\n'));
+    return toReply(parts.filter((p) => !p.thought).map((p) => p.text ?? '').join(''));
   }
+}
+
+async function askGemini(history: HelplineMessage[], apiKey: string): Promise<HelplineReply> {
+  const signal = AbortSignal.timeout(TIME_LIMIT_MS);
+  for (const [i, model] of HELPLINE_MODELS.entries()) {
+    try {
+      return await askModel(model, history, apiKey, signal);
+    } catch (error) {
+      const tryNext = error instanceof GeminiError && (error.status === 404 || error.status === 429 || error.status >= 500);
+      if (!tryNext || i === HELPLINE_MODELS.length - 1) throw error;
+      console.warn('[helpline]', error.message);
+    }
+  }
+  throw new Error('No Gemini model is configured');
 }
 
 const json = (body: HelplineReply, status = 200) =>
@@ -154,16 +175,18 @@ export async function handleHelpline(request: Request): Promise<Response> {
   if (text.length <= MAX_BODY_BYTES) { try { messages = parseMessages(JSON.parse(text)); } catch { /* answered below */ } }
   if (!messages) return desk(DESK_MESSAGE, 400);
 
-  const apiKey = process.env.ANTHROPIC_API_KEY;
+  const apiKey = process.env.GEMINI_API_KEY;
   const unavailable = 'The helpline is not available right now. Kindly reach out to Help desk on WhatsApp directly!';
   if (!apiKey) return desk(unavailable, 503);
+  if (process.env.GEMINI_BILLING !== 'paid' && PAID_ONLY.has(request.headers.get('cf-ipcountry') ?? '')) return desk(REGION_MESSAGE, 200);
   if (overLimit(request.headers.get('cf-connecting-ip') ?? 'unknown')) {
     return desk('You have asked many questions in a short time. Please try again in a few minutes, or reach out to Help desk on WhatsApp directly!', 429);
   }
   try {
-    return json(await askClaude(messages, apiKey));
+    return json(await askGemini(messages, apiKey));
   } catch (error) {
     console.error('[helpline]', error instanceof Error ? error.message : error);
+    if (error instanceof GeminiError && error.status === 429) return desk('The helpline is very busy right now. Please try again later, or reach out to Help desk on WhatsApp directly!', 503);
     return desk(unavailable, 502);
   }
 }

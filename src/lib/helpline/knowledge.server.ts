@@ -121,7 +121,6 @@ ${menuSections.map((s) => s.categories.map((c) => `${s.label} / ${c.title}: ${c.
     `# TOURS
 Fixed-price packages, per person:
 ${list(SIGNATURE_PACKAGES.map((p) => `${p.title}: ${inr(p.pricePerPerson)} per person, ${p.duration}${p.minGroup ? `, minimum ${p.minGroup} guests` : ''}, pickup and drop ${p.pickupDrop}. https://xtsy.one/tours/${p.slug}`))}
-XTSY runs no group tours or join-in departures, on Saturdays or any other day. Every trip is private to the guest's own group.
 Other trips:
 ${list(getAllTours().map((t) => `${t.title}: ${t.price}, ${t.duration}, ${t.location}. https://xtsy.one/tours/${tourSlug(t.title)}`))}
 Coverage: Northeast India, Tamil Nadu and Kerala in India; Nepal and Bhutan abroad. Tours are confirmed by the Help desk on WhatsApp and are non-refundable once confirmed.`,
@@ -142,8 +141,10 @@ ${faqs(siteFaqs)}`,
 
 /** Facts that change by the day, kept out of the cached text. */
 export function todayNote(now = new Date()): string {
-  const today = now.toLocaleDateString('en-IN', { timeZone: 'Asia/Kolkata', weekday: 'long', day: 'numeric', month: 'short', year: 'numeric' });
-  return `Today is ${today} in India.`;
+  const today = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', year: 'numeric',
+  }).format(now);
+  return `Today is ${today} in India. Private trip dates and availability are confirmed by the Help desk; there are no join-in group departures.`;
 }
 
 // ---------- Search over the rest of the site (guides, destinations, tour plans) ----------

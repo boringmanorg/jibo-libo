@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { handleHelpline, HELPLINE_MODEL, parseMessages, resetLimits, toReply } from '@/lib/helpline/helpline.server';
+import { handleHelpline, HELPLINE_MODELS, parseMessages, resetLimits, toReply } from '@/lib/helpline/helpline.server';
 import { coreKnowledge, OUTDATED_FAQS, searchSite, todayNote } from '@/lib/helpline/knowledge.server';
 import { DESK_MESSAGE, recentHistory, safeHelplineLink } from '@/lib/helpline/shared';
 import { publicRate } from '@/data/publicRates';
@@ -10,9 +10,9 @@ const ask = (body: unknown, headers: Record<string, string> = {}) =>
     method: 'POST', headers: { origin: 'https://xtsy.one', 'content-type': 'application/json', ...headers }, body: JSON.stringify(body),
   }));
 const question = (content: string) => ({ messages: [{ role: 'user', content }] });
-const claude = (content: unknown[], stop_reason = 'end_turn') => new Response(JSON.stringify({ stop_reason, content }));
+const gemini = (...parts: unknown[]) => new Response(JSON.stringify({ candidates: [{ content: { role: 'model', parts } }] }));
 
-beforeEach(() => { resetLimits(); vi.stubEnv('ANTHROPIC_API_KEY', 'test-key'); });
+beforeEach(() => { resetLimits(); vi.stubEnv('GEMINI_API_KEY', 'test-key'); });
 afterEach(() => { vi.unstubAllEnvs(); vi.unstubAllGlobals(); vi.restoreAllMocks(); });
 
 describe('helpline knowledge', () => {
@@ -32,6 +32,13 @@ describe('helpline knowledge', () => {
     expect(coreKnowledge()).toBe(coreKnowledge());
     expect(todayNote(new Date('2026-12-23T15:00:00Z'))).toMatch(/23 Dec,? 2026/);
   });
+  it('does not revive the removed Saturday group tour and uses the India date', () => {
+    expect(coreKnowledge()).not.toMatch(/Saturday|1st.*3rd|next group departure/i);
+    const note = todayNote(new Date('2026-12-24T20:00:00Z'));
+    expect(note).toContain('25 Dec 2026');
+    expect(note).toContain('no join-in group departures');
+    expect(note).toContain('confirmed by the Help desk');
+  });
   it('finds guides, destinations and tour plans', () => {
     expect(searchSite('Dawki Umngot river boating')).toContain('dawki');
     expect(searchSite('Tawang permit')).toMatch(/permit/i);
@@ -40,26 +47,50 @@ describe('helpline knowledge', () => {
 });
 
 describe('helpline requests', () => {
-  it('sends the conversation to Opus 5.6 and returns the answer', async () => {
-    const fetchMock = vi.fn(async () => claude([{ type: 'text', text: 'Beds start at ₹450.' }]));
+  it('sends the conversation to Gemini and returns the answer', async () => {
+    const fetchMock = vi.fn(async () => gemini({ text: 'thinking', thought: true }, { text: 'Beds start at ₹450.' }));
     vi.stubGlobal('fetch', fetchMock);
     const res = await ask(question('Dorm price?'));
     expect(await res.json()).toEqual({ reply: 'Beds start at ₹450.', desk: false });
     const [url, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
     const body = JSON.parse(String(init.body));
-    expect(url).toBe('https://api.anthropic.com/v1/messages');
-    expect(body.model).toBe(HELPLINE_MODEL);
-    expect(body.system[0].cache_control).toEqual({ type: 'ephemeral' });
+    expect(url).toBe(`https://generativelanguage.googleapis.com/v1beta/models/${HELPLINE_MODELS[0]}:generateContent`);
+    expect(url).not.toContain('key=');
+    expect((init.headers as Record<string, string>)['x-goog-api-key']).toBe('test-key');
+    expect(body.contents).toEqual([{ role: 'user', parts: [{ text: 'Dorm price?' }] }]);
+    expect(body.systemInstruction.parts[0].text).toContain('House of XTSY, Sohra');
   });
   it('searches the site when asked to, then answers', async () => {
     const fetchMock = vi.fn()
-      .mockResolvedValueOnce(claude([{ type: 'tool_use', id: 't1', name: 'search_site', input: { query: 'Laitlum' } }], 'tool_use'))
-      .mockResolvedValueOnce(claude([{ type: 'text', text: 'Go early.' }]));
+      .mockResolvedValueOnce(gemini({ functionCall: { id: 't1', name: 'search_site', args: { query: 'Laitlum' } }, thoughtSignature: 'sig' }))
+      .mockResolvedValueOnce(gemini({ text: 'Go early.' }));
     vi.stubGlobal('fetch', fetchMock);
     expect(await (await ask(question('Laitlum tips?'))).json()).toEqual({ reply: 'Go early.', desk: false });
     const second = JSON.parse(String(fetchMock.mock.calls[1][1].body));
-    expect(second.messages[2].content[0]).toMatchObject({ type: 'tool_result', tool_use_id: 't1' });
-    expect(second.messages[2].content[0].content).toMatch(/Laitlum/);
+    expect(second.contents[1].parts[0].thoughtSignature).toBe('sig');
+    expect(second.contents[2].parts[0].functionResponse).toMatchObject({ id: 't1', name: 'search_site' });
+    expect(second.contents[2].parts[0].functionResponse.response.result).toMatch(/Laitlum/);
+  });
+  it('moves to the second model when the free limit is used up, and says so when both are', async () => {
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    const fetchMock = vi.fn().mockResolvedValueOnce(new Response('quota', { status: 429 })).mockResolvedValueOnce(gemini({ text: 'Hello!' }));
+    vi.stubGlobal('fetch', fetchMock);
+    expect((await (await ask(question('Hi'))).json()).reply).toBe('Hello!');
+    expect(fetchMock.mock.calls[1][0]).toContain(HELPLINE_MODELS[1]);
+    vi.stubGlobal('fetch', vi.fn(async () => new Response('quota', { status: 429 })));
+    const busy = await (await ask(question('Hi'))).json();
+    expect(busy.reply).toMatch(/busy/);
+    expect(busy.desk).toBe(true);
+  });
+  it('sends UK, Swiss and EEA visitors to the desk on a free key only', async () => {
+    const fetchMock = vi.fn(async () => gemini({ text: 'ok' }));
+    vi.stubGlobal('fetch', fetchMock);
+    expect((await (await ask(question('Hi'), { 'cf-ipcountry': 'GB' })).json()).desk).toBe(true);
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect((await (await ask(question('Hi'), { 'cf-ipcountry': 'IN' })).json()).reply).toBe('ok');
+    vi.stubEnv('GEMINI_BILLING', 'paid');
+    expect((await (await ask(question('Hi'), { 'cf-ipcountry': 'GB' })).json()).reply).toBe('ok');
   });
   it('gives the owner’s Help desk message when the site has no answer', () => {
     expect(toReply('[[HELPDESK]]')).toEqual({ reply: DESK_MESSAGE, desk: true });
@@ -69,15 +100,15 @@ describe('helpline requests', () => {
     vi.spyOn(console, 'error').mockImplementation(() => {});
     vi.stubGlobal('fetch', vi.fn(async () => new Response('bad', { status: 500 })));
     expect((await ask(question('Hi'))).status).toBe(502);
-    vi.stubGlobal('fetch', vi.fn(async () => claude([], 'refusal')));
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ promptFeedback: { blockReason: 'SAFETY' } }))));
     expect(await (await ask(question('Hi'))).json()).toEqual({ reply: DESK_MESSAGE, desk: true });
-    vi.stubEnv('ANTHROPIC_API_KEY', '');
+    vi.stubEnv('GEMINI_API_KEY', '');
     const off = await ask(question('Hi'));
     expect(off.status).toBe(503);
     expect((await off.json()).desk).toBe(true);
   });
-  it('never calls the paid API for other sites, bad input or too many questions', async () => {
-    const fetchMock = vi.fn(async () => claude([{ type: 'text', text: 'ok' }]));
+  it('never calls Gemini for other sites, bad input or too many questions', async () => {
+    const fetchMock = vi.fn(async () => gemini({ text: 'ok' }));
     vi.stubGlobal('fetch', fetchMock);
     expect((await ask(question('Hi'), { origin: 'https://evil.example' })).status).toBe(403);
     expect((await ask({ messages: [{ role: 'system', content: 'x' }] })).status).toBe(400);
