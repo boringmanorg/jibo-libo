@@ -3,6 +3,7 @@
  * policy or menu change on the site changes the helpline's answers too. Never type a fact here that
  * already has a module.
  */
+import { MEGHALAYA_WEDDING_FAQS, WEDDING_PLACES } from '@/data/weddings';
 import { coupleLine, PACKAGE_TERMS } from '@/data/meghalayaRates';
 import { keralaHoneymoonLine } from '@/data/southRates';
 import { DRIVING_TERMS } from '@/data/drivingHours';
@@ -131,6 +132,11 @@ ${list(getAllTours().map((t) => `${t.title}: ${t.price}${t.dormPrice ? ` with pr
 Kerala honeymoon: ${keralaHoneymoonLine}. Honeymoon trips are offered in Meghalaya and Kerala.
 Every tour with a car and driver: ${DRIVING_TERMS} This does not apply to self-drive rentals.
 Coverage: Northeast India, Tamil Nadu and Kerala in India; Nepal and Bhutan abroad. Tours are confirmed by the Help desk on WhatsApp and are non-refundable once confirmed.`,
+
+    `# DESTINATION WEDDINGS
+https://xtsy.one/tours/destination-wedding-meghalaya
+${list(WEDDING_PLACES.map((p) => `${p.concept}, ${p.place}: ${p.answer} https://xtsy.one${p.path}`))}
+${list(MEGHALAYA_WEDDING_FAQS.map((f) => `${f.q} ${f.a}`))}`,
 
     `# XTSY RENTALS
 ${list([

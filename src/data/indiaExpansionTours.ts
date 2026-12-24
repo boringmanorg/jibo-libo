@@ -12,8 +12,8 @@
  *   (see sortToursForDisplay in travelData.ts).
  */
 import type { TourPackage, ItineraryDay } from './travelData';
-import { rupees } from './meghalayaRates';
-import { HONEYMOON_EXCLUSIONS, HONEYMOON_INCLUSIONS, KERALA_HONEYMOON, KERALA_HONEYMOON_ID, keralaHoneymoonLine, SOUTH_EXCLUSIONS, SOUTH_INCLUSIONS, SOUTH_PLANS, southPrice } from './southRates';
+import { interstatePrice, rupees } from './meghalayaRates';
+import { HONEYMOON_EXCLUSIONS, HONEYMOON_INCLUSIONS, INTERSTATE_SOUTH, KERALA_HONEYMOON, KERALA_HONEYMOON_ID, keralaHoneymoonLine, SOUTH_EXCLUSIONS, SOUTH_INCLUSIONS, SOUTH_PLANS, southPrice } from './southRates';
 
 const ON_REQUEST = 'On request';
 
@@ -616,7 +616,7 @@ function withSouthPrice(tour: TourPackage): TourPackage {
   const plan = SOUTH_PLANS[tour.id];
   const forTwo = tour.id === KERALA_HONEYMOON_ID;
   if (!plan && !forTwo) return tour;
-  const price = forTwo ? rupees(KERALA_HONEYMOON.from / 2) : rupees(southPrice(plan.days));
+  const price = forTwo ? rupees(KERALA_HONEYMOON.from / 2) : rupees(INTERSTATE_SOUTH.has(tour.id) ? interstatePrice(southPrice(plan.days)) : southPrice(plan.days));
   const cost = forTwo
     ? `${keralaHoneymoonLine}. That covers the car, four room nights and the houseboat night. Other meals are extra.`
     : `${price} per person for 4 guests, the minimum for this tour. That covers the car, driver and a private room for two each night. Meals are extra. For a different number of guests, ask the desk for a quote.`;

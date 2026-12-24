@@ -60,7 +60,7 @@ const MENU_GROUPS = [
     links: [
       { to: '/tab-bistro', label: 'TAB Bistro' },
       { to: '/tab-bistro/catering', label: 'Catering' },
-      { to: '/tours/destination-wedding-shillong', label: 'Destination weddings' },
+      { to: '/tours/destination-wedding-meghalaya', label: 'Meghalaya weddings' },
       { to: '/about/merch', label: 'XTSY merch' },
       { to: '/about', label: 'About us' },
       { to: '/about/faq', label: 'FAQs' },

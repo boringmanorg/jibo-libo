@@ -27,6 +27,9 @@ export const SOUTH_PLANS: Record<number, { days: number; from: string }> = {
   104: { days: 6, from: 'Chennai; ends in Thoothukudi or Madurai' },
 };
 
+/** Tours that cross from one state into another, which carry the 15% interstate rise (owner, 25 Dec 2026). */
+export const INTERSTATE_SOUTH = new Set([100]);
+
 /** Per person for 4 guests: one car and two rooms. */
 export const southPrice = (days: number) => (days * SOUTH_RATES.cabPerDay + (days - 1) * 2 * SOUTH_RATES.room) / MIN_GUESTS;
 
