@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-kD_fFTdG.js",
-      "totalBytes": 392025,
-      "mappedBytes": 374998,
-      "unmappedBytes": 16937,
+      "bundleName": ".output/public/assets/index-BkoNgzDx.js",
+      "totalBytes": 392531,
+      "mappedBytes": 375427,
+      "unmappedBytes": 17014,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 12888
+          "size": 13021
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -291,16 +291,16 @@
           "size": 2542
         },
         "../../../src/components/consent/ConsentModal.tsx": {
-          "size": 4120
+          "size": 4414
         },
         "../../../src/components/DeferredFloatingWhatsApp.tsx": {
-          "size": 656
+          "size": 657
         },
         "../../../src/booking/zimmerstackBooking.ts": {
           "size": 1613
         },
         "../../../src/components/BookingPolicyGate.tsx": {
-          "size": 1069
+          "size": 1071
         },
         "../../../src/data/seoGoneSlugs.ts": {
           "size": 79
@@ -363,7 +363,7 @@
           "size": 486
         },
         "../../../src/components/debug/OptionalConsentDebugPanel.tsx": {
-          "size": 555
+          "size": 554
         },
         "../../../src/hooks/useSheetDoorbell.ts": {
           "size": 76
@@ -687,7 +687,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 16937
+          "size": 17014
         },
         "[EOLs]": {
           "size": 90

@@ -51,8 +51,8 @@
     "/tours/shillong-tour-package — ₹4100 — \"ook the 3-day Shillong tour ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong . Includes your \"",
     "/tours/shillong-tour-package — ₹4100 — \" The 3-day Shillong tour is ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. The 5-day tour \"",
     "/tours/dawki-crystal-waters-winter-escape — ₹4250 — \" tour in Meghalaya priced at ₹5,000 per person with private rooms, or ₹4,250 with dorm beds on the Shillong nights (mini\"",
-    "/tours/phe-phe-moopun-waterfalls-adventure — ₹4850 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,850 with dorm beds on the Shillong nights (mini\"",
     "/tours/shillong-winter-cultural-sojourn — ₹4100 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,100 with dorm beds on the Shillong nights (mini\"",
+    "/tours/phe-phe-moopun-waterfalls-adventure — ₹4850 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,850 with dorm beds on the Shillong nights (mini\"",
     "/guides/meghalaya-tour-package-3-days — ₹4100 — \"nd trek guide fees Pricing ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Prices are per \"",
     "/guides/shillong-tour-package-2-days — ₹2550 — \" → Departure Package Price ₹3,300 per person with private rooms, or ₹2,550 with dorm beds in Shillong. It includes one\"",
     "/guides/shillong-tour-package-2-days — ₹4100 — \"and Mawphlang Sacred Forest: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Can XTSY help \"",
@@ -63,8 +63,8 @@
    "pages": 5,
    "examples": [
     "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
-    "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
     "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
+    "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
     "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
     "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?"
    ]
@@ -72,16 +72,9 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/privacy-policy — ",
     "/about/terms-of-service — ",
+    "/about/privacy-policy — ",
     "/expeditions — "
-   ]
-  },
-  "placeholder:coming soon": {
-   "pages": 2,
-   "examples": [
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "seo:description > 160 chars": {
@@ -96,6 +89,13 @@
    "examples": [
     "/tours/xtsy-rentals — 83",
     "/stays/best-hostel-in-shillong — 112"
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "seo:title > 60 chars": {
