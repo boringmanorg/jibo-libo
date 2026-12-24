@@ -7,12 +7,12 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import { Check, Star, Calendar, Users, MapPin } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
-import { PACKAGE_TERMS, planPrice, priceLine, rupees } from '@/data/meghalayaRates';
+import { couplePrice, PACKAGE_TERMS, planPrice, priceLine, rupees } from '@/data/meghalayaRates';
 import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
 
 const plan = (id: Parameters<typeof planPrice>[0], title: string, duration: string, highlights: string[], tag: string, to?: string) => {
   const p = planPrice(id);
-  return { title, duration, highlights, tag, to, price: rupees(p.room), unit: 'per person, private rooms', dorm: rupees(p.dorm) as string | undefined };
+  return { title, duration, highlights, tag, to, price: rupees(p.room), unit: 'per person, private rooms', dorm: rupees(p.dorm) as string | undefined, suite: undefined as string | undefined };
 };
 
 const packages = [
@@ -21,9 +21,9 @@ const packages = [
   plan('6d-circuit', '6-Day Meghalaya Circuit', '6 Days / 5 Nights', ['3 nights in New Shillong', '1 night in Cherrapunji', '1 night in a riverside tent at Shnonpedeng', 'Laitlum and Mawlynnong'], 'Stay along the way', '/tours/5n-6d-meghalaya-holiday-package'),
   plan('7d', '7-Day Meghalaya with the Root Bridge Trek', '7 Days / 6 Nights', ['Double-decker root bridge trek', '3 nights in New Shillong, 2 in Cherrapunji', '1 night in a riverside tent at Shnonpedeng', 'Krang Suri Falls and Mawphlang'], 'Most complete', '/tours/6n-7d-meghalaya-tour'),
   {
-    title: 'Couple Romantic Getaway', price: '₹18,999', unit: 'per couple', dorm: undefined, to: '/tours/meghalaya-couple-tour-package',
+    title: 'Couple Romantic Getaway', price: rupees(couplePrice('5d').room), unit: 'per couple, private room', dorm: undefined, suite: rupees(couplePrice('5d').suite) as string | undefined, to: '/tours/meghalaya-couple-tour-package',
     duration: '5 Days / 4 Nights',
-    highlights: ['Experience by XTSY', 'Private Dawki boating', 'Sunset at Laitlum', 'Candlelight dinner at TAB Bistro', 'All transfers'],
+    highlights: ['Private car for the two of you', 'All 4 nights in New Shillong', 'Dawki and Cherrapunji day trips', 'Sunset at Laitlum'],
     tag: 'For Couples',
   },
 ];
@@ -80,6 +80,7 @@ const MeghalayaTourPackages = () => {
                 </div>
                 <p className="mt-4 text-3xl font-bold text-foreground">{pkg.price}<span className="text-sm font-normal text-muted-foreground"> {pkg.unit}</span></p>
                 {pkg.dorm && <p className="mt-1 text-sm font-semibold text-foreground">{pkg.dorm} per person with dorm beds in Shillong</p>}
+                {pkg.suite && <p className="mt-1 text-sm font-semibold text-foreground">{pkg.suite} per couple with Experience by XTSY</p>}
                 <ul className="mt-4 space-y-2">
                   {pkg.highlights.map((h, i) => (
                     <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">

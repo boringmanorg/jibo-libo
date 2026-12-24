@@ -1,4 +1,4 @@
-import { PACKAGE_TERMS, priceLine } from './meghalayaRates';
+import { coupleLine, PACKAGE_TERMS, priceLine } from './meghalayaRates';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 /**
  * Visible FAQs (with FAQPage markup) for guide and package pages that had none, flagged by the
@@ -54,7 +54,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'Is there a special stay for couples?', a: 'Experience by XTSY, a glass-roofed suite at XTSY in New Shillong Township, costs ₹5,400 a night (stay only). Decoration can be added for ₹2,500.' },
     { q: 'Where does the trip start?', a: 'Pick-up and drop are in Guwahati, at the airport or railway station.' },
     { q: 'Can the itinerary be changed?', a: 'Yes. Dates, pace and stays can be adjusted; message the XTSY desk with what you have in mind.' },
-    { q: 'What is included in the Meghalaya couple tour package?', a: 'The 6-day honeymoon package at ₹26,000 per person covers stays, private transport with a driver-guide, daily breakfast, and the couple-friendly circuit through Shillong, Sohra, Mawlynnong and Dawki. Flights and trains to Guwahati are not included.' },
+    { q: 'What is included in the Meghalaya couple tour package?', a: `A private car with driver, pickup and drop in Guwahati, and your stays. Five days cost ${coupleLine('5d')}. Meals, entry tickets, boating and flights are extra.` },
     { q: 'Is there a private stay for couples at XTSY?', a: 'Yes. The King Room with Mountain View is ₹2,600 a night. Experience by XTSY, a glass sky room with a queen-size bed, is ₹5,400 a night for the stay (regular ₹9,999), without breakfast, with an optional decoration add-on at ₹2,500.' },
     { q: 'When is the best time for a honeymoon in Meghalaya?', a: 'October to April. Skies are clearest, the Umngot River at Dawki runs glass-clear, and evenings are cool rather than cold. The monsoon from June to September is dramatic and green, but rain can shorten viewpoint days.' },
     { q: 'How many days do couples need in Meghalaya?', a: 'Five to six days is comfortable: two nights in or near Shillong, one or two near Sohra, and a night by the river at Dawki or Shnongpdeng, with time left for slow mornings.' },

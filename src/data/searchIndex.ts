@@ -1,4 +1,5 @@
 import { CAMP_PLANS } from './shnonpedengCamp';
+import { planPrice, rupees } from './meghalayaRates';
 /**
  * Centralized Searchable Index for XTSY Intelligent Search Console
  * Includes: properties, rooms, experiences, locations, tours, pages, SEO keywords, synonyms
@@ -273,21 +274,21 @@ function buildSearchIndex(): SearchEntry[] {
   const tourEntries: Omit<SearchEntry, 'id'>[] = [
     {
       title: 'Meghalaya Biodiversity Expedition',
-      description: 'Research expedition exploring endemic species & conservation',
+      description: 'Private nature trip: sacred forests, root bridges, rivers',
       category: 'tours',
       icon: '🔬',
       url: '/tours/meghalaya-biodiversity-research-expedition',
-      price: '₹33,999',
+      price: rupees(planPrice('biodiversity').room),
       location: 'Meghalaya',
       keywords: ['biodiversity', 'wildlife', 'research', 'conservation', 'ecology', 'meghalaya tour'],
     },
     {
       title: 'Wari Chora Expedition',
-      description: 'Extreme wilderness trek through Meghalaya\'s hidden gem',
+      description: 'Canyon trek and boat ride in the Garo Hills',
       category: 'tours',
       icon: '🧗',
       url: '/tours/wari-chora-hidden-gem-of-meghalaya',
-      price: '₹13,999',
+      price: 'On request',
       location: 'Meghalaya',
       keywords: ['wari chora', 'trek meghalaya', 'waterfall rappelling', 'adventure trek', 'canyoning'],
     },
@@ -296,18 +297,18 @@ function buildSearchIndex(): SearchEntry[] {
       description: 'Underground adventure in India\'s 5th longest cave',
       category: 'tours',
       icon: '🦇',
-      url: '/tours',
-      price: '₹18,999',
+      url: '/tours/khaddum-expedition-krem-chympe',
+      price: rupees(planPrice('khaddum').room),
       location: 'Meghalaya',
       keywords: ['cave expedition', 'caving', 'krem chympe', 'speleology', 'underground river'],
     },
     {
       title: 'Dawki & Living Root Bridges',
-      description: 'Crystal clear rivers and UNESCO living root bridges',
+      description: 'Crystal clear rivers and living root bridges',
       category: 'tours',
       icon: '🌉',
-      url: '/tours',
-      price: '₹18,999',
+      url: '/tours/double-decker-root-bridge-cherrapunji',
+      price: rupees(planPrice('double-decker').room),
       location: 'Meghalaya',
       keywords: ['dawki', 'living root bridge', 'crystal clear river', 'double decker bridge', 'nongriat'],
     },

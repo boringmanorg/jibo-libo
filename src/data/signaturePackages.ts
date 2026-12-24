@@ -17,6 +17,8 @@ export interface SignaturePackage {
   pricePerPerson: number;
   /** Per-person price with dorm beds instead of private rooms on the Shillong nights. */
   dormPricePerPerson?: number;
+  /** Couple trips: per-person price with Experience by XTSY on the Shillong nights. */
+  suitePricePerPerson?: number;
   /** Minimum group size required for the listed price (undefined = no minimum). */
   minGroup?: number;
   /** Human-readable duration, e.g. "4 Nights / 5 Days". */
@@ -147,17 +149,18 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "6d-meghalaya-honeymoon-package",
     title: "6 Days Meghalaya Honeymoon Package",
     region: "Meghalaya",
-    pricePerPerson: 28800,
+    pricePerPerson: couplePrice('6d-honeymoon').room / 2,
+    suitePricePerPerson: couplePrice('6d-honeymoon').suite / 2,
     duration: "5 Nights / 6 Days",
     nights: 5,
     days: 6,
     shortDescription:
-      "A romantic six-day Meghalaya honeymoon with handpicked stays, scenic drives and private experiences for two.",
+      "A private six-day Meghalaya honeymoon with your own car, private rooms, and Experience by XTSY as an option for the Shillong nights.",
     pickupDrop: "Guwahati Airport / Railway Station",
     idealFor: ["Couples", "Honeymooners"],
     highlights: [
-      "Romantic stays & candlelight options",
-      "Umngot River private boating",
+      "Private rooms, or Experience by XTSY in Shillong",
+      "Umngot River at Dawki",
       "Cherry blossom / valley views",
       "Living root bridge walk",
     ],
@@ -264,7 +267,7 @@ export const getRelatedPackages = (
 // Adapter: render a fixed Signature Package through the shared
 // /tours/:slug TourDetail page (TourPackage shape).
 // ------------------------------------------------------------
-import { PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, PACKAGE_TERMS, planPrice } from './meghalayaRates';
+import { COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, coupleLine, couplePrice, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, PACKAGE_TERMS, planPrice } from './meghalayaRates';
 import type { TourPackage, ItineraryDay } from "./travelData";
 import { isDroppedTourSlug } from './removedPages';
 import { cdn } from "./cdnImages";
@@ -608,7 +611,7 @@ export const PACKAGE_ITINERARIES: Record<string, ItineraryDay[]> = {
       activities: [
         "Private pickup & scenic drive for two",
         "Umiam Lake sunset photo stop",
-        "Check-in at a handpicked romantic stay",
+        "Check in to your private room, or Experience by XTSY if you chose it",
       ],
       overnight: "Shillong",
     },
@@ -619,7 +622,7 @@ export const PACKAGE_ITINERARIES: Record<string, ItineraryDay[]> = {
       activities: [
         "Elephant Falls & Shillong Peak views",
         "Ward's Lake boat ride",
-        "Cosy café evening & optional candlelight dinner",
+        "Café evening; candlelight dinner on request",
       ],
       overnight: "Shillong",
     },
@@ -630,7 +633,7 @@ export const PACKAGE_ITINERARIES: Record<string, ItineraryDay[]> = {
       activities: [
         "Nohkalikai Falls & valley viewpoints",
         "Mawsmai Cave walk",
-        "Transfer to a romantic Sohra resort",
+        "Check in to your room in Cherrapunji",
       ],
       overnight: "Cherrapunjee",
     },
@@ -640,7 +643,7 @@ export const PACKAGE_ITINERARIES: Record<string, ItineraryDay[]> = {
       route: "Cherrapunjee → Dawki",
       activities: [
         "Riwai living root bridge walk",
-        "Private Umngot River boating for two at Dawki",
+        "Umngot River boat ride for two at Dawki (ticket separate)",
         "Riverside leisure time",
       ],
       overnight: "Shnongpdeng / Dawki",
@@ -652,7 +655,7 @@ export const PACKAGE_ITINERARIES: Record<string, ItineraryDay[]> = {
       activities: [
         "Mawlynnong cleanest village stroll",
         "Sky-walk viewpoint",
-        "Drive back to Shillong & farewell dinner",
+        "Drive back to Shillong",
       ],
       overnight: "Shillong",
     },
@@ -661,7 +664,7 @@ export const PACKAGE_ITINERARIES: Record<string, ItineraryDay[]> = {
       title: "Departure",
       route: "Shillong → Guwahati",
       activities: [
-        "Relaxed breakfast & checkout",
+        "Relaxed checkout",
         "Transfer to Guwahati for departure",
       ],
     },
@@ -1059,11 +1062,12 @@ export const signaturePackageToTourPackage = (p: SignaturePackage): TourPackage 
     region: p.region,
     highlights: p.highlights,
     bestSeason: "Oct–Apr",
-    groupSize: p.departures ? "Join solo — fixed group departures" : p.minGroup ? `Min ${p.minGroup} travellers` : undefined,
+    groupSize: p.suitePricePerPerson ? "2 people (Couples only)" : p.departures ? "Join solo — fixed group departures" : p.minGroup ? `Min ${p.minGroup} travellers` : undefined,
     dormPrice: p.dormPricePerPerson ? formatPackagePrice(p.dormPricePerPerson) : undefined,
+    suitePrice: p.suitePricePerPerson ? formatPackagePrice(p.suitePricePerPerson) : undefined,
     fixedPrice: true,
     itinerary: PACKAGE_ITINERARIES[p.slug],
-    inclusions: p.dormPricePerPerson ? PACKAGE_INCLUSIONS : [
+    inclusions: p.suitePricePerPerson ? COUPLE_INCLUSIONS : p.dormPricePerPerson ? PACKAGE_INCLUSIONS : [
       "Accommodation on twin/triple sharing",
       "Daily breakfast",
       p.departures ? "Shared group transport throughout the tour" : "Private transport throughout the tour",
@@ -1071,13 +1075,17 @@ export const signaturePackageToTourPackage = (p: SignaturePackage): TourPackage 
       "Experienced local driver-guide",
       "All applicable permits & entry coordination",
     ],
-    exclusions: p.dormPricePerPerson ? PACKAGE_EXCLUSIONS : [
+    exclusions: p.suitePricePerPerson ? COUPLE_EXCLUSIONS : p.dormPricePerPerson ? PACKAGE_EXCLUSIONS : [
       "Flights / trains to & from the start point",
       "Lunch & dinner (unless specified)",
       "Personal expenses, tips & shopping",
       "Anything not listed in inclusions",
     ],
     faqs: [
+      ...(p.suitePricePerPerson ? [
+        { q: "How much does it cost for a couple?", a: `${coupleLine('6d-honeymoon')}. Meals are extra.` },
+        { q: "Are meals included?", a: "No. The price covers the car, driver and stays. Tell the desk if you want a meal plan or a candlelight dinner added." },
+      ] : []),
       ...(p.dormPricePerPerson ? [
         { q: "How much does it cost?", a: `${formatPackagePrice(p.pricePerPerson)} per person with private rooms, or ${formatPackagePrice(p.dormPricePerPerson)} with dorm beds on the Shillong nights. ${PACKAGE_TERMS}` },
         { q: "Are meals included?", a: "No. The price covers the car, driver and stays. Tell the desk if you want a meal plan added." },
