@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T18:24:40.480Z",
+ "checkedAt": "2026-12-24T19:14:15.221Z",
  "site": "http://localhost:4174",
  "sitemaps": [
   {
@@ -59,8 +59,8 @@
  "byIssue": {
   "long title": 2
  },
- "medianMs": 56,
- "p95Ms": 118,
+ "medianMs": 43,
+ "p95Ms": 88,
  "withStructuredData": 488,
  "withQuickAnswer": 321,
  "extra": {
