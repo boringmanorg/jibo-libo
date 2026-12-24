@@ -360,7 +360,7 @@ const accommodationExpansionPages: SEOPageData[] = [
       { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, lounge access, luggage storage, and 24/7 reception. In-house TAB Bistro restaurant for meals.' },
     ],
     [
-      { question: 'Which is the best area to stay in Shillong?', answer: 'New Shillong Township (where XTSY is located) offers a peaceful environment with easy 10-minute access to Police Bazaar. It\'s ideal for travelers who want convenience without city noise.' },
+      { question: 'Which is the best area to stay in Shillong?', answer: 'New Shillong Township (where XTSY is located) offers a peaceful environment about 12 km, or 30 minutes by road, from Police Bazaar. It\'s ideal for travelers who want convenience without city noise.' },
     ],
     ['budget-stay-shillong', 'backpacker-hostel-shillong', 'luxury-glamping-shillong'],
     ['stays in shillong', 'where to stay in shillong', 'best stays shillong', 'shillong accommodation']

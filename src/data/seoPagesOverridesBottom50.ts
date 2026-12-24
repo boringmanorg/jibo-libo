@@ -263,8 +263,8 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "Boating on the transparent waters of Dawki",
           "Kayaking in the serene Umiam Lake near Shillong village",
           "Swimming in the turquoise Krang Suri Falls pools village",
-          "River rafting in the Ranikor river rapids village village",
-          "Snorkelling to see riverbed life in Shnongpdeng village village",
+          "River rafting in the Ranikor river rapids",
+          "Snorkelling to see riverbed life in Shnongpdeng",
           "Cliff jumping into the deep pools of Garden of Caves village"
         ],
         "heading": "Water Sports and River Activities"
@@ -276,21 +276,21 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "Visiting Mawlynnong the Cleanest Village in Asia village",
           "Exploring the Don Bosco Museum of Indigenous Cultures village",
           "Sampling street food like Jadoh at Police Bazar village",
-          "Attending the harvest-themed Wangala Festival in Tura village village",
-          "Shopping for authentic bamboo and cane handicrafts village village",
-          "Learning traditional weaving techniques from local artisans village village"
+          "Attending the harvest-themed Wangala Festival in Tura",
+          "Shopping for authentic bamboo and cane handicrafts",
+          "Learning traditional weaving techniques from local artisans"
         ]
       },
       {
         "heading": "Scenic Landmarks and Sightseeing",
         "content": "Take in the dramatic landscapes of the Meghalayan plateau with these scenic and relaxing activities.",
         "listItems": [
-          "Viewing the sunrise at Laitlum Canyons village village village",
-          "Taking a guided walk through sacred Mawphlang Forest village village",
-          "Photographing the majestic Nohkalikai Falls during monsoon village village village",
-          "Relaxing by the multi-tiered Wei Sawdong Falls village village village village village village village",
-          "Picnicking at the serene Ward's Lake in Shillong village village village village village village village",
-          "Exploring the Elephant Falls near the Eastern Air Command village village village village village village village"
+          "Viewing the sunrise at Laitlum Canyons village",
+          "Taking a guided walk through sacred Mawphlang Forest",
+          "Photographing the majestic Nohkalikai Falls during monsoon village",
+          "Relaxing by the multi-tiered Wei Sawdong Falls village",
+          "Picnicking at the serene Ward's Lake in Shillong village",
+          "Exploring the Elephant Falls near the Eastern Air Command village"
         ]
       }
     ],
@@ -612,7 +612,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "answer": "Yes, we specialise in bespoke itineraries. You can modify any preset package to include specific destinations, upgrade your accommodation, or focus on niche interests like photography, birdwatching, or extreme adventure sports."
       },
       {
-        "answer": "Standard packages usually include breakfast. For lunch and dinner, we often recommend local eateries to help you experience authentic Khasi cuisine, though full-board options are available upon request for larger groups or corporate tours.",
+        "answer": "Meals are not included in the package price, and meal plans can be added on request. For lunch and dinner, we often recommend local eateries to help you experience authentic Khasi cuisine, though full-board options are available upon request for larger groups or corporate tours.",
         "question": "Are meals included in the tour packages?"
       },
       {

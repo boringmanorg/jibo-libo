@@ -16,6 +16,8 @@ import { tabBistroFaqs } from '@/data/tabBistroFaqs';
 import { BIKES, CARS, SCOOTY_RATE } from '@/data/rentalFleet';
 import { RENTAL_PICKUP_POINTS, RENTAL_TERMS } from '@/data/rentalTerms';
 import { DRIVING_TERMS } from '@/data/drivingHours';
+import { SOUTH_RATES } from '@/data/southRates';
+import { MIN_GUESTS, PACKAGE_TERMS } from '@/data/meghalayaRates';
 import { WORKATION_PLANS } from '@/data/workationPlans';
 import { MEDICAL_ASSISTANCE } from '@/data/medicalTravel';
 import { XTSY_MAPS_URL } from '@/data/siteSchemas';
@@ -24,6 +26,7 @@ import { destinationPath, NE_STATES } from '@/data/neTaxonomy';
 import { DESK_MESSAGE, type HelplineCard, type HelplineReply } from '../shared';
 import { correct, normalise, words } from './language';
 import { recall, remember, type Hit, type Passage } from './memory.server';
+import { ASK_WORDS, ASKS } from './asks.server';
 import { dishes, inr, ROOMS, roomRate, tours, type Room, type Tour } from './catalogue.server';
 
 const HOSTEL = '/stays/best-hostel-in-shillong';
@@ -46,13 +49,13 @@ type Frame = { text: string; topic?: Topic; rooms: Room[]; nights?: number; days
 
 const TOPICS: [Topic, RegExp][] = [
   ['workation', /\bworkations?\b|\bcowork\w*|\bco-work\w*|\blong stay\b|\b(monthly|weekly|quarterly)\b|\bremote work\b|\bwork from (hills|hostel)\b/],
-  ['medical', /\bmedical (travel|visa|help|assistance|tourism)\b|\bpatients?\b|\bneigrihms (opd|registration|appointment|treatment|surgery)\b|\b(opd|appointment|treatment|registration)\b.*\bneigrihms\b/],
-  ['sohra', /\bhouseofxtsy\b|\bsohra\b.*\b(stay|stays|room|rooms|homestay|house|hotel|accommodation)\b|\b(stay|stays|room|rooms|homestay|hotel|accommodation)\b.*\bsohra\b/],
+  ['medical', /\bsurgery\b|\bhospital\b.*\b(room|stay)\b|\bmedical (travel|visa|help|assistance|tourism)\b|\bpatients?\b|\bneigrihms (opd|registration|appointment|treatment|surgery)\b|\b(opd|appointment|treatment|registration)\b.*\bneigrihms\b/],
+  ['sohra', /\bhouseofxtsy\b|\bsohra\b.*\b(stay|stays|room|rooms|homestay|house|hotel|accommodation)\b|\b(stay|stays|room|rooms|homestay|house|hotel|accommodation)\b.*\bsohra\b/],
   ['camp', /\bcamp(s|ing|site)?\b|\btents?\b|\b(stay|room|rooms|hotel)\b.*\b(shnonpedeng|dawki)\b|\b(shnonpedeng|dawki)\b.*\b(stay|room|rooms|hotel)\b/],
   ['suite', /\bsuite\b/],
-  ['rentals', /\brent(al|als|ing|ed)?\b|\bself[\s-]?drive\b|\bscoot(y|er|ers|ies)\b|\b(bike|bikes|car|cars)\b.*\b(price|hire|per day|a day|available|day)\b|\bhire a (car|bike)\b|\b(himalayan|hunter|meteor|innova|ertiga|baleno|ignis|carens|sonet|ntorq)\b/],
-  ['bistro', /\bbistro\b|\bmenus?\b|\bfood\b|\bdinner\b|\blunch\b|\bbreakfast\b|\btakeaway\b|\bzomato\b|\bswiggy\b|\bcatering\b|\bdishes\b|\btable booking\b|\bbook a table\b|\beat\b|\bbiryani\b|\bstudent (discount|offer|id)\b/],
-  ['tours', /\btours?\b|\bpackages?\b|\bitinerar(y|ies)\b|\btrips?\b|\bhoneymoons?\b|\bholidays?\b|\b\d+ days?\b.*\b(plan|visit|in)\b|\bpilgrimages?\b|\btreks?\b/],
+  ['rentals', /\b(suv|sedan|hatchback|7 seater)\b|\brent(al|als|ing|ed)?\b|\bself[\s-]?drive\b|\bscoot(y|er|ers|ies)\b|\b(bike|bikes|car|cars)\b.*\b(price|hire|per day|a day|available|day)\b|\bhire a (car|bike)\b|\b(himalayan|hunter|meteor|innova|ertiga|baleno|ignis|carens|sonet|ntorq)\b/],
+  ['bistro', /\bbistro\b|\bmenus?\b|\bfood\b|\bdinner\b|\blunch\b|\bbreakfast\b|\btakeaway\b|\bzomato\b|\bswiggy\b|\bcatering\b|\bdishes\b|\btable booking\b|\bbook a table\b|\beat\b|\bbiryani\b|\bstudent (discount|offer|id)\b(?!.*\broom)|\b(appetizers|pizzas?|burgers?|momos?|maggi|sushi|ice cream|thukpa|pork|sandwich\w*|shawarma)\b|\b(cheapest|lowest) (dish|food|item)\b/],
+  ['tours', /\bplan \d+ days?\b|\btours?\b|\bpackages?\b|\bitinerar(y|ies)\b|\btrips?\b|\bhoneymoons?\b|\bholidays?\b|\b\d+ days?\b.*\b(plan|visit|in)\b|\bpilgrimages?\b|\btreks?\b/],
   ['hostel', /\bdorm(s|itory|itories)?\b|\bhostels?\b|\brooms?\b|\bbeds?\b|\bstay(s|ing)?\b|\baccommodation\b|\btonight\b|\bnights?\b|\bhotels?\b|\bking\b|\btriple\b/],
 ];
 
@@ -94,9 +97,28 @@ function stay(f: Frame): HelplineReply {
   if (/\bdorm|\bbeds?\b/.test(f.text) && !f.rooms.length) pick = ROOMS.filter((r) => r.beds);
   else if (/\bprivate\b/.test(f.text) && !f.rooms.length) pick = ROOMS.filter((r) => !r.beds);
   else if (f.couple && !f.rooms.length) pick = ROOMS.filter((r) => !r.beds && r.guests === 2);
+  // Children stay in private rooms only.
+  if (/\bkids?\b|\bchild|\bfamily\b|\bbaby\b/.test(f.text) && !f.rooms.length) pick = pick.filter((r) => !r.beds);
   // The suite takes one couple, so it only fits a party of two.
   if (guests && guests > 2) pick = pick.filter((r) => r.id !== 'xtsy-270');
+  const asked = /\b(\d) rooms\b/.exec(f.text);
+  if (asked && guests) {
+    const n = Number(asked[1]);
+    const mixes = ROOMS.filter((r) => !r.beds && r.id !== 'xtsy-270');
+    const [king, triple] = mixes;
+    // Fewest triples that still fit everyone in the number of rooms asked for.
+    const triples = Math.max(0, guests - n * king.guests);
+    if (n <= 4 && triples <= n) {
+      const total = (triples * roomRate(triple) + (n - triples) * roomRate(king)) * (nights ?? 1);
+      return say(`For ${guests} guests in ${plural(n, 'room')}: ${[n - triples && plural(n - triples, 'King Room'), triples && plural(triples, 'Triple Room')].filter(Boolean).join(' and ')}, ${inr(total)} for ${plural(nights ?? 1, 'night')}. ${RATE_BASIS_LONG}`, { cards: [king, triple].map(roomCard), link: BOOK });
+    }
+  }
   if (guests && guests > 8) return say(`For ${guests} guests the Help desk will work out the best mix of dorm beds and private rooms. Dorm beds start at ${inr(roomRate(ROOMS[0]))} a night and the King Room for two is ${inr(roomRate(room('king-double-room')))}.`, { desk: true, link: { label: 'See the rooms', to: HOSTEL } });
+  if (f.rooms.length === 1 && guests && guests > f.rooms[0].guests && !f.rooms[0].beds) {
+    const r = f.rooms[0];
+    const also = r.id === 'king-double-room' && guests === 3 ? [room('triple-room')] : [];
+    return say(`The ${r.name} is for up to ${r.guests} guests, so ${guests} guests need ${Math.ceil(guests / r.guests)} of them.${also.length ? ' The Triple Room with Mountain View fits 3 in one room.' : ''}`, { cards: [...also, r].map(roomCard), link: BOOK });
+  }
   const units = (r: Room) => (r.beds ? guests ?? 1 : Math.ceil((guests ?? 1) / r.guests));
 
   if (nights || (guests && guests > 1)) {
@@ -126,6 +148,7 @@ function suite(f: Frame): HelplineReply {
   const rate = roomRate(r);
   const nights = f.nights ?? 1;
   const decorated = /\bdecorat\w*|\bbirthday\b|\banniversary\b|\bpropos\w*|\bsurprise\b/.test(f.text);
+  if (/\bkids?\b|\bchild|\bbaby\b/.test(f.text)) return say('Experience by XTSY is for one couple. With children, please look at the Triple Room or ask the Help desk.', { cards: [roomCard(room('triple-room'))], desk: true });
   if (f.guests && f.guests > 2) return say(`Experience by XTSY is for one couple only. For ${f.guests} guests, look at the Triple Room or dorm beds.`, { cards: [roomCard(room('triple-room')), roomCard(room('8-bed-mixed-dorm'))], link: BOOK });
   const cards: HelplineCard[] = [{ title: `Experience by XTSY, ${plural(nights, 'night')}`, note: 'Stay only, for one couple', price: inr(rate * nights), unit: 'in total', to: SUITE }];
   if (decorated) cards.push({ title: `${plural(nights, 'night')} with decoration`, note: `Decoration is ${inr(PANORAMA_DECORATION)}, once per stay`, price: inr(rate * nights + PANORAMA_DECORATION), unit: 'in total', to: SUITE });
@@ -139,7 +162,7 @@ function sohra(f: Frame): HelplineReply {
   if (rule.length) return say(`At ${CHERRAPUNJI_HOMESTAY.name}:\n${bullets(rule.map((r) => `**${r.label}:** ${r.value}`))}`, { link: { label: CHERRAPUNJI_HOMESTAY.name, to: SOHRA } });
   const known = !f.asksPrice && !f.nights && (
     /wifi|\bparking\b/.test(f.text) ? faq(SOHRA_FAQS, /Wi-Fi/) : /\bwhere\b|\blocation\b|\baddress\b/.test(f.text) ? faq(SOHRA_FAQS, /^Where/)
-      : /\bfar\b|\breach\b|\bdistance\b/.test(f.text) ? faq(SOHRA_FAQS, /How far/) : /\bbathroom|\bwashroom|\bhow many rooms\b/.test(f.text) ? faq(SOHRA_FAQS, /How many rooms/)
+      : /\bfar\b|\breach\b|\bdistance\b|\bhow to (go|get)\b/.test(f.text) ? faq(SOHRA_FAQS, /How far/) : /\bbathroom|\bwashroom|\bhow many rooms\b/.test(f.text) ? faq(SOHRA_FAQS, /How many rooms/)
         : /\bbook\b/.test(f.text) ? faq(SOHRA_FAQS, /book/) : undefined);
   if (known) return say(known, { desk: /\bbook\b/.test(f.text), link: { label: CHERRAPUNJI_HOMESTAY.name, to: SOHRA } });
   const nights = f.nights ?? 1;
@@ -148,6 +171,18 @@ function sohra(f: Frame): HelplineReply {
     cards: rooms > CHERRAPUNJI_HOMESTAY.bedrooms ? [] : CHERRAPUNJI_HOMESTAY.plans.map((p) => ({ title: p.name, note: `${plural(rooms, 'room')} × ${plural(nights, 'night')}`, price: inr(p.price * nights * rooms), unit: nights * rooms > 1 ? 'in total' : 'a night', to: SOHRA })),
     desk: true, next: ['How far is it from Shillong?', 'What is there to see in Sohra?', 'Are pets allowed there?'],
   });
+}
+
+/** Stays in places where XTSY has none of its own. */
+function elsewhere(text: string): HelplineReply | undefined {
+  const place = /\b(guwahati|tawang|goa|delhi|mumbai|kolkata|bangalore|manali|munnar|kerala|ooty|darjeeling|gangtok|sikkim|kaziranga|kohima|imphal|aizawl|agartala|itanagar|jowai|tura|mawlynnong|nongriat|rishikesh|kochi|alleppey|chennai|coimbatore|pokhara|kathmandu|paro|thimphu)\b/.exec(text)?.[1];
+  if (!place && !/\bhow many (branches|properties|hostels)\b|\bother (branches|properties|locations)\b|\bbranches\b/.test(text)) return undefined;
+  return say(`${place ? `XTSY does not have its own stay in ${place[0].toUpperCase()}${place.slice(1)}. ` : ''}The stays on the site are XTSY Travellers Hostel with Experience by XTSY in New Shillong Township, ${CHERRAPUNJI_HOMESTAY.name} and the riverside camp at Shnonpedeng.${place ? ' The Help desk helps guests find hotels in other places.' : ''}`, { desk: Boolean(place), link: { label: 'See the stays', to: '/stays' } });
+}
+
+function houseboat({ text }: Frame): HelplineReply {
+  const priced = `A private houseboat at Alleppey is ${inr(SOUTH_RATES.houseboatFrom)} to ${inr(SOUTH_RATES.houseboatTo)} a night for two, depending on the type of boat. Meals are not included.`;
+  return say(/\bac\b|\bbedroom|\bhow is\b|\bphoto|\btype/.test(text) ? `${priced} For air conditioning and photos of the boats free on your dates, ask the Help desk.` : priced, { desk: true, cards: findTours(read('alleppey houseboat tour')).slice(0, 4).map((x) => tourCard(x.tour)), next: ['Kerala honeymoon price', 'Best time to visit Kerala?'] });
 }
 
 function camp(f: Frame): HelplineReply {
@@ -182,6 +217,9 @@ function bistro(f: Frame): HelplineReply | undefined {
   let found = scored.filter((x) => x.hit === best).map((x) => x.d);
   if (/\bnonveg\b/.test(text) && !found.length) found = dishes().filter((d) => /non veg|biriyani/i.test(d.category));
   if (f.budget) found = (found.length ? found : dishes()).filter((d) => Number(/\d+/.exec(d.price)?.[0]) <= f.budget!);
+  const wish = /\b(pizzas?|burgers?|momos?|maggi|sushi|ice cream|thukpa|pork|beef|fish curry|sandwich\w*|shawarma|dosa|idli|noodles)\b/.exec(text)?.[0];
+  if (wish && !found.length) return say(`I do not see ${wish} on the TAB Bistro menu.`, { link, next: ['Show me the breakfast menu', 'Do you have biryani?'] });
+  if (/\b(cheapest|lowest)\b/.test(text)) found = [...dishes()].filter((d) => /^₹\d+$/.test(d.price) && !/Water/.test(d.name)).sort((a, b) => Number(a.price.slice(1)) - Number(b.price.slice(1))).slice(0, 5);
   if (f.budget && !found.length) return say(`I could not find that on the TAB Bistro menu under ${inr(f.budget)}.`, { link });
   if (found.length) {
     return say(`${plural(found.length, 'item')} on the TAB Bistro menu ${found.length === 1 ? 'matches' : 'match'}${found.length > 6 ? '; here are the first six' : ''}. No GST is added.`, {
@@ -217,7 +255,7 @@ function rentals(f: Frame): HelplineReply {
   });
 }
 
-const GENERIC = /^(tour|package|trip|itinerary|day|night|price|plan|people|guest|couple|honeymoon|holiday|visit|place|book|include|included|cover|cost|budget|under|below|within|cheapest|cheap|best|show|option|list|total|friend|family|group|private|car|driver|hotel|meal|food|start|end|pickup|drop|india|km|\d+)$/;
+const GENERIC = /^(wife|husband|mother|father|parents|friends|girlfriend|boyfriend|partner|days|din|ka|guide|church|tour|package|trip|itinerary|day|night|price|plan|people|guest|couple|honeymoon|holiday|visit|place|book|include|included|cover|cost|budget|under|below|within|cheapest|cheap|best|show|option|list|total|friend|family|group|private|car|driver|hotel|meal|food|start|end|pickup|drop|india|km|person|kid|child|parent|people|sightseeing|starting|start|join|group|girl|women|solo|like|good|nice|suggest|recommend|offer|detail|info|information|book|the|does|will|join|traveller|week|weekend|long|short|per|head|\d+)$/;
 
 /** Tours that fit the question, best first, with how many of its place words each one covers. */
 function findTours(f: Frame): { tour: Tour; score: number; hits: number }[] {
@@ -269,10 +307,26 @@ function tourDetail(t: Tour, f: Frame): HelplineReply {
 
 const placeWords = (f: Frame) => words(f.text).filter((w) => !GENERIC.test(w));
 
+/** Questions about tours as a whole, with no place named. */
+function tourRules({ text, guests }: Frame): HelplineReply | undefined {
+  const link = { label: 'See the tours', to: '/tours' };
+  const next = ['Meghalaya tours for 4 people', 'Kerala tours', 'What are the driving hours?'];
+  if (/\b(hotel|stay|room)s?\b.*\binclud|\binclud.*\b(hotel|stay|room)s?\b|^what is included|\bguide\b|\binclud/.test(text)) return say(`Tour prices include a private car with driver and the stays in the day plan. Meals are not included, and meal plans can be added on request. Entry tickets are extra unless the tour page lists them. A guide is included only where the tour page says so. Each tour page has its own list.`, { link, next });
+  if (/\bper person\b|\bper head\b|\bprice for (1|2|3|[5-9]|\d\d)\b/.test(text) || (guests && guests !== MIN_GUESTS && /\bprice\b/.test(text))) return say(`${PACKAGE_TERMS.split('. ').slice(0, 2).join('. ')}. Couple trips are priced for 2.`, { link, desk: true, next });
+  if (/\b(which|what) (car|vehicle)\b/.test(text)) return say('Tour prices are for a private 5-seater car with driver. For a bigger car or van, ask the Help desk.', { link, desk: true, next });
+  return undefined;
+}
+
 function tourAnswer(f: Frame): HelplineReply | undefined {
   if (/\bdriving hours|\bdrive at night|\bnight driv/.test(f.text)) return say(`${DRIVING_TERMS} This does not apply to self-drive rentals.`);
   if (/\b(join|group (tour|departure)|solo|alone)\b/.test(f.text) && !placeWords(f).filter((w) => !/^(join|solo|alone|departure)$/.test(w)).length) {
     return say('XTSY tours are private, so there is no fixed group departure to join. Most prices are for at least 4 guests, or 2 for couple trips. If you are travelling alone, the Help desk can suggest a plan and a price.', { desk: true, link: { label: 'See the tours', to: '/tours' } });
+  }
+  if (!placeWords(f).length) {
+    const rule = tourRules(f);
+    if (rule) return rule;
+    // No place named: guests on this site mostly mean Meghalaya.
+    if (!f.couple && !f.budget) return tourAnswer(read(`${f.text} meghalaya`));
   }
   const all = findTours(f);
   // A place no tour goes to must not be answered with tours that match some other word.
@@ -309,9 +363,9 @@ const medical = (): HelplineReply => say(`XTSY helps patients visiting NEIGRIHMS
 const POLICY = { label: 'Read the full policy', to: CANCELLATION };
 const RULES = { label: 'House rules', to: '/about/safety-house-rules' };
 function hostelRule({ text }: Frame): HelplineReply | undefined {
-  if (/\bids?\b|\bid proof\b|\bidentity|\baadhaa?r|\bpassport|\bdocuments?\b/.test(text) && !/\bpermit|\bbhutan|\bnepal|\bvisa|\bstudent/.test(text)) return say('Yes, please carry an original government photo ID. Every guest is recorded and registered at check-in. Do not send your ID in this chat.', { link: RULES });
+  if (/\bid (card|proof|needed|required)\b|\b(my|carry|need|which|original|photo) id\b|\bids\b|\bidentity|\baadhaa?r|\bpassport|\bdocuments?\b/.test(text) && !/\bpermit|\bbhutan|\bnepal|\bvisa|\bstudent/.test(text)) return say('Yes, please carry an original government photo ID. Every guest is recorded and registered at check-in. Do not send your ID in this chat.', { link: RULES });
   if (/\bac\b|\bair condition|\bheater|\bheating\b/.test(text)) return say('Experience by XTSY has air conditioning and no heating. For the other rooms, please ask the Help desk before you book.', { desk: true });
-  if (/\b(bathroom|washroom|toilet)s?\b/.test(text)) return say('Dorm guests share bathrooms. Experience by XTSY has its own ensuite washroom. If you need a private bathroom with a King or Triple Room, please check with the Help desk before booking.', { desk: true });
+  if (/\b(bathroom|washroom|toilet)s?\b/.test(text) && !/\bsuite\b/.test(text)) return say('Bathrooms are shared for the dorms and for the private rooms. Experience by XTSY has its own ensuite washroom.');
   if (/\bwifi\b/.test(text)) return say('Yes, Wi-Fi is available at the hostel. For the speed on your dates, please ask the Help desk.', { next: ['Workation plans', 'What are the room prices?'] });
   if (/\bparking\b|\blaundry\b/.test(text)) return say('Please ask the Help desk about parking and laundry before you book. The monthly workation plan includes laundry.', { desk: true });
   if (/\bunmarried\b|\bcouple friendly\b/.test(text)) return say('Couples are welcome, and there are private rooms for two. Both guests need an original government photo ID, and the main guest must be 18 or older. For anything else about your stay together, please ask the Help desk.', { desk: true, cards: [roomCard(room('king-double-room')), roomCard(room('xtsy-270'))], link: BOOK });
@@ -324,7 +378,7 @@ function hostelRule({ text }: Frame): HelplineReply | undefined {
   if (/\bpay(ment|ing)?\b|\badvance\b|\bupi\b|\bdeposit\b|\bcredit card\b/.test(text)) return say(`${BOOKING_POLICY_TEXT.payment} UPI, bank transfer, cards and cash are accepted.`, { link: POLICY });
   if (/\bpets?\b|\bdogs?\b|\bcats?\b|\bbirds?\b|\bpupp/.test(text)) return say('Cats and birds are most welcome. Dogs are accepted depending on breed and size. Please ask the Help desk about any additional charges before you book.', { desk: true });
   if (/\bsmok|\bcigarette/.test(text)) return say(HOUSE_RULES_TEXT.smoking, { link: RULES });
-  if (/\bchild|\bkids?\b|\bbaby\b|\binfants?\b|\btoddler/.test(text)) return say(HOUSE_RULES_TEXT.children, { link: RULES });
+  if (/\bchild|\bkids?\b|\bbaby\b|\binfants?\b|\btoddler/.test(text) && !/\b(which|what) room|\brooms? for\b|\bprice\b/.test(text)) return say(HOUSE_RULES_TEXT.children, { link: RULES });
   if (/\bage\b|\bhow old\b|\bunder 18\b|\bminors?\b|\b1[0-7] years?\b/.test(text)) return say(`${HOUSE_RULES_TEXT.age} ${HOUSE_RULES_TEXT.dorms}`, { link: RULES });
   if (/\bquiet\b|\bnoise\b|\bloud\b/.test(text)) return say(`Quiet hours are ${HOSTEL_POLICIES.quietHours}.`, { link: RULES });
   if (/\bgst\b|\btax(es)?\b/.test(text)) return say(`No GST is added to room or TAB Bistro prices. ${RATE_BASIS_LONG}`);
@@ -360,7 +414,7 @@ function social(text: string, raw: string): HelplineReply | undefined {
   if (/\b(who|what) are you\b|\bare you (a |an )?(bot|human|ai|robot|real|person|chatgpt|gemini|claude)\b|\bwhat can you (do|help)\b|\bwho (made|built) you\b/.test(text)) return say('I am the XTSY AI Helpline, XTSY’s own assistant. I answer from the information on this website: rooms, prices, policies, TAB Bistro, tours, rentals and travel guides. I cannot make or change bookings.', { next: ['What are the room prices?', 'Show me Meghalaya tours', 'How do I reach XTSY?'] });
   if (/\b(human|real person|agent|call me|talk to|speak to|speak with|phone number|contact|customer care|whatsapp number|help ?desk)\b/.test(text) && !/\bpermit|\btravel agent/.test(text)) return say(`You can reach the Help desk on WhatsApp or phone at ${BRAND.whatsappDisplay}, or write to booking@xtsy.one.`, { desk: true });
   if (/\bwhat('s| is) xtsy\b|\babout xtsy\b|\btell me about (xtsy|you)\b/.test(text)) return say('XTSY is a travel and stay brand. In New Shillong Township it runs XTSY Travellers Hostel, the glass suite Experience by XTSY and the restaurant TAB Bistro. There is also House of XTSY, Sohra and a riverside camp at Shnonpedeng, plus private tours and car and bike rentals.', { link: { label: 'About XTSY', to: '/about' }, next: ['What are the room prices?', 'Show me Meghalaya tours', 'When is TAB Bistro open?'] });
-  if (/\b(franchise|investors?|jobs?|careers?|internship|partnership|collab\w*|influencer|vendor|pos software|billing software)\b/.test(text)) return say('Business, job and partnership questions go to the XTSY team. Write to admin@xtsy.one, or message the Help desk.', { desk: true, link: { label: 'Contact XTSY', to: '/about/contact' } });
+  if (/\b(franchise|investors?|jobs?|hiring|vacancy|careers?|internship|partnership|collab\w*|influencer|vendor|pos software|billing software)\b/.test(text)) return say('Business, job and partnership questions go to the XTSY team. Write to admin@xtsy.one, or message the Help desk.', { desk: true, link: { label: 'Contact XTSY', to: '/about/contact' } });
   if (/\bweddings?\b/.test(text) && !/\bpre[\s-]?wedding/.test(text)) return say('XTSY plans destination weddings in Meghalaya and across Northeast India. The Help desk works out the venue, stays, food and price with you.', { desk: true, link: { label: 'Destination weddings', to: '/tours/destination-wedding-shillong' } });
   if (/\b(owner|founder|director|ceo|manager|staff name)\b/.test(text)) return say('I cannot share names of the people behind XTSY. For anything that needs a person, the Help desk will pass it on.', { desk: true });
   if (/\b(zos\w+|hosteller|gostops|go stops|moustache|backpacker panda|other hostels?|better than|compare .*hostel)\b/.test(text)) return say('I only know XTSY well, so I do not compare it with other places. I am happy to tell you about our rooms, prices and location.', { next: ['What are the room prices?', 'Where is the hostel?', 'What do guests say?'] });
@@ -384,18 +438,18 @@ function booking({ text }: Frame, topic?: Topic): HelplineReply | undefined {
 const BLOCKED = /stargaz|most romantic|biggest|backpacker hostel in india|milky way|founder|budget (hostel|stay|room|dorm)|^\s*here['’]s\b|\/book\b|undefined/i;
 const sentences = (text: string) => text.replace(/\s+/g, ' ').match(/[^.!?]+(?:[.!?](?=\s|$)|[.!?](?=\S)|$)+/g) ?? [];
 
-function fromPages(query: string, hits: Hit[]): HelplineReply | undefined {
+function fromPages(query: string, hits: Hit[], pick?: RegExp): HelplineReply | undefined {
   const top = hits[0];
   if (!top) return undefined;
   const { passage: p } = top;
   let text = '';
   for (const s of sentences(p.text)) {
-    if (BLOCKED.test(s)) continue;
+    if (BLOCKED.test(s) || (pick && !pick.test(s))) continue;
     if (text && text.length + s.length > 520) break;
     text += s;
   }
   const asked = new Set(words(query));
-  const list = p.list.filter((i) => !BLOCKED.test(i) && i.length < 260);
+  const list = p.list.filter((i) => (!pick || pick.test(i)) && !BLOCKED.test(i) && i.length < 260);
   // The lines that mention what was asked come first; page order otherwise.
   const lines = list.map((l, i) => ({ l, i, n: words(normalise(l)).filter((w) => asked.has(w)).length })).sort((a, b) => b.n - a.n || a.i - b.i).slice(0, 6).sort((a, b) => a.i - b.i).map((x) => x.l);
   const body = [text.trim(), lines.length ? bullets(lines) : ''].filter(Boolean).join('\n');
@@ -406,8 +460,34 @@ function fromPages(query: string, hits: Hit[]): HelplineReply | undefined {
   return say(body + priced, { link: { label: p.page.length > 60 ? 'Read more' : p.page, to: p.path }, next: [...new Set(more)] });
 }
 
+/** The common questions in asks.server.ts, answered with the page they point to. */
+export function common(text: string): HelplineReply | undefined {
+  const row = ASKS.find((a) => a.when.test(text) && !a.not?.test(text));
+  if (!row) return undefined;
+  if ('say' in row) return say(row.say, { desk: row.desk, link: row.link, next: row.next });
+  const [path, heading] = row.at;
+  const passage = remember().passages.find((p) => p.path === path && heading.test(p.heading));
+  if (!passage) return undefined;
+  const reply = fromPages(text, [{ passage, score: 1, cover: 1, headCover: 1, match: 1 }], row.pick);
+  return reply && { ...reply, desk: Boolean(row.desk), ...(row.next && { suggestions: row.next }) };
+}
+
+/** "Weather in January", "is July a good time": Meghalaya's own page for that month. */
+const MONTH = /\b(january|february|march|april|may|june|july|august|september|october|november|december)\b/;
+function monthly(text: string): HelplineReply | undefined {
+  const month = MONTH.exec(text)?.[1];
+  if (!month || !/\b(weather|temperature|cold|hot|rain\w*|good time|climate|like|visit|go)\b/.test(text)) return undefined;
+  if (words(text).some((w) => !/^(weather|temperature|cold|hot|rain|good|time|climate|like|visit|shillong|meghalaya|month|best|okay|how|time|too|much|very)$/.test(w) && w !== month)) return undefined;
+  const at = remember().passages.filter((p) => p.path === `/guides/meghalaya-in-${month}`);
+  const weather = at.find((p) => /weather in meghalaya/i.test(p.heading));
+  const doing = at.find((p) => /^Things to do/i.test(p.heading));
+  const name = month[0].toUpperCase() + month.slice(1);
+  if (!weather) return undefined;
+  return say(`Meghalaya in ${name}: ${[weather.text, ...weather.list].join(' ').trim()}.${doing?.list.length ? `\nGood for:\n${bullets(doing.list.slice(0, 4))}` : ''}`.replace(/\.\./g, '.'), { link: { label: `Meghalaya in ${name}`, to: weather.path }, next: ['What should I pack?', '5 day Meghalaya package'] });
+}
+
 /** Enough of the question must be on the page, so an unrelated page never answers. */
-const sure = (h: Hit | undefined, terms: number) => Boolean(h && (terms > 2 || h.headCover >= 0.5) && (h.cover >= 0.78 || (h.cover >= 0.6 && h.headCover >= 0.45)));
+const sure = (h: Hit | undefined, terms: number) => Boolean(h && (terms > 2 || h.headCover >= 0.5) && h.headCover >= 0.25 && (!/^(yes|no)\b/i.test(h.passage.text) || !h.passage.faq || h.match > 0.5) && (h.cover >= 0.78 || (h.cover >= 0.6 && h.headCover >= 0.45)));
 /** Words the site has never used mean the question is about something it does not cover. */
 const unknownShare = (text: string) => {
   const w = words(text).filter((x) => !/^\d+$/.test(x));
@@ -427,14 +507,22 @@ function site(text: string): HelplineReply | undefined {
     for (let i = 0; i < 3 && sure(hits[i], own ? 9 : words(text).length); i++) { const page = fromPages(text, hits.slice(i)); if (page) return page; }
   }
   // Not the exact answer, but the right place: say so and point to its page.
-  const near = !own && hits.find((h) => h.headCover >= 0.4 && h.cover >= 0.45 && /^\/(guides|destinations)\//.test(h.passage.path));
+  const near = !own && hits.find((h) => h.headCover >= 0.4 && h.cover >= 0.45 && /^\/(guides|destinations|tours)\//.test(h.passage.path));
   return near ? say(`I do not have an exact answer to that. The page about ${near.passage.page} may help, or ask the Help desk.`, { desk: true, link: { label: 'Open the page', to: near.passage.path } }) : undefined;
+}
+
+/** "We want to see waterfalls and caves": the site's own places of that kind. */
+function kinds(text: string): HelplineReply | undefined {
+  const want = ([['waterfall', /\b(water)?falls\b/], ['cave', /\bcaves?\b/], ['viewpoint', /\bviewpoints?\b/], ['lake', /\blakes?\b/], ['village', /\bvillages?\b/]] as const).filter(([, r]) => r.test(text)).map(([k]) => k as string);
+  if (!want.length || words(text).some((w) => !/^(waterfall|fall|cave|viewpoint|lake|village|see|visit|place|best|top|famous|show|list|meghalaya|shillong|near|day|which|trip|tour|biggest|beautiful)$/.test(w))) return undefined;
+  const cards = want.flatMap((k) => meghalayaDestinations.filter((d) => d.category === k).sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))).slice(0, want.length > 1 ? 3 : 5));
+  return cards.length ? say('Here are the best known ones in Meghalaya:', { cards: cards.map((d) => ({ title: d.name, note: d.shortDescription, to: destinationPath(d.slug) })), link: { label: 'All places in Meghalaya', to: '/guides/places-to-visit-in-meghalaya' }, next: ['5 day Meghalaya package', 'Best time to visit Meghalaya?'] }) : undefined;
 }
 
 /** "Places to visit in Shillong", "things to do in Cherrapunji", or just "Dawki": the site's own places there. */
 function placesIn(text: string): HelplineReply | undefined {
   const asks = /\b(places?|things to do|sight ?seeing|attractions?|visit|see|explore|spots?|activities)\b/.test(text);
-  const own = words(text).filter((w) => !/^(place|thing|sightseeing|sight|see|attraction|visit|explore|spot|activity|best|top|tourist|famous|must|day)$/.test(w));
+  const own = words(text).filter((w) => !/^(place|thing|sightseeing|sight|see|attraction|visit|explore|spot|activity|best|top|tourist|famous|must|day|sightsee|1|one)$/.test(w));
   if (own.length !== 1) return undefined;
   const area = NE_STATES.find((s) => s.slug === 'meghalaya')!.cities.find((c) => words(normalise(c.name)).includes(own[0]));
   if (!area && !(asks && own[0] === 'meghalaya')) return undefined;
@@ -457,10 +545,17 @@ function decide(f: Frame, raw: string): HelplineReply | undefined {
   const { text, topic } = f;
   const talk = social(text, raw);
   if (talk) return talk;
+  if (/\b(merry christmas|happy (new year|christmas|holidays|diwali|anniversary))\b/.test(text) && text.split(' ').length <= 6) return say('Thank you, and the same to you from all of us at XTSY! How can I help?', { next: ['What are the room prices?', 'Plan a Meghalaya trip'] });
+  if (topic === 'suite' && /\bkids?\b|\bchild|\bbaby\b/.test(text)) return suite(f);
+  const asked = common(text) ?? monthly(text);
+  if (asked) return asked;
+  if (/\bhouseboats?\b/.test(text) && !/\b(tours?|packages?|trips?|honeymoon)\b/.test(text) && topic !== 'tours') return houseboat(f);
+  if ((!topic || topic === 'hostel') && (/\b(stay|hotels?|hostels?|rooms?|dorm|accommodation|branches|properties|locations)\b/.test(text)) && !/\b(from|to|tour|trip|package|reach|far|distance|airport)\b/.test(text)) { const e = elsewhere(text); if (e) return e; }
   const selling = f.asksPrice || f.nights !== undefined || f.guests !== undefined || f.budget !== undefined;
   const nearby = topic === undefined || topic === 'hostel' || topic === 'suite';
 
   if (topic === 'sohra' && !(TRAVEL.test(text) && !/\bhouseofxtsy\b/.test(text) && !selling && /\bplaces|things to do|\bsee\b|weather/.test(text))) return sohra(f);
+  if ((topic === undefined || topic === 'tours') && /\bsight ?seeing\b|\bplaces\b/.test(text)) { const p = placesIn(text); if (p) return p; }
   if (nearby || (topic === 'bistro' && /\bpluxee|\bsodexo/.test(text))) {
     const act = booking(f, topic);
     if (act) return act;
@@ -472,11 +567,12 @@ function decide(f: Frame, raw: string): HelplineReply | undefined {
   if (topic === 'workation' && !/\bwifi\b/.test(text)) return workation();
   if (topic === 'medical') return (/\bopd|\btimings?|\bdepartment|\bvisa|\bdocument/.test(text) && site(text)) || medical();
   if (topic === 'suite') {
-    const about = /\bprivate|\bprivacy|\bhot\b/.test(text) ? recall(`${/\bhot\b/.test(text) ? 'hot in the day' : 'is it private'}`, 1, (p: Passage) => p.path === '/about/faq' && /^Experience/.test(p.page)) : [];
+    const about = /\bprivate|\bprivacy|\bvisible|\boutside\b|\bhot\b/.test(text) ? recall(`${/\bhot\b/.test(text) ? 'hot in the day' : 'is it private'}`, 1, (p: Passage) => p.path === '/about/faq' && /^Experience/.test(p.page)) : [];
     return (about.length && fromPages(text, about)) || suite(f);
   }
   if (topic === 'camp' && !(TRAVEL.test(text) && !selling)) return camp(f);
   if (topic === 'bistro' && !/\b(near|around) (?!xtsy)|\blocal food|\bkhasi|\bjadoh|\btour|\btrip/.test(text)) { const b = bistro(f); if (b) return b; }
+  if (/\b(which|what) (car|vehicle)\b/.test(text) && topic !== 'rentals') { const v = tourRules(f); if (v) return v; }
   if (topic === 'rentals') return rentals(f);
   if (/\bcancel|\brefund/.test(text) && topic === 'tours') return say('Tours are non-refundable once confirmed. The Help desk can tell you about changing dates before you confirm.', { desk: true, link: POLICY });
   if (topic === 'tours' && TRAVEL.test(text) && !selling && !/\b(tours?|packages?|itinerar\w*|honeymoon|trips?|holidays?|\d+ days?)\b/.test(text)) return site(text);
@@ -490,15 +586,16 @@ function decide(f: Frame, raw: string): HelplineReply | undefined {
     const plain = words(text).every((w) => /^(room|dorm|bed|hostel|stay|price|private|type|hotel|accommodation|tonight|cheapest|cheap)$/.test(w));
     return (!plain && page) || (selling || plain || f.rooms.length ? stay(f) : undefined);
   }
-  const places = !topic && placesIn(text);
+  const places = !topic && (placesIn(text) ?? kinds(text));
   if (places) return places;
   const own = placeWords(f);
-  const toured = own.filter((w) => tours().some((t) => t.haystack.title.has(w)));
+  const toured = own.filter((w) => !/^(tea|spice|beach|coffee|temple|winter|hill|food)$/.test(w) && tours().some((t) => t.haystack.title.has(w)));
   if (!topic && toured.length && !TRAVEL.test(text) && (own.length === 1 || f.days || f.asksPrice)) { const t = tourAnswer(f); if (t && !/boat|taxi|cab|ticket/.test(text)) return t; }
   if (!topic && own.length && !toured.length && !AMENITY.test(text) && own.every((w) => dishes().some((d) => d.key.has(w)))) return bistro(f);
   const page = site(text);
   if (page) return page;
   if (AMENITY.test(text)) return undefined;
+  if (!topic && toured.length && toured.length < own.length) { const t = tourAnswer(read(`${toured.join(' ')} tour`)); if (t) return t; }
   // A single dish name ("biryani?") or a place with tours ("Tawang").
   if (!topic) {
     const t = placeWords(f).length ? findTours(f).filter((x) => x.hits >= placeWords(f).length) : [];
@@ -511,16 +608,16 @@ function decide(f: Frame, raw: string): HelplineReply | undefined {
 const LEANS = /^(and|also|what about|how about|for|with|then|ok|okay|but|is it|does it|do they|can i|are they|total|what is included|included|show me the day|only|in|under|below|show)\b|\b(it|that|this|there|those|them|same|one)\b/;
 
 /** Words that ask something about a subject without naming one. */
-const ASKS = /^(time|month|season|weather|reach|far|safe|permit|price|see|thing)$/;
+const PLAIN_ASK = /^(time|month|season|weather|reach|far|safe|permit|price|see|thing)$/;
 
 /** What the conversation is about after a message: its own subject, or the earlier one with the new details swapped in. */
 function follow(before: Frame | undefined, now: Frame): Frame {
   if (!before) return now;
   const { text } = now;
   // "Tawang" and then "best time?": the place carries over even without a topic.
-  if (!before.topic) return !now.topic && !placeWords(now).filter((w) => !ASKS.test(w)).length && words(text).length <= 3 && placeWords(before).length ? read(`${placeWords(before).join(' ')} ${text}`) : now;
+  if (!before.topic) return !now.topic && !placeWords(now).filter((w) => !PLAIN_ASK.test(w)).length && words(text).length <= 3 && placeWords(before).length ? read(`${placeWords(before).join(' ')} ${text}`) : now;
   const short = text.split(' ').length <= 12;
-  const own = placeWords(now).filter((w) => !ASKS.test(w)).filter((w) => remember().vocabulary.has(w)).length;
+  const own = placeWords(now).filter((w) => !PLAIN_ASK.test(w)).filter((w) => remember().vocabulary.has(w)).length;
   const leans = short && (
     (!now.topic && (LEANS.test(text) || !own))
     || (now.topic === before.topic && (before.topic === 'tours' ? !own || LEANS.test(text) : LEANS.test(text)))
@@ -546,7 +643,7 @@ function follow(before: Frame | undefined, now: Frame): Frame {
 export function answer(questions: string[]): HelplineReply {
   const { vocabulary } = remember();
   const raw = questions[questions.length - 1];
-  const frames = questions.map((q) => read(correct(normalise(q), vocabulary)));
+  const frames = questions.map((q) => read(correct(normalise(q), vocabulary, ASK_WORDS)));
   const now = frames[frames.length - 1];
   const before = frames.slice(0, -1).reduce<Frame | undefined>((ctx, f) => { const next = follow(ctx, f); return next.topic || placeWords(next).length ? next : ctx; }, undefined);
   const together = follow(before, now);

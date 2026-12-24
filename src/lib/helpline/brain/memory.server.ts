@@ -17,7 +17,7 @@ import { normalise, words } from './language';
 import { tours } from './catalogue.server';
 
 export type Passage = { path: string; page: string; heading: string; text: string; list: string[]; faq: boolean };
-type Indexed = Passage & { count: Map<string, number>; length: number; head: Set<string> };
+type Indexed = Passage & { count: Map<string, number>; length: number; head: Set<string>; ask: Set<string> };
 
 /** FAQ answers on /about/faq that disagree with the current facts, or describe the retired /book enquiry form. */
 export const OUTDATED_FAQS = new Set([
@@ -81,13 +81,13 @@ export function remember(): Memory {
       vocabulary.set(w, (vocabulary.get(w) ?? 0) + 1);
     }
     total += length;
-    return { ...p, count, length, head: new Set(words(normalise(`${p.page} ${p.heading}`))) };
+    return { ...p, count, length, head: new Set(words(normalise(`${p.page} ${p.heading}`))), ask: new Set(words(normalise(p.heading))) };
   });
   memory = { passages, seen, vocabulary, average: total / passages.length };
   return memory;
 }
 
-export type Hit = { passage: Passage; score: number; /** Share of the question's meaning the passage covers, 0 to 1. */ cover: number; /** The same, for its title and heading alone. */ headCover: number };
+export type Hit = { passage: Passage; score: number; /** Share of the question's meaning the passage covers, 0 to 1. */ cover: number; /** The same, for its title and heading alone. */ headCover: number; /** Share of the heading's own words that the question uses: low when the page answers a different question. */ match: number };
 
 /** Best passages for a question (BM25), each with how much of the question it really covers. */
 export function recall(normalised: string, limit = 5, keep: (p: Passage) => boolean = () => true): Hit[] {
@@ -114,7 +114,8 @@ export function recall(normalised: string, limit = 5, keep: (p: Passage) => bool
       // A heading that is mostly about the question beats one that only mentions it among other things.
       const exact = headCover * (terms.filter((w) => p.head.has(w)).length / Math.max(1, p.head.size));
       const fits = p.faq && !yesNo && /^(yes|no)\b/i.test(p.text) ? 0.6 : p.faq ? 1.1 : p.heading === p.page ? 0.85 : 1;
-      return { passage: p, cover: share((w) => p.count.has(w)), headCover, score: score * (1 + headCover + 3 * exact) * fits };
+      const match = p.ask.size ? terms.filter((w) => p.ask.has(w)).length / p.ask.size : 0;
+      return { passage: p, cover: share((w) => p.count.has(w)), headCover, match, score: score * (1 + headCover + 3 * exact) * fits };
     })
     .sort((a, b) => b.score - a.score)
     .slice(0, limit);
