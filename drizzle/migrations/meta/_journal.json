@@ -456,6 +456,13 @@
       "when": 1798137246850,
       "tag": "0064_remove_automatic_front_desk_role_on_signup",
       "breakpoints": true
+    },
+    {
+      "idx": 65,
+      "version": "7",
+      "when": 1798139735637,
+      "tag": "0065_tighten_inventory_reads_and_booking_transitions",
+      "breakpoints": true
     }
   ]
 }

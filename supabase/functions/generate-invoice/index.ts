@@ -791,47 +791,37 @@ serve(async (req) => {
       const callerUserId = claimsData.claims.sub as string | undefined;
       const callerEmail = (claimsData.claims.email as string | undefined)?.toLowerCase();
 
-      // Get existing invoice (service-role read so we can check ownership)
+      // Ownership is decided BEFORE the invoice is looked up, and a caller who is not allowed gets the
+      // same answer as for an invoice that does not exist, so booking IDs cannot be probed.
+      // Email-based ownership is intentionally NOT accepted (recycled emails / stale JWT claims
+      // would otherwise grant cross-account access to PII).
+      void callerEmail;
+      const notFound = () => new Response(JSON.stringify({ success: false, error: 'Invoice not found' }), {
+        status: 404,
+        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      });
+      if (!callerUserId || typeof bookingId !== 'string' || !bookingId) return notFound();
+
+      const { data: isAdmin } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'admin' });
+      const { data: isStaff } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'staff' });
+      let authorized = Boolean(isAdmin || isStaff);
+      if (!authorized) {
+        const { data: bookingRow } = await supabase
+          .from('bookings')
+          .select('user_id')
+          .eq('booking_id', bookingId)
+          .maybeSingle();
+        authorized = Boolean(bookingRow?.user_id && bookingRow.user_id === callerUserId);
+      }
+      if (!authorized) return notFound();
+
       const { data: invoice, error } = await supabase
         .from('booking_invoices')
         .select('*')
         .eq('booking_id', bookingId)
         .single();
 
-      if (error || !invoice) {
-        return new Response(JSON.stringify({ success: false, error: 'Invoice not found' }), {
-          status: 404,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-        });
-      }
-
-      // Ownership check: caller must be the booking's user or an admin/staff role.
-      // Email-based ownership is intentionally NOT accepted (recycled emails / stale JWT claims
-      // would otherwise grant cross-account access to PII).
-      void callerEmail;
-      let authorized = false;
-      if (!authorized && callerUserId) {
-        const { data: bookingRow } = await supabase
-          .from('bookings')
-          .select('user_id')
-          .eq('booking_id', bookingId)
-          .maybeSingle();
-        if (bookingRow?.user_id && bookingRow.user_id === callerUserId) {
-          authorized = true;
-        }
-      }
-      if (!authorized && callerUserId) {
-        const { data: isAdmin } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'admin' });
-        const { data: isStaff } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'staff' });
-        if (isAdmin || isStaff) authorized = true;
-      }
-
-      if (!authorized) {
-        return new Response(JSON.stringify({ success: false, error: 'Forbidden' }), {
-          status: 403,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-        });
-      }
+      if (error || !invoice) return notFound();
 
       // Regenerate HTML if not stored
       if (!invoice.html_content) {
