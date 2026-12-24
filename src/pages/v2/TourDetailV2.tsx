@@ -99,11 +99,18 @@ export default function TourDetailV2() {
     mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
-  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : tour.dormPrice ? `priced at ${displayPrice} per person with private rooms, or ${tour.dormPrice} with dorm beds on the Shillong nights (minimum 4 guests, meals extra)` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
+  // The second price: dorm beds for groups of 4, or Experience by XTSY for couples.
+  const alt = tour.suitePrice
+    ? { price: tour.suitePrice, short: 'with Experience by XTSY', label: 'With Experience by XTSY in Shillong', base: 'Private rooms, 2 guests' }
+    : tour.dormPrice
+      ? { price: tour.dormPrice, short: 'with dorm beds', label: `With dorm beds in ${tour.dormWhere ?? 'Shillong'}`, base: 'Private rooms, 4 guests' }
+      : undefined;
+  const mealsLine = tour.mealsNote ? tour.mealsNote : 'Not included; add on request';
+  const answerBlock = `${tour.title} is ${/^(8|11|18)\b/.test(tour.duration) ? "an" : "a"} ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : alt ? `priced at ${displayPrice} per person with private rooms, or ${alt.price} ${tour.suitePrice ? 'with Experience by XTSY on the Shillong nights (2 guests' : `with dorm beds on the ${tour.dormWhere ?? 'Shillong'} nights (minimum 4 guests`}, ${tour.mealsNote ? `meals: ${tour.mealsNote[0].toLowerCase()}${tour.mealsNote.slice(1)}` : 'meals extra'})` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
-    ...(tour.dormPrice ? [{ label: 'With dorm beds in Shillong', value: tour.dormPrice }] : []),
-    ...(mealsExtra(tour.exclusions) ? [{ label: 'Meals', value: 'Not included; add on request' }] : []),
+    ...(alt ? [{ label: alt.label, value: alt.price }] : []),
+    ...(mealsExtra(tour.exclusions) ? [{ label: 'Meals', value: mealsLine }] : []),
     ...(tour.pickupDrop ? [{ label: 'Starts and ends in', value: tour.pickupDrop }] : []),
     { label: 'Duration', value: tour.duration },
     { label: 'Location', value: tour.location },
@@ -152,7 +159,7 @@ export default function TourDetailV2() {
               {onRequest
                 ? <WaAnchor href={enquire} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Get a quote</WaAnchor>
                 : <button type="button" onClick={() => setIsBookingOpen(true)} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white">Book this tour</button>}
-              <span className="text-[15px] font-extrabold">{onRequest ? 'Price on request' : `${displayPrice} per person${tour.dormPrice ? ` · ${tour.dormPrice} with dorm beds` : ''}`}</span>
+              <span className="text-[15px] font-extrabold">{onRequest ? 'Price on request' : `${displayPrice} per person${alt ? ` · ${alt.price} ${alt.short}` : ''}`}</span>
             </div>
           </div>
           <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
@@ -269,7 +276,7 @@ export default function TourDetailV2() {
                 <>
                   <span className="text-[13px] font-bold text-xt-fog">Starting from</span>
                   <span className="font-display text-[52px] leading-none">{displayPrice}<span className="ml-1 font-sans text-[14px] font-semibold text-xt-fog">/person</span></span>
-                  {tour.dormPrice && <span className="text-[14px] text-xt-fog">Private rooms, 4 guests. With dorm beds in Shillong: <strong className="text-xt-paper">{tour.dormPrice}</strong>. Meals on request.</span>}
+                  {alt && <span className="text-[14px] text-xt-fog">{alt.base}. {alt.label}: <strong className="text-xt-paper">{alt.price}</strong>. {tour.mealsNote ? `${tour.mealsNote}.` : 'Meals on request.'}</span>}
                 </>
               )}
               <div className="flex flex-col gap-1.5 text-[14px] text-xt-fog">

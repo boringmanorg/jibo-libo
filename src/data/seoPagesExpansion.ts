@@ -227,7 +227,7 @@ const experiencePages: SEOPageData[] = [
     'Solo Trip to Meghalaya — Complete Guide', 'Meghalaya is one of India\'s safest and most rewarding solo travel destinations. This guide covers everything you need to plan an unforgettable solo trip — from safety tips to budget breakdowns.',
     [
       { heading: 'Why Meghalaya for Solo Travel', content: 'Meghalaya ranks among India\'s safest states for solo travelers:', listItems: ['Extremely low crime rate', 'Friendly, welcoming locals', 'Well-connected public transport', 'Thriving backpacker community', 'English widely spoken'] },
-      { heading: 'Solo Travel Budget', content: 'Budget breakdown for solo travelers:', listItems: ['Accommodation: ₹450-1,499/night at XTSY', 'Food: ₹300-500/day', 'Transport: ₹500-1,500/day (shared)', 'Activities: ₹200-500/day', 'Total: ₹1,500-4,000/day'] },
+      { heading: 'Solo Travel Budget', content: 'Budget breakdown for solo travelers:', listItems: ['Accommodation: dorm beds from ₹450/night at XTSY', 'Food: ₹300-500/day', 'Transport: ₹500-1,500/day (shared)', 'Activities: ₹200-500/day', 'Total: ₹1,500-4,000/day'] },
       { heading: 'Solo-Friendly Itinerary', content: 'Recommended 5-day solo itinerary:', listItems: ['Day 1: Arrive Shillong, explore Police Bazaar', 'Day 2: Cherrapunji waterfalls & caves', 'Day 3: Dawki river & Mawlynnong village', 'Day 4: Laitlum Canyon trek', 'Day 5: Shillong Peak & departure'] },
     ],
     [
@@ -291,7 +291,7 @@ const experiencePages: SEOPageData[] = [
     'Group Booking Shillong — Dorms & Rooms | XTSY', 'Book group accommodation in Shillong. Dorms & rooms for 4-50+ guests. Special group rates, common areas, event spaces. Book at XTSY.',
     'Group Booking in Shillong', 'Planning a group trip to Shillong? XTSY offers special group rates for colleges, corporates, friend groups, and travel clubs. Accommodation for 4 to 50+ guests.',
     [
-      { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹449/bed/night', 'Travel Clubs: Special monthly rates', 'Includes common area & event space access'] },
+      { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹450/bed/night', 'Travel Clubs: Special monthly rates', 'Includes common area & event space access'] },
       { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Private guided trips for your group', 'Private rooms + dorms combo for mixed groups'] },
     ],
     [
@@ -384,7 +384,7 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Places to Stay in Shillong 2026 — Top Options | XTSY', 'Best places to stay in Shillong. Hostels, hotels, homestays compared. XTSY rated 4.7★. New Shillong Township, dorms from ₹450.',
     'Best Places to Stay in Shillong', 'Looking for the best place to stay in Shillong? Compare hostels, hotels, and homestays. XTSY Travellers Hostel offers the best value with multiple room types and top-rated hospitality.',
     [
-      { heading: 'Accommodation Types', content: 'Shillong offers various stay options:', listItems: ['Hostels (XTSY) — ₹450-1,999/night, social atmosphere', 'Budget Hotels — ₹1,500-3,000/night', 'Homestays — ₹1,000-2,500/night', 'Luxury Hotels — ₹5,000-15,000/night', 'Unique Stays (Experience by XTSY) — ₹5,400/night'] },
+      { heading: 'Accommodation Types', content: 'Shillong offers various stay options:', listItems: ['Hostels (XTSY) — dorm beds from ₹450, private rooms from ₹2,600, social atmosphere', 'Budget Hotels — ₹1,500-3,000/night', 'Homestays — ₹1,000-2,500/night', 'Luxury Hotels — ₹5,000-15,000/night', 'Unique Stays (Experience by XTSY) — ₹5,400/night'] },
       { heading: 'Best Areas to Stay', content: 'Top neighborhoods:', listItems: ['New Shillong Township — peaceful, XTSY location', 'Police Bazaar — city center, shopping', 'Laitumkhrah — cafés, restaurants', 'Upper Shillong — quiet, scenic'] },
     ],
     [

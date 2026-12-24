@@ -21,7 +21,7 @@ export function ShnonpedengStayCard({ dark = false }: { dark?: boolean }) {
         </div>
         <p className={`m-0 text-[14px] ${dark ? 'text-xt-paper/80' : 'text-xt-mute'}`}>The desk confirms availability on WhatsApp; no online booking engine.</p>
         <div className="mt-auto grid gap-3 pt-2">
-          <Btn to={waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Full tents: … Bed spaces: …`)} className="h-auto min-h-12 whitespace-normal py-2 text-center">Check availability on WhatsApp</Btn>
+          <Btn to={waLink(`Hi XTSY! Please check availability for ${CAMP.name}. Dates: … Tents for two: … Tents for one: …`)} className="h-auto min-h-12 whitespace-normal py-2 text-center">Check availability on WhatsApp</Btn>
           <Btn to="/stays/campsite-dawki" kind={dark ? 'outline-light' : 'outline'} className="h-12">See the camp</Btn>
         </div>
       </div>

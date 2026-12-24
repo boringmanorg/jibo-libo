@@ -1,7 +1,7 @@
 /**
  * Shnonpedeng riverside camping: an XTSY franchise accommodation partner, booked through the XTSY desk.
  * The partner runs the camp and its meals; TAB Bistro and XTSY Travellers Hostel do not.
- * Owner-set rates (28 Nov 2026), in rupees. WhatsApp enquiry only: no live availability is shown. Browser-safe: used by /book, /book/campsite and
+ * Owner-set rates (24 Dec 2026), in rupees. WhatsApp enquiry only: no live availability is shown. Browser-safe: used by /book, /book/campsite and
  * /stays/campsite-dawki so every page shows the same figures.
  */
 
@@ -16,7 +16,7 @@ export const CAMP = {
 
 export const CAMP_PLANS = {
   tent: { id: 'tent', title: 'Full tent for two', price: 1400, unit: 'a tent a night', line: 'A whole two-person tent for you and one more guest. Camping and bonfire.', guestsPer: 2 },
-  bed: { id: 'bed', title: 'One bed space', price: 700, unit: 'a person a night', line: 'One bed space in a shared two-person tent, for a solo traveller.', guestsPer: 1 },
+  bed: { id: 'bed', title: 'Tent for one', price: 900, unit: 'a person a night', line: 'A tent to yourself, for a solo traveller. Camping only.', guestsPer: 1 },
 } as const;
 
 export const CAMP_MEALS = {
@@ -34,8 +34,8 @@ export const CAMP_TENTS = 10;
 /** Room-type id the console uses for the camp's tents. */
 export const CAMP_UNIT_ID = 'shnonpedeng-tent';
 
-/** Tents a request uses: one per full tent, one per two bed spaces. */
-export const tentsUsed = (r: { tents: number; beds: number }) => r.tents + Math.ceil(r.beds / 2);
+/** Tents a request uses: one per tent, for one guest or two. */
+export const tentsUsed = (r: { tents: number; beds: number }) => r.tents + r.beds;
 
 /** Partner's own photos (owner, 20 Nov 2026), WebP in public/img/o. Order: hero first. */
 export const CAMP_PHOTOS: { src: string; alt: string }[] = [
@@ -58,14 +58,14 @@ export type CampRequest = {
 
 export type CampQuoteLine = { label: string; amount: number };
 
-/** Guests covered by the chosen tents and bed spaces. */
+/** Guests covered by the chosen tents. */
 export const campGuests = (r: Pick<CampRequest, 'tents' | 'beds'>) => r.tents * CAMP_PLANS.tent.guestsPer + r.beds * CAMP_PLANS.bed.guestsPer;
 
 /** Why the request can't be sent yet, or null. */
 export function campProblem(r: CampRequest): string | null {
   const guests = campGuests(r);
   if (r.nights < 1) return 'Pick check-out at least one night after check-in.';
-  if (guests < 1) return 'Add a tent or a bed space.';
+  if (guests < 1) return 'Add a tent.';
   const ids = Object.keys(CAMP_MEALS) as CampMealId[];
   if (ids.some((m) => r.meals[m] < 0) || ids.reduce((s, m) => s + r.meals[m], 0) > guests) return 'Choose one meal option per guest at most.';
   return null;
@@ -90,7 +90,7 @@ export const CAMP_SEARCH = {
   path: '/stays/campsite-dawki',
   villageMap: 'https://maps.app.goo.gl/WHP3Ki362cBs8g989',
   title: `${CAMP.name} | Umngot River`,
-  description: `${CAMP.name} on the Umngot: ₹${CAMP_PLANS.tent.price.toLocaleString('en-IN')}/tent for two or ₹${CAMP_PLANS.bed.price}/person nightly. Check availability on WhatsApp.`,
+  description: `${CAMP.name} on the Umngot: ₹${CAMP_PLANS.tent.price.toLocaleString('en-IN')}/tent for two or ₹${CAMP_PLANS.bed.price}/tent for one, nightly. Check availability on WhatsApp.`,
   source: { label: 'Meghalaya Tourism: Shnongpdeng / Dawki', url: 'https://www.meghalayatourism.in/experiences/adventure-&-outdoor/water-based-adventures/shnongpdeng-dawki/' },
   planning: 'Meghalaya Tourism describes Dawki as a gateway to the riverside camps of Shnongpdeng. Shnonpedeng Riverside Camping by XTSY is by the Umngot at Shnonpedeng; ask the desk for the camp directions before travelling.',
 } as const;

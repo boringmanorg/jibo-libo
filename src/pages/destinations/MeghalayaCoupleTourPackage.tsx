@@ -8,12 +8,15 @@ import { Heart, Check, Calendar } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
 import PageNotes from '@/components/PageNotes';
+import { COUPLE_EXCLUSIONS, couplePrice, RATES, rupees } from '@/data/meghalayaRates';
+
+const PRICE = couplePrice('5d');
 
 const MeghalayaCoupleTourPackage = () => (
   <div className="min-h-screen bg-background">
     <Helmet>
       <title>Meghalaya Couple Tour Package 2026 — Romantic Getaway | XTSY</title>
-      <meta name="description" content="Romantic Meghalaya tour for couples. Experience by XTSY, private Dawki boating, sunset viewpoints, candlelight dining. Starting ₹18,999 per couple." />
+      <meta name="description" content={`Private 5-day Meghalaya tour for couples from Guwahati: ${rupees(PRICE.room)} per couple with a private room, or ${rupees(PRICE.suite)} with Experience by XTSY.`} />
       <meta name="keywords" content="Meghalaya couple tour, romantic trip Meghalaya, honeymoon Shillong, couple getaway Meghalaya" />
       <link rel="canonical" href="https://xtsy.one/meghalaya-couple-tour-package" />
     </Helmet>
@@ -31,7 +34,7 @@ const MeghalayaCoupleTourPackage = () => (
           <h1 className="text-3xl md:text-4xl font-bold text-foreground">Meghalaya Couple Tour Package</h1>
         </div>
         <p className="mt-4 text-lg text-muted-foreground max-w-3xl">
-          A romantic 5-day getaway designed for couples — featuring Experience by XTSY, private river experiences, sunset viewpoints, and candlelight dining at TAB Bistro.
+          A private 5-day trip for two from Guwahati, with your own car and driver and all four nights in New Shillong. Stay in a private room, or choose Experience by XTSY, the glass suite.
         </p>
         </HeroSplit>
 
@@ -41,23 +44,27 @@ const MeghalayaCoupleTourPackage = () => (
           <div className="flex items-center gap-2 mt-2 text-muted-foreground text-sm">
             <Calendar className="h-4 w-4" /> 5 Days / 4 Nights
           </div>
-          <p className="mt-4 text-3xl font-bold text-foreground">₹18,999 <span className="text-sm font-normal text-muted-foreground">/ per couple</span></p>
+          <p className="mt-4 text-3xl font-bold text-foreground">{rupees(PRICE.room)} <span className="text-sm font-normal text-muted-foreground">per couple, private room</span></p>
+          <p className="mt-1 text-sm font-semibold text-foreground">{rupees(PRICE.suite)} per couple with Experience by XTSY, stay only</p>
+          <p className="mt-1 text-sm font-semibold text-foreground">{rupees(PRICE.suiteWithBreakfast)} per couple with Experience by XTSY and breakfast</p>
           <ul className="mt-4 space-y-2">
             {[
-              '2 nights in Experience by XTSY',
-              '2 nights in XTSY Private Room',
-              'Private boating on Dawki crystal river',
-              'Sunset picnic at Laitlum Canyons',
-              'Candlelight dinner at TAB Bistro',
-              'Guided Cherrapunji & waterfalls tour',
-              'All breakfasts + 2 special dinners',
-              'Airport/station transfers',
+              'Private 5-seater car with driver for all 5 days',
+              'Pickup and drop in Guwahati (airport or railway station)',
+              '4 nights for two in a private room, or Experience by XTSY at the higher price',
+              'Day trip to Dawki and Mawlynnong',
+              'Day trip to the Cherrapunji waterfalls',
+              'Shillong sights and sunset at Laitlum Canyons',
             ].map((item, i) => (
               <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
                 <Check className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
                 {item}
               </li>
             ))}
+          </ul>
+          <h3 className="mt-6 text-sm font-bold text-foreground">Not included</h3>
+          <ul className="mt-2 space-y-1">
+            {COUPLE_EXCLUSIONS.map((item) => <li key={item} className="text-sm text-muted-foreground">{item}</li>)}
           </ul>
           <button
             type="button"
@@ -73,11 +80,11 @@ const MeghalayaCoupleTourPackage = () => (
           id="couple-trip-notes"
           title="How the five days fit together"
           notes={[
-            { h: 'A suggested order', p: 'Arrive and settle into Experience by XTSY, then spend a day on Shillong and the sunset picnic at Laitlum, a day in Cherrapunji, and a day on the Umngot at Dawki. The XTSY desk confirms the final order with you, around your dates and the weather.' },
-            { h: 'Getting there', p: 'Airport or station transfers are included. Most couples arrive at Guwahati, about 3 hours from Shillong by road, so plan an arrival before mid-afternoon to reach the suite in daylight.' },
-            { h: 'Where you stay', p: 'Experience by XTSY is the glass couple suite at XTSY Travellers Hostel in New Shillong Township. The other two nights are in a private room at the same hostel, so you never change towns.' },
+            { h: 'A suggested order', p: 'Arrive and settle in, then spend a day on Shillong and sunset at Laitlum, a day in Cherrapunji, and a day on the Umngot at Dawki. The XTSY desk confirms the final order with you, around your dates and the weather.' },
+            { h: 'Getting there', p: 'Pickup and drop in Guwahati are included. Shillong is about 3 to 4 hours away by road, so plan to arrive before mid-afternoon.' },
+            { h: 'Where you stay', p: `All four nights are at XTSY Travellers Hostel in New Shillong Township, so you never change towns. A private room is ${rupees(RATES.shillongRoom)} a night. Experience by XTSY, the glass suite for two, is ${rupees(RATES.suite)} a night, or ${rupees(RATES.suiteWithBreakfast)} with breakfast. You can also mix the two; the desk works out the price.` },
             { h: 'When to go', p: 'November to April is best: the Umngot at Dawki runs clear for the boat ride and Laitlum sunsets are rarely lost to cloud. In the monsoon the Cherrapunji waterfalls are at their fullest.' },
-            { h: 'Booking', p: 'Message the XTSY desk on WhatsApp with your dates. The booking amount is non-refundable once confirmed, and the plan can be adjusted for a special occasion such as an anniversary or a birthday. Tell us about food preferences for the two special dinners when you book.' },
+            { h: 'Booking', p: 'Message the XTSY desk on WhatsApp with your dates. The booking amount is non-refundable once confirmed, and the plan can be adjusted for a special occasion such as an anniversary or a birthday. Candlelight dinner and meal plans can be added; ask for a quote when you book.' },
           ]}
         />
 

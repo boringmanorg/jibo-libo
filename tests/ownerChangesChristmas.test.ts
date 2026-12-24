@@ -12,7 +12,9 @@ it('uses the owner’s 25 Dec 2026 prices for tours outside Meghalaya', () => {
   expect(price('Tri-Nation')).toBe('₹1,83,899');
   const pkg = (slug: string) => SIGNATURE_PACKAGES.find((p) => p.slug === slug)?.pricePerPerson;
   expect(pkg('5n-6d-tawang-tour')).toBe(24600);
-  expect(pkg('6d-meghalaya-honeymoon-package')).toBe(28800);
+  // From the owner's rates in meghalayaRates.ts, given after the 15% rise.
+  expect(pkg('6d-meghalaya-honeymoon-package')).toBe(17900);
+  expect(pkg('7n-guwahati-shillong-kaziranga-tour')).toBe(20475);
 });
 
 it('shows the hostel cover for workation and never the gate and driveway photos', () => {

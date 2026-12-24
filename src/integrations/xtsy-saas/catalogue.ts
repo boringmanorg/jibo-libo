@@ -70,7 +70,7 @@ export const canonicalPropertyId = (id: string) => LEGACY_PROPERTY[id] ?? id;
 
 /** Name, nightly rate (₹, no GST added) and units for any room type in the console, hostel or camp. */
 export function unitInfo(id: string): { name: string; rate: number; totalUnits: number } | undefined {
-  if (id === CAMP_UNIT_ID) return { name: 'Riverside tent (sleeps 2; bed spaces share a tent)', rate: CAMP_PLANS.tent.price, totalUnits: CAMP_TENTS };
+  if (id === CAMP_UNIT_ID) return { name: 'Riverside tent (sleeps 1 or 2)', rate: CAMP_PLANS.tent.price, totalUnits: CAMP_TENTS };
   const r = ROOM_TYPES[id];
   return r ? { name: r.name, rate: r.basePrice, totalUnits: r.totalUnits } : undefined;
 }

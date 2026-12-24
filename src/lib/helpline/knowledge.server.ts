@@ -3,6 +3,7 @@
  * policy or menu change on the site changes the helpline's answers too. Never type a fact here that
  * already has a module.
  */
+import { coupleLine, PACKAGE_TERMS } from '@/data/meghalayaRates';
 import { AWARDS, BRAND, GOOGLE_RATING, OPERATING_MODEL, PROPERTY_ADDRESS } from '@/data/brandFacts';
 import { BOOKING_URL } from '@/data/booking';
 import { BOOKING_POLICY_ANSWER, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
@@ -119,10 +120,12 @@ Page: https://xtsy.one/tab-bistro
 ${menuSections.map((s) => s.categories.map((c) => `${s.label} / ${c.title}: ${c.items.map((i) => `${i.name} ${i.price}`).join('; ')}${c.note ? ` (${c.note})` : ''}`).join('\n')).join('\n')}`,
 
     `# TOURS
+Meghalaya couple package, 5 days, all nights in Shillong: ${coupleLine('5d')}. https://xtsy.one/tours/meghalaya-couple-tour-package
+${PACKAGE_TERMS} Trips for couples are priced for 2 guests.
 Fixed-price packages, per person:
-${list(SIGNATURE_PACKAGES.map((p) => `${p.title}: ${inr(p.pricePerPerson)} per person, ${p.duration}${p.minGroup ? `, minimum ${p.minGroup} guests` : ''}, pickup and drop ${p.pickupDrop}. https://xtsy.one/tours/${p.slug}`))}
+${list(SIGNATURE_PACKAGES.map((p) => `${p.title}: ${inr(p.pricePerPerson)} per person${p.dormPricePerPerson ? ` with private rooms, or ${inr(p.dormPricePerPerson)} with dorm beds` : ''}${p.suitePricePerPerson ? ` with a private room, or ${inr(p.suitePricePerPerson)} with Experience by XTSY on the Shillong nights` : ''}, ${p.duration}${p.mealsNote ? `, meals: ${p.mealsNote}` : ''}${p.minGroup ? `, minimum ${p.minGroup} guests` : ''}, pickup and drop ${p.pickupDrop}. https://xtsy.one/tours/${p.slug}`))}
 Other trips:
-${list(getAllTours().map((t) => `${t.title}: ${t.price}, ${t.duration}, ${t.location}. https://xtsy.one/tours/${tourSlug(t.title)}`))}
+${list(getAllTours().map((t) => `${t.title}: ${t.price}${t.dormPrice ? ` with private rooms or ${t.dormPrice} with dorm beds` : ''}${t.suitePrice ? ` with a private room or ${t.suitePrice} with Experience by XTSY` : ''}${/\d/.test(t.price) ? ' per person' : ''}, ${t.duration}, ${t.location}. https://xtsy.one/tours/${tourSlug(t.title)}`))}
 Coverage: Northeast India, Tamil Nadu and Kerala in India; Nepal and Bhutan abroad. Tours are confirmed by the Help desk on WhatsApp and are non-refundable once confirmed.`,
 
     `# XTSY RENTALS

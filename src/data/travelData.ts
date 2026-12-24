@@ -3,7 +3,7 @@
 // All tour packages, types, and constants
 // ============================================
 
-import { FROM_SHILLONG, jaintiaInclusions, JAINTIA_EXCLUSIONS, KHADDUM_EXCLUSIONS, KHADDUM_INCLUSIONS, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, planPrice, rupees } from './meghalayaRates';
+import { BIODIVERSITY_EXCLUSIONS, BIODIVERSITY_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, couplePrice, DOUBLE_DECKER_EXCLUSIONS, DOUBLE_DECKER_INCLUSIONS, FROM_SHILLONG, jaintiaInclusions, JAINTIA_EXCLUSIONS, KHADDUM_EXCLUSIONS, KHADDUM_INCLUSIONS, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, planPrice, rupees } from './meghalayaRates';
 import { tourItineraries } from "./tourItineraries";
 import { isDroppedTourSlug } from "./removedPages";
 import { indiaExpansionTours } from "./indiaExpansionTours";
@@ -89,6 +89,12 @@ export interface TourPackage {
   fixedPrice?: boolean;
   /** Price per person with dorm beds on the Shillong nights (Meghalaya packages, minimum 4 guests). */
   dormPrice?: string;
+  /** Cities the dorm price covers, when it is not only Shillong. */
+  dormWhere?: string;
+  /** Couple trips: per-person price with Experience by XTSY on the Shillong nights. */
+  suitePrice?: string;
+  /** What meals the price covers, when there are some. */
+  mealsNote?: string;
   /** Where the tour starts and ends, when it is not Guwahati. */
   pickupDrop?: string;
 }
@@ -153,15 +159,20 @@ const _exclusiveTours: TourPackage[] = [
   {
     id: 201,
     title: "Meghalaya Biodiversity Research Expedition",
-    description: "Comprehensive winter field study of Northeast's unique ecosystems with conservation experts and naturalist guides.",
-    duration: "7 Days",
+    description: "A private nature trip through Meghalaya: sacred forests, root bridges, caves, the Umngot River and the Jaintia Hills, with two nights in Guwahati. Specialist naturalist guides can be arranged and are quoted separately.",
+    duration: "8 Nights / 9 Days",
     difficulty: "Moderate",
-    price: "₹16,800",
+    price: rupees(planPrice('biodiversity').room),
+    dormPrice: rupees(planPrice('biodiversity').dorm),
+    dormWhere: 'Shillong and Guwahati',
+    fixedPrice: true,
+    inclusions: BIODIVERSITY_INCLUSIONS,
+    exclusions: BIODIVERSITY_EXCLUSIONS,
     image: meghalayaBiodiversityAuthenticImg,
     rating: 4.7,
     category: "educational",
     location: "Meghalaya",
-    highlights: ["Expert Naturalist Expeditions", "Endemic Species Documentation", "Research Field Work", "Conservation Workshops", "Night Safari Adventures", "Botanical Garden Visits", "Scientific Photography"],
+    highlights: ["Mawphlang Sacred Forest", "Double Decker Root Bridge trek", "Mawsmai Cave and Nohkalikai Falls", "Umngot River at Dawki", "Jaintia Hills and Krang Suri Falls", "Birds, butterflies and orchids in season"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "Min 4 people · 40+ call for quote"
@@ -250,16 +261,21 @@ export const northeastTours: Record<string, TourPackage[]> = {
     {
       id: 1,
       title: "Double Decker Root Bridge & Cherrapunji",
-      description: "Trek through pristine winter forests to discover 500-year-old living bridges crafted by nature and tribal wisdom.",
-      duration: "5 Days",
+      description: "Five days from Guwahati with a night in Nongriat, beside the double-decker living root bridge, plus Cherrapunji, Dawki and Shillong. The guide, and dinner and breakfast in Nongriat, are in the price.",
+      duration: "4 Nights / 5 Days",
       difficulty: "Moderate",
-    price: "₹12,000",
+    price: rupees(planPrice('double-decker').room),
+      dormPrice: rupees(planPrice('double-decker').dorm),
+      mealsNote: 'Dinner and breakfast in Nongriat; other meals on request',
+      fixedPrice: true,
+      inclusions: DOUBLE_DECKER_INCLUSIONS,
+      exclusions: DOUBLE_DECKER_EXCLUSIONS,
       image: "/__l5e/assets-v1/9600c514-c11c-4166-8a2c-6cc2fc724ba8/xtsyvoyage-nongriat-double-decker-root-bridge.jpeg",
       rating: 4.7,
       category: "adventure",
       location: "Meghalaya",
       groupSize: "Min 4 people · 40+ call for quote",
-      highlights: ["Double Decker Root Bridge Trek", "Rainbow Falls Swim", "Khasi Village Homestays", "Jungle Survival Skills", "Bio-Luminescent Cave Exploration"],
+      highlights: ["Double Decker Root Bridge Trek", "Rainbow Falls Swim", "Night in Nongriat with dinner and breakfast", "Guide included, down and back up", "Dawki and the Umngot River"],
       bestSeason: "Oct-Mar"
     },
     {
@@ -851,16 +867,20 @@ const _coupleLuxuryTours: TourPackage[] = [
   {
     id: 601,
     title: "Romantic Meghalaya Escape",
-    description: "Meghalaya Honeymoon Circuit — Experience by XTSY stay, Cherrapunji waterfalls, Dawki sunrise kayaking, Mawlynnong village, candlelight dinner & Brahmaputra sunset cruise.",
-    duration: "6 Days",
+    description: "Six private days for two: Shillong, the Cherrapunji waterfalls, Mawlynnong, a riverside tent by the Umngot and a last night in Guwahati. Stay in a private room, or choose Experience by XTSY for the Shillong nights.",
+    duration: "5 Nights / 6 Days",
     difficulty: "Easy",
-    price: "₹29,999",
+    price: rupees(couplePrice('6d-escape').room / 2),
+    suitePrice: rupees(couplePrice('6d-escape').suite / 2),
+    fixedPrice: true,
+    inclusions: COUPLE_INCLUSIONS,
+    exclusions: COUPLE_EXCLUSIONS,
     // The reviewed couple photo shown on the card; the old night-sky suite image implied a starry view (photo audit, 4 Dec 2026).
     image: "/img/pl/couple-meghalaya-1-1280.webp",
     rating: 4.7,
     category: "leisure",
     location: "Meghalaya",
-    highlights: ["Experience by XTSY Stay", "Romantic Candlelight Dinner & Bonfire", "Cherrapunji Waterfalls & Garden of Caves", "Mawlynnong & Living Root Bridge", "Dawki Sunrise Kayaking for Couples", "Brahmaputra Sunset Cruise"],
+    highlights: ["Private room or Experience by XTSY in Shillong", "Cherrapunji Waterfalls & Garden of Caves", "Mawlynnong & Living Root Bridge", "Riverside tent for two by the Umngot", "Kamakhya Temple in Guwahati", "Candlelight dinner on request"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "2 people (Couples only)"
@@ -868,15 +888,19 @@ const _coupleLuxuryTours: TourPackage[] = [
   {
     id: 602,
     title: "Meghalaya Honeymoon Cloud Retreat",
-    description: "Ultimate honeymoon experience — panoramic glass ensuite stay with Shillong city tour, Dawki boating, and premium candlelit couple dining.",
-    duration: "5 Days",
+    description: "Five private days for two, with all four nights in Shillong and day trips to Dawki and Cherrapunji. Stay in a private room, or choose Experience by XTSY, the panoramic glass suite.",
+    duration: "4 Nights / 5 Days",
     difficulty: "Easy",
-    price: "₹44,999",
+    price: rupees(couplePrice('5d').room / 2),
+    suitePrice: rupees(couplePrice('5d').suite / 2),
+    fixedPrice: true,
+    inclusions: COUPLE_INCLUSIONS,
+    exclusions: COUPLE_EXCLUSIONS,
     image: "/__l5e/assets-v1/60345ea5-fa2a-4808-a494-1b8b1261d0bb/xtsyvoyage-meghalaya-cover-image.jpeg",
     rating: 4.7,
     category: "leisure",
     location: "Meghalaya",
-    highlights: ["Experience by XTSY Glass Suite — 4 Nights", "Dawki Crystal River Boating", "Shillong Scenic City Tour", "Private Candlelit Dinner", "Couple Photography Package", "Cherry Blossom Walk (Seasonal)"],
+    highlights: ["Four nights in Shillong", "Private room or Experience by XTSY", "Dawki day trip", "Cherrapunji waterfalls day trip", "Shillong city and Laitlum", "Candlelight dinner and photography on request"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "2 people (Couples only)"
@@ -884,15 +908,19 @@ const _coupleLuxuryTours: TourPackage[] = [
   {
     id: 603,
     title: "Meghalaya Adventure Couple Circuit",
-    description: "For adventurous couples — Experience by XTSY as your base, with double decker root bridge trek, caving, and jungle camping.",
-    duration: "7 Days",
+    description: "Seven private days for two who like to walk: the double-decker root bridge trek, Mawsmai Cave, a riverside tent and the Jaintia Hills waterfalls. Stay in a private room in Shillong, or choose Experience by XTSY.",
+    duration: "6 Nights / 7 Days",
     difficulty: "Moderate",
-    price: "₹52,999",
+    price: rupees(couplePrice('7d').room / 2),
+    suitePrice: rupees(couplePrice('7d').suite / 2),
+    fixedPrice: true,
+    inclusions: COUPLE_INCLUSIONS,
+    exclusions: COUPLE_EXCLUSIONS,
     image: "/__l5e/assets-v1/9600c514-c11c-4166-8a2c-6cc2fc724ba8/xtsyvoyage-nongriat-double-decker-root-bridge.jpeg",
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["Experience by XTSY — 2 Nights Base Camp", "Double Decker Root Bridge Trek", "Couple Jungle Camping", "Cave Exploration Together", "Bonfire Night at the Hostel", "Adventure Photo Package"],
+    highlights: ["Private room or Experience by XTSY in Shillong", "Double Decker Root Bridge Trek", "Riverside tent for two by the Umngot", "Mawsmai Cave", "Phe Phe and Krang Suri Falls", "Bonfire Night at the Hostel"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "2 people (Couples only)"
