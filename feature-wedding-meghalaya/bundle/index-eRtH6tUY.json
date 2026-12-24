@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-BYdudKx0.js",
-      "totalBytes": 403520,
+      "bundleName": ".output/public/assets/index-eRtH6tUY.js",
+      "totalBytes": 403536,
       "mappedBytes": 386087,
-      "unmappedBytes": 17343,
+      "unmappedBytes": 17359,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -699,7 +699,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 17343
+          "size": 17359
         },
         "[EOLs]": {
           "size": 90

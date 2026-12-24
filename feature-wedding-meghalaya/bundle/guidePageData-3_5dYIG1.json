@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-BCpiWVrm.js",
-      "totalBytes": 1181437,
-      "mappedBytes": 1181437,
+      "bundleName": ".output/public/assets/guidePageData-3_5dYIG1.js",
+      "totalBytes": 1181430,
+      "mappedBytes": 1181430,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1606
+          "size": 1605
         },
         "../../../src/data/medicalTravel.ts": {
           "size": 20335
@@ -36,13 +36,13 @@
           "size": 26763
         },
         "../../../src/data/newShillong.ts": {
-          "size": 26362
+          "size": 26373
         },
         "../../../src/data/nepalBhutan.ts": {
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 81467
+          "size": 81465
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 55976
@@ -60,10 +60,10 @@
           "size": 6155
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37070
+          "size": 37064
         },
         "../../../scripts/generate-seo-slugs.ts": {
-          "size": 6331
+          "size": 6328
         },
         "../../../src/data/seoPagesRoutes.ts": {
           "size": 20
@@ -93,7 +93,7 @@
           "size": 72032
         },
         "../../../src/data/seoPagesDiningSpokes.ts": {
-          "size": 29157
+          "size": 29155
         },
         "../../../src/data/seoPagesDiningInstitutions.ts": {
           "size": 6782
@@ -123,7 +123,7 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 123144
+          "size": 123140
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 14494

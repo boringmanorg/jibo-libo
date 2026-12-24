@@ -266,7 +266,7 @@
  {
   "url": "/about/privacy-policy",
   "status": 200,
-  "words": 1434,
+  "words": 1423,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -19283,7 +19283,7 @@
  {
   "url": "/tours",
   "status": 200,
-  "words": 3954,
+  "words": 3942,
   "findings": [],
   "seo": {
    "title": "Meghalaya, Northeast India & Beyond Tour Packages | XTSY",
@@ -19832,7 +19832,7 @@
  {
   "url": "/tours/alleppey-houseboat-kumarakom-backwaters",
   "status": 200,
-  "words": 887,
+  "words": 921,
   "findings": [],
   "seo": {
    "title": "Alleppey Houseboat & Kumarakom Backwaters — 3 Days | XTSY",
@@ -19857,14 +19857,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19962,7 +19963,7 @@
  {
   "url": "/tours/arupadai-veedu-six-abodes-of-murugan",
   "status": 200,
-  "words": 1041,
+  "words": 1073,
   "findings": [],
   "seo": {
    "title": "Arupadai Veedu: Six Abodes of Murugan — 6 Days | XTSY",
@@ -20223,7 +20224,7 @@
  {
   "url": "/tours/classic-kerala-kochi-munnar-thekkady-alleppey",
   "status": 200,
-  "words": 1041,
+  "words": 1083,
   "findings": [],
   "seo": {
    "title": "Classic Kerala: Kochi, Munnar, Thekkady & Alleppey | XTSY",
@@ -20248,14 +20249,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20522,13 +20524,13 @@
  {
   "url": "/tours/dravidian-architecture-masterclass",
   "status": 200,
-  "words": 1198,
+  "words": 1178,
   "findings": [],
   "seo": {
    "title": "Dravidian Architecture Masterclass — 10 Days | XTSY",
    "titleLen": 51,
-   "desc": "Exclusive deep dive into Tamil temple architecture with expert archaeologists — decode ancient inscriptions and Chola engineering genius.",
-   "descLen": 137,
+   "desc": "Ten days following Tamil temple architecture from the Pallavas to the Pandyas. A specialist architecture guide can be arranged and is quoted separately.",
+   "descLen": 152,
    "canonical": "https://xtsy.one/tours/dravidian-architecture-masterclass",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20554,8 +20556,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20566,13 +20568,13 @@
  {
   "url": "/tours/grand-tamil-nadu-temple-circuit-premium-heritage",
   "status": 200,
-  "words": 1238,
+  "words": 1183,
   "findings": [],
   "seo": {
    "title": "Grand Tamil Nadu Temple Circuit — Premium Heritage | XTSY",
    "titleLen": 57,
-   "desc": "Ultimate 10-day spiritual odyssey through Tamil Nadu's magnificent Dravidian temples — from Madurai's towering gopurams to Chidambaram's cosmic dance.",
-   "descLen": 150,
+   "desc": "Ten days through Tamil Nadu's great temples: Kanchipuram, Mahabalipuram, Chidambaram, Thanjavur, Srirangam, Madurai and Rameswaram.",
+   "descLen": 131,
    "canonical": "https://xtsy.one/tours/grand-tamil-nadu-temple-circuit-premium-heritage",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20598,8 +20600,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20610,7 +20612,7 @@
  {
   "url": "/tours/great-living-chola-temples-navagraha-circuit",
   "status": 200,
-  "words": 965,
+  "words": 977,
   "findings": [],
   "seo": {
    "title": "Great Living Chola Temples & Navagraha Circuit | XTSY Tours",
@@ -20635,14 +20637,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 15,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20653,7 +20656,7 @@
  {
   "url": "/tours/kannur-bekal-theyyam-north-kerala",
   "status": 200,
-  "words": 943,
+  "words": 967,
   "findings": [],
   "seo": {
    "title": "Kannur, Bekal & Theyyam: North Kerala — 5 Days | XTSY",
@@ -20697,7 +20700,7 @@
  {
   "url": "/tours/kerala-honeymoon-munnar-thekkady-houseboat",
   "status": 200,
-  "words": 1026,
+  "words": 1033,
   "findings": [],
   "seo": {
    "title": "Kerala Honeymoon: Munnar, Thekkady & Houseboat | XTSY Tours",
@@ -20741,7 +20744,7 @@
  {
   "url": "/tours/kerala-temple-trail-guruvayur-to-padmanabhaswamy",
   "status": 200,
-  "words": 953,
+  "words": 971,
   "findings": [],
   "seo": {
    "title": "Kerala Temple Trail: Guruvayur to Padmanabhaswamy | XTSY",
@@ -20766,14 +20769,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20784,13 +20788,13 @@
  {
   "url": "/tours/kerala-winter-backwaters-paradise",
   "status": 200,
-  "words": 1013,
+  "words": 1014,
   "findings": [],
   "seo": {
    "title": "Kerala Winter Backwaters Paradise — 5 Days | XTSY",
    "titleLen": 49,
-   "desc": "Luxurious houseboat cruises through tranquil winter backwaters — perfect weather for palm-fringed canal exploration.",
-   "descLen": 116,
+   "desc": "Five days from Kochi: Fort Kochi, a private houseboat night at Alleppey, the Kumarakom backwaters and Munnar's tea hills.",
+   "descLen": 121,
    "canonical": "https://xtsy.one/tours/kerala-winter-backwaters-paradise",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20816,8 +20820,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20872,7 +20876,7 @@
  {
   "url": "/tours/kochi-athirappilly-guruvayur-short-break",
   "status": 200,
-  "words": 930,
+  "words": 959,
   "findings": [],
   "seo": {
    "title": "Kochi, Athirappilly & Guruvayur Short Break — 4 Days | XTSY",
@@ -20916,7 +20920,7 @@
  {
   "url": "/tours/kodaikanal-madurai-hills-and-temples",
   "status": 200,
-  "words": 982,
+  "words": 994,
   "findings": [],
   "seo": {
    "title": "Kodaikanal & Madurai: Hills and Temples — 5 Days | XTSY",
@@ -20941,14 +20945,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20959,13 +20964,13 @@
  {
   "url": "/tours/kodaikanal-winter-hill-retreat",
   "status": 200,
-  "words": 953,
+  "words": 917,
   "findings": [],
   "seo": {
-   "title": "Kodaikanal Winter Hill Retreat — 3 Days from ₹20,999 | XTSY",
-   "titleLen": 59,
-   "desc": "Misty winter mornings and cool Western Ghats climate — romantic hill station escape with lakes and viewpoints.",
-   "descLen": 110,
+   "title": "Kodaikanal Winter Hill Retreat — 3 Days from ₹6,025 | XTSY",
+   "titleLen": 58,
+   "desc": "Three days in Kodaikanal from Madurai: the lake, Coaker's Walk, Pillar Rocks and the pine forests of the Palani hills.",
+   "descLen": 118,
    "canonical": "https://xtsy.one/tours/kodaikanal-winter-hill-retreat",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20991,8 +20996,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21091,7 +21096,7 @@
  {
   "url": "/tours/madurai-rameswaram-kanyakumari-temple-trail",
   "status": 200,
-  "words": 1002,
+  "words": 1020,
   "findings": [],
   "seo": {
    "title": "Madurai, Rameswaram & Kanyakumari Temple Trail | XTSY Tours",
@@ -21116,14 +21121,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21134,7 +21140,7 @@
  {
   "url": "/tours/madurai-rameswaram-short-pilgrimage",
   "status": 200,
-  "words": 918,
+  "words": 947,
   "findings": [],
   "seo": {
    "title": "Madurai & Rameswaram Short Pilgrimage — 3 Days | XTSY",
@@ -21178,7 +21184,7 @@
  {
   "url": "/tours/mahabalipuram-pondicherry-chennai-heritage-coast",
   "status": 200,
-  "words": 952,
+  "words": 964,
   "findings": [],
   "seo": {
    "title": "Mahabalipuram, Pondicherry & Chennai Heritage Coast | XTSY",
@@ -21203,14 +21209,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21507,11 +21514,11 @@
  {
   "url": "/tours/munnar-tea-hills-eravikulam",
   "status": 200,
-  "words": 910,
+  "words": 922,
   "findings": [],
   "seo": {
-   "title": "Munnar Tea Hills & Eravikulam — 4 Days | XTSY",
-   "titleLen": 45,
+   "title": "Munnar Tea Hills & Eravikulam — 4 Days from ₹8,450 | XTSY",
+   "titleLen": 57,
    "desc": "A short break in Munnar’s rolling tea estates: Eravikulam National Park, the Tea Museum, Top Station and waterfalls on the drive up from Kochi.",
    "descLen": 143,
    "canonical": "https://xtsy.one/tours/munnar-tea-hills-eravikulam",
@@ -21532,14 +21539,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21550,7 +21558,7 @@
  {
   "url": "/tours/munnar-vagamon-thekkady-hills",
   "status": 200,
-  "words": 908,
+  "words": 937,
   "findings": [],
   "seo": {
    "title": "Munnar, Vagamon & Thekkady Hills — 5 Days | XTSY",
@@ -21769,7 +21777,7 @@
  {
   "url": "/tours/ooty-coonoor-nilgiri-mountain-railway",
   "status": 200,
-  "words": 913,
+  "words": 925,
   "findings": [],
   "seo": {
    "title": "Ooty & Coonoor: Nilgiri Mountain Railway — 5 Days | XTSY",
@@ -21794,14 +21802,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21812,7 +21821,7 @@
  {
   "url": "/tours/ooty-kodaikanal-munnar-three-hill-stations",
   "status": 200,
-  "words": 1022,
+  "words": 1052,
   "findings": [],
   "seo": {
    "title": "Ooty, Kodaikanal & Munnar: Three Hill Stations | XTSY Tours",
@@ -21856,7 +21865,7 @@
  {
   "url": "/tours/pancha-bhoota-sthalam-the-five-elements-temples",
   "status": 200,
-  "words": 1002,
+  "words": 1018,
   "findings": [],
   "seo": {
    "title": "Pancha Bhoota Sthalam: The Five Elements Temples | XTSY",
@@ -21881,14 +21890,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22031,13 +22041,13 @@
  {
   "url": "/tours/sacred-temples-of-south-india-9-day-spiritual-journey",
   "status": 200,
-  "words": 1150,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "Sacred Temples of South India — 9 Day Spiritual Journey",
    "titleLen": 55,
-   "desc": "Immersive winter pilgrimage through Tamil Nadu's holiest shrines — witness ancient rituals, experience temple festivals.",
-   "descLen": 120,
+   "desc": "Nine days across South India's sacred temples: Tirupati, Kanchipuram, Mahabalipuram, Chidambaram, Thanjavur, Kumbakonam, Madurai and Rameswaram.",
+   "descLen": 144,
    "canonical": "https://xtsy.one/tours/sacred-temples-of-south-india-9-day-spiritual-journey",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -22063,8 +22073,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22261,13 +22271,13 @@
  {
   "url": "/tours/thekkady-wildlife-spice-winter",
   "status": 200,
-  "words": 943,
+  "words": 912,
   "findings": [],
   "seo": {
-   "title": "Thekkady Wildlife & Spice Winter — 3 Days | XTSY",
-   "titleLen": 48,
-   "desc": "Periyar tiger reserve safaris and aromatic winter spice plantations — ideal season for wildlife and harvest tours.",
-   "descLen": 114,
+   "title": "Thekkady Wildlife & Spice Winter — 3 Days from ₹6,025 | XTSY",
+   "titleLen": 60,
+   "desc": "Three days in Thekkady: Periyar Lake, spice gardens and forest walks in the cardamom hills. Boat rides and guided walks are booked for you and paid for",
+   "descLen": 151,
    "canonical": "https://xtsy.one/tours/thekkady-wildlife-spice-winter",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -22293,8 +22303,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22305,7 +22315,7 @@
  {
   "url": "/tours/tiruvannamalai-kanchipuram-mahabalipuram",
   "status": 200,
-  "words": 988,
+  "words": 1017,
   "findings": [],
   "seo": {
    "title": "Tiruvannamalai, Kanchipuram & Mahabalipuram — 4 Days | XTSY",
@@ -22393,10 +22403,10 @@
  {
   "url": "/tours/trichy-thanjavur-velankanni",
   "status": 200,
-  "words": 962,
+  "words": 990,
   "findings": [],
   "seo": {
-   "title": "Trichy, Thanjavur & Velankanni — 4 Days from ₹8,400 | XTSY",
+   "title": "Trichy, Thanjavur & Velankanni — 4 Days from ₹8,500 | XTSY",
    "titleLen": 58,
    "desc": "River-delta temples and a coastal shrine: Srirangam and the Rockfort at Trichy, Thanjavur’s Big Temple, then the Basilica of Our Lady at Velankanni and Nagore",
    "descLen": 158,
@@ -22437,7 +22447,7 @@
  {
   "url": "/tours/varkala-cliffs-kovalam-trivandrum",
   "status": 200,
-  "words": 962,
+  "words": 976,
   "findings": [],
   "seo": {
    "title": "Varkala Cliffs, Kovalam & Trivandrum — 4 Days | XTSY",
@@ -22462,14 +22472,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 12,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -22523,10 +22534,10 @@
  {
   "url": "/tours/wayanad-hills-kozhikode-coast",
   "status": 200,
-  "words": 934,
+  "words": 963,
   "findings": [],
   "seo": {
-   "title": "Wayanad Hills & Kozhikode Coast — 4 Days from ₹8,400 | XTSY",
+   "title": "Wayanad Hills & Kozhikode Coast — 4 Days from ₹8,450 | XTSY",
    "titleLen": 59,
    "desc": "North Kerala’s green plateau and its old spice port: Kozhikode beach and food streets, the hairpin climb to Wayanad, Pookode Lake, Banasura Sagar Dam and the",
    "descLen": 157,
