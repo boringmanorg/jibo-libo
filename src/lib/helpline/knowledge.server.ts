@@ -23,7 +23,6 @@ import { destinationPath } from '@/data/neTaxonomy';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 import { STATIC_PAGE_DIRECTORY } from '@/data/staticPageDirectory';
 import { isIndexableSEOSlug } from '@/data/seoIndexPolicy';
-import { SATURDAY_GROUP_TOUR as SAT, formatDeparture, nextSaturdayDepartures } from '@/data/saturdayGroupTour';
 import { WORKATION_PLANS } from '@/data/workationPlans';
 import { XTSY_MAPS_URL } from '@/data/siteSchemas';
 import { buildTopics } from '@/pages/v2/faqData';
@@ -122,7 +121,6 @@ ${menuSections.map((s) => s.categories.map((c) => `${s.label} / ${c.title}: ${c.
     `# TOURS
 Fixed-price packages, per person:
 ${list(SIGNATURE_PACKAGES.map((p) => `${p.title}: ${inr(p.pricePerPerson)} per person, ${p.duration}${p.minGroup ? `, minimum ${p.minGroup} guests` : ''}, pickup and drop ${p.pickupDrop}. https://xtsy.one/tours/${p.slug}`))}
-${SAT.name}: ${inr(SAT.pricePerPerson)} per person, minimum ${SAT.minGroup} guests, departs ${SAT.schedule}. Route: ${SAT.route}. Includes: ${SAT.includes.join('; ')}. ${SAT.cancellation} https://xtsy.one/tours/meghalaya-tour-packages
 Other trips:
 ${list(getAllTours().map((t) => `${t.title}: ${t.price}, ${t.duration}, ${t.location}. https://xtsy.one/tours/${tourSlug(t.title)}`))}
 Coverage: Northeast India, Tamil Nadu and Kerala in India; Nepal and Bhutan abroad. Tours are confirmed by the Help desk on WhatsApp and are non-refundable once confirmed.`,
@@ -143,8 +141,10 @@ ${faqs(siteFaqs)}`,
 
 /** Facts that change by the day, kept out of the cached text. */
 export function todayNote(now = new Date()): string {
-  const ist = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Kolkata' }));
-  return `Today is ${formatDeparture(ist)} in India. Next Saturday group tour dates: ${nextSaturdayDepartures(ist, 4).map(formatDeparture).join('; ')} (seats are confirmed by the Help desk).`;
+  const today = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kolkata', day: 'numeric', month: 'short', year: 'numeric',
+  }).format(now);
+  return `Today is ${today} in India. Private trip dates and availability are confirmed by the Help desk; there are no join-in group departures.`;
 }
 
 // ---------- Search over the rest of the site (guides, destinations, tour plans) ----------

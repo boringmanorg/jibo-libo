@@ -32,6 +32,13 @@ describe('helpline knowledge', () => {
     expect(coreKnowledge()).toBe(coreKnowledge());
     expect(todayNote(new Date('2026-12-23T15:00:00Z'))).toMatch(/23 Dec,? 2026/);
   });
+  it('does not revive the removed Saturday group tour and uses the India date', () => {
+    expect(coreKnowledge()).not.toMatch(/Saturday|1st.*3rd|next group departure/i);
+    const note = todayNote(new Date('2026-12-24T20:00:00Z'));
+    expect(note).toContain('25 Dec 2026');
+    expect(note).toContain('no join-in group departures');
+    expect(note).toContain('confirmed by the Help desk');
+  });
   it('finds guides, destinations and tour plans', () => {
     expect(searchSite('Dawki Umngot river boating')).toContain('dawki');
     expect(searchSite('Tawang permit')).toMatch(/permit/i);
