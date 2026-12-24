@@ -19,7 +19,7 @@ describe('helpline knowledge', () => {
   it('carries current prices and policies from the site data', () => {
     const text = coreKnowledge();
     for (const id of ['8-bed-mixed-dorm', 'king-double-room', 'xtsy-270']) expect(text).toContain(`₹${publicRate(id).toLocaleString('en-IN')}`);
-    expect(text).toContain('House of XTSY 1011');
+    expect(text).toContain('House of XTSY, Sohra');
     expect(text).toContain('Butter');
     expect(text).not.toMatch(/undefined|\[object|NaN/);
   });

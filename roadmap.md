@@ -16,6 +16,7 @@
 
 ## Property name and final checks — 16 December 2026
 - [x] Rename the Sohra property to House of XTSY 1011, Sohra without changing its URL or booking terms.
+- [x] Owner, 24 Dec 2026: the name is always "House of XTSY, Sohra" (no "1011", never "Sohra house"); URL and prices unchanged.
 - [x] Desktop and phone checks confirm the new name, equal card dimensions, one cover photo, three room-page photos and renamed WhatsApp enquiry; three booking-term tests pass.
 - [x] Mobile All stays navigation closes the menu even when already on /stays; hostel booking remains unchanged.
 

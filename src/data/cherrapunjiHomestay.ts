@@ -5,7 +5,7 @@ import { HOSTEL_POLICIES } from './hostelPolicies';
 
 /** Owner-confirmed rates and photograph-supported facilities; not live inventory. */
 export const CHERRAPUNJI_HOMESTAY = {
-  name: 'House of XTSY 1011, Sohra',
+  name: 'House of XTSY, Sohra',
   location: 'In Sohra (Cherrapunji), East Khasi Hills, about 3 km from Mawsmai Cave',
   bedrooms: 3,
   guests: 2,
@@ -16,9 +16,9 @@ export const CHERRAPUNJI_HOMESTAY = {
   ],
   amenities: ['Double bed', 'Private bathroom', 'Wi-Fi', 'Free parking', 'Breakfast plan', 'Sofa seating', 'Table', 'Mirror', 'Bedside lighting', 'Curtains'],
   photos: [
-    { src: roomOne.url, alt: 'House of XTSY 1011, Sohra double room with sofa seating, table and mirror' },
-    { src: roomTwo.url, alt: 'House of XTSY 1011, Sohra wood-panelled room with double bed and bedside lighting' },
-    { src: roomThree.url, alt: 'House of XTSY 1011, Sohra room with double bed, curtains and seating area' },
+    { src: roomOne.url, alt: 'House of XTSY, Sohra double room with sofa seating, table and mirror' },
+    { src: roomTwo.url, alt: 'House of XTSY, Sohra wood-panelled room with double bed and bedside lighting' },
+    { src: roomThree.url, alt: 'House of XTSY, Sohra room with double bed, curtains and seating area' },
   ],
 } as const;
 
@@ -81,7 +81,7 @@ export const SOHRA_GUIDE = {
 } as const;
 
 export const SOHRA_FAQS = [
-  { q: 'Is House of XTSY 1011 in Sohra or Shillong?', a: `${CHERRAPUNJI_HOMESTAY.name} is in Sohra (Cherrapunji), about 3 km from Mawsmai Cave. It is a Cherrapunji homestay, separate from XTSY Travellers Hostel in New Shillong Township.` },
+  { q: 'Where is House of XTSY, Sohra?', a: `${CHERRAPUNJI_HOMESTAY.name} is in Sohra (Cherrapunji), about 3 km from Mawsmai Cave. It is a Cherrapunji homestay, separate from XTSY Travellers Hostel in New Shillong Township.` },
   { q: 'What is the nightly price for two guests?', a: 'Stay only is ₹2,600 per night for two guests; with breakfast it is ₹2,900 per night for two guests. A 50% advance payment is required for booking.' },
   { q: 'How do I check availability and book?', a: 'Send your check-in and check-out dates, two-guest requirement and preferred plan to the XTSY desk on WhatsApp. The desk confirms availability and booking arrangements; this homestay has no online booking engine or live availability.' },
   { q: 'How many rooms are there, and do they have private bathrooms?', a: 'The house has three bedrooms, and each has its own private bathroom. The rates shown are per night for two guests; ask the desk if you need more than one room.' },

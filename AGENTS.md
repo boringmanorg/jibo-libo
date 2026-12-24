@@ -56,3 +56,4 @@
 - Keep ranking streak evaluation in the existing weekly tracker's pure helper; latest-per-Monday snapshots and strict weekly gaps prevent ad-hoc runs from inflating alerts.
 - Keep the Guwahati–Tezpur reference shared by copy and route facts; intercity guides must not use origin-name attraction matches.
 - Group vendors only in the client; defer contact UI and policy dialog, not booking interception, to protect first-click policy checks.
+- The Sohra property is always written "House of XTSY, Sohra" (owner, 24 Dec 2026): no "1011" and never "Sohra house"; use `CHERRAPUNJI_HOMESTAY.name` where possible. The page address stays /stays/cherrapunji-homestay.
