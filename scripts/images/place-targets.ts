@@ -112,13 +112,13 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('act-backpacking-india', 'Riverside ghats, India', ['Backpacker India', 'Backpackers India travel'], /backpack/i, ['backpacker india travel', 'backpacking india']),
   // ── New Kerala and Tamil Nadu tours (owner, 25 Dec 2026) ───────────────
   t('tour-94', 'Tea gardens of Munnar, Kerala', ['Munnar tea plantation', 'Munnar tea estate', 'Munnar hills'], /munnar/i, ['munnar tea plantation']),
-  t('tour-95', 'Banasura Sagar reservoir, Wayanad', ['Banasura Sagar Dam', 'Banasura Sagar reservoir', 'Chembra Peak Wayanad', 'Wayanad hills'], /banasura|wayanad|chembra/i, ['wayanad']),
-  t('tour-96', 'Meadows of Vagamon, Kerala', ['Vagamon meadows', 'Vagamon', 'Wagamon hills', 'Vagamon pine forest'], /vagamon|wagamon/i, ['vagamon']),
-  t('tour-97', 'Bekal Fort, North Kerala', ['Bekal Fort', 'Bekal Fort Kasaragod sea', 'Bekal fort beach'], /bekal/i, ['bekal fort']),
+  t('tour-95', 'Hills seen from Banasura Sagar Dam, Wayanad', ['Banasura Sagar Dam', 'Banasura Sagar reservoir', 'Chembra Peak Wayanad', 'Wayanad hills'], /banasura|wayanad|chembra/i, ['wayanad']),
+  t('tour-96', 'Thangalpara, Vagamon, Kerala', ['Vagamon meadows', 'Vagamon', 'Wagamon hills', 'Vagamon pine forest'], /vagamon|wagamon/i, ['vagamon']),
+  t('tour-97', 'The coast from Bekal Fort, North Kerala', ['Bekal Fort', 'Bekal Fort Kasaragod sea', 'Bekal fort beach'], /bekal/i, ['bekal fort']),
   t('tour-98', 'Athirappilly Falls, Kerala', ['Athirappilly Falls', 'Athirapally waterfall', 'Athirappilly waterfalls Chalakudy'], /ath?ira/i, ['athirappilly falls']),
   t('tour-100', 'Tea gardens of the Nilgiris near Ooty', ['Ooty tea plantation', 'Nilgiris tea estate Coonoor', 'Ooty landscape', 'Doddabetta view'], /ooty|nilgiri|coonoor|doddabetta|udhaga/i, ['ooty']),
   t('tour-101', 'Pamban Bridge, Rameswaram', ['Pamban Bridge', 'Pamban Bridge Rameswaram', 'Ramanathaswamy temple corridor', 'Dhanushkodi'], /pamban|ramanathaswamy|rames[hw]|dhanushkodi/i, ['pamban bridge']),
   t('tour-102', 'Arunachaleswarar Temple, Tiruvannamalai', ['Arunachaleswarar Temple Tiruvannamalai', 'Annamalaiyar temple view', 'Tiruvannamalai temple hill'], /arunachal[ae]s|tiruvannamalai|thiruvannamalai|annamalai/i, ['tiruvannamalai']),
-  t('tour-103', 'Rockfort, Tiruchirappalli', ['Rockfort Tiruchirappalli', 'Tiruchirapalli Rock Fort', 'Rock Fort Trichy'], /rock ?fort|trichy|tiruchi/i, ['trichy rock fort']),
+  t('tour-103', 'Rockfort temple above Tiruchirappalli', ['Rockfort Tiruchirappalli', 'Tiruchirapalli Rock Fort', 'Rock Fort Trichy'], /rock ?fort|trichy|tiruchi/i, ['trichy rock fort']),
   t('tour-104', 'Murugan temple by the sea, Tiruchendur', ['Tiruchendur Murugan Temple', 'Thiruchendur temple', 'Tiruchendur', 'Palani Murugan temple'], /th?iruchendur|palani/i),
 ];
