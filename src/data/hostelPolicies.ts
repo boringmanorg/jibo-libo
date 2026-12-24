@@ -30,6 +30,20 @@ export const HOUSE_RULES_TEXT = {
   children: `Children are welcome in private rooms only, not in dorms. No extra charge for children under ${HOSTEL_POLICIES.childrenFreeUnder}.`,
   dorms: `Dorms are for guests aged ${HOSTEL_POLICIES.mainGuestMinAge} and over.`,
   smoking: 'Smoking is allowed in private rooms. No smoking in the dorms.',
+  // Owner, 25 Dec 2026.
+  alcohol: 'In-house guests may bring their own alcohol and drink it in private rooms. It is not allowed in the dorms. TAB Bistro does not serve alcohol.',
+  visitors: 'Outside visitors are allowed.',
+  localGuests: 'Local residents can stay for work or medical reasons, with an original government photo ID.',
+} as const;
+
+/** What the Shillong hostel has (owner, 25 Dec 2026), worded once for every page. */
+export const FACILITIES_TEXT = {
+  parking: 'Yes, parking is available and free.',
+  power: 'Power backup covers the restaurant area only, not the rooms or dorms.',
+  tv: 'There is a TV in the restaurant and in Experience by XTSY. The other rooms and the dorms do not have one.',
+  balcony: 'The dorms and Experience by XTSY have a balcony. The King Room and the Triple Room with Mountain View do not.',
+  extraBed: 'No, extra beds are not available. The King Room is for up to 2 guests and the Triple Room for up to 3.',
+  nearby: 'ATMs, medical shops and hospitals are about 5 minutes away by car, or 15 minutes on foot.',
 } as const;
 
 /** "₹2,000" */

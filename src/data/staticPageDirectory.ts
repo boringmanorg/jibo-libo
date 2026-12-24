@@ -272,7 +272,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/workation",
     "title": "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY",
-    "description": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, power backup, quiet hours and discounted weekly and monthly long-stay rates."
+    "description": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and discounted weekly and monthly long-stay rates."
   },
   {
     "path": "/stays/experience-by-xtsy",

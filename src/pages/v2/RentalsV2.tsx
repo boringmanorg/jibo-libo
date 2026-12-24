@@ -28,6 +28,7 @@ const FAQS = [
   { q: 'Where do I pick up and drop the vehicle?', a: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
   { q: 'Is there a kilometre limit?', a: `No. There is no kilometre limit on any vehicle; fuel is extra.` },
   { q: 'Who owns the vehicles?', a: RENTAL_TERMS.supplier },
+  { q: 'Who can rent a vehicle?', a: RENTAL_TERMS.driverAge },
   { q: 'Who pays for damage?', a: `${RENTAL_TERMS.damage} Check the vehicle with the desk at pickup and note any existing marks.` },
   { q: 'Is there a minimum rental period?', a: 'Minimum rental is 1 day (24 hours). Weekly and monthly discounts available - contact us for special rates.' },
 ];

@@ -7,6 +7,10 @@
 const PHRASES: [RegExp, string][] = [
   [/\bcheck(ed|ing)?[\s-]*in\b/g, 'checkin'], [/\bcheck(ed|ing)?[\s-]*out\b/g, 'checkout'],
   [/\bwi[\s-]?fi\b|\binternet\b|\bnet speed\b/g, 'wifi'], [/\bhow (much|many rupees)\b|\bcost(s|ing)?\b|\brates?\b|\btariff\b|\bcharges?\b|\bfare\b|\bpricing\b|\bprices\b/g, 'price'],
+  [/\b(ladki|ladkiya|ladkiyan|ladkiyo|ladkiyon|aurat|mahila)\b/g, 'women'], [/\b(sharab|daru|daaru)\b/g, 'alcohol'], [/\bshaa?di (nahi|nhi)( hui| huyi)?\b|\bbina shaa?di\b/g, 'unmarried'],
+  [/\b(bachcha|bachche|bacche|baccha|bacchon|bachchon|bachho)\b/g, 'kids'], [/\bmujhe\b|\bhume\b|\bhumein\b/g, ' '],
+  [/\bkitne din\b/g, 'how many days'], [/\bpahaa?di (rasta|raasta|road)\b|\bpahaad\b/g, 'hill roads'], [/\b(rasta|raasta)\b/g, 'road'], [/\bw(a|aa)pas\b/g, 'back'], [/\b(milega|milegi|milta|milti|chahiye|batao|bataiye|sakte|sakta|sakti|karna|karne|karo|dena|padega|lagega|lagta|jaye|jaaye|aaye|aana|hui|raha|rahe)\b/g, ' '],
+  [/\bkal ke liye\b/g, 'tomorrow'], [/\brehna|rahna|rukna\b/g, 'stay'], [/\bactiva\b|\bscooters?\b/g, 'scooty'], [/\bcost\b/g, 'price'],
   [/\b(kitna|kitne|kitni|kya rate|daam|paisa|paise|evlo|evvalavu|yevlo)\b/g, 'price'], [/कितना|कितने|कितनी|कीमत|दाम|எவ்வளவு|விலை/g, ' price '],
   [/\b(kamra|kamre|arai)\b|कमरा|कमरे|அறை/g, ' room '], [/\b(khana|khaana|saapadu|sapadu)\b|खाना|சாப்பாடு/g, ' food '],
   [/\b(nashta|naashta)\b|नाश्ता/g, ' breakfast '], [/\b(kahan|kaha|kidhar|enga|engae)\b|कहाँ|कहां|எங்கே/g, ' where '],
@@ -14,7 +18,7 @@ const PHRASES: [RegExp, string][] = [
   [/\b(raat|raate)\b|रात/g, ' night '], [/\bdin\b|दिन/g, ' day '], [/\b(log|logon|per)\b(?=\s|$)|लोग/g, ' people '],
   [/\b(gaadi|gadi)\b|गाड़ी/g, ' car '], [/\b(ghumna|ghoomna|yatra)\b|यात्रा|घूमना/g, ' tour '], [/\b(namaste|namaskar|vanakkam|khublei)\b|नमस्ते|வணக்கம்/g, ' hello '],
   [/\b(dhanyavad|shukriya|nandri)\b|धन्यवाद|நன்றி/g, ' thanks '], [/\b(aur|और)\b/g, ' and '],
-  [/\bbir(i)?yanis?\b/g, 'biryani'], [/\b(ghumne|ghoomne)\b/g, 'visit'], [/\bjagah(on|e)?\b/g, 'places'], [/ரூம்/g, ' room '], [/\bmahabs\b|\bmamallapuram\b/g, 'mahabalipuram'], [/\balappuzha\b|\balleppy\b|\ballepey\b|\balapuzha\b|\bal+ep+[ey]+\b/g, 'alleppey'], [/\bcochin\b|\bernakulam\b/g, 'kochi'],
+  [/\bbir(i)?yanis?\b/g, 'biryani'], [/\b(ghumne|ghoomne)\b/g, 'visit'], [/\bjagah(on|e)?\b/g, 'places'], [/ரூம்/g, ' room '], [/\bstarters?\b/g, 'appetizers'], [/\bmahabs\b|\bmamallapuram\b/g, 'mahabalipuram'], [/\balappuzha\b|\balleppy\b|\ballepey\b|\balapuzha\b|\bal+ep+[ey]+\b/g, 'alleppey'], [/\bcochin\b|\bernakulam\b/g, 'kochi'],
   [/\bcalicut\b/g, 'kozhikode'], [/\bthiruvananthapuram\b/g, 'trivandrum'], [/\budhagamandalam\b|\booti\b/g, 'ooty'], [/\bkodai\b/g, 'kodaikanal'],
   [/\btiruchirappalli\b|\btiruchi\b/g, 'trichy'], [/\brameshwaram\b|\brameswar\b/g, 'rameswaram'], [/\bpuducherry\b|\bpondy\b/g, 'pondicherry'], [/\bthiruvannamalai\b/g, 'tiruvannamalai'],
   [/\bcherrapunjee\b|\bcherrapunji\b|\bcherapunji\b/g, 'sohra'], [/\bshnongpdeng\b|\bsnonpdeng\b|\bshnongpedeng\b|\bshnongpdeng\b/g, 'shnonpedeng'], [/\bneigrims\b|\bneigrihms hospital\b/g, 'neigrihms'],
@@ -72,9 +76,9 @@ function distance(a: string, b: string, max: number): number {
 }
 
 /** Corrects words the site never uses to the closest one it does ("alepey" to "alleppey"). Unknown words with no close match stay. */
-export function correct(normalised: string, vocabulary: Map<string, number>): string {
+export function correct(normalised: string, vocabulary: Map<string, number>, known?: Set<string>): string {
   return normalised.replace(/[a-z]{4,}/g, (w) => {
-    if (vocabulary.has(w) || vocabulary.has(stem(w)) || STOP.has(w)) return w;
+    if (known?.has(w) || vocabulary.has(w) || vocabulary.has(stem(w)) || STOP.has(w)) return w;
     const max = w.length >= 8 ? 2 : 1;
     let best = w; let bestDistance = max + 1; let bestCount = 0;
     for (const [v, count] of vocabulary) {
