@@ -1,6 +1,7 @@
 // SEO Pages Expansion — 230+ new keyword-targeted pages
 // Competitor capture, transport, travel agency, experience, accommodation, long-tail tourism
 
+import { priceLine } from './meghalayaRates';
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
 import { MEGHALAYA_MONTHS } from '@/data/meghalayaMonths';
@@ -16,7 +17,7 @@ export type ExtendedCategory = SEOPageCategory | 'transport' | 'competitor-captu
 const mkPage = (
   slug: string, category: SEOPageCategory, schemaType: SchemaType,
   title: string, metaDesc: string, h1: string, intro: string,
-  sections: { heading: string; content: string; listItems?: string[] }[],
+  sections: SEOPageData['sections'],
   faqs: { question: string; answer: string }[],
   related: string[], keywords: string[],
   ctaText = 'Book Now', ctaLink = BOOKING_URL
@@ -174,7 +175,7 @@ const travelAgencyPages: SEOPageData[] = [
     [
       { heading: 'Our Services', content: 'Complete travel solutions:', listItems: ['Customized Meghalaya tour packages', 'Hotel & hostel bookings', 'Car & bike rentals', 'Airport/station transfers', 'Guided treks & adventure activities', 'Group & corporate travel planning'] },
       { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 267 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with our own hostel, restaurant, and transport fleet. Local expertise you can trust.' },
-      { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: ['3-Day Shillong Explorer — ₹8,999/person', '5-Day Meghalaya Circuit — ₹14,999/person', '7-Day Complete Meghalaya — ₹19,999/person', 'Custom packages available on request'] },
+      { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: [`3-day Shillong weekend: ${priceLine('3d')}`, `5-day Shillong and Meghalaya: ${priceLine('5d')}`, `7-day circuit with the root bridge trek: ${priceLine('7d')}`] },
     ],
     [
       { question: 'Can you customize a tour package?', answer: 'Yes! We specialize in customized packages. Tell us your dates, budget, and interests, and we\'ll create the perfect Meghalaya itinerary.' },
@@ -291,7 +292,7 @@ const experiencePages: SEOPageData[] = [
     'Group Booking in Shillong', 'Planning a group trip to Shillong? XTSY offers special group rates for colleges, corporates, friend groups, and travel clubs. Accommodation for 4 to 50+ guests.',
     [
       { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹449/bed/night', 'Travel Clubs: Special monthly rates', 'Includes common area & event space access'] },
-      { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Guided group tours available', 'Private rooms + dorms combo for mixed groups'] },
+      { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Private guided trips for your group', 'Private rooms + dorms combo for mixed groups'] },
     ],
     [
       { question: 'Do you offer discounts for large groups?', answer: 'Yes! Groups of 10+ get special rates starting at ₹450/bed/night. Contact us on WhatsApp for a custom quote.' },
@@ -811,16 +812,18 @@ const weddingExpansionPages: SEOPageData[] = [
 // ============================================================================
 const hospitalExpansionPages: SEOPageData[] = [
   mkPage('hospital-accommodation-shillong', 'hospitals', 'LodgingBusiness',
-    'Hospital Accommodation Shillong — Near NEIGRIHMS', 'Affordable accommodation near hospitals in Shillong. Patient attendants & families. From ₹450/night near NEIGRIHMS. Book XTSY.',
-    'Hospital Accommodation in Shillong', 'Need accommodation near hospitals in Shillong? XTSY offers comfortable stays for patient attendants and families near NEIGRIHMS and other major hospitals.',
+    'Hospital Accommodation Shillong — Near NEIGRIHMS', 'Hospital accommodation in Shillong, 2.2 km from NEIGRIHMS: dorm beds from ₹450 and private rooms from ₹2,600 for patients, attendants and families.',
+    'Hospital Accommodation in Shillong', 'Need a place to stay while someone is being treated in Shillong? XTSY Travellers Hostel is 2.2 km by road from NEIGRIHMS in New Shillong Township, with private rooms for a patient and family member and dorm beds for attendants.',
     [
-      { heading: 'Near NEIGRIHMS', content: 'Accommodation options:', listItems: ['XTSY is 15 min from NEIGRIHMS', 'Dorm beds from ₹450/night', 'Private rooms from ₹2,600/night', 'Weekly/monthly rates available', 'Kitchen access for home cooking', 'Quiet, restful environment'] },
-      { heading: 'What We Provide', content: 'Support for hospital visitors:', listItems: ['Flexible check-in/check-out', 'Luggage storage during hospital visits', 'WiFi for staying connected', 'In-house meals at TAB Bistro', 'Local transport assistance'] },
+      { heading: 'Near NEIGRIHMS', content: 'The hostel is on Mawdiangdiang Road, in the same township as the hospital.', listItems: ['2.2 km by road from NEIGRIHMS', 'Dorm beds from ₹450/night', 'Private rooms from ₹2,600/night', 'TAB Bistro on site: breakfast and dinner, lunch on pre-order'] },
+      { heading: 'Which room suits whom', content: 'A private room is the better choice for a patient: it is quieter and has space for a family member. Dorm beds suit attendants on their own; dorms are for guests aged 18 and over, and children can stay in private rooms only. Check-in is from 12 PM and check-out by 11 AM. If the patient cannot manage stairs or needs medical equipment in the room, tell the desk before booking.' },
+      { heading: 'Help with the hospital visit', content: 'For ₹2,500 per patient, for the whole visit, the XTSY desk helps with NEIGRIHMS appointments and registration, your stay and cabs, with no commission. A person with you at the hospital in the daytime is ₹1,000 a day extra.', listItems: [], links: [{ to: '/guides/neigrihms-medical-travel-assistance', label: 'Medical travel assistance' }, { to: '/guides/neigrihms-opd-timings-and-departments', label: 'NEIGRIHMS OPD timings' }] },
     ],
     [
-      { question: 'Is XTSY close to NEIGRIHMS hospital?', answer: 'XTSY is approximately 6 km (15 minutes) from NEIGRIHMS. Auto-rickshaws are easily available between the two locations.' },
+      { question: 'Is XTSY close to NEIGRIHMS hospital?', answer: 'Yes. It is 2.2 km by road, in the same New Shillong Township.' },
+      { question: 'Can a patient stay at XTSY during treatment?', answer: 'Yes, if the patient does not need nursing care or medical equipment in the room. XTSY is a hostel, not a care facility. Tell the desk about any mobility needs before you book.' },
     ],
-    ['hotel-near-neigrihms-shillong', 'guest-house-neigrihms-shillong', 'budget-stay-shillong'],
+    ['neigrihms-medical-travel-assistance', 'neigrihms-opd-timings-and-departments', 'rooms-near-neigrihms'],
     ['hospital accommodation shillong', 'stay near neigrihms', 'accommodation for patients shillong', 'hospital nearby stay shillong']
   ),
 

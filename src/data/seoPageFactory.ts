@@ -696,7 +696,7 @@ export function buildGroupTourPage(slug: string): SEOPageData {
     related: ['meghalaya-tour-packages', 'shillong-tour-package', 'corporate-retreat-shillong', 'best-hostel-in-shillong', 'meghalaya-travel-guide'],
     ctaText: 'Get Group Quote',
     ctaLink: waLink(`Hi XTSY, I'd like a quote for a ${intentLabel.toLowerCase()} in ${scopeLabel}.`),
-    keywords: [`${intentLabel.toLowerCase()} ${scopeLabel.toLowerCase()}`, `${scopeLabel.toLowerCase()} group tour`, `${scopeLabel.toLowerCase()} team outing`, 'northeast india group tour'],
+    keywords: [`${intentLabel.toLowerCase()} ${scopeLabel.toLowerCase()}`, `${scopeLabel.toLowerCase()} team outing`],
     quickAnswer,
   });
 }

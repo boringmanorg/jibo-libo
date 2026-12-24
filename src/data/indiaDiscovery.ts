@@ -13,7 +13,6 @@
  */
 import type { SEOPageData } from './seoPages';
 import { DESTINATIONS, MONTHS, SEASON_OF_MONTH, XTSY_REGIONS, destinationById, type Destination, type Season, type TravellerType } from './indiaDiscoveryCatalogue';
-import { SATURDAY_GROUP_TOUR } from './saturdayGroupTour';
 
 type Page = Omit<SEOPageData, 'category' | 'schemaType'> & { quickAnswer: string };
 
@@ -30,7 +29,7 @@ const PLAN_WITH_XTSY = {
   heading: 'Plan it with XTSY',
   content: 'XTSY plans trips in Northeast India, Nepal, Bhutan, Kerala and Tamil Nadu, with hotels from its network and its own hostel in New Shillong Township. Message the desk with your dates.',
   listItems: [
-    `Meghalaya & Guwahati Saturday group tour: ${SATURDAY_GROUP_TOUR.duration}, ₹${SATURDAY_GROUP_TOUR.pricePerPerson.toLocaleString('en-IN')} per person, ${SATURDAY_GROUP_TOUR.schedule} (minimum ${SATURDAY_GROUP_TOUR.minGroup} guests)`,
+    'Private Meghalaya tours from Guwahati, on your own dates',
     'Nepal and Bhutan trips from India, planned on WhatsApp',
     'Kerala and Tamil Nadu tours: backwaters, tea hills and temple towns',
     'Car rentals and cars with drivers from Guwahati',

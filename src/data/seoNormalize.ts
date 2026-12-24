@@ -169,7 +169,7 @@ const extraFaqsFor = (cat: SEOPageCategory, topic: string): SEOFaq[] => {
   }
   return [
     // Owner, 5 Dec 2026: XTSY helps with all travel assistance and the tours it lists, except group tours.
-    { question: `Can XTSY help me plan ${low}?`, answer: `Yes. The XTSY desk helps with all travel arrangements, from transport and permits to hotels through its accommodation network across Northeast India, and runs the tours listed on the site (no group tours). Share your dates on WhatsApp ${WA}.` },
+    { question: `Can XTSY help me plan ${low}?`, answer: `Yes. The XTSY desk helps with all travel arrangements, from transport and permits to hotels through its accommodation network across Northeast India, and runs the private tours listed on the site (no group tours). Share your dates on WhatsApp ${WA}.` },
   ];
 };
 

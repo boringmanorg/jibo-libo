@@ -127,7 +127,7 @@ export const whyXTSYSection = (): SEOSection => ({
   listItems: [
     "Experience by XTSY — India's Most Romantic Couple En-suite",
     'Rated 4.7★ on Google from 267 reviews',
-    'Pluxee India partner — corporate stays via employee-benefit vouchers accepted',
+    'Pluxee cards (formerly Sodexo) accepted on direct bookings',
     `24/7 WhatsApp booking & on-trip support — ${BRAND.whatsappDisplay}`,
     'Own stay in New Shillong Township; tours, transport and rentals across Northeast India',
   ],

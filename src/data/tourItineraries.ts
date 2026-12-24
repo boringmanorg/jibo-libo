@@ -278,12 +278,12 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Early morning arrival, drive: 8-9 hrs via Dudhnoi–Garo Hills",
       activities: [
         "Early morning arrival at Guwahati Airport/Station (5-6 AM preferred)",
-        "XTSY pickup — packed breakfast on the road",
+        "XTSY pickup",
         "Direct drive through Dudhnoi & Garo Hills (bypassing Tura)",
         "Lunch stop near Williamnagar",
         "Scenic drive through remote Garo villages",
         "Reach Baghmara by evening",
-        "Check-in, dinner & early night — big day tomorrow"
+        "Check-in & early night — big day tomorrow"
       ],
       overnight: "Baghmara"
     },
@@ -296,10 +296,9 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Jungle trek to Wari Chora canyon",
         "Traditional wooden boat ride through the emerald canyon",
         "Explore pristine turquoise waters & photograph the gorge",
-        "Packed lunch in the wilderness",
+        "Lunch stop",
         "Return trek by early afternoon",
         "Afternoon: Quick visit to Siju Cave & Simsang River viewpoint",
-        "Farewell dinner with local Garo cuisine",
         "Rest & pack up"
       ],
       overnight: "Baghmara"
@@ -309,7 +308,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Baghmara → Guwahati / Shillong (Departure)",
       route: "Drive: 8-9 hrs to Guwahati or 7 hrs to Shillong",
       activities: [
-        "Early breakfast & checkout",
+        "Early checkout",
         "Scenic return drive through Garo Hills",
         "Lunch stop en route",
         "Drop-off at Guwahati Airport/Station OR Shillong (your choice)",
@@ -414,8 +413,9 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Shillong → Krem Chympe Cave",
       route: "Drive to Krem Chympe",
       activities: [
-        "After breakfast — drive to Krem Chympe",
-        "Cave exploration with local guide (whole day)",
+        "Very early start for Khaddum village (4-5 hrs)",
+        "Safari from Khaddum village to the halfway point, then about 30 minutes on foot",
+        "Cave visit with a local guide; life jacket included",
         "Boating inside the cave",
         "Stalactites & limestone chambers photography",
         "Torch / headlamp compulsory — moderate walking inside cave"
@@ -425,9 +425,9 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
     {
       day: "Day 3",
       title: "Jowai → Moopun Falls → Shillong",
-      route: "Drive: 1 hr to Moopun Falls",
+      route: "Drive to Moopun Falls",
       activities: [
-        "After breakfast — drive to Moopun Falls",
+        "Morning drive to Moopun Falls",
         "Short hike to viewpoints",
         "Exploring natural stone bridge",
         "Picnic & photography",
@@ -439,8 +439,8 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       day: "Day 4",
       title: "Shillong → Guwahati (Departure)",
       activities: [
-        "After breakfast — drive to Guwahati",
-        "Lunch near Nongpoh",
+        "Morning drive to Guwahati",
+        "Lunch stop near Nongpoh",
         "Optional Umiam Lake stop",
         "Drop-off at Guwahati Airport/Railway Station",
         "Trip concludes"
@@ -615,28 +615,25 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   6: [
     {
       day: "Day 1",
-      title: "Guwahati to Krang Suri",
-      route: "Drive: 5-6 hrs via Jowai",
+      title: "Shillong to Krang Suri and Jowai",
+      route: "About 3 hours to Krang Suri via Jowai",
       activities: [
-        "Pickup from Guwahati Airport/Station",
-        "Drive through Jaintia Hills",
-        "Arrival & trek to Krang Suri Waterfall",
-        "Swim in turquoise natural pools",
-        "Photography at the stunning cascade",
-        "Evening at local Jaintia homestay"
+        "Pickup in Shillong",
+        "Drive through the Jaintia Hills",
+        "Walk down to Krang Suri Falls",
+        "Swim in the turquoise pools when the water level allows",
+        "Drive back to Jowai for the night"
       ],
-      overnight: "Jaintia Hills Homestay"
+      overnight: "Jowai"
     },
     {
       day: "Day 2",
-      title: "Exploration & Departure",
+      title: "Krang Suri again, then Shillong",
       activities: [
-        "Morning revisit to Krang Suri — fewer crowds",
-        "Explore nearby caves & viewpoints",
-        "Jaintia tribal market visit",
-        "Local lunch — smoked pork & rice beer",
-        "Drive back to Guwahati",
-        "Drop-off at Airport/Railway Station"
+        "Early return to Krang Suri, before the crowds",
+        "Jowai market",
+        "Drive back to Shillong",
+        "Drop in Shillong"
       ]
     }
   ],
@@ -645,15 +642,13 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   7: [
     {
       day: "Day 1",
-      title: "Guwahati → Shillong",
-      route: "Drive: 3-4 hrs",
+      title: "Shillong",
       activities: [
-        "Pickup from Guwahati Airport/Station",
-        "En route: Umiam Lake – quick photo stop",
-        "Nongpoh – snacks / coffee break & lunch enroute",
-        "Shillong evening: Ward's Lake",
+        "Pickup in Shillong",
+        "Ward's Lake",
         "Cathedral of Mary Help of Christians",
-        "Police Bazaar (dinner + stroll)"
+        "Umiam Lake viewpoint",
+        "Evening at Police Bazaar"
       ],
       overnight: "Shillong"
     },
@@ -663,27 +658,21 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Full waterfall day — early start",
       activities: [
         "Drive to Moopun Falls (2.5-3 hrs via Khliehriat → Mutong village)",
-        "Moopun Falls — easy 5-10 min walk from parking",
-        "Exploring natural stone bridge",
-        "Picnic, photography & short hike to viewpoints",
-        "Swimming & relax time at Moopun",
+        "Moopun Falls: 5-10 min walk from the parking",
+        "Natural stone bridge and viewpoints",
         "Drive to Phe Phe Falls (1.5-2 hrs)",
         "Short trek to Phe Phe Falls (15-30 mins one way)",
-        "Swimming, boating, kayaking & photography",
-        "Nature walks around the falls",
         "Drive to Jowai (30-40 mins)"
       ],
       overnight: "Jowai"
     },
     {
       day: "Day 3",
-      title: "Jowai → Guwahati",
+      title: "Jowai → Shillong",
       activities: [
-        "Drive to Guwahati",
-        "Lunch enroute",
-        "Fancy Bazaar visit (optional)",
-        "Drop-off at Airport/Railway Station",
-        "Trip concludes"
+        "Jowai market and viewpoints",
+        "Drive back to Shillong",
+        "Drop in Shillong"
       ]
     }
   ],
@@ -692,40 +681,36 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   8: [
     {
       day: "Day 1",
-      title: "Guwahati to Krang Suri Falls",
-      route: "Drive: 5-6 hrs via Jowai",
+      title: "Shillong to Krang Suri Falls and Jowai",
+      route: "About 3 hours to Krang Suri via Jowai",
       activities: [
-        "Pickup from Guwahati Airport/Station",
-        "Drive to Jaintia Hills",
-        "Trek to Krang Suri Waterfall",
-        "Swimming in turquoise natural pools",
-        "Photography session at sunset light"
+        "Pickup in Shillong",
+        "Drive to the Jaintia Hills",
+        "Walk down to Krang Suri Falls",
+        "Swim in the turquoise pools when the water level allows",
+        "Drive back to Jowai"
       ],
-      overnight: "Jaintia Hills Homestay"
+      overnight: "Jowai"
     },
     {
       day: "Day 2",
-      title: "Moopun Falls & Hidden Cascades",
-      route: "Drive: 2-3 hrs",
+      title: "Moopun Falls",
       activities: [
-        "Trek to Moopun Falls through subtropical forest",
-        "Multi-tier waterfall swimming & rock slides",
-        "Explore hidden cascades above main falls",
-        "Packed jungle lunch",
-        "Photography at lesser-known waterfalls",
-        "Return to base"
+        "Drive to Moopun Falls via Khliehriat",
+        "Natural stone bridge and viewpoints",
+        "Time at the pools",
+        "Return to Jowai"
       ],
-      overnight: "East Khasi Hills Homestay"
+      overnight: "Jowai"
     },
     {
       day: "Day 3",
-      title: "Departure",
+      title: "Phe Phe Falls, then Shillong",
       activities: [
-        "Morning visit to a local waterfall",
-        "Village walk & Khasi breakfast",
-        "Drive back to Guwahati",
-        "Drop-off at Airport/Railway Station",
-        "Trip concludes"
+        "Drive to Phe Phe Falls (30-40 mins)",
+        "Short trek to the falls (15-30 mins one way)",
+        "Drive back to Shillong",
+        "Drop in Shillong"
       ]
     }
   ],

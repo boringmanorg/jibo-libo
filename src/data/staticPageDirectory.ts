@@ -146,7 +146,7 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/tours/meghalaya-tour-packages",
-    "title": "Meghalaya Tour Packages 2026 — Starting ₹7,999 | XTSY",
+    "title": "Meghalaya Tour Packages 2026: Private Trips | XTSY",
     "description": "Meghalaya tour packages from ₹7,999: Shillong, Cherrapunji, Dawki and the living root bridges, with stays, meals and transport included. Book direct."
   },
   {
@@ -236,8 +236,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/tours",
-    "title": "Northeast India Tour Packages from ₹7,999 | XTSY Travel",
-    "description": "30+ curated Meghalaya, Nagaland, Assam, Arunachal & Sikkim tours from ₹7,999. Living root bridges, Dawki, tribal festivals. Private itineraries quoted by the XTSY desk."
+    "title": "Northeast India Tour Packages | XTSY Travel",
+    "description": "30+ curated Meghalaya, Nagaland, Assam and Arunachal tours. Living root bridges, Dawki, tribal festivals. Private itineraries quoted by the XTSY desk."
   },
   {
     "path": "/travel-guide/guwahati-to-shillong-transport",

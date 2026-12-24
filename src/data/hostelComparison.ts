@@ -9,7 +9,6 @@
 import type { SEOPageData } from './seoPages';
 import { GOOGLE_RATING, PROPERTY_CHECK_IN, PROPERTY_CHECK_OUT } from './brandFacts';
 import { publicRate } from './publicRates';
-import { SATURDAY_GROUP_TOUR } from './saturdayGroupTour';
 import { DINE_IN_DISCOUNT, ID_DINE_IN_DISCOUNT } from './tabBistroOffer';
 import { BOOKING_URL } from './booking';
 
@@ -30,13 +29,13 @@ const ROWS: [string, string, string][] = [
   ['Breakfast and laundry', 'Breakfast at TAB Bistro; ask the desk about laundry', 'Paid extras'],
   ['Check-in / check-out', `${t12(PROPERTY_CHECK_IN)} / ${t12(PROPERTY_CHECK_OUT)}`, '1 PM / 10 AM'],
   ['Ratings', `${GOOGLE_RATING.value}/5 on Google from ${GOOGLE_RATING.count} reviews`, '8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews)'],
-  ['Group trips', `Meghalaya & Guwahati Saturday group tour: ${SATURDAY_GROUP_TOUR.duration}, ${inr(SATURDAY_GROUP_TOUR.pricePerPerson)} per person, ${SATURDAY_GROUP_TOUR.schedule}`, 'Zo Trips Meghalaya, from ₹19,999 per person'],
+  ['Trips', 'Private Meghalaya tours on your own dates; no group departures', 'Zo Trips Meghalaya, from ₹19,999 per person'],
 ];
 
 const page: Omit<SEOPageData, 'category' | 'schemaType'> & { quickAnswer: string } = {
   slug: HOSTEL_COMPARISON_SLUG,
   title: 'Hostels in Shillong Compared: XTSY and Zostel Side by Side',
-  metaDescription: 'XTSY Travellers Hostel and Zostel Shillong side by side: location, dorms, groups, pets, bonfire, food, check-in times, ratings and group trips.',
+  metaDescription: 'XTSY Travellers Hostel and Zostel Shillong side by side: location, dorms, groups, pets, bonfire, food, check-in times, ratings and trips.',
   h1: 'Hostels in Shillong Compared: XTSY and Zostel',
   intro: `Two backpacker hostels in Shillong, 7.4 km apart by road. Zostel Shillong is near Golf Links, a short ride from Police Bazar; XTSY Travellers Hostel is in New Shillong Township, in pine forest 12 km from Police Bazar. This page sets out the published facts for each, checked ${CHECKED}, so you can pick the one that suits your trip.`,
   quickAnswer: `Pick Zostel Shillong to stay close to Golf Links and the city centre. Pick XTSY Travellers Hostel for groups larger than 6, for travelling with a cat or dog, for a bonfire every night, or for a quieter stay near NEIGRIHMS and IIM Shillong with TAB Bistro on site.`,
@@ -47,7 +46,7 @@ const page: Omit<SEOPageData, 'category' | 'schemaType'> & { quickAnswer: string
       'You are travelling with a cat, a bird or (depending on breed and size) a dog',
       'You want a bonfire every night and a restaurant on site',
       'You are visiting NEIGRIHMS, NEIAH, IIM Shillong or the New Assembly area',
-      `You want a short group trip: the Saturday tour is ${inr(SATURDAY_GROUP_TOUR.pricePerPerson)} per person for ${SATURDAY_GROUP_TOUR.duration}`,
+      'You want a private Meghalaya tour on your own dates',
     ] },
     { heading: 'Choose Zostel Shillong if', content: '', listItems: [
       'You want to be close to Golf Links and a short ride from Police Bazar',

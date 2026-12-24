@@ -16,6 +16,7 @@ import {
 import { useApp } from "@/contexts/AppContext";
 import { createTourEnquiry } from "@/services/tourBookingService";
 import { toast } from "sonner";
+import { mealsExtra } from "@/data/meghalayaRates";
 
 interface TourPackage {
   id: number;
@@ -30,6 +31,10 @@ interface TourPackage {
   highlights: string[];
   bestSeason: string;
   location: string;
+  groupSize?: string;
+  exclusions?: string[];
+  /** Price per person with dorm beds on the Shillong nights. */
+  dormPrice?: string;
 }
 
 interface TourBookingModalProps {
@@ -47,6 +52,9 @@ const GROUP_CONFIG: Record<GroupType, { label: string; discount: number; min: nu
   group6: { label: "Group of 6", discount: 0.15, min: 5, max: 6 },
 };
 
+/** One 5-seater car: 4 guests and the driver. */
+const MIN_FOUR = { label: '4 guests', discount: 0, min: 4, max: 4 };
+
 const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, tourPackage }) => {
   const { formatPrice } = useApp();
   const [step, setStep] = useState<1 | 2 | 3>(1);
@@ -56,7 +64,8 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
 
   // Step 1 state
   const [groupType, setGroupType] = useState<GroupType>("solo");
-  const [travellers, setTravellers] = useState(1);
+  const [partySize, setTravellers] = useState(1);
+  const [stay, setStay] = useState<'room' | 'dorm'>('room');
   const [preferredDate, setPreferredDate] = useState<Date>();
 
   // Step 2 state
@@ -87,9 +96,13 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
 
   if (!tourPackage) return null;
 
-  const basePrice = parseInt(tourPackage.price.replace(/[^\d]/g, ''));
-  const config = GROUP_CONFIG[groupType];
+  // Packages priced for a 4-guest minimum: no group discount, no booking for fewer, larger parties are quoted.
+  const minFour = /^min 4/i.test(tourPackage.groupSize ?? '');
+  const inDorm = Boolean(tourPackage.dormPrice) && stay === 'dorm';
+  const basePrice = parseInt((inDorm ? tourPackage.dormPrice! : tourPackage.price).replace(/[^\d]/g, ''));
+  const config = minFour ? MIN_FOUR : GROUP_CONFIG[groupType];
   const perPersonPrice = Math.round(basePrice * (1 - config.discount));
+  const travellers = minFour ? 4 : partySize;
   const totalAmount = perPersonPrice * travellers;
 
   const handleGroupChange = (type: GroupType) => {
@@ -145,7 +158,9 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
         `Duration: ${tourPackage.duration}`,
         `Location: ${tourPackage.location}`,
         `Preferred date: ${format(preferredDate, 'dd MMM yyyy')}`,
-        `Travellers: ${travellers} (${groupType})`,
+        `Travellers: ${travellers}${minFour ? '' : ` (${groupType})`}`,
+        tourPackage.dormPrice ? `Shillong nights: ${stay === 'dorm' ? 'dorm beds' : 'private rooms'}` : '',
+        mealsExtra(tourPackage.exclusions) ? 'Meals: not included' : '',
         `Per person: Rs ${perPersonPrice.toLocaleString('en-IN')}`,
         `Total: Rs ${totalAmount.toLocaleString('en-IN')}`,
         specialRequests.trim() ? `\nRequests: ${specialRequests.trim()}` : '',
@@ -216,8 +231,31 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
                 </div>
               </div>
 
+              {minFour && (
+                <p className="text-sm text-muted-foreground">Priced for 4 guests, the minimum for this tour. For 5 or more, message the desk for a quote. {mealsExtra(tourPackage.exclusions) ? 'Meals can be added on request.' : ''}</p>
+              )}
+              {tourPackage.dormPrice && (
+                <div className="space-y-2">
+                  <Label className="text-sm font-semibold text-foreground">Shillong nights</Label>
+                  <div className="grid grid-cols-2 gap-2">
+                    {([['room', 'Private rooms', tourPackage.price], ['dorm', 'Dorm beds', tourPackage.dormPrice]] as const).map(([key, label, price]) => (
+                      <button
+                        key={key}
+                        type="button"
+                        aria-pressed={stay === key}
+                        onClick={() => setStay(key)}
+                        className={cn("px-3 py-2.5 rounded-lg border text-sm font-medium transition-all text-left", stay === key ? "border-primary bg-primary/10 text-primary" : "border-border bg-card text-muted-foreground hover:border-primary/40")}
+                      >
+                        <span className="block">{label}</span>
+                        <span className="text-xs">{price} per person</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Group Type */}
-              <div className="space-y-2">
+              {!minFour && <div className="space-y-2">
                 <Label className="text-sm font-semibold text-foreground">Group Type</Label>
                 <div className="grid grid-cols-2 gap-2">
                   {(Object.entries(GROUP_CONFIG) as [GroupType, typeof GROUP_CONFIG[GroupType]][]).map(([key, val]) => (
@@ -238,10 +276,10 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
                     </button>
                   ))}
                 </div>
-              </div>
+              </div>}
 
               {/* Traveller Count */}
-              {(groupType === "group4" || groupType === "group6") && (
+              {!minFour && (groupType === "group4" || groupType === "group6") && (
                 <div className="space-y-2">
                   <Label className="text-sm font-semibold text-foreground">Number of Travellers</Label>
                   <div className="flex items-center gap-3">

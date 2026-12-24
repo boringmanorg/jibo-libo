@@ -25,6 +25,7 @@ import { placePhotoFor } from '@/data/placePhotos';
 import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
 import { HUB_SLUG, hubForNow, isDiscoverySlug } from '@/data/indiaDiscovery';
 import { isGlobalDiscoverySlug } from '@/data/globalDiscovery';
+import { isMedicalTravelSlug } from '@/data/medicalTravel';
 
 export interface GuideTransit {
   placeId: string;
@@ -103,6 +104,8 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
       showHero = true;
     }
   }
+  // Patient pages show no scenery or hostel stand-in for the hospital (23 Dec 2026).
+  if (isMedicalTravelSlug(page.slug)) showHero = false;
   // All-India discovery pages (12 Dec 2026): no Meghalaya stand-in photo, the "right now" hub as the
   // breadcrumb parent, and the hub's current month first (IST, at request time).
   // Global discovery pages (22 Dec 2026) get the same treatment: India-wide, so no Meghalaya stand-in photo.

@@ -1,10 +1,13 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
+import { PACKAGE_TERMS, priceLine } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
 import { TRENDING_NE_PAGES, TRENDING_NB_PAGES } from './trendingPages';
 import { INDIA_DISCOVERY_PAGES } from './indiaDiscovery';
 import { HOSTEL_COMPARISON_PAGES } from './hostelComparison';
 import { GLOBAL_DISCOVERY_PAGES } from './globalDiscovery';
+import { MEDICAL_TRAVEL_PAGES } from './medicalTravel';
+import { NORTHEAST_PLANNING_PAGES } from './northeastPlanning';
 import { NE_ITINERARY_NEW_PAGES } from './neItineraries';
 import { NEW_SHILLONG_NEW_PAGES } from './newShillong';
 import { NEPAL_BHUTAN_NEW_PAGES } from './nepalBhutan';
@@ -70,6 +73,10 @@ export interface SEOPageData {
   quickAnswer?: string;
   /** Optional list of nearby attraction labels for the Nearby Attractions section */
   nearbyAttractions?: string[];
+  /** Replaces the computed key-facts table when a page has its own facts. */
+  keyFacts?: { k: string; v: string }[];
+  /** Replaces the standard "Written by the XTSY travel team" text. */
+  authorNote?: string;
 }
 
 // Helper to generate page data efficiently
@@ -214,8 +221,8 @@ const hostelPages: SEOPageData[] = [
   hostel('hostels-in-meghalaya', 'Best Hostels in Meghalaya 2026 — Top Rated | XTSY', 'Discover the best hostels in Meghalaya. From Shillong to Cherrapunji, find budget dorms & backpacker hostels. Top-rated stays for solo & group travel.', 'Best Hostels in Meghalaya — Complete Guide', 'Meghalaya is emerging as a top backpacker destination in India, and hostels are the best way to explore this beautiful state on a budget. Here\'s your complete guide to hostels across Meghalaya.',
     [
       { heading: 'Top Hostels in Meghalaya', content: 'XTSY Travellers Hostel in Shillong leads the hostel scene in Meghalaya with modern facilities, social atmosphere, and the best location for day trips.', listItems: ['XTSY Travellers Hostel, Shillong — From ₹450', 'New Shillong Township location', 'In-house restaurant (TAB Bistro)', 'Tour desk for Cherrapunji, Dawki trips'] },
-      { heading: 'Why Choose Hostels in Meghalaya', content: 'Hostels offer the perfect base for Meghalaya exploration:', listItems: ['Meet fellow travelers for group trips', 'Local travel advice from staff', 'Shared transport to save costs', 'Social events & bonfire nights', 'Affordable long-stay options'] },
-      { heading: 'Hostel Tips for Meghalaya', content: 'Book in advance during peak season (October-April). Carry warm clothes as Shillong gets cold. Most hostels provide lockers — bring a padlock. Join group trips organized by the hostel to save on transport costs.' },
+      { heading: 'Why Choose Hostels in Meghalaya', content: 'Hostels offer the perfect base for Meghalaya exploration:', listItems: ['Meet fellow travelers', 'Local travel advice from staff', 'Shared transport to save costs', 'Social events & bonfire nights', 'Affordable long-stay options'] },
+      { heading: 'Hostel Tips for Meghalaya', content: 'Book in advance during peak season (October-April). Carry warm clothes as Shillong gets cold. Most hostels provide lockers — bring a padlock. Split a cab with other guests to save on transport costs.' },
     ],
     [
       { question: 'Are there hostels in Cherrapunji?', answer: 'Currently, Shillong has the best hostel infrastructure. XTSY in Shillong serves as the ideal base for Cherrapunji day trips (2 hours away).' },
@@ -253,12 +260,12 @@ const hostelPages: SEOPageData[] = [
 
   hostel('solo-travel-hostel-shillong', 'Solo Travel Hostel in Shillong | Meet Travelers | XTSY', 'Best hostel in Shillong for solo travelers. Social atmosphere, group activities, female-only dorms. Safe & affordable from ₹450/night.', 'Solo Travel Hostel in Shillong', 'Shillong is one of the best solo travel destinations in India, and XTSY is designed to make solo travelers feel at home. Meet fellow travelers, join group activities, and explore Meghalaya with new friends.',
     [
-      { heading: 'Why Solo Travelers Choose XTSY', content: 'Our hostel is built for social connections:', listItems: ['Social lounge for meeting fellow travelers', 'Organized group trips & treks', 'Community dinners & bonfire nights', 'Safe female-only dormitories', 'Local travel advice from experienced staff', 'WhatsApp community for trip planning'] },
-      { heading: 'Solo Travel Tips for Shillong', content: 'Shillong is safe for solo travelers, including women. Use shared taxis, join hostel group trips, try local food at Police Bazaar, and don\'t miss the live music scene. XTSY staff can help plan your entire itinerary.' },
+      { heading: 'Why Solo Travelers Choose XTSY', content: 'Our hostel is built for social connections:', listItems: ['Social lounge for meeting fellow travelers', 'Help planning private trips and treks', 'Community dinners & bonfire nights', 'Safe female-only dormitories', 'Local travel advice from experienced staff', 'WhatsApp community for trip planning'] },
+      { heading: 'Solo Travel Tips for Shillong', content: 'Shillong is safe for solo travelers, including women. Use shared taxis, try local food at Police Bazaar, and don\'t miss the live music scene. XTSY staff can help plan your entire itinerary.' },
     ],
     [
       { question: 'Is Shillong safe for solo travelers?', answer: 'Yes! Shillong is one of the safest cities in India for solo travelers. The locals are friendly and helpful, and XTSY provides a safe, social environment.' },
-      { question: 'Can I join group trips from the hostel?', answer: 'Absolutely! We organize daily group trips to Cherrapunji, Dawki, Mawlynnong, and other destinations. You can join other travelers and split costs.' },
+      { question: 'Does the hostel run group trips?', answer: 'No. XTSY plans private trips on your dates. Guests who meet at the hostel often split a cab to Cherrapunji, Dawki or Mawlynnong.' },
     ],
     ['backpacker-hostel-shillong', 'budget-hostels-shillong'],
     ['solo travel hostel shillong', 'solo traveler shillong', 'shillong solo trip', 'solo backpacking meghalaya']
@@ -488,7 +495,7 @@ const rentalPages: SEOPageData[] = [
     ['car rental northeast india', 'car hire northeast india', 'road trip northeast india car']
   ),
 
-  rental('tempo-traveller-shillong', 'Tempo Traveller Rental Shillong — 12-26 Seater', 'Book tempo traveller in Shillong for group tours. 12, 17, 20 & 26 seater available. Meghalaya sightseeing, airport transfers. From ₹6,000/day.', 'Tempo Traveller Rental in Shillong', 'Traveling with a large group to Meghalaya? Rent a tempo traveller in Shillong for comfortable group travel to Cherrapunji, Dawki, Mawlynnong, and other destinations.',
+  rental('tempo-traveller-shillong', 'Tempo Traveller Rental Shillong — 12-26 Seater', 'Book tempo traveller in Shillong for your group. 12, 17, 20 & 26 seater available. Meghalaya sightseeing, airport transfers. From ₹6,000/day.', 'Tempo Traveller Rental in Shillong', 'Traveling with a large group to Meghalaya? Rent a tempo traveller in Shillong for comfortable group travel to Cherrapunji, Dawki, Mawlynnong, and other destinations.',
     [
       { heading: 'Tempo Traveller Options', content: 'Group vehicle fleet:', listItems: ['12-Seater Tempo — ₹6,000/day', '17-Seater Tempo — ₹7,500/day', '20-Seater Mini Bus — ₹9,000/day', '26-Seater Bus — ₹12,000/day', 'AC & Non-AC options available'] },
     ],
@@ -505,11 +512,11 @@ const rentalPages: SEOPageData[] = [
 // ============================================================================
 
 const tourPages: SEOPageData[] = [
-  tour('meghalaya-tour-package-3-days', '3 Day Meghalaya Tour Package — ₹7,999 | XTSY', 'Best 3-day Meghalaya tour package at ₹7,999/person. Shillong, Elephant Falls, Laitlum Canyons. Stay, meals & transport included.', '3-Day Meghalaya Tour Package', 'Short on time? Our 3-day Meghalaya package covers Shillong\'s best attractions with comfortable stay at XTSY, meals at TAB Bistro, and guided sightseeing.',
+  tour('meghalaya-tour-package-3-days', '3 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 3-day Meghalaya tour from Guwahati: Shillong, Elephant Falls and Laitlum Canyons, with stay, car and driver. Minimum 4 guests.', '3-Day Meghalaya Tour Package', 'Short on time? Our 3-day Meghalaya package covers Shillong\'s best attractions with two nights at XTSY and a private car with driver.',
     [
       { heading: 'Day-by-Day Itinerary', content: 'A compact but complete Meghalaya experience:', listItems: ['Day 1: Arrive Shillong → Umiam Lake → XTSY check-in → Police Bazaar evening', 'Day 2: Shillong Peak → Elephant Falls → Laitlum Canyons → Bonfire', 'Day 3: Ward\'s Lake → Don Bosco Museum → Departure'] },
-      { heading: 'What\'s Included', content: 'Everything you need:', listItems: ['2 nights at XTSY Hostel/Private Room', 'All meals (breakfast, lunch, dinner)', 'Local transport & sightseeing', 'English-speaking guide', 'Airport/station pickup & drop'] },
-      { heading: 'Pricing', content: 'Starting from ₹7,999 per person (twin sharing). Solo travelers: ₹9,999. Group discounts available for 6+ travelers.' },
+      { heading: 'What\'s Included', content: 'Everything you need:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: private rooms or dorm beds in Shillong', 'Not included: meals, entry tickets, boating and trek guide fees'] },
+      { heading: 'Pricing', content: `${priceLine('3d')}. ${PACKAGE_TERMS}` },
     ],
     [
       { question: 'Is 3 days enough for Meghalaya?', answer: 'Three days covers Shillong\'s highlights well. For Cherrapunji and Dawki, we recommend our 5-day or 7-day packages.' },
@@ -519,11 +526,11 @@ const tourPages: SEOPageData[] = [
     ['3 day meghalaya tour package', 'meghalaya 3 day trip', 'short trip meghalaya', 'weekend meghalaya package']
   ),
 
-  tour('meghalaya-tour-package-5-days', '5 Day Meghalaya Tour Package — ₹13,999 | XTSY', 'Complete 5-day Meghalaya tour at ₹13,999. Shillong + Cherrapunji + Dawki + Mawlynnong. All meals, stays & transport included.', '5-Day Meghalaya Tour Package — Complete Experience', 'Our most popular package! 5 days covering Shillong, Cherrapunji waterfalls, Dawki river, and Mawlynnong village. All-inclusive with stays at XTSY, meals, transport, and guided tours.',
+  tour('meghalaya-tour-package-5-days', '5 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 5-day Meghalaya tour from Guwahati: Shillong, Cherrapunji, Dawki and Mawlynnong, with stays, car and driver. Minimum 4 guests.', '5-Day Meghalaya Tour Package — Complete Experience', 'Our most popular package! 5 days covering Shillong, Cherrapunji waterfalls, Dawki river, and Mawlynnong village. It includes four nights at XTSY and a private car with driver.',
     [
       { heading: 'Complete Itinerary', content: 'The perfect Meghalaya exploration:', listItems: ['Day 1: Guwahati → Shillong, Umiam Lake, Police Bazaar', 'Day 2: Shillong Peak, Elephant Falls, Laitlum Canyons', 'Day 3: Cherrapunji — Nohkalikai Falls, Mawsmai Cave, Seven Sisters', 'Day 4: Dawki boating, Mawlynnong village, Living Root Bridge', 'Day 5: Local market shopping, departure'] },
-      { heading: 'Package Includes', content: 'All-inclusive pricing:', listItems: ['4 nights XTSY accommodation', 'All meals & snacks', 'Private transport throughout', 'Entry fees to all attractions', 'Local guide for all excursions', 'Airport pickup & drop'] },
-      { heading: 'Pricing', content: '₹13,999/person (twin sharing). Solo: ₹16,999. Family (4 pax): ₹12,999/person.' },
+      { heading: 'Package Includes', content: 'What the price covers:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: private rooms or dorm beds in Shillong', 'Not included: meals, entry tickets, boating and trek guide fees'] },
+      { heading: 'Pricing', content: `${priceLine('5d')}. ${PACKAGE_TERMS}` },
     ],
     [
       { question: 'Is this package suitable for families?', answer: 'Yes! We have family-friendly vehicles, kid-safe accommodations, and adjustable activity levels.' },
@@ -533,27 +540,27 @@ const tourPages: SEOPageData[] = [
     ['5 day meghalaya tour', 'meghalaya 5 day package', 'meghalaya tour 5 days', 'complete meghalaya tour']
   ),
 
-  tour('meghalaya-tour-package-7-days', '7 Day Meghalaya Tour Package — ₹22,999 | XTSY', 'Ultimate 7-day Meghalaya tour at ₹22,999. Every major attraction covered. Nongriat trek, Dawki camping, Cherrapunji waterfalls. All inclusive.', '7-Day Complete Meghalaya Tour Package', 'The ultimate Meghalaya experience! 7 days covering every major destination including the Nongriat trek to Double Decker Root Bridge, Dawki camping, Shnongpdeng adventures, and all Cherrapunji waterfalls.',
+  tour('meghalaya-tour-package-7-days', '7 Day Meghalaya Tour Package with Stays and Cab | XTSY', 'Private 7-day Meghalaya tour from Guwahati: root bridge trek, Cherrapunji, Krang Suri and a riverside tent night, with car and driver. Minimum 4 guests.', '7-Day Complete Meghalaya Tour Package', 'The ultimate Meghalaya experience! 7 days covering every major destination including the Nongriat trek to Double Decker Root Bridge, Dawki camping, Shnongpdeng adventures, and all Cherrapunji waterfalls.',
     [
-      { heading: 'Full 7-Day Itinerary', content: 'The complete Meghalaya circuit:', listItems: ['Day 1: Arrive Shillong, Umiam Lake, evening exploration', 'Day 2: Shillong sightseeing — Peak, Elephant Falls, Cathedral', 'Day 3: Cherrapunji — Nohkalikai, Seven Sisters, Mawsmai Cave', 'Day 4: Nongriat Trek — Double Decker Root Bridge (overnight)', 'Day 5: Return from Nongriat, Eco Park, rest', 'Day 6: Dawki + Shnongpdeng — boating, camping, cliff jumping', 'Day 7: Mawlynnong + departure'] },
-      { heading: 'Adventure Highlights', content: 'This package includes thrilling experiences:', listItems: ['Nongriat trek (3,500 steps!) to Double Decker Root Bridge', 'Crystal-clear Umngot River boating at Dawki', 'Cliff jumping & zip-lining at Shnongpdeng', 'Mawryngkhang bamboo trail (optional)', 'Night camping under stars'] },
-      { heading: 'Pricing Details', content: '₹22,999/person (twin sharing). Includes everything: stay, all meals, transport, guide, entry fees, camping gear.' },
+      { heading: 'Full 7-Day Itinerary', content: 'The complete Meghalaya circuit:', listItems: ['Day 1: Guwahati to Shillong, Umiam Lake', 'Day 2: Shillong and Mawphlang Sacred Forest', 'Day 3: Cherrapunji: Nohkalikai Falls, Mawsmai Cave; night in Cherrapunji', 'Day 4: Double-decker root bridge trek; night in Cherrapunji', 'Day 5: Krang Suri Falls and Dawki; night in a riverside tent at Shnonpedeng', 'Day 6: Mawlynnong, then back to Shillong', 'Day 7: Shillong to Guwahati'] },
+      { heading: 'Adventure Highlights', content: 'This package includes thrilling experiences:', listItems: ['Nongriat trek (3,500 steps each way) to the double-decker root bridge, with a registered guide', 'Boating on the Umngot River at Dawki (paid at the river)', 'Krang Suri Falls', 'A night in a riverside tent'] },
+      { heading: 'Pricing Details', content: `${priceLine('7d')}. It includes a private car with driver, pickup and drop in Guwahati, your stays and the tent night. ${PACKAGE_TERMS}` },
     ],
     [
-      { question: 'Is the Nongriat trek difficult?', answer: 'The trek involves 3,500 steps down and up. It requires moderate fitness. We provide guides and can adjust the pace. Not recommended for elderly or those with knee issues.' },
+      { question: 'Is the Nongriat trek difficult?', answer: 'The trek involves 3,500 steps down and up. It requires moderate fitness. A registered guide is compulsory and costs around ₹800 one way. Not recommended for elderly or those with knee issues.' },
       { question: 'Is camping at Shnongpdeng safe?', answer: 'Yes! We use professional camping gear, and our guides are experienced. The campsite is well-maintained with basic sanitation facilities.' },
     ],
     ['meghalaya-tour-package-5-days', 'nongjrong-tour-package', 'meghalaya-adventure-package'],
     ['7 day meghalaya tour', 'meghalaya week trip', 'complete meghalaya package', 'meghalaya 7 day itinerary']
   ),
 
-  tour('shillong-tour-package-2-days', 'Shillong Tour Package 2 Days — ₹4,999 | XTSY', 'Quick 2-day Shillong tour at ₹4,999. Shillong Peak, Elephant Falls, Police Bazaar, Ward\'s Lake. Stay & meals at XTSY included.', '2-Day Shillong Tour Package — Weekend Getaway', 'Perfect for a quick weekend escape! Our 2-day Shillong package covers the city\'s best attractions with comfortable stay at XTSY and meals at TAB Bistro.',
+  tour('shillong-tour-package-2-days', 'Shillong Tour Package 2 Days with Stay and Cab | XTSY', 'Private 2-day Shillong tour: Shillong Peak, Elephant Falls, Police Bazaar and Ward\'s Lake, with a night at XTSY, car and driver. Minimum 4 guests.', '2-Day Shillong Tour Package — Weekend Getaway', 'Perfect for a quick weekend escape! Our 2-day Shillong package covers the city\'s best attractions with a night at XTSY and a private car with driver.',
     [
       { heading: 'Weekend Itinerary', content: 'Pack the best of Shillong in 2 days:', listItems: ['Day 1: Arrive → Shillong Peak → Elephant Falls → Police Bazaar', 'Day 2: Ward\'s Lake → Cathedral → Don Bosco Museum → Departure'] },
-      { heading: 'Package Price', content: '₹4,999/person including 1 night XTSY stay, all meals, local transport, and guide.' },
+      { heading: 'Package Price', content: `${priceLine('2d')}. It includes one night at XTSY and a private car with driver. ${PACKAGE_TERMS}` },
     ],
     [
-      { question: 'Can I extend to 3 days?', answer: 'Yes! Add a day trip to Laitlum Canyons and Mawphlang Sacred Forest for just ₹2,500 more.' },
+      { question: 'Can I extend to 3 days?', answer: `Yes. The 3-day tour adds Laitlum Canyons and Mawphlang Sacred Forest: ${priceLine('3d')}.` },
     ],
     ['meghalaya-tour-package-3-days', 'shillong-weekend-trip'],
     ['shillong tour package 2 days', '2 day shillong trip', 'shillong weekend getaway', 'quick shillong tour']
@@ -656,11 +663,11 @@ const guidePages: SEOPageData[] = [
   guide('meghalaya-backpacking-guide', 'Meghalaya Backpacking Guide 2026 — Budget Tips & Routes', 'Complete backpacking guide to Meghalaya. Budget tips, routes, hostels, local transport. Explore Meghalaya on ₹1,500/day. Backpacker tested.', 'Meghalaya Backpacking Guide — Budget Travel', 'Meghalaya is emerging as one of India\'s top backpacking destinations. This guide covers everything you need to know about budget travel in Meghalaya — from ₹450 hostel beds to shared transport hacks and free attractions.',
     [
       { heading: 'Daily Budget Breakdown', content: 'Meghalaya on a budget:', listItems: ['Hostel dorm bed: ₹450–600/night', 'Food (local restaurants): ₹300-500/day', 'Local transport (shared): ₹200-400/day', 'Entry fees: ₹50-200/attraction', 'Total: ₹1,200-1,800/day'] },
-      { heading: 'Budget Travel Tips', content: 'Save money while exploring:', listItems: ['Stay at XTSY — best budget-friendly quality hostel in Shillong', 'Use shared Sumo/taxi instead of private cars', 'Cook at the hostel common kitchen', 'Join group trips organized by XTSY', 'Visit free attractions: Laitlum, Sacred Forest, viewpoints', 'Travel in shoulder season (March-May) for lower prices'] },
+      { heading: 'Budget Travel Tips', content: 'Save money while exploring:', listItems: ['Stay at XTSY — best budget-friendly quality hostel in Shillong', 'Use shared Sumo/taxi instead of private cars', 'Cook at the hostel common kitchen', 'Split a cab with other guests', 'Visit free attractions: Laitlum, Sacred Forest, viewpoints', 'Travel in shoulder season (March-May) for lower prices'] },
       { heading: 'Best Backpacking Routes', content: 'Tested routes for backpackers:', listItems: ['Route 1: Guwahati → Shillong → Cherrapunji → Dawki (5 days)', 'Route 2: Shillong → Jowai → Krang Suri → Dawki (4 days)', 'Route 3: Shillong → Nongriat Trek → Shillong (3 days)', 'Route 4: Full Circuit including Tura & Garo Hills (10 days)'] },
     ],
     [
-      { question: 'Can I backpack Meghalaya solo?', answer: 'Absolutely! Meghalaya is very safe for solo backpackers. XTSY Hostel in Shillong is the perfect base to meet fellow travelers and join group trips.' },
+      { question: 'Can I backpack Meghalaya solo?', answer: 'Absolutely! Meghalaya is very safe for solo backpackers. XTSY Hostel in Shillong is the perfect base to meet fellow travelers.' },
       { question: 'Is public transport available in Meghalaya?', answer: 'Shared Sumos (jeeps) connect major towns. From Shillong, shared transport goes to Cherrapunji, Dawki, and Jowai. For remote areas, hiring a car is recommended.' },
     ],
     ['budget-trip-meghalaya', 'backpacking-northeast-india', 'places-to-visit-meghalaya'],
@@ -1237,8 +1244,9 @@ const dedupeH1 = (pages: SEOPageData[]): SEOPageData[] => {
 
 export const ALL_SEO_PAGES: SEOPageData[] = dedupeH1(
   enforceBrandFacts(
-    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES, ...TRENDING_NE_PAGES, ...TRENDING_NB_PAGES, ...INDIA_DISCOVERY_PAGES, ...HOSTEL_COMPARISON_PAGES, ...GLOBAL_DISCOVERY_PAGES])
-  ).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)), sections: GUIDE_NEWS_SECTIONS[p.slug] ? [GUIDE_NEWS_SECTIONS[p.slug], ...p.sections] : p.sections })).map((page) => {
+    applySEOOverrides([...filterHighQualityPages(RAW_SEO_PAGES.filter((p) => !isRemovedBeforeCaps(p.slug))).filter((p) => !isRemovedGuide(p.slug)), ...NE_ITINERARY_NEW_PAGES, ...NEW_SHILLONG_NEW_PAGES, ...NEPAL_BHUTAN_NEW_PAGES, ...TRENDING_NE_PAGES, ...TRENDING_NB_PAGES, ...INDIA_DISCOVERY_PAGES, ...HOSTEL_COMPARISON_PAGES, ...GLOBAL_DISCOVERY_PAGES, ...NORTHEAST_PLANNING_PAGES])
+    // Patients' pages skip the brand lines added to travel guides.
+  ).concat(MEDICAL_TRAVEL_PAGES).map((p) => ({ ...p, relatedSlugs: p.relatedSlugs.filter((s) => !isRemovedGuide(s)), sections: GUIDE_NEWS_SECTIONS[p.slug] ? [GUIDE_NEWS_SECTIONS[p.slug], ...p.sections] : p.sections })).map((page) => {
     if (page.category !== 'restaurants' && page.category !== 'food-dining') return normalizeSEOPage(page);
     const clean = (text: string) => removeExcludedCuisine(text);
     return normalizeSEOPage({

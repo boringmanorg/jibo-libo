@@ -12,6 +12,7 @@ import TourBookingModal from '@/components/TourBookingModal';
 import TourPermitAdvisory from '@/components/TourPermitAdvisory';
 import { getAllTours, mergeItinerary, type TourPackage } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage, upcomingDepartures, type SignaturePackage } from '@/data/signaturePackages';
+import { mealsExtra } from '@/data/meghalayaRates';
 import { partnerStaysFor } from '@/data/partnerStays';
 import { useApp } from '@/contexts/AppContext';
 import { photoFor } from '@/data/v2TourImages';
@@ -65,7 +66,7 @@ export default function TourDetailV2() {
     'Flights or trains to and from the start point',
     'Personal expenses, tips and travel insurance',
   ];
-  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop : undefined);
+  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop : tour.pickupDrop);
 
   const tourUrl = `https://xtsy.one/tours/${slug}`;
   const numericPrice = parseInt(tour.price.replace(/[^\d]/g, '')) || undefined;
@@ -98,9 +99,12 @@ export default function TourDetailV2() {
     mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
-  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with hotels and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
+  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : tour.dormPrice ? `priced at ${displayPrice} per person with private rooms, or ${tour.dormPrice} with dorm beds on the Shillong nights (minimum 4 guests, meals extra)` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
+    ...(tour.dormPrice ? [{ label: 'With dorm beds in Shillong', value: tour.dormPrice }] : []),
+    ...(mealsExtra(tour.exclusions) ? [{ label: 'Meals', value: 'Not included; add on request' }] : []),
+    ...(tour.pickupDrop ? [{ label: 'Starts and ends in', value: tour.pickupDrop }] : []),
     { label: 'Duration', value: tour.duration },
     { label: 'Location', value: tour.location },
     { label: 'Difficulty', value: tour.difficulty },
@@ -148,7 +152,7 @@ export default function TourDetailV2() {
               {onRequest
                 ? <WaAnchor href={enquire} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Get a quote</WaAnchor>
                 : <button type="button" onClick={() => setIsBookingOpen(true)} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white">Book this tour</button>}
-              <span className="text-[15px] font-extrabold">{onRequest ? 'Price on request' : `${displayPrice} per person`}</span>
+              <span className="text-[15px] font-extrabold">{onRequest ? 'Price on request' : `${displayPrice} per person${tour.dormPrice ? ` · ${tour.dormPrice} with dorm beds` : ''}`}</span>
             </div>
           </div>
           <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
@@ -265,6 +269,7 @@ export default function TourDetailV2() {
                 <>
                   <span className="text-[13px] font-bold text-xt-fog">Starting from</span>
                   <span className="font-display text-[52px] leading-none">{displayPrice}<span className="ml-1 font-sans text-[14px] font-semibold text-xt-fog">/person</span></span>
+                  {tour.dormPrice && <span className="text-[14px] text-xt-fog">Private rooms, 4 guests. With dorm beds in Shillong: <strong className="text-xt-paper">{tour.dormPrice}</strong>. Meals on request.</span>}
                 </>
               )}
               <div className="flex flex-col gap-1.5 text-[14px] text-xt-fog">

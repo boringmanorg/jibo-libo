@@ -3,6 +3,7 @@
 // All tour packages, types, and constants
 // ============================================
 
+import { FROM_SHILLONG, jaintiaInclusions, JAINTIA_EXCLUSIONS, KHADDUM_EXCLUSIONS, KHADDUM_INCLUSIONS, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, planPrice, rupees } from './meghalayaRates';
 import { tourItineraries } from "./tourItineraries";
 import { isDroppedTourSlug } from "./removedPages";
 import { indiaExpansionTours } from "./indiaExpansionTours";
@@ -86,6 +87,10 @@ export interface TourPackage {
   faqs?: { q: string; a: string }[];
   /** Fixed per-person price flag — disables currency multiplier on detail page. */
   fixedPrice?: boolean;
+  /** Price per person with dorm beds on the Shillong nights (Meghalaya packages, minimum 4 guests). */
+  dormPrice?: string;
+  /** Where the tour starts and ends, when it is not Guwahati. */
+  pickupDrop?: string;
 }
 
 export type TravelTheme = "all" | "adventure" | "cultural" | "leisure" | "educational";
@@ -132,15 +137,15 @@ const _exclusiveTours: TourPackage[] = [
   {
     id: 204,
     title: "Wari Chora — Hidden Gem of Meghalaya",
-    description: "An adrenaline-fueled expedition through Meghalaya's most remote terrain. Trek through untamed forests, rappel down pristine waterfalls, and experience extreme wilderness camping.",
+    description: "Two nights in Baghmara and a full day at Wari Chora in the Garo Hills: a jungle trek with a local guide and a wooden boat ride through the emerald canyon. Prices are seasonal, so ask the desk for your dates.",
     duration: "3 Days",
     difficulty: "Challenging",
-    price: "₹7,200",
+    price: "On request",
     image: wariChoraAuthenticImg,
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["Waterfall Rappelling & Canyoning", "Multi-Day Mountain Trek", "Wild River Crossing", "Extreme Wilderness Camping", "Night Trek Through Sacred Forests", "Rock Climbing Expeditions", "Summit Sunrise Experience"],
+    highlights: ["Wari Chora canyon", "Wooden boat ride through the gorge", "Jungle trek with a local guide", "Siju Cave visit", "Simsang River viewpoint", "Garo Hills drive"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "Min 4 people · 40+ call for quote"
@@ -180,15 +185,19 @@ const _exclusiveTours: TourPackage[] = [
   {
     id: 206,
     title: "Khaddum Expedition — Krem Chympe",
-    description: "Epic underground adventure through India's fifth longest cave system featuring limestone passages, underground rivers, cave boating, and a trek to the stunning Moopun Falls.",
-    duration: "4 Days",
+    description: "Four days from Guwahati to Krem Chympe cave near Khaddum village, with cave boating and Moopun Falls. The price includes the guide, entry, life jackets and a safari from Khaddum village to the halfway point, with about 30 minutes on foot after that. A safari the full way costs ₹4,000 for a group of 4 instead of ₹2,500; caving still needs the trek and the guide.",
+    duration: "3 Nights / 4 Days",
     difficulty: "Challenging",
-    price: "₹9,600",
+    price: rupees(planPrice('khaddum').room),
+      dormPrice: rupees(planPrice('khaddum').dorm),
+      fixedPrice: true,
+      inclusions: KHADDUM_INCLUSIONS,
+      exclusions: KHADDUM_EXCLUSIONS,
     image: kremChympeCaveImg,
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["Krem Chympe Cave Exploration", "Underground River & Cave Boating", "Stalactite & Stalagmite Photography", "Moopun Falls Trek & Swimming", "Speleology Training", "Jaintia Hills Scenic Drive"],
+    highlights: ["Krem Chympe Cave Exploration", "Underground River & Cave Boating", "Stalactite & Stalagmite Photography", "Moopun Falls Trek & Swimming", "Local cave guide and safari included", "Jaintia Hills Scenic Drive"],
     bestSeason: "Oct-Mar",
     exclusive: true,
     groupSize: "Min 4 people · 40+ call for quote"
@@ -225,7 +234,11 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Three days at Dawki in the dry months, when the Umngot runs clear enough to see the riverbed from the boats: the boat ride, the old suspension bridge, the Tamabil border, and a night by the river at Shnonpedeng.",
       duration: "3 Days",
       difficulty: "Easy",
-    price: "₹7,200",
+    price: rupees(planPrice('3d-dawki').room),
+      dormPrice: rupees(planPrice('3d-dawki').dorm),
+      fixedPrice: true,
+      inclusions: PACKAGE_INCLUSIONS,
+      exclusions: PACKAGE_EXCLUSIONS,
       image: dawkiCrystalClearImg,
       rating: 4.7,
       category: "leisure",
@@ -253,9 +266,13 @@ export const northeastTours: Record<string, TourPackage[]> = {
       id: 5,
       title: "Shillong Winter Cultural Sojourn",
       description: "Immerse in the Scotland of East during crisp winter months — explore colonial heritage, vibrant markets, and traditional Khasi culture.",
-      duration: "2 Days",
+      duration: "2 Nights / 3 Days",
       difficulty: "Easy",
-    price: "₹4,800",
+    price: rupees(planPrice('3d').room),
+      dormPrice: rupees(planPrice('3d').dorm),
+      fixedPrice: true,
+      inclusions: PACKAGE_INCLUSIONS,
+      exclusions: PACKAGE_EXCLUSIONS,
       image: shillongCherryBlossomImg,
       rating: 4.7,
       category: "cultural",
@@ -267,47 +284,60 @@ export const northeastTours: Record<string, TourPackage[]> = {
     {
       id: 6,
       title: "Krang Suri Waterfall Budget Getaway",
-      description: "Affordable 2-day escape to Meghalaya's stunning turquoise waterfall paradise — swim in crystal-clear natural pools surrounded by pristine jungle.",
-      duration: "2 Days",
+      description: "Two days in the Jaintia Hills from Shillong: Krang Suri's turquoise pools, a night in Jowai, and a second, quieter visit in the morning.",
+      duration: "1 Night / 2 Days",
       difficulty: "Easy",
-      price: "₹4,800",
+      price: rupees(planPrice('krang-suri').room),
+      fixedPrice: true,
+      inclusions: jaintiaInclusions(false),
+      exclusions: JAINTIA_EXCLUSIONS,
+      pickupDrop: FROM_SHILLONG,
       image: "/__l5e/assets-v1/c165eeb5-e62b-423f-81fe-87ef82495b73/xtsyvoyage-krang-shuri-waterfall.jpeg",
       rating: 4.7,
       category: "leisure",
       location: "Meghalaya",
       groupSize: "Min 4 people · 40+ call for quote",
-      highlights: ["Crystal Clear Turquoise Pools", "Natural Swimming Experience", "Scenic Jungle Trek", "Photography Paradise", "Budget Homestay", "Local Jaintia Cuisine"],
+      highlights: ["Crystal Clear Turquoise Pools", "Natural Swimming Experience", "Scenic Jungle Trek", "Photography Paradise", "Night in Jowai", "Starts and ends in Shillong"],
       bestSeason: "Oct-Mar"
     },
     {
       id: 7,
       title: "Phe Phe & Moopun Waterfalls Adventure",
-      description: "Budget-friendly 3-day waterfall hopping tour through Meghalaya's hidden Jaintia Hills cascades — trek to pristine Phe Phe & Moopun falls and swim in turquoise natural pools.",
-      duration: "3 Days",
+      description: "Three days from Shillong to two Jaintia Hills waterfalls, Moopun and Phe Phe, with a night in Shillong and a night in Jowai.",
+      duration: "2 Nights / 3 Days",
       difficulty: "Moderate",
-    price: "₹7,200",
+    price: rupees(planPrice('phe-phe').room),
+      dormPrice: rupees(planPrice('phe-phe').dorm),
+      fixedPrice: true,
+      inclusions: jaintiaInclusions(true),
+      exclusions: JAINTIA_EXCLUSIONS,
+      pickupDrop: FROM_SHILLONG,
       image: phiPhiWaterfallMeghalayaImg,
       images: [phiPhiWaterfallMeghalayaImg, moopunWaterfallImg],
       rating: 4.7,
       category: "adventure",
       location: "Meghalaya",
       groupSize: "Min 4 people · 40+ call for quote",
-      highlights: ["Phe Phe Falls Trek", "Moopun Waterfall Swim", "Hidden Cascade Exploration", "Jungle Trail Adventures", "Village Homestay Experience", "Photography Spots"],
+      highlights: ["Phe Phe Falls Trek", "Moopun Waterfall Swim", "Hidden Cascade Exploration", "Jungle Trail Adventures", "Night in Jowai", "Starts and ends in Shillong"],
       bestSeason: "Oct-Mar"
     },
     {
       id: 8,
       title: "Meghalaya Waterfalls Budget Circuit",
-      description: "Complete 3-day budget tour covering Krang Suri, Moopun, and multiple hidden waterfalls — perfect for nature lovers seeking affordable adventure.",
-      duration: "3 Days",
+      description: "Three days from Shillong covering Krang Suri, Moopun and Phe Phe falls, with both nights in Jowai.",
+      duration: "2 Nights / 3 Days",
       difficulty: "Easy",
-    price: "₹7,200",
+    price: rupees(planPrice('waterfalls').room),
+      fixedPrice: true,
+      inclusions: jaintiaInclusions(false),
+      exclusions: JAINTIA_EXCLUSIONS,
+      pickupDrop: FROM_SHILLONG,
       image: moopunWaterfallImg,
       rating: 4.7,
       category: "leisure",
       location: "Meghalaya",
       groupSize: "Min 4 people · 40+ call for quote",
-      highlights: ["Multiple Waterfall Visits", "Natural Swimming Pools", "Budget Accommodation", "Local Food Experience", "Nature Photography", "Eco-friendly Travel"],
+      highlights: ["Multiple Waterfall Visits", "Natural Swimming Pools", "Two nights in Jowai", "Starts and ends in Shillong", "Nature Photography"],
       bestSeason: "Oct-Mar"
     },
   ],
@@ -1050,7 +1080,7 @@ export const filterTours = (tours: TourPackage[], filters: TravelFilters): TourP
     if (filters.theme !== "all" && tour.category !== filters.theme) return false;
 
     if (filters.duration !== "all") {
-      const days = parseInt(tour.duration);
+      const days = parseInt(/(\d+)\s*days?/i.exec(tour.duration)?.[1] ?? tour.duration);
       if (filters.duration === "short" && days > 3) return false;
       if (filters.duration === "medium" && (days < 4 || days > 7)) return false;
       if (filters.duration === "long" && days < 8) return false;

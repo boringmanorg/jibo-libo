@@ -9,7 +9,6 @@ import { ArrowRight, Images, MapPin, X } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
 import { COVERS, IMG } from '@/data/v2Images';
 import { ROOM_IMAGES } from '@/config/roomTypes';
-import { SATURDAY_GROUP_TOUR } from '@/data/saturdayGroupTour';
 import { cn } from '@/lib/utils';
 import { BIKE_FROM, CAR_FROM } from '@/data/rentalFleet';
 import { CAMP, CAMP_FROM, CAMP_PHOTOS } from '@/data/shnonpedengCamp';
@@ -162,9 +161,9 @@ type Promo = { kicker: string; title: string; line: string; price: string; cta: 
 
 const STEP_ONE_PROMOS: Promo[] = [
   {
-    kicker: 'Group tour', title: SATURDAY_GROUP_TOUR.name.replace(/\s*\(.*\)$/, ''), img: IMG.nohkalikai,
-    line: `${SATURDAY_GROUP_TOUR.duration}: ${SATURDAY_GROUP_TOUR.route}. Transport with driver and nights at this hostel with breakfast.`,
-    price: `${inr(SATURDAY_GROUP_TOUR.pricePerPerson)} per person, from ${SATURDAY_GROUP_TOUR.minGroup} guests`, cta: 'See the tour', to: '/tours/meghalaya-tour-packages',
+    kicker: 'Private tour', title: 'Meghalaya on your own dates', img: IMG.nohkalikai,
+    line: 'A private tour from Guwahati for you and your own companions, with a car and driver.',
+    price: 'Priced per person', cta: 'See the tours', to: '/tours/meghalaya-tour-packages',
   },
   {
     kicker: 'Self-drive', title: 'Drive Meghalaya yourself', img: IMG.laitlum,

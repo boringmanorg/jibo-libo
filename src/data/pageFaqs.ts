@@ -1,3 +1,4 @@
+import { PACKAGE_TERMS, priceLine } from './meghalayaRates';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 /**
  * Visible FAQs (with FAQPage markup) for guide and package pages that had none, flagged by the
@@ -7,7 +8,7 @@ import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/d
  */
 export type PageFaq = { q: string; a: string };
 
-const TOUR_OPTIONS = 'XTSY offers private Meghalaya itineraries with pick-up in Guwahati. Share your dates and group size with the desk for availability and a quote; no shared departure is guaranteed.';
+const TOUR_OPTIONS = 'XTSY offers private Meghalaya itineraries with pick-up in Guwahati. They are for you and your own companions: XTSY does not run group tours that you can join. Share your dates and number of guests with the desk for a quote.';
 
 export const PAGE_FAQS: Record<string, PageFaq[]> = {
   '/tours/5-day-meghalaya-itinerary': [
@@ -16,7 +17,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'How do I get from Guwahati to Shillong?', a: 'By road it takes about 3 hours from Guwahati city and about 3¼ hours from Guwahati airport. Shared taxis run all day, or the XTSY desk can arrange a cab.' },
     { q: 'Can I do this itinerary with a group?', a: TOUR_OPTIONS },
     { q: 'Where should I base myself for a 5-day Meghalaya trip?', a: 'Shillong works as the main base, with one night near Sohra or Shnongpdeng so you are not driving back late. XTSY Travellers Hostel is in New Shillong Township, which gives faster morning starts towards Sohra and Dawki than central Shillong does.' },
-    { q: 'How much does a 5-day Meghalaya trip cost?', a: 'Budget travellers can do it on roughly ₹1,500-2,500 a day including a dorm bed, shared transport and meals. XTSY\'s fixed 4-night, 5-day Shillong and Meghalaya package is ₹15,500 per person for a group of four or more, including stays, private transport, a driver-guide and daily breakfast.' },
+    { q: 'How much does a 5-day Meghalaya trip cost?', a: `Travelling on your own with shared taxis and a dorm bed, plan on roughly ₹1,500-2,500 a day. XTSY\'s private 5-day Shillong and Meghalaya package is ${priceLine('5d')}. ${PACKAGE_TERMS}` },
     { q: 'Should I hire a car or use shared taxis?', a: 'A private car costs more but saves hours every day, because shared taxis run on their own schedules and rarely reach viewpoints. For a five-day loop with fixed stops, a private vehicle or a package is usually better value than piecing together shared transport.' },
     { q: 'Can I do this itinerary solo?', a: 'Yes. Stay in dorms and use shared taxis on main routes, or request a private vehicle for remote stops. Confirm transport availability and costs before travelling.' },
   ],
@@ -35,7 +36,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'What is the best-value place to stay in Shillong?', a: 'At XTSY Travellers Hostel, an 8-bed dorm bed costs ₹450 a night and a 6-bed dorm ₹550. A 4-bed women-only dorm is ₹650.' },
     { q: 'How can I save on transport?', a: 'Use shared taxis between Guwahati and Shillong and for the main routes, travel in a group to split a cab for day trips, and plan Sohra and Dawki on separate days to avoid long return drives.' },
     { q: 'Is it cheaper to book the hostel direct?', a: 'Yes. Booking sites add their commission to the price you see; booking on xtsy.one gives you the base rate.' },
-    { q: 'Is there a budget group trip?', a: TOUR_OPTIONS },
+    { q: 'Do you run group trips?', a: TOUR_OPTIONS },
   ],
   '/guides/hidden-places-in-meghalaya': [
     { q: 'How do I reach offbeat places in Meghalaya?', a: 'Most hidden spots have little or no public transport. Hire a cab or a scooter for the day, start early, and ask locally about road and trail conditions.' },
@@ -60,6 +61,8 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'Can you arrange a surprise or celebration?', a: 'Yes. Tell the XTSY desk before you arrive and the Experience by XTSY decoration add-on can be arranged for an anniversary, proposal or birthday, at ₹2,500, once per stay.' },
   ],
   '/tours/meghalaya-tour-packages': [
+    { q: 'How much does a Meghalaya tour package cost?', a: `The 5-day tour is ${priceLine('5d')}. The 7-day tour is ${priceLine('7d')}. ${PACKAGE_TERMS}` },
+    { q: 'What is included in the price?', a: 'A private 5-seater car with driver for the whole trip, pickup and drop in Guwahati, and your stays. Meals, entry tickets, boating and trek guide fees are extra.' },
     { q: 'How many days do I need for Meghalaya?', a: 'Five to seven days covers Shillong, Sohra, Dawki, Mawlynnong and a root-bridge trek. Shorter trips work if you focus on Shillong and Sohra.' },
     { q: 'Can I join a group if I am travelling alone?', a: TOUR_OPTIONS },
     { q: 'Where do the tours start?', a: 'XTSY tours pick up and drop in Guwahati, at the airport or railway station.' },
@@ -69,8 +72,8 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'What can I see in 3 days around Shillong?', a: 'Umiam Lake, Shillong Peak, Elephant Falls, Laitlum Canyons and Ward\'s Lake, with a day trip to Sohra (Cherrapunjee) for waterfalls and caves.' },
     { q: 'How far is XTSY from Police Bazaar?', a: 'About 30 minutes by road. XTSY is in New Shillong Township, near IIM and NIFT Shillong.' },
     { q: 'Can I extend the trip?', a: 'Yes. Add Dawki and Mawlynnong for a fourth day, or ask the desk about a longer private Meghalaya itinerary for your dates.' },
-    { q: 'What does the Shillong tour package include?', a: 'The 3-day Shillong package covers your stay at XTSY Travellers Hostel, transport for sightseeing, and the main Shillong circuit: Umiam Lake, Shillong Peak, Elephant Falls and Laitlum Canyons, with dinner at TAB Bistro. Flights and trains to Guwahati are not included.' },
-    { q: 'How much is a Shillong tour package per person?', a: 'The 3-day Shillong tour starts at ₹7,999 per person. Longer Meghalaya packages that add Sohra, Dawki and Mawlynnong start at ₹15,500 per person for four or more travellers.' },
+    { q: 'What does the Shillong tour package include?', a: 'The 3-day Shillong package covers your stay at XTSY Travellers Hostel, transport for sightseeing, and the main Shillong circuit: Umiam Lake, Shillong Peak, Elephant Falls and Laitlum Canyons. Meals, entry tickets, and flights or trains to Guwahati are not included; meal plans can be added on request.' },
+    { q: 'How much is a Shillong tour package per person?', a: `The 3-day Shillong tour is ${priceLine('3d')}. The 5-day tour that adds Sohra, Dawki and Mawlynnong is ${priceLine('5d')}. ${PACKAGE_TERMS}` },
     { q: 'How do I reach Shillong for the tour?', a: 'Fly or take a train to Guwahati, then drive about 3 to 3.5 hours to Shillong. Shared taxis run all day from Guwahati\'s Paltan Bazar, and XTSY can arrange a private cab. Shillong also has a small airport at Umroi with limited flights.' },
     { q: 'Can the Shillong package be customised?', a: 'Yes. Dates, stays and the pace can be changed, and the package can be extended into Sohra, Dawki or the Jaintia Hills. Message the XTSY desk with your dates and group size.' },
     { q: 'Is this package suitable for solo travellers?', a: 'It can be run for one person as a private trip, which costs more per head. Ask the desk for a quote for your dates before making arrangements.' },
