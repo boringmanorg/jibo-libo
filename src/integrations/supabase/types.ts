@@ -8320,6 +8320,8 @@ export type Database = {
         Args: { p_alert_id: string; p_resolution_notes?: string }
         Returns: boolean
       }
+      room_type_is_on_sale: { Args: { p_room_type: string }; Returns: boolean }
+      tour_is_published: { Args: { p_slug: string }; Returns: boolean }
       transactions_admin_secure: {
         Args: Record<PropertyKey, never>
         Returns: {
