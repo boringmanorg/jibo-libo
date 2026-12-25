@@ -3,6 +3,7 @@ import { destinationPath } from '@/data/neTaxonomy';
 import { useState } from 'react';
 import { IMG } from '@/data/v2Images';
 import { PhotoCaption } from '@/components/v2/primitives';
+import { ResponsiveImg } from '@/components/ResponsiveImg';
 
 const heroImage = IMG.nohkalikai;
 import { Link, useNavigate } from '@/lib/router-compat';
@@ -103,7 +104,7 @@ const ThingsToDoInMeghalaya = () => {
         <section className="relative py-16 md:py-24 overflow-hidden">
           {/* Hero background image */}
           <div className="absolute inset-0">
-            <img
+            <ResponsiveImg
               src={heroImage}
               alt="Nohkalikai Falls, Cherrapunji, Meghalaya"
               className="w-full h-full object-cover"

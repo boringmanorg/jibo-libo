@@ -26,6 +26,7 @@ import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
 import { quickFactsFor, DESTINATION_GUIDE_UPDATED } from '@/data/destinationQuickFacts';
 import { schemaImage } from '@/lib/seo/metadataText';
 import { BOOKING_URL } from '@/data/booking';
+import { SEO_YEAR } from '@/utils/seoDate';
 
 const SHILLONG_HOSTEL_LINK_SLUGS = new Set(['dawki-umngot-river', 'nohkalikai-falls', 'umiam-lake']);
 /** Older copy hard-codes the 2025 dorm rate; show the live one from the booking engine. */
@@ -152,7 +153,7 @@ export default function DestinationV2() {
   //
   // So: lead with what a searcher for this kind of place actually wants, and
   // derive freshness from the clock instead of a string that goes stale.
-  const lastUpdated = String(new Date().getFullYear());
+  const lastUpdated = String(SEO_YEAR);
 
   /** What someone searching for this category is trying to find out. */
   const TITLE_HOOK: Record<typeof destination.category, string> = {

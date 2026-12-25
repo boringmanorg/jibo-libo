@@ -47,6 +47,7 @@ const MeghalayaPhotoGallery = () => {
             images={allImages}
             destinationName="Meghalaya"
             className="mt-8"
+            eagerFirst
           />
 
           <section className="mt-12">

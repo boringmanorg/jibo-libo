@@ -3,6 +3,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { IMG } from '@/data/v2Images';
 import { PhotoCaption } from '@/components/v2/primitives';
+import { ResponsiveImg } from '@/components/ResponsiveImg';
 
 export const adventureGuides = {
   'adventure-tours-northeast-india': {
@@ -86,7 +87,7 @@ export default function AdventureLanding({ guide }: { guide: AdventureGuideKey }
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{content.lead}</p>
         </div>
         <figure className="m-0 flex flex-col gap-1.5">
-          <img src={content.image} alt={content.imageAlt} className="aspect-[628/520] w-full rounded-[28px] object-cover" fetchPriority="high" />
+          <ResponsiveImg src={content.image} alt={content.imageAlt} sizes="(max-width: 768px) 100vw, 420px" className="aspect-[628/520] w-full rounded-[28px] object-cover" fetchPriority="high" />
           <figcaption><PhotoCaption src={content.image} /></figcaption>
         </figure>
       </div>

@@ -134,7 +134,8 @@ function linkValue(href: string, extra: Record<string, string | null>): string {
  * first high-priority <img> in the body, using its AVIF <source> when the <picture> has one.
  * Pictures with media-specific sources are skipped — the right file depends on the viewport.
  */
-function bodyHeroLink(html: string, headEnd: number): string | null {
+type HeroRef = { href: string; extra: Record<string, string | null> };
+function bodyHero(html: string, headEnd: number): HeroRef | null {
   const body = html.slice(headEnd);
   const m = /<img\b[^>]*\sfetchpriority="high"[^>]*>/i.exec(body);
   if (!m) return null;
@@ -150,13 +151,42 @@ function bodyHeroLink(html: string, headEnd: number): string | null {
     if (avif && set) {
       const first = set.split(',')[0].trim().split(/\s+/)[0];
       if (!safe(first)) return null;
-      return linkValue(first, { imagesrcset: set, imagesizes: attrOf(avif, 'sizes'), type: 'image/avif' });
+      return { href: first, extra: { imagesrcset: set, imagesizes: attrOf(avif, 'sizes'), type: 'image/avif' } };
     }
   }
   const src = attrOf(img, 'src');
   if (!src || !safe(src) || src.startsWith('data:')) return null;
   const set = attrOf(img, 'srcset');
-  return linkValue(src, set ? { imagesrcset: set, imagesizes: attrOf(img, 'sizes') } : {});
+  return { href: src, extra: set ? { imagesrcset: set, imagesizes: attrOf(img, 'sizes') } : {} };
+}
+
+const isHeroPreload = (tag: string) =>
+  attrOf(tag, 'rel')?.toLowerCase() === 'preload' && attrOf(tag, 'as')?.toLowerCase() === 'image' && attrOf(tag, 'fetchpriority')?.toLowerCase() === 'high';
+
+/**
+ * Photo before scripts, inside the HTML itself (pages built at publish are plain files, so the
+ * Link header below never reaches them):
+ *  - `tags`: the page's hero preloads — its own, or one made from its first high-priority photo —
+ *    to be placed at the very start of <head>;
+ *  - `head`: the same <head> without them, and with the ~35 script preloads marked low priority,
+ *    so on a slow phone they queue behind the photo instead of sharing the line with it.
+ */
+export function heroFirst(head: string, html: string, hasOwn = false): { tags: string; head: string } {
+  const own: string[] = [];
+  const rest = head.replace(/<link\b[^>]*>/gi, (tag) => {
+    if (isHeroPreload(tag)) { own.push(tag); return ''; }
+    if (/\srel="modulepreload"/i.test(tag) && !/\sfetchpriority=/i.test(tag)) return tag.replace(/\s*\/?>$/, ' fetchpriority="low"/>');
+    return tag;
+  });
+  if (!own.length && !hasOwn) {
+    const hero = bodyHero(html, head.length);
+    if (hero) {
+      const esc = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+      const extra = Object.entries(hero.extra).filter(([, v]) => v).map(([k, v]) => ` ${k}="${esc(v as string)}"`).join('');
+      own.push(`<link rel="preload" as="image" href="${esc(hero.href)}"${extra} fetchpriority="high"/>`);
+    }
+  }
+  return { tags: own.join(''), head: rest };
 }
 
 /**
@@ -171,16 +201,15 @@ export function heroLinkHeader(html: string): string | null {
   for (const m of head.matchAll(/<link\b[^>]*>/gi)) {
     const tag = m[0];
     const attr = (name: string) => attrOf(tag, name);
-    if (attr('rel')?.toLowerCase() !== 'preload' || attr('as')?.toLowerCase() !== 'image') continue;
-    if ((attr('fetchpriority') ?? '').toLowerCase() !== 'high') continue;
+    if (!isHeroPreload(tag)) continue;
     const href = attr('href');
     if (!href || /[<>\r\n]/.test(href)) continue;
     out.push(linkValue(href, { imagesrcset: attr('imagesrcset'), imagesizes: attr('imagesizes'), media: attr('media'), type: attr('type') }));
     if (out.length >= 3) break;
   }
   if (!out.length && html.indexOf('</head>') > 0) {
-    const body = bodyHeroLink(html, headEnd);
-    if (body) out.push(body);
+    const body = bodyHero(html, headEnd);
+    if (body) out.push(linkValue(body.href, body.extra));
   }
   const value = out.join(', ');
   return value && value.length < 4000 ? value : null;
