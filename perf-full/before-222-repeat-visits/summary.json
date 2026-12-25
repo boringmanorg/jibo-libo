@@ -1,0 +1,346 @@
+{
+ "label": "before-222-repeat-visits",
+ "at": "2026-12-25T17:55:05.956Z",
+ "pages": 24,
+ "lab": {
+  "measured": 24,
+  "failed": 0,
+  "lcpMedian": 2032,
+  "lcpP75": 2426,
+  "lcpP95": 2552,
+  "fcpMedian": 702,
+  "ttfbMedian": 562,
+  "goodLcpPct": 92,
+  "poorLcpPct": 0,
+  "clsOverPointOne": [],
+  "tbtMedian": 111,
+  "coldKbMedian": 543,
+  "warmKbMedian": 49,
+  "jsKbMedian": 379,
+  "jsFilesMedian": 57,
+  "thirdParties": [
+   "fonts.googleapis.com"
+  ],
+  "non200": []
+ },
+ "psi": {
+  "measured": 0,
+  "failed": 0,
+  "scoreMedian": 0,
+  "scoreP25": 0,
+  "score90plusPct": 0,
+  "lcpMedian": 0,
+  "fcpMedian": 0,
+  "tbtMedian": 0,
+  "withFieldData": 0,
+  "originField": null,
+  "topOpportunities": []
+ },
+ "byTemplate": [
+  {
+   "template": "sitemap-destinations",
+   "pages": 14,
+   "labLcpMedian": 2284,
+   "labLcpP75": 2452,
+   "labFcpMedian": 710,
+   "clsMax": 0.001,
+   "labGoodLcp": 86,
+   "coldKbMedian": 545,
+   "warmKbMedian": 55,
+   "jsKbMedian": 379,
+   "requestsMedian": 67,
+   "psiScoreMedian": 0,
+   "psiScoreMin": null,
+   "psiLcpMedian": 0,
+   "psiTbtMedian": 0
+  },
+  {
+   "template": "sitemap-static",
+   "pages": 10,
+   "labLcpMedian": 1896,
+   "labLcpP75": 2080,
+   "labFcpMedian": 624,
+   "clsMax": 0.053,
+   "labGoodLcp": 100,
+   "coldKbMedian": 543,
+   "warmKbMedian": 45,
+   "jsKbMedian": 391,
+   "requestsMedian": 67,
+   "psiScoreMedian": 0,
+   "psiScoreMin": null,
+   "psiLcpMedian": 0,
+   "psiTbtMedian": 0
+  }
+ ],
+ "worstLab": [
+  {
+   "path": "/destinations/assam",
+   "lcp": 2576,
+   "fcp": 702,
+   "el": "IMG /img/px/tour-22-828.avif",
+   "kb": 571
+  },
+  {
+   "path": "/destinations/arunachal-pradesh/tawang",
+   "lcp": 2552,
+   "fcp": 950,
+   "el": "IMG /img/pl/vx-tawang-monastery-828.avif",
+   "kb": 549
+  },
+  {
+   "path": "/destinations/assam/jorhat",
+   "lcp": 2460,
+   "fcp": 448,
+   "el": "IMG /img/pl/town-jorhat-828.avif",
+   "kb": 578
+  },
+  {
+   "path": "/destinations/arunachal-pradesh/dirang",
+   "lcp": 2452,
+   "fcp": 940,
+   "el": "IMG /img/pl/town-dirang-828.avif",
+   "kb": 542
+  },
+  {
+   "path": "/destinations/manipur/imphal",
+   "lcp": 2436,
+   "fcp": 840,
+   "el": "IMG /img/pl/town-imphal-828.avif",
+   "kb": 549
+  },
+  {
+   "path": "/destinations/arunachal-pradesh/itanagar",
+   "lcp": 2426,
+   "fcp": 710,
+   "el": "IMG /img/pl/town-itanagar-828.avif",
+   "kb": 555
+  },
+  {
+   "path": "/",
+   "lcp": 2336,
+   "fcp": 624,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 661
+  },
+  {
+   "path": "/destinations/arunachal-pradesh/ziro",
+   "lcp": 2284,
+   "fcp": 872,
+   "el": "IMG /img/sp/hero-ziro-828.avif",
+   "kb": 538
+  },
+  {
+   "path": "/destinations/assam/kaziranga",
+   "lcp": 2196,
+   "fcp": 888,
+   "el": "IMG /img/px/sig-7n-guwahati-shillong-kaziranga-tour-828.avif",
+   "kb": 535
+  },
+  {
+   "path": "/about/pricing-cancellation-policy",
+   "lcp": 2124,
+   "fcp": 908,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 542
+  },
+  {
+   "path": "/about/terms-of-service",
+   "lcp": 2080,
+   "fcp": 952,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 534
+  },
+  {
+   "path": "/destinations/manipur/ukhrul",
+   "lcp": 2032,
+   "fcp": 472,
+   "el": "IMG /img/pl/town-ukhrul-828.avif",
+   "kb": 545
+  },
+  {
+   "path": "/destinations/assam/majuli",
+   "lcp": 2028,
+   "fcp": 824,
+   "el": "IMG /img/sp/hero-majuli-828.avif",
+   "kb": 530
+  },
+  {
+   "path": "/about/privacy-policy",
+   "lcp": 2016,
+   "fcp": 872,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 534
+  },
+  {
+   "path": "/destinations/arunachal-pradesh",
+   "lcp": 1900,
+   "fcp": 444,
+   "el": "IMG /img/px/sig-6n-7d-arunachal-pradesh-tour-828.avif",
+   "kb": 543
+  },
+  {
+   "path": "/about/contact",
+   "lcp": 1896,
+   "fcp": 428,
+   "el": "IMG /img/o/xtsy-property-images-9-828.avif",
+   "kb": 554
+  },
+  {
+   "path": "/about/safety-house-rules",
+   "lcp": 1688,
+   "fcp": 520,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 545
+  },
+  {
+   "path": "/about",
+   "lcp": 1684,
+   "fcp": 504,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 543
+  },
+  {
+   "path": "/about/faq",
+   "lcp": 1684,
+   "fcp": 508,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 548
+  },
+  {
+   "path": "/destinations/manipur",
+   "lcp": 1444,
+   "fcp": 420,
+   "el": "IMG /img/px/tour-24-828.avif",
+   "kb": 529
+  },
+  {
+   "path": "/destinations",
+   "lcp": 1404,
+   "fcp": 432,
+   "el": "IMG /img/px/sig-6n-7d-meghalaya-tour-828.avif",
+   "kb": 545
+  },
+  {
+   "path": "/about/xtsy-facts",
+   "lcp": 1272,
+   "fcp": 544,
+   "el": "IMG /img/o/xtsy-hostel-front-828.avif",
+   "kb": 531
+  },
+  {
+   "path": "/about/merch",
+   "lcp": 1224,
+   "fcp": 1224,
+   "el": "H1 Pack light.Work anywhere.",
+   "kb": 528
+  },
+  {
+   "path": "/destinations/assam/guwahati",
+   "lcp": 1004,
+   "fcp": 432,
+   "el": "IMG /img/pl/town-guwahati-828.avif",
+   "kb": 520
+  }
+ ],
+ "worstPsi": [],
+ "uncached": [
+  {
+   "url": "/img/o/xtsy-hostel-front-828.avif",
+   "kb": 18,
+   "cc": "(none)",
+   "pages": 8
+  },
+  {
+   "url": "/img/pl/town-dirang-828.avif",
+   "kb": 29,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/sp/hero-majuli-828.avif",
+   "kb": 17,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/px/tour-22-828.avif",
+   "kb": 52,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/o/xtsy-property-images-9-828.avif",
+   "kb": 26,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/px/sig-6n-7d-meghalaya-tour-828.avif",
+   "kb": 11,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/pl/town-jorhat-828.avif",
+   "kb": 64,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/pl/town-guwahati-828.avif",
+   "kb": 7,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/pl/town-itanagar-828.avif",
+   "kb": 43,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/px/tour-24-828.avif",
+   "kb": 11,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/sp/hero-ziro-828.avif",
+   "kb": 25,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/pl/town-ukhrul-828.avif",
+   "kb": 32,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/px/sig-6n-7d-arunachal-pradesh-tour-828.avif",
+   "kb": 26,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/px/sig-7n-guwahati-shillong-kaziranga-tour-828.avif",
+   "kb": 21,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/pl/vx-tawang-monastery-828.avif",
+   "kb": 36,
+   "cc": "(none)",
+   "pages": 1
+  },
+  {
+   "url": "/img/pl/town-imphal-828.avif",
+   "kb": 37,
+   "cc": "(none)",
+   "pages": 1
+  }
+ ],
+ "uncachedFilesTotal": 16,
+ "consoleErrors": []
+}
