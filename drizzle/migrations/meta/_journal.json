@@ -470,6 +470,13 @@
       "when": 1798143477777,
       "tag": "0066_tighten_public_availability_and_tour_pricing_reads",
       "breakpoints": true
+    },
+    {
+      "idx": 67,
+      "version": "7",
+      "when": 1798220693170,
+      "tag": "0067_close_selected_role_cleanup_and_attribution_gaps",
+      "breakpoints": true
     }
   ]
 }
