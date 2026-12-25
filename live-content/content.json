@@ -2,7 +2,7 @@
  {
   "url": "/",
   "status": 200,
-  "words": 2290,
+  "words": 2327,
   "findings": [],
   "seo": {
    "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
@@ -15,7 +15,7 @@
     "XTSY Travellers Hostel"
    ],
    "ogImage": true,
-   "imgs": 41,
+   "imgs": 42,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -130,7 +130,7 @@
  {
   "url": "/about/faq",
   "status": 200,
-  "words": 1748,
+  "words": 1948,
   "findings": [],
   "seo": {
    "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
@@ -157,8 +157,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 37,
-   "questionHeadings": 38,
+   "faqSchemaQuestions": 46,
+   "questionHeadings": 47,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -266,7 +266,7 @@
  {
   "url": "/about/privacy-policy",
   "status": 200,
-  "words": 1375,
+  "words": 1423,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -307,7 +307,7 @@
  {
   "url": "/about/safety-house-rules",
   "status": 200,
-  "words": 680,
+  "words": 721,
   "findings": [],
   "seo": {
    "title": "Hostel Safety & House Rules | XTSY",
@@ -360,7 +360,7 @@
  {
   "url": "/about/terms-of-service",
   "status": 200,
-  "words": 1562,
+  "words": 1591,
   "findings": [
    {
     "rule": "aeo:no FAQ or question headings",
@@ -410,7 +410,7 @@
  {
   "url": "/about/xtsy-facts",
   "status": 200,
-  "words": 1003,
+  "words": 1012,
   "findings": [],
   "seo": {
    "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
@@ -1196,7 +1196,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/double-decker-living-root-bridge",
   "status": 200,
-  "words": 1392,
+  "words": 1374,
   "findings": [],
   "seo": {
    "title": "Double Decker Root Bridge: The Trek Down, Step by Step",
@@ -1242,7 +1242,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/eco-park-sohra",
   "status": 200,
-  "words": 1181,
+  "words": 1163,
   "findings": [],
   "seo": {
    "title": "Eco Park Sohra: Seven Sisters View & Bangladesh Plains",
@@ -1380,7 +1380,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/kynrem-falls",
   "status": 200,
-  "words": 1134,
+  "words": 1116,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
@@ -1431,7 +1431,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/mawsmai-cave",
   "status": 200,
-  "words": 1107,
+  "words": 1089,
   "findings": [],
   "seo": {
    "title": "Mawsmai Cave, Cherrapunji: What It’s Like Inside & Tips",
@@ -1477,7 +1477,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/nohkalikai-falls",
   "status": 200,
-  "words": 1972,
+  "words": 1954,
   "findings": [],
   "seo": {
    "title": "Nohkalikai Falls: India’s Tallest Plunge Waterfall (340 m)",
@@ -1569,7 +1569,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/rainbow-falls",
   "status": 200,
-  "words": 1191,
+  "words": 1173,
   "findings": [],
   "seo": {
    "title": "Rainbow Falls: The Trek Past Double Decker Bridge, Explained",
@@ -1615,7 +1615,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/seven-sisters-falls",
   "status": 200,
-  "words": 1107,
+  "words": 1089,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
@@ -1666,7 +1666,7 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/wei-sawdong-falls",
   "status": 200,
-  "words": 1191,
+  "words": 1173,
   "findings": [],
   "seo": {
    "title": "Wei Sawdong Falls, Cherrapunji: Distance, Best Time & Tips",
@@ -1751,7 +1751,7 @@
  {
   "url": "/destinations/meghalaya/dawki/dawki-suspension-bridge",
   "status": 200,
-  "words": 1115,
+  "words": 1097,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
@@ -1802,7 +1802,7 @@
  {
   "url": "/destinations/meghalaya/dawki/dawki-umngot-river",
   "status": 200,
-  "words": 1213,
+  "words": 1195,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
@@ -1853,7 +1853,7 @@
  {
   "url": "/destinations/meghalaya/dawki/shnongpdeng",
   "status": 200,
-  "words": 1174,
+  "words": 1156,
   "findings": [],
   "seo": {
    "title": "Shnongpdeng: Kayak, Cliff-Jump & Camp on a Clear River",
@@ -1935,7 +1935,7 @@
  {
   "url": "/destinations/meghalaya/jowai/krang-suri-falls",
   "status": 200,
-  "words": 1188,
+  "words": 1170,
   "findings": [],
   "seo": {
    "title": "Krang Suri Falls: Jowai’s Turquoise Pool You Can Swim In",
@@ -1981,7 +1981,7 @@
  {
   "url": "/destinations/meghalaya/jowai/krem-liat-prah",
   "status": 200,
-  "words": 1159,
+  "words": 1141,
   "findings": [],
   "seo": {
    "title": "Krem Liat Prah: Inside South Asia’s Longest Cave (34 km)",
@@ -2026,7 +2026,7 @@
  {
   "url": "/destinations/meghalaya/jowai/nartiang-monoliths",
   "status": 200,
-  "words": 1125,
+  "words": 1107,
   "findings": [],
   "seo": {
    "title": "Nartiang Monoliths, Jowai: Distance, Best Time & Tips",
@@ -2072,7 +2072,7 @@
  {
   "url": "/destinations/meghalaya/jowai/phe-phe-falls",
   "status": 200,
-  "words": 1109,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "Phe Phe Falls, Jowai: A Hidden Turquoise Pool in the Forest",
@@ -2641,7 +2641,7 @@
  {
   "url": "/destinations/meghalaya/nongstoin/nongkhnum-island",
   "status": 200,
-  "words": 1139,
+  "words": 1121,
   "findings": [],
   "seo": {
    "title": "Nongkhnum Island: Asia’s Second-Largest River Island",
@@ -2687,7 +2687,7 @@
  {
   "url": "/destinations/meghalaya/nongstoin/ranikor",
   "status": 200,
-  "words": 1094,
+  "words": 1076,
   "findings": [],
   "seo": {
    "title": "Ranikor, Meghalaya: The River Valley Few Tourists Reach",
@@ -2768,7 +2768,7 @@
  {
   "url": "/destinations/meghalaya/shillong/bishop-falls",
   "status": 200,
-  "words": 1278,
+  "words": 1260,
   "findings": [],
   "seo": {
    "title": "Bishop Falls: 135 m, and You Can Only See It From Here",
@@ -2859,7 +2859,7 @@
  {
   "url": "/destinations/meghalaya/shillong/elephant-falls",
   "status": 200,
-  "words": 2109,
+  "words": 2091,
   "findings": [],
   "seo": {
    "title": "Elephant Falls Shillong: Entry Fee, Timings & All 3 Tiers",
@@ -2905,7 +2905,7 @@
  {
   "url": "/destinations/meghalaya/shillong/laitlum-canyons",
   "status": 200,
-  "words": 1149,
+  "words": 1131,
   "findings": [],
   "seo": {
    "title": "Laitlum Canyons: The Edge-of-the-World View Near Shillong",
@@ -2951,7 +2951,7 @@
  {
   "url": "/destinations/meghalaya/shillong/mawphlang-sacred-forest",
   "status": 200,
-  "words": 1143,
+  "words": 1125,
   "findings": [
    {
     "rule": "seo:title > 60 chars",
@@ -3047,7 +3047,7 @@
  {
   "url": "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint",
   "status": 200,
-  "words": 1281,
+  "words": 1263,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
@@ -3098,7 +3098,7 @@
  {
   "url": "/destinations/meghalaya/shillong/shillong-peak",
   "status": 200,
-  "words": 1278,
+  "words": 1260,
   "findings": [],
   "seo": {
    "title": "Shillong Peak, Shillong: Distance, Best Time & Tips",
@@ -3144,7 +3144,7 @@
  {
   "url": "/destinations/meghalaya/shillong/spread-eagle-falls",
   "status": 200,
-  "words": 1213,
+  "words": 1195,
   "findings": [],
   "seo": {
    "title": "Spread Eagle Falls Shillong: Two Tiers, 15 Min From Town",
@@ -3189,7 +3189,7 @@
  {
   "url": "/destinations/meghalaya/shillong/sweet-falls",
   "status": 200,
-  "words": 1080,
+  "words": 1062,
   "findings": [],
   "seo": {
    "title": "Sweet Falls Shillong: The Steep Plunge 5 km From Town",
@@ -3234,7 +3234,7 @@
  {
   "url": "/destinations/meghalaya/shillong/umiam-lake",
   "status": 200,
-  "words": 1872,
+  "words": 1854,
   "findings": [],
   "seo": {
    "title": "Umiam Lake (Barapani): Sunrise Spots, Boating & Distance",
@@ -3280,7 +3280,7 @@
  {
   "url": "/destinations/meghalaya/shillong/wah-rilang-viewpoint",
   "status": 200,
-  "words": 1105,
+  "words": 1087,
   "findings": [],
   "seo": {
    "title": "Wah Rilang Viewpoint, Shillong: Distance, Best Time & Tips",
@@ -3407,7 +3407,7 @@
  {
   "url": "/destinations/meghalaya/tura/balpakram-national-park",
   "status": 200,
-  "words": 1136,
+  "words": 1118,
   "findings": [],
   "seo": {
    "title": "Balpakram: The “Grand Canyon of Meghalaya” (Permits Needed)",
@@ -3499,7 +3499,7 @@
  {
   "url": "/destinations/meghalaya/tura/siju-cave",
   "status": 200,
-  "words": 1089,
+  "words": 1071,
   "findings": [],
   "seo": {
    "title": "Siju Cave, Garo Hills: Vast Chambers & How to Visit Safely",
@@ -3545,7 +3545,7 @@
  {
   "url": "/destinations/meghalaya/tura/tura-peak",
   "status": 200,
-  "words": 1096,
+  "words": 1078,
   "findings": [],
   "seo": {
    "title": "Tura Peak: The Top of the Garo Hills, a Short Trek Up",
@@ -4417,7 +4417,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4312,
+  "words": 4398,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -4456,7 +4456,7 @@
  {
   "url": "/guides/10-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2305,
+  "words": 2303,
   "findings": [],
   "seo": {
    "title": "10-Day Meghalaya Itinerary: Route, Stays & Trek Tips | XTSY",
@@ -4505,7 +4505,7 @@
  {
   "url": "/guides/2-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1493,
+  "words": 1492,
   "findings": [],
   "seo": {
    "title": "2 Day Arunachal Itinerary: Itanagar, Ita Fort & Ganga Lake",
@@ -4549,7 +4549,7 @@
  {
   "url": "/guides/2-day-assam-itinerary",
   "status": 200,
-  "words": 1487,
+  "words": 1485,
   "findings": [],
   "seo": {
    "title": "2 Day Assam Itinerary: Guwahati, Kamakhya & Pobitora",
@@ -4593,7 +4593,7 @@
  {
   "url": "/guides/2-day-meghalaya-trip",
   "status": 200,
-  "words": 1571,
+  "words": 1569,
   "findings": [],
   "seo": {
    "title": "2 Day Meghalaya Trip Plan (2026) – Cost, Route & Stays",
@@ -4637,7 +4637,7 @@
  {
   "url": "/guides/2-day-mizoram-itinerary",
   "status": 200,
-  "words": 1569,
+  "words": 1568,
   "findings": [],
   "seo": {
    "title": "2 Day Mizoram Itinerary: Aizawl & Reiek",
@@ -4681,7 +4681,7 @@
  {
   "url": "/guides/2-day-nagaland-itinerary",
   "status": 200,
-  "words": 1618,
+  "words": 1616,
   "findings": [],
   "seo": {
    "title": "2 Day Nagaland Itinerary: Kohima, Kisama & Khonoma",
@@ -4725,7 +4725,7 @@
  {
   "url": "/guides/2-day-shillong-itinerary",
   "status": 200,
-  "words": 1348,
+  "words": 1347,
   "findings": [],
   "seo": {
    "title": "2-Day Shillong Itinerary — Perfect Weekend Plan",
@@ -4769,7 +4769,7 @@
  {
   "url": "/guides/2-day-tripura-itinerary",
   "status": 200,
-  "words": 1504,
+  "words": 1503,
   "findings": [],
   "seo": {
    "title": "2 Day Tripura Itinerary: Agartala, Neermahal & Udaipur",
@@ -4813,7 +4813,7 @@
  {
   "url": "/guides/3-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1646,
+  "words": 1645,
   "findings": [],
   "seo": {
    "title": "3 Day Arunachal Itinerary: Ziro Valley & Apatani Villages",
@@ -4857,7 +4857,7 @@
  {
   "url": "/guides/3-day-assam-itinerary",
   "status": 200,
-  "words": 1503,
+  "words": 1501,
   "findings": [],
   "seo": {
    "title": "3 Day Assam Itinerary: Guwahati & Kaziranga Safari",
@@ -4901,7 +4901,7 @@
  {
   "url": "/guides/3-day-mizoram-itinerary",
   "status": 200,
-  "words": 1583,
+  "words": 1581,
   "findings": [],
   "seo": {
    "title": "3 Day Mizoram Itinerary: Aizawl, Reiek & Vantawng Falls",
@@ -4945,7 +4945,7 @@
  {
   "url": "/guides/3-day-nagaland-itinerary",
   "status": 200,
-  "words": 1573,
+  "words": 1571,
   "findings": [],
   "seo": {
    "title": "3 Day Nagaland Itinerary: Kohima, Khonoma & Dzükou Valley",
@@ -4989,7 +4989,7 @@
  {
   "url": "/guides/3-day-tripura-itinerary",
   "status": 200,
-  "words": 1546,
+  "words": 1545,
   "findings": [],
   "seo": {
    "title": "3 Day Tripura Itinerary: Agartala, Neermahal & Unakoti",
@@ -5033,7 +5033,7 @@
  {
   "url": "/guides/4-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1534,
+  "words": 1532,
   "findings": [],
   "seo": {
    "title": "4 Day Arunachal Itinerary: Dirang, Sela Pass & Tawang",
@@ -5077,7 +5077,7 @@
  {
   "url": "/guides/4-day-assam-itinerary",
   "status": 200,
-  "words": 1482,
+  "words": 1480,
   "findings": [],
   "seo": {
    "title": "4 Day Assam Itinerary: Kaziranga, Jorhat & Majuli Island",
@@ -5121,7 +5121,7 @@
  {
   "url": "/guides/4-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1352,
+  "words": 1351,
   "findings": [],
   "seo": {
    "title": "4-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
@@ -5165,7 +5165,7 @@
  {
   "url": "/guides/6-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1363,
+  "words": 1362,
   "findings": [],
   "seo": {
    "title": "6-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
@@ -5209,7 +5209,7 @@
  {
   "url": "/guides/7-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2285,
+  "words": 2338,
   "findings": [],
   "seo": {
    "title": "7-Day Meghalaya Itinerary 2026: The XTSY Deep Dive",
@@ -5253,7 +5253,7 @@
  {
   "url": "/guides/8-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1368,
+  "words": 1367,
   "findings": [],
   "seo": {
    "title": "8-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
@@ -5297,7 +5297,7 @@
  {
   "url": "/guides/annapurna-base-camp-trek",
   "status": 200,
-  "words": 937,
+  "words": 935,
   "findings": [],
   "seo": {
    "title": "Annapurna Base Camp Trek & Annapurna Circuit Guide",
@@ -5341,7 +5341,7 @@
  {
   "url": "/guides/arunachal-pradesh-tour-packages",
   "status": 200,
-  "words": 1453,
+  "words": 1450,
   "findings": [],
   "seo": {
    "title": "Tour packages Arunachal Pradesh (2026) | XTSY",
@@ -5385,7 +5385,7 @@
  {
   "url": "/guides/assam-tour-packages",
   "status": 200,
-  "words": 1430,
+  "words": 1427,
   "findings": [],
   "seo": {
    "title": "Tour packages Assam (2026) | XTSY",
@@ -5429,7 +5429,7 @@
  {
   "url": "/guides/backpacking-northeast-india",
   "status": 200,
-  "words": 1512,
+  "words": 1515,
   "findings": [],
   "seo": {
    "title": "Backpacking Northeast India 2026 — Complete Guide",
@@ -5473,7 +5473,7 @@
  {
   "url": "/guides/best-chinese-restaurant-in-shillong",
   "status": 200,
-  "words": 1328,
+  "words": 1326,
   "findings": [],
   "seo": {
    "title": "Indo-Chinese in Shillong: Chilli Chicken to Hakka Noodles",
@@ -5517,7 +5517,7 @@
  {
   "url": "/guides/best-family-trips-in-india",
   "status": 200,
-  "words": 1392,
+  "words": 1375,
   "findings": [],
   "seo": {
    "title": "Best Family Trips in India: 12 Places, Best Months",
@@ -5561,7 +5561,7 @@
  {
   "url": "/guides/best-glamping-in-shillong",
   "status": 200,
-  "words": 1090,
+  "words": 1088,
   "findings": [],
   "seo": {
    "title": "Best Glamping in Shillong (2026) | XTSY",
@@ -5607,7 +5607,7 @@
  {
   "url": "/guides/best-solo-trips-in-india",
   "status": 200,
-  "words": 1407,
+  "words": 1390,
   "findings": [],
   "seo": {
    "title": "Best Solo Trips in India: 12 Places and When to Go",
@@ -5651,7 +5651,7 @@
  {
   "url": "/guides/best-time-to-visit-india",
   "status": 200,
-  "words": 1703,
+  "words": 1684,
   "findings": [
    {
     "rule": "stale:year",
@@ -5761,7 +5761,7 @@
  {
   "url": "/guides/best-time-to-visit-northeast-india",
   "status": 200,
-  "words": 1423,
+  "words": 1406,
   "findings": [
    {
     "rule": "stale:year",
@@ -5814,7 +5814,7 @@
  {
   "url": "/guides/best-trips-for-couples-in-india",
   "status": 200,
-  "words": 1428,
+  "words": 1411,
   "findings": [],
   "seo": {
    "title": "Best Trips for Couples in India: 12 Places, Best Months",
@@ -5858,7 +5858,7 @@
  {
   "url": "/guides/bhutan-trip-from-india",
   "status": 200,
-  "words": 1221,
+  "words": 1219,
   "findings": [],
   "seo": {
    "title": "Bhutan Trip from India: Permit, SDF ₹1,200 & Routes",
@@ -5902,7 +5902,7 @@
  {
   "url": "/guides/bike-trip-agartala",
   "status": 200,
-  "words": 1470,
+  "words": 1468,
   "findings": [],
   "seo": {
    "title": "Bike Trip Agartala 2026 — Route, Permits & Stays",
@@ -5946,7 +5946,7 @@
  {
   "url": "/guides/bike-trip-aizawl",
   "status": 200,
-  "words": 1502,
+  "words": 1500,
   "findings": [],
   "seo": {
    "title": "Bike Trip Aizawl 2026 — Route, Permits & Stays",
@@ -5990,7 +5990,7 @@
  {
   "url": "/guides/bike-trip-arunachal-pradesh",
   "status": 200,
-  "words": 1472,
+  "words": 1470,
   "findings": [],
   "seo": {
    "title": "Bike Trip Arunachal Pradesh 2026",
@@ -6034,7 +6034,7 @@
  {
   "url": "/guides/bike-trip-assam",
   "status": 200,
-  "words": 1427,
+  "words": 1425,
   "findings": [],
   "seo": {
    "title": "Bike Trip Assam 2026 — Route, Permits & Stays",
@@ -6078,7 +6078,7 @@
  {
   "url": "/guides/bike-trip-cherrapunji",
   "status": 200,
-  "words": 1525,
+  "words": 1523,
   "findings": [],
   "seo": {
    "title": "Bike Trip Cherrapunji 2026 — Route, Permits & Stays",
@@ -6122,7 +6122,7 @@
  {
   "url": "/guides/bike-trip-dawki",
   "status": 200,
-  "words": 1548,
+  "words": 1546,
   "findings": [],
   "seo": {
    "title": "Bike Trip Dawki 2026 — Route, Permits & Stays",
@@ -6166,7 +6166,7 @@
  {
   "url": "/guides/bike-trip-guwahati",
   "status": 200,
-  "words": 1510,
+  "words": 1508,
   "findings": [],
   "seo": {
    "title": "Bike Trip Guwahati 2026 — Route, Permits & Stays",
@@ -6210,7 +6210,7 @@
  {
   "url": "/guides/bike-trip-imphal",
   "status": 200,
-  "words": 1481,
+  "words": 1479,
   "findings": [],
   "seo": {
    "title": "Bike Trip Imphal 2026 — Route, Permits & Stays",
@@ -6254,7 +6254,7 @@
  {
   "url": "/guides/bike-trip-jowai",
   "status": 200,
-  "words": 1511,
+  "words": 1509,
   "findings": [],
   "seo": {
    "title": "Bike Trip Jowai 2026 — Route, Permits & Stays",
@@ -6298,7 +6298,7 @@
  {
   "url": "/guides/bike-trip-kaziranga",
   "status": 200,
-  "words": 1529,
+  "words": 1527,
   "findings": [],
   "seo": {
    "title": "Bike Trip Kaziranga 2026 — Route, Permits & Stays",
@@ -6342,7 +6342,7 @@
  {
   "url": "/guides/bike-trip-kohima",
   "status": 200,
-  "words": 1504,
+  "words": 1502,
   "findings": [],
   "seo": {
    "title": "Bike Trip Kohima 2026 — Route, Permits & Stays",
@@ -6386,7 +6386,7 @@
  {
   "url": "/guides/bike-trip-mawlynnong",
   "status": 200,
-  "words": 1543,
+  "words": 1541,
   "findings": [],
   "seo": {
    "title": "Bike Trip Mawlynnong 2026 — Route, Permits & Stays",
@@ -6430,7 +6430,7 @@
  {
   "url": "/guides/bike-trip-meghalaya",
   "status": 200,
-  "words": 1440,
+  "words": 1438,
   "findings": [],
   "seo": {
    "title": "Bike Trip Meghalaya 2026 — Route, Permits & Stays",
@@ -6474,7 +6474,7 @@
  {
   "url": "/guides/bike-trip-nongjrong",
   "status": 200,
-  "words": 1507,
+  "words": 1505,
   "findings": [],
   "seo": {
    "title": "Bike Trip Nongjrong 2026 — Route, Permits & Stays",
@@ -6518,7 +6518,7 @@
  {
   "url": "/guides/bike-trip-shillong",
   "status": 200,
-  "words": 1437,
+  "words": 1435,
   "findings": [],
   "seo": {
    "title": "Bike Trip Shillong 2026 — Route, Permits & Stays",
@@ -6562,7 +6562,7 @@
  {
   "url": "/guides/bike-trip-shnongpdeng",
   "status": 200,
-  "words": 1535,
+  "words": 1533,
   "findings": [],
   "seo": {
    "title": "Bike Trip Shnongpdeng 2026 — Route, Permits & Stays",
@@ -6606,7 +6606,7 @@
  {
   "url": "/guides/bike-trip-tawang",
   "status": 200,
-  "words": 1583,
+  "words": 1581,
   "findings": [],
   "seo": {
    "title": "Bike Trip Tawang 2026 — Route, Permits & Stays",
@@ -6650,7 +6650,7 @@
  {
   "url": "/guides/bike-trip-ziro",
   "status": 200,
-  "words": 1560,
+  "words": 1558,
   "findings": [],
   "seo": {
    "title": "Bike Trip Ziro 2026 — Route, Permits & Stays",
@@ -6694,7 +6694,7 @@
  {
   "url": "/guides/birdwatching-meghalaya",
   "status": 200,
-  "words": 1174,
+  "words": 1173,
   "findings": [],
   "seo": {
    "title": "Birdwatching in Meghalaya 2026 — Species Guide | XTSY",
@@ -6738,7 +6738,7 @@
  {
   "url": "/guides/birthday-party-restaurant-shillong",
   "status": 200,
-  "words": 1132,
+  "words": 1130,
   "findings": [],
   "seo": {
    "title": "Birthday & Group Dinners in Shillong: 10% Off Dine-In",
@@ -6782,7 +6782,7 @@
  {
   "url": "/guides/biryani-in-shillong",
   "status": 200,
-  "words": 1169,
+  "words": 1167,
   "findings": [],
   "seo": {
    "title": "Biryani & Tandoor in Shillong: 10% Off Dine-In | TAB Bistro",
@@ -6826,7 +6826,7 @@
  {
   "url": "/guides/breakfast-in-shillong",
   "status": 200,
-  "words": 1149,
+  "words": 1147,
   "findings": [],
   "seo": {
    "title": "Breakfast in Shillong From 8:45 AM: Dosa, Parathas, 10% Off",
@@ -6870,7 +6870,7 @@
  {
   "url": "/guides/budget-stay-shillong",
   "status": 200,
-  "words": 1523,
+  "words": 1519,
   "findings": [],
   "seo": {
    "title": "Hostels & Dorm Beds in Shillong from ₹450 | XTSY",
@@ -6916,7 +6916,7 @@
  {
   "url": "/guides/budget-trip-meghalaya",
   "status": 200,
-  "words": 1486,
+  "words": 1484,
   "findings": [],
   "seo": {
    "title": "Budget Trip to Meghalaya — Complete Guide Under ₹10K",
@@ -6960,7 +6960,7 @@
  {
   "url": "/guides/cafes-in-shillong",
   "status": 200,
-  "words": 1353,
+  "words": 1351,
   "findings": [],
   "seo": {
    "title": "12 Best Cafés in Shillong (2026): Prices & One With 10% Off",
@@ -7004,7 +7004,7 @@
  {
   "url": "/guides/camping-in-shnongpdeng",
   "status": 200,
-  "words": 1274,
+  "words": 1273,
   "findings": [],
   "seo": {
    "title": "Camping in Shnongpdeng Meghalaya 2026 | XTSY",
@@ -7049,7 +7049,7 @@
  {
   "url": "/guides/car-booking-shillong",
   "status": 200,
-  "words": 1141,
+  "words": 1140,
   "findings": [],
   "seo": {
    "title": "Car Booking Shillong — Instant Online | XTSY Rentals",
@@ -7093,7 +7093,7 @@
  {
   "url": "/guides/car-rental-guwahati",
   "status": 200,
-  "words": 1266,
+  "words": 1264,
   "findings": [],
   "seo": {
    "title": "Car Rental in Guwahati — Best Rates 2026 | XTSY",
@@ -7137,13 +7137,13 @@
  {
   "url": "/guides/cherrapunji-tour-package",
   "status": 200,
-  "words": 2254,
+  "words": 2255,
   "findings": [],
   "seo": {
    "title": "Cherrapunji Tour Package 2026: XTSY Root Bridge Tours",
    "titleLen": 53,
-   "desc": "Book a Cherrapunji tour package from Shillong with XTSY. Explore waterfalls, caves, and the Living Root Bridges. Day trips from ₹1,200/person.",
-   "descLen": 142,
+   "desc": "Book a Cherrapunji tour package from Shillong with XTSY. Explore waterfalls, caves, and the Living Root Bridges. Private trips on your dates.",
+   "descLen": 141,
    "canonical": "https://xtsy.one/guides/cherrapunji-tour-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7171,7 +7171,7 @@
    ],
    "faqSchemaQuestions": 6,
    "questionHeadings": 3,
-   "firstParagraphWords": 37,
+   "firstParagraphWords": 34,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7181,7 +7181,7 @@
  {
   "url": "/guides/chitwan-national-park-guide",
   "status": 200,
-  "words": 966,
+  "words": 964,
   "findings": [],
   "seo": {
    "title": "Chitwan National Park: Rhino Safari, Best Time & Getting Th…",
@@ -7225,7 +7225,7 @@
  {
   "url": "/guides/christmas-in-shillong",
   "status": 200,
-  "words": 1725,
+  "words": 1723,
   "findings": [],
   "seo": {
    "title": "Christmas & New Year in Shillong 2026: What to Expect",
@@ -7269,7 +7269,7 @@
  {
   "url": "/guides/corporate-retreat-aizawl",
   "status": 200,
-  "words": 1518,
+  "words": 1516,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Aizawl 2026 – XTSY",
@@ -7313,7 +7313,7 @@
  {
   "url": "/guides/corporate-retreat-assam",
   "status": 200,
-  "words": 1353,
+  "words": 1351,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Assam 2026 – XTSY",
@@ -7357,7 +7357,7 @@
  {
   "url": "/guides/corporate-retreat-dawki",
   "status": 200,
-  "words": 1556,
+  "words": 1554,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Dawki 2026 – XTSY",
@@ -7401,7 +7401,7 @@
  {
   "url": "/guides/corporate-retreat-guwahati",
   "status": 200,
-  "words": 1518,
+  "words": 1516,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Guwahati 2026 – XTSY",
@@ -7445,7 +7445,7 @@
  {
   "url": "/guides/corporate-retreat-jowai",
   "status": 200,
-  "words": 1518,
+  "words": 1516,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Jowai 2026 – XTSY",
@@ -7489,7 +7489,7 @@
  {
   "url": "/guides/corporate-retreat-kaziranga",
   "status": 200,
-  "words": 1537,
+  "words": 1535,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Kaziranga 2026 – XTSY",
@@ -7533,7 +7533,7 @@
  {
   "url": "/guides/corporate-retreat-nongjrong",
   "status": 200,
-  "words": 1433,
+  "words": 1431,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Nongjrong 2026 – XTSY",
@@ -7577,7 +7577,7 @@
  {
   "url": "/guides/corporate-retreat-shillong",
   "status": 200,
-  "words": 895,
+  "words": 894,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Shillong — Team Offsite | XTSY",
@@ -7621,7 +7621,7 @@
  {
   "url": "/guides/corporate-retreat-shnongpdeng",
   "status": 200,
-  "words": 1461,
+  "words": 1459,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Shnongpdeng 2026 – XTSY",
@@ -7665,7 +7665,7 @@
  {
   "url": "/guides/corporate-retreat-tawang",
   "status": 200,
-  "words": 1588,
+  "words": 1586,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Tawang 2026 – XTSY",
@@ -7709,7 +7709,7 @@
  {
   "url": "/guides/couples-hostel-shillong",
   "status": 200,
-  "words": 1942,
+  "words": 1905,
   "findings": [],
   "seo": {
    "title": "Hostel for Couples in Shillong 2026: XTSY Private Rooms",
@@ -7755,7 +7755,7 @@
  {
   "url": "/guides/dawki-river-boating",
   "status": 200,
-  "words": 1702,
+  "words": 1697,
   "findings": [],
   "seo": {
    "title": "Dawki Boating: Price, Timings & When the Water Is Clearest",
@@ -7800,7 +7800,7 @@
  {
   "url": "/guides/dawki-to-mawlynnong-guide",
   "status": 200,
-  "words": 1544,
+  "words": 1543,
   "findings": [],
   "seo": {
    "title": "Dawki to Mawlynnong Day Trip Guide 2026 | XTSY",
@@ -7844,12 +7844,12 @@
  {
   "url": "/guides/dawki-tour-package",
   "status": 200,
-  "words": 2253,
+  "words": 2259,
   "findings": [],
   "seo": {
    "title": "Dawki Tour Package 2026: Clear River & Camping | XTSY",
    "titleLen": 53,
-   "desc": "Book your Dawki tour package with XTSY. Experience the clear Umngot river, boating, and stay at our riverside campsite (tents from ₹699). Day trips available!",
+   "desc": "Book your Dawki tour package with XTSY. Experience the clear Umngot river, boating, and stay at our riverside campsite (tents from ₹900). Day trips available!",
    "descLen": 158,
    "canonical": "https://xtsy.one/guides/dawki-tour-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -7888,7 +7888,7 @@
  {
   "url": "/guides/dorms-in-shillong",
   "status": 200,
-  "words": 1475,
+  "words": 1468,
   "findings": [],
   "seo": {
    "title": "Dorms in Shillong | Best Hostels & Budget Stays",
@@ -7934,7 +7934,7 @@
  {
   "url": "/guides/everest-base-camp-trek",
   "status": 200,
-  "words": 1053,
+  "words": 1051,
   "findings": [],
   "seo": {
    "title": "Everest Base Camp Trek: Route, Days, Altitude & Season",
@@ -7978,7 +7978,7 @@
  {
   "url": "/guides/fishing-in-dawki",
   "status": 200,
-  "words": 1254,
+  "words": 1253,
   "findings": [],
   "seo": {
    "title": "Fishing in Dawki Meghalaya 2026 — Guide | XTSY",
@@ -8023,7 +8023,7 @@
  {
   "url": "/guides/glamping-in-shillong-last-minute",
   "status": 200,
-  "words": 1093,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Last Minute (2026) | XTSY",
@@ -8069,7 +8069,7 @@
  {
   "url": "/guides/glamping-in-shillong-this-weekend",
   "status": 200,
-  "words": 1093,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong This Weekend (2026) | XTSY",
@@ -8115,7 +8115,7 @@
  {
   "url": "/guides/glamping-in-shillong-today",
   "status": 200,
-  "words": 1091,
+  "words": 1089,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Today (2026) | XTSY",
@@ -8161,7 +8161,7 @@
  {
   "url": "/guides/glamping-in-shillong-tomorrow",
   "status": 200,
-  "words": 1091,
+  "words": 1089,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Tomorrow (2026) | XTSY",
@@ -8207,7 +8207,7 @@
  {
   "url": "/guides/glamping-in-shillong-tonight",
   "status": 200,
-  "words": 1091,
+  "words": 1089,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Tonight (2026) | XTSY",
@@ -8253,7 +8253,7 @@
  {
   "url": "/guides/glamping-near-shillong-airport",
   "status": 200,
-  "words": 1090,
+  "words": 1088,
   "findings": [],
   "seo": {
    "title": "Airport Glamping in Shillong (2026) | XTSY",
@@ -8354,7 +8354,7 @@
  {
   "url": "/guides/group-stay-shillong",
   "status": 200,
-  "words": 1536,
+  "words": 1530,
   "findings": [],
   "seo": {
    "title": "Group Stay in Shillong — 4 to 20 Guests | XTSY",
@@ -8409,7 +8409,7 @@
  {
   "url": "/guides/guwahati-to-baghmara",
   "status": 200,
-  "words": 1714,
+  "words": 1712,
   "findings": [],
   "seo": {
    "title": "Guwahati to Baghmara (2026) | XTSY",
@@ -8453,7 +8453,7 @@
  {
   "url": "/guides/guwahati-to-bomdila",
   "status": 200,
-  "words": 1738,
+  "words": 1736,
   "findings": [],
   "seo": {
    "title": "Guwahati to Bomdila (2026) | XTSY",
@@ -8497,7 +8497,7 @@
  {
   "url": "/guides/guwahati-to-cherrapunji",
   "status": 200,
-  "words": 1708,
+  "words": 1706,
   "findings": [],
   "seo": {
    "title": "Guwahati to Cherrapunji (2026) | XTSY",
@@ -8541,7 +8541,7 @@
  {
   "url": "/guides/guwahati-to-dawki",
   "status": 200,
-  "words": 1731,
+  "words": 1729,
   "findings": [],
   "seo": {
    "title": "Guwahati to Dawki (2026) | XTSY",
@@ -8585,7 +8585,7 @@
  {
   "url": "/guides/guwahati-to-dzukou-valley",
   "status": 200,
-  "words": 1668,
+  "words": 1666,
   "findings": [],
   "seo": {
    "title": "Guwahati to Dzukou Valley (2026) | XTSY",
@@ -8629,7 +8629,7 @@
  {
   "url": "/guides/guwahati-to-itanagar",
   "status": 200,
-  "words": 1687,
+  "words": 1685,
   "findings": [],
   "seo": {
    "title": "Guwahati to Itanagar (2026) | XTSY",
@@ -8673,7 +8673,7 @@
  {
   "url": "/guides/guwahati-to-jorhat",
   "status": 200,
-  "words": 1679,
+  "words": 1677,
   "findings": [],
   "seo": {
    "title": "Guwahati to Jorhat (2026) | XTSY",
@@ -8717,7 +8717,7 @@
  {
   "url": "/guides/guwahati-to-jowai",
   "status": 200,
-  "words": 1693,
+  "words": 1691,
   "findings": [],
   "seo": {
    "title": "Guwahati to Jowai (2026) | XTSY",
@@ -8761,7 +8761,7 @@
  {
   "url": "/guides/guwahati-to-kamakhya",
   "status": 200,
-  "words": 1679,
+  "words": 1677,
   "findings": [],
   "seo": {
    "title": "Guwahati to Kamakhya (2026) | XTSY",
@@ -8805,7 +8805,7 @@
  {
   "url": "/guides/guwahati-to-kaziranga",
   "status": 200,
-  "words": 1699,
+  "words": 1697,
   "findings": [],
   "seo": {
    "title": "Guwahati to Kaziranga (2026) | XTSY",
@@ -8849,7 +8849,7 @@
  {
   "url": "/guides/guwahati-to-kohima",
   "status": 200,
-  "words": 1655,
+  "words": 1653,
   "findings": [],
   "seo": {
    "title": "Guwahati to Kohima (2026) | XTSY",
@@ -8893,7 +8893,7 @@
  {
   "url": "/guides/guwahati-to-majuli",
   "status": 200,
-  "words": 1691,
+  "words": 1689,
   "findings": [],
   "seo": {
    "title": "Guwahati to Majuli (2026) | XTSY",
@@ -8937,7 +8937,7 @@
  {
   "url": "/guides/guwahati-to-mawlynnong",
   "status": 200,
-  "words": 1726,
+  "words": 1724,
   "findings": [],
   "seo": {
    "title": "Guwahati to Mawlynnong (2026) | XTSY",
@@ -8981,7 +8981,7 @@
  {
   "url": "/guides/guwahati-to-mawsynram",
   "status": 200,
-  "words": 1710,
+  "words": 1708,
   "findings": [],
   "seo": {
    "title": "Guwahati to Mawsynram (2026) | XTSY",
@@ -9025,7 +9025,7 @@
  {
   "url": "/guides/guwahati-to-meghalaya-road-trip",
   "status": 200,
-  "words": 1497,
+  "words": 1498,
   "findings": [],
   "seo": {
    "title": "Guwahati to Meghalaya Road Trip Guide 2026 | XTSY",
@@ -9069,7 +9069,7 @@
  {
   "url": "/guides/guwahati-to-mon",
   "status": 200,
-  "words": 1619,
+  "words": 1617,
   "findings": [],
   "seo": {
    "title": "Guwahati to Mon (2026) | XTSY — Routes, Costs & Stays",
@@ -9113,7 +9113,7 @@
  {
   "url": "/guides/guwahati-to-nongstoin",
   "status": 200,
-  "words": 1682,
+  "words": 1680,
   "findings": [],
   "seo": {
    "title": "Guwahati to Nongstoin (2026) | XTSY",
@@ -9157,7 +9157,7 @@
  {
   "url": "/guides/guwahati-to-pasighat",
   "status": 200,
-  "words": 1686,
+  "words": 1684,
   "findings": [],
   "seo": {
    "title": "Guwahati to Pasighat (2026) | XTSY",
@@ -9201,17 +9201,17 @@
  {
   "url": "/guides/guwahati-to-shillong",
   "status": 200,
-  "words": 1947,
+  "words": 1946,
   "findings": [],
   "seo": {
-   "title": "Guwahati to Shillong (2026) | XTSY",
-   "titleLen": 34,
-   "desc": "Looking for the easiest, fastest and most cost-effective way to travel from Guwahati to Shillong? Plan your trip from Guwahati to Shillong with routes, fares,",
-   "descLen": 158,
+   "title": "Guwahati to Shillong: Taxi, Bus, Fares and Time (2026)",
+   "titleLen": 54,
+   "desc": "Guwahati to Shillong is about 100 km, 3 to 4 hours by road. Shared taxi ₹400–700, cab ₹2,400–4,500, bus ₹150–350, plus airport and night travel tips.",
+   "descLen": 149,
    "canonical": "https://xtsy.one/guides/guwahati-to-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Guwahati to Shillong: 2026 Travel Guide"
+    "Guwahati to Shillong: Taxi, Bus, Fares and Time"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -9233,9 +9233,9 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 7,
+   "faqSchemaQuestions": 8,
    "questionHeadings": 4,
-   "firstParagraphWords": 30,
+   "firstParagraphWords": 44,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -9254,7 +9254,7 @@
  {
   "url": "/guides/guwahati-to-sivasagar",
   "status": 200,
-  "words": 1679,
+  "words": 1677,
   "findings": [],
   "seo": {
    "title": "Guwahati to Sivasagar (2026) | XTSY",
@@ -9298,7 +9298,7 @@
  {
   "url": "/guides/guwahati-to-tawang",
   "status": 200,
-  "words": 1738,
+  "words": 1736,
   "findings": [],
   "seo": {
    "title": "Guwahati to Tawang (2026) | XTSY",
@@ -9342,7 +9342,7 @@
  {
   "url": "/guides/guwahati-to-tezpur",
   "status": 200,
-  "words": 1508,
+  "words": 1506,
   "findings": [],
   "seo": {
    "title": "Guwahati to Tezpur (2026) | XTSY",
@@ -9386,7 +9386,7 @@
  {
   "url": "/guides/guwahati-to-tura",
   "status": 200,
-  "words": 1722,
+  "words": 1720,
   "findings": [],
   "seo": {
    "title": "Guwahati to Tura (2026) | XTSY",
@@ -9430,7 +9430,7 @@
  {
   "url": "/guides/guwahati-to-williamnagar",
   "status": 200,
-  "words": 1681,
+  "words": 1679,
   "findings": [],
   "seo": {
    "title": "Guwahati to Williamnagar (2026) | XTSY",
@@ -9474,7 +9474,7 @@
  {
   "url": "/guides/guwahati-to-ziro",
   "status": 200,
-  "words": 1722,
+  "words": 1720,
   "findings": [],
   "seo": {
    "title": "Guwahati to Ziro (2026) | XTSY",
@@ -9518,7 +9518,7 @@
  {
   "url": "/guides/haa-valley-bhutan",
   "status": 200,
-  "words": 1038,
+  "words": 1036,
   "findings": [
    {
     "rule": "stale:year",
@@ -9608,7 +9608,7 @@
  {
   "url": "/guides/honeymoon-package-meghalaya",
   "status": 200,
-  "words": 1410,
+  "words": 1408,
   "findings": [],
   "seo": {
    "title": "Honeymoon Package Meghalaya 2026 – Custom by XTSY",
@@ -9652,7 +9652,7 @@
  {
   "url": "/guides/honeymoon-package-shillong",
   "status": 200,
-  "words": 1408,
+  "words": 1406,
   "findings": [],
   "seo": {
    "title": "Honeymoon Package Shillong 2026 – Custom by XTSY",
@@ -9696,13 +9696,13 @@
  {
   "url": "/guides/hospital-accommodation-shillong",
   "status": 200,
-  "words": 948,
+  "words": 959,
   "findings": [],
   "seo": {
    "title": "Hospital Accommodation Shillong — Near NEIGRIHMS",
    "titleLen": 48,
-   "desc": "Affordable accommodation near hospitals in Shillong. Patient attendants & families. From ₹450/night near NEIGRIHMS. Book XTSY.",
-   "descLen": 126,
+   "desc": "Hospital accommodation in Shillong, 2.2 km from NEIGRIHMS: dorm beds from ₹450 and private rooms from ₹2,600 for patients, attendants and families.",
+   "descLen": 147,
    "canonical": "https://xtsy.one/guides/hospital-accommodation-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -9730,7 +9730,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
+   "faqSchemaQuestions": 2,
    "questionHeadings": 2,
    "firstParagraphWords": 56,
    "mentionsBrand": true,
@@ -9745,13 +9745,17 @@
    {
     "rule": "info:check-out time seen",
     "detail": "11a"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
    }
   ]
  },
  {
   "url": "/guides/hostel-in-shillong-last-minute",
   "status": 200,
-  "words": 1177,
+  "words": 1175,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Last Minute — XTSY, New Shillong Township",
@@ -9814,7 +9818,7 @@
  {
   "url": "/guides/hostel-in-shillong-now",
   "status": 200,
-  "words": 1178,
+  "words": 1176,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Right Now — XTSY, New Shillong Township",
@@ -9877,7 +9881,7 @@
  {
   "url": "/guides/hostel-in-shillong-this-weekend",
   "status": 200,
-  "words": 1179,
+  "words": 1177,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong This Weekend",
@@ -9940,7 +9944,7 @@
  {
   "url": "/guides/hostel-in-shillong-tomorrow",
   "status": 200,
-  "words": 1168,
+  "words": 1166,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Tomorrow — XTSY, New Shillong Township",
@@ -10003,7 +10007,7 @@
  {
   "url": "/guides/hostel-in-shillong-tonight",
   "status": 200,
-  "words": 1171,
+  "words": 1169,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Tonight — XTSY, New Shillong Township",
@@ -10066,7 +10070,7 @@
  {
   "url": "/guides/hostel-near-meghalaya-assembly",
   "status": 200,
-  "words": 1120,
+  "words": 1118,
   "findings": [],
   "seo": {
    "title": "Hostel near the new Assembly | XTSY New Shillong",
@@ -10119,7 +10123,7 @@
  {
   "url": "/guides/hostel-near-mlcu-sti-hub",
   "status": 200,
-  "words": 1135,
+  "words": 1133,
   "findings": [],
   "seo": {
    "title": "Hostel near the MLCU STI Hub | XTSY New Shillong",
@@ -10172,7 +10176,7 @@
  {
   "url": "/guides/hostel-near-police-bazar-shillong",
   "status": 200,
-  "words": 1097,
+  "words": 1095,
   "findings": [],
   "seo": {
    "title": "Hostel near Police Bazar: Dorms & Rooms | XTSY New Shillong",
@@ -10227,7 +10231,7 @@
  {
   "url": "/guides/hostel-near-shillong-airport",
   "status": 200,
-  "words": 1106,
+  "words": 1104,
   "findings": [],
   "seo": {
    "title": "Hostel near Shillong Airport (Umroi): XTSY, New Shillong",
@@ -10282,7 +10286,7 @@
  {
   "url": "/guides/hostel-near-windermere-resort-shillong",
   "status": 200,
-  "words": 1073,
+  "words": 1071,
   "findings": [],
   "seo": {
    "title": "Hostel near Windermere Resort | XTSY New Shillong",
@@ -10335,7 +10339,7 @@
  {
   "url": "/guides/hostel-near-zostel-shillong",
   "status": 200,
-  "words": 1051,
+  "words": 1049,
   "findings": [],
   "seo": {
    "title": "Hostel near Zostel Shillong | XTSY New Shillong",
@@ -10388,7 +10392,7 @@
  {
   "url": "/guides/hostels-in-shillong-compared",
   "status": 200,
-  "words": 1478,
+  "words": 1455,
   "findings": [
    {
     "rule": "rating:review count",
@@ -10396,7 +10400,7 @@
    },
    {
     "rule": "rating:review count",
-    "detail": "25 (expected 267) — \" Google from 267 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Group trips: XTSY: Megha\""
+    "detail": "25 (expected 267) — \" Google from 267 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Trips: XTSY: Private Meg\""
    },
    {
     "rule": "policy:pets",
@@ -10410,8 +10414,8 @@
   "seo": {
    "title": "Hostels in Shillong Compared: XTSY and Zostel Side by Side",
    "titleLen": 58,
-   "desc": "XTSY Travellers Hostel and Zostel Shillong side by side: location, dorms, groups, pets, bonfire, food, check-in times, ratings and group trips.",
-   "descLen": 143,
+   "desc": "XTSY Travellers Hostel and Zostel Shillong side by side: location, dorms, groups, pets, bonfire, food, check-in times, ratings and trips.",
+   "descLen": 137,
    "canonical": "https://xtsy.one/guides/hostels-in-shillong-compared",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -10454,7 +10458,7 @@
  {
   "url": "/guides/hostels-in-shillong-today",
   "status": 200,
-  "words": 1159,
+  "words": 1157,
   "findings": [],
   "seo": {
    "title": "Hostels in Shillong Today — Beds from ₹450 | XTSY",
@@ -10517,7 +10521,7 @@
  {
   "url": "/guides/hotels-in-shillong-available-now",
   "status": 200,
-  "words": 1049,
+  "words": 1047,
   "findings": [],
   "seo": {
    "title": "Hotels in Shillong Available Now (1 January 1970)",
@@ -10572,7 +10576,7 @@
  {
   "url": "/guides/how-to-reach-cherrapunji",
   "status": 200,
-  "words": 1503,
+  "words": 1504,
   "findings": [],
   "seo": {
    "title": "How to Reach Cherrapunji 2026 — From Shillong & More",
@@ -10616,7 +10620,7 @@
  {
   "url": "/guides/how-to-reach-dawki",
   "status": 200,
-  "words": 1532,
+  "words": 1533,
   "findings": [],
   "seo": {
    "title": "How to Reach Dawki 2026 — Crystal River Guide | XTSY",
@@ -10660,7 +10664,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-bangalore",
   "status": 200,
-  "words": 1364,
+  "words": 1370,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Bangalore 2026 — Guide",
@@ -10704,7 +10708,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-delhi",
   "status": 200,
-  "words": 1387,
+  "words": 1393,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Delhi 2026 — Best Routes",
@@ -10748,7 +10752,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-kolkata",
   "status": 200,
-  "words": 1367,
+  "words": 1373,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Kolkata 2026 — Guide",
@@ -10792,7 +10796,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-mumbai",
   "status": 200,
-  "words": 1400,
+  "words": 1406,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Mumbai 2026 — Guide",
@@ -10836,17 +10840,17 @@
  {
   "url": "/guides/how-to-reach-shillong",
   "status": 200,
-  "words": 1456,
+  "words": 1528,
   "findings": [],
   "seo": {
-   "title": "How to Reach Shillong — Flights, Trains, Buses & Taxis",
-   "titleLen": 54,
-   "desc": "Planning to visit Shillong? Complete guide on how to reach Shillong from anywhere in India. Flight routes, train options, bus services, taxi booking & travel",
-   "descLen": 157,
+   "title": "How to Reach Shillong by Air, Train and Road (2026)",
+   "titleLen": 51,
+   "desc": "How to reach Shillong: fly or take a train to Guwahati, then 3 to 4 hours by road. Shillong’s own airport, fares, and routes from Delhi, Kolkata and Sylhet.",
+   "descLen": 156,
    "canonical": "https://xtsy.one/guides/how-to-reach-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "How to Reach Shillong"
+    "How to Reach Shillong by Air, Train and Road"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -10868,7 +10872,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
+   "faqSchemaQuestions": 4,
    "questionHeadings": 3,
    "firstParagraphWords": 50,
    "mentionsBrand": true,
@@ -10880,7 +10884,7 @@
  {
   "url": "/guides/india-itinerary-2-weeks",
   "status": 200,
-  "words": 1360,
+  "words": 1342,
   "findings": [
    {
     "rule": "stale:year",
@@ -10929,7 +10933,7 @@
  {
   "url": "/guides/india-itinerary-3-weeks",
   "status": 200,
-  "words": 1353,
+  "words": 1335,
   "findings": [
    {
     "rule": "stale:year",
@@ -10982,7 +10986,7 @@
  {
   "url": "/guides/india-to-nepal-by-road",
   "status": 200,
-  "words": 1455,
+  "words": 1440,
   "findings": [],
   "seo": {
    "title": "India to Nepal by Road: Border Crossings, Documents, Routes",
@@ -11026,7 +11030,7 @@
  {
   "url": "/guides/is-northeast-india-safe-for-tourists",
   "status": 200,
-  "words": 1578,
+  "words": 1557,
   "findings": [
    {
     "rule": "stale:year",
@@ -11083,7 +11087,7 @@
  {
   "url": "/guides/janakpur-dham-guide",
   "status": 200,
-  "words": 944,
+  "words": 942,
   "findings": [],
   "seo": {
    "title": "Janakpur Dham, Nepal: Janaki Mandir & How to Reach",
@@ -11127,7 +11131,7 @@
  {
   "url": "/guides/kathmandu-to-pokhara",
   "status": 200,
-  "words": 921,
+  "words": 919,
   "findings": [],
   "seo": {
    "title": "Kathmandu to Pokhara: Bus, Car or Flight, Time & Stops",
@@ -11171,7 +11175,7 @@
  {
   "url": "/guides/kathmandu-travel-guide",
   "status": 200,
-  "words": 976,
+  "words": 974,
   "findings": [],
   "seo": {
    "title": "Kathmandu Guide: Pashupatinath, Stupas & Durbar Squares",
@@ -11215,7 +11219,7 @@
  {
   "url": "/guides/kayaking-in-meghalaya",
   "status": 200,
-  "words": 1142,
+  "words": 1141,
   "findings": [],
   "seo": {
    "title": "Kayaking in Meghalaya — Dawki & Shnongpdeng | XTSY",
@@ -11259,7 +11263,7 @@
  {
   "url": "/guides/kongthong-whistling-village",
   "status": 200,
-  "words": 1569,
+  "words": 1564,
   "findings": [],
   "seo": {
    "title": "Kongthong — The Whistling Village of Meghalaya",
@@ -11304,17 +11308,26 @@
  {
   "url": "/guides/living-root-bridges-meghalaya",
   "status": 200,
-  "words": 2409,
-  "findings": [],
+  "words": 1858,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"our plastic back up with you. Sources KRC Times and Virthli, 1 July 2025 (guide order); Tour Meghalaya and Discov\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"i Hills district made a registered guide compulsory for treks in July 2025. Can I visit the double-decker bridge a\""
+   }
+  ],
   "seo": {
-   "title": "Living Root Bridges of Meghalaya: A 2026 Trekking Guide",
+   "title": "Living Root Bridges, Meghalaya: Trek, Steps, Guide Rule",
    "titleLen": 55,
-   "desc": "An expert guide to visiting the Living Root Bridges of Meghalaya. Learn about the Double Decker bridge trek, difficulty, and book a guided tour from Shillong…",
-   "descLen": 158,
+   "desc": "Living root bridges in Meghalaya: the double-decker trek at Nongriat, 3,500 steps each way, the compulsory guide rule, best months and an easy option.",
+   "descLen": 150,
    "canonical": "https://xtsy.one/guides/living-root-bridges-meghalaya",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "A Guide to Meghalaya's Living Root Bridges (2026)"
+    "Living Root Bridges of Meghalaya"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -11338,7 +11351,7 @@
    ],
    "faqSchemaQuestions": 6,
    "questionHeadings": 4,
-   "firstParagraphWords": 38,
+   "firstParagraphWords": 50,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11348,7 +11361,7 @@
  {
   "url": "/guides/long-stay-hostel-shillong",
   "status": 200,
-  "words": 1107,
+  "words": 1105,
   "findings": [],
   "seo": {
    "title": "Long Stay Hostel Shillong — Weekly & Monthly | XTSY",
@@ -11403,7 +11416,7 @@
  {
   "url": "/guides/long-weekends-2027-india-trips",
   "status": 200,
-  "words": 1788,
+  "words": 1771,
   "findings": [],
   "seo": {
    "title": "Long Weekends 2027 in India: Dates and Where to Go",
@@ -11447,7 +11460,7 @@
  {
   "url": "/guides/lumbini-travel-guide",
   "status": 200,
-  "words": 927,
+  "words": 925,
   "findings": [],
   "seo": {
    "title": "Lumbini Travel Guide: Buddha's Birthplace from India",
@@ -11491,7 +11504,7 @@
  {
   "url": "/guides/luxury-resorts-for-couples-shillong",
   "status": 200,
-  "words": 1012,
+  "words": 1009,
   "findings": [],
   "seo": {
    "title": "Luxury Resorts for Couples in Shillong | Experience by XTSY",
@@ -11546,7 +11559,7 @@
  {
   "url": "/guides/luxury-stays-in-india",
   "status": 200,
-  "words": 996,
+  "words": 994,
   "findings": [],
   "seo": {
    "title": "Luxury Stays in India — Unique Experiences | XTSY",
@@ -11601,7 +11614,7 @@
  {
   "url": "/guides/manipur-tour-packages",
   "status": 200,
-  "words": 1488,
+  "words": 1485,
   "findings": [],
   "seo": {
    "title": "Tour packages Manipur (2026) | XTSY",
@@ -11645,7 +11658,7 @@
  {
   "url": "/guides/mechuka-travel-guide",
   "status": 200,
-  "words": 1716,
+  "words": 1714,
   "findings": [
    {
     "rule": "stale:year",
@@ -11694,7 +11707,7 @@
  {
   "url": "/guides/meghalaya-adventure-package",
   "status": 200,
-  "words": 1269,
+  "words": 1268,
   "findings": [],
   "seo": {
    "title": "Meghalaya Adventure Package — Trek, Camp, Explore",
@@ -11738,7 +11751,7 @@
  {
   "url": "/guides/meghalaya-backpacking-guide",
   "status": 200,
-  "words": 1569,
+  "words": 1568,
   "findings": [],
   "seo": {
    "title": "Meghalaya Backpacking Guide 2026 — Budget Travel Tips",
@@ -11863,17 +11876,17 @@
  {
   "url": "/guides/meghalaya-honeymoon-package",
   "status": 200,
-  "words": 1309,
+  "words": 1308,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Honeymoon Package — ₹18,999/Couple | XTSY",
-   "titleLen": 51,
-   "desc": "Romantic Meghalaya honeymoon package for couples. Experience by XTSY stay, private Dawki boating, candlelight dinner. 5 days ₹18,999.",
+   "title": "Meghalaya Honeymoon Package: Prices for Couples | XTSY",
+   "titleLen": 54,
+   "desc": "Meghalaya honeymoon package: Private 5-day Meghalaya honeymoon from Guwahati: ₹30,400 per couple, or ₹41,600 with Experience by XTSY.",
    "descLen": 133,
    "canonical": "https://xtsy.one/guides/meghalaya-honeymoon-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Meghalaya Honeymoon Package — Romantic Getaway"
+    "Meghalaya Honeymoon Package for Couples"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -11897,7 +11910,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 1,
-   "firstParagraphWords": 54,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11907,7 +11920,7 @@
  {
   "url": "/guides/meghalaya-in-april",
   "status": 200,
-  "words": 1414,
+  "words": 1413,
   "findings": [],
   "seo": {
    "title": "Meghalaya in April 2026 — Weather & Guide | XTSY",
@@ -11951,7 +11964,7 @@
  {
   "url": "/guides/meghalaya-in-august",
   "status": 200,
-  "words": 1397,
+  "words": 1396,
   "findings": [],
   "seo": {
    "title": "Meghalaya in August 2026 — Weather & Guide | XTSY",
@@ -11995,7 +12008,7 @@
  {
   "url": "/guides/meghalaya-in-december",
   "status": 200,
-  "words": 1398,
+  "words": 1397,
   "findings": [],
   "seo": {
    "title": "Meghalaya in December 2026 — Weather & Guide | XTSY",
@@ -12039,7 +12052,7 @@
  {
   "url": "/guides/meghalaya-in-february",
   "status": 200,
-  "words": 1415,
+  "words": 1414,
   "findings": [],
   "seo": {
    "title": "Meghalaya in February 2026 — Weather & Guide | XTSY",
@@ -12083,7 +12096,7 @@
  {
   "url": "/guides/meghalaya-in-january",
   "status": 200,
-  "words": 1420,
+  "words": 1419,
   "findings": [],
   "seo": {
    "title": "Meghalaya in January: Cold, Clear and Worth It?",
@@ -12127,7 +12140,7 @@
  {
   "url": "/guides/meghalaya-in-july",
   "status": 200,
-  "words": 1404,
+  "words": 1403,
   "findings": [],
   "seo": {
    "title": "Meghalaya in July 2026 — Weather & Guide | XTSY",
@@ -12171,7 +12184,7 @@
  {
   "url": "/guides/meghalaya-in-june",
   "status": 200,
-  "words": 1403,
+  "words": 1402,
   "findings": [],
   "seo": {
    "title": "Meghalaya in June 2026 — Weather & Guide | XTSY",
@@ -12215,7 +12228,7 @@
  {
   "url": "/guides/meghalaya-in-march",
   "status": 200,
-  "words": 1413,
+  "words": 1412,
   "findings": [],
   "seo": {
    "title": "Meghalaya in March 2026 — Weather & Guide | XTSY",
@@ -12259,7 +12272,7 @@
  {
   "url": "/guides/meghalaya-in-may",
   "status": 200,
-  "words": 1400,
+  "words": 1399,
   "findings": [],
   "seo": {
    "title": "Meghalaya in May 2026 — Weather & Guide | XTSY",
@@ -12303,7 +12316,7 @@
  {
   "url": "/guides/meghalaya-in-november",
   "status": 200,
-  "words": 1394,
+  "words": 1393,
   "findings": [],
   "seo": {
    "title": "Meghalaya in November 2026 — Weather & Guide | XTSY",
@@ -12347,7 +12360,7 @@
  {
   "url": "/guides/meghalaya-in-october",
   "status": 200,
-  "words": 1402,
+  "words": 1401,
   "findings": [],
   "seo": {
    "title": "Meghalaya in October 2026 — Weather & Guide | XTSY",
@@ -12391,7 +12404,7 @@
  {
   "url": "/guides/meghalaya-in-september",
   "status": 200,
-  "words": 1392,
+  "words": 1391,
   "findings": [],
   "seo": {
    "title": "Meghalaya in September 2026 — Weather & Guide | XTSY",
@@ -12435,17 +12448,22 @@
  {
   "url": "/guides/meghalaya-itinerary",
   "status": 200,
-  "words": 1741,
-  "findings": [],
+  "words": 1800,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \" 2026, two sources each. Trekking rule: KRC Times and Virthli, 1 July 2025. Drive times are planning estimates. Che\""
+   }
+  ],
   "seo": {
-   "title": "Meghalaya Itinerary 2026 — 3, 5, 7 & 10 Day Plans",
-   "titleLen": 49,
-   "desc": "Ready-made Meghalaya itineraries for 3, 5, 7 & 10 days. Day-by-day plans with transport, costs, accommodation. Optimized route planning.",
-   "descLen": 136,
+   "title": "Meghalaya Itinerary: 3, 5 and 7 Day Plans That Work",
+   "titleLen": 51,
+   "desc": "Meghalaya itinerary for 3, 5 and 7 days from Guwahati: realistic drive times, a full day for the root bridge trek, closed days, fares and guide rules.",
+   "descLen": 150,
    "canonical": "https://xtsy.one/guides/meghalaya-itinerary",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Meghalaya Itinerary — Day-by-Day Trip Plans"
+    "Meghalaya Itinerary: 3, 5 and 7 Day Plans"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -12467,9 +12485,9 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
-   "questionHeadings": 3,
-   "firstParagraphWords": 40,
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 4,
+   "firstParagraphWords": 49,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12479,7 +12497,7 @@
  {
   "url": "/guides/meghalaya-monsoon-travel-guide",
   "status": 200,
-  "words": 1429,
+  "words": 1428,
   "findings": [],
   "seo": {
    "title": "Meghalaya in Monsoon — Rainy Season Travel Guide",
@@ -12523,7 +12541,7 @@
  {
   "url": "/guides/meghalaya-permit-for-tourists",
   "status": 200,
-  "words": 1653,
+  "words": 1656,
   "findings": [
    {
     "rule": "stale:year",
@@ -12576,7 +12594,7 @@
  {
   "url": "/guides/meghalaya-photo-gallery",
   "status": 200,
-  "words": 933,
+  "words": 945,
   "findings": [],
   "seo": {
    "title": "Meghalaya Photo Gallery: Real Trip Photos | XTSY",
@@ -12617,7 +12635,7 @@
  {
   "url": "/guides/meghalaya-photography-tour",
   "status": 200,
-  "words": 1248,
+  "words": 1247,
   "findings": [],
   "seo": {
    "title": "Meghalaya Photography Tour — Capture the Beauty",
@@ -12661,7 +12679,7 @@
  {
   "url": "/guides/meghalaya-road-trip-guide",
   "status": 200,
-  "words": 1514,
+  "words": 1518,
   "findings": [],
   "seo": {
    "title": "Meghalaya Road Trip Guide — Routes, Tips & Stops",
@@ -12705,13 +12723,18 @@
  {
   "url": "/guides/meghalaya-tour-package-3-days",
   "status": 200,
-  "words": 1282,
-  "findings": [],
+  "words": 1334,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \"nd trek guide fees Pricing ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Prices are per \""
+   }
+  ],
   "seo": {
-   "title": "3 Day Meghalaya Tour Package — ₹7,999 | XTSY",
-   "titleLen": 44,
-   "desc": "Best 3-day Meghalaya tour package at ₹7,999/person. Shillong, Elephant Falls, Laitlum Canyons. Stay, meals & transport included.",
-   "descLen": 128,
+   "title": "3 Day Meghalaya Tour Package with Stay and Cab | XTSY",
+   "titleLen": 53,
+   "desc": "3 day Meghalaya tour package: Private 3-day Meghalaya tour from Guwahati: Shillong, Elephant Falls and Laitlum Canyons, with stay, car and driver.",
+   "descLen": 146,
    "canonical": "https://xtsy.one/guides/meghalaya-tour-package-3-days",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -12739,7 +12762,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 2,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 48,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12749,61 +12772,17 @@
  {
   "url": "/guides/meghalaya-tour-package-5-days",
   "status": 200,
-  "words": 1300,
+  "words": 1361,
   "findings": [],
   "seo": {
-   "title": "5 Day Meghalaya Tour Package — ₹13,999 | XTSY",
-   "titleLen": 45,
-   "desc": "Complete 5-day Meghalaya tour at ₹13,999. Shillong + Cherrapunji + Dawki + Mawlynnong. All meals, stays & transport included.",
-   "descLen": 125,
+   "title": "5 Day Meghalaya Tour Package with Stay and Cab | XTSY",
+   "titleLen": 53,
+   "desc": "Private 5-day Meghalaya tour from Guwahati: Shillong, Cherrapunji, Dawki and Mawlynnong, with stays, car and driver. Minimum 4 guests.",
+   "descLen": 134,
    "canonical": "https://xtsy.one/guides/meghalaya-tour-package-5-days",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
     "5-Day Meghalaya Tour Package — Complete Experience"
-   ],
-   "ogImage": true,
-   "imgs": 15,
-   "imgsNoAlt": 0
-  },
-  "aeo": {
-   "schemaTypes": [
-    "WebSite",
-    "Organization",
-    "PostalAddress",
-    "ContactPoint",
-    "WebPage",
-    "ImageObject",
-    "SpeakableSpecification",
-    "TouristTrip",
-    "BreadcrumbList",
-    "ListItem",
-    "FAQPage",
-    "Question",
-    "Answer"
-   ],
-   "faqSchemaQuestions": 3,
-   "questionHeadings": 1,
-   "firstParagraphWords": 51,
-   "mentionsBrand": true,
-   "mentionsLocation": true,
-   "updatedDate": true
-  },
-  "info": []
- },
- {
-  "url": "/guides/meghalaya-tour-package-7-days",
-  "status": 200,
-  "words": 1343,
-  "findings": [],
-  "seo": {
-   "title": "7 Day Meghalaya Tour Package — ₹22,999 | XTSY",
-   "titleLen": 45,
-   "desc": "Ultimate 7-day Meghalaya tour at ₹22,999. Every major attraction covered. Nongriat trek, Dawki camping, Cherrapunji waterfalls. All inclusive.",
-   "descLen": 142,
-   "canonical": "https://xtsy.one/guides/meghalaya-tour-package-7-days",
-   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-   "h1": [
-    "7-Day Complete Meghalaya Tour Package"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -12835,9 +12814,53 @@
   "info": []
  },
  {
+  "url": "/guides/meghalaya-tour-package-7-days",
+  "status": 200,
+  "words": 1272,
+  "findings": [],
+  "seo": {
+   "title": "7 Day Meghalaya Tour Package with Stays and Cab | XTSY",
+   "titleLen": 54,
+   "desc": "Private 7-day Meghalaya tour from Guwahati: root bridge trek, Cherrapunji, Krang Suri and a riverside tent night, with car and driver. Minimum 4 guests.",
+   "descLen": 152,
+   "canonical": "https://xtsy.one/guides/meghalaya-tour-package-7-days",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "7-Day Complete Meghalaya Tour Package"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "TouristTrip",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 1,
+   "firstParagraphWords": 53,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/meghalaya-tour-packages-pillar",
   "status": 200,
-  "words": 2028,
+  "words": 2044,
   "findings": [],
   "seo": {
    "title": "Meghalaya Tour Packages 2026 | Local Experts at XTSY",
@@ -12881,7 +12904,7 @@
  {
   "url": "/guides/meghalaya-travel-guide",
   "status": 200,
-  "words": 2525,
+  "words": 2535,
   "findings": [],
   "seo": {
    "title": "Meghalaya Travel Guide 2026 — Ultimate Planning Resource",
@@ -12925,7 +12948,7 @@
  {
   "url": "/guides/meghalaya-trip-cost",
   "status": 200,
-  "words": 1435,
+  "words": 1440,
   "findings": [],
   "seo": {
    "title": "Meghalaya Trip Cost 2026 — Complete Budget Breakdown",
@@ -13095,7 +13118,7 @@
  {
   "url": "/guides/mizoram-tour-packages",
   "status": 200,
-  "words": 1510,
+  "words": 1507,
   "findings": [],
   "seo": {
    "title": "Tour packages Mizoram (2026) | XTSY",
@@ -13139,7 +13162,7 @@
  {
   "url": "/guides/muktinath-yatra",
   "status": 200,
-  "words": 1042,
+  "words": 1040,
   "findings": [],
   "seo": {
    "title": "Muktinath Yatra from India: Route, Permits & Best Time",
@@ -13183,7 +13206,7 @@
  {
   "url": "/guides/nagaland-tour-packages",
   "status": 200,
-  "words": 1390,
+  "words": 1387,
   "findings": [],
   "seo": {
    "title": "Tour packages Nagaland (2026) | XTSY",
@@ -13225,9 +13248,158 @@
   "info": []
  },
  {
+  "url": "/guides/neigrihms-international-patients",
+  "status": 200,
+  "words": 1506,
+  "findings": [
+   {
+    "rule": "contact:email",
+    "detail": "info.neigrihms@nic.in"
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"of India, Dhaka (hcidhaka.gov.in); Business Standard/PTI, 2 September 2025, and Khaleej Times, November 2026 (Nepal\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2023 — \" Times, November 2026 (Nepal and Bhutan); The Shillong Times, 29 July 2023; NEIGRIHMS Citizen’s Charter and website\""
+   }
+  ],
+  "seo": {
+   "title": "NEIGRIHMS for International Patients: Visa, Travel, Stay",
+   "titleLen": 56,
+   "desc": "NEIGRIHMS for international patients: medical visa rules for Bangladesh, Bhutan, Nepal and Myanmar, travel to Shillong, stay and ₹2,500 assistance.",
+   "descLen": 147,
+   "canonical": "https://xtsy.one/guides/neigrihms-international-patients",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "NEIGRIHMS for International Patients"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 1,
+   "firstParagraphWords": 50,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/neigrihms-medical-travel-assistance",
+  "status": 200,
+  "words": 1382,
+  "findings": [],
+  "seo": {
+   "title": "NEIGRIHMS Medical Travel Assistance, Shillong: ₹2,500",
+   "titleLen": 53,
+   "desc": "NEIGRIHMS medical travel assistance in Shillong: ₹2,500 per patient for the whole visit, no commission. Registration help, stay, cabs and visa guidance.",
+   "descLen": 152,
+   "canonical": "https://xtsy.one/guides/neigrihms-medical-travel-assistance",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "NEIGRIHMS Medical Travel Assistance"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Service",
+    "Place",
+    "OpeningHoursSpecification",
+    "Offer",
+    "UnitPriceSpecification",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 7,
+   "questionHeadings": 5,
+   "firstParagraphWords": 52,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/neigrihms-opd-timings-and-departments",
+  "status": 200,
+  "words": 1252,
+  "findings": [],
+  "seo": {
+   "title": "NEIGRIHMS OPD Timings, Days and Departments, Shillong",
+   "titleLen": 53,
+   "desc": "NEIGRIHMS OPD timings: weekdays 9 AM to 4 PM, Saturday 9 AM to 1 PM. OPD days for each department, registration hours and visiting hours.",
+   "descLen": 137,
+   "canonical": "https://xtsy.one/guides/neigrihms-opd-timings-and-departments",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "NEIGRIHMS OPD Timings and Departments"
+   ],
+   "ogImage": true,
+   "imgs": 14,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 2,
+   "firstParagraphWords": 50,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/nepal-trip-from-india",
   "status": 200,
-  "words": 1155,
+  "words": 1153,
   "findings": [],
   "seo": {
    "title": "Nepal Trip from India: Documents, Routes & Best Time",
@@ -13271,7 +13443,7 @@
  {
   "url": "/guides/new-shillong-township-guide",
   "status": 200,
-  "words": 1444,
+  "words": 1442,
   "findings": [
    {
     "rule": "stale:year",
@@ -13324,7 +13496,7 @@
  {
   "url": "/guides/new-year-trips-in-india",
   "status": 200,
-  "words": 1413,
+  "words": 1396,
   "findings": [],
   "seo": {
    "title": "New Year Trips in India 2026–27: 10 Places to Ring It In",
@@ -13368,7 +13540,7 @@
  {
   "url": "/guides/nongjrong-tour-package",
   "status": 200,
-  "words": 1299,
+  "words": 1298,
   "findings": [],
   "seo": {
    "title": "Nongjrong Tour Package from Shillong | XTSY",
@@ -13412,7 +13584,7 @@
  {
   "url": "/guides/north-east-trip-guide",
   "status": 200,
-  "words": 1487,
+  "words": 1486,
   "findings": [],
   "seo": {
    "title": "North East India Trip Guide 2026 | XTSY Travel",
@@ -13456,7 +13628,7 @@
  {
   "url": "/guides/northeast-india-itinerary-10-days",
   "status": 200,
-  "words": 1494,
+  "words": 1477,
   "findings": [
    {
     "rule": "stale:year",
@@ -13505,7 +13677,7 @@
  {
   "url": "/guides/northeast-india-itinerary-2-weeks",
   "status": 200,
-  "words": 1488,
+  "words": 1471,
   "findings": [
    {
     "rule": "stale:year",
@@ -13556,9 +13728,111 @@
   "info": []
  },
  {
+  "url": "/guides/northeast-india-permits-ilp-pap",
+  "status": 200,
+  "words": 1829,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2024 — \", and The Palanquin, October 2026 (fees); Morung Express, 18 December 2024 (PAP); Northeast Now, 17 November 2026 (\""
+   },
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"waiver); The Shillong Times, 15 July 2026 (Umling); KRC Times, 1 July 2025 (guides). Checked 23 December 2026. Why\""
+   }
+  ],
+  "seo": {
+   "title": "Northeast India Permits 2026: ILP and PAP by State",
+   "titleLen": 50,
+   "desc": "Northeast India permits by state: who needs an ILP or PAP, 2026 fees and validity for Arunachal, Nagaland, Mizoram and Manipur, and where to apply.",
+   "descLen": 147,
+   "canonical": "https://xtsy.one/guides/northeast-india-permits-ilp-pap",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Northeast India Permits: ILP and PAP by State"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 4,
+   "firstParagraphWords": 34,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
+  "url": "/guides/northeast-india-road-trip-routes",
+  "status": 200,
+  "words": 1959,
+  "findings": [
+   {
+    "rule": "stale:year",
+    "detail": "2025 — \"Infra News, October 2026. Vehicle rental rule: Northeast Now, 16 June 2025, and The Northeast Post, 25 May 2026. Ch\""
+   }
+  ],
+  "seo": {
+   "title": "Northeast India Road Trip Routes: Distances and Times",
+   "titleLen": 53,
+   "desc": "Northeast India road trip routes from Guwahati and Shillong: distances, realistic drive times, permits and seasons for Meghalaya, Tawang, Kohima and more.",
+   "descLen": 154,
+   "canonical": "https://xtsy.one/guides/northeast-india-road-trip-routes",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Northeast India Road Trip Routes"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "ImageObject",
+    "SpeakableSpecification",
+    "Article",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 3,
+   "firstParagraphWords": 47,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": true
+  },
+  "info": []
+ },
+ {
   "url": "/guides/northeast-india-travel-guide-for-first-timers",
   "status": 200,
-  "words": 1577,
+  "words": 1559,
   "findings": [
    {
     "rule": "stale:year",
@@ -13615,7 +13889,7 @@
  {
   "url": "/guides/offbeat-meghalaya",
   "status": 200,
-  "words": 1448,
+  "words": 1447,
   "findings": [],
   "seo": {
    "title": "Offbeat Places in Meghalaya 2026 — Hidden Gems | XTSY",
@@ -13659,7 +13933,7 @@
  {
   "url": "/guides/offbeat-places-in-india-2027",
   "status": 200,
-  "words": 1455,
+  "words": 1437,
   "findings": [
    {
     "rule": "stale:year",
@@ -13708,7 +13982,7 @@
  {
   "url": "/guides/outdoor-venue-shillong",
   "status": 200,
-  "words": 850,
+  "words": 849,
   "findings": [],
   "seo": {
    "title": "Outdoor Venue in Shillong — Events & Weddings | XTSY",
@@ -13752,7 +14026,7 @@
  {
   "url": "/guides/paro-tigers-nest-trek",
   "status": 200,
-  "words": 993,
+  "words": 991,
   "findings": [],
   "seo": {
    "title": "Tiger's Nest Trek, Paro: Altitude, Time & Tips",
@@ -13796,7 +14070,7 @@
  {
   "url": "/guides/pashupatinath-temple-guide",
   "status": 200,
-  "words": 986,
+  "words": 984,
   "findings": [],
   "seo": {
    "title": "Pashupatinath Temple, Kathmandu: Visit, Aarti & Rules",
@@ -13840,7 +14114,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-april",
   "status": 200,
-  "words": 1512,
+  "words": 1495,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in April: 10 Best Picks",
@@ -13884,7 +14158,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-august",
   "status": 200,
-  "words": 1651,
+  "words": 1638,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in August: 10 Best Picks",
@@ -13928,7 +14202,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-december",
   "status": 200,
-  "words": 1559,
+  "words": 1542,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in December: 10 Best Picks",
@@ -13972,7 +14246,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-february",
   "status": 200,
-  "words": 1557,
+  "words": 1540,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in February: 10 Best Picks",
@@ -14016,7 +14290,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-january",
   "status": 200,
-  "words": 1565,
+  "words": 1548,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in January: 10 Best Picks",
@@ -14060,7 +14334,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-july",
   "status": 200,
-  "words": 1614,
+  "words": 1601,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in July: 9 Best Picks",
@@ -14104,7 +14378,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-june",
   "status": 200,
-  "words": 1604,
+  "words": 1587,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in June: 9 Best Picks",
@@ -14148,7 +14422,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-march",
   "status": 200,
-  "words": 1498,
+  "words": 1481,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in March: 10 Best Picks",
@@ -14192,7 +14466,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-may",
   "status": 200,
-  "words": 1479,
+  "words": 1465,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in May: 10 Best Picks",
@@ -14236,7 +14510,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-monsoon",
   "status": 200,
-  "words": 1484,
+  "words": 1471,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in Monsoon: 12 Best Picks",
@@ -14280,7 +14554,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-november",
   "status": 200,
-  "words": 1514,
+  "words": 1497,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in November: 10 Best Picks",
@@ -14324,7 +14598,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-october",
   "status": 200,
-  "words": 1414,
+  "words": 1397,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in October: 10 Best Picks",
@@ -14368,7 +14642,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-september",
   "status": 200,
-  "words": 1537,
+  "words": 1520,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in September: 10 Best Picks",
@@ -14412,7 +14686,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-summer",
   "status": 200,
-  "words": 1417,
+  "words": 1400,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in Summer: 12 Best Picks",
@@ -14456,7 +14730,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-winter",
   "status": 200,
-  "words": 1494,
+  "words": 1477,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in Winter: 12 Best Picks",
@@ -14542,7 +14816,7 @@
  {
   "url": "/guides/pluxee-accepted-shillong",
   "status": 200,
-  "words": 1358,
+  "words": 1356,
   "findings": [],
   "seo": {
    "title": "Pluxee Accepted in Shillong: TAB Bistro and XTSY Stays",
@@ -14586,7 +14860,7 @@
  {
   "url": "/guides/pokhara-travel-guide",
   "status": 200,
-  "words": 919,
+  "words": 917,
   "findings": [],
   "seo": {
    "title": "Pokhara Travel Guide: Phewa Lake, Sarangkot & Treks",
@@ -14630,7 +14904,7 @@
  {
   "url": "/guides/poon-hill-trek",
   "status": 200,
-  "words": 1008,
+  "words": 1006,
   "findings": [],
   "seo": {
    "title": "Poon Hill Trek, Nepal: Route, Days, Permits & Best Time",
@@ -14674,7 +14948,7 @@
  {
   "url": "/guides/pre-wedding-shoot-meghalaya",
   "status": 200,
-  "words": 923,
+  "words": 921,
   "findings": [],
   "seo": {
    "title": "Pre-Wedding Shoot in Meghalaya — Best Locations 2026",
@@ -14718,7 +14992,7 @@
  {
   "url": "/guides/pre-wedding-shoot-venue-shillong",
   "status": 200,
-  "words": 1145,
+  "words": 1143,
   "findings": [],
   "seo": {
    "title": "Pre-Wedding Shoot Venue in Shillong | TAB Bistro",
@@ -14762,7 +15036,7 @@
  {
   "url": "/guides/private-rooms-in-shillong",
   "status": 200,
-  "words": 1259,
+  "words": 1257,
   "findings": [
    {
     "rule": "seo:title > 60 chars",
@@ -14820,7 +15094,7 @@
  {
   "url": "/guides/punakha-travel-guide",
   "status": 200,
-  "words": 935,
+  "words": 933,
   "findings": [],
   "seo": {
    "title": "Punakha Travel Guide: Punakha Dzong & Dochula Pass",
@@ -14864,7 +15138,7 @@
  {
   "url": "/guides/pure-veg-restaurant-shillong",
   "status": 200,
-  "words": 1165,
+  "words": 1163,
   "findings": [],
   "seo": {
    "title": "Pure Veg & Vegetarian Food in Shillong: Where to Eat",
@@ -14908,7 +15182,7 @@
  {
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
-  "words": 1168,
+  "words": 1166,
   "findings": [],
   "seo": {
    "title": "Restaurant Near IIM Shillong: 3.1 km, 15% Off With Your ID",
@@ -14952,7 +15226,7 @@
  {
   "url": "/guides/restaurant-near-mlcu-shillong",
   "status": 200,
-  "words": 1167,
+  "words": 1165,
   "findings": [],
   "seo": {
    "title": "Restaurant Near MLCU: 9.6 km, 15% Off With Your ID",
@@ -14996,7 +15270,7 @@
  {
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
-  "words": 1168,
+  "words": 1166,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIAH: 1.2 km, 15% Off With Your ID",
@@ -15040,7 +15314,7 @@
  {
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
-  "words": 1167,
+  "words": 1165,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIGRIHMS: 2.2 km, 15% Off With Your ID",
@@ -15084,7 +15358,7 @@
  {
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
-  "words": 1184,
+  "words": 1182,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NIFT Shillong: 1.6 km, 15% Off With Your ID",
@@ -15128,7 +15402,7 @@
  {
   "url": "/guides/restaurants-in-new-shillong-township",
   "status": 200,
-  "words": 1187,
+  "words": 1185,
   "findings": [],
   "seo": {
    "title": "Restaurants in New Shillong Township: 10% Off Dine-In",
@@ -15172,7 +15446,7 @@
  {
   "url": "/guides/rooms-near-iim-shillong",
   "status": 200,
-  "words": 1138,
+  "words": 1136,
   "findings": [],
   "seo": {
    "title": "Private Rooms near IIM Shillong | XTSY New Shillong",
@@ -15225,7 +15499,7 @@
  {
   "url": "/guides/rooms-near-laitumkhrah-shillong",
   "status": 200,
-  "words": 1160,
+  "words": 1158,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Laitumkhrah: Family & Couple Stays | XTSY",
@@ -15278,7 +15552,7 @@
  {
   "url": "/guides/rooms-near-meghalaya-assembly",
   "status": 200,
-  "words": 1174,
+  "words": 1172,
   "findings": [],
   "seo": {
    "title": "Private Rooms near the new Assembly | XTSY New Shillong",
@@ -15331,7 +15605,7 @@
  {
   "url": "/guides/rooms-near-mlcu-shillong",
   "status": 200,
-  "words": 1156,
+  "words": 1154,
   "findings": [],
   "seo": {
    "title": "Private Rooms near MLCU: Family & Couple Stays | XTSY",
@@ -15384,7 +15658,7 @@
  {
   "url": "/guides/rooms-near-mlcu-sti-hub",
   "status": 200,
-  "words": 1191,
+  "words": 1189,
   "findings": [],
   "seo": {
    "title": "Private Rooms near the MLCU STI Hub | XTSY New Shillong",
@@ -15437,7 +15711,7 @@
  {
   "url": "/guides/rooms-near-nehu",
   "status": 200,
-  "words": 1156,
+  "words": 1154,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NEHU: Family & Couple Stays | XTSY",
@@ -15490,7 +15764,7 @@
  {
   "url": "/guides/rooms-near-neiah-shillong",
   "status": 200,
-  "words": 1143,
+  "words": 1141,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NEIAH: Family & Couple Stays | XTSY",
@@ -15543,7 +15817,7 @@
  {
   "url": "/guides/rooms-near-neigrihms",
   "status": 200,
-  "words": 1132,
+  "words": 1137,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NEIGRIHMS: Family & Couple Stays | XTSY",
@@ -15596,7 +15870,7 @@
  {
   "url": "/guides/rooms-near-nielit-shillong",
   "status": 200,
-  "words": 1148,
+  "words": 1146,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NIELIT Shillong | XTSY New Shillong",
@@ -15649,7 +15923,7 @@
  {
   "url": "/guides/rooms-near-nift-shillong",
   "status": 200,
-  "words": 1140,
+  "words": 1138,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NIFT Shillong | XTSY New Shillong",
@@ -15702,7 +15976,7 @@
  {
   "url": "/guides/rooms-near-police-bazar-shillong",
   "status": 200,
-  "words": 1147,
+  "words": 1145,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Police Bazar | XTSY New Shillong",
@@ -15755,7 +16029,7 @@
  {
   "url": "/guides/rooms-near-shillong-airport",
   "status": 200,
-  "words": 1161,
+  "words": 1159,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Shillong Airport | XTSY New Shillong",
@@ -15808,7 +16082,7 @@
  {
   "url": "/guides/rooms-near-shillong-technology-park",
   "status": 200,
-  "words": 1165,
+  "words": 1163,
   "findings": [
    {
     "rule": "stale:year",
@@ -15866,7 +16140,7 @@
  {
   "url": "/guides/rooms-near-windermere-resort-shillong",
   "status": 200,
-  "words": 1154,
+  "words": 1152,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Windermere Resort | XTSY New Shillong",
@@ -15919,7 +16193,7 @@
  {
   "url": "/guides/safest-places-in-india-for-solo-female-travellers",
   "status": 200,
-  "words": 1412,
+  "words": 1394,
   "findings": [
    {
     "rule": "stale:year",
@@ -15968,7 +16242,7 @@
  {
   "url": "/guides/scooty-rental-shillong",
   "status": 200,
-  "words": 1153,
+  "words": 1152,
   "findings": [],
   "seo": {
    "title": "Scooty Rental in Shillong — TVS NTorq ₹700/Day | XTSY",
@@ -16012,7 +16286,7 @@
  {
   "url": "/guides/self-drive-car-guwahati",
   "status": 200,
-  "words": 1304,
+  "words": 1302,
   "findings": [],
   "seo": {
    "title": "Self Drive Car Rental Guwahati 2026 | XTSY Rentals",
@@ -16056,7 +16330,7 @@
  {
   "url": "/guides/shillong-cherry-blossom-festival",
   "status": 200,
-  "words": 1425,
+  "words": 1423,
   "findings": [],
   "seo": {
    "title": "Shillong Cherry Blossom Festival 2026: Dates & Stay",
@@ -16109,7 +16383,7 @@
  {
   "url": "/guides/shillong-dormitory",
   "status": 200,
-  "words": 1816,
+  "words": 1814,
   "findings": [
    {
     "rule": "price:8-bed dorm",
@@ -16181,7 +16455,7 @@
  {
   "url": "/guides/shillong-last-minute-stays",
   "status": 200,
-  "words": 1113,
+  "words": 1111,
   "findings": [],
   "seo": {
    "title": "Last Minute Stays in Shillong — Available Now (1 January 19…",
@@ -16236,7 +16510,7 @@
  {
   "url": "/guides/shillong-stay-tonight",
   "status": 200,
-  "words": 1083,
+  "words": 1081,
   "findings": [],
   "seo": {
    "title": "Stay in Shillong Tonight — Rooms & Beds Available (1 Januar…",
@@ -16307,7 +16581,7 @@
  {
   "url": "/guides/shillong-to-cherrapunji-road-trip",
   "status": 200,
-  "words": 1681,
+  "words": 1680,
   "findings": [],
   "seo": {
    "title": "Shillong to Cherrapunji: Distance, Stops & Best Route",
@@ -16351,7 +16625,7 @@
  {
   "url": "/guides/shillong-to-dawki-trip",
   "status": 200,
-  "words": 1523,
+  "words": 1524,
   "findings": [],
   "seo": {
    "title": "Shillong to Dawki Day Trip: Timing It for Clear Water",
@@ -16395,7 +16669,7 @@
  {
   "url": "/guides/shillong-to-nongjrong",
   "status": 200,
-  "words": 1466,
+  "words": 1467,
   "findings": [],
   "seo": {
    "title": "Shillong to Nongjrong: Distance, Route & When to Leave",
@@ -16439,13 +16713,22 @@
  {
   "url": "/guides/shillong-tour-package-2-days",
   "status": 200,
-  "words": 1219,
-  "findings": [],
+  "words": 1292,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹2550 — \" → Departure Package Price ₹3,300 per person with private rooms, or ₹2,550 with dorm beds in Shillong. It includes one\""
+   },
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \"and Mawphlang Sacred Forest: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Can XTSY help \""
+   }
+  ],
   "seo": {
-   "title": "Shillong Tour Package 2 Days — ₹4,999 | XTSY",
-   "titleLen": 44,
-   "desc": "Shillong tour package 2 days: Quick 2-day Shillong tour at ₹4,999. Shillong Peak, Elephant Falls, Police Bazaar, Ward's Lake. Stay & meals at XTSY included.",
-   "descLen": 156,
+   "title": "Shillong Tour Package 2 Days with Stay and Cab | XTSY",
+   "titleLen": 53,
+   "desc": "Shillong tour package 2 days: Private 2-day Shillong tour: Shillong Peak, Elephant Falls, Police Bazaar and Ward's Lake, with a night at XTSY, car and driver.",
+   "descLen": 158,
    "canonical": "https://xtsy.one/guides/shillong-tour-package-2-days",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -16473,7 +16756,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 51,
+   "firstParagraphWords": 52,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16483,7 +16766,7 @@
  {
   "url": "/guides/shillong-vacation-planner",
   "status": 200,
-  "words": 1441,
+  "words": 1440,
   "findings": [],
   "seo": {
    "title": "Shillong Vacation Planner 2026 — Complete Guide",
@@ -16527,7 +16810,7 @@
  {
   "url": "/guides/shillong-weekend-trip",
   "status": 200,
-  "words": 1366,
+  "words": 1365,
   "findings": [],
   "seo": {
    "title": "Shillong Weekend Trip — 2 Night 3 Day Plan",
@@ -16571,12 +16854,12 @@
  {
   "url": "/guides/solo-travel-hostel-shillong",
   "status": 200,
-  "words": 1983,
+  "words": 1956,
   "findings": [],
   "seo": {
    "title": "Solo Travel Hostel in Shillong 2026: Why XTSY is Safest",
    "titleLen": 55,
-   "desc": "Solo travel hostel Shillong: Planning a solo trip to Shillong? XTSY is the top hostel for solo travellers, offering safety, community, and easy-to-join group",
+   "desc": "Solo travel hostel Shillong: Planning a solo trip to Shillong? XTSY is the top hostel for solo travellers, offering safety, community, and help planning your",
    "descLen": 157,
    "canonical": "https://xtsy.one/guides/solo-travel-hostel-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
@@ -16607,7 +16890,7 @@
    ],
    "faqSchemaQuestions": 6,
    "questionHeadings": 1,
-   "firstParagraphWords": 38,
+   "firstParagraphWords": 36,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16617,7 +16900,7 @@
  {
   "url": "/guides/solo-trip-meghalaya",
   "status": 200,
-  "words": 1475,
+  "words": 1477,
   "findings": [],
   "seo": {
    "title": "Solo Trip to Meghalaya 2026 — Complete Guide | XTSY",
@@ -16661,7 +16944,7 @@
  {
   "url": "/guides/stay-near-iim-shillong",
   "status": 200,
-  "words": 1047,
+  "words": 1045,
   "findings": [],
   "seo": {
    "title": "Hostel near IIM Shillong: Dorms & Rooms | XTSY New Shillong",
@@ -16716,7 +16999,7 @@
  {
   "url": "/guides/stay-near-laitumkhrah-shillong",
   "status": 200,
-  "words": 1095,
+  "words": 1093,
   "findings": [],
   "seo": {
    "title": "Hostel near Laitumkhrah: Dorms & Rooms | XTSY New Shillong",
@@ -16769,7 +17052,7 @@
  {
   "url": "/guides/stay-near-mlcu-shillong",
   "status": 200,
-  "words": 1094,
+  "words": 1092,
   "findings": [],
   "seo": {
    "title": "Hostel near MLCU: Dorms & Rooms | XTSY New Shillong",
@@ -16822,7 +17105,7 @@
  {
   "url": "/guides/stay-near-nehu",
   "status": 200,
-  "words": 1055,
+  "words": 1053,
   "findings": [],
   "seo": {
    "title": "Hostel near NEHU: Dorms & Rooms | XTSY New Shillong",
@@ -16877,7 +17160,7 @@
  {
   "url": "/guides/stay-near-neiah",
   "status": 200,
-  "words": 1093,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "Hostel near NEIAH: Dorms & Rooms | XTSY New Shillong",
@@ -16930,7 +17213,7 @@
  {
   "url": "/guides/stay-near-neigrims",
   "status": 200,
-  "words": 1035,
+  "words": 1046,
   "findings": [],
   "seo": {
    "title": "Hostel near NEIGRIHMS: Dorms & Rooms | XTSY New Shillong",
@@ -16985,7 +17268,7 @@
  {
   "url": "/guides/stay-near-nielit-shillong",
   "status": 200,
-  "words": 1083,
+  "words": 1081,
   "findings": [],
   "seo": {
    "title": "Hostel near NIELIT Shillong | XTSY New Shillong",
@@ -17038,7 +17321,7 @@
  {
   "url": "/guides/stay-near-nift-shillong",
   "status": 200,
-  "words": 1065,
+  "words": 1063,
   "findings": [],
   "seo": {
    "title": "Hostel near NIFT Shillong: Dorms & Rooms | XTSY New Shillong",
@@ -17093,7 +17376,7 @@
  {
   "url": "/guides/stay-near-shillong-technology-park",
   "status": 200,
-  "words": 1129,
+  "words": 1127,
   "findings": [
    {
     "rule": "stale:year",
@@ -17151,7 +17434,7 @@
  {
   "url": "/guides/stays-in-shillong",
   "status": 200,
-  "words": 995,
+  "words": 997,
   "findings": [],
   "seo": {
    "title": "Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY",
@@ -17206,7 +17489,7 @@
  {
   "url": "/guides/suv-rental-shillong",
   "status": 200,
-  "words": 1148,
+  "words": 1147,
   "findings": [],
   "seo": {
    "title": "SUV Rental in Shillong — 4x4 for Meghalaya | XTSY",
@@ -17250,7 +17533,7 @@
  {
   "url": "/guides/thimphu-travel-guide",
   "status": 200,
-  "words": 930,
+  "words": 928,
   "findings": [],
   "seo": {
    "title": "Thimphu Travel Guide: Dzong, Buddha Dordenma & Days",
@@ -17336,7 +17619,7 @@
  {
   "url": "/guides/things-to-do-meghalaya",
   "status": 200,
-  "words": 1929,
+  "words": 1902,
   "findings": [],
   "seo": {
    "title": "50 Best Things to Do in Meghalaya | Activity Guide",
@@ -17380,7 +17663,7 @@
  {
   "url": "/guides/tour-operators-meghalaya",
   "status": 200,
-  "words": 1260,
+  "words": 1259,
   "findings": [],
   "seo": {
    "title": "Best Tour Operators in Meghalaya 2026 | XTSY",
@@ -17424,7 +17707,7 @@
  {
   "url": "/guides/tour-operators-shillong",
   "status": 200,
-  "words": 1226,
+  "words": 1225,
   "findings": [],
   "seo": {
    "title": "Tour Operators in Shillong 2026 — Best Rated | XTSY",
@@ -17468,8 +17751,13 @@
  {
   "url": "/guides/travel-agency-shillong",
   "status": 200,
-  "words": 1272,
-  "findings": [],
+  "words": 1303,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \": ✓ 3-day Shillong weekend: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong ✓ 5-day Shillon\""
+   }
+  ],
   "seo": {
    "title": "Best Travel Agency in Shillong 2026 | XTSY Travel",
    "titleLen": 49,
@@ -17512,7 +17800,7 @@
  {
   "url": "/guides/trekking-in-meghalaya",
   "status": 200,
-  "words": 1690,
+  "words": 1695,
   "findings": [],
   "seo": {
    "title": "Trekking in Meghalaya 2026 — 15 Best Trails & Routes",
@@ -17556,7 +17844,7 @@
  {
   "url": "/guides/unique-luxury-stay-india",
   "status": 200,
-  "words": 1038,
+  "words": 1036,
   "findings": [],
   "seo": {
    "title": "Unique Luxury Stays in India — Experience by XTSY",
@@ -17611,7 +17899,7 @@
  {
   "url": "/guides/weekend-getaways-from-bangalore",
   "status": 200,
-  "words": 1230,
+  "words": 1213,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Bangalore: 8 Trips by Road",
@@ -17655,7 +17943,7 @@
  {
   "url": "/guides/weekend-getaways-from-chennai",
   "status": 200,
-  "words": 1230,
+  "words": 1213,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Chennai: 7 Trips by Road",
@@ -17699,7 +17987,7 @@
  {
   "url": "/guides/weekend-getaways-from-coimbatore",
   "status": 200,
-  "words": 1264,
+  "words": 1247,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Coimbatore: 7 Trips by Road",
@@ -17743,7 +18031,7 @@
  {
   "url": "/guides/weekend-getaways-from-delhi",
   "status": 200,
-  "words": 1229,
+  "words": 1212,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Delhi: 8 Trips by Road",
@@ -17787,7 +18075,7 @@
  {
   "url": "/guides/weekend-getaways-from-guwahati",
   "status": 200,
-  "words": 1424,
+  "words": 1407,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Guwahati: 7 Trips by Road",
@@ -17831,7 +18119,7 @@
  {
   "url": "/guides/weekend-getaways-from-hyderabad",
   "status": 200,
-  "words": 1213,
+  "words": 1196,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Hyderabad: 6 Trips by Road",
@@ -17875,7 +18163,7 @@
  {
   "url": "/guides/weekend-getaways-from-kolkata",
   "status": 200,
-  "words": 1229,
+  "words": 1212,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Kolkata: 7 Trips by Road",
@@ -17919,7 +18207,7 @@
  {
   "url": "/guides/weekend-getaways-from-mumbai",
   "status": 200,
-  "words": 1249,
+  "words": 1232,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Mumbai: 7 Trips by Road",
@@ -17963,7 +18251,7 @@
  {
   "url": "/guides/weekend-meghalaya-trip",
   "status": 200,
-  "words": 1355,
+  "words": 1354,
   "findings": [],
   "seo": {
    "title": "Weekend Meghalaya Trip 2026 — Day-by-Day Guide | XTSY",
@@ -18007,7 +18295,7 @@
  {
   "url": "/guides/where-to-go-in-india-2027",
   "status": 200,
-  "words": 1539,
+  "words": 1522,
   "findings": [
    {
     "rule": "stale:year",
@@ -18056,7 +18344,7 @@
  {
   "url": "/guides/where-to-travel-in-india-right-now",
   "status": 200,
-  "words": 3009,
+  "words": 2999,
   "findings": [],
   "seo": {
    "title": "Where to Travel in India Right Now: This Month’s Best Picks",
@@ -18100,7 +18388,7 @@
  {
   "url": "/guides/wifi-stay-for-nomads-meghalaya",
   "status": 200,
-  "words": 1378,
+  "words": 1376,
   "findings": [],
   "seo": {
    "title": "Wifi Stay For Nomads in Meghalaya 2026 – Long-Stay by XTSY",
@@ -18146,7 +18434,7 @@
  {
   "url": "/guides/wifi-stay-for-nomads-shillong",
   "status": 200,
-  "words": 1378,
+  "words": 1376,
   "findings": [],
   "seo": {
    "title": "Wifi Stay For Nomads in Shillong 2026 – Long-Stay by XTSY",
@@ -18192,7 +18480,7 @@
  {
   "url": "/guides/workation-shillong",
   "status": 200,
-  "words": 1191,
+  "words": 1189,
   "findings": [],
   "seo": {
    "title": "Workation in Shillong 2026 – Long-Stay by XTSY",
@@ -18238,7 +18526,7 @@
  {
   "url": "/guides/zip-lining-meghalaya",
   "status": 200,
-  "words": 1126,
+  "words": 1125,
   "findings": [],
   "seo": {
    "title": "Zip Lining in Meghalaya 2026 — Adventure Activity",
@@ -18282,18 +18570,18 @@
  {
   "url": "/stays",
   "status": 200,
-  "words": 749,
+  "words": 744,
   "findings": [
    {
     "rule": "seo:description > 160 chars",
-    "detail": "179: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
+    "detail": "174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    }
   ],
   "seo": {
-   "title": "XTSY Stays: Shillong Hostel, Sohra Homestay & Camp",
-   "titleLen": 50,
-   "desc": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House of XTSY 1011, Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.",
-   "descLen": 179,
+   "title": "XTSY Stays: Hostel, Camp & House of XTSY, Sohra",
+   "titleLen": 47,
+   "desc": "XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House of XTSY, Sohra from ₹2,600 for two. Check homestay and camp availability on WhatsApp.",
+   "descLen": 174,
    "canonical": "https://xtsy.one/stays",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18313,7 +18601,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 1,
-   "firstParagraphWords": 34,
+   "firstParagraphWords": 33,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -18323,7 +18611,7 @@
  {
   "url": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "words": 3020,
+  "words": 3018,
   "findings": [
    {
     "rule": "aeo:no concise answer paragraph under H1",
@@ -18405,7 +18693,7 @@
  {
   "url": "/stays/budget-hostels-shillong",
   "status": 200,
-  "words": 2695,
+  "words": 2693,
   "findings": [],
   "seo": {
    "title": "Hostel Beds in Shillong from ₹450 | XTSY",
@@ -18474,13 +18762,13 @@
  {
   "url": "/stays/campsite-dawki",
   "status": 200,
-  "words": 729,
+  "words": 715,
   "findings": [],
   "seo": {
    "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
    "titleLen": 52,
-   "desc": "Shnonpedeng Riverside Camping by XTSY on the Umngot: ₹1,400/tent for two or ₹700/person nightly. Check availability on WhatsApp.",
-   "descLen": 128,
+   "desc": "Shnonpedeng Riverside Camping by XTSY on the Umngot: ₹1,400/tent for two or ₹900/tent for one, nightly. Check availability on WhatsApp.",
+   "descLen": 135,
    "canonical": "https://xtsy.one/stays/campsite-dawki",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18514,22 +18802,22 @@
  {
   "url": "/stays/cherrapunji-homestay",
   "status": 200,
-  "words": 1186,
+  "words": 1182,
   "findings": [
    {
     "rule": "schema:address",
-    "detail": "House of XTSY 1011, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
+    "detail": "House of XTSY, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
    }
   ],
   "seo": {
-   "title": "House of XTSY 1011, Sohra | Cherrapunji Homestay",
-   "titleLen": 48,
-   "desc": "House of XTSY 1011, Sohra: Cherrapunji homestay for two. ₹2,600 stay only or ₹2,900 with breakfast per night; 50% advance. Availability on WhatsApp.",
-   "descLen": 148,
+   "title": "House of XTSY, Sohra | Cherrapunji Homestay",
+   "titleLen": 43,
+   "desc": "House of XTSY, Sohra: Cherrapunji homestay for two. ₹2,600 stay only or ₹2,900 with breakfast per night; 50% advance. Availability on WhatsApp.",
+   "descLen": 143,
    "canonical": "https://xtsy.one/stays/cherrapunji-homestay",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "House of XTSY 1011, Sohra"
+    "House of XTSY, Sohra"
    ],
    "ogImage": true,
    "imgs": 17,
@@ -18569,7 +18857,7 @@
  {
   "url": "/stays/experience-by-xtsy",
   "status": 200,
-  "words": 1197,
+  "words": 1240,
   "findings": [],
   "seo": {
    "title": "Experience by XTSY | Glass Glamping for Two, New Shillong",
@@ -18582,7 +18870,7 @@
     "Experience by XTSY: The Romantic Couple Stay in India is now at New Shillong, Meghalaya"
    ],
    "ogImage": true,
-   "imgs": 85,
+   "imgs": 86,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -18610,7 +18898,7 @@
  {
   "url": "/stays/female-travellers",
   "status": 200,
-  "words": 671,
+  "words": 666,
   "findings": [],
   "seo": {
    "title": "Solo Female Travellers in Shillong: Safe Stay | XTSY",
@@ -18649,7 +18937,7 @@
  {
   "url": "/stays/group-bookings-meghalaya",
   "status": 200,
-  "words": 889,
+  "words": 905,
   "findings": [],
   "seo": {
    "title": "Group Bookings in Meghalaya: Stays & Tours | XTSY",
@@ -18682,7 +18970,7 @@
    ],
    "faqSchemaQuestions": 6,
    "questionHeadings": 6,
-   "firstParagraphWords": 30,
+   "firstParagraphWords": 32,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -18871,13 +19159,13 @@
  {
   "url": "/stays/workation",
   "status": 200,
-  "words": 1369,
+  "words": 1365,
   "findings": [],
   "seo": {
    "title": "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY",
    "titleLen": 52,
-   "desc": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, power backup, quiet hours and discounted weekly and monthly long-stay rates.",
-   "descLen": 141,
+   "desc": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and discounted weekly and monthly long-stay rates.",
+   "descLen": 127,
    "canonical": "https://xtsy.one/stays/workation",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -18897,7 +19185,7 @@
    ],
    "faqSchemaQuestions": 0,
    "questionHeadings": 3,
-   "firstParagraphWords": 30,
+   "firstParagraphWords": 27,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -18907,7 +19195,7 @@
  {
   "url": "/tab-bistro",
   "status": 200,
-  "words": 2738,
+  "words": 2790,
   "findings": [
    {
     "rule": "placeholder:coming soon",
@@ -18947,8 +19235,8 @@
     "MenuItem",
     "Offer"
    ],
-   "faqSchemaQuestions": 13,
-   "questionHeadings": 15,
+   "faqSchemaQuestions": 15,
+   "questionHeadings": 17,
    "firstParagraphWords": 37,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -18995,7 +19283,7 @@
  {
   "url": "/tours",
   "status": 200,
-  "words": 3360,
+  "words": 3942,
   "findings": [],
   "seo": {
    "title": "Meghalaya, Northeast India & Beyond Tour Packages | XTSY",
@@ -19008,7 +19296,7 @@
     "Tour packages"
    ],
    "ogImage": true,
-   "imgs": 78,
+   "imgs": 88,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -19071,7 +19359,7 @@
  {
   "url": "/tours/4n-5d-shillong-meghalaya-tour",
   "status": 200,
-  "words": 905,
+  "words": 1106,
   "findings": [],
   "seo": {
    "title": "4 Nights 5 Days Shillong Meghalaya Tour | XTSY Tours",
@@ -19103,8 +19391,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 7,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19151,7 +19439,7 @@
  {
   "url": "/tours/5-day-meghalaya-itinerary",
   "status": 200,
-  "words": 980,
+  "words": 1150,
   "findings": [],
   "seo": {
    "title": "5 Day Meghalaya Itinerary: Route, Cost, Stays | XTSY",
@@ -19161,7 +19449,7 @@
    "canonical": "https://xtsy.one/tours/5-day-meghalaya-itinerary",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "5-Day Meghalaya Itinerary — The Complete Trip"
+    "5-Day Meghalaya Itinerary from Guwahati"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -19182,7 +19470,7 @@
    ],
    "faqSchemaQuestions": 8,
    "questionHeadings": 10,
-   "firstParagraphWords": 18,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -19192,13 +19480,13 @@
  {
   "url": "/tours/5n-6d-meghalaya-holiday-package",
   "status": 200,
-  "words": 861,
+  "words": 1068,
   "findings": [],
   "seo": {
    "title": "5 Nights 6 Days Meghalaya Holiday Package | XTSY Tours",
    "titleLen": 54,
-   "desc": "An upgraded holiday experience across Meghalaya with comfortable stays and a richer, slower itinerary. Explore the 5 Nights / 6 Days itinerary and send your",
-   "descLen": 156,
+   "desc": "A six-day circuit with nights in Shillong, Cherrapunjee and a riverside tent at Shnonpedeng. Explore the 5 Nights / 6 Days itinerary and send your travel",
+   "descLen": 153,
    "canonical": "https://xtsy.one/tours/5n-6d-meghalaya-holiday-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19224,8 +19512,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19236,7 +19524,7 @@
  {
   "url": "/tours/5n-6d-tawang-tour",
   "status": 200,
-  "words": 1048,
+  "words": 1072,
   "findings": [],
   "seo": {
    "title": "5 Nights 6 Days Tawang Tour — 5 Nights / 6 Days | XTSY",
@@ -19280,13 +19568,13 @@
  {
   "url": "/tours/6d-meghalaya-honeymoon-package",
   "status": 200,
-  "words": 840,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "6 Days Meghalaya Honeymoon Package | XTSY Tours",
    "titleLen": 47,
-   "desc": "A romantic six-day Meghalaya honeymoon with handpicked stays, scenic drives and private experiences for two. Explore the 5 Nights / 6 Days itinerary and send",
-   "descLen": 157,
+   "desc": "A private six-day Meghalaya honeymoon with your own car, private rooms, and Experience by XTSY as an option for the Shillong nights.",
+   "descLen": 132,
    "canonical": "https://xtsy.one/tours/6d-meghalaya-honeymoon-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19312,8 +19600,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 4,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19324,7 +19612,7 @@
  {
   "url": "/tours/6d-shillong-meghalaya-tour",
   "status": 200,
-  "words": 870,
+  "words": 1072,
   "findings": [],
   "seo": {
    "title": "6 Days Shillong Meghalaya Tour — 5 Nights / 6 Days | XTSY",
@@ -19356,8 +19644,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19368,7 +19656,7 @@
  {
   "url": "/tours/6n-7d-arunachal-pradesh-tour",
   "status": 200,
-  "words": 973,
+  "words": 997,
   "findings": [],
   "seo": {
    "title": "6 Nights 7 Days Arunachal Pradesh Tour | XTSY Tours",
@@ -19412,7 +19700,7 @@
  {
   "url": "/tours/6n-7d-meghalaya-tour",
   "status": 200,
-  "words": 931,
+  "words": 1135,
   "findings": [],
   "seo": {
    "title": "6 Nights 7 Days Meghalaya Tour — 6 Nights / 7 Days | XTSY",
@@ -19444,8 +19732,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19456,7 +19744,7 @@
  {
   "url": "/tours/7n-8d-tawang-tour",
   "status": 200,
-  "words": 1090,
+  "words": 1114,
   "findings": [],
   "seo": {
    "title": "7 Nights 8 Days Tawang Tour — 7 Nights / 8 Days | XTSY",
@@ -19500,13 +19788,13 @@
  {
   "url": "/tours/7n-guwahati-shillong-kaziranga-tour",
   "status": 200,
-  "words": 900,
+  "words": 1164,
   "findings": [],
   "seo": {
    "title": "7 Nights Guwahati Shillong Kaziranga Tour | XTSY Tours",
    "titleLen": 54,
-   "desc": "A combined Assam & Meghalaya grand tour pairing Shillong's hills with Kaziranga's one-horned rhino safari. Explore the 7 Nights / 8 Days itinerary and send",
-   "descLen": 155,
+   "desc": "Eight private days in Assam and Meghalaya: Shillong, Cherrapunji and Dawki, then two nights in a Kaziranga resort with two jeep safaris to look for one-horned",
+   "descLen": 158,
    "canonical": "https://xtsy.one/tours/7n-guwahati-shillong-kaziranga-tour",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -19532,8 +19820,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19544,7 +19832,7 @@
  {
   "url": "/tours/alleppey-houseboat-kumarakom-backwaters",
   "status": 200,
-  "words": 864,
+  "words": 921,
   "findings": [],
   "seo": {
    "title": "Alleppey Houseboat & Kumarakom Backwaters — 3 Days | XTSY",
@@ -19569,14 +19857,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19587,7 +19876,7 @@
  {
   "url": "/tours/arunachal-bike-expedition-solo-friendly",
   "status": 200,
-  "words": 978,
+  "words": 976,
   "findings": [],
   "seo": {
    "title": "Arunachal Bike Expedition — Solo Friendly — 8 Days | XTSY",
@@ -19630,7 +19919,7 @@
  {
   "url": "/tours/arunachal-winter-cultural-festival",
   "status": 200,
-  "words": 1159,
+  "words": 1183,
   "findings": [],
   "seo": {
    "title": "Arunachal Winter Cultural Festival — 6 Days | XTSY",
@@ -19672,9 +19961,53 @@
   "info": []
  },
  {
+  "url": "/tours/arupadai-veedu-six-abodes-of-murugan",
+  "status": 200,
+  "words": 1073,
+  "findings": [],
+  "seo": {
+   "title": "Arupadai Veedu: Six Abodes of Murugan — 6 Days | XTSY",
+   "titleLen": 53,
+   "desc": "All six abodes of Lord Murugan in one private pilgrimage: Thiruthani, Swamimalai, Palani, Thiruparankundram, Pazhamudircholai and Tiruchendur by the sea.",
+   "descLen": 153,
+   "canonical": "https://xtsy.one/tours/arupadai-veedu-six-abodes-of-murugan",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Arupadai Veedu: Six Abodes of Murugan"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 7,
+   "firstParagraphWords": 11,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
   "url": "/tours/assam-wildlife-tea-heritage",
   "status": 200,
-  "words": 1090,
+  "words": 1114,
   "findings": [],
   "seo": {
    "title": "Assam Wildlife & Tea Heritage — 6 Days from ₹28,999 | XTSY",
@@ -19762,10 +20095,10 @@
  {
   "url": "/tours/bhutan-mindful-kingdom-journey",
   "status": 200,
-  "words": 1058,
+  "words": 1085,
   "findings": [],
   "seo": {
-   "title": "Bhutan Mindful Kingdom Journey — 6 Days from ₹84,999 | XTSY",
+   "title": "Bhutan Mindful Kingdom Journey — 6 Days from ₹97,699 | XTSY",
    "titleLen": 59,
    "desc": "The last Shangri-La — Paro's Tiger's Nest, Thimphu's fortress monasteries, and Punakha's river valleys in the world's happiest country.",
    "descLen": 135,
@@ -19806,7 +20139,7 @@
  {
   "url": "/tours/budget-trip-to-meghalaya",
   "status": 200,
-  "words": 748,
+  "words": 759,
   "findings": [],
   "seo": {
    "title": "Budget Trip to Meghalaya: Costs & Plan | XTSY",
@@ -19847,10 +20180,10 @@
  {
   "url": "/tours/bumla-pass-bike-expedition",
   "status": 200,
-  "words": 1361,
+  "words": 1359,
   "findings": [],
   "seo": {
-   "title": "Bumla Pass Bike Expedition — 8 Days from ₹46,999 | XTSY",
+   "title": "Bumla Pass Bike Expedition — 8 Days from ₹53,999 | XTSY",
    "titleLen": 55,
    "desc": "Epic motorcycle journey to the Indo-China border at 15,200 feet — conquer high-altitude mountain passes through breathtaking Himalayan landscapes.",
    "descLen": 146,
@@ -19891,7 +20224,7 @@
  {
   "url": "/tours/classic-kerala-kochi-munnar-thekkady-alleppey",
   "status": 200,
-  "words": 1015,
+  "words": 1083,
   "findings": [],
   "seo": {
    "title": "Classic Kerala: Kochi, Munnar, Thekkady & Alleppey | XTSY",
@@ -19916,14 +20249,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -19934,8 +20268,13 @@
  {
   "url": "/tours/dawki-crystal-waters-winter-escape",
   "status": 200,
-  "words": 1028,
-  "findings": [],
+  "words": 1149,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4250 — \" tour in Meghalaya priced at ₹5,000 per person with private rooms, or ₹4,250 with dorm beds on the Shillong nights (mini\""
+   }
+  ],
   "seo": {
    "title": "Dawki Crystal Waters Winter Escape — 3 Days | XTSY",
    "titleLen": 50,
@@ -19976,9 +20315,134 @@
   "info": []
  },
  {
+  "url": "/tours/destination-wedding-dawki",
+  "status": 200,
+  "words": 1078,
+  "findings": [],
+  "seo": {
+   "title": "Dawki Wedding, Meghalaya: Vows by the Umngot | XTSY",
+   "titleLen": 51,
+   "desc": "Plan a riverside wedding at Dawki, Meghalaya, with a boat arrival on the clear Umngot. Travel, stays, food, décor and film by XTSY, from ₹6 lakh.",
+   "descLen": 145,
+   "canonical": "https://xtsy.one/tours/destination-wedding-dawki",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Where Love Floats"
+   ],
+   "ogImage": true,
+   "imgs": 20,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "Service",
+    "Place",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 9,
+   "firstParagraphWords": 34,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/destination-wedding-meghalaya",
+  "status": 200,
+  "words": 1153,
+  "findings": [],
+  "seo": {
+   "title": "Destination Wedding in Meghalaya: Places and Cost | XTSY",
+   "titleLen": 56,
+   "desc": "Get married in Meghalaya: sunrise vows at Nongjrong, a riverside wedding at Dawki or pine hills in New Shillong. Costs, best months and stays, from ₹6 lakh.",
+   "descLen": 156,
+   "canonical": "https://xtsy.one/tours/destination-wedding-meghalaya",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Get married in Meghalaya"
+   ],
+   "ogImage": true,
+   "imgs": 18,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "Service",
+    "Place",
+    "Offer",
+    "PriceSpecification",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 8,
+   "questionHeadings": 12,
+   "firstParagraphWords": 32,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/destination-wedding-nongjrong",
+  "status": 200,
+  "words": 1093,
+  "findings": [],
+  "seo": {
+   "title": "Nongjrong Wedding, Meghalaya: Vows Above the Clouds | XTSY",
+   "titleLen": 58,
+   "desc": "Plan a sunrise wedding at Nongjrong, Meghalaya, about 60 km from Shillong. Travel, stays, food, décor and film by XTSY, from ₹6 lakh.",
+   "descLen": 133,
+   "canonical": "https://xtsy.one/tours/destination-wedding-nongjrong",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Above the Clouds"
+   ],
+   "ogImage": true,
+   "imgs": 17,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "WebPage",
+    "Service",
+    "Place",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "faqSchemaQuestions": 5,
+   "questionHeadings": 9,
+   "firstParagraphWords": 30,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
   "url": "/tours/destination-wedding-shillong",
   "status": 200,
-  "words": 712,
+  "words": 860,
   "findings": [],
   "seo": {
    "title": "Destination Wedding Venue in Shillong | XTSY",
@@ -19991,7 +20455,7 @@
     "Say yes in the hills."
    ],
    "ogImage": true,
-   "imgs": 15,
+   "imgs": 18,
    "imgsNoAlt": 0
   },
   "aeo": {
@@ -20016,13 +20480,13 @@
  {
   "url": "/tours/double-decker-root-bridge-cherrapunji",
   "status": 200,
-  "words": 1105,
+  "words": 1304,
   "findings": [],
   "seo": {
-   "title": "Double Decker Root Bridge & Cherrapunji — 5 Days | XTSY",
-   "titleLen": 55,
-   "desc": "Trek through pristine winter forests to discover 500-year-old living bridges crafted by nature and tribal wisdom.",
-   "descLen": 113,
+   "title": "Double Decker Root Bridge & Cherrapunji | XTSY Tours",
+   "titleLen": 52,
+   "desc": "Five days from Guwahati with a night in Nongriat, beside the double-decker living root bridge, plus Cherrapunji, Dawki and Shillong. The guide, and dinner and",
+   "descLen": 158,
    "canonical": "https://xtsy.one/tours/double-decker-root-bridge-cherrapunji",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20060,13 +20524,13 @@
  {
   "url": "/tours/dravidian-architecture-masterclass",
   "status": 200,
-  "words": 1174,
+  "words": 1178,
   "findings": [],
   "seo": {
    "title": "Dravidian Architecture Masterclass — 10 Days | XTSY",
    "titleLen": 51,
-   "desc": "Exclusive deep dive into Tamil temple architecture with expert archaeologists — decode ancient inscriptions and Chola engineering genius.",
-   "descLen": 137,
+   "desc": "Ten days following Tamil temple architecture from the Pallavas to the Pandyas. A specialist architecture guide can be arranged and is quoted separately.",
+   "descLen": 152,
    "canonical": "https://xtsy.one/tours/dravidian-architecture-masterclass",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20092,8 +20556,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20104,13 +20568,13 @@
  {
   "url": "/tours/grand-tamil-nadu-temple-circuit-premium-heritage",
   "status": 200,
-  "words": 1218,
+  "words": 1183,
   "findings": [],
   "seo": {
    "title": "Grand Tamil Nadu Temple Circuit — Premium Heritage | XTSY",
    "titleLen": 57,
-   "desc": "Ultimate 10-day spiritual odyssey through Tamil Nadu's magnificent Dravidian temples — from Madurai's towering gopurams to Chidambaram's cosmic dance.",
-   "descLen": 150,
+   "desc": "Ten days through Tamil Nadu's great temples: Kanchipuram, Mahabalipuram, Chidambaram, Thanjavur, Srirangam, Madurai and Rameswaram.",
+   "descLen": 131,
    "canonical": "https://xtsy.one/tours/grand-tamil-nadu-temple-circuit-premium-heritage",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20136,8 +20600,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20148,7 +20612,7 @@
  {
   "url": "/tours/great-living-chola-temples-navagraha-circuit",
   "status": 200,
-  "words": 941,
+  "words": 977,
   "findings": [],
   "seo": {
    "title": "Great Living Chola Temples & Navagraha Circuit | XTSY Tours",
@@ -20173,15 +20637,104 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 15,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/kannur-bekal-theyyam-north-kerala",
+  "status": 200,
+  "words": 967,
+  "findings": [],
+  "seo": {
+   "title": "Kannur, Bekal & Theyyam: North Kerala — 5 Days | XTSY",
+   "titleLen": 53,
+   "desc": "The Kerala most trips miss: Kannur’s beaches and St Angelo Fort, a Theyyam ritual in season, the sea walls of Bekal Fort and the quiet Valiyaparamba",
+   "descLen": 148,
+   "canonical": "https://xtsy.one/tours/kannur-bekal-theyyam-north-kerala",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Kannur, Bekal & Theyyam: North Kerala"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
+   "firstParagraphWords": 10,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/kerala-honeymoon-munnar-thekkady-houseboat",
+  "status": 200,
+  "words": 1033,
+  "findings": [],
+  "seo": {
+   "title": "Kerala Honeymoon: Munnar, Thekkady & Houseboat | XTSY Tours",
+   "titleLen": 59,
+   "desc": "Six unhurried days for two: Munnar’s tea hills, Thekkady’s spice gardens, a private houseboat night at Alleppey and a last evening by the sea at Marari.",
+   "descLen": 152,
+   "canonical": "https://xtsy.one/tours/kerala-honeymoon-munnar-thekkady-houseboat",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Kerala Honeymoon: Munnar, Thekkady & Houseboat"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
+   "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20191,7 +20744,7 @@
  {
   "url": "/tours/kerala-temple-trail-guruvayur-to-padmanabhaswamy",
   "status": 200,
-  "words": 927,
+  "words": 971,
   "findings": [],
   "seo": {
    "title": "Kerala Temple Trail: Guruvayur to Padmanabhaswamy | XTSY",
@@ -20216,14 +20769,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20234,13 +20788,13 @@
  {
   "url": "/tours/kerala-winter-backwaters-paradise",
   "status": 200,
-  "words": 989,
+  "words": 1014,
   "findings": [],
   "seo": {
    "title": "Kerala Winter Backwaters Paradise — 5 Days | XTSY",
    "titleLen": 49,
-   "desc": "Luxurious houseboat cruises through tranquil winter backwaters — perfect weather for palm-fringed canal exploration.",
-   "descLen": 116,
+   "desc": "Five days from Kochi: Fort Kochi, a private houseboat night at Alleppey, the Kumarakom backwaters and Munnar's tea hills.",
+   "descLen": 121,
    "canonical": "https://xtsy.one/tours/kerala-winter-backwaters-paradise",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20266,8 +20820,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20278,13 +20832,13 @@
  {
   "url": "/tours/khaddum-expedition-krem-chympe",
   "status": 200,
-  "words": 1048,
+  "words": 1310,
   "findings": [],
   "seo": {
-   "title": "Khaddum Expedition — Krem Chympe — 4 Days from ₹9,600 | XTSY",
-   "titleLen": 60,
-   "desc": "Epic underground adventure through India's fifth longest cave system featuring limestone passages, underground rivers, cave boating, and a trek to the",
-   "descLen": 150,
+   "title": "Khaddum Expedition — Krem Chympe — 3 Nights / 4 Days | XTSY",
+   "titleLen": 59,
+   "desc": "Four days from Guwahati to Krem Chympe cave near Khaddum village, with cave boating and Moopun Falls. The price includes the guide, entry, life jackets and a",
+   "descLen": 157,
    "canonical": "https://xtsy.one/tours/khaddum-expedition-krem-chympe",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20320,9 +20874,53 @@
   "info": []
  },
  {
+  "url": "/tours/kochi-athirappilly-guruvayur-short-break",
+  "status": 200,
+  "words": 959,
+  "findings": [],
+  "seo": {
+   "title": "Kochi, Athirappilly & Guruvayur Short Break — 4 Days | XTSY",
+   "titleLen": 59,
+   "desc": "Four easy days around Kochi: Fort Kochi’s lanes, Athirappilly and Vazhachal falls, Thrissur’s Vadakkunnathan Temple and early darshan at Guruvayur.",
+   "descLen": 147,
+   "canonical": "https://xtsy.one/tours/kochi-athirappilly-guruvayur-short-break",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Kochi, Athirappilly & Guruvayur Short Break"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
+   "firstParagraphWords": 10,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
   "url": "/tours/kodaikanal-madurai-hills-and-temples",
   "status": 200,
-  "words": 954,
+  "words": 994,
   "findings": [],
   "seo": {
    "title": "Kodaikanal & Madurai: Hills and Temples — 5 Days | XTSY",
@@ -20347,14 +20945,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20365,13 +20964,13 @@
  {
   "url": "/tours/kodaikanal-winter-hill-retreat",
   "status": 200,
-  "words": 929,
+  "words": 917,
   "findings": [],
   "seo": {
-   "title": "Kodaikanal Winter Hill Retreat — 3 Days from ₹20,999 | XTSY",
-   "titleLen": 59,
-   "desc": "Misty winter mornings and cool Western Ghats climate — romantic hill station escape with lakes and viewpoints.",
-   "descLen": 110,
+   "title": "Kodaikanal Winter Hill Retreat — 3 Days from ₹6,025 | XTSY",
+   "titleLen": 58,
+   "desc": "Three days in Kodaikanal from Madurai: the lake, Coaker's Walk, Pillar Rocks and the pine forests of the Palani hills.",
+   "descLen": 118,
    "canonical": "https://xtsy.one/tours/kodaikanal-winter-hill-retreat",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20397,8 +20996,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20409,7 +21008,7 @@
  {
   "url": "/tours/kohima-wwii-heritage-tribal-culture",
   "status": 200,
-  "words": 1091,
+  "words": 1113,
   "findings": [],
   "seo": {
    "title": "Kohima WWII Heritage & Tribal Culture — 4 Days | XTSY",
@@ -20453,13 +21052,13 @@
  {
   "url": "/tours/krang-suri-waterfall-budget-getaway",
   "status": 200,
-  "words": 959,
+  "words": 992,
   "findings": [],
   "seo": {
-   "title": "Krang Suri Waterfall Budget Getaway — 2 Days | XTSY",
-   "titleLen": 51,
-   "desc": "Affordable 2-day escape to Meghalaya's stunning turquoise waterfall paradise — swim in crystal-clear natural pools surrounded by pristine jungle.",
-   "descLen": 145,
+   "title": "Krang Suri Waterfall Budget Getaway | XTSY Tours",
+   "titleLen": 48,
+   "desc": "Two days in the Jaintia Hills from Shillong: Krang Suri's turquoise pools, a night in Jowai, and a second, quieter visit in the morning.",
+   "descLen": 136,
    "canonical": "https://xtsy.one/tours/krang-suri-waterfall-budget-getaway",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20497,7 +21096,7 @@
  {
   "url": "/tours/madurai-rameswaram-kanyakumari-temple-trail",
   "status": 200,
-  "words": 978,
+  "words": 1020,
   "findings": [],
   "seo": {
    "title": "Madurai, Rameswaram & Kanyakumari Temple Trail | XTSY Tours",
@@ -20522,15 +21121,60 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 14,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/madurai-rameswaram-short-pilgrimage",
+  "status": 200,
+  "words": 947,
+  "findings": [],
+  "seo": {
+   "title": "Madurai & Rameswaram Short Pilgrimage — 3 Days | XTSY",
+   "titleLen": 53,
+   "desc": "A three-day pilgrimage for a long weekend: Madurai’s Meenakshi Amman Temple, Rameswaram’s Ramanathaswamy Temple and its 22 holy wells, and the road to",
+   "descLen": 150,
+   "canonical": "https://xtsy.one/tours/madurai-rameswaram-short-pilgrimage",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Madurai & Rameswaram Short Pilgrimage"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
+   "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20540,7 +21184,7 @@
  {
   "url": "/tours/mahabalipuram-pondicherry-chennai-heritage-coast",
   "status": 200,
-  "words": 937,
+  "words": 964,
   "findings": [],
   "seo": {
    "title": "Mahabalipuram, Pondicherry & Chennai Heritage Coast | XTSY",
@@ -20565,14 +21209,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -20583,13 +21228,13 @@
  {
   "url": "/tours/meghalaya-adventure-couple-circuit",
   "status": 200,
-  "words": 1687,
+  "words": 1852,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Adventure Couple Circuit — 7 Days | XTSY",
-   "titleLen": 50,
-   "desc": "For adventurous couples — Experience by XTSY as your base, with double decker root bridge trek, caving, and jungle camping.",
-   "descLen": 123,
+   "title": "Meghalaya Adventure Couple Circuit | XTSY Tours",
+   "titleLen": 47,
+   "desc": "Seven private days for two who like to walk: the double-decker root bridge trek, Mawsmai Cave, a riverside tent and the Jaintia Hills waterfalls. Stay in a",
+   "descLen": 155,
    "canonical": "https://xtsy.one/tours/meghalaya-adventure-couple-circuit",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20663,13 +21308,13 @@
  {
   "url": "/tours/meghalaya-biodiversity-research-expedition",
   "status": 200,
-  "words": 1242,
+  "words": 1442,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Biodiversity Research Expedition — 7 Days | XTSY",
-   "titleLen": 58,
-   "desc": "Comprehensive winter field study of Northeast's unique ecosystems with conservation experts and naturalist guides.",
-   "descLen": 114,
+   "title": "Meghalaya Biodiversity Research Expedition | XTSY Tours",
+   "titleLen": 55,
+   "desc": "A private nature trip through Meghalaya: sacred forests, root bridges, caves, the Umngot River and the Jaintia Hills, with two nights in Guwahati. Specialist",
+   "descLen": 157,
    "canonical": "https://xtsy.one/tours/meghalaya-biodiversity-research-expedition",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20707,7 +21352,7 @@
  {
   "url": "/tours/meghalaya-couple-tour-package",
   "status": 200,
-  "words": 844,
+  "words": 963,
   "findings": [],
   "seo": {
    "title": "Meghalaya Couple Tour Package | XTSY Travel",
@@ -20738,7 +21383,7 @@
    ],
    "faqSchemaQuestions": 9,
    "questionHeadings": 12,
-   "firstParagraphWords": 23,
+   "firstParagraphWords": 34,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20748,17 +21393,17 @@
  {
   "url": "/tours/meghalaya-tour-packages",
   "status": 200,
-  "words": 948,
+  "words": 1018,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Tour Package: Saturday Group 4D/3N ₹9,000 | XTSY",
-   "titleLen": 58,
-   "desc": "Meghalaya group tour, 4D/3N for ₹9,000 per person, 1st and 3rd Saturday: Guwahati pickup, Shillong hostel stay, Cherrapunji and Jowai, transport and breakfast.",
-   "descLen": 159,
+   "title": "Meghalaya Tour Packages from Guwahati: Private Trips | XTSY",
+   "titleLen": 59,
+   "desc": "Private Meghalaya tour packages from Guwahati, 3 to 7 days on your own dates: Shillong, Cherrapunji, Dawki and Mawlynnong with car, driver and stays.",
+   "descLen": 149,
    "canonical": "https://xtsy.one/tours/meghalaya-tour-packages",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Meghalaya Tour Packages 2026"
+    "Private Meghalaya Tour Packages from Guwahati"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -20777,9 +21422,9 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 4,
-   "firstParagraphWords": 27,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 6,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20789,13 +21434,13 @@
  {
   "url": "/tours/meghalaya-waterfalls-budget-circuit",
   "status": 200,
-  "words": 977,
+  "words": 1003,
   "findings": [],
   "seo": {
-   "title": "Meghalaya Waterfalls Budget Circuit — 3 Days | XTSY",
-   "titleLen": 51,
-   "desc": "Complete 3-day budget tour covering Krang Suri, Moopun, and multiple hidden waterfalls — perfect for nature lovers seeking affordable adventure.",
-   "descLen": 144,
+   "title": "Meghalaya Waterfalls Budget Circuit | XTSY Tours",
+   "titleLen": 48,
+   "desc": "Three days from Shillong covering Krang Suri, Moopun and Phe Phe falls, with both nights in Jowai. Explore the 2 Nights / 3 Days itinerary and send your",
+   "descLen": 152,
    "canonical": "https://xtsy.one/tours/meghalaya-waterfalls-budget-circuit",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20869,11 +21514,11 @@
  {
   "url": "/tours/munnar-tea-hills-eravikulam",
   "status": 200,
-  "words": 884,
+  "words": 922,
   "findings": [],
   "seo": {
-   "title": "Munnar Tea Hills & Eravikulam — 4 Days | XTSY",
-   "titleLen": 45,
+   "title": "Munnar Tea Hills & Eravikulam — 4 Days from ₹8,450 | XTSY",
+   "titleLen": 57,
    "desc": "A short break in Munnar’s rolling tea estates: Eravikulam National Park, the Tea Museum, Top Station and waterfalls on the drive up from Kochi.",
    "descLen": 143,
    "canonical": "https://xtsy.one/tours/munnar-tea-hills-eravikulam",
@@ -20894,15 +21539,60 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 6,
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
    "firstParagraphWords": 11,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/munnar-vagamon-thekkady-hills",
+  "status": 200,
+  "words": 937,
+  "findings": [],
+  "seo": {
+   "title": "Munnar, Vagamon & Thekkady Hills — 5 Days | XTSY",
+   "titleLen": 48,
+   "desc": "Three hill stops in one loop from Kochi: Munnar’s tea estates, Thekkady’s spice gardens and Periyar lake, and the quieter meadows and pine forest of Vagamon.",
+   "descLen": 157,
+   "canonical": "https://xtsy.one/tours/munnar-vagamon-thekkady-hills",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Munnar, Vagamon & Thekkady Hills"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
+   "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -20912,7 +21602,7 @@
  {
   "url": "/tours/nagaland-dzukou-valley-kohima-heritage",
   "status": 200,
-  "words": 1125,
+  "words": 1147,
   "findings": [],
   "seo": {
    "title": "Nagaland Dzukou Valley & Kohima Heritage — 5 Days | XTSY",
@@ -20956,7 +21646,7 @@
  {
   "url": "/tours/ne-india-solo-bike-circuit-meghalaya",
   "status": 200,
-  "words": 888,
+  "words": 895,
   "findings": [],
   "seo": {
    "title": "NE India Solo Bike Circuit — Meghalaya — 6 Days | XTSY",
@@ -20999,7 +21689,7 @@
  {
   "url": "/tours/nepal-himalayan-culture-trek-lite",
   "status": 200,
-  "words": 1043,
+  "words": 1073,
   "findings": [],
   "seo": {
    "title": "Nepal Himalayan Culture & Trek Lite — 7 Days | XTSY",
@@ -21043,10 +21733,10 @@
  {
   "url": "/tours/northeast-ecological-immersion",
   "status": 200,
-  "words": 1187,
+  "words": 1214,
   "findings": [],
   "seo": {
-   "title": "Northeast Ecological Immersion — 8 Days from ₹36,999 | XTSY",
+   "title": "Northeast Ecological Immersion — 8 Days from ₹42,499 | XTSY",
    "titleLen": 59,
    "desc": "Winter biodiversity program exploring endemic species, conservation science, and climate research with expert ecologists. Small groups only.",
    "descLen": 140,
@@ -21087,7 +21777,7 @@
  {
   "url": "/tours/ooty-coonoor-nilgiri-mountain-railway",
   "status": 200,
-  "words": 885,
+  "words": 925,
   "findings": [],
   "seo": {
    "title": "Ooty & Coonoor: Nilgiri Mountain Railway — 5 Days | XTSY",
@@ -21112,6 +21802,51 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 3,
+   "questionHeadings": 5,
+   "firstParagraphWords": 11,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/ooty-kodaikanal-munnar-three-hill-stations",
+  "status": 200,
+  "words": 1052,
+  "findings": [],
+  "seo": {
+   "title": "Ooty, Kodaikanal & Munnar: Three Hill Stations | XTSY Tours",
+   "titleLen": 59,
+   "desc": "South India’s three best-known hill stations in one private road trip: the Nilgiri toy train at Ooty, Kodaikanal’s lake and pine forests, and the tea hills of",
+   "descLen": 158,
+   "canonical": "https://xtsy.one/tours/ooty-kodaikanal-munnar-three-hill-stations",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Ooty, Kodaikanal & Munnar: Three Hill Stations"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
@@ -21130,7 +21865,7 @@
  {
   "url": "/tours/pancha-bhoota-sthalam-the-five-elements-temples",
   "status": 200,
-  "words": 979,
+  "words": 1018,
   "findings": [],
   "seo": {
    "title": "Pancha Bhoota Sthalam: The Five Elements Temples | XTSY",
@@ -21155,14 +21890,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 10,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21173,13 +21909,18 @@
  {
   "url": "/tours/phe-phe-moopun-waterfalls-adventure",
   "status": 200,
-  "words": 1059,
-  "findings": [],
+  "words": 1104,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4850 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,850 with dorm beds on the Shillong nights (mini\""
+   }
+  ],
   "seo": {
-   "title": "Phe Phe & Moopun Waterfalls Adventure — 3 Days | XTSY",
-   "titleLen": 53,
-   "desc": "Budget-friendly 3-day waterfall hopping tour through Meghalaya's hidden Jaintia Hills cascades — trek to pristine Phe Phe & Moopun falls and swim in turquoise",
-   "descLen": 158,
+   "title": "Phe Phe & Moopun Waterfalls Adventure | XTSY Tours",
+   "titleLen": 50,
+   "desc": "Three days from Shillong to two Jaintia Hills waterfalls, Moopun and Phe Phe, with a night in Shillong and a night in Jowai.",
+   "descLen": 124,
    "canonical": "https://xtsy.one/tours/phe-phe-moopun-waterfalls-adventure",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21256,13 +21997,13 @@
  {
   "url": "/tours/romantic-meghalaya-escape",
   "status": 200,
-  "words": 1511,
+  "words": 1678,
   "findings": [],
   "seo": {
-   "title": "Romantic Meghalaya Escape — 6 Days from ₹29,999 | XTSY",
-   "titleLen": 54,
-   "desc": "Meghalaya Honeymoon Circuit — Experience by XTSY stay, Cherrapunji waterfalls, Dawki sunrise kayaking, Mawlynnong village, candlelight dinner & Brahmaputra",
-   "descLen": 155,
+   "title": "Romantic Meghalaya Escape — 5 Nights / 6 Days | XTSY",
+   "titleLen": 52,
+   "desc": "Six private days for two: Shillong, the Cherrapunji waterfalls, Mawlynnong, a riverside tent by the Umngot and a last night in Guwahati. Stay in a private",
+   "descLen": 154,
    "canonical": "https://xtsy.one/tours/romantic-meghalaya-escape",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21300,13 +22041,13 @@
  {
   "url": "/tours/sacred-temples-of-south-india-9-day-spiritual-journey",
   "status": 200,
-  "words": 1133,
+  "words": 1091,
   "findings": [],
   "seo": {
    "title": "Sacred Temples of South India — 9 Day Spiritual Journey",
    "titleLen": 55,
-   "desc": "Immersive winter pilgrimage through Tamil Nadu's holiest shrines — witness ancient rituals, experience temple festivals.",
-   "descLen": 120,
+   "desc": "Nine days across South India's sacred temples: Tirupati, Kanchipuram, Mahabalipuram, Chidambaram, Thanjavur, Kumbakonam, Madurai and Rameswaram.",
+   "descLen": 144,
    "canonical": "https://xtsy.one/tours/sacred-temples-of-south-india-9-day-spiritual-journey",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21332,8 +22073,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
    "firstParagraphWords": 5,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21344,13 +22085,22 @@
  {
   "url": "/tours/shillong-tour-package",
   "status": 200,
-  "words": 852,
-  "findings": [],
+  "words": 994,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \"ook the 3-day Shillong tour ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong . Includes your \""
+   },
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \" The 3-day Shillong tour is ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. The 5-day tour \""
+   }
+  ],
   "seo": {
    "title": "Shillong Tour Package with Stay & Cab | XTSY",
    "titleLen": 44,
-   "desc": "Shillong tour packages including hostel or private stay, cab, guide and key sightseeing, priced per person with no hidden extras. Book direct with XTSY.",
-   "descLen": 152,
+   "desc": "Shillong tour packages with a private room or dorm stay, a private cab with driver and key sightseeing, priced per person for 4 guests. Book direct with XTSY.",
+   "descLen": 158,
    "canonical": "https://xtsy.one/tours/shillong-tour-package",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21385,11 +22135,16 @@
  {
   "url": "/tours/shillong-winter-cultural-sojourn",
   "status": 200,
-  "words": 1005,
-  "findings": [],
+  "words": 1138,
+  "findings": [
+   {
+    "rule": "price:king/private room",
+    "detail": "₹4100 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,100 with dorm beds on the Shillong nights (mini\""
+   }
+  ],
   "seo": {
-   "title": "Shillong Winter Cultural Sojourn — 2 Days from ₹4,800 | XTSY",
-   "titleLen": 60,
+   "title": "Shillong Winter Cultural Sojourn — 2 Nights / 3 Days | XTSY",
+   "titleLen": 59,
    "desc": "Immerse in the Scotland of East during crisp winter months — explore colonial heritage, vibrant markets, and traditional Khasi culture.",
    "descLen": 135,
    "canonical": "https://xtsy.one/tours/shillong-winter-cultural-sojourn",
@@ -21429,7 +22184,7 @@
  {
   "url": "/tours/solo-female-traveller-ne-cultural-trail",
   "status": 200,
-  "words": 896,
+  "words": 920,
   "findings": [],
   "seo": {
    "title": "Solo Female Traveller — NE Cultural Trail — 5 Days | XTSY",
@@ -21472,10 +22227,10 @@
  {
   "url": "/tours/tawang-monastery-exploration",
   "status": 200,
-  "words": 1281,
+  "words": 1305,
   "findings": [],
   "seo": {
-   "title": "Tawang Monastery Exploration — 6 Days from ₹33,999 | XTSY",
+   "title": "Tawang Monastery Exploration — 6 Days from ₹38,999 | XTSY",
    "titleLen": 57,
    "desc": "Discover the spiritual heart of Arunachal Pradesh — ancient monasteries, Bumla Pass at the India-China border, Sela Pass at 13,700 ft, and Monpa tribal",
    "descLen": 151,
@@ -21516,13 +22271,13 @@
  {
   "url": "/tours/thekkady-wildlife-spice-winter",
   "status": 200,
-  "words": 919,
+  "words": 912,
   "findings": [],
   "seo": {
-   "title": "Thekkady Wildlife & Spice Winter — 3 Days | XTSY",
-   "titleLen": 48,
-   "desc": "Periyar tiger reserve safaris and aromatic winter spice plantations — ideal season for wildlife and harvest tours.",
-   "descLen": 114,
+   "title": "Thekkady Wildlife & Spice Winter — 3 Days from ₹6,025 | XTSY",
+   "titleLen": 60,
+   "desc": "Three days in Thekkady: Periyar Lake, spice gardens and forest walks in the cardamom hills. Boat rides and guided walks are booked for you and paid for",
+   "descLen": 151,
    "canonical": "https://xtsy.one/tours/thekkady-wildlife-spice-winter",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -21548,9 +22303,53 @@
     "Answer",
     "WebPage"
    ],
+   "faqSchemaQuestions": 2,
+   "questionHeadings": 4,
+   "firstParagraphWords": 5,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/tiruvannamalai-kanchipuram-mahabalipuram",
+  "status": 200,
+  "words": 1017,
+  "findings": [],
+  "seo": {
+   "title": "Tiruvannamalai, Kanchipuram & Mahabalipuram — 4 Days | XTSY",
+   "titleLen": 59,
+   "desc": "Four days from Chennai: the rock-cut monuments of Mahabalipuram, Kanchipuram’s great temples and silk looms, and Tiruvannamalai with its walk around",
+   "descLen": 148,
+   "canonical": "https://xtsy.one/tours/tiruvannamalai-kanchipuram-mahabalipuram",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Tiruvannamalai, Kanchipuram & Mahabalipuram"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
    "faqSchemaQuestions": 5,
    "questionHeadings": 7,
-   "firstParagraphWords": 5,
+   "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -21560,7 +22359,7 @@
  {
   "url": "/tours/tri-nation-himalayan-motorbike-expedition",
   "status": 200,
-  "words": 1525,
+  "words": 1529,
   "findings": [],
   "seo": {
    "title": "Tri-Nation Himalayan Motorbike Expedition | XTSY Tours",
@@ -21602,9 +22401,53 @@
   "info": []
  },
  {
+  "url": "/tours/trichy-thanjavur-velankanni",
+  "status": 200,
+  "words": 990,
+  "findings": [],
+  "seo": {
+   "title": "Trichy, Thanjavur & Velankanni — 4 Days from ₹8,500 | XTSY",
+   "titleLen": 58,
+   "desc": "River-delta temples and a coastal shrine: Srirangam and the Rockfort at Trichy, Thanjavur’s Big Temple, then the Basilica of Our Lady at Velankanni and Nagore",
+   "descLen": 158,
+   "canonical": "https://xtsy.one/tours/trichy-thanjavur-velankanni",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Trichy, Thanjavur & Velankanni"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "Offer",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
+   "firstParagraphWords": 12,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
   "url": "/tours/varkala-cliffs-kovalam-trivandrum",
   "status": 200,
-  "words": 939,
+  "words": 976,
   "findings": [],
   "seo": {
    "title": "Varkala Cliffs, Kovalam & Trivandrum — 4 Days | XTSY",
@@ -21629,14 +22472,15 @@
     "TouristTrip",
     "ItemList",
     "ListItem",
+    "Offer",
     "BreadcrumbList",
     "FAQPage",
     "Question",
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
    "firstParagraphWords": 12,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -21647,17 +22491,60 @@
  {
   "url": "/tours/wari-chora-hidden-gem-of-meghalaya",
   "status": 200,
-  "words": 1095,
+  "words": 1129,
   "findings": [],
   "seo": {
    "title": "Wari Chora — Hidden Gem of Meghalaya — 3 Days | XTSY",
    "titleLen": 52,
-   "desc": "An adrenaline-fueled expedition through Meghalaya's most remote terrain. Trek through untamed forests, rappel down pristine waterfalls, and experience extreme",
-   "descLen": 158,
+   "desc": "Two nights in Baghmara and a full day at Wari Chora in the Garo Hills: a jungle trek with a local guide and a wooden boat ride through the emerald canyon.",
+   "descLen": 154,
    "canonical": "https://xtsy.one/tours/wari-chora-hidden-gem-of-meghalaya",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
     "Wari Chora — Hidden Gem of Meghalaya"
+   ],
+   "ogImage": true,
+   "imgs": 15,
+   "imgsNoAlt": 0
+  },
+  "aeo": {
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "PostalAddress",
+    "ContactPoint",
+    "TouristTrip",
+    "ItemList",
+    "ListItem",
+    "BreadcrumbList",
+    "FAQPage",
+    "Question",
+    "Answer",
+    "WebPage"
+   ],
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 8,
+   "firstParagraphWords": 2,
+   "mentionsBrand": true,
+   "mentionsLocation": true,
+   "updatedDate": false
+  },
+  "info": []
+ },
+ {
+  "url": "/tours/wayanad-hills-kozhikode-coast",
+  "status": 200,
+  "words": 963,
+  "findings": [],
+  "seo": {
+   "title": "Wayanad Hills & Kozhikode Coast — 4 Days from ₹8,450 | XTSY",
+   "titleLen": 59,
+   "desc": "North Kerala’s green plateau and its old spice port: Kozhikode beach and food streets, the hairpin climb to Wayanad, Pookode Lake, Banasura Sagar Dam and the",
+   "descLen": 157,
+   "canonical": "https://xtsy.one/tours/wayanad-hills-kozhikode-coast",
+   "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
+   "h1": [
+    "Wayanad Hills & Kozhikode Coast"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -21679,9 +22566,9 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 6,
-   "questionHeadings": 8,
-   "firstParagraphWords": 2,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 6,
+   "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": false
@@ -21691,7 +22578,7 @@
  {
   "url": "/tours/xtsy-rentals",
   "status": 200,
-  "words": 1007,
+  "words": 1025,
   "findings": [
    {
     "rule": "seo:description > 160 chars",
@@ -21729,7 +22616,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 10,
+   "faqSchemaQuestions": 11,
    "questionHeadings": 8,
    "firstParagraphWords": 83,
    "mentionsBrand": true,
@@ -21741,7 +22628,7 @@
  {
   "url": "/tours/xtsy-solo-traveller-pass-meghalaya",
   "status": 200,
-  "words": 1111,
+  "words": 1141,
   "findings": [],
   "seo": {
    "title": "XTSY Solo Traveller Pass — Meghalaya — 5 Days | XTSY",
