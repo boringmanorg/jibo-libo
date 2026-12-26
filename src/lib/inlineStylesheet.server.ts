@@ -16,6 +16,7 @@ import { guideTopicPhoto } from '@/data/guideTopicPhotos';
 import { guidesPayload } from '@/lib/seo/guidePageData';
 import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
 import { pruneCss } from './cssPrune';
+import { heroFirst } from './pageCache';
 // Source text of the parts that appear only after the page starts up (never in the server HTML):
 // their class names are kept in the first-paint styles so they never show unstyled.
 import consentSrc from '../components/consent/ConsentModal.tsx?raw';
@@ -103,7 +104,16 @@ export function withInlineStylesheet(response: Response, css = appCssText, extra
     const m = LINK.exec(head);
     if (!m) return html;
     const sheet = prune ? pruneCss(css, html, ALWAYS_KEEP) : css;
-    return head.slice(0, m.index) + extraHead + deferredLink(m[1] ?? '', m[2] ?? '') + head.slice(m.index + m[0].length) + inlineStyle(sheet) + ENABLE_AFTER_LOAD + html.slice(end);
+    const before = head.slice(0, m.index);
+    const after = head.slice(m.index + m[0].length);
+    const tail = inlineStyle(sheet) + ENABLE_AFTER_LOAD + html.slice(end);
+    // Streamed pages: the body is not here yet, so only the order the page came with.
+    if (!prune) return before + extraHead + deferredLink(m[1] ?? '', m[2] ?? '') + after + tail;
+    const first = heroFirst(before + deferredLink(m[1] ?? '', m[2] ?? '') + after, html, extraHead !== '');
+    // After the viewport tag: the photo's size is chosen from the viewport.
+    const at = /<meta name="viewport"[^>]*>/i.exec(first.head);
+    const cut = at ? at.index + at[0].length : m.index;
+    return first.head.slice(0, cut) + extraHead + first.tags + first.head.slice(cut) + tail;
   };
   const body = response.body.pipeThrough(new TransformStream<Uint8Array, Uint8Array>({
     transform(chunk, controller) {

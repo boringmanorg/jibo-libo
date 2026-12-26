@@ -1,4 +1,4 @@
-"""Writes an AVIF next to every responsive WebP in public/img/o and public/img/px.
+"""Writes an AVIF next to every responsive WebP in public/img/{o,px,sp,pl}.
 
 <Photo> serves them through <picture> (AVIF first, WebP fallback) — about a third fewer bytes
 for the same picture. Re-run after adding images:  python3 scripts/images/make-avif.py
@@ -29,7 +29,7 @@ def convert(path):
     os.replace(tmp, out)
     return 1
 
-files = [os.path.join(d, f) for d in ('public/img/o', 'public/img/px') for f in sorted(os.listdir(d)) if f.endswith('.webp')]
+files = [os.path.join(d, f) for d in ('public/img/o', 'public/img/px', 'public/img/sp', 'public/img/pl') for f in sorted(os.listdir(d)) if f.endswith('.webp')]
 with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as ex:
     made = sum(ex.map(convert, files))
 print(f'{made} AVIF files written ({len(files)} WebP checked)')

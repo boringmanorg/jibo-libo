@@ -5,34 +5,23 @@
 //     React/TanStack dedupe, error logger plugins, and sandbox detection (port/host/strictPort).
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { prerenderPaths } from "./scripts/prerenderPages";
 
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
-    // Top public pages are identical for every visitor; build them once at publish
-    // so visitors skip the server render wait. Never list personalised/private pages.
-    pages: [
-      "/", "/stays/experience-by-xtsy", "/tours", "/stays/workation", "/tours/destination-wedding-shillong",
-      "/stays/best-hostel-in-shillong", "/tours/xtsy-rentals", "/tours/meghalaya-tour-packages", "/guides", "/about/faq",
-      // Most visited pages that were still rendered per visit (visitor data, 1–8 Dec 2026). Each was
-      // checked to answer 200 and render the same on repeat; add only pages with no dates or
-      // availability in their content, and never a page that redirects (it fails the publish).
-      "/stays", "/tab-bistro", "/tours/4x4-expedition-meghalaya", "/stays/campsite-dawki", "/stays/female-travellers",
-      "/about", "/about/contact", "/destinations/arunachal-pradesh", "/destinations/nagaland", "/destinations/mizoram/reiek",
-      "/guides/wedding-catering-services-shillong", "/guides/meghalaya-in-april", "/guides/guwahati-to-tezpur",
-      "/guides/solo-travel-hostel-shillong", "/guides/meghalaya-honeymoon-package", "/guides/luxury-resorts-for-couples-shillong",
-      "/guides/cafes-in-shillong", "/guides/meghalaya-monsoon-travel-guide", "/guides/things-to-do-in-meghalaya",
-      "/guides/meghalaya-itinerary", "/guides/how-to-reach-shillong", "/guides/stay-near-iim-shillong",
-      "/guides/best-restaurants-shillong", "/guides/waterfalls-in-meghalaya", "/guides/pre-wedding-shoot-meghalaya",
-      "/guides/budget-trip-meghalaya", "/guides/shillong-dormitory", "/guides/elephant-falls-shillong",
-    ].map((path) => ({ path, prerender: { outputPath: path === "/" ? "/index.html" : `${path}/index.html` } })),
+    // Every public page is identical for every visitor, so all of them are built once at publish
+    // and visitors skip the server render wait (list and exceptions: scripts/prerenderPages.ts).
+    pages: prerenderPaths().map((path) => ({ path, prerender: { outputPath: path === "/" ? "/index.html" : `${path}/index.html` } })),
     // crawlLinks: false — build ONLY the pages above. Crawling wrote ~660 static pages that
     // Cloudflare serves ahead of src/server.ts, and one broken link failed every publish.
+    // failOnError: false, maxRedirects: 0 — a page that errors or forwards is left to the server
+    // instead of failing the publish or saving another page's words under its address.
     // Not in CI's node-server build: its prerender preview cannot call that server bundle
     // ("server.fetch is not a function") and the job hangs until timeout.
-    prerender: { enabled: process.env.NITRO_PRESET !== "node-server", autoStaticPathsDiscovery: false, crawlLinks: false },
+    prerender: { enabled: process.env.NITRO_PRESET !== "node-server", autoStaticPathsDiscovery: false, crawlLinks: false, failOnError: false, retryCount: 1, maxRedirects: 0 },
   },
   // CI only: hidden source maps so the bundle report can attribute bytes to modules.
   // Normal (Lovable) builds are unchanged.
@@ -61,6 +50,8 @@ export default defineConfig({
       sourcemap: process.env.ANALYZE_BUNDLE === "1" ? "hidden" : false,
     },
     // Unique per build: the server page cache keys on it, so a new publish never serves old pages.
-    define: { __XTSY_BUILD_ID__: JSON.stringify(Date.now().toString(36)) },
+    // The year in titles is fixed at publish too: a pre-built page and the visitor's browser must
+    // agree on it, or pages built in December would clash with themselves on 1 January.
+    define: { __XTSY_BUILD_ID__: JSON.stringify(Date.now().toString(36)), __XTSY_BUILD_YEAR__: JSON.stringify(new Date().getUTCFullYear()) },
   },
 });

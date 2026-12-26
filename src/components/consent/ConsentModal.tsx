@@ -85,20 +85,25 @@ export function ConsentModal() {
           </div>
         )}
         <div className="flex flex-col gap-2 md:flex-row md:items-center md:gap-6">
-          <p className="m-0 flex-1 text-[13px] leading-snug sm:text-[14px]">
-            We use necessary cookies to run the site. With your permission, we also use cookies for analytics, ads and personalisation.{' '}
-            <a href="/about/privacy-policy" className="font-bold text-xt-crimson underline">Privacy Policy</a>
-            {' · '}
+          {/* Two short lines, not one large paragraph: on pages with little text the notice was the
+              largest thing on a phone's first screen, so Google timed the page by this late notice. */}
+          <div className="flex-1 text-[13px] leading-snug sm:text-[14px]">
+            <p className="m-0">We use necessary cookies to run the site.</p>
+            <p className="m-0">With your permission, we also use cookies for analytics, ads and personalisation.</p>
+            <div className="-mb-3 -mt-2 flex items-center gap-2">
+            <a href="/about/privacy-policy" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline">Privacy Policy</a>
+            <span aria-hidden="true">·</span>
             <Button
               type="button"
               aria-expanded={showSettings}
               onClick={() => setShowSettings((v) => !v)}
               variant="ghost"
-              className="inline-flex min-h-12 items-center bg-transparent font-bold text-xt-ink underline underline-offset-2 hover:bg-transparent hover:text-xt-crimson"
+              className="inline-flex min-h-12 items-center bg-transparent px-0 font-bold text-xt-ink underline underline-offset-2 hover:bg-transparent hover:text-xt-crimson"
             >
               {showSettings ? 'Hide settings' : 'Settings'}
             </Button>
-          </p>
+            </div>
+          </div>
           <div className="flex flex-wrap gap-2">
             {showSettings ? (
               <Button type="button" onClick={() => saveConsent({ analytics, marketing, personalization })} className={`${btn} bg-xt-crimson text-primary-foreground hover:bg-xt-crimson-dark`}>

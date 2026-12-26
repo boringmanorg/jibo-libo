@@ -35,7 +35,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: `A pine-forest hostel in New Shillong Township, ${GOOGLE_RATING.value}★ from ${GOOGLE_RATING.count} Google reviews: dorms, private rooms, a glass suite, a nightly bonfire and TAB Bistro on site.`,
   },
   '/guides/private-rooms-in-shillong': {
-    title: 'Private Rooms in Shillong for Families & Couples, in the Pines',
+    title: 'Private Rooms in Shillong for Families & Couples | XTSY',
     description: 'King and triple rooms with mountain views in New Shillong Township, TAB Bistro on site and a bonfire every night. Quieter than Police Bazar, 12 km away.',
   },
   // 21 Dec 2026: "dormitory in shillong" 170 impressions at position 10, 0 clicks. Show the price
@@ -177,7 +177,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: 'A river island with sandy banks in the West Khasi Hills, about 4 hours from Shillong, best from November to March. How to reach and what to see.',
   },
   '/destinations/meghalaya/shillong/mawphlang-sacred-forest': {
-    title: 'Mawphlang Sacred Forest: Guarded by Khasi Custom for Centuries',
+    title: 'Mawphlang Sacred Forest: Protected by Khasi Custom',
     description: 'An ancient sacred grove protected by Khasi tradition for centuries, rich in rare plants. Open year-round, misty and green in the monsoon. How to visit.',
   },
   '/destinations/meghalaya/tura/balpakram-national-park': {

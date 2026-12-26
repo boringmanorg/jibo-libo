@@ -309,10 +309,12 @@ export function SplitFeature({ media, children, reverse, className, style }: { m
 export function Breadcrumbs({ items }: { items: { label: string; to?: string }[] }) {
   return (
     <nav aria-label="Breadcrumb" className={cn(PAD, 'pt-5 text-[13px] font-bold text-xt-mute')}>
-      <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
+      {/* One line on phones: a long page name is cut with "…" (the heading below repeats it). Wrapping
+          here moved the whole page when the brand font arrived. */}
+      <ol className="m-0 flex list-none items-center gap-1.5 overflow-hidden p-0 sm:flex-wrap">
         {items.map((it, i) => (
-          <li key={it.label} className="flex items-center gap-1.5">
-            {it.to ? <Link to={it.to} className="inline-block py-2 hover:text-xt-crimson">{it.label}</Link> : <span aria-current="page" className="text-xt-ink">{it.label}</span>}
+          <li key={it.label} className={cn('flex items-center gap-1.5', i === items.length - 1 ? 'min-w-0' : 'shrink-0')}>
+            {it.to ? <Link to={it.to} className="inline-flex items-center py-2 hover:text-xt-crimson">{it.label}</Link> : <span aria-current="page" className="truncate py-2 text-xt-ink">{it.label}</span>}
             {i < items.length - 1 && <span aria-hidden="true">/</span>}
           </li>
         ))}
