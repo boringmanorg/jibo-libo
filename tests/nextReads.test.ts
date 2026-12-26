@@ -22,7 +22,7 @@ describe('answers people search for', () => {
   const facts = (slug: string) => quickFactsFor(meghalayaDestinations.find((d) => d.slug === slug)!)!;
   const said = (slug: string) => facts(slug).faqs.map((f) => `${f.q} ${f.a}`).join(' ');
   it('cover distance, timings, fee and village on the most-seen places', () => {
-    expect(said('umiam-lake')).toMatch(/How far is Umiam Lake from Shillong\? 15–17 km/);
+    expect(said('umiam-lake')).toMatch(/How far is Umiam Lake from Shillong\? About 15 km/);
     expect(said('shillong-peak')).toMatch(/closed on Wednesdays/);
     expect(said('mawthadraishan-peak')).toMatch(/Nongshillong/);
     expect(facts('mawthadraishan-peak').inShort).toMatch(/^Mawthadraishan Peak is 1,924\.5 m \(6,314 ft\) high\./);

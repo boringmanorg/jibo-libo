@@ -70,7 +70,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/destinations/meghalaya/shillong/shillong-peak': {
     title: 'Shillong Peak: Timings, Entry Fee & Wednesday Closing',
-    description: 'Shillong Peak (1,965 m) is 10 km from the city, open about 9 AM to 3:30 PM and closed on Wednesdays. Carry photo ID; private cars are not allowed to the top.',
+    description: 'Shillong Peak (1,965 m) is 10 km from the city, open 9 AM to 3:30 PM and closed on Wednesdays. Carry photo ID; private cars are not allowed to the top.',
   },
   '/destinations/meghalaya/jowai/tyrshi-falls': {
     title: 'Tyrshi Falls: 5 km From Jowai, How to Reach & Best Time',
@@ -90,7 +90,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/destinations/meghalaya/shillong/elephant-falls': {
     title: 'Elephant Falls: 12 km From Shillong, Entry Fee & Timings',
-    description: 'Elephant Falls is 12 km (30–40 minutes) from Police Bazar, Shillong. Entry about ₹20–30, open in daylight; 15–20 minutes down the steps to all three tiers.',
+    description: 'Elephant Falls is 12 km (30–40 minutes) from Police Bazar, Shillong. Entry ₹20, 10 AM to 6 PM; allow 15–20 minutes down the steps to all three tiers.',
   },
   '/destinations/meghalaya/cherrapunji/nohkalikai-falls': {
     title: 'Nohkalikai Falls: India’s Tallest Plunge Waterfall (340 m)',
@@ -98,7 +98,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/destinations/meghalaya/shillong/umiam-lake': {
     title: 'Umiam Lake: 15 km From Shillong, Boating & Timings',
-    description: 'Umiam Lake (Barapani) is 15–17 km from Shillong, about 40 minutes on the Guwahati road. Boating from about 9 AM to 5 PM; go 6–8 AM for mist and quiet views.',
+    description: 'Umiam Lake (Barapani) is about 15 km from Shillong, about 40 minutes on the Guwahati road. Boating from about 9 AM to 5 PM; go 6–8 AM for mist and quiet views.',
   },
   '/destinations/meghalaya/cherrapunji/kynrem-falls': {
     title: 'Kynrem Falls: 305 m in 3 Tiers, Free to View From the Road',
