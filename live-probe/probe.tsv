@@ -1,76 +1,49 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link	etag	last-modified	location
-/	1	200	0.066986	0.071462	41284	no-cache, must-revalidate, max-age=0			cloudflare					
-/	2	200	0.148894	0.155047	41305	no-cache, must-revalidate, max-age=0			cloudflare					
-/	3	200	0.092521	0.097852	41290	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours	1	200	0.062764	0.069928	44504	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours	2	200	0.099197	0.105514	44520	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours	3	200	0.061890	0.067664	44371	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/cafes-in-shillong	1	200	0.339986	0.346752	32856	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/cafes-in-shillong	2	200	0.059716	0.062956	32905	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/cafes-in-shillong	3	200	0.083827	0.087729	32854	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/2-day-shillong-itinerary	1	200	0.306673	0.311626	33372	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/2-day-shillong-itinerary	2	200	0.099715	0.105743	33381	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/2-day-shillong-itinerary	3	200	0.074583	0.077815	33534	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/assam/majuli	1	200	0.386279	0.391009	24626	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/assam/majuli	2	200	0.077327	0.079910	24610	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/assam/majuli	3	200	0.100623	0.103263	24611	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/guwahati-to-ziro	1	200	0.323816	0.327745	35737	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/guwahati-to-ziro	2	200	0.083563	0.087623	35747	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/guwahati-to-ziro	3	200	0.073986	0.077478	35567	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/meghalaya/dawki	1	200	0.310441	0.313021	26070	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/meghalaya/dawki	2	200	0.069549	0.072194	26006	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/meghalaya/dawki	3	200	0.062548	0.065354	26107	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/meghalaya/mawsynram/krem-puri	1	200	0.436564	0.439662	28587	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/meghalaya/mawsynram/krem-puri	2	200	0.061586	0.064375	28723	no-cache, must-revalidate, max-age=0			cloudflare					
-/destinations/meghalaya/mawsynram/krem-puri	3	200	0.083670	0.086837	28736	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/meghalaya-photo-gallery	1	200	0.418572	0.423833	26117	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/meghalaya-photo-gallery	2	200	0.071601	0.074259	26112	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/meghalaya-photo-gallery	3	200	0.066929	0.069602	26092	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-meghalaya	1	200	0.361917	0.366952	29438	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-meghalaya	2	200	0.054196	0.057665	29359	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-meghalaya	3	200	0.086586	0.091820	29430	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-nongjrong	1	200	0.472712	0.474058	29026	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-nongjrong	2	200	0.064107	0.067034	29015	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-nongjrong	3	200	0.056779	0.060594	29088	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-dawki	1	200	0.345986	0.350119	29430	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-dawki	2	200	0.064346	0.067506	29356	no-cache, must-revalidate, max-age=0			cloudflare					
-/tours/destination-wedding-dawki	3	200	0.068130	0.073404	29417	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/shillong-stay-tonight	1	200	0.735450	0.740588	31633	public, max-age=0, must-revalidate			cloudflare	MISS	</img/o/xtsy-hostel-front-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-hostel-front-4			
-/guides/shillong-stay-tonight	2	200	1.060476	1.067025	31653	public, max-age=0, must-revalidate			cloudflare	MISS	</img/o/xtsy-hostel-front-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-hostel-front-4			
-/guides/shillong-stay-tonight	3	200	0.107875	0.114022	31662	public, max-age=0, must-revalidate			cloudflare	HIT	</img/o/xtsy-hostel-front-1280.avif>; rel=preload; as=image; fetchpriority=high; imagesrcset="/img/o/xtsy-hostel-front-4			
-/book	1	302	0.072694	0.072758	0	no-store, max-age=0			cloudflare					https://xtsy-travellers-hostel.zimmerstack.site/
-/book	2	302	0.067307	0.067367	0	no-store, max-age=0			cloudflare					https://xtsy-travellers-hostel.zimmerstack.site/
-/book	3	302	0.466945	0.467019	0	no-store, max-age=0			cloudflare					https://xtsy-travellers-hostel.zimmerstack.site/
-https://www.xtsy.one/tours	1	301	0.284117	0.284183	0	no-cache			cloudflare					https://xtsy.one/tours
-https://www.xtsy.one/tours	2	301	0.034042	0.034105	0	no-cache			cloudflare					https://xtsy.one/tours
-https://www.xtsy.one/tours	3	301	0.036120	0.036181	0	no-cache			cloudflare					https://xtsy.one/tours
-/sitemap.xml	1	200	0.304276	0.304360	243				cloudflare			W/"vY918ax52z6XMcURMte3IQ"		
-/sitemap.xml	2	200	0.061066	0.061137	243				cloudflare			W/"vY918ax52z6XMcURMte3IQ"		
-/sitemap.xml	3	200	0.070247	0.070319	243				cloudflare			W/"vY918ax52z6XMcURMte3IQ"		
-/robots.txt	1	200	0.074175	0.074247	647				cloudflare			W/"uK0D8kb_N80OblKxnyNitA"		
-/robots.txt	2	200	0.078394	0.078461	647				cloudflare			W/"uK0D8kb_N80OblKxnyNitA"		
-/robots.txt	3	200	0.066833	0.066902	647				cloudflare			W/"uK0D8kb_N80OblKxnyNitA"		
-/assets/styles-BDT3lXY1.css	1	200	0.088383	0.088964	29005	public, max-age=31536000, immutable			cloudflare			W/"9camy4XJu7tzrBljC9Y0zQ"		
-/assets/styles-BDT3lXY1.css	2	200	0.100040	0.100374	29005	public, max-age=31536000, immutable			cloudflare			W/"9camy4XJu7tzrBljC9Y0zQ"		
-/assets/styles-BDT3lXY1.css	3	200	0.096125	0.096381	29005	public, max-age=31536000, immutable			cloudflare			W/"9camy4XJu7tzrBljC9Y0zQ"		
-/assets/index-DLeqBRyq.js	1	200	0.095643	0.100205	124115	public, max-age=31536000, immutable			cloudflare			W/"ureksGp90_xdgGgSg82zjg"		
-/assets/index-DLeqBRyq.js	2	200	0.309439	0.316313	124093	public, max-age=31536000, immutable			cloudflare			W/"ureksGp90_xdgGgSg82zjg"		
-/assets/index-DLeqBRyq.js	3	200	0.135642	0.138244	124115	public, max-age=31536000, immutable			cloudflare			W/"ureksGp90_xdgGgSg82zjg"		
-/assets/manrope-latin-DHIcAJRg.woff2	1	200	0.038696	0.039004	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/assets/manrope-latin-DHIcAJRg.woff2	2	200	0.057077	0.057456	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/assets/manrope-latin-DHIcAJRg.woff2	3	200	0.057585	0.058053	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/assets/manrope-latin-ext-Ch3YOpNY.woff2	1	200	0.084698	0.084875	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
-/assets/manrope-latin-ext-Ch3YOpNY.woff2	2	200	0.067822	0.067941	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
-/assets/manrope-latin-ext-Ch3YOpNY.woff2	3	200	0.061143	0.061410	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
-/assets/staatliches-latin-CssKf2bH.woff2	1	200	0.074191	0.074443	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
-/assets/staatliches-latin-CssKf2bH.woff2	2	200	0.075309	0.075866	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
-/assets/staatliches-latin-CssKf2bH.woff2	3	200	0.077397	0.077654	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
-/img/o/xtsy-hostel-front-portrait-828.avif	1	200	0.101658	0.101993	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
-/img/o/xtsy-hostel-front-portrait-828.avif	2	200	0.069542	0.081088	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
-/img/o/xtsy-hostel-front-portrait-828.avif	3	200	0.137326	0.137620	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
-/img/pl/vx-dawki-828.webp	1	200	0.113445	0.121174	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
-/img/pl/vx-dawki-828.webp	2	200	0.083017	0.085644	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
-/img/pl/vx-dawki-828.webp	3	200	0.093118	0.095016	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
-/fonts/manrope-latin.woff2	1	200	0.107532	0.107869	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/fonts/manrope-latin.woff2	2	200	0.049961	0.050684	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/fonts/manrope-latin.woff2	3	200	0.082164	0.082462	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/	1	200	0.091047	0.095893	41275	no-cache, must-revalidate, max-age=0			cloudflare					
+/	2	200	0.086161	0.091519	41295	no-cache, must-revalidate, max-age=0			cloudflare					
+/	3	200	0.099028	0.105832	41311	no-cache, must-revalidate, max-age=0			cloudflare					
+/tours	1	200	0.402132	0.408756	44554	no-cache, must-revalidate, max-age=0			cloudflare					
+/tours	2	200	0.099179	0.106142	44559	no-cache, must-revalidate, max-age=0			cloudflare					
+/tours	3	200	0.076143	0.082652	44450	no-cache, must-revalidate, max-age=0			cloudflare					
+/robots.txt	1	200	0.130888	0.131014	845				cloudflare			W/"xsWcJIPu-wmjrSwAY2aEyg"		
+/robots.txt	2	200	0.090332	0.090424	845				cloudflare			W/"xsWcJIPu-wmjrSwAY2aEyg"		
+/robots.txt	3	200	0.107360	0.107455	845				cloudflare			W/"xsWcJIPu-wmjrSwAY2aEyg"		
+/llms-full.txt	1	200	0.360313	0.360432	8516				cloudflare			W/"4W9ZhzlCi1eBL_4QQMw8rg"		
+/llms-full.txt	2	200	0.075018	0.075202	8516				cloudflare			W/"4W9ZhzlCi1eBL_4QQMw8rg"		
+/llms-full.txt	3	200	0.083741	0.083950	8516				cloudflare			W/"4W9ZhzlCi1eBL_4QQMw8rg"		
+/sitemap_index.xml	1	200	0.093157	0.093261	243				cloudflare			W/"vY918ax52z6XMcURMte3IQ"		
+/sitemap_index.xml	2	200	0.083443	0.083533	243				cloudflare			W/"vY918ax52z6XMcURMte3IQ"		
+/sitemap_index.xml	3	200	0.056110	0.056196	243				cloudflare			W/"vY918ax52z6XMcURMte3IQ"		
+/destinations/meghalaya/jowai/tyrshi-falls	1	200	0.323554	0.327004	29119	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/jowai/tyrshi-falls	2	200	0.083688	0.089487	29114	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/jowai/tyrshi-falls	3	200	0.078007	0.082783	29143	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/cherrapunji/eco-park-sohra	1	200	0.328664	0.331896	30080	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/cherrapunji/eco-park-sohra	2	200	0.062324	0.067409	30087	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/cherrapunji/eco-park-sohra	3	200	0.065830	0.069504	30062	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/nongstoin/jakrem-hot-springs	1	200	0.416201	0.419812	29016	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/nongstoin/jakrem-hot-springs	2	200	0.088803	0.092862	28981	no-cache, must-revalidate, max-age=0			cloudflare					
+/destinations/meghalaya/nongstoin/jakrem-hot-springs	3	200	0.046786	0.050872	29032	no-cache, must-revalidate, max-age=0			cloudflare					
+/assets/styles-BDT3lXY1.css	1	200	0.059284	0.060210	29005	public, max-age=31536000, immutable			cloudflare			W/"9camy4XJu7tzrBljC9Y0zQ"		
+/assets/styles-BDT3lXY1.css	2	200	0.087550	0.088396	29005	public, max-age=31536000, immutable			cloudflare			W/"9camy4XJu7tzrBljC9Y0zQ"		
+/assets/styles-BDT3lXY1.css	3	200	0.073571	0.074269	29005	public, max-age=31536000, immutable			cloudflare			W/"9camy4XJu7tzrBljC9Y0zQ"		
+/assets/index-BHHzYRsr.js	1	200	0.364011	0.375870	124642	public, max-age=31536000, immutable			cloudflare			W/"aeI5rbKuY9OOe2Xscad65A"		
+/assets/index-BHHzYRsr.js	2	200	0.105229	0.118299	124615	public, max-age=31536000, immutable			cloudflare			W/"aeI5rbKuY9OOe2Xscad65A"		
+/assets/index-BHHzYRsr.js	3	200	0.073217	0.085261	124684	public, max-age=31536000, immutable			cloudflare			W/"aeI5rbKuY9OOe2Xscad65A"		
+/assets/manrope-latin-DHIcAJRg.woff2	1	200	0.075778	0.076578	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/assets/manrope-latin-DHIcAJRg.woff2	2	200	0.069466	0.070113	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/assets/manrope-latin-DHIcAJRg.woff2	3	200	0.075989	0.076715	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/assets/manrope-latin-ext-Ch3YOpNY.woff2	1	200	0.065032	0.065286	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
+/assets/manrope-latin-ext-Ch3YOpNY.woff2	2	200	0.047164	0.047563	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
+/assets/manrope-latin-ext-Ch3YOpNY.woff2	3	200	0.069693	0.070733	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
+/assets/staatliches-latin-CssKf2bH.woff2	1	200	0.074619	0.075015	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
+/assets/staatliches-latin-CssKf2bH.woff2	2	200	0.063018	0.063390	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
+/assets/staatliches-latin-CssKf2bH.woff2	3	200	0.079987	0.080213	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
+/img/o/xtsy-hostel-front-portrait-828.avif	1	200	0.113046	0.113633	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
+/img/o/xtsy-hostel-front-portrait-828.avif	2	200	0.066116	0.066665	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
+/img/o/xtsy-hostel-front-portrait-828.avif	3	200	0.052205	0.053360	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
+/img/pl/vx-dawki-828.webp	1	200	0.138010	0.145494	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
+/img/pl/vx-dawki-828.webp	2	200	0.063908	0.071385	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
+/img/pl/vx-dawki-828.webp	3	200	0.071425	0.078116	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
+/fonts/manrope-latin.woff2	1	200	0.066836	0.067777	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/fonts/manrope-latin.woff2	2	200	0.059602	0.060631	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/fonts/manrope-latin.woff2	3	200	0.074073	0.074576	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
