@@ -2,11 +2,11 @@
  {
   "route": "/",
   "status": 200,
-  "wallMs": 9276,
+  "wallMs": 9290,
   "ttfb": 156,
-  "fcp": 612,
+  "fcp": 624,
   "lcp": {
-   "t": 968,
+   "t": 1000,
    "size": 85410,
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -15,7 +15,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 612,
+    "t": 624,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -23,7 +23,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 968,
+    "t": 1000,
     "size": 85410,
     "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -134,11 +134,11 @@
  {
   "route": "/best-hostel-in-shillong",
   "status": 200,
-  "wallMs": 9152,
-  "ttfb": 308,
-  "fcp": 704,
+  "wallMs": 9188,
+  "ttfb": 314,
+  "fcp": 716,
   "lcp": {
-   "t": 704,
+   "t": 716,
    "size": 106602,
    "url": "",
    "tag": "P",
@@ -147,7 +147,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 704,
+    "t": 716,
     "size": 106602,
     "url": "",
     "tag": "P",
@@ -258,8 +258,8 @@
  {
   "route": "/cheap-hostels-shillong",
   "status": 200,
-  "wallMs": 9147,
-  "ttfb": 308,
+  "wallMs": 9195,
+  "ttfb": 313,
   "fcp": 672,
   "lcp": {
    "t": 672,
@@ -382,11 +382,11 @@
  {
   "route": "/shillong-dormitory",
   "status": 200,
-  "wallMs": 9000,
-  "ttfb": 306,
-  "fcp": 616,
+  "wallMs": 9043,
+  "ttfb": 307,
+  "fcp": 632,
   "lcp": {
-   "t": 616,
+   "t": 632,
    "size": 92364,
    "url": "",
    "tag": "P",
@@ -395,7 +395,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 616,
+    "t": 632,
     "size": 92364,
     "url": "",
     "tag": "P",
@@ -510,11 +510,11 @@
  {
   "route": "/xtsy-270",
   "status": 200,
-  "wallMs": 11241,
+  "wallMs": 11243,
   "ttfb": 308,
-  "fcp": 656,
+  "fcp": 664,
   "lcp": {
-   "t": 656,
+   "t": 664,
    "size": 46170,
    "url": "",
    "tag": "H1",
@@ -523,7 +523,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 656,
+    "t": 664,
     "size": 46170,
     "url": "",
     "tag": "H1",
@@ -535,15 +535,15 @@
   "shifts": [
    {
     "v": 0.006,
-    "t": 1178,
+    "t": 1171,
     "nodes": [
      "#text.",
      "DIV.xt-in xt-d2 flex items-end gap-4",
      "DIV.rounded-2xl bg-xt-paper px-5 py-3 text-[15px] font-extrabold text-xt-ink"
     ],
     "rects": [
-     "14,373 362x78 -> 14,373 362x78",
-     "25,465 342x70 -> 16,465 359x70",
+     "14,374 362x78 -> 14,374 362x78",
+     "25,466 342x70 -> 16,466 359x70",
      "62,610 267x44 -> 59,610 273x44"
     ],
     "text": [
@@ -658,11 +658,11 @@
  {
   "route": "https://xtsy.one/",
   "status": 200,
-  "wallMs": 9820,
-  "ttfb": 173,
-  "fcp": 640,
+  "wallMs": 9824,
+  "ttfb": 194,
+  "fcp": 668,
   "lcp": {
-   "t": 2288,
+   "t": 2300,
    "size": 85410,
    "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -671,7 +671,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 640,
+    "t": 668,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -679,7 +679,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 2288,
+    "t": 2300,
     "size": 85410,
     "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -691,7 +691,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2210,
+    "t": 2243,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",
@@ -714,13 +714,13 @@
   ],
   "requests": 86,
   "byType": {
-   "document": {
-    "n": 1,
-    "kb": 214
-   },
    "image": {
     "n": 12,
     "kb": 93
+   },
+   "document": {
+    "n": 1,
+    "kb": 214
    },
    "script": {
     "n": 65,
