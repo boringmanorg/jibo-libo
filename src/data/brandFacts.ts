@@ -112,7 +112,8 @@ export const GROUP_VENTURES = [
   },
 ] as const;
 
-/** One-sentence brand opener prepended to every programmatic page intro. */
+/** The old one-sentence brand opener. No longer added to page intros (26 Dec 2026): answer engines quote
+ *  that paragraph. Kept so normalizeSEOPage can strip it from any stored copy. */
 export const BRAND_OPENER =
   "Backed by XTSY — Northeast India's NEITA 2025-nominated hospitality brand, running XTSY Travellers Hostel and the country's most romantic couple en-suite, both in New Shillong Township.";
 
@@ -123,7 +124,7 @@ export const PARTNER_NETWORK_NOTE =
 export const whyXTSYSection = (): SEOSection => ({
   heading: 'Why Travellers Pick XTSY',
   content:
-    `XTSY is a Northeast Indian independent hospitality brand — Shillong-born, traveller-built, and having hosted ${HAPPY_GUESTS.display} guests through owned properties, curated tours, weddings, catering and rentals.`,
+    `XTSY is a Northeast Indian independent hospitality brand — Shillong-born, traveller-built, and having hosted ${HAPPY_GUESTS.display} guests through owned properties, curated tours, weddings, catering and rentals. It was nominated for NEITA 2025 and runs XTSY Travellers Hostel and the glass suite Experience by XTSY, both in New Shillong Township.`,
   listItems: [
     "Experience by XTSY — India's Most Romantic Couple En-suite",
     'Rated 4.7★ on Google from 267 reviews',

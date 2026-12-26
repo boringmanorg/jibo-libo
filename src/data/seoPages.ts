@@ -1157,7 +1157,7 @@ const RAW_SEO_PAGES: SEOPageData[] = dedupeBySlug(RAW_SEO_PAGES_WITH_DUPES);
 // clusters that risk Google "doorway page" classification and protects
 // crawl budget. See src/data/seoQualityFilter.ts for the rules.
 import { applySEOOverrides } from './seoPagesOverrides';
-import { BRAND_OPENER, whyXTSYSection } from './brandFacts';
+import { whyXTSYSection } from './brandFacts';
 import { normalizeSEOPage } from './seoNormalize';
 import { excludedFoodListing, removeExcludedCuisine } from './seoServiceCoverage';
 import { isIndexableSEOSlug } from './seoIndexPolicy';
@@ -1200,15 +1200,12 @@ const clampDesc = (desc: string): string => {
 // pages that already mention NEITA/270°/XTSY Ventures keep their
 // intro untouched, and the trust sections are deduped by heading.
 const enforceBrandFacts = (pages: SEOPageData[]): SEOPageData[] => {
-  const introHasBrand = (s: string) => /NEITA|270°|XTSY (ONE )?Ventures/i.test(s);
   const why = whyXTSYSection();
   return pages.map(p => {
-    // Answer first: the page's own answer leads; the brand line follows it.
-    const intro = introHasBrand(p.intro) ? p.intro : `${p.intro} ${BRAND_OPENER}`;
     const existing = new Set(p.sections.map(s => s.heading));
     const extras: SEOSection[] = [];
     if (!existing.has(why.heading)) extras.push(why);
-    return { ...p, title: clampTitle(p.title), metaDescription: clampDesc(p.metaDescription), intro, sections: [...p.sections, ...extras] };
+    return { ...p, title: clampTitle(p.title), metaDescription: clampDesc(p.metaDescription), sections: [...p.sections, ...extras] };
   });
 };
 

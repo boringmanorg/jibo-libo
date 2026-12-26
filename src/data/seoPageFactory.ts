@@ -7,7 +7,7 @@
  */
 
 import type { SEOPageData, SEOPageCategory, SchemaType, SEOSection, SEOFaq } from './seoPages';
-import { BRAND_OPENER, whyXTSYSection } from './brandFacts';
+import { whyXTSYSection } from './brandFacts';
 import { SEO_YEAR } from '@/utils/seoDate';
 import { regionFor } from './destinationGeography';
 import { BOOKING_URL } from '@/data/booking';
@@ -249,10 +249,10 @@ const buildPage = (params: {
   // Phase 2 brand rewrite: prepend the canonical brand opener (only if not
   // already present) and append Why-XTSY + About-Group sections to every
   // programmatic page. Single source of truth: src/data/brandFacts.ts.
-  const introHasBrand = /NEITA|270°|XTSY (ONE )?Ventures/i.test(params.intro);
   // Answer first (owner, 11 Dec 2026): answer engines and snippets quote the first
   // sentence, so the brand line follows the page's own answer instead of leading it.
-  const intro = introHasBrand ? params.intro : `${params.intro} ${BRAND_OPENER}`;
+  // 26 Dec 2026: the brand line moved to the Why-XTSY section, so the quoted answer is only the answer.
+  const intro = params.intro;
   const sections = [...params.sections, whyXTSYSection()];
   return {
     slug: params.slug,

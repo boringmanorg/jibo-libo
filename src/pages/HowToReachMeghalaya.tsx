@@ -1,6 +1,7 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { NextReads } from '@/components/v2/NextReads';
 import { Link } from "@/lib/router-compat";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -198,6 +199,7 @@ export default function HowToReachMeghalaya() {
             <li><Link className="underline" to="/tours/budget-trip-to-meghalaya">Budget trip to Meghalaya</Link></li>
           </ul>
         </section>
+        <NextReads />
       </main>
       <Footer />
     </div>

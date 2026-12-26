@@ -12,6 +12,7 @@ import SiteFooter from './SiteFooter';
 import CtaBand from './CtaBand';
 import { Eyebrow, Photo, PhotoCaption, XtsyMark, waLink } from './primitives';
 import { inr, lowestDormPrice } from './pricing';
+import { NextReads } from './NextReads';
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { useLocation } from '@tanstack/react-router';
@@ -67,7 +68,7 @@ export function PageShell({
   return (
     <div className={cn('xt min-h-screen', action && 'pb-[72px] md:pb-0')}>
       <SiteHeader />
-      <main>{children}<RankedPageQuestions /></main>
+      <main>{children}<RankedPageQuestions /><NextReads /></main>
       {cta !== false && <CtaBand {...(cta || {})} />}
       <SiteFooter />
       {action && <MobileBookBar {...action} />}

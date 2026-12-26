@@ -68,17 +68,37 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     title: 'Dawki River: When Boats Look Like They Float (Best Months)',
     description: 'The Umngot at Dawki is about 80 km (3 hours) from Shillong. The water is clearest November to February and murky in the monsoon. Boating, the bridge and tips.',
   },
+  '/destinations/meghalaya/shillong/shillong-peak': {
+    title: 'Shillong Peak: Timings, Entry Fee & Wednesday Closing',
+    description: 'Shillong Peak (1,965 m) is 10 km from the city, open about 9 AM to 3:30 PM and closed on Wednesdays. Carry photo ID; private cars are not allowed to the top.',
+  },
+  '/destinations/meghalaya/jowai/tyrshi-falls': {
+    title: 'Tyrshi Falls: 5 km From Jowai, How to Reach & Best Time',
+    description: 'Tyrshi Falls is 5–8 km from Jowai and 60–65 km from Shillong. A short walk past paddy fields and an arch bridge, no ticket reported, and the best months.',
+  },
+  '/guides/meghalaya-permit-for-tourists': {
+    title: 'Is a Permit or ILP Required for Meghalaya? No (2026)',
+    description: 'No Inner Line Permit is needed to visit Meghalaya. Indians need a photo ID; foreign visitors need a passport and Indian visa. What else to register for.',
+  },
+  '/guides/scooty-rental-shillong': {
+    title: 'Scooty Rent in Shillong: ₹700 a Day, ₹1,200 for 2 Days',
+    description: 'Rent a TVS NTorq 125 scooty in Shillong for ₹700 a day or ₹1,200 for 2 days. Licence and ID needed. Send your dates on WhatsApp to check availability.',
+  },
+  '/guides/mechuka-travel-guide': {
+    title: 'Guwahati to Mechuka: 730 km in Two Days, Permit & Route',
+    description: 'Mechuka is about 730 km from Guwahati, two days by road with a night in Aalo. The Inner Line Permit, best months, Samten Yongcha monastery and what to see.',
+  },
   '/destinations/meghalaya/shillong/elephant-falls': {
-    title: 'Elephant Falls Shillong: Entry Fee, Timings & All 3 Tiers',
-    description: 'Three tiers, one staircase: Elephant Falls is 12 km from Shillong. Entry about ₹20–30, open in daylight; allow 15–20 minutes down the steps. Best months.',
+    title: 'Elephant Falls: 12 km From Shillong, Entry Fee & Timings',
+    description: 'Elephant Falls is 12 km (30–40 minutes) from Police Bazar, Shillong. Entry about ₹20–30, open in daylight; 15–20 minutes down the steps to all three tiers.',
   },
   '/destinations/meghalaya/cherrapunji/nohkalikai-falls': {
     title: 'Nohkalikai Falls: India’s Tallest Plunge Waterfall (340 m)',
     description: 'At 340 m, Nohkalikai is India’s tallest plunge waterfall, near Sohra. Entry, timings, the best viewpoint, and why not to go down to the pool alone.',
   },
   '/destinations/meghalaya/shillong/umiam-lake': {
-    title: 'Umiam Lake (Barapani): Sunrise Spots, Boating & Distance',
-    description: 'Umiam Lake, or Barapani, is 15 km north of Shillong on the Guwahati road. Go 6–8 AM for misty, empty viewpoints; October to May for blue skies. Boating too.',
+    title: 'Umiam Lake: 15 km From Shillong, Boating & Timings',
+    description: 'Umiam Lake (Barapani) is 15–17 km from Shillong, about 40 minutes on the Guwahati road. Boating from about 9 AM to 5 PM; go 6–8 AM for mist and quiet views.',
   },
   '/destinations/meghalaya/cherrapunji/kynrem-falls': {
     title: 'Kynrem Falls: 305 m in 3 Tiers, Free to View From the Road',
@@ -89,8 +109,8 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: 'A sea of clouds over the Khasi Hills: sunrise times for every month at Nongjrong, about 60 km (2 hours) from Shillong, the best months and when to set off.',
   },
   '/destinations/meghalaya/cherrapunji/eco-park-sohra': {
-    title: 'Eco Park Sohra: Seven Sisters View & Bangladesh Plains',
-    description: 'A clifftop park in Cherrapunji with views of the Seven Sisters Falls and the Bangladesh plains, about 2 hours from Shillong. Best months and nearby stops.',
+    title: 'Eco Park Sohra: Entry Fee, Timings & Seven Sisters View',
+    description: 'A clifftop park 3 km from Sohra bus stand, open about 8 AM to 5 PM, entry around ₹10–20. Views towards the Seven Sisters Falls cliffs and the Bangladesh plains.',
   },
   '/destinations/meghalaya/jowai/krem-liat-prah': {
     title: 'Krem Liat Prah: Inside South Asia’s Longest Cave (34 km)',
@@ -101,8 +121,8 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: 'A quiet river valley in the South West Khasi Hills, about 4 hours from Shillong, for boating, fishing and riverside stops. Best October to March.',
   },
   '/destinations/meghalaya/nongstoin/mawthadraishan-peak': {
-    title: 'Mawthadraishan Peak: Sunrise Over a Sea of Clouds',
-    description: 'A West Khasi Hills viewpoint known for its sea of clouds at sunrise, best from November to February. Distance from Shillong, how to reach and when to go.',
+    title: 'Mawthadraishan Peak: Height, Village & Distance',
+    description: '1,924.5 m high and about 70 km from Shillong, near Nongshillong and Markasa villages. How to reach Mawthadraishan, the walk up and the best months for clouds.',
   },
   '/destinations/meghalaya/nongstoin/langshiang-falls': {
     title: 'Langshiang Falls: One of India’s Tallest, and Uncrowded',
@@ -117,8 +137,8 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: 'A waterfall with a turquoise pool in the Jaintia Hills, swimmable from October to March. Easy-to-moderate steps down and how to reach it from Shillong.',
   },
   '/destinations/meghalaya/nongstoin/jakrem-hot-springs': {
-    title: 'Jakrem Hot Springs, Meghalaya: A Warm Natural Soak',
-    description: 'Natural hot springs with mineral-rich water in the Khasi Hills, best from October to March. How to reach Jakrem, what to expect and nearby stops.',
+    title: 'Jakrem Hot Springs: 60 km From Shillong, How to Reach',
+    description: 'Jakrem’s warm sulphur springs are 60–64 km from Shillong on the Mawkyrwat road, 15 km from Mawkyrwat. Best from October to March; what to carry and expect.',
   },
   '/destinations/meghalaya/dawki/dawki-suspension-bridge': {
     title: 'Dawki Bridge: The British-Era Span Over a Glass-Clear River',
@@ -211,16 +231,16 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: 'Mawsmai or Arwah? How Meghalaya’s show caves compare, plus Krem Liat Prah (34 km, South Asia’s longest) and Siju in the Garo Hills.',
   },
   '/guides/dawki-river-boating': {
-    title: 'Dawki Boating: Price, Timings & When the Water Is Clearest',
-    description: 'Boat rides on the Umngot at Dawki and Shnongpdeng: what a ride costs, when boats run and why November to February gives the glass-clear water.',
+    title: 'Dawki Boating Price: ₹600–1,200 per Boat, Timings & Tips',
+    description: 'A boat at Dawki costs about ₹600–1,200 for the whole boat, not per person. When boats run, how long the ride is and why November to April is clearest.',
   },
   '/guides/shillong-to-nongjrong': {
-    title: 'Shillong to Nongjrong: Distance, Route & When to Leave',
-    description: 'About 60 km and 2 hours from Shillong. When to leave for the sunrise sea of clouds, the route to take and what to pack for a cold dawn.',
+    title: 'Shillong to Nongjrong Distance: 60 km, About 2 Hours',
+    description: 'Nongjrong is about 60 km from Shillong, 2 hours by road. Leave by 3:30 AM in winter for the sunrise. Road condition, entry and sunrise times by month.',
   },
   '/guides/shillong-to-cherrapunji-road-trip': {
-    title: 'Shillong to Cherrapunji: Distance, Stops & Best Route',
-    description: 'Shillong to Cherrapunji (Sohra) by road: distance, driving time and the viewpoints and waterfalls worth stopping at on the way.',
+    title: 'Shillong to Cherrapunji Distance: 54 km, 2 Hours by Road',
+    description: 'Cherrapunji (Sohra) is about 54 km from Shillong, 1.5–2 hours by road. The viewpoints, caves and waterfalls worth stopping for on the way, in order.',
   },
   '/guides/shillong-to-dawki-trip': {
     title: 'Shillong to Dawki Day Trip: Timing It for Clear Water',
