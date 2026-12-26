@@ -1,20 +1,16 @@
-name: Search Console daily pull
+name: Search Console detailed pull (manual)
 
-# Pulls the last 28 days of Google Search Console data (clicks, impressions, queries, pages)
-# into the ci-screenshots branch under gsc/<date>/ and gsc/latest/, for the daily growth
-# forecast. Needs the GSC_SERVICE_ACCOUNT_JSON secret (setup steps in scripts/audit/gsc-pull.ts);
-# without it the run succeeds and records that no data was pulled.
+# On demand only (owner, 26 Dec 2026): the daily timer and the readable copy it saved to the public
+# ci-screenshots branch are gone. A run needs a public key, and its result is encrypted to that key.
+# Needs the GSC_SERVICE_ACCOUNT_JSON secret (setup steps in scripts/indexing/gsc-submit.ts).
 # ZERO `uses:` references (organisation policy blocks marketplace actions).
 
 on:
-  schedule:
-    - cron: '17 1 * * *'
   workflow_dispatch:
     inputs:
       public_key:
-        description: 'For the detailed pull only: base64 of an RSA public key. The result is encrypted to it.'
-        required: false
-        default: ''
+        description: 'Base64 of an RSA public key. The result is encrypted to it.'
+        required: true
 
 permissions:
   contents: write
@@ -42,7 +38,6 @@ jobs:
           curl -fsSL https://bun.sh/install | bash
           echo "$HOME/.bun/bin" >> "$GITHUB_PATH"
       - name: Detailed pull (encrypted, on demand)
-        if: ${{ github.event.inputs.public_key != '' }}
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
           GSC_SITE: ${{ vars.GSC_SITE }}
@@ -51,16 +46,3 @@ jobs:
         run: |
           bun scripts/audit/gsc-deep.ts
           bash scripts/audit/perf-publish.sh latest gsc-deep gsc-deep
-      - name: Pull Search Console data
-        if: ${{ github.event.inputs.public_key == '' }}
-        env:
-          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
-          GSC_SITE: ${{ vars.GSC_SITE }}
-          OUT_DIR: gsc-out
-        run: bun scripts/audit/gsc-pull.ts
-      - name: Publish to ci-screenshots
-        if: ${{ github.event.inputs.public_key == '' }}
-        run: |
-          echo "{\"pulledAt\":\"$(date -u +%FT%TZ)\"}" > gsc-out/status.json
-          bash scripts/audit/perf-publish.sh "$(date -u +%F)" gsc-out gsc
-          bash scripts/audit/perf-publish.sh latest gsc-out gsc
