@@ -360,8 +360,12 @@
  {
   "url": "/about/terms-of-service",
   "status": 200,
-  "words": 1591,
+  "words": 1631,
   "findings": [
+   {
+    "rule": "contact:email",
+    "detail": "admin@xtsy.one."
+   },
    {
     "rule": "aeo:no FAQ or question headings",
     "detail": ""
