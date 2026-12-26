@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-BsqhJQcu.js",
-      "totalBytes": 406170,
-      "mappedBytes": 388653,
+      "bundleName": ".output/public/assets/index-BVTRA3F1.js",
+      "totalBytes": 406157,
+      "mappedBytes": 388640,
       "unmappedBytes": 17427,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -375,7 +375,7 @@
           "size": 20
         },
         "../../../src/data/ctrHeadlines.ts": {
-          "size": 17931
+          "size": 17918
         },
         "../../../src/lib/seo-head.ts": {
           "size": 2320
