@@ -1,0 +1,817 @@
+{
+ "label": "after-222",
+ "at": "2026-12-26T09:05:12.354Z",
+ "pages": 501,
+ "lab": {
+  "measured": 501,
+  "failed": 0,
+  "lcpMedian": 1648,
+  "lcpP75": 2016,
+  "lcpP95": 2432,
+  "fcpMedian": 464,
+  "ttfbMedian": 171,
+  "goodLcpPct": 97,
+  "poorLcpPct": 0,
+  "clsOverPointOne": [],
+  "tbtMedian": 94,
+  "coldKbMedian": 564,
+  "warmKbMedian": 53,
+  "jsKbMedian": 399,
+  "jsFilesMedian": 62,
+  "thirdParties": [
+   "fonts.googleapis.com"
+  ],
+  "non200": []
+ },
+ "psi": {
+  "measured": 486,
+  "failed": 15,
+  "scoreMedian": 100,
+  "scoreP25": 100,
+  "score90plusPct": 100,
+  "lcpMedian": 1051,
+  "fcpMedian": 949,
+  "tbtMedian": 0,
+  "withFieldData": 486,
+  "originField": "SLOW",
+  "topOpportunities": [
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "pages": 486,
+    "lcpMs": 0,
+    "avgLcpMs": 0
+   },
+   {
+    "id": "cache-insight",
+    "title": "Use efficient cache lifetimes",
+    "pages": 437,
+    "lcpMs": 46500,
+    "avgLcpMs": 106
+   },
+   {
+    "id": "image-delivery-insight",
+    "title": "Improve image delivery",
+    "pages": 69,
+    "lcpMs": 900,
+    "avgLcpMs": 13
+   },
+   {
+    "id": "unsized-images",
+    "title": "Image elements do not have explicit `width` and `height`",
+    "pages": 6,
+    "lcpMs": 0,
+    "avgLcpMs": 0
+   },
+   {
+    "id": "server-response-time",
+    "title": "Reduce initial server response time",
+    "pages": 4,
+    "lcpMs": 2350,
+    "avgLcpMs": 588
+   },
+   {
+    "id": "document-latency-insight",
+    "title": "Document request latency",
+    "pages": 4,
+    "lcpMs": 2350,
+    "avgLcpMs": 588
+   },
+   {
+    "id": "mainthread-work-breakdown",
+    "title": "Minimize main-thread work",
+    "pages": 1,
+    "lcpMs": 0,
+    "avgLcpMs": 0
+   }
+  ]
+ },
+ "byTemplate": [
+  {
+   "template": "sitemap-destinations",
+   "pages": 83,
+   "labLcpMedian": 1692,
+   "labLcpP75": 2088,
+   "labFcpMedian": 456,
+   "clsMax": 0.05,
+   "labGoodLcp": 99,
+   "coldKbMedian": 582,
+   "warmKbMedian": 50,
+   "jsKbMedian": 407,
+   "requestsMedian": 80,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 93,
+   "psiLcpMedian": 1884,
+   "psiTbtMedian": 0
+  },
+  {
+   "template": "sitemap-dining",
+   "pages": 7,
+   "labLcpMedian": 1648,
+   "labLcpP75": 1668,
+   "labFcpMedian": 448,
+   "clsMax": 0.029,
+   "labGoodLcp": 100,
+   "coldKbMedian": 556,
+   "warmKbMedian": 50,
+   "jsKbMedian": 399,
+   "requestsMedian": 72,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 98,
+   "psiLcpMedian": 1051,
+   "psiTbtMedian": 0
+  },
+  {
+   "template": "sitemap-guides",
+   "pages": 170,
+   "labLcpMedian": 572,
+   "labLcpP75": 1820,
+   "labFcpMedian": 472,
+   "clsMax": 0.044,
+   "labGoodLcp": 99,
+   "coldKbMedian": 558,
+   "warmKbMedian": 52,
+   "jsKbMedian": 399,
+   "requestsMedian": 72,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 93,
+   "psiLcpMedian": 973,
+   "psiTbtMedian": 2
+  },
+  {
+   "template": "sitemap-hostel",
+   "pages": 37,
+   "labLcpMedian": 1880,
+   "labLcpP75": 2124,
+   "labFcpMedian": 476,
+   "clsMax": 0.044,
+   "labGoodLcp": 100,
+   "coldKbMedian": 569,
+   "warmKbMedian": 63,
+   "jsKbMedian": 399,
+   "requestsMedian": 72,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 99,
+   "psiLcpMedian": 1051,
+   "psiTbtMedian": 0
+  },
+  {
+   "template": "sitemap-misc",
+   "pages": 8,
+   "labLcpMedian": 484,
+   "labLcpP75": 1756,
+   "labFcpMedian": 480,
+   "clsMax": 0.031,
+   "labGoodLcp": 100,
+   "coldKbMedian": 559,
+   "warmKbMedian": 53,
+   "jsKbMedian": 399,
+   "requestsMedian": 72,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 100,
+   "psiLcpMedian": 1051,
+   "psiTbtMedian": 0
+  },
+  {
+   "template": "sitemap-programmatic",
+   "pages": 22,
+   "labLcpMedian": 472,
+   "labLcpP75": 1644,
+   "labFcpMedian": 464,
+   "clsMax": 0.054,
+   "labGoodLcp": 100,
+   "coldKbMedian": 557,
+   "warmKbMedian": 51,
+   "jsKbMedian": 399,
+   "requestsMedian": 72,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 95,
+   "psiLcpMedian": 987,
+   "psiTbtMedian": 0
+  },
+  {
+   "template": "sitemap-static",
+   "pages": 61,
+   "labLcpMedian": 1564,
+   "labLcpP75": 1916,
+   "labFcpMedian": 452,
+   "clsMax": 0.099,
+   "labGoodLcp": 100,
+   "coldKbMedian": 561,
+   "warmKbMedian": 57,
+   "jsKbMedian": 393,
+   "requestsMedian": 69,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 94,
+   "psiLcpMedian": 1051,
+   "psiTbtMedian": 0
+  },
+  {
+   "template": "sitemap-tour-packages",
+   "pages": 61,
+   "labLcpMedian": 2144,
+   "labLcpP75": 2462,
+   "labFcpMedian": 454,
+   "clsMax": 0.03,
+   "labGoodLcp": 82,
+   "coldKbMedian": 686,
+   "warmKbMedian": 52,
+   "jsKbMedian": 493,
+   "requestsMedian": 88,
+   "psiScoreMedian": 99,
+   "psiScoreMin": 90,
+   "psiLcpMedian": 2026,
+   "psiTbtMedian": 11
+  },
+  {
+   "template": "sitemap-tours",
+   "pages": 52,
+   "labLcpMedian": 1744,
+   "labLcpP75": 2056,
+   "labFcpMedian": 468,
+   "clsMax": 0.045,
+   "labGoodLcp": 98,
+   "coldKbMedian": 561,
+   "warmKbMedian": 55,
+   "jsKbMedian": 399,
+   "requestsMedian": 72,
+   "psiScoreMedian": 100,
+   "psiScoreMin": 96,
+   "psiLcpMedian": 1106,
+   "psiTbtMedian": 0
+  }
+ ],
+ "worstLab": [
+  {
+   "path": "/tours/madurai-rameswaram-kanyakumari-temple-trail",
+   "lcp": 3186,
+   "fcp": 422,
+   "el": "IMG /img/sp/tour-90-828.avif",
+   "kb": 739
+  },
+  {
+   "path": "/tours/munnar-vagamon-thekkady-hills",
+   "lcp": 3034,
+   "fcp": 436,
+   "el": "IMG /img/pl/tour-96-828.avif",
+   "kb": 729
+  },
+  {
+   "path": "/tours/phe-phe-moopun-waterfalls-adventure",
+   "lcp": 2936,
+   "fcp": 434,
+   "el": "IMG /img/sp/tour-7-828.avif",
+   "kb": 724
+  },
+  {
+   "path": "/tours/ooty-kodaikanal-munnar-three-hill-stations",
+   "lcp": 2862,
+   "fcp": 424,
+   "el": "IMG /img/pl/tour-100-828.avif",
+   "kb": 717
+  },
+  {
+   "path": "/tours/assam-wildlife-tea-heritage",
+   "lcp": 2834,
+   "fcp": 428,
+   "el": "IMG /img/px/tour-22-828.avif",
+   "kb": 718
+  },
+  {
+   "path": "/tours/meghalaya-adventure-couple-circuit",
+   "lcp": 2814,
+   "fcp": 448,
+   "el": "IMG /img/pl/vx-root-bridge-828.avif",
+   "kb": 719
+  },
+  {
+   "path": "/tours/double-decker-root-bridge-cherrapunji",
+   "lcp": 2798,
+   "fcp": 410,
+   "el": "IMG /img/px/tour-1-828.avif",
+   "kb": 714
+  },
+  {
+   "path": "/tours/romantic-meghalaya-escape",
+   "lcp": 2740,
+   "fcp": 454,
+   "el": "IMG /img/pl/couple-meghalaya-1-828.avif",
+   "kb": 710
+  },
+  {
+   "path": "/guides/things-to-do-in-meghalaya",
+   "lcp": 2714,
+   "fcp": 474,
+   "el": "IMG /img/pl/vx-nohkalikai-828.avif",
+   "kb": 677
+  },
+  {
+   "path": "/destinations/meghalaya/shillong/david-scott-trail",
+   "lcp": 2696,
+   "fcp": 510,
+   "el": "IMG /img/pl/dest-david-scott-trail-828.avif",
+   "kb": 661
+  },
+  {
+   "path": "/tours/wari-chora-hidden-gem-of-meghalaya",
+   "lcp": 2638,
+   "fcp": 418,
+   "el": "IMG /img/o/xtsy-wari-chora-828.avif",
+   "kb": 671
+  },
+  {
+   "path": "/tours/trichy-thanjavur-velankanni",
+   "lcp": 2602,
+   "fcp": 414,
+   "el": "IMG /img/pl/tour-103-828.avif",
+   "kb": 702
+  },
+  {
+   "path": "/guides/2-day-nagaland-itinerary",
+   "lcp": 2548,
+   "fcp": 534,
+   "el": "IMG /img/pl/vx-kohima-828.avif",
+   "kb": 601
+  },
+  {
+   "path": "/guides/bike-trip-kohima",
+   "lcp": 2540,
+   "fcp": 544,
+   "el": "IMG /img/pl/vx-kohima-828.avif",
+   "kb": 601
+  },
+  {
+   "path": "/tours/ooty-coonoor-nilgiri-mountain-railway",
+   "lcp": 2528,
+   "fcp": 414,
+   "el": "IMG /img/sp/tour-86-828.avif",
+   "kb": 699
+  },
+  {
+   "path": "/guides/glamping-in-shillong-last-minute",
+   "lcp": 2500,
+   "fcp": 636,
+   "el": "IMG /img/o/xtsy-270-xtsy270-900.avif",
+   "kb": 592
+  },
+  {
+   "path": "/tours/tiruvannamalai-kanchipuram-mahabalipuram",
+   "lcp": 2496,
+   "fcp": 520,
+   "el": "IMG /img/pl/tour-102-828.avif",
+   "kb": 693
+  },
+  {
+   "path": "/tours/5n-6d-tawang-tour",
+   "lcp": 2484,
+   "fcp": 454,
+   "el": "IMG /img/px/sig-5n-6d-tawang-tour-828.avif",
+   "kb": 697
+  },
+  {
+   "path": "/guides/assam-tour-packages",
+   "lcp": 2480,
+   "fcp": 624,
+   "el": "IMG /img/px/tour-22-828.avif",
+   "kb": 591
+  },
+  {
+   "path": "/tours/6n-7d-arunachal-pradesh-tour",
+   "lcp": 2480,
+   "fcp": 692,
+   "el": "IMG /img/px/sig-6n-7d-arunachal-pradesh-tour-828.avif",
+   "kb": 692
+  },
+  {
+   "path": "/tours/bhutan-mindful-kingdom-journey",
+   "lcp": 2474,
+   "fcp": 432,
+   "el": "IMG /img/px/tour-305-828.avif",
+   "kb": 697
+  },
+  {
+   "path": "/destinations/nagaland/dimapur",
+   "lcp": 2472,
+   "fcp": 408,
+   "el": "IMG /img/pl/town-dimapur-828.avif",
+   "kb": 582
+  },
+  {
+   "path": "/tours/kerala-temple-trail-guruvayur-to-padmanabhaswamy",
+   "lcp": 2462,
+   "fcp": 428,
+   "el": "IMG /img/sp/tour-93-828.avif",
+   "kb": 697
+  },
+  {
+   "path": "/guides/glamping-in-shillong-tonight",
+   "lcp": 2460,
+   "fcp": 570,
+   "el": "IMG /img/o/xtsy-270-xtsy270-900.avif",
+   "kb": 591
+  },
+  {
+   "path": "/guides/glamping-near-shillong-airport",
+   "lcp": 2444,
+   "fcp": 544,
+   "el": "IMG /img/o/xtsy-270-xtsy270-900.avif",
+   "kb": 592
+  }
+ ],
+ "worstPsi": [
+  {
+   "path": "/tours/nepal-himalayan-culture-trek-lite",
+   "score": 90,
+   "lcp": 3610,
+   "tbt": 10
+  },
+  {
+   "path": "/guides/2-day-assam-itinerary",
+   "score": 93,
+   "lcp": 3227,
+   "tbt": 8
+  },
+  {
+   "path": "/guides/guwahati-to-bomdila",
+   "score": 93,
+   "lcp": 3227,
+   "tbt": 5
+  },
+  {
+   "path": "/destinations/meghalaya/tura/tura-peak",
+   "score": 93,
+   "lcp": 3226,
+   "tbt": 11
+  },
+  {
+   "path": "/destinations/nagaland/dimapur",
+   "score": 93,
+   "lcp": 3234,
+   "tbt": 0
+  },
+  {
+   "path": "/destinations/tripura/unakoti",
+   "score": 93,
+   "lcp": 3227,
+   "tbt": 0
+  },
+  {
+   "path": "/tours/dravidian-architecture-masterclass",
+   "score": 93,
+   "lcp": 3226,
+   "tbt": 12
+  },
+  {
+   "path": "/tours/4n-5d-shillong-meghalaya-tour",
+   "score": 93,
+   "lcp": 3226,
+   "tbt": 0
+  },
+  {
+   "path": "/destinations/arunachal-pradesh",
+   "score": 94,
+   "lcp": 3088,
+   "tbt": 0
+  },
+  {
+   "path": "/destinations/meghalaya/jowai/phe-phe-falls",
+   "score": 94,
+   "lcp": 3159,
+   "tbt": 0
+  },
+  {
+   "path": "/tours/7n-8d-tawang-tour",
+   "score": 94,
+   "lcp": 3084,
+   "tbt": 1
+  },
+  {
+   "path": "/tours/budget-trip-to-meghalaya",
+   "score": 94,
+   "lcp": 3077,
+   "tbt": 5
+  },
+  {
+   "path": "/tours/krang-suri-waterfall-budget-getaway",
+   "score": 94,
+   "lcp": 3152,
+   "tbt": 2
+  },
+  {
+   "path": "/destinations/meghalaya/shillong/wards-lake",
+   "score": 95,
+   "lcp": 2852,
+   "tbt": 0
+  },
+  {
+   "path": "/destinations/tripura/agartala",
+   "score": 95,
+   "lcp": 2926,
+   "tbt": 0
+  },
+  {
+   "path": "/destinations/meghalaya/nongstoin",
+   "score": 95,
+   "lcp": 2926,
+   "tbt": 0
+  },
+  {
+   "path": "/guides/bhutan-trip-from-india",
+   "score": 95,
+   "lcp": 2926,
+   "tbt": 0
+  },
+  {
+   "path": "/guides/guwahati-to-mon",
+   "score": 95,
+   "lcp": 3001,
+   "tbt": 0
+  },
+  {
+   "path": "/guides/shillong-cherry-blossom-festival",
+   "score": 95,
+   "lcp": 2926,
+   "tbt": 0
+  },
+  {
+   "path": "/tours/kerala-winter-backwaters-paradise",
+   "score": 95,
+   "lcp": 2926,
+   "tbt": 0
+  },
+  {
+   "path": "/tours/ooty-kodaikanal-munnar-three-hill-stations",
+   "score": 95,
+   "lcp": 2860,
+   "tbt": 16
+  },
+  {
+   "path": "/tours/meghalaya-biodiversity-research-expedition",
+   "score": 95,
+   "lcp": 2934,
+   "tbt": 16
+  },
+  {
+   "path": "/tours/munnar-vagamon-thekkady-hills",
+   "score": 95,
+   "lcp": 2926,
+   "tbt": 19
+  },
+  {
+   "path": "/tours/tawang-monastery-exploration",
+   "score": 95,
+   "lcp": 2926,
+   "tbt": 7
+  },
+  {
+   "path": "/destinations/meghalaya/cherrapunji/dainthlen-falls",
+   "score": 96,
+   "lcp": 2701,
+   "tbt": 1
+  }
+ ],
+ "uncached": [
+  {
+   "url": "/img/pl/vx-khasi-hills-828.avif",
+   "kb": 18,
+   "cc": "(none)",
+   "pages": 52
+  },
+  {
+   "url": "/img/o/xtsy-hostel-front-828.avif",
+   "kb": 18,
+   "cc": "(none)",
+   "pages": 33
+  },
+  {
+   "url": "/img/o/xtsy-property-images-21-828.avif",
+   "kb": 32,
+   "cc": "(none)",
+   "pages": 18
+  },
+  {
+   "url": "/img/o/xtsy-property-images-9-828.avif",
+   "kb": 26,
+   "cc": "(none)",
+   "pages": 17
+  },
+  {
+   "url": "/img/o/xtsy-tab-bistro-by-xtsy-1-828.avif",
+   "kb": 19,
+   "cc": "(none)",
+   "pages": 16
+  },
+  {
+   "url": "/img/pl/vx-dawki-828.avif",
+   "kb": 33,
+   "cc": "(none)",
+   "pages": 15
+  },
+  {
+   "url": "/img/sp/hero-shillong-828.avif",
+   "kb": 44,
+   "cc": "(none)",
+   "pages": 14
+  },
+  {
+   "url": "/img/o/xtsy-270-xtsy270-900.avif",
+   "kb": 54,
+   "cc": "(none)",
+   "pages": 13
+  },
+  {
+   "url": "/img/pl/vx-nohkalikai-828.avif",
+   "kb": 48,
+   "cc": "(none)",
+   "pages": 8
+  },
+  {
+   "url": "/img/pl/vx-tawang-monastery-828.avif",
+   "kb": 19,
+   "cc": "(none)",
+   "pages": 7
+  },
+  {
+   "url": "/img/pl/dest-nongjrong-sunrise-viewpoint-828.avif",
+   "kb": 17,
+   "cc": "(none)",
+   "pages": 7
+  },
+  {
+   "url": "/img/px/sig-7n-guwahati-shillong-kaziranga-tour-828.avif",
+   "kb": 21,
+   "cc": "(none)",
+   "pages": 7
+  },
+  {
+   "url": "/img/pl/vx-root-bridge-828.avif",
+   "kb": 51,
+   "cc": "(none)",
+   "pages": 6
+  },
+  {
+   "url": "/img/pl/vx-mawlynnong-828.avif",
+   "kb": 30,
+   "cc": "(none)",
+   "pages": 6
+  },
+  {
+   "url": "/img/pl/vx-kohima-828.avif",
+   "kb": 61,
+   "cc": "(none)",
+   "pages": 5
+  },
+  {
+   "url": "/img/px/tour-22-828.avif",
+   "kb": 52,
+   "cc": "(none)",
+   "pages": 5
+  },
+  {
+   "url": "/img/px/exp-guwahati-to-shillong-828.avif",
+   "kb": 4,
+   "cc": "(none)",
+   "pages": 5
+  },
+  {
+   "url": "/img/sp/hero-mizoram-828.avif",
+   "kb": 24,
+   "cc": "(none)",
+   "pages": 5
+  },
+  {
+   "url": "/img/px/dest-shnongpdeng-828.avif",
+   "kb": 45,
+   "cc": "(none)",
+   "pages": 5
+  },
+  {
+   "url": "/img/sp/in-car-innova-crysta-828.avif",
+   "kb": 22,
+   "cc": "(none)",
+   "pages": 5
+  },
+  {
+   "url": "/img/px/exp-meghalaya-loop-828.avif",
+   "kb": 23,
+   "cc": "(none)",
+   "pages": 5
+  },
+  {
+   "url": "/img/px/sig-6n-7d-meghalaya-tour-828.avif",
+   "kb": 11,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/px/sig-4n-5d-shillong-meghalaya-tour-828.avif",
+   "kb": 31,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/sp/hero-ziro-828.avif",
+   "kb": 25,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/pl/dest-shillong-peak-828.avif",
+   "kb": 14,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/pl/town-jowai-828.avif",
+   "kb": 9,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/pl/town-guwahati-828.avif",
+   "kb": 5,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/px/tour-23-828.avif",
+   "kb": 21,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/pl/vx-umiam-828.avif",
+   "kb": 13,
+   "cc": "(none)",
+   "pages": 4
+  },
+  {
+   "url": "/img/pl/vx-rainbow-falls-828.avif",
+   "kb": 43,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/pl/dest-nongkhnum-island-828.avif",
+   "kb": 22,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/pl/dest-tura-peak-828.avif",
+   "kb": 22,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/pl/town-reiek-828.avif",
+   "kb": 27,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/px/exp-guwahati-to-tawang-828.avif",
+   "kb": 31,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/pl/town-itanagar-828.avif",
+   "kb": 18,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/px/tour-4-828.avif",
+   "kb": 28,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/o/shnonpedeng-camp-1-1280.avif",
+   "kb": 50,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/pl/town-agartala-828.avif",
+   "kb": 25,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/pl/vx-bumla-828.avif",
+   "kb": 24,
+   "cc": "(none)",
+   "pages": 3
+  },
+  {
+   "url": "/img/px/tour-8-828.avif",
+   "kb": 12,
+   "cc": "(none)",
+   "pages": 3
+  }
+ ],
+ "uncachedFilesTotal": 194,
+ "consoleErrors": []
+}
