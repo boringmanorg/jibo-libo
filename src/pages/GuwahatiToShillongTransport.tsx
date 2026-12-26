@@ -1,5 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { NextReads } from '@/components/v2/NextReads';
 import { Link } from '@/lib/router-compat';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Bus, Car, Users, ShieldCheck, ExternalLink } from 'lucide-react';
@@ -126,6 +127,7 @@ export default function GuwahatiToShillongTransport() {
           <p className="my-4 max-w-3xl text-base leading-8 text-muted-foreground">If New Shillong and the available room types fit your needs, share your dates with the desk. An enquiry does not confirm availability or a transfer; confirm those details before travelling.</p>
           <Button asChild className="min-h-12 h-auto whitespace-normal px-6 py-3"><Link to={BOOKING_URL}>Enquire about a New Shillong stay<ArrowRight aria-hidden /></Link></Button>
         </section>
+        <NextReads />
       </main>
       <Footer />
     </div>

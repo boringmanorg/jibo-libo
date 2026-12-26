@@ -551,14 +551,17 @@ const destinationComboPages: SEOPageData[] = [
   ),
 
   mkPage('shillong-to-nongjrong', 'travel-guides', 'TravelGuide',
-    'Shillong to Nongjrong Trip Guide 2026 | XTSY', 'Shillong to Nongjrong travel guide. Distance, route, trek, sunrise viewpoint, root bridge. Offbeat Meghalaya gem. Book with XTSY.',
-    'Shillong to Nongjrong Guide', 'Nongjrong is Meghalaya\'s best-kept secret — a remote village with a stunning sunrise viewpoint and living root bridge, just 65 km from Shillong.',
+    'Shillong to Nongjrong Trip Guide 2026 | XTSY', 'Shillong to Nongjrong: about 60 km, 2 hours by road. Route, when to leave for the sunrise, road condition and entry.',
+    'Shillong to Nongjrong Guide', 'Nongjrong is about 60 km from Shillong, roughly 2 hours by road. In winter, leave by about 3:30 AM to be there for first light. The village, in the Mawkynrew area of the East Khasi Hills, is known for its sunrise viewpoint over a sea of clouds.',
     [
-      { heading: 'Getting There', content: 'Route from Shillong:', listItems: ['Distance: 65 km, 2-2.5 hours', 'Last stretch requires 4x4 vehicle', 'Trek of 30-45 minutes to village', 'Guide recommended for the trail', 'Book with XTSY for hassle-free trip'] },
-      { heading: 'What to Expect', content: 'Nongjrong highlights:', listItems: ['Spectacular sunrise viewpoint', 'Living root bridge', 'Authentic Khasi village experience', 'Waterfalls and swimming spots', 'Zero tourists on weekdays'] },
+      { heading: 'Getting There', content: 'Route from Shillong:', listItems: ['Distance: about 60 km from Shillong city (sources give 47–65 km, depending on the starting point and road)', 'Drive time: about 2 hours before dawn; allow more in fog', 'Road: narrow hill road, driveable to the parking area near the viewpoint', 'On foot: a short uphill walk from the parking area to the viewpoint', 'Entry: no ticket reported; carry small cash, as a vehicle fee may be charged'] },
+      { heading: 'When to Leave', content: 'Sunrise at Nongjrong, mid-month (first light is about 25 minutes earlier):', listItems: ['November: 5:39 AM', 'December: 6:00 AM', 'January: 6:09 AM', 'February: 5:58 AM', 'March: 5:33 AM', 'The sea of clouds is most likely on clear, cold mornings from November to February, and is never certain'] },
     ],
     [
-      { question: 'Is Nongjrong trek difficult?', answer: 'The trek is moderate — about 30-45 minutes downhill to the village. The return uphill is more challenging. Basic fitness is sufficient.' },
+      { question: 'What is the distance from Shillong to Nongjrong?', answer: 'About 60 km from Shillong city, roughly 2 hours by road. From XTSY Travellers Hostel in New Shillong it is about 48 km, around 1 hour 45 minutes.' },
+      { question: 'What time should I leave Shillong for the Nongjrong sunrise?', answer: 'In December and January, leave by about 3:30 AM. Sunrise is around 6:00 to 6:10 AM, and the sky starts to lighten about 25 minutes before that.' },
+      { question: 'Do I need a 4x4 for Nongjrong?', answer: 'No. The road is narrow and hilly but driveable to the parking area near the viewpoint. A driver who knows the road helps, because you will be driving in the dark.' },
+      { question: 'Is there an entry fee at the Nongjrong viewpoint?', answer: 'No entry ticket is reported, but a small vehicle or parking fee may be charged. Carry small cash.' },
     ],
     ['nongjrong-tour-package', 'offbeat-meghalaya', 'meghalaya-tour-package'],
     ['shillong to nongjrong', 'nongjrong from shillong', 'nongjrong trek', 'nongjrong village meghalaya']

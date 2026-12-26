@@ -288,7 +288,7 @@ async function main() {
   // Site-level AEO files
   const site: Record<string, unknown> = {};
   for (const p of ['/robots.txt', '/llms.txt', '/llms-full.txt']) {
-    try { const r = await fetch(SITE + p); const t = await r.text(); site[p] = { status: r.status, bytes: t.length, blocksAIBots: p === '/robots.txt' ? /User-agent:\s*(GPTBot|ClaudeBot|PerplexityBot|Google-Extended)[\s\S]*?Disallow:\s*\/\s*$/im.test(t) : undefined }; } catch (e) { site[p] = String(e); }
+    try { const r = await fetch(SITE + p); const t = await r.text(); site[p] = { status: r.status, bytes: t.length, blocksAIBots: p === '/robots.txt' ? /User-agent:\s*(OAI-SearchBot|ChatGPT-User|Claude-User|PerplexityBot|Google-Extended)\s*\nDisallow:\s*\/\s*$/im.test(t) : undefined }; } catch (e) { site[p] = String(e); }
   }
 
   const byRule: Record<string, { pages: number; examples: string[] }> = {};

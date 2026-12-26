@@ -3,9 +3,9 @@
 // ----------------------------------------------------------------------------
 // TAB Bistro sits in New Shillong Township, within a few minutes of the
 // campuses and the hospital that bring most weekday footfall to Mawdiangdiang:
-// NEIGRIMS, NEIAH, NIFT Shillong, IIM Shillong and Martin Luther Christian
-// University. Before this file, NEIGRIMS and MLCU appeared nowhere on the site
-// at all, so searches like "restaurant near NEIGRIMS" had nothing to match.
+// NEIGRIHMS, NEIAH, NIFT Shillong, IIM Shillong and Martin Luther Christian
+// University. Before this file, NEIGRIHMS and MLCU appeared nowhere on the site
+// at all, so searches like "restaurant near NEIGRIHMS" had nothing to match.
 //
 // Two rules were applied when writing these pages:
 //
@@ -42,8 +42,8 @@ interface Institution {
 const INSTITUTIONS: Institution[] = [
   {
     slug: 'restaurant-near-neigrims-shillong',
-    full: 'North Eastern Indira Gandhi Regional Institute of Health and Medical Sciences (NEIGRIMS)',
-    short: 'NEIGRIMS',
+    full: 'North Eastern Indira Gandhi Regional Institute of Health and Medical Sciences (NEIGRIHMS)',
+    short: 'NEIGRIHMS',
     audience:
       'doctors coming off a shift, students between postings, and families staying nearby while a relative is admitted',
     occasions: [

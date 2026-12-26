@@ -297,9 +297,10 @@ export function programmaticModel(slug: string): ProgrammaticModel | null {
 }
 
 /** Pages too thin to publish render a real 404 (see routes/$slug.tsx). */
+/** 540, not 600, since the shared brand line left the intros (26 Dec 2026): the same guides pass as before. */
 export function isThinSEOPage(page: SEOPageData): boolean {
   const bodyLen = (page.intro?.length || 0) + page.sections.reduce((a, s) => a + (s.content?.length || 0), 0);
-  return page.sections.length < 3 || bodyLen < 600;
+  return page.sections.length < 3 || bodyLen < 540;
 }
 
 const shortLabel = (page: SEOPageData) => {

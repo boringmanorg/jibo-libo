@@ -1,15 +1,16 @@
-name: Search Console daily pull
+name: Search Console detailed pull (manual)
 
-# Pulls the last 28 days of Google Search Console data (clicks, impressions, queries, pages)
-# into the ci-screenshots branch under gsc/<date>/ and gsc/latest/, for the daily growth
-# forecast. Needs the GSC_SERVICE_ACCOUNT_JSON secret (setup steps in scripts/audit/gsc-pull.ts);
-# without it the run succeeds and records that no data was pulled.
+# On demand only (owner, 26 Dec 2026): the daily timer and the readable copy it saved to the public
+# ci-screenshots branch are gone. A run needs a public key, and its result is encrypted to that key.
+# Needs the GSC_SERVICE_ACCOUNT_JSON secret (setup steps in scripts/indexing/gsc-submit.ts).
 # ZERO `uses:` references (organisation policy blocks marketplace actions).
 
 on:
-  schedule:
-    - cron: '17 1 * * *'
   workflow_dispatch:
+    inputs:
+      public_key:
+        description: 'Base64 of an RSA public key. The result is encrypted to it.'
+        required: true
 
 permissions:
   contents: write
@@ -21,7 +22,7 @@ concurrency:
 jobs:
   pull:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -36,14 +37,12 @@ jobs:
         run: |
           curl -fsSL https://bun.sh/install | bash
           echo "$HOME/.bun/bin" >> "$GITHUB_PATH"
-      - name: Pull Search Console data
+      - name: Detailed pull (encrypted, on demand)
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
           GSC_SITE: ${{ vars.GSC_SITE }}
-          OUT_DIR: gsc-out
-        run: bun scripts/audit/gsc-pull.ts
-      - name: Publish to ci-screenshots
+          PUBLIC_KEY_B64: ${{ github.event.inputs.public_key }}
+          OUT_DIR: gsc-deep
         run: |
-          echo "{\"pulledAt\":\"$(date -u +%FT%TZ)\"}" > gsc-out/status.json
-          bash scripts/audit/perf-publish.sh "$(date -u +%F)" gsc-out gsc
-          bash scripts/audit/perf-publish.sh latest gsc-out gsc
+          bun scripts/audit/gsc-deep.ts
+          bash scripts/audit/perf-publish.sh latest gsc-deep gsc-deep

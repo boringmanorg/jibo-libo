@@ -10,7 +10,7 @@ import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_
  * Comprehensive terms covering accommodation bookings and user agreements
  */
 export const TermsOfService: React.FC = () => {
-  const lastUpdated = "November 19, 2026";
+  const lastUpdated = "December 26, 2026";
   const effectiveDate = "September 29, 2026";
   
   return (
@@ -232,6 +232,7 @@ export const TermsOfService: React.FC = () => {
                 <li>Copy, modify, or distribute our content without written permission</li>
                 <li>Use our trademarks or branding without authorization</li>
                 <li>Scrape, crawl, or extract data from our website for commercial purposes</li>
+                <li>Use our text, images or design to train AI models, or add them to an AI dataset, without written permission from admin@xtsy.one. Search engines and AI answer tools may read and quote our pages with a link to the source</li>
                 <li>Reverse engineer or decompile any software used on our platform</li>
               </ul>
             </section>

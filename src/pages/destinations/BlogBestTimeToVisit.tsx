@@ -3,6 +3,7 @@ import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { NextReads } from '@/components/v2/NextReads';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { Calendar, Sun, CloudRain, Leaf, Snowflake } from 'lucide-react';
 import PlanTripLinks from '@/components/PlanTripLinks';
@@ -109,7 +110,8 @@ const BlogBestTimeToVisit = () => (
           </div>
         </nav>
       </div>
-    </main>
+      <NextReads />
+      </main>
     <PageFaq path="/guides/best-time-to-visit-meghalaya" />
     <Footer />
   </div>
