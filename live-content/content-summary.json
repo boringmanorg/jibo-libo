@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
  "pages": 505,
- "pagesWithFindings": 48,
+ "pagesWithFindings": 46,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -42,7 +42,7 @@
     "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/where-to-go-in-india-2027 — 2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\"",
     "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
-    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+    "/guides/india-itinerary-3-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
    ]
   },
   "price:king/private room": {
@@ -72,9 +72,9 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/privacy-policy — ",
+    "/about/terms-of-service — ",
     "/expeditions — ",
-    "/about/terms-of-service — "
+    "/about/privacy-policy — "
    ]
   },
   "placeholder:coming soon": {
@@ -96,13 +96,6 @@
    "examples": [
     "/tours/xtsy-rentals — 83",
     "/stays/best-hostel-in-shillong — 112"
-   ]
-  },
-  "seo:title > 60 chars": {
-   "pages": 2,
-   "examples": [
-    "/destinations/meghalaya/shillong/mawphlang-sacred-forest — 62: Mawphlang Sacred Forest: Guarded by Khasi Custom for Centuries",
-    "/guides/private-rooms-in-shillong — 62: Private Rooms in Shillong for Families & Couples, in the Pines"
    ]
   },
   "rating:review count": {

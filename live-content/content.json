@@ -2952,15 +2952,10 @@
   "url": "/destinations/meghalaya/shillong/mawphlang-sacred-forest",
   "status": 200,
   "words": 1125,
-  "findings": [
-   {
-    "rule": "seo:title > 60 chars",
-    "detail": "62: Mawphlang Sacred Forest: Guarded by Khasi Custom for Centuries"
-   }
-  ],
+  "findings": [],
   "seo": {
-   "title": "Mawphlang Sacred Forest: Guarded by Khasi Custom for Centuries",
-   "titleLen": 62,
+   "title": "Mawphlang Sacred Forest: Protected by Khasi Custom",
+   "titleLen": 50,
    "desc": "An ancient sacred grove protected by Khasi tradition for centuries, rich in rare plants. Open year-round, misty and green in the monsoon. How to visit.",
    "descLen": 151,
    "canonical": "https://xtsy.one/destinations/meghalaya/shillong/mawphlang-sacred-forest",
@@ -15037,15 +15032,10 @@
   "url": "/guides/private-rooms-in-shillong",
   "status": 200,
   "words": 1257,
-  "findings": [
-   {
-    "rule": "seo:title > 60 chars",
-    "detail": "62: Private Rooms in Shillong for Families & Couples, in the Pines"
-   }
-  ],
+  "findings": [],
   "seo": {
-   "title": "Private Rooms in Shillong for Families & Couples, in the Pines",
-   "titleLen": 62,
+   "title": "Private Rooms in Shillong for Families & Couples | XTSY",
+   "titleLen": 55,
    "desc": "King and triple rooms with mountain views in New Shillong Township, TAB Bistro on site and a bonfire every night. Quieter than Police Bazar, 12 km away.",
    "descLen": 152,
    "canonical": "https://xtsy.one/guides/private-rooms-in-shillong",
