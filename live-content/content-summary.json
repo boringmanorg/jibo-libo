@@ -1,20 +1,20 @@
 {
  "site": "https://xtsy.one",
  "pages": 505,
- "pagesWithFindings": 46,
+ "pagesWithFindings": 47,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
-   "bytes": 7408,
+   "bytes": 5878,
    "blocksAIBots": false
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 20811
+   "bytes": 21002
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 25275
+   "bytes": 25467
   }
  },
  "info": {
@@ -36,13 +36,13 @@
     "/guides/new-shillong-township-guide — 2025 — \"w Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS \"",
     "/guides/stay-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
     "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
+    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
+    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
-    "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
-    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/where-to-go-in-india-2027 — 2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\"",
-    "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
-    "/guides/india-itinerary-3-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+    "/guides/is-northeast-india-safe-for-tourists — 2025 — \"ents advise Official advice, as published: ✓ United States (16 June 2025): Manipur Level 4, do not travel; Northe\"",
+    "/guides/is-northeast-india-safe-for-tourists — 2025 — \"ources Advisories: US State Department India Travel Advisory (16 Jun 2025); UK FCDO India travel advice (updated 7\""
    ]
   },
   "price:king/private room": {
@@ -54,18 +54,19 @@
     "/tours/phe-phe-moopun-waterfalls-adventure — ₹4850 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,850 with dorm beds on the Shillong nights (mini\"",
     "/tours/shillong-winter-cultural-sojourn — ₹4100 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,100 with dorm beds on the Shillong nights (mini\"",
     "/guides/meghalaya-tour-package-3-days — ₹4100 — \"nd trek guide fees Pricing ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Prices are per \"",
+    "/guides/travel-agency-shillong — ₹4100 — \": ✓ 3-day Shillong weekend: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong ✓ 5-day Shillon\"",
     "/guides/shillong-tour-package-2-days — ₹2550 — \" → Departure Package Price ₹3,300 per person with private rooms, or ₹2,550 with dorm beds in Shillong. It includes one\"",
-    "/guides/shillong-tour-package-2-days — ₹4100 — \"and Mawphlang Sacred Forest: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Can XTSY help \"",
-    "/guides/travel-agency-shillong — ₹4100 — \": ✓ 3-day Shillong weekend: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong ✓ 5-day Shillon\""
+    "/guides/shillong-tour-package-2-days — ₹4100 — \"and Mawphlang Sacred Forest: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Can XTSY help \""
    ]
   },
   "aeo:FAQ schema question not on page": {
-   "pages": 5,
+   "pages": 6,
    "examples": [
     "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
-    "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?",
-    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
+    "/destinations/meghalaya/shillong/umiam-lake — 3/6: What is the entry fee for Umiam Lake?",
     "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
+    "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 2/7: What is the entry fee for Nongjrong Sunrise Viewpoint?",
+    "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
     "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?"
    ]
   },
@@ -77,18 +78,11 @@
     "/about/privacy-policy — "
    ]
   },
-  "placeholder:coming soon": {
-   "pages": 2,
-   "examples": [
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
-   ]
-  },
   "seo:description > 160 chars": {
    "pages": 2,
    "examples": [
-    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…",
-    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
+    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
+    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    ]
   },
   "aeo:no concise answer paragraph under H1": {
@@ -96,6 +90,20 @@
    "examples": [
     "/tours/xtsy-rentals — 83",
     "/stays/best-hostel-in-shillong — 112"
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
+   ]
+  },
+  "contact:email": {
+   "pages": 2,
+   "examples": [
+    "/about/terms-of-service — admin@xtsy.one.",
+    "/guides/neigrihms-international-patients — info.neigrihms@nic.in"
    ]
   },
   "rating:review count": {
@@ -134,12 +142,6 @@
    "pages": 1,
    "examples": [
     "/guides/shillong-dormitory — ₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm, per person per \""
-   ]
-  },
-  "contact:email": {
-   "pages": 1,
-   "examples": [
-    "/guides/neigrihms-international-patients — info.neigrihms@nic.in"
    ]
   }
  }

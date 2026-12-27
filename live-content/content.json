@@ -360,8 +360,12 @@
  {
   "url": "/about/terms-of-service",
   "status": 200,
-  "words": 1591,
+  "words": 1631,
   "findings": [
+   {
+    "rule": "contact:email",
+    "detail": "admin@xtsy.one."
+   },
    {
     "rule": "aeo:no FAQ or question headings",
     "detail": ""
@@ -1242,13 +1246,13 @@
  {
   "url": "/destinations/meghalaya/cherrapunji/eco-park-sohra",
   "status": 200,
-  "words": 1163,
+  "words": 1254,
   "findings": [],
   "seo": {
-   "title": "Eco Park Sohra: Seven Sisters View & Bangladesh Plains",
-   "titleLen": 54,
-   "desc": "A clifftop park in Cherrapunji with views of the Seven Sisters Falls and the Bangladesh plains, about 2 hours from Shillong. Best months and nearby stops.",
-   "descLen": 154,
+   "title": "Eco Park Sohra: Entry Fee, Timings & Seven Sisters View",
+   "titleLen": 55,
+   "desc": "A clifftop park 3 km from Sohra bus stand, open about 8 AM to 5 PM, entry around ₹10–20. Views towards the Seven Sisters Falls cliffs and the Bangladesh plains.",
+   "descLen": 160,
    "canonical": "https://xtsy.one/destinations/meghalaya/cherrapunji/eco-park-sohra",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -1276,8 +1280,8 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 8,
+   "faqSchemaQuestions": 7,
+   "questionHeadings": 10,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -1751,7 +1755,7 @@
  {
   "url": "/destinations/meghalaya/dawki/dawki-suspension-bridge",
   "status": 200,
-  "words": 1097,
+  "words": 1099,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
@@ -1802,7 +1806,7 @@
  {
   "url": "/destinations/meghalaya/dawki/dawki-umngot-river",
   "status": 200,
-  "words": 1195,
+  "words": 1205,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
@@ -2164,13 +2168,13 @@
  {
   "url": "/destinations/meghalaya/jowai/tyrshi-falls",
   "status": 200,
-  "words": 1012,
+  "words": 1203,
   "findings": [],
   "seo": {
-   "title": "Tyrshi Falls near Jowai: How to Reach & Best Time",
-   "titleLen": 49,
-   "desc": "Tyrshi Falls on the Shillong–Jowai road: short walk across rice fields, best season, and how to pair it with Ialong Park and Thadlaskein Lake.",
-   "descLen": 142,
+   "title": "Tyrshi Falls: 5 km From Jowai, How to Reach & Best Time",
+   "titleLen": 55,
+   "desc": "Tyrshi Falls is 5–8 km from Jowai and 60–65 km from Shillong. A short walk past paddy fields and an arch bridge, no ticket reported, and the best months.",
+   "descLen": 153,
    "canonical": "https://xtsy.one/destinations/meghalaya/jowai/tyrshi-falls",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -2197,12 +2201,12 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 9,
    "firstParagraphWords": 15,
    "mentionsBrand": true,
    "mentionsLocation": true,
-   "updatedDate": false
+   "updatedDate": true
   },
   "info": []
  },
@@ -2469,7 +2473,7 @@
  {
   "url": "/destinations/meghalaya/nongstoin",
   "status": 200,
-  "words": 699,
+  "words": 702,
   "findings": [],
   "seo": {
    "title": "Places to Visit in Nongstoin, Meghalaya | XTSY",
@@ -2505,13 +2509,13 @@
  {
   "url": "/destinations/meghalaya/nongstoin/jakrem-hot-springs",
   "status": 200,
-  "words": 946,
+  "words": 1154,
   "findings": [],
   "seo": {
-   "title": "Jakrem Hot Springs, Meghalaya: A Warm Natural Soak",
-   "titleLen": 50,
-   "desc": "Natural hot springs with mineral-rich water in the Khasi Hills, best from October to March. How to reach Jakrem, what to expect and nearby stops.",
-   "descLen": 145,
+   "title": "Jakrem Hot Springs: 60 km From Shillong, How to Reach",
+   "titleLen": 53,
+   "desc": "Jakrem’s warm sulphur springs are 60–64 km from Shillong on the Mawkyrwat road, 15 km from Mawkyrwat. Best from October to March; what to carry and expect.",
+   "descLen": 155,
    "canonical": "https://xtsy.one/destinations/meghalaya/nongstoin/jakrem-hot-springs",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -2538,19 +2542,19 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 7,
+   "faqSchemaQuestions": 6,
+   "questionHeadings": 9,
    "firstParagraphWords": 11,
    "mentionsBrand": true,
    "mentionsLocation": true,
-   "updatedDate": false
+   "updatedDate": true
   },
   "info": []
  },
  {
   "url": "/destinations/meghalaya/nongstoin/langshiang-falls",
   "status": 200,
-  "words": 915,
+  "words": 918,
   "findings": [],
   "seo": {
    "title": "Langshiang Falls: One of India’s Tallest, and Uncrowded",
@@ -2596,13 +2600,13 @@
  {
   "url": "/destinations/meghalaya/nongstoin/mawthadraishan-peak",
   "status": 200,
-  "words": 946,
+  "words": 1238,
   "findings": [],
   "seo": {
-   "title": "Mawthadraishan Peak: Sunrise Over a Sea of Clouds",
-   "titleLen": 49,
-   "desc": "A West Khasi Hills viewpoint known for its sea of clouds at sunrise, best from November to February. Distance from Shillong, how to reach and when to go.",
-   "descLen": 153,
+   "title": "Mawthadraishan Peak: Height, Village & Distance",
+   "titleLen": 47,
+   "desc": "1,924.5 m high and about 70 km from Shillong, near Nongshillong and Markasa villages. How to reach Mawthadraishan, the walk up and the best months for clouds.",
+   "descLen": 158,
    "canonical": "https://xtsy.one/destinations/meghalaya/nongstoin/mawthadraishan-peak",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -2629,19 +2633,19 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 4,
-   "questionHeadings": 7,
-   "firstParagraphWords": 14,
+   "faqSchemaQuestions": 7,
+   "questionHeadings": 10,
+   "firstParagraphWords": 17,
    "mentionsBrand": true,
    "mentionsLocation": true,
-   "updatedDate": false
+   "updatedDate": true
   },
   "info": []
  },
  {
   "url": "/destinations/meghalaya/nongstoin/nongkhnum-island",
   "status": 200,
-  "words": 1121,
+  "words": 1124,
   "findings": [],
   "seo": {
    "title": "Nongkhnum Island: Asia’s Second-Largest River Island",
@@ -2687,7 +2691,7 @@
  {
   "url": "/destinations/meghalaya/nongstoin/ranikor",
   "status": 200,
-  "words": 1076,
+  "words": 1079,
   "findings": [],
   "seo": {
    "title": "Ranikor, Meghalaya: The River Valley Few Tourists Reach",
@@ -2859,13 +2863,13 @@
  {
   "url": "/destinations/meghalaya/shillong/elephant-falls",
   "status": 200,
-  "words": 2091,
+  "words": 2069,
   "findings": [],
   "seo": {
-   "title": "Elephant Falls Shillong: Entry Fee, Timings & All 3 Tiers",
-   "titleLen": 57,
-   "desc": "Three tiers, one staircase: Elephant Falls is 12 km from Shillong. Entry about ₹20–30, open in daylight; allow 15–20 minutes down the steps. Best months.",
-   "descLen": 153,
+   "title": "Elephant Falls: 12 km From Shillong, Entry Fee & Timings",
+   "titleLen": 56,
+   "desc": "Elephant Falls is 12 km (30–40 minutes) from Police Bazar, Shillong. Entry ₹20, 10 AM to 6 PM; allow 15–20 minutes down the steps to all three tiers.",
+   "descLen": 149,
    "canonical": "https://xtsy.one/destinations/meghalaya/shillong/elephant-falls",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -3042,11 +3046,11 @@
  {
   "url": "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint",
   "status": 200,
-  "words": 1263,
+  "words": 1304,
   "findings": [
    {
     "rule": "aeo:FAQ schema question not on page",
-    "detail": "1/6: How far is Nongjrong Sunrise Viewpoint from Shillong?"
+    "detail": "2/7: What is the entry fee for Nongjrong Sunrise Viewpoint?"
    }
   ],
   "seo": {
@@ -3081,7 +3085,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 6,
+   "faqSchemaQuestions": 7,
    "questionHeadings": 8,
    "firstParagraphWords": 13,
    "mentionsBrand": true,
@@ -3093,13 +3097,13 @@
  {
   "url": "/destinations/meghalaya/shillong/shillong-peak",
   "status": 200,
-  "words": 1260,
+  "words": 1402,
   "findings": [],
   "seo": {
-   "title": "Shillong Peak, Shillong: Distance, Best Time & Tips",
-   "titleLen": 51,
-   "desc": "The highest point in Shillong offering panoramic views of the city and Khasi Hills. Plan your visit with best-season advice, directions, nearby stops and XTSY",
-   "descLen": 158,
+   "title": "Shillong Peak: Timings, Entry Fee & Wednesday Closing",
+   "titleLen": 53,
+   "desc": "Shillong Peak (1,965 m) is 10 km from the city, open 9 AM to 3:30 PM and closed on Wednesdays. Carry photo ID; private cars are not allowed to the top.",
+   "descLen": 151,
    "canonical": "https://xtsy.one/destinations/meghalaya/shillong/shillong-peak",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -3127,8 +3131,8 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 5,
-   "questionHeadings": 8,
+   "faqSchemaQuestions": 8,
+   "questionHeadings": 11,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -3229,13 +3233,18 @@
  {
   "url": "/destinations/meghalaya/shillong/umiam-lake",
   "status": 200,
-  "words": 1854,
-  "findings": [],
+  "words": 1931,
+  "findings": [
+   {
+    "rule": "aeo:FAQ schema question not on page",
+    "detail": "3/6: What is the entry fee for Umiam Lake?"
+   }
+  ],
   "seo": {
-   "title": "Umiam Lake (Barapani): Sunrise Spots, Boating & Distance",
-   "titleLen": 56,
-   "desc": "Umiam Lake, or Barapani, is 15 km north of Shillong on the Guwahati road. Go 6–8 AM for misty, empty viewpoints; October to May for blue skies. Boating too.",
-   "descLen": 156,
+   "title": "Umiam Lake: 15 km From Shillong, Boating & Timings",
+   "titleLen": 50,
+   "desc": "Umiam Lake (Barapani) is about 15 km from Shillong, about 40 minutes on the Guwahati road. Boating from about 9 AM to 5 PM; go 6–8 AM for mist and quiet views.",
+   "descLen": 159,
    "canonical": "https://xtsy.one/destinations/meghalaya/shillong/umiam-lake",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -3263,7 +3272,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
+   "faqSchemaQuestions": 6,
    "questionHeadings": 8,
    "firstParagraphWords": 8,
    "mentionsBrand": true,
@@ -3540,7 +3549,7 @@
  {
   "url": "/destinations/meghalaya/tura/tura-peak",
   "status": 200,
-  "words": 1078,
+  "words": 1083,
   "findings": [],
   "seo": {
    "title": "Tura Peak: The Top of the Garo Hills, a Short Trek Up",
@@ -4451,7 +4460,7 @@
  {
   "url": "/guides/10-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2303,
+  "words": 2317,
   "findings": [],
   "seo": {
    "title": "10-Day Meghalaya Itinerary: Route, Stays & Trek Tips | XTSY",
@@ -4500,7 +4509,7 @@
  {
   "url": "/guides/2-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1492,
+  "words": 1489,
   "findings": [],
   "seo": {
    "title": "2 Day Arunachal Itinerary: Itanagar, Ita Fort & Ganga Lake",
@@ -4544,7 +4553,7 @@
  {
   "url": "/guides/2-day-assam-itinerary",
   "status": 200,
-  "words": 1485,
+  "words": 1482,
   "findings": [],
   "seo": {
    "title": "2 Day Assam Itinerary: Guwahati, Kamakhya & Pobitora",
@@ -4588,7 +4597,7 @@
  {
   "url": "/guides/2-day-meghalaya-trip",
   "status": 200,
-  "words": 1569,
+  "words": 1566,
   "findings": [],
   "seo": {
    "title": "2 Day Meghalaya Trip Plan (2026) – Cost, Route & Stays",
@@ -4632,7 +4641,7 @@
  {
   "url": "/guides/2-day-mizoram-itinerary",
   "status": 200,
-  "words": 1568,
+  "words": 1565,
   "findings": [],
   "seo": {
    "title": "2 Day Mizoram Itinerary: Aizawl & Reiek",
@@ -4676,7 +4685,7 @@
  {
   "url": "/guides/2-day-nagaland-itinerary",
   "status": 200,
-  "words": 1616,
+  "words": 1625,
   "findings": [],
   "seo": {
    "title": "2 Day Nagaland Itinerary: Kohima, Kisama & Khonoma",
@@ -4720,7 +4729,7 @@
  {
   "url": "/guides/2-day-shillong-itinerary",
   "status": 200,
-  "words": 1347,
+  "words": 1318,
   "findings": [],
   "seo": {
    "title": "2-Day Shillong Itinerary — Perfect Weekend Plan",
@@ -4754,7 +4763,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 50,
+   "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -4764,7 +4773,7 @@
  {
   "url": "/guides/2-day-tripura-itinerary",
   "status": 200,
-  "words": 1503,
+  "words": 1500,
   "findings": [],
   "seo": {
    "title": "2 Day Tripura Itinerary: Agartala, Neermahal & Udaipur",
@@ -4808,7 +4817,7 @@
  {
   "url": "/guides/3-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1645,
+  "words": 1642,
   "findings": [],
   "seo": {
    "title": "3 Day Arunachal Itinerary: Ziro Valley & Apatani Villages",
@@ -4852,7 +4861,7 @@
  {
   "url": "/guides/3-day-assam-itinerary",
   "status": 200,
-  "words": 1501,
+  "words": 1498,
   "findings": [],
   "seo": {
    "title": "3 Day Assam Itinerary: Guwahati & Kaziranga Safari",
@@ -4896,7 +4905,7 @@
  {
   "url": "/guides/3-day-mizoram-itinerary",
   "status": 200,
-  "words": 1581,
+  "words": 1590,
   "findings": [],
   "seo": {
    "title": "3 Day Mizoram Itinerary: Aizawl, Reiek & Vantawng Falls",
@@ -4940,7 +4949,7 @@
  {
   "url": "/guides/3-day-nagaland-itinerary",
   "status": 200,
-  "words": 1571,
+  "words": 1568,
   "findings": [],
   "seo": {
    "title": "3 Day Nagaland Itinerary: Kohima, Khonoma & Dzükou Valley",
@@ -4984,7 +4993,7 @@
  {
   "url": "/guides/3-day-tripura-itinerary",
   "status": 200,
-  "words": 1545,
+  "words": 1542,
   "findings": [],
   "seo": {
    "title": "3 Day Tripura Itinerary: Agartala, Neermahal & Unakoti",
@@ -5028,7 +5037,7 @@
  {
   "url": "/guides/4-day-arunachal-pradesh-itinerary",
   "status": 200,
-  "words": 1532,
+  "words": 1545,
   "findings": [],
   "seo": {
    "title": "4 Day Arunachal Itinerary: Dirang, Sela Pass & Tawang",
@@ -5072,7 +5081,7 @@
  {
   "url": "/guides/4-day-assam-itinerary",
   "status": 200,
-  "words": 1480,
+  "words": 1477,
   "findings": [],
   "seo": {
    "title": "4 Day Assam Itinerary: Kaziranga, Jorhat & Majuli Island",
@@ -5116,7 +5125,7 @@
  {
   "url": "/guides/4-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1351,
+  "words": 1322,
   "findings": [],
   "seo": {
    "title": "4-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
@@ -5150,7 +5159,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -5160,7 +5169,7 @@
  {
   "url": "/guides/6-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1362,
+  "words": 1333,
   "findings": [],
   "seo": {
    "title": "6-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
@@ -5194,7 +5203,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -5204,7 +5213,7 @@
  {
   "url": "/guides/7-day-meghalaya-itinerary",
   "status": 200,
-  "words": 2338,
+  "words": 2335,
   "findings": [],
   "seo": {
    "title": "7-Day Meghalaya Itinerary 2026: The XTSY Deep Dive",
@@ -5248,7 +5257,7 @@
  {
   "url": "/guides/8-day-meghalaya-itinerary",
   "status": 200,
-  "words": 1367,
+  "words": 1338,
   "findings": [],
   "seo": {
    "title": "8-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
@@ -5282,7 +5291,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -5292,7 +5301,7 @@
  {
   "url": "/guides/annapurna-base-camp-trek",
   "status": 200,
-  "words": 935,
+  "words": 932,
   "findings": [],
   "seo": {
    "title": "Annapurna Base Camp Trek & Annapurna Circuit Guide",
@@ -5336,7 +5345,7 @@
  {
   "url": "/guides/arunachal-pradesh-tour-packages",
   "status": 200,
-  "words": 1450,
+  "words": 1447,
   "findings": [],
   "seo": {
    "title": "Tour packages Arunachal Pradesh (2026) | XTSY",
@@ -5380,7 +5389,7 @@
  {
   "url": "/guides/assam-tour-packages",
   "status": 200,
-  "words": 1427,
+  "words": 1424,
   "findings": [],
   "seo": {
    "title": "Tour packages Assam (2026) | XTSY",
@@ -5424,7 +5433,7 @@
  {
   "url": "/guides/backpacking-northeast-india",
   "status": 200,
-  "words": 1515,
+  "words": 1504,
   "findings": [],
   "seo": {
    "title": "Backpacking Northeast India 2026 — Complete Guide",
@@ -5458,7 +5467,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 6,
-   "firstParagraphWords": 54,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -5468,7 +5477,7 @@
  {
   "url": "/guides/best-chinese-restaurant-in-shillong",
   "status": 200,
-  "words": 1326,
+  "words": 1323,
   "findings": [],
   "seo": {
    "title": "Indo-Chinese in Shillong: Chilli Chicken to Hakka Noodles",
@@ -5512,7 +5521,7 @@
  {
   "url": "/guides/best-family-trips-in-india",
   "status": 200,
-  "words": 1375,
+  "words": 1372,
   "findings": [],
   "seo": {
    "title": "Best Family Trips in India: 12 Places, Best Months",
@@ -5556,7 +5565,7 @@
  {
   "url": "/guides/best-glamping-in-shillong",
   "status": 200,
-  "words": 1088,
+  "words": 1085,
   "findings": [],
   "seo": {
    "title": "Best Glamping in Shillong (2026) | XTSY",
@@ -5602,7 +5611,7 @@
  {
   "url": "/guides/best-solo-trips-in-india",
   "status": 200,
-  "words": 1390,
+  "words": 1401,
   "findings": [],
   "seo": {
    "title": "Best Solo Trips in India: 12 Places and When to Go",
@@ -5646,7 +5655,7 @@
  {
   "url": "/guides/best-time-to-visit-india",
   "status": 200,
-  "words": 1684,
+  "words": 1681,
   "findings": [
    {
     "rule": "stale:year",
@@ -5715,7 +5724,7 @@
  {
   "url": "/guides/best-time-to-visit-meghalaya",
   "status": 200,
-  "words": 1215,
+  "words": 1231,
   "findings": [],
   "seo": {
    "title": "Best Time to Visit Meghalaya: Month by Month, Pros & Cons",
@@ -5756,7 +5765,7 @@
  {
   "url": "/guides/best-time-to-visit-northeast-india",
   "status": 200,
-  "words": 1406,
+  "words": 1403,
   "findings": [
    {
     "rule": "stale:year",
@@ -5809,7 +5818,7 @@
  {
   "url": "/guides/best-trips-for-couples-in-india",
   "status": 200,
-  "words": 1411,
+  "words": 1417,
   "findings": [],
   "seo": {
    "title": "Best Trips for Couples in India: 12 Places, Best Months",
@@ -5853,7 +5862,7 @@
  {
   "url": "/guides/bhutan-trip-from-india",
   "status": 200,
-  "words": 1219,
+  "words": 1227,
   "findings": [],
   "seo": {
    "title": "Bhutan Trip from India: Permit, SDF ₹1,200 & Routes",
@@ -5897,7 +5906,7 @@
  {
   "url": "/guides/bike-trip-agartala",
   "status": 200,
-  "words": 1468,
+  "words": 1465,
   "findings": [],
   "seo": {
    "title": "Bike Trip Agartala 2026 — Route, Permits & Stays",
@@ -5941,7 +5950,7 @@
  {
   "url": "/guides/bike-trip-aizawl",
   "status": 200,
-  "words": 1500,
+  "words": 1497,
   "findings": [],
   "seo": {
    "title": "Bike Trip Aizawl 2026 — Route, Permits & Stays",
@@ -5985,7 +5994,7 @@
  {
   "url": "/guides/bike-trip-arunachal-pradesh",
   "status": 200,
-  "words": 1470,
+  "words": 1467,
   "findings": [],
   "seo": {
    "title": "Bike Trip Arunachal Pradesh 2026",
@@ -6029,7 +6038,7 @@
  {
   "url": "/guides/bike-trip-assam",
   "status": 200,
-  "words": 1425,
+  "words": 1422,
   "findings": [],
   "seo": {
    "title": "Bike Trip Assam 2026 — Route, Permits & Stays",
@@ -6073,7 +6082,7 @@
  {
   "url": "/guides/bike-trip-cherrapunji",
   "status": 200,
-  "words": 1523,
+  "words": 1520,
   "findings": [],
   "seo": {
    "title": "Bike Trip Cherrapunji 2026 — Route, Permits & Stays",
@@ -6117,7 +6126,7 @@
  {
   "url": "/guides/bike-trip-dawki",
   "status": 200,
-  "words": 1546,
+  "words": 1543,
   "findings": [],
   "seo": {
    "title": "Bike Trip Dawki 2026 — Route, Permits & Stays",
@@ -6161,7 +6170,7 @@
  {
   "url": "/guides/bike-trip-guwahati",
   "status": 200,
-  "words": 1508,
+  "words": 1505,
   "findings": [],
   "seo": {
    "title": "Bike Trip Guwahati 2026 — Route, Permits & Stays",
@@ -6205,7 +6214,7 @@
  {
   "url": "/guides/bike-trip-imphal",
   "status": 200,
-  "words": 1479,
+  "words": 1476,
   "findings": [],
   "seo": {
    "title": "Bike Trip Imphal 2026 — Route, Permits & Stays",
@@ -6249,7 +6258,7 @@
  {
   "url": "/guides/bike-trip-jowai",
   "status": 200,
-  "words": 1509,
+  "words": 1506,
   "findings": [],
   "seo": {
    "title": "Bike Trip Jowai 2026 — Route, Permits & Stays",
@@ -6293,7 +6302,7 @@
  {
   "url": "/guides/bike-trip-kaziranga",
   "status": 200,
-  "words": 1527,
+  "words": 1524,
   "findings": [],
   "seo": {
    "title": "Bike Trip Kaziranga 2026 — Route, Permits & Stays",
@@ -6337,7 +6346,7 @@
  {
   "url": "/guides/bike-trip-kohima",
   "status": 200,
-  "words": 1502,
+  "words": 1499,
   "findings": [],
   "seo": {
    "title": "Bike Trip Kohima 2026 — Route, Permits & Stays",
@@ -6381,7 +6390,7 @@
  {
   "url": "/guides/bike-trip-mawlynnong",
   "status": 200,
-  "words": 1541,
+  "words": 1538,
   "findings": [],
   "seo": {
    "title": "Bike Trip Mawlynnong 2026 — Route, Permits & Stays",
@@ -6425,7 +6434,7 @@
  {
   "url": "/guides/bike-trip-meghalaya",
   "status": 200,
-  "words": 1438,
+  "words": 1435,
   "findings": [],
   "seo": {
    "title": "Bike Trip Meghalaya 2026 — Route, Permits & Stays",
@@ -6469,7 +6478,7 @@
  {
   "url": "/guides/bike-trip-nongjrong",
   "status": 200,
-  "words": 1505,
+  "words": 1502,
   "findings": [],
   "seo": {
    "title": "Bike Trip Nongjrong 2026 — Route, Permits & Stays",
@@ -6513,7 +6522,7 @@
  {
   "url": "/guides/bike-trip-shillong",
   "status": 200,
-  "words": 1435,
+  "words": 1432,
   "findings": [],
   "seo": {
    "title": "Bike Trip Shillong 2026 — Route, Permits & Stays",
@@ -6557,7 +6566,7 @@
  {
   "url": "/guides/bike-trip-shnongpdeng",
   "status": 200,
-  "words": 1533,
+  "words": 1530,
   "findings": [],
   "seo": {
    "title": "Bike Trip Shnongpdeng 2026 — Route, Permits & Stays",
@@ -6601,7 +6610,7 @@
  {
   "url": "/guides/bike-trip-tawang",
   "status": 200,
-  "words": 1581,
+  "words": 1578,
   "findings": [],
   "seo": {
    "title": "Bike Trip Tawang 2026 — Route, Permits & Stays",
@@ -6645,7 +6654,7 @@
  {
   "url": "/guides/bike-trip-ziro",
   "status": 200,
-  "words": 1558,
+  "words": 1555,
   "findings": [],
   "seo": {
    "title": "Bike Trip Ziro 2026 — Route, Permits & Stays",
@@ -6689,7 +6698,7 @@
  {
   "url": "/guides/birdwatching-meghalaya",
   "status": 200,
-  "words": 1173,
+  "words": 1144,
   "findings": [],
   "seo": {
    "title": "Birdwatching in Meghalaya 2026 — Species Guide | XTSY",
@@ -6723,7 +6732,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -6733,7 +6742,7 @@
  {
   "url": "/guides/birthday-party-restaurant-shillong",
   "status": 200,
-  "words": 1130,
+  "words": 1127,
   "findings": [],
   "seo": {
    "title": "Birthday & Group Dinners in Shillong: 10% Off Dine-In",
@@ -6777,7 +6786,7 @@
  {
   "url": "/guides/biryani-in-shillong",
   "status": 200,
-  "words": 1167,
+  "words": 1164,
   "findings": [],
   "seo": {
    "title": "Biryani & Tandoor in Shillong: 10% Off Dine-In | TAB Bistro",
@@ -6821,7 +6830,7 @@
  {
   "url": "/guides/breakfast-in-shillong",
   "status": 200,
-  "words": 1147,
+  "words": 1150,
   "findings": [],
   "seo": {
    "title": "Breakfast in Shillong From 8:45 AM: Dosa, Parathas, 10% Off",
@@ -6865,7 +6874,7 @@
  {
   "url": "/guides/budget-stay-shillong",
   "status": 200,
-  "words": 1519,
+  "words": 1516,
   "findings": [],
   "seo": {
    "title": "Hostels & Dorm Beds in Shillong from ₹450 | XTSY",
@@ -6911,7 +6920,7 @@
  {
   "url": "/guides/budget-trip-meghalaya",
   "status": 200,
-  "words": 1484,
+  "words": 1455,
   "findings": [],
   "seo": {
    "title": "Budget Trip to Meghalaya — Complete Guide Under ₹10K",
@@ -6945,7 +6954,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 6,
-   "firstParagraphWords": 55,
+   "firstParagraphWords": 29,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -6955,7 +6964,7 @@
  {
   "url": "/guides/cafes-in-shillong",
   "status": 200,
-  "words": 1351,
+  "words": 1354,
   "findings": [],
   "seo": {
    "title": "12 Best Cafés in Shillong (2026): Prices & One With 10% Off",
@@ -6999,7 +7008,7 @@
  {
   "url": "/guides/camping-in-shnongpdeng",
   "status": 200,
-  "words": 1273,
+  "words": 1244,
   "findings": [],
   "seo": {
    "title": "Camping in Shnongpdeng Meghalaya 2026 | XTSY",
@@ -7034,7 +7043,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 69,
+   "firstParagraphWords": 43,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7044,7 +7053,7 @@
  {
   "url": "/guides/car-booking-shillong",
   "status": 200,
-  "words": 1140,
+  "words": 1111,
   "findings": [],
   "seo": {
    "title": "Car Booking Shillong — Instant Online | XTSY Rentals",
@@ -7078,7 +7087,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7088,7 +7097,7 @@
  {
   "url": "/guides/car-rental-guwahati",
   "status": 200,
-  "words": 1264,
+  "words": 1271,
   "findings": [],
   "seo": {
    "title": "Car Rental in Guwahati — Best Rates 2026 | XTSY",
@@ -7132,7 +7141,7 @@
  {
   "url": "/guides/cherrapunji-tour-package",
   "status": 200,
-  "words": 2255,
+  "words": 2252,
   "findings": [],
   "seo": {
    "title": "Cherrapunji Tour Package 2026: XTSY Root Bridge Tours",
@@ -7176,7 +7185,7 @@
  {
   "url": "/guides/chitwan-national-park-guide",
   "status": 200,
-  "words": 964,
+  "words": 961,
   "findings": [],
   "seo": {
    "title": "Chitwan National Park: Rhino Safari, Best Time & Getting Th…",
@@ -7220,7 +7229,7 @@
  {
   "url": "/guides/christmas-in-shillong",
   "status": 200,
-  "words": 1723,
+  "words": 1733,
   "findings": [],
   "seo": {
    "title": "Christmas & New Year in Shillong 2026: What to Expect",
@@ -7264,7 +7273,7 @@
  {
   "url": "/guides/corporate-retreat-aizawl",
   "status": 200,
-  "words": 1516,
+  "words": 1513,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Aizawl 2026 – XTSY",
@@ -7308,7 +7317,7 @@
  {
   "url": "/guides/corporate-retreat-assam",
   "status": 200,
-  "words": 1351,
+  "words": 1348,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Assam 2026 – XTSY",
@@ -7352,7 +7361,7 @@
  {
   "url": "/guides/corporate-retreat-dawki",
   "status": 200,
-  "words": 1554,
+  "words": 1551,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Dawki 2026 – XTSY",
@@ -7396,7 +7405,7 @@
  {
   "url": "/guides/corporate-retreat-guwahati",
   "status": 200,
-  "words": 1516,
+  "words": 1513,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Guwahati 2026 – XTSY",
@@ -7440,7 +7449,7 @@
  {
   "url": "/guides/corporate-retreat-jowai",
   "status": 200,
-  "words": 1516,
+  "words": 1513,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Jowai 2026 – XTSY",
@@ -7484,7 +7493,7 @@
  {
   "url": "/guides/corporate-retreat-kaziranga",
   "status": 200,
-  "words": 1535,
+  "words": 1532,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Kaziranga 2026 – XTSY",
@@ -7528,7 +7537,7 @@
  {
   "url": "/guides/corporate-retreat-nongjrong",
   "status": 200,
-  "words": 1431,
+  "words": 1428,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Nongjrong 2026 – XTSY",
@@ -7572,7 +7581,7 @@
  {
   "url": "/guides/corporate-retreat-shillong",
   "status": 200,
-  "words": 894,
+  "words": 865,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Shillong — Team Offsite | XTSY",
@@ -7606,7 +7615,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 2,
-   "firstParagraphWords": 50,
+   "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7616,7 +7625,7 @@
  {
   "url": "/guides/corporate-retreat-shnongpdeng",
   "status": 200,
-  "words": 1459,
+  "words": 1456,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Shnongpdeng 2026 – XTSY",
@@ -7660,7 +7669,7 @@
  {
   "url": "/guides/corporate-retreat-tawang",
   "status": 200,
-  "words": 1586,
+  "words": 1583,
   "findings": [],
   "seo": {
    "title": "Corporate Retreat in Tawang 2026 – XTSY",
@@ -7704,7 +7713,7 @@
  {
   "url": "/guides/couples-hostel-shillong",
   "status": 200,
-  "words": 1905,
+  "words": 1902,
   "findings": [],
   "seo": {
    "title": "Hostel for Couples in Shillong 2026: XTSY Private Rooms",
@@ -7750,13 +7759,13 @@
  {
   "url": "/guides/dawki-river-boating",
   "status": 200,
-  "words": 1697,
+  "words": 1705,
   "findings": [],
   "seo": {
-   "title": "Dawki Boating: Price, Timings & When the Water Is Clearest",
-   "titleLen": 58,
-   "desc": "Boat rides on the Umngot at Dawki and Shnongpdeng: what a ride costs, when boats run and why November to February gives the glass-clear water.",
-   "descLen": 142,
+   "title": "Dawki Boating Price: ₹600–1,200 per Boat, Timings & Tips",
+   "titleLen": 56,
+   "desc": "A boat at Dawki costs about ₹600–1,200 for the whole boat, not per person. When boats run, how long the ride is and why November to April is clearest.",
+   "descLen": 150,
    "canonical": "https://xtsy.one/guides/dawki-river-boating",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -7795,7 +7804,7 @@
  {
   "url": "/guides/dawki-to-mawlynnong-guide",
   "status": 200,
-  "words": 1543,
+  "words": 1522,
   "findings": [],
   "seo": {
    "title": "Dawki to Mawlynnong Day Trip Guide 2026 | XTSY",
@@ -7829,7 +7838,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 5,
-   "firstParagraphWords": 66,
+   "firstParagraphWords": 40,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7839,7 +7848,7 @@
  {
   "url": "/guides/dawki-tour-package",
   "status": 200,
-  "words": 2259,
+  "words": 2256,
   "findings": [],
   "seo": {
    "title": "Dawki Tour Package 2026: Clear River & Camping | XTSY",
@@ -7883,7 +7892,7 @@
  {
   "url": "/guides/dorms-in-shillong",
   "status": 200,
-  "words": 1468,
+  "words": 1465,
   "findings": [],
   "seo": {
    "title": "Dorms in Shillong | Best Hostels & Budget Stays",
@@ -7929,7 +7938,7 @@
  {
   "url": "/guides/everest-base-camp-trek",
   "status": 200,
-  "words": 1051,
+  "words": 1048,
   "findings": [],
   "seo": {
    "title": "Everest Base Camp Trek: Route, Days, Altitude & Season",
@@ -7973,7 +7982,7 @@
  {
   "url": "/guides/fishing-in-dawki",
   "status": 200,
-  "words": 1253,
+  "words": 1224,
   "findings": [],
   "seo": {
    "title": "Fishing in Dawki Meghalaya 2026 — Guide | XTSY",
@@ -8008,7 +8017,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 2,
-   "firstParagraphWords": 66,
+   "firstParagraphWords": 40,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -8018,7 +8027,7 @@
  {
   "url": "/guides/glamping-in-shillong-last-minute",
   "status": 200,
-  "words": 1091,
+  "words": 1088,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Last Minute (2026) | XTSY",
@@ -8064,7 +8073,7 @@
  {
   "url": "/guides/glamping-in-shillong-this-weekend",
   "status": 200,
-  "words": 1091,
+  "words": 1088,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong This Weekend (2026) | XTSY",
@@ -8110,7 +8119,7 @@
  {
   "url": "/guides/glamping-in-shillong-today",
   "status": 200,
-  "words": 1089,
+  "words": 1086,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Today (2026) | XTSY",
@@ -8156,7 +8165,7 @@
  {
   "url": "/guides/glamping-in-shillong-tomorrow",
   "status": 200,
-  "words": 1089,
+  "words": 1086,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Tomorrow (2026) | XTSY",
@@ -8202,7 +8211,7 @@
  {
   "url": "/guides/glamping-in-shillong-tonight",
   "status": 200,
-  "words": 1089,
+  "words": 1086,
   "findings": [],
   "seo": {
    "title": "Glamping in Shillong Tonight (2026) | XTSY",
@@ -8248,7 +8257,7 @@
  {
   "url": "/guides/glamping-near-shillong-airport",
   "status": 200,
-  "words": 1088,
+  "words": 1085,
   "findings": [],
   "seo": {
    "title": "Airport Glamping in Shillong (2026) | XTSY",
@@ -8294,7 +8303,7 @@
  {
   "url": "/guides/group-booking-shillong",
   "status": 200,
-  "words": 1012,
+  "words": 1009,
   "findings": [],
   "seo": {
    "title": "Group Booking Shillong — Dorms & Rooms | XTSY",
@@ -8349,7 +8358,7 @@
  {
   "url": "/guides/group-stay-shillong",
   "status": 200,
-  "words": 1530,
+  "words": 1527,
   "findings": [],
   "seo": {
    "title": "Group Stay in Shillong — 4 to 20 Guests | XTSY",
@@ -8404,7 +8413,7 @@
  {
   "url": "/guides/guwahati-to-baghmara",
   "status": 200,
-  "words": 1712,
+  "words": 1709,
   "findings": [],
   "seo": {
    "title": "Guwahati to Baghmara (2026) | XTSY",
@@ -8448,7 +8457,7 @@
  {
   "url": "/guides/guwahati-to-bomdila",
   "status": 200,
-  "words": 1736,
+  "words": 1733,
   "findings": [],
   "seo": {
    "title": "Guwahati to Bomdila (2026) | XTSY",
@@ -8492,7 +8501,7 @@
  {
   "url": "/guides/guwahati-to-cherrapunji",
   "status": 200,
-  "words": 1706,
+  "words": 1703,
   "findings": [],
   "seo": {
    "title": "Guwahati to Cherrapunji (2026) | XTSY",
@@ -8536,7 +8545,7 @@
  {
   "url": "/guides/guwahati-to-dawki",
   "status": 200,
-  "words": 1729,
+  "words": 1726,
   "findings": [],
   "seo": {
    "title": "Guwahati to Dawki (2026) | XTSY",
@@ -8580,7 +8589,7 @@
  {
   "url": "/guides/guwahati-to-dzukou-valley",
   "status": 200,
-  "words": 1666,
+  "words": 1663,
   "findings": [],
   "seo": {
    "title": "Guwahati to Dzukou Valley (2026) | XTSY",
@@ -8624,7 +8633,7 @@
  {
   "url": "/guides/guwahati-to-itanagar",
   "status": 200,
-  "words": 1685,
+  "words": 1682,
   "findings": [],
   "seo": {
    "title": "Guwahati to Itanagar (2026) | XTSY",
@@ -8668,7 +8677,7 @@
  {
   "url": "/guides/guwahati-to-jorhat",
   "status": 200,
-  "words": 1677,
+  "words": 1674,
   "findings": [],
   "seo": {
    "title": "Guwahati to Jorhat (2026) | XTSY",
@@ -8712,7 +8721,7 @@
  {
   "url": "/guides/guwahati-to-jowai",
   "status": 200,
-  "words": 1691,
+  "words": 1688,
   "findings": [],
   "seo": {
    "title": "Guwahati to Jowai (2026) | XTSY",
@@ -8756,7 +8765,7 @@
  {
   "url": "/guides/guwahati-to-kamakhya",
   "status": 200,
-  "words": 1677,
+  "words": 1674,
   "findings": [],
   "seo": {
    "title": "Guwahati to Kamakhya (2026) | XTSY",
@@ -8800,7 +8809,7 @@
  {
   "url": "/guides/guwahati-to-kaziranga",
   "status": 200,
-  "words": 1697,
+  "words": 1694,
   "findings": [],
   "seo": {
    "title": "Guwahati to Kaziranga (2026) | XTSY",
@@ -8844,7 +8853,7 @@
  {
   "url": "/guides/guwahati-to-kohima",
   "status": 200,
-  "words": 1653,
+  "words": 1650,
   "findings": [],
   "seo": {
    "title": "Guwahati to Kohima (2026) | XTSY",
@@ -8888,7 +8897,7 @@
  {
   "url": "/guides/guwahati-to-majuli",
   "status": 200,
-  "words": 1689,
+  "words": 1686,
   "findings": [],
   "seo": {
    "title": "Guwahati to Majuli (2026) | XTSY",
@@ -8932,7 +8941,7 @@
  {
   "url": "/guides/guwahati-to-mawlynnong",
   "status": 200,
-  "words": 1724,
+  "words": 1721,
   "findings": [],
   "seo": {
    "title": "Guwahati to Mawlynnong (2026) | XTSY",
@@ -8976,7 +8985,7 @@
  {
   "url": "/guides/guwahati-to-mawsynram",
   "status": 200,
-  "words": 1708,
+  "words": 1705,
   "findings": [],
   "seo": {
    "title": "Guwahati to Mawsynram (2026) | XTSY",
@@ -9020,7 +9029,7 @@
  {
   "url": "/guides/guwahati-to-meghalaya-road-trip",
   "status": 200,
-  "words": 1498,
+  "words": 1474,
   "findings": [],
   "seo": {
    "title": "Guwahati to Meghalaya Road Trip Guide 2026 | XTSY",
@@ -9054,7 +9063,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 67,
+   "firstParagraphWords": 46,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -9064,7 +9073,7 @@
  {
   "url": "/guides/guwahati-to-mon",
   "status": 200,
-  "words": 1617,
+  "words": 1614,
   "findings": [],
   "seo": {
    "title": "Guwahati to Mon (2026) | XTSY — Routes, Costs & Stays",
@@ -9108,7 +9117,7 @@
  {
   "url": "/guides/guwahati-to-nongstoin",
   "status": 200,
-  "words": 1680,
+  "words": 1677,
   "findings": [],
   "seo": {
    "title": "Guwahati to Nongstoin (2026) | XTSY",
@@ -9152,7 +9161,7 @@
  {
   "url": "/guides/guwahati-to-pasighat",
   "status": 200,
-  "words": 1684,
+  "words": 1681,
   "findings": [],
   "seo": {
    "title": "Guwahati to Pasighat (2026) | XTSY",
@@ -9196,7 +9205,7 @@
  {
   "url": "/guides/guwahati-to-shillong",
   "status": 200,
-  "words": 1946,
+  "words": 1943,
   "findings": [],
   "seo": {
    "title": "Guwahati to Shillong: Taxi, Bus, Fares and Time (2026)",
@@ -9249,7 +9258,7 @@
  {
   "url": "/guides/guwahati-to-sivasagar",
   "status": 200,
-  "words": 1677,
+  "words": 1674,
   "findings": [],
   "seo": {
    "title": "Guwahati to Sivasagar (2026) | XTSY",
@@ -9293,7 +9302,7 @@
  {
   "url": "/guides/guwahati-to-tawang",
   "status": 200,
-  "words": 1736,
+  "words": 1733,
   "findings": [],
   "seo": {
    "title": "Guwahati to Tawang (2026) | XTSY",
@@ -9337,7 +9346,7 @@
  {
   "url": "/guides/guwahati-to-tezpur",
   "status": 200,
-  "words": 1506,
+  "words": 1529,
   "findings": [],
   "seo": {
    "title": "Guwahati to Tezpur (2026) | XTSY",
@@ -9381,7 +9390,7 @@
  {
   "url": "/guides/guwahati-to-tura",
   "status": 200,
-  "words": 1720,
+  "words": 1722,
   "findings": [],
   "seo": {
    "title": "Guwahati to Tura (2026) | XTSY",
@@ -9425,7 +9434,7 @@
  {
   "url": "/guides/guwahati-to-williamnagar",
   "status": 200,
-  "words": 1679,
+  "words": 1676,
   "findings": [],
   "seo": {
    "title": "Guwahati to Williamnagar (2026) | XTSY",
@@ -9469,7 +9478,7 @@
  {
   "url": "/guides/guwahati-to-ziro",
   "status": 200,
-  "words": 1720,
+  "words": 1717,
   "findings": [],
   "seo": {
    "title": "Guwahati to Ziro (2026) | XTSY",
@@ -9513,7 +9522,7 @@
  {
   "url": "/guides/haa-valley-bhutan",
   "status": 200,
-  "words": 1036,
+  "words": 1033,
   "findings": [
    {
     "rule": "stale:year",
@@ -9562,7 +9571,7 @@
  {
   "url": "/guides/hidden-places-in-meghalaya",
   "status": 200,
-  "words": 914,
+  "words": 917,
   "findings": [],
   "seo": {
    "title": "Hidden Places in Meghalaya Tourists Miss | XTSY",
@@ -9603,7 +9612,7 @@
  {
   "url": "/guides/honeymoon-package-meghalaya",
   "status": 200,
-  "words": 1408,
+  "words": 1405,
   "findings": [],
   "seo": {
    "title": "Honeymoon Package Meghalaya 2026 – Custom by XTSY",
@@ -9647,7 +9656,7 @@
  {
   "url": "/guides/honeymoon-package-shillong",
   "status": 200,
-  "words": 1406,
+  "words": 1403,
   "findings": [],
   "seo": {
    "title": "Honeymoon Package Shillong 2026 – Custom by XTSY",
@@ -9691,7 +9700,7 @@
  {
   "url": "/guides/hospital-accommodation-shillong",
   "status": 200,
-  "words": 959,
+  "words": 968,
   "findings": [],
   "seo": {
    "title": "Hospital Accommodation Shillong — Near NEIGRIHMS",
@@ -9750,7 +9759,7 @@
  {
   "url": "/guides/hostel-in-shillong-last-minute",
   "status": 200,
-  "words": 1175,
+  "words": 1172,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Last Minute — XTSY, New Shillong Township",
@@ -9813,7 +9822,7 @@
  {
   "url": "/guides/hostel-in-shillong-now",
   "status": 200,
-  "words": 1176,
+  "words": 1173,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Right Now — XTSY, New Shillong Township",
@@ -9876,7 +9885,7 @@
  {
   "url": "/guides/hostel-in-shillong-this-weekend",
   "status": 200,
-  "words": 1177,
+  "words": 1174,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong This Weekend",
@@ -9939,7 +9948,7 @@
  {
   "url": "/guides/hostel-in-shillong-tomorrow",
   "status": 200,
-  "words": 1166,
+  "words": 1163,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Tomorrow — XTSY, New Shillong Township",
@@ -10002,7 +10011,7 @@
  {
   "url": "/guides/hostel-in-shillong-tonight",
   "status": 200,
-  "words": 1169,
+  "words": 1166,
   "findings": [],
   "seo": {
    "title": "Hostel in Shillong Tonight — XTSY, New Shillong Township",
@@ -10065,7 +10074,7 @@
  {
   "url": "/guides/hostel-near-meghalaya-assembly",
   "status": 200,
-  "words": 1118,
+  "words": 1115,
   "findings": [],
   "seo": {
    "title": "Hostel near the new Assembly | XTSY New Shillong",
@@ -10118,7 +10127,7 @@
  {
   "url": "/guides/hostel-near-mlcu-sti-hub",
   "status": 200,
-  "words": 1133,
+  "words": 1130,
   "findings": [],
   "seo": {
    "title": "Hostel near the MLCU STI Hub | XTSY New Shillong",
@@ -10171,7 +10180,7 @@
  {
   "url": "/guides/hostel-near-police-bazar-shillong",
   "status": 200,
-  "words": 1095,
+  "words": 1092,
   "findings": [],
   "seo": {
    "title": "Hostel near Police Bazar: Dorms & Rooms | XTSY New Shillong",
@@ -10226,7 +10235,7 @@
  {
   "url": "/guides/hostel-near-shillong-airport",
   "status": 200,
-  "words": 1104,
+  "words": 1101,
   "findings": [],
   "seo": {
    "title": "Hostel near Shillong Airport (Umroi): XTSY, New Shillong",
@@ -10281,7 +10290,7 @@
  {
   "url": "/guides/hostel-near-windermere-resort-shillong",
   "status": 200,
-  "words": 1071,
+  "words": 1068,
   "findings": [],
   "seo": {
    "title": "Hostel near Windermere Resort | XTSY New Shillong",
@@ -10334,7 +10343,7 @@
  {
   "url": "/guides/hostel-near-zostel-shillong",
   "status": 200,
-  "words": 1049,
+  "words": 1046,
   "findings": [],
   "seo": {
    "title": "Hostel near Zostel Shillong | XTSY New Shillong",
@@ -10387,7 +10396,7 @@
  {
   "url": "/guides/hostels-in-shillong-compared",
   "status": 200,
-  "words": 1455,
+  "words": 1452,
   "findings": [
    {
     "rule": "rating:review count",
@@ -10453,7 +10462,7 @@
  {
   "url": "/guides/hostels-in-shillong-today",
   "status": 200,
-  "words": 1157,
+  "words": 1154,
   "findings": [],
   "seo": {
    "title": "Hostels in Shillong Today — Beds from ₹450 | XTSY",
@@ -10516,7 +10525,7 @@
  {
   "url": "/guides/hotels-in-shillong-available-now",
   "status": 200,
-  "words": 1047,
+  "words": 1044,
   "findings": [],
   "seo": {
    "title": "Hotels in Shillong Available Now (1 January 1970)",
@@ -10571,7 +10580,7 @@
  {
   "url": "/guides/how-to-reach-cherrapunji",
   "status": 200,
-  "words": 1504,
+  "words": 1475,
   "findings": [],
   "seo": {
    "title": "How to Reach Cherrapunji 2026 — From Shillong & More",
@@ -10605,7 +10614,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 67,
+   "firstParagraphWords": 41,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -10615,7 +10624,7 @@
  {
   "url": "/guides/how-to-reach-dawki",
   "status": 200,
-  "words": 1533,
+  "words": 1504,
   "findings": [],
   "seo": {
    "title": "How to Reach Dawki 2026 — Crystal River Guide | XTSY",
@@ -10649,7 +10658,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 68,
+   "firstParagraphWords": 42,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -10659,7 +10668,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-bangalore",
   "status": 200,
-  "words": 1370,
+  "words": 1341,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Bangalore 2026 — Guide",
@@ -10693,7 +10702,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -10703,7 +10712,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-delhi",
   "status": 200,
-  "words": 1393,
+  "words": 1364,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Delhi 2026 — Best Routes",
@@ -10737,7 +10746,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -10747,7 +10756,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-kolkata",
   "status": 200,
-  "words": 1373,
+  "words": 1344,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Kolkata 2026 — Guide",
@@ -10781,7 +10790,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 48,
+   "firstParagraphWords": 22,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -10791,7 +10800,7 @@
  {
   "url": "/guides/how-to-reach-meghalaya-from-mumbai",
   "status": 200,
-  "words": 1406,
+  "words": 1377,
   "findings": [],
   "seo": {
    "title": "How to Reach Meghalaya from Mumbai 2026 — Guide",
@@ -10825,7 +10834,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 45,
+   "firstParagraphWords": 19,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -10835,7 +10844,7 @@
  {
   "url": "/guides/how-to-reach-shillong",
   "status": 200,
-  "words": 1528,
+  "words": 1525,
   "findings": [],
   "seo": {
    "title": "How to Reach Shillong by Air, Train and Road (2026)",
@@ -10879,7 +10888,7 @@
  {
   "url": "/guides/india-itinerary-2-weeks",
   "status": 200,
-  "words": 1342,
+  "words": 1339,
   "findings": [
    {
     "rule": "stale:year",
@@ -10928,7 +10937,7 @@
  {
   "url": "/guides/india-itinerary-3-weeks",
   "status": 200,
-  "words": 1335,
+  "words": 1332,
   "findings": [
    {
     "rule": "stale:year",
@@ -10981,7 +10990,7 @@
  {
   "url": "/guides/india-to-nepal-by-road",
   "status": 200,
-  "words": 1440,
+  "words": 1437,
   "findings": [],
   "seo": {
    "title": "India to Nepal by Road: Border Crossings, Documents, Routes",
@@ -11025,7 +11034,7 @@
  {
   "url": "/guides/is-northeast-india-safe-for-tourists",
   "status": 200,
-  "words": 1557,
+  "words": 1554,
   "findings": [
    {
     "rule": "stale:year",
@@ -11082,7 +11091,7 @@
  {
   "url": "/guides/janakpur-dham-guide",
   "status": 200,
-  "words": 942,
+  "words": 939,
   "findings": [],
   "seo": {
    "title": "Janakpur Dham, Nepal: Janaki Mandir & How to Reach",
@@ -11126,7 +11135,7 @@
  {
   "url": "/guides/kathmandu-to-pokhara",
   "status": 200,
-  "words": 919,
+  "words": 916,
   "findings": [],
   "seo": {
    "title": "Kathmandu to Pokhara: Bus, Car or Flight, Time & Stops",
@@ -11170,7 +11179,7 @@
  {
   "url": "/guides/kathmandu-travel-guide",
   "status": 200,
-  "words": 974,
+  "words": 971,
   "findings": [],
   "seo": {
    "title": "Kathmandu Guide: Pashupatinath, Stupas & Durbar Squares",
@@ -11214,7 +11223,7 @@
  {
   "url": "/guides/kayaking-in-meghalaya",
   "status": 200,
-  "words": 1141,
+  "words": 1112,
   "findings": [],
   "seo": {
    "title": "Kayaking in Meghalaya — Dawki & Shnongpdeng | XTSY",
@@ -11248,7 +11257,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 2,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 23,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11258,7 +11267,7 @@
  {
   "url": "/guides/kongthong-whistling-village",
   "status": 200,
-  "words": 1564,
+  "words": 1561,
   "findings": [],
   "seo": {
    "title": "Kongthong — The Whistling Village of Meghalaya",
@@ -11303,7 +11312,7 @@
  {
   "url": "/guides/living-root-bridges-meghalaya",
   "status": 200,
-  "words": 1858,
+  "words": 1855,
   "findings": [
    {
     "rule": "stale:year",
@@ -11356,7 +11365,7 @@
  {
   "url": "/guides/long-stay-hostel-shillong",
   "status": 200,
-  "words": 1105,
+  "words": 1102,
   "findings": [],
   "seo": {
    "title": "Long Stay Hostel Shillong — Weekly & Monthly | XTSY",
@@ -11411,7 +11420,7 @@
  {
   "url": "/guides/long-weekends-2027-india-trips",
   "status": 200,
-  "words": 1771,
+  "words": 1768,
   "findings": [],
   "seo": {
    "title": "Long Weekends 2027 in India: Dates and Where to Go",
@@ -11455,7 +11464,7 @@
  {
   "url": "/guides/lumbini-travel-guide",
   "status": 200,
-  "words": 925,
+  "words": 922,
   "findings": [],
   "seo": {
    "title": "Lumbini Travel Guide: Buddha's Birthplace from India",
@@ -11499,7 +11508,7 @@
  {
   "url": "/guides/luxury-resorts-for-couples-shillong",
   "status": 200,
-  "words": 1009,
+  "words": 1032,
   "findings": [],
   "seo": {
    "title": "Luxury Resorts for Couples in Shillong | Experience by XTSY",
@@ -11554,7 +11563,7 @@
  {
   "url": "/guides/luxury-stays-in-india",
   "status": 200,
-  "words": 994,
+  "words": 991,
   "findings": [],
   "seo": {
    "title": "Luxury Stays in India — Unique Experiences | XTSY",
@@ -11609,7 +11618,7 @@
  {
   "url": "/guides/manipur-tour-packages",
   "status": 200,
-  "words": 1485,
+  "words": 1482,
   "findings": [],
   "seo": {
    "title": "Tour packages Manipur (2026) | XTSY",
@@ -11653,7 +11662,7 @@
  {
   "url": "/guides/mechuka-travel-guide",
   "status": 200,
-  "words": 1714,
+  "words": 1727,
   "findings": [
    {
     "rule": "stale:year",
@@ -11661,10 +11670,10 @@
    }
   ],
   "seo": {
-   "title": "Mechuka Travel Guide: How to Reach, Permits & Best Time",
+   "title": "Guwahati to Mechuka: 730 km in Two Days, Permit & Route",
    "titleLen": 55,
-   "desc": "Mechuka (Mechukha), Arunachal Pradesh: how to reach from Guwahati via Aalo, the Inner Line Permit, best months, Samten Yongcha monastery and what to see.",
-   "descLen": 153,
+   "desc": "Mechuka is about 730 km from Guwahati, two days by road with a night in Aalo. The Inner Line Permit, best months, Samten Yongcha monastery and what to see.",
+   "descLen": 155,
    "canonical": "https://xtsy.one/guides/mechuka-travel-guide",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -11702,7 +11711,7 @@
  {
   "url": "/guides/meghalaya-adventure-package",
   "status": 200,
-  "words": 1268,
+  "words": 1239,
   "findings": [],
   "seo": {
    "title": "Meghalaya Adventure Package — Trek, Camp, Explore",
@@ -11736,7 +11745,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 52,
+   "firstParagraphWords": 26,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11746,7 +11755,7 @@
  {
   "url": "/guides/meghalaya-backpacking-guide",
   "status": 200,
-  "words": 1568,
+  "words": 1565,
   "findings": [],
   "seo": {
    "title": "Meghalaya Backpacking Guide 2026 — Budget Travel Tips",
@@ -11871,7 +11880,7 @@
  {
   "url": "/guides/meghalaya-honeymoon-package",
   "status": 200,
-  "words": 1308,
+  "words": 1305,
   "findings": [],
   "seo": {
    "title": "Meghalaya Honeymoon Package: Prices for Couples | XTSY",
@@ -11915,7 +11924,7 @@
  {
   "url": "/guides/meghalaya-in-april",
   "status": 200,
-  "words": 1413,
+  "words": 1384,
   "findings": [],
   "seo": {
    "title": "Meghalaya in April 2026 — Weather & Guide | XTSY",
@@ -11949,7 +11958,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -11959,7 +11968,7 @@
  {
   "url": "/guides/meghalaya-in-august",
   "status": 200,
-  "words": 1396,
+  "words": 1367,
   "findings": [],
   "seo": {
    "title": "Meghalaya in August 2026 — Weather & Guide | XTSY",
@@ -11993,7 +12002,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12003,7 +12012,7 @@
  {
   "url": "/guides/meghalaya-in-december",
   "status": 200,
-  "words": 1397,
+  "words": 1368,
   "findings": [],
   "seo": {
    "title": "Meghalaya in December 2026 — Weather & Guide | XTSY",
@@ -12037,7 +12046,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12047,7 +12056,7 @@
  {
   "url": "/guides/meghalaya-in-february",
   "status": 200,
-  "words": 1414,
+  "words": 1385,
   "findings": [],
   "seo": {
    "title": "Meghalaya in February 2026 — Weather & Guide | XTSY",
@@ -12081,7 +12090,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12091,7 +12100,7 @@
  {
   "url": "/guides/meghalaya-in-january",
   "status": 200,
-  "words": 1419,
+  "words": 1403,
   "findings": [],
   "seo": {
    "title": "Meghalaya in January: Cold, Clear and Worth It?",
@@ -12125,7 +12134,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12135,7 +12144,7 @@
  {
   "url": "/guides/meghalaya-in-july",
   "status": 200,
-  "words": 1403,
+  "words": 1374,
   "findings": [],
   "seo": {
    "title": "Meghalaya in July 2026 — Weather & Guide | XTSY",
@@ -12169,7 +12178,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12179,7 +12188,7 @@
  {
   "url": "/guides/meghalaya-in-june",
   "status": 200,
-  "words": 1402,
+  "words": 1373,
   "findings": [],
   "seo": {
    "title": "Meghalaya in June 2026 — Weather & Guide | XTSY",
@@ -12213,7 +12222,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12223,7 +12232,7 @@
  {
   "url": "/guides/meghalaya-in-march",
   "status": 200,
-  "words": 1412,
+  "words": 1383,
   "findings": [],
   "seo": {
    "title": "Meghalaya in March 2026 — Weather & Guide | XTSY",
@@ -12257,7 +12266,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12267,7 +12276,7 @@
  {
   "url": "/guides/meghalaya-in-may",
   "status": 200,
-  "words": 1399,
+  "words": 1370,
   "findings": [],
   "seo": {
    "title": "Meghalaya in May 2026 — Weather & Guide | XTSY",
@@ -12301,7 +12310,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12311,7 +12320,7 @@
  {
   "url": "/guides/meghalaya-in-november",
   "status": 200,
-  "words": 1393,
+  "words": 1364,
   "findings": [],
   "seo": {
    "title": "Meghalaya in November 2026 — Weather & Guide | XTSY",
@@ -12345,7 +12354,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12355,7 +12364,7 @@
  {
   "url": "/guides/meghalaya-in-october",
   "status": 200,
-  "words": 1401,
+  "words": 1372,
   "findings": [],
   "seo": {
    "title": "Meghalaya in October 2026 — Weather & Guide | XTSY",
@@ -12389,7 +12398,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12399,7 +12408,7 @@
  {
   "url": "/guides/meghalaya-in-september",
   "status": 200,
-  "words": 1391,
+  "words": 1362,
   "findings": [],
   "seo": {
    "title": "Meghalaya in September 2026 — Weather & Guide | XTSY",
@@ -12433,7 +12442,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 47,
+   "firstParagraphWords": 21,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12443,7 +12452,7 @@
  {
   "url": "/guides/meghalaya-itinerary",
   "status": 200,
-  "words": 1800,
+  "words": 1797,
   "findings": [
    {
     "rule": "stale:year",
@@ -12492,7 +12501,7 @@
  {
   "url": "/guides/meghalaya-monsoon-travel-guide",
   "status": 200,
-  "words": 1428,
+  "words": 1399,
   "findings": [],
   "seo": {
    "title": "Meghalaya in Monsoon — Rainy Season Travel Guide",
@@ -12526,7 +12535,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 48,
+   "firstParagraphWords": 22,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12536,7 +12545,7 @@
  {
   "url": "/guides/meghalaya-permit-for-tourists",
   "status": 200,
-  "words": 1656,
+  "words": 1668,
   "findings": [
    {
     "rule": "stale:year",
@@ -12548,10 +12557,10 @@
    }
   ],
   "seo": {
-   "title": "Do You Need a Permit for Meghalaya? Rules for 2026",
-   "titleLen": 50,
-   "desc": "No Inner Line Permit is needed for Meghalaya. What Indian and foreign tourists need: photo ID, registration at your stay, the planned entry registration, and…",
-   "descLen": 158,
+   "title": "Is a Permit or ILP Required for Meghalaya? No (2026)",
+   "titleLen": 52,
+   "desc": "No Inner Line Permit is needed to visit Meghalaya. Indians need a photo ID; foreign visitors need a passport and Indian visa. What else to register for.",
+   "descLen": 152,
    "canonical": "https://xtsy.one/guides/meghalaya-permit-for-tourists",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -12630,7 +12639,7 @@
  {
   "url": "/guides/meghalaya-photography-tour",
   "status": 200,
-  "words": 1247,
+  "words": 1218,
   "findings": [],
   "seo": {
    "title": "Meghalaya Photography Tour — Capture the Beauty",
@@ -12664,7 +12673,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 2,
-   "firstParagraphWords": 51,
+   "firstParagraphWords": 25,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12674,7 +12683,7 @@
  {
   "url": "/guides/meghalaya-road-trip-guide",
   "status": 200,
-  "words": 1518,
+  "words": 1489,
   "findings": [],
   "seo": {
    "title": "Meghalaya Road Trip Guide — Routes, Tips & Stops",
@@ -12708,7 +12717,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 54,
+   "firstParagraphWords": 28,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12718,7 +12727,7 @@
  {
   "url": "/guides/meghalaya-tour-package-3-days",
   "status": 200,
-  "words": 1334,
+  "words": 1305,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -12757,7 +12766,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 2,
-   "firstParagraphWords": 48,
+   "firstParagraphWords": 22,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12767,7 +12776,7 @@
  {
   "url": "/guides/meghalaya-tour-package-5-days",
   "status": 200,
-  "words": 1361,
+  "words": 1332,
   "findings": [],
   "seo": {
    "title": "5 Day Meghalaya Tour Package with Stay and Cab | XTSY",
@@ -12801,7 +12810,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 1,
-   "firstParagraphWords": 53,
+   "firstParagraphWords": 27,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12811,7 +12820,7 @@
  {
   "url": "/guides/meghalaya-tour-package-7-days",
   "status": 200,
-  "words": 1272,
+  "words": 1243,
   "findings": [],
   "seo": {
    "title": "7 Day Meghalaya Tour Package with Stays and Cab | XTSY",
@@ -12845,7 +12854,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 53,
+   "firstParagraphWords": 27,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12855,7 +12864,7 @@
  {
   "url": "/guides/meghalaya-tour-packages-pillar",
   "status": 200,
-  "words": 2044,
+  "words": 2041,
   "findings": [],
   "seo": {
    "title": "Meghalaya Tour Packages 2026 | Local Experts at XTSY",
@@ -12899,7 +12908,7 @@
  {
   "url": "/guides/meghalaya-travel-guide",
   "status": 200,
-  "words": 2535,
+  "words": 2550,
   "findings": [],
   "seo": {
    "title": "Meghalaya Travel Guide 2026 — Ultimate Planning Resource",
@@ -12943,7 +12952,7 @@
  {
   "url": "/guides/meghalaya-trip-cost",
   "status": 200,
-  "words": 1440,
+  "words": 1411,
   "findings": [],
   "seo": {
    "title": "Meghalaya Trip Cost 2026 — Complete Budget Breakdown",
@@ -12977,7 +12986,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 23,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -12987,7 +12996,7 @@
  {
   "url": "/guides/meghalaya-viewpoints",
   "status": 200,
-  "words": 722,
+  "words": 725,
   "findings": [],
   "seo": {
    "title": "Best Viewpoints in Meghalaya | XTSY Travel",
@@ -13071,7 +13080,7 @@
  {
   "url": "/guides/meghalaya-waterfalls",
   "status": 200,
-  "words": 1357,
+  "words": 1362,
   "findings": [],
   "seo": {
    "title": "Waterfalls in Meghalaya: Nohkalikai, Seven Sisters & More",
@@ -13113,7 +13122,7 @@
  {
   "url": "/guides/mizoram-tour-packages",
   "status": 200,
-  "words": 1507,
+  "words": 1504,
   "findings": [],
   "seo": {
    "title": "Tour packages Mizoram (2026) | XTSY",
@@ -13157,7 +13166,7 @@
  {
   "url": "/guides/muktinath-yatra",
   "status": 200,
-  "words": 1040,
+  "words": 1044,
   "findings": [],
   "seo": {
    "title": "Muktinath Yatra from India: Route, Permits & Best Time",
@@ -13201,7 +13210,7 @@
  {
   "url": "/guides/nagaland-tour-packages",
   "status": 200,
-  "words": 1387,
+  "words": 1384,
   "findings": [],
   "seo": {
    "title": "Tour packages Nagaland (2026) | XTSY",
@@ -13394,7 +13403,7 @@
  {
   "url": "/guides/nepal-trip-from-india",
   "status": 200,
-  "words": 1153,
+  "words": 1161,
   "findings": [],
   "seo": {
    "title": "Nepal Trip from India: Documents, Routes & Best Time",
@@ -13438,7 +13447,7 @@
  {
   "url": "/guides/new-shillong-township-guide",
   "status": 200,
-  "words": 1442,
+  "words": 1455,
   "findings": [
    {
     "rule": "stale:year",
@@ -13491,7 +13500,7 @@
  {
   "url": "/guides/new-year-trips-in-india",
   "status": 200,
-  "words": 1396,
+  "words": 1409,
   "findings": [],
   "seo": {
    "title": "New Year Trips in India 2026–27: 10 Places to Ring It In",
@@ -13535,7 +13544,7 @@
  {
   "url": "/guides/nongjrong-tour-package",
   "status": 200,
-  "words": 1298,
+  "words": 1295,
   "findings": [],
   "seo": {
    "title": "Nongjrong Tour Package from Shillong | XTSY",
@@ -13579,7 +13588,7 @@
  {
   "url": "/guides/north-east-trip-guide",
   "status": 200,
-  "words": 1486,
+  "words": 1457,
   "findings": [],
   "seo": {
    "title": "North East India Trip Guide 2026 | XTSY Travel",
@@ -13613,7 +13622,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 3,
-   "firstParagraphWords": 52,
+   "firstParagraphWords": 26,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -13623,7 +13632,7 @@
  {
   "url": "/guides/northeast-india-itinerary-10-days",
   "status": 200,
-  "words": 1477,
+  "words": 1474,
   "findings": [
    {
     "rule": "stale:year",
@@ -13672,7 +13681,7 @@
  {
   "url": "/guides/northeast-india-itinerary-2-weeks",
   "status": 200,
-  "words": 1471,
+  "words": 1468,
   "findings": [
    {
     "rule": "stale:year",
@@ -13725,7 +13734,7 @@
  {
   "url": "/guides/northeast-india-permits-ilp-pap",
   "status": 200,
-  "words": 1829,
+  "words": 1826,
   "findings": [
    {
     "rule": "stale:year",
@@ -13778,7 +13787,7 @@
  {
   "url": "/guides/northeast-india-road-trip-routes",
   "status": 200,
-  "words": 1959,
+  "words": 1956,
   "findings": [
    {
     "rule": "stale:year",
@@ -13827,7 +13836,7 @@
  {
   "url": "/guides/northeast-india-travel-guide-for-first-timers",
   "status": 200,
-  "words": 1559,
+  "words": 1556,
   "findings": [
    {
     "rule": "stale:year",
@@ -13884,7 +13893,7 @@
  {
   "url": "/guides/offbeat-meghalaya",
   "status": 200,
-  "words": 1447,
+  "words": 1418,
   "findings": [],
   "seo": {
    "title": "Offbeat Places in Meghalaya 2026 — Hidden Gems | XTSY",
@@ -13918,7 +13927,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 4,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 23,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -13928,7 +13937,7 @@
  {
   "url": "/guides/offbeat-places-in-india-2027",
   "status": 200,
-  "words": 1437,
+  "words": 1434,
   "findings": [
    {
     "rule": "stale:year",
@@ -13977,7 +13986,7 @@
  {
   "url": "/guides/outdoor-venue-shillong",
   "status": 200,
-  "words": 849,
+  "words": 820,
   "findings": [],
   "seo": {
    "title": "Outdoor Venue in Shillong — Events & Weddings | XTSY",
@@ -14011,7 +14020,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -14021,7 +14030,7 @@
  {
   "url": "/guides/paro-tigers-nest-trek",
   "status": 200,
-  "words": 991,
+  "words": 988,
   "findings": [],
   "seo": {
    "title": "Tiger's Nest Trek, Paro: Altitude, Time & Tips",
@@ -14065,7 +14074,7 @@
  {
   "url": "/guides/pashupatinath-temple-guide",
   "status": 200,
-  "words": 984,
+  "words": 981,
   "findings": [],
   "seo": {
    "title": "Pashupatinath Temple, Kathmandu: Visit, Aarti & Rules",
@@ -14109,7 +14118,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-april",
   "status": 200,
-  "words": 1495,
+  "words": 1492,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in April: 10 Best Picks",
@@ -14153,7 +14162,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-august",
   "status": 200,
-  "words": 1638,
+  "words": 1635,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in August: 10 Best Picks",
@@ -14197,7 +14206,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-december",
   "status": 200,
-  "words": 1542,
+  "words": 1539,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in December: 10 Best Picks",
@@ -14241,7 +14250,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-february",
   "status": 200,
-  "words": 1540,
+  "words": 1537,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in February: 10 Best Picks",
@@ -14285,7 +14294,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-january",
   "status": 200,
-  "words": 1548,
+  "words": 1563,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in January: 10 Best Picks",
@@ -14329,7 +14338,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-july",
   "status": 200,
-  "words": 1601,
+  "words": 1598,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in July: 9 Best Picks",
@@ -14373,7 +14382,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-june",
   "status": 200,
-  "words": 1587,
+  "words": 1584,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in June: 9 Best Picks",
@@ -14417,7 +14426,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-march",
   "status": 200,
-  "words": 1481,
+  "words": 1494,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in March: 10 Best Picks",
@@ -14461,7 +14470,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-may",
   "status": 200,
-  "words": 1465,
+  "words": 1481,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in May: 10 Best Picks",
@@ -14505,7 +14514,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-monsoon",
   "status": 200,
-  "words": 1471,
+  "words": 1468,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in Monsoon: 12 Best Picks",
@@ -14549,7 +14558,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-november",
   "status": 200,
-  "words": 1497,
+  "words": 1494,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in November: 10 Best Picks",
@@ -14593,7 +14602,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-october",
   "status": 200,
-  "words": 1397,
+  "words": 1394,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in October: 10 Best Picks",
@@ -14637,7 +14646,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-september",
   "status": 200,
-  "words": 1520,
+  "words": 1517,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in September: 10 Best Picks",
@@ -14681,7 +14690,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-summer",
   "status": 200,
-  "words": 1400,
+  "words": 1397,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in Summer: 12 Best Picks",
@@ -14725,7 +14734,7 @@
  {
   "url": "/guides/places-to-visit-in-india-in-winter",
   "status": 200,
-  "words": 1477,
+  "words": 1474,
   "findings": [],
   "seo": {
    "title": "Places to Visit in India in Winter: 12 Best Picks",
@@ -14769,7 +14778,7 @@
  {
   "url": "/guides/places-to-visit-in-meghalaya",
   "status": 200,
-  "words": 1259,
+  "words": 1262,
   "findings": [],
   "seo": {
    "title": "Places to Visit in Meghalaya: 25 Spots Worth the Drive",
@@ -14811,7 +14820,7 @@
  {
   "url": "/guides/pluxee-accepted-shillong",
   "status": 200,
-  "words": 1356,
+  "words": 1353,
   "findings": [],
   "seo": {
    "title": "Pluxee Accepted in Shillong: TAB Bistro and XTSY Stays",
@@ -14855,7 +14864,7 @@
  {
   "url": "/guides/pokhara-travel-guide",
   "status": 200,
-  "words": 917,
+  "words": 914,
   "findings": [],
   "seo": {
    "title": "Pokhara Travel Guide: Phewa Lake, Sarangkot & Treks",
@@ -14899,7 +14908,7 @@
  {
   "url": "/guides/poon-hill-trek",
   "status": 200,
-  "words": 1006,
+  "words": 1010,
   "findings": [],
   "seo": {
    "title": "Poon Hill Trek, Nepal: Route, Days, Permits & Best Time",
@@ -14943,7 +14952,7 @@
  {
   "url": "/guides/pre-wedding-shoot-meghalaya",
   "status": 200,
-  "words": 921,
+  "words": 903,
   "findings": [],
   "seo": {
    "title": "Pre-Wedding Shoot in Meghalaya — Best Locations 2026",
@@ -14977,7 +14986,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 4,
-   "firstParagraphWords": 45,
+   "firstParagraphWords": 19,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -14987,7 +14996,7 @@
  {
   "url": "/guides/pre-wedding-shoot-venue-shillong",
   "status": 200,
-  "words": 1143,
+  "words": 1140,
   "findings": [],
   "seo": {
    "title": "Pre-Wedding Shoot Venue in Shillong | TAB Bistro",
@@ -15031,7 +15040,7 @@
  {
   "url": "/guides/private-rooms-in-shillong",
   "status": 200,
-  "words": 1257,
+  "words": 1254,
   "findings": [],
   "seo": {
    "title": "Private Rooms in Shillong for Families & Couples | XTSY",
@@ -15084,7 +15093,7 @@
  {
   "url": "/guides/punakha-travel-guide",
   "status": 200,
-  "words": 933,
+  "words": 930,
   "findings": [],
   "seo": {
    "title": "Punakha Travel Guide: Punakha Dzong & Dochula Pass",
@@ -15128,7 +15137,7 @@
  {
   "url": "/guides/pure-veg-restaurant-shillong",
   "status": 200,
-  "words": 1163,
+  "words": 1134,
   "findings": [],
   "seo": {
    "title": "Pure Veg & Vegetarian Food in Shillong: Where to Eat",
@@ -15162,7 +15171,7 @@
    ],
    "faqSchemaQuestions": 4,
    "questionHeadings": 2,
-   "firstParagraphWords": 55,
+   "firstParagraphWords": 29,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -15172,7 +15181,7 @@
  {
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
-  "words": 1166,
+  "words": 1163,
   "findings": [],
   "seo": {
    "title": "Restaurant Near IIM Shillong: 3.1 km, 15% Off With Your ID",
@@ -15216,7 +15225,7 @@
  {
   "url": "/guides/restaurant-near-mlcu-shillong",
   "status": 200,
-  "words": 1165,
+  "words": 1162,
   "findings": [],
   "seo": {
    "title": "Restaurant Near MLCU: 9.6 km, 15% Off With Your ID",
@@ -15260,7 +15269,7 @@
  {
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
-  "words": 1166,
+  "words": 1163,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIAH: 1.2 km, 15% Off With Your ID",
@@ -15304,7 +15313,7 @@
  {
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
-  "words": 1165,
+  "words": 1162,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NEIGRIHMS: 2.2 km, 15% Off With Your ID",
@@ -15348,7 +15357,7 @@
  {
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
-  "words": 1182,
+  "words": 1179,
   "findings": [],
   "seo": {
    "title": "Restaurant Near NIFT Shillong: 1.6 km, 15% Off With Your ID",
@@ -15392,7 +15401,7 @@
  {
   "url": "/guides/restaurants-in-new-shillong-township",
   "status": 200,
-  "words": 1185,
+  "words": 1182,
   "findings": [],
   "seo": {
    "title": "Restaurants in New Shillong Township: 10% Off Dine-In",
@@ -15436,7 +15445,7 @@
  {
   "url": "/guides/rooms-near-iim-shillong",
   "status": 200,
-  "words": 1136,
+  "words": 1133,
   "findings": [],
   "seo": {
    "title": "Private Rooms near IIM Shillong | XTSY New Shillong",
@@ -15489,7 +15498,7 @@
  {
   "url": "/guides/rooms-near-laitumkhrah-shillong",
   "status": 200,
-  "words": 1158,
+  "words": 1155,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Laitumkhrah: Family & Couple Stays | XTSY",
@@ -15542,7 +15551,7 @@
  {
   "url": "/guides/rooms-near-meghalaya-assembly",
   "status": 200,
-  "words": 1172,
+  "words": 1169,
   "findings": [],
   "seo": {
    "title": "Private Rooms near the new Assembly | XTSY New Shillong",
@@ -15595,7 +15604,7 @@
  {
   "url": "/guides/rooms-near-mlcu-shillong",
   "status": 200,
-  "words": 1154,
+  "words": 1151,
   "findings": [],
   "seo": {
    "title": "Private Rooms near MLCU: Family & Couple Stays | XTSY",
@@ -15648,7 +15657,7 @@
  {
   "url": "/guides/rooms-near-mlcu-sti-hub",
   "status": 200,
-  "words": 1189,
+  "words": 1186,
   "findings": [],
   "seo": {
    "title": "Private Rooms near the MLCU STI Hub | XTSY New Shillong",
@@ -15701,7 +15710,7 @@
  {
   "url": "/guides/rooms-near-nehu",
   "status": 200,
-  "words": 1154,
+  "words": 1151,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NEHU: Family & Couple Stays | XTSY",
@@ -15754,7 +15763,7 @@
  {
   "url": "/guides/rooms-near-neiah-shillong",
   "status": 200,
-  "words": 1141,
+  "words": 1138,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NEIAH: Family & Couple Stays | XTSY",
@@ -15807,7 +15816,7 @@
  {
   "url": "/guides/rooms-near-neigrihms",
   "status": 200,
-  "words": 1137,
+  "words": 1134,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NEIGRIHMS: Family & Couple Stays | XTSY",
@@ -15860,7 +15869,7 @@
  {
   "url": "/guides/rooms-near-nielit-shillong",
   "status": 200,
-  "words": 1146,
+  "words": 1143,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NIELIT Shillong | XTSY New Shillong",
@@ -15913,7 +15922,7 @@
  {
   "url": "/guides/rooms-near-nift-shillong",
   "status": 200,
-  "words": 1138,
+  "words": 1135,
   "findings": [],
   "seo": {
    "title": "Private Rooms near NIFT Shillong | XTSY New Shillong",
@@ -15966,7 +15975,7 @@
  {
   "url": "/guides/rooms-near-police-bazar-shillong",
   "status": 200,
-  "words": 1145,
+  "words": 1142,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Police Bazar | XTSY New Shillong",
@@ -16019,7 +16028,7 @@
  {
   "url": "/guides/rooms-near-shillong-airport",
   "status": 200,
-  "words": 1159,
+  "words": 1156,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Shillong Airport | XTSY New Shillong",
@@ -16072,7 +16081,7 @@
  {
   "url": "/guides/rooms-near-shillong-technology-park",
   "status": 200,
-  "words": 1163,
+  "words": 1160,
   "findings": [
    {
     "rule": "stale:year",
@@ -16130,7 +16139,7 @@
  {
   "url": "/guides/rooms-near-windermere-resort-shillong",
   "status": 200,
-  "words": 1152,
+  "words": 1149,
   "findings": [],
   "seo": {
    "title": "Private Rooms near Windermere Resort | XTSY New Shillong",
@@ -16183,7 +16192,7 @@
  {
   "url": "/guides/safest-places-in-india-for-solo-female-travellers",
   "status": 200,
-  "words": 1394,
+  "words": 1391,
   "findings": [
    {
     "rule": "stale:year",
@@ -16232,13 +16241,13 @@
  {
   "url": "/guides/scooty-rental-shillong",
   "status": 200,
-  "words": 1152,
+  "words": 1159,
   "findings": [],
   "seo": {
-   "title": "Scooty Rental in Shillong — TVS NTorq ₹700/Day | XTSY",
-   "titleLen": 53,
-   "desc": "Scooty rental Shillong: Rent a TVS NTorq 125 scooty in Shillong for ₹700 a day or ₹1,200 for 2 days. Send your dates on WhatsApp to confirm availability.",
-   "descLen": 153,
+   "title": "Scooty Rent in Shillong: ₹700 a Day, ₹1,200 for 2 Days",
+   "titleLen": 54,
+   "desc": "Rent a TVS NTorq 125 scooty in Shillong for ₹700 a day or ₹1,200 for 2 days. Licence and ID needed. Send your dates on WhatsApp to check availability.",
+   "descLen": 150,
    "canonical": "https://xtsy.one/guides/scooty-rental-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -16276,7 +16285,7 @@
  {
   "url": "/guides/self-drive-car-guwahati",
   "status": 200,
-  "words": 1302,
+  "words": 1299,
   "findings": [],
   "seo": {
    "title": "Self Drive Car Rental Guwahati 2026 | XTSY Rentals",
@@ -16320,7 +16329,7 @@
  {
   "url": "/guides/shillong-cherry-blossom-festival",
   "status": 200,
-  "words": 1423,
+  "words": 1420,
   "findings": [],
   "seo": {
    "title": "Shillong Cherry Blossom Festival 2026: Dates & Stay",
@@ -16373,7 +16382,7 @@
  {
   "url": "/guides/shillong-dormitory",
   "status": 200,
-  "words": 1814,
+  "words": 1824,
   "findings": [
    {
     "rule": "price:8-bed dorm",
@@ -16445,7 +16454,7 @@
  {
   "url": "/guides/shillong-last-minute-stays",
   "status": 200,
-  "words": 1111,
+  "words": 1108,
   "findings": [],
   "seo": {
    "title": "Last Minute Stays in Shillong — Available Now (1 January 19…",
@@ -16500,7 +16509,7 @@
  {
   "url": "/guides/shillong-stay-tonight",
   "status": 200,
-  "words": 1081,
+  "words": 1078,
   "findings": [],
   "seo": {
    "title": "Stay in Shillong Tonight — Rooms & Beds Available (1 Januar…",
@@ -16571,13 +16580,13 @@
  {
   "url": "/guides/shillong-to-cherrapunji-road-trip",
   "status": 200,
-  "words": 1680,
+  "words": 1668,
   "findings": [],
   "seo": {
-   "title": "Shillong to Cherrapunji: Distance, Stops & Best Route",
-   "titleLen": 53,
-   "desc": "Shillong to Cherrapunji (Sohra) by road: distance, driving time and the viewpoints and waterfalls worth stopping at on the way.",
-   "descLen": 127,
+   "title": "Shillong to Cherrapunji Distance: 54 km, 2 Hours by Road",
+   "titleLen": 56,
+   "desc": "Cherrapunji (Sohra) is about 54 km from Shillong, 1.5–2 hours by road. The viewpoints, caves and waterfalls worth stopping for on the way, in order.",
+   "descLen": 148,
    "canonical": "https://xtsy.one/guides/shillong-to-cherrapunji-road-trip",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -16605,7 +16614,7 @@
    ],
    "faqSchemaQuestions": 5,
    "questionHeadings": 3,
-   "firstParagraphWords": 54,
+   "firstParagraphWords": 45,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16615,7 +16624,7 @@
  {
   "url": "/guides/shillong-to-dawki-trip",
   "status": 200,
-  "words": 1524,
+  "words": 1501,
   "findings": [],
   "seo": {
    "title": "Shillong to Dawki Day Trip: Timing It for Clear Water",
@@ -16649,7 +16658,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 67,
+   "firstParagraphWords": 47,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16659,13 +16668,13 @@
  {
   "url": "/guides/shillong-to-nongjrong",
   "status": 200,
-  "words": 1467,
+  "words": 1524,
   "findings": [],
   "seo": {
-   "title": "Shillong to Nongjrong: Distance, Route & When to Leave",
-   "titleLen": 54,
-   "desc": "About 60 km and 2 hours from Shillong. When to leave for the sunrise sea of clouds, the route to take and what to pack for a cold dawn.",
-   "descLen": 135,
+   "title": "Shillong to Nongjrong Distance: 60 km, About 2 Hours",
+   "titleLen": 52,
+   "desc": "Nongjrong is about 60 km from Shillong, 2 hours by road. Leave by 3:30 AM in winter for the sunrise. Road condition, entry and sunrise times by month.",
+   "descLen": 150,
    "canonical": "https://xtsy.one/guides/shillong-to-nongjrong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -16691,9 +16700,9 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 2,
+   "faqSchemaQuestions": 4,
    "questionHeadings": 4,
-   "firstParagraphWords": 67,
+   "firstParagraphWords": 65,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16703,7 +16712,7 @@
  {
   "url": "/guides/shillong-tour-package-2-days",
   "status": 200,
-  "words": 1292,
+  "words": 1263,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -16746,7 +16755,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 52,
+   "firstParagraphWords": 26,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16756,7 +16765,7 @@
  {
   "url": "/guides/shillong-vacation-planner",
   "status": 200,
-  "words": 1440,
+  "words": 1411,
   "findings": [],
   "seo": {
    "title": "Shillong Vacation Planner 2026 — Complete Guide",
@@ -16790,7 +16799,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 4,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 23,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16800,7 +16809,7 @@
  {
   "url": "/guides/shillong-weekend-trip",
   "status": 200,
-  "words": 1365,
+  "words": 1336,
   "findings": [],
   "seo": {
    "title": "Shillong Weekend Trip — 2 Night 3 Day Plan",
@@ -16834,7 +16843,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 3,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 23,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -16844,7 +16853,7 @@
  {
   "url": "/guides/solo-travel-hostel-shillong",
   "status": 200,
-  "words": 1956,
+  "words": 1953,
   "findings": [],
   "seo": {
    "title": "Solo Travel Hostel in Shillong 2026: Why XTSY is Safest",
@@ -16890,7 +16899,7 @@
  {
   "url": "/guides/solo-trip-meghalaya",
   "status": 200,
-  "words": 1477,
+  "words": 1474,
   "findings": [],
   "seo": {
    "title": "Solo Trip to Meghalaya 2026 — Complete Guide | XTSY",
@@ -16934,7 +16943,7 @@
  {
   "url": "/guides/stay-near-iim-shillong",
   "status": 200,
-  "words": 1045,
+  "words": 1042,
   "findings": [],
   "seo": {
    "title": "Hostel near IIM Shillong: Dorms & Rooms | XTSY New Shillong",
@@ -16989,7 +16998,7 @@
  {
   "url": "/guides/stay-near-laitumkhrah-shillong",
   "status": 200,
-  "words": 1093,
+  "words": 1090,
   "findings": [],
   "seo": {
    "title": "Hostel near Laitumkhrah: Dorms & Rooms | XTSY New Shillong",
@@ -17042,7 +17051,7 @@
  {
   "url": "/guides/stay-near-mlcu-shillong",
   "status": 200,
-  "words": 1092,
+  "words": 1089,
   "findings": [],
   "seo": {
    "title": "Hostel near MLCU: Dorms & Rooms | XTSY New Shillong",
@@ -17095,7 +17104,7 @@
  {
   "url": "/guides/stay-near-nehu",
   "status": 200,
-  "words": 1053,
+  "words": 1050,
   "findings": [],
   "seo": {
    "title": "Hostel near NEHU: Dorms & Rooms | XTSY New Shillong",
@@ -17150,7 +17159,7 @@
  {
   "url": "/guides/stay-near-neiah",
   "status": 200,
-  "words": 1091,
+  "words": 1088,
   "findings": [],
   "seo": {
    "title": "Hostel near NEIAH: Dorms & Rooms | XTSY New Shillong",
@@ -17203,7 +17212,7 @@
  {
   "url": "/guides/stay-near-neigrims",
   "status": 200,
-  "words": 1046,
+  "words": 1043,
   "findings": [],
   "seo": {
    "title": "Hostel near NEIGRIHMS: Dorms & Rooms | XTSY New Shillong",
@@ -17258,7 +17267,7 @@
  {
   "url": "/guides/stay-near-nielit-shillong",
   "status": 200,
-  "words": 1081,
+  "words": 1078,
   "findings": [],
   "seo": {
    "title": "Hostel near NIELIT Shillong | XTSY New Shillong",
@@ -17311,7 +17320,7 @@
  {
   "url": "/guides/stay-near-nift-shillong",
   "status": 200,
-  "words": 1063,
+  "words": 1060,
   "findings": [],
   "seo": {
    "title": "Hostel near NIFT Shillong: Dorms & Rooms | XTSY New Shillong",
@@ -17366,7 +17375,7 @@
  {
   "url": "/guides/stay-near-shillong-technology-park",
   "status": 200,
-  "words": 1127,
+  "words": 1124,
   "findings": [
    {
     "rule": "stale:year",
@@ -17424,7 +17433,7 @@
  {
   "url": "/guides/stays-in-shillong",
   "status": 200,
-  "words": 997,
+  "words": 994,
   "findings": [],
   "seo": {
    "title": "Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY",
@@ -17479,7 +17488,7 @@
  {
   "url": "/guides/suv-rental-shillong",
   "status": 200,
-  "words": 1147,
+  "words": 1118,
   "findings": [],
   "seo": {
    "title": "SUV Rental in Shillong — 4x4 for Meghalaya | XTSY",
@@ -17513,7 +17522,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 2,
-   "firstParagraphWords": 49,
+   "firstParagraphWords": 23,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -17523,7 +17532,7 @@
  {
   "url": "/guides/thimphu-travel-guide",
   "status": 200,
-  "words": 928,
+  "words": 925,
   "findings": [],
   "seo": {
    "title": "Thimphu Travel Guide: Dzong, Buddha Dordenma & Days",
@@ -17609,7 +17618,7 @@
  {
   "url": "/guides/things-to-do-meghalaya",
   "status": 200,
-  "words": 1902,
+  "words": 1899,
   "findings": [],
   "seo": {
    "title": "50 Best Things to Do in Meghalaya | Activity Guide",
@@ -17653,7 +17662,7 @@
  {
   "url": "/guides/tour-operators-meghalaya",
   "status": 200,
-  "words": 1259,
+  "words": 1230,
   "findings": [],
   "seo": {
    "title": "Best Tour Operators in Meghalaya 2026 | XTSY",
@@ -17687,7 +17696,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 2,
-   "firstParagraphWords": 50,
+   "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -17697,7 +17706,7 @@
  {
   "url": "/guides/tour-operators-shillong",
   "status": 200,
-  "words": 1225,
+  "words": 1196,
   "findings": [],
   "seo": {
    "title": "Tour Operators in Shillong 2026 — Best Rated | XTSY",
@@ -17731,7 +17740,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 48,
+   "firstParagraphWords": 22,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -17741,7 +17750,7 @@
  {
   "url": "/guides/travel-agency-shillong",
   "status": 200,
-  "words": 1303,
+  "words": 1274,
   "findings": [
    {
     "rule": "price:king/private room",
@@ -17780,7 +17789,7 @@
    ],
    "faqSchemaQuestions": 3,
    "questionHeadings": 2,
-   "firstParagraphWords": 50,
+   "firstParagraphWords": 24,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -17790,7 +17799,7 @@
  {
   "url": "/guides/trekking-in-meghalaya",
   "status": 200,
-  "words": 1695,
+  "words": 1692,
   "findings": [],
   "seo": {
    "title": "Trekking in Meghalaya 2026 — 15 Best Trails & Routes",
@@ -17834,7 +17843,7 @@
  {
   "url": "/guides/unique-luxury-stay-india",
   "status": 200,
-  "words": 1036,
+  "words": 1033,
   "findings": [],
   "seo": {
    "title": "Unique Luxury Stays in India — Experience by XTSY",
@@ -17889,7 +17898,7 @@
  {
   "url": "/guides/weekend-getaways-from-bangalore",
   "status": 200,
-  "words": 1213,
+  "words": 1210,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Bangalore: 8 Trips by Road",
@@ -17933,7 +17942,7 @@
  {
   "url": "/guides/weekend-getaways-from-chennai",
   "status": 200,
-  "words": 1213,
+  "words": 1223,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Chennai: 7 Trips by Road",
@@ -17977,7 +17986,7 @@
  {
   "url": "/guides/weekend-getaways-from-coimbatore",
   "status": 200,
-  "words": 1247,
+  "words": 1244,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Coimbatore: 7 Trips by Road",
@@ -18021,7 +18030,7 @@
  {
   "url": "/guides/weekend-getaways-from-delhi",
   "status": 200,
-  "words": 1212,
+  "words": 1209,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Delhi: 8 Trips by Road",
@@ -18065,7 +18074,7 @@
  {
   "url": "/guides/weekend-getaways-from-guwahati",
   "status": 200,
-  "words": 1407,
+  "words": 1404,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Guwahati: 7 Trips by Road",
@@ -18109,7 +18118,7 @@
  {
   "url": "/guides/weekend-getaways-from-hyderabad",
   "status": 200,
-  "words": 1196,
+  "words": 1193,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Hyderabad: 6 Trips by Road",
@@ -18153,7 +18162,7 @@
  {
   "url": "/guides/weekend-getaways-from-kolkata",
   "status": 200,
-  "words": 1212,
+  "words": 1209,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Kolkata: 7 Trips by Road",
@@ -18197,7 +18206,7 @@
  {
   "url": "/guides/weekend-getaways-from-mumbai",
   "status": 200,
-  "words": 1232,
+  "words": 1229,
   "findings": [],
   "seo": {
    "title": "Weekend Getaways from Mumbai: 7 Trips by Road",
@@ -18241,7 +18250,7 @@
  {
   "url": "/guides/weekend-meghalaya-trip",
   "status": 200,
-  "words": 1354,
+  "words": 1325,
   "findings": [],
   "seo": {
    "title": "Weekend Meghalaya Trip 2026 — Day-by-Day Guide | XTSY",
@@ -18275,7 +18284,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 4,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -18285,7 +18294,7 @@
  {
   "url": "/guides/where-to-go-in-india-2027",
   "status": 200,
-  "words": 1522,
+  "words": 1519,
   "findings": [
    {
     "rule": "stale:year",
@@ -18334,7 +18343,7 @@
  {
   "url": "/guides/where-to-travel-in-india-right-now",
   "status": 200,
-  "words": 2999,
+  "words": 2996,
   "findings": [],
   "seo": {
    "title": "Where to Travel in India Right Now: This Month’s Best Picks",
@@ -18378,7 +18387,7 @@
  {
   "url": "/guides/wifi-stay-for-nomads-meghalaya",
   "status": 200,
-  "words": 1376,
+  "words": 1373,
   "findings": [],
   "seo": {
    "title": "Wifi Stay For Nomads in Meghalaya 2026 – Long-Stay by XTSY",
@@ -18424,7 +18433,7 @@
  {
   "url": "/guides/wifi-stay-for-nomads-shillong",
   "status": 200,
-  "words": 1376,
+  "words": 1373,
   "findings": [],
   "seo": {
    "title": "Wifi Stay For Nomads in Shillong 2026 – Long-Stay by XTSY",
@@ -18470,7 +18479,7 @@
  {
   "url": "/guides/workation-shillong",
   "status": 200,
-  "words": 1189,
+  "words": 1186,
   "findings": [],
   "seo": {
    "title": "Workation in Shillong 2026 – Long-Stay by XTSY",
@@ -18516,7 +18525,7 @@
  {
   "url": "/guides/zip-lining-meghalaya",
   "status": 200,
-  "words": 1125,
+  "words": 1096,
   "findings": [],
   "seo": {
    "title": "Zip Lining in Meghalaya 2026 — Adventure Activity",
@@ -18550,7 +18559,7 @@
    ],
    "faqSchemaQuestions": 2,
    "questionHeadings": 1,
-   "firstParagraphWords": 46,
+   "firstParagraphWords": 20,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -19822,7 +19831,7 @@
  {
   "url": "/tours/alleppey-houseboat-kumarakom-backwaters",
   "status": 200,
-  "words": 921,
+  "words": 940,
   "findings": [],
   "seo": {
    "title": "Alleppey Houseboat & Kumarakom Backwaters — 3 Days | XTSY",
@@ -20602,7 +20611,7 @@
  {
   "url": "/tours/great-living-chola-temples-navagraha-circuit",
   "status": 200,
-  "words": 977,
+  "words": 987,
   "findings": [],
   "seo": {
    "title": "Great Living Chola Temples & Navagraha Circuit | XTSY Tours",
@@ -20734,7 +20743,7 @@
  {
   "url": "/tours/kerala-temple-trail-guruvayur-to-padmanabhaswamy",
   "status": 200,
-  "words": 971,
+  "words": 988,
   "findings": [],
   "seo": {
    "title": "Kerala Temple Trail: Guruvayur to Padmanabhaswamy | XTSY",
@@ -21855,7 +21864,7 @@
  {
   "url": "/tours/pancha-bhoota-sthalam-the-five-elements-temples",
   "status": 200,
-  "words": 1018,
+  "words": 1034,
   "findings": [],
   "seo": {
    "title": "Pancha Bhoota Sthalam: The Five Elements Temples | XTSY",
@@ -22662,7 +22671,7 @@
  {
   "url": "/travel-guide/guwahati-to-shillong-transport",
   "status": 200,
-  "words": 1894,
+  "words": 1906,
   "findings": [],
   "seo": {
    "title": "Guwahati Airport to Shillong: Taxi, Bus or Cab? Compared",
@@ -22703,7 +22712,7 @@
  {
   "url": "/travel-guide/how-to-reach-meghalaya",
   "status": 200,
-  "words": 1257,
+  "words": 1271,
   "findings": [],
   "seo": {
    "title": "How to Reach Shillong: Fly to Guwahati or Shillong Airport?",
@@ -22745,7 +22754,7 @@
  {
   "url": "/travel-guide/meghalaya-for-international-tourists",
   "status": 200,
-  "words": 1107,
+  "words": 1126,
   "findings": [],
   "seo": {
    "title": "Do You Need a Passport for Meghalaya? Rules for Visitors",
