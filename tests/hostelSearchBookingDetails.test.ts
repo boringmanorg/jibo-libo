@@ -29,7 +29,7 @@ describe('existing hostel and dormitory booking details', () => {
     expect(text).toContain(BOOKING_POLICY_TEXT.payment);
     expect(text).toContain(`check-in is ${HOSTEL_POLICIES.checkIn}`);
     expect(text).toContain(`check-out is strictly ${HOSTEL_POLICIES.checkOut}`);
-    expect(stayHubFaqs('hostels').find((f) => f.q === 'What are check-in and check-out times?')?.a).toContain('neither is guaranteed');
+    expect(stayHubFaqs('hostels').find((f) => f.q === 'What are check-in and check-out times?')?.a).toContain('Early check-in is not guaranteed');
   });
   it('preserves self-referencing URLs and emits the revised search titles and descriptions', () => {
     const copy = stayHubCopy('hostels');

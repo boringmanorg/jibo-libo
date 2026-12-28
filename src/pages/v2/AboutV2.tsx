@@ -117,7 +117,7 @@ export default function AboutV2() {
               <address className="text-[16px] not-italic leading-relaxed text-xt-fog">
                 Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018, India
                 <br />Near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University
-                <br />+91 88373 17070 · booking@xtsy.one · Reception 24/7
+                <br />+91 88373 17070 · booking@xtsy.one · Reception 9 AM – 11:30 PM
               </address>
               <p className="m-0 text-[14px] text-[#9EA6B8]">XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
             </div>

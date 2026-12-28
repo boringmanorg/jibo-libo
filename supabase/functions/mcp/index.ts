@@ -2455,7 +2455,7 @@ var HOSTEL_INFO = {
     {
       name: "XTSY Travellers Hostel",
       tagline: "Northeast India's Best Budget Accommodation",
-      about: "NEITA 2025-nominated backpacker hostel in New Shillong Township \u2014 female-safe, 24/7 check-in."
+      about: "NEITA 2025-nominated backpacker hostel in New Shillong Township \u2014 female-safe. Check-in is from 12 PM until 11:30 PM; the gate opens at 9 AM."
     },
     {
       name: "Experience by XTSY (XTSY 270\xB0)",

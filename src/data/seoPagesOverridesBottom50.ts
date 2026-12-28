@@ -31,7 +31,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -55,7 +55,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -170,7 +170,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Is there a curfew for hostels in Shillong?",
-        "answer": "Most hostels have a 10:00 PM or 11:00 PM curfew, though some offer 24-hour access via key cards. It is best to check with the property during booking."
+        "answer": "It varies, so check when you book. At XTSY Travellers Hostel the gate closes at 11:30 PM and opens at 9 AM."
       },
       {
         "answer": "Yes, backpacker hostels are the most sustainable accommodation choice as they maximise space and reduce the per-person carbon footprint during travel.",
@@ -318,7 +318,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Are budget hostels in Shillong safe for solo travellers?",
-        "answer": "Yes, many budget establishments offer female-only dormitories and have 24/7 security or reception staff. XTSY prioritises safety for solo female travellers in our curated community spaces."
+        "answer": "Yes, many budget establishments offer female-only dormitories and have security or reception staff. XTSY prioritises safety for solo female travellers in our curated community spaces."
       },
       {
         "answer": "The peak season from October to May sees higher demand. It is highly recommended to book your budget stay at least 2-3 weeks in advance to secure the best rates and availability.",
@@ -350,7 +350,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "heading": "Top Benefits of Budget Hostels",
         "listItems": [
           "Opportunities to meet fellow international travellers",
-          "Flexible check-in and luggage storage options",
+          "Luggage storage options",
           "Knowledgeable staff for local sightseeing tips"
         ]
       },
@@ -762,7 +762,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -789,7 +789,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -833,7 +833,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -858,7 +858,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -894,7 +894,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -922,7 +922,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -974,7 +974,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -998,7 +998,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1037,7 +1037,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1061,7 +1061,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1087,7 +1087,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1126,7 +1126,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1163,7 +1163,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1189,7 +1189,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1228,7 +1228,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What are the check-in and check-out times?",
-        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Tell the XTSY desk your arrival time in advance."
+        "answer": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM."
       },
       {
         "question": "Does XTSY have hostels in other towns?",
@@ -1253,7 +1253,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "heading": "Good to know",
-        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. Arriving late? Message the XTSY desk with your arrival time so someone is ready for you.",
+        "content": "Standard check-in is 12 PM and check-out is strictly 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and message the XTSY desk your arrival time.",
         "listItems": [
           "Book direct at xtsy.one/book or on WhatsApp +91 88373 17070",
           "Travel desk for Cherrapunji, Dawki and Mawlynnong day trips",
@@ -1398,15 +1398,15 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "slug": "hostel-in-cherrapunji-tonight",
     "title": "Hostel in Cherrapunji Tonight? The Smartest Base Nearby",
     "h1": "Hostel in Cherrapunji Tonight: Why Shillong Is the Smarter Base",
-    "metaDescription": "Honest guide: Cherrapunji (Sohra) has no reliable backpacker hostels — only basic homestays. For a safe same-day stay, book XTSY Travellers Hostel in Shillong (24/7 check-in) and day-trip to Sohra. WhatsApp +91 8837317070.",
+    "metaDescription": "Honest guide: Cherrapunji (Sohra) has no reliable backpacker hostels — only basic homestays. For a safe same-day stay, book XTSY Travellers Hostel in Shillong (check-in until 11:30 PM) and day-trip to Sohra. WhatsApp +91 8837317070.",
     "faqs": [
       {
         "question": "Are there proper backpacker hostels in Cherrapunji?",
-        "answer": "Not really. Cherrapunji (Sohra) does not have standard, vetted travellers' hostels with dorms and 24/7 reception. Accommodation there is limited to a handful of basic homestays, guesthouses and resorts — often with no same-day availability and patchy mobile network. For a reliable last-minute bed tonight, the smarter choice is XTSY Travellers Hostel in Shillong, about 1.5–2 hours away, and a day trip to Sohra."
+        "answer": "Not really. Cherrapunji (Sohra) does not have standard, vetted travellers' hostels with dorms. Accommodation there is limited to a handful of basic homestays, guesthouses and resorts — often with no same-day availability and patchy mobile network. For a reliable last-minute bed tonight, the smarter choice is XTSY Travellers Hostel in Shillong, about 1.5–2 hours away, and a day trip to Sohra."
       },
       {
         "question": "Where should I stay if I want a hostel near Cherrapunji tonight?",
-        "answer": "Base yourself at XTSY Travellers Hostel in Shillong. It offers 24/7 check-in, dorms from ₹450 and private rooms, instant WhatsApp confirmation, and a travel desk that runs daily Cherrapunji sightseeing trips. You get a safe, social, verified stay tonight and still see all of Sohra's waterfalls and caves."
+        "answer": "Base yourself at XTSY Travellers Hostel in Shillong. It offers same-day check-in until 11:30 PM, dorms from ₹450 and private rooms, instant WhatsApp confirmation, and a travel desk that runs daily Cherrapunji sightseeing trips. You get a safe, social, verified stay tonight and still see all of Sohra's waterfalls and caves."
       },
       {
         "question": "Can I book a same-day stay in Cherrapunji itself?",
@@ -1417,8 +1417,8 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "answer": "Cherrapunji (Sohra) is roughly 54 km from Shillong — about a 1.5 to 2 hour scenic drive. This makes Shillong an ideal base: stay somewhere reliable tonight and day-trip into Sohra in the morning."
       },
       {
-        "question": "Is XTSY in Shillong good for last-minute and late-night arrivals?",
-        "answer": "Yes. XTSY Travellers Hostel has 24/7 check-in built for red-eye and late-night arrivals, secure lockers, female-only dorm options and hot showers. Message us on WhatsApp +91 8837317070 to confirm a bed before you arrive."
+        "question": "Is XTSY in Shillong good for last-minute arrivals?",
+        "answer": "For same-day stays, yes, if you arrive before 11:30 PM. The gate closes at 11:30 PM and opens at 9 AM. XTSY Travellers Hostel has secure lockers, female-only dorm options and hot showers. Message us on WhatsApp +91 8837317070 to confirm a bed before you arrive."
       },
       {
         "question": "Can I still visit Nohkalikai Falls and the root bridges from Shillong?",
@@ -1432,13 +1432,12 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "sections": [
       {
         "heading": "The Honest Truth About Hostels in Cherrapunji",
-        "content": "Search results promise \"hostels in Cherrapunji tonight,\" but the reality on the ground is different. Sohra is a small, spread-out hill town with no standard backpacker hostels — no proper dorms, no 24/7 reception, and very limited same-day rooms. What exists are a few basic homestays, guesthouses and a couple of resorts, most of which need advance booking and sit in areas with weak mobile signal.",
+        "content": "Search results promise \"hostels in Cherrapunji tonight,\" but the reality on the ground is different. Sohra is a small, spread-out hill town with no standard backpacker hostels — no proper dorms, and very limited same-day rooms. What exists are a few basic homestays, guesthouses and a couple of resorts, most of which need advance booking and sit in areas with weak mobile signal.",
         "listItems": [
           "No vetted dorm-style travellers' hostels in Sohra itself",
           "Tiny, fragmented inventory — same-day beds are unreliable",
           "Patchy mobile network makes after-dark booking risky",
-          "Hot water, Wi-Fi and heating are not guaranteed in basic stays",
-          "Few late-night check-in options for spontaneous arrivals"
+          "Hot water, Wi-Fi and heating are not guaranteed in basic stays"
         ]
       },
       {
@@ -1446,7 +1445,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "content": "Instead of gambling on a walk-in tonight in Sohra, base yourself at XTSY Travellers Hostel in Shillong — only 1.5–2 hours from Cherrapunji. You get a reliable, verified bed tonight plus everything you'd want from a backpacker hostel, and you can still cover every Sohra highlight on a day trip.",
         "listItems": [
           "Dorms from ₹450 and private rooms from ₹2,600",
-          "24/7 check-in for late-night and red-eye arrivals",
+          "Same-day check-in from 12 PM until 11:30 PM",
           "Instant WhatsApp confirmation — no walk-in uncertainty",
           "Free Wi-Fi, secure lockers, hot showers, female-only dorms",
           "On-site travel desk running daily Cherrapunji day trips"
@@ -1486,8 +1485,8 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         ]
       }
     ],
-    "intro": "Looking for a hostel in Cherrapunji tonight? Here's the honest answer most listings won't give you: Cherrapunji (Sohra) does not have reliable backpacker hostels. Accommodation there is limited to a handful of basic homestays and guesthouses, often without same-day availability, dependable hot water, or stable mobile network for confirming a booking after dark. The smarter, safer move for a last-minute stay is to base yourself at XTSY Travellers Hostel in Shillong — just 1.5–2 hours from Sohra — with 24/7 check-in, dorms from ₹450, instant WhatsApp confirmation, and a travel desk that runs daily Cherrapunji day trips. You get a verified, social, comfortable bed tonight and still see every waterfall, cave and root bridge Sohra is famous for. For real-time availability, message us on WhatsApp +91 8837317070.",
-    "quickAnswer": "Cherrapunji (Sohra) has no reliable backpacker hostels — only a few basic homestays with limited same-day availability. For a safe last-minute stay tonight, book XTSY Travellers Hostel in Shillong (1.5–2 hrs away) with 24/7 check-in and dorms from ₹450, then day-trip to Cherrapunji. WhatsApp +91 8837317070.",
+    "intro": "Looking for a hostel in Cherrapunji tonight? Here's the honest answer most listings won't give you: Cherrapunji (Sohra) does not have reliable backpacker hostels. Accommodation there is limited to a handful of basic homestays and guesthouses, often without same-day availability, dependable hot water, or stable mobile network for confirming a booking after dark. The smarter, safer move for a last-minute stay is to base yourself at XTSY Travellers Hostel in Shillong — just 1.5–2 hours from Sohra — with check-in until 11:30 PM, dorms from ₹450, instant WhatsApp confirmation, and a travel desk that runs daily Cherrapunji day trips. You get a verified, social, comfortable bed tonight and still see every waterfall, cave and root bridge Sohra is famous for. For real-time availability, message us on WhatsApp +91 8837317070.",
+    "quickAnswer": "Cherrapunji (Sohra) has no reliable backpacker hostels — only a few basic homestays with limited same-day availability. For a safe last-minute stay tonight, book XTSY Travellers Hostel in Shillong (1.5–2 hrs away) with check-in until 11:30 PM and dorms from ₹450, then day-trip to Cherrapunji. WhatsApp +91 8837317070.",
     "keywords": [
       "hostel in cherrapunji tonight",
       "stay near cherrapunji",
@@ -1502,16 +1501,16 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "slug": "budget-homestay-in-cherrapunji",
     "title": "Budget-Friendly Homestay in Cherrapunji? Read This Before You Book",
     "h1": "Budget-Friendly Homestay in Cherrapunji: An Honest Guide",
-    "metaDescription": "Cherrapunji homestays are basic and limited. For a more affordable, more reliable stay, book XTSY Travellers Hostel in Shillong (dorms from ₹450, 24/7 check-in) and day-trip to Sohra. WhatsApp +91 8837317070.",
-    "intro": "Hunting for a budget-friendly homestay in Cherrapunji? Be prepared: Sohra's budget stays are a small set of basic, family-run homestays and guesthouses with limited rooms, variable hot water and Wi-Fi, and unreliable mobile network. There are no dedicated, vetted travellers' hostels in Cherrapunji itself. For most budget travellers the better value is XTSY Travellers Hostel in Shillong — dorms from ₹450, private rooms from ₹2,600, 24/7 check-in and instant WhatsApp confirmation — only 1.5–2 hours from Sohra. You sleep for less and more reliably, and a single day trip still covers Nohkalikai Falls, the caves and the living root bridges. Message us on WhatsApp +91 8837317070 for live rates.",
-    "quickAnswer": "Cherrapunji (Sohra) only has a few basic homestays — no vetted budget hostels — and same-day availability is unreliable. The best budget-friendly, dependable option is XTSY Travellers Hostel in Shillong (dorms from ₹450, 24/7 check-in), 1.5–2 hrs away, with day trips into Cherrapunji. WhatsApp +91 8837317070.",
+    "metaDescription": "Cherrapunji homestays are basic and limited. For a more affordable, more reliable stay, book XTSY Travellers Hostel in Shillong (dorms from ₹450, check-in until 11:30 PM) and day-trip to Sohra. WhatsApp +91 8837317070.",
+    "intro": "Hunting for a budget-friendly homestay in Cherrapunji? Be prepared: Sohra's budget stays are a small set of basic, family-run homestays and guesthouses with limited rooms, variable hot water and Wi-Fi, and unreliable mobile network. There are no dedicated, vetted travellers' hostels in Cherrapunji itself. For most budget travellers the better value is XTSY Travellers Hostel in Shillong — dorms from ₹450, private rooms from ₹2,600, check-in until 11:30 PM and instant WhatsApp confirmation — only 1.5–2 hours from Sohra. You sleep for less and more reliably, and a single day trip still covers Nohkalikai Falls, the caves and the living root bridges. Message us on WhatsApp +91 8837317070 for live rates.",
+    "quickAnswer": "Cherrapunji (Sohra) only has a few basic homestays — no vetted budget hostels — and same-day availability is unreliable. The best budget-friendly, dependable option is XTSY Travellers Hostel in Shillong (dorms from ₹450, check-in until 11:30 PM), 1.5–2 hrs away, with day trips into Cherrapunji. WhatsApp +91 8837317070.",
     "sections": [
       {
         "heading": "What a Budget-Friendly Cherrapunji Homestay Really Looks Like",
         "content": "Budget homestays in Sohra can be charming, but they are basic and inconsistent. Manage your expectations before booking sight-unseen, especially at the lowest price points.",
         "listItems": [
           "Small, family-run properties with just a few rooms",
-          "No dedicated reception or guaranteed late check-in",
+          "No dedicated reception",
           "Hot water often bucket-only; Wi-Fi patchy or absent",
           "Weak mobile network makes booking and confirming hard",
           "Limited same-day availability, particularly in peak season"
@@ -1523,7 +1522,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Dorms from ₹450 — genuinely budget, with consistent quality",
           "Private rooms from ₹2,600 for couples and small groups",
-          "24/7 check-in, secure lockers, hot showers, female-only dorms",
+          "Check-in until 11:30 PM, secure lockers, hot showers, female-only dorms",
           "Free Wi-Fi and a social common area to meet other travellers",
           "Travel desk runs affordable daily Cherrapunji day trips"
         ]
@@ -1569,11 +1568,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What is the best budget-friendly, reliable stay near Cherrapunji?",
-        "answer": "XTSY Travellers Hostel in Shillong, with dorms from ₹450 and 24/7 check-in. It is more consistent than most Sohra homestays — clean dorms, hot showers, Wi-Fi and a travel desk — and lets you day-trip to Cherrapunji's waterfalls and root bridges."
+        "answer": "XTSY Travellers Hostel in Shillong, with dorms from ₹450 and check-in until 11:30 PM. It is more consistent than most Sohra homestays — clean dorms, hot showers, Wi-Fi and a travel desk — and lets you day-trip to Cherrapunji's waterfalls and root bridges."
       },
       {
         "question": "Why not just stay budget-friendly in Cherrapunji itself?",
-        "answer": "Sohra's budget homestays are basic and limited: bucket hot water, patchy Wi-Fi, weak mobile network and no guaranteed late check-in. For the same money or less, a Shillong hostel gives you reliable amenities and a social atmosphere, plus easy day trips into Cherrapunji."
+        "answer": "Sohra's budget homestays are basic and limited: bucket hot water, patchy Wi-Fi, and a weak mobile network. For the same money or less, a Shillong hostel gives you reliable amenities and a social atmosphere, plus easy day trips into Cherrapunji."
       },
       {
         "question": "Can I see Cherrapunji on a day trip from Shillong?",

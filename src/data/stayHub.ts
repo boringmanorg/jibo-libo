@@ -10,7 +10,7 @@ import { BOOKING_URL } from '@/data/booking';
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS, PROPERTY_CHECK_IN, PROPERTY_CHECK_OUT } from './brandFacts';
 import { HOSTEL_SCHEMA, XTSY_MAPS_URL } from './siteSchemas';
-import { PAY_AT_HOTEL_POINTS } from './hostelPolicies';
+import { STAY_TIMES_TEXT, PAY_AT_HOTEL_POINTS } from './hostelPolicies';
 import { PANORAMA_DECORATION, PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
 import { fromXtsy } from '@/lib/travel/routing';
 import { BISTRO_HOURS_SENTENCE } from './tabBistroHours';
@@ -63,8 +63,8 @@ export function stayHubFaqs(v: StayHubVariant): { q: string; a: string }[] {
     { q: 'Is there a bonfire at the hostel?', a: 'Yes. A bonfire runs every night for in-house guests at XTSY and stays open late; it is where most guests meet.' },
     { q: 'How much is a hostel in Shillong per night?', a: `At XTSY, dorm beds are ${dorm} (8-bed mixed), ${inr(roomPrice('6-bed-standard-dorm').now)} (6-bed standard without lockers) and ${inr(roomPrice('6-bed-mixed-dorm').now)} (6-bed mixed), the women-only dorm is ${inr(roomPrice('4-bed-female-only-dorm').now)}, the King Room with Mountain View ${inr(roomPrice('king-double-room').now)}, and Experience by XTSY ${inr(PANORAMA_STAY_ONLY)} per room per night. Dorm rates are per person per night. ${RATE_BASIS_LONG} Confirm the final total for your dates on ZimmerStack.` },
     { q: 'Where is XTSY Travellers Hostel?', a: 'Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018 — near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It is not in Police Bazaar or central Shillong; the drive to Police Bazaar takes about 30 minutes.' },
-    { q: 'Is there a women-only dorm in Shillong?', a: `Yes. XTSY has a 4-bed women-only dorm (${inr(roomPrice('4-bed-female-only-dorm').now)} a night) with female staff on call, lockers and 24/7 arrival support.` },
-    { q: 'What are check-in and check-out times?', a: `Standard check-in is ${HOSTEL_POLICIES.checkIn} and check-out is strictly ${HOSTEL_POLICIES.checkOut}. Contact the desk before booking if you need early check-in or a late arrival; neither is guaranteed.` },
+    { q: 'Is there a women-only dorm in Shillong?', a: `Yes. XTSY has a 4-bed women-only dorm (${inr(roomPrice('4-bed-female-only-dorm').now)} a night) with female staff on call, lockers and a gate that is locked at night.` },
+    { q: 'What are check-in and check-out times?', a: `Standard check-in is ${HOSTEL_POLICIES.checkIn} and check-out is strictly ${HOSTEL_POLICIES.checkOut}. ${STAY_TIMES_TEXT.gate} ${STAY_TIMES_TEXT.arrival} Early check-in is not guaranteed. ${STAY_TIMES_TEXT.extension} ${STAY_TIMES_TEXT.nightly}` },
     { q: 'What is the cancellation policy?', a: BOOKING_POLICY_ANSWER },
     { q: 'Are pets allowed?', a: 'Cats and birds are most welcome. Dogs are accepted depending on breed and size — please contact the XTSY desk about any additional charges before booking.' },
     { q: 'How do I get to XTSY from Guwahati airport?', a: `It is about ${fromXtsy('guwahati').hours + 0.25} hours by road (roughly 120 km). Shared taxis run Guwahati–Shillong all day, or the XTSY desk can send a cab.` },

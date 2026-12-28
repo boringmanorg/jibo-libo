@@ -106,7 +106,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/female-travellers",
     "title": "Solo Female Travellers in Shillong: Safe Stay | XTSY",
-    "description": "Safety guidance for solo female travellers in Meghalaya, plus female-only dorms, 24x7 staffed reception and CCTV-covered common areas at XTSY Shillong."
+    "description": "Safety guidance for solo female travellers in Meghalaya, plus female-only dorms, a gate locked at night and CCTV-covered common areas at XTSY Shillong."
   },
   {
     "path": "/stays/group-bookings-meghalaya",

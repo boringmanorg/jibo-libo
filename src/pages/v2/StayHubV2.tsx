@@ -16,7 +16,7 @@ import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { Photo, PhotoCaption } from '@/components/v2/primitives';
 import { Reviews } from '@/components/v2/home/HomeReviews';
 import { BOOKING_URL } from '@/data/booking';
-import { HOSTEL_POLICIES, PAY_AT_HOTEL_POINTS } from '@/data/hostelPolicies';
+import { STAY_TIMES_TEXT, HOSTEL_POLICIES, PAY_AT_HOTEL_POINTS } from '@/data/hostelPolicies';
 import { RATE_BASIS_LONG } from '@/data/publicRates';
 import { BISTRO_HOURS_SENTENCE } from '@/data/tabBistroHours';
 import { StaysPortfolio } from '@/components/v2/StaysPortfolio';
@@ -144,7 +144,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <h2 id="before-booking" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Before you book</h2>
         <p className="m-0 text-[16px] leading-relaxed">Open ZimmerStack to choose dates, compare available beds or rooms and review the final total. A WhatsApp conversation is not a confirmed booking; follow the booking confirmation and payment instructions there.</p>
         <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-3">{PAY_AT_HOTEL_POINTS.map((point) => <li key={point} className="rounded-2xl bg-white p-4 text-[15px] leading-relaxed">{point}</li>)}</ul>
-        <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Check-in is {HOSTEL_POLICIES.checkIn}; check-out is strictly {HOSTEL_POLICIES.checkOut}. Contact the desk in advance about early check-in or late arrival; neither is guaranteed. <Link to="/guides/shillong-dormitory" className="font-bold text-xt-crimson underline underline-offset-4">Compare all four dorm choices</Link>.</p>
+        <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Check-in is {HOSTEL_POLICIES.checkIn}; check-out is strictly {HOSTEL_POLICIES.checkOut}. {STAY_TIMES_TEXT.gate} {STAY_TIMES_TEXT.arrival} Early check-in is not guaranteed. {STAY_TIMES_TEXT.extension} <Link to="/guides/shillong-dormitory" className="font-bold text-xt-crimson underline underline-offset-4">Compare all four dorm choices</Link>.</p>
       </section>}
 
       <section className={`${PAD} grid gap-8 pb-14 lg:grid-cols-2`}>
@@ -182,7 +182,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
           <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">How to choose a hostel in Shillong</h2>
           <ol className="m-0 flex list-decimal flex-col gap-2 pl-5 text-[15px] leading-relaxed text-xt-mute">
             <li><strong className="text-xt-ink">Location for your trip:</strong> central Shillong for nightlife on foot; New Shillong for quiet, space and quicker waterfall starts.</li>
-            <li><strong className="text-xt-ink">Safety:</strong> look for a women-only dorm, lockers and 24/7 arrival support.{variant === 'hostels' && <> Read <Link to="/about/safety-house-rules" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">XTSY hostel safety and house rules</Link> before your stay.</>}</li>
+            <li><strong className="text-xt-ink">Safety:</strong> look for a women-only dorm, lockers and a gate that is locked at night.{variant === 'hostels' && <> Read <Link to="/about/safety-house-rules" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">XTSY hostel safety and house rules</Link> before your stay.</>}</li>
             <li><strong className="text-xt-ink">Food:</strong> an on-site kitchen or restaurant saves money and late-night hunting.</li>
             <li><strong className="text-xt-ink">Groups, pets and extras:</strong> some hostels cap groups at 6, refuse pets or charge extra for the bonfire; check before you book.{variant === 'hostels' && <> See <Link to="/guides/hostels-in-shillong-compared" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Shillong hostels compared side by side</Link>.</>}</li>
             <li><strong className="text-xt-ink">Price you actually pay:</strong> compare the direct rate — OTAs add their commission.</li>

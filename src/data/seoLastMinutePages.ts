@@ -187,7 +187,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
       {
         heading: 'Check-In Process',
-        content: `Standard check-in is at 12:00 PM and check-out is strictly at 11:00 AM. Late arrivals are welcome — just inform us via WhatsApp.`,
+        content: `Standard check-in is at 12:00 PM and check-out is strictly at 11:00 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and tell us your arrival time on WhatsApp.`,
       },
       {
         heading: 'Guest Reviews',
@@ -195,7 +195,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
     ],
     faqs: [
-      { question: 'Can I check in tonight?', answer: 'Yes, subject to availability. Standard check-in is 12 PM; late arrivals can contact us on WhatsApp after booking. Check-out is strictly 11 AM.' },
+      { question: 'Can I check in tonight?', answer: 'Yes, subject to availability. Standard check-in is 12 PM; the gate closes at 11:30 PM, so please arrive before then. Check-out is strictly 11 AM.' },
       { question: 'Is there a minimum stay requirement?', answer: 'No minimum stay — you can book for just one night. Many guests book for tonight and extend their stay if they love it (most do!).' },
     ],
     schemaType: 'LodgingBusiness',

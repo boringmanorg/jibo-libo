@@ -21,7 +21,7 @@ const TOPICS = ['A room or dorm bed', 'Experience by XTSY', 'A tour package', 'B
 
 const CONTACT_FAQS = [
   { q: 'What is the fastest way to reach XTSY?', a: 'WhatsApp the XTSY desk on +91 88373 17070 — it is answered day and night. You can also email booking@xtsy.one for bookings and enquiries, or admin@xtsy.one for billing, invoices and policies.' },
-  { q: 'What are the check-in and check-out times?', a: 'Check-in is from 12 PM and check-out is at 11 AM. Arriving late? Message the desk on WhatsApp so we can plan your arrival.' },
+  { q: 'What are the check-in and check-out times?', a: 'Check-in is from 12 PM and check-out is at 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM.' },
   { q: 'Can I cancel my booking?', a: BOOKING_POLICY_ANSWER },
   { q: 'Can I bring my pet?', a: 'Cats and birds are most welcome. Dogs are accepted depending on breed and size. Contact the XTSY desk before booking for any additional charges.' },
 ];

@@ -55,7 +55,7 @@ export const OWN_PROPERTIES = [
     tagline: "Northeast India's Best Budget Accommodation",
     city: 'New Shillong Township, Shillong',
     description:
-      "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe, with 24/7 arrival support. Standard check-in is 12 PM and check-out is strictly 11 AM.",
+      "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe, with a women-only dorm. Check-in is from 12 PM until the gate closes at 11:30 PM, and check-out is strictly 11 AM.",
   },
   {
     name: CAMP.name,

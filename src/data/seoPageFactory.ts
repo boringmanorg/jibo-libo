@@ -180,8 +180,8 @@ const faqsForDestination = (destination: string): SEOFaq[] => {
   return [
     { question: `What is the best time to visit ${label}?`, answer: `October to April offers the clearest weather. Monsoon (Jun–Sep) is dramatic for waterfalls but expect heavy rain.` },
     { question: `How many days are enough for ${label}?`, answer: `Most travellers spend 3–5 days exploring ${label} and surrounding attractions. XTSY can craft a custom itinerary on WhatsApp.` },
-    { question: `Is ${label} safe for solo and female travellers?`, answer: `${label} is generally welcoming to solo and female travellers; take normal precautions and check local advisories before travel. In Shillong, XTSY has a women-only dorm and 24/7 reception.` },
-    { question: `How do I book a stay near ${label}?`, answer: regionFor(destination) ? `XTSY's own hostel is in New Shillong Township, Meghalaya. For ${label}, XTSY has no stay there; ask the XTSY desk on WhatsApp at +91 88373 17070 about a tour with hotels included.` : `Message us on WhatsApp at +91 88373 17070 for availability and the direct rate. XTSY Travellers Hostel in New Shillong Township has 24/7 check-in.` },
+    { question: `Is ${label} safe for solo and female travellers?`, answer: `${label} is generally welcoming to solo and female travellers; take normal precautions and check local advisories before travel. In Shillong, XTSY has a women-only dorm and a gate that is locked at night.` },
+    { question: `How do I book a stay near ${label}?`, answer: regionFor(destination) ? `XTSY's own hostel is in New Shillong Township, Meghalaya. For ${label}, XTSY has no stay there; ask the XTSY desk on WhatsApp at +91 88373 17070 about a tour with hotels included.` : `Message us on WhatsApp at +91 88373 17070 for availability and the direct rate. XTSY Travellers Hostel in New Shillong Township has check-in from 12 PM until 11:30 PM.` },
     ...(regionFor(destination) ? [] : [{ question: `What do guests say about staying with XTSY near ${label}?`, answer: `XTSY Travellers Hostel is rated highly across Google, MakeMyTrip, Goibibo and Agoda. Guests repeatedly praise the spotless dorms, friendly staff, great food at TAB Bistro and a genuine international backpacker vibe — "one of the best dormitories near Shillong".` },
     { question: `Where will I sleep — what rooms does XTSY have near ${label}?`, answer: `Choose 4, 6 and 8-bed mixed dorms, female-only dorms, private rooms, or Experience by XTSY, India's Most Romantic Couple En-suite. Every bed has a locker, reading light and charging point. Dorms from ₹450, glass suite for couples and content creators.` }]),
   ];
@@ -196,15 +196,15 @@ const faqsForRoute = (from: string, to: string): SEOFaq[] => regionFor(to) ? [
   { question: `What is the best budget-friendly way from ${slugToLabel(from)} to ${slugToLabel(to)}?`, answer: `The most cost-effective combo is a flight to Guwahati followed by a shared sumo (₹400–₹600/seat) from Paltan Bazaar to ${slugToLabel(to)}.` },
   { question: `How long does the journey from ${slugToLabel(from)} to ${slugToLabel(to)} take?`, answer: `Total travel time is typically 5–8 hours: a 2–3 hour flight to Guwahati, then 3–4 hours by road to ${slugToLabel(to)}.` },
   { question: `Are there direct flights from ${slugToLabel(from)} to ${slugToLabel(to)}?`, answer: `Most travellers route via Guwahati (GAU). Direct flights are rare; we recommend booking your stay at XTSY first and we'll coordinate ground transport.` },
-  { question: `Where should I stay on arrival in ${slugToLabel(to)}?`, answer: `XTSY Travellers Hostel offers 24/7 check-in with dorms from ₹450 and private rooms from ₹2,600. Book on WhatsApp.` },
+  { question: `Where should I stay on arrival in ${slugToLabel(to)}?`, answer: `XTSY Travellers Hostel offers same-day check-in until 11:30 PM, with dorms from ₹450 and private rooms from ₹2,600. Book on WhatsApp.` },
 ];
 
 const faqsForInstitution = (instSlug: string, instName: string, type: 'medical' | 'education'): SEOFaq[] => {
   const audience = type === 'medical' ? 'patient attendants' : 'students and parents';
   return [
-    { question: `What is the closest stay to ${instName}?`, answer: `XTSY Travellers Hostel in Mawdiangdiang offers comfortable stays within easy reach of ${instName} with 24/7 check-in for ${audience}.` },
-    { question: `Do you offer long-stay rates near ${instName}?`, answer: `Yes — guests visiting ${instName} can request weekly and monthly rates on WhatsApp. We accommodate flexible check-in times.` },
-    { question: `Is the stay near ${instName} safe and quiet?`, answer: `XTSY runs a 24/7 manned reception, secure lockers and quiet zones — ideal for ${audience} who need rest.` },
+    { question: `What is the closest stay to ${instName}?`, answer: `XTSY Travellers Hostel in Mawdiangdiang offers comfortable stays within easy reach of ${instName} with check-in until 11:30 PM for ${audience}.` },
+    { question: `Do you offer long-stay rates near ${instName}?`, answer: `Yes — guests visiting ${instName} can request weekly and monthly rates on WhatsApp. Check-in is from 12 PM until 11:30 PM, when the gate closes.` },
+    { question: `Is the stay near ${instName} safe and quiet?`, answer: `XTSY has a gate that is locked at night, secure lockers and quiet zones — ideal for ${audience} who need rest.` },
     { question: `How do I reach ${instName} from XTSY?`, answer: `Local taxis and shared cabs are available. We're happy to arrange pickup — message +91 88373 17070.` },
   ];
 };
@@ -218,7 +218,7 @@ const faqsForLastMinute = (city: string): SEOFaq[] => city === 'shnonpedeng' ? [
 ] : [
   { question: `Can I book a stay in ${slugToLabel(city)} for tonight?`, answer: `Yes — XTSY accepts same-day bookings via WhatsApp at +91 88373 17070. Subject to availability.` },
   { question: `What's the best budget-friendly last-minute stay in ${slugToLabel(city)}?`, answer: `Dorm beds at XTSY start at ₹450/night. Private rooms from ₹2,600.` },
-  { question: `Do you have 24/7 check-in?`, answer: `Yes — our Shillong reception is staffed 24/7 for late arrivals.` },
+  { question: `How late can I check in?`, answer: `Check-in is from 12 PM until 11:30 PM, when the gate closes. It opens again at 9 AM.` },
   { question: `Is breakfast included?`, answer: `Breakfast can be added on at TAB Bistro — message us for the menu and rates. Guests rate the food highly: "food was great, staff were very polite".` },
   { question: `Is a last-minute dorm at XTSY any good?`, answer: `Very. Even guests who booked purely for budget end up surprised — spotless beds, friendly staff and a welcoming vibe earn repeat 5/5 ratings across Goibibo, MakeMyTrip and Agoda. "Really amazing and affordable place to stay near Shillong."` },
 ];
@@ -337,7 +337,7 @@ export function buildIntentStayPage(slug: string): SEOPageData {
   const cityLabel = slugToLabel(city);
   const intentLabel = intent ? ` ${slugToLabel(intent)}` : '';
   const title = seoTitle(`${modifier ? slugToLabel(modifier) + ' ' : ''}${stayLabel} in ${cityLabel}${intentLabel}`);
-  const metaDescription = `Book a ${modifier ? slugToLabel(modifier).toLowerCase() + ' ' : ''}${stayLabel.toLowerCase()} in ${cityLabel}${intent ? ' for ' + intent.replace('-', ' ') : ''}. Availability confirmed on WhatsApp, best rates and 24/7 check-in. Get instant help on WhatsApp.`;
+  const metaDescription = `Book a ${modifier ? slugToLabel(modifier).toLowerCase() + ' ' : ''}${stayLabel.toLowerCase()} in ${cityLabel}${intent ? ' for ' + intent.replace('-', ' ') : ''}. Availability confirmed on WhatsApp, best rates and same-day check-in until 11:30 PM. Get instant help on WhatsApp.`;
 
   return buildPage({
     slug,
@@ -345,14 +345,14 @@ export function buildIntentStayPage(slug: string): SEOPageData {
     title,
     metaDescription,
     h1: `${modifier ? slugToLabel(modifier) + ' ' : ''}${stayLabel} in ${cityLabel}${intentLabel}`,
-    intro: `Need a ${stayLabel.toLowerCase()} in ${cityLabel}${intent ? ' ' + intent.replace('-', ' ') : ''}? XTSY Travellers Hostel offers 24/7 check-in, instant WhatsApp confirmation and verified pricing — ideal for last-minute and same-day travellers.`,
+    intro: `Need a ${stayLabel.toLowerCase()} in ${cityLabel}${intent ? ' ' + intent.replace('-', ' ') : ''}? XTSY Travellers Hostel offers same-day check-in until 11:30 PM, instant WhatsApp confirmation and verified pricing — ideal for last-minute and same-day travellers.`,
     sections: [
       {
         heading: `Why XTSY for ${stayLabel.toLowerCase()} in ${cityLabel}`,
-        content: `Walk-in friendly, transparent pricing and 24/7 reception. Unlike OTAs, you get an instant confirmation on WhatsApp and a verified rate.`,
+        content: `Walk-in friendly, transparent pricing and check-in until 11:30 PM. Unlike OTAs, you get an instant confirmation on WhatsApp and a verified rate.`,
         listItems: [
           'Dorms from ₹450, private rooms from ₹2,600',
-          '24/7 check-in for late-night and red-eye arrivals',
+          'Same-day check-in from 12 PM until 11:30 PM',
           'Free WiFi, secure lockers, hot showers',
           'Female-only dorms available',
           'Pet-friendly with prior notice',
@@ -367,7 +367,7 @@ export function buildIntentStayPage(slug: string): SEOPageData {
     ctaText: intent ? `Book for ${intent.replace('-', ' ')}` : 'Check Availability',
     ctaLink: 'https://wa.me/918837317070?text=Hi, I need a ' + stayLabel.toLowerCase() + ' in ' + cityLabel + (intent ? ' for ' + intent.replace('-', ' ') : ''),
     keywords: [`${stayLabel.toLowerCase()} in ${cityLabel}`, `${cityLabel} ${stayLabel.toLowerCase()}`, intent ? `${cityLabel} ${intent.replace('-', ' ')}` : `${cityLabel} accommodation`, 'last minute booking shillong'],
-    quickAnswer: `Yes — XTSY accepts same-day bookings in ${cityLabel} via WhatsApp +91 88373 17070. Dorms from ₹450, private rooms from ₹2,600. 24/7 check-in.`,
+    quickAnswer: `Yes — XTSY accepts same-day bookings in ${cityLabel} via WhatsApp +91 88373 17070. Dorms from ₹450, private rooms from ₹2,600. Check-in until 11:30 PM.`,
   });
 }
 
@@ -377,7 +377,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
   const intent = slug.replace(`-${inst.slug}`, '').replace(/-near$/, '');
   const intentLabel = slugToLabel(intent);
   const title = seoTitle(`${intentLabel} near ${inst.name}`);
-  const metaDescription = `${intentLabel} near ${inst.name}, with 24/7 check-in. Ideal for ${inst.type === 'medical' ? 'patient attendants and visitors' : 'students, parents and visitors'}. Instant WhatsApp booking.`;
+  const metaDescription = `${intentLabel} near ${inst.name}, with check-in until 11:30 PM. Ideal for ${inst.type === 'medical' ? 'patient attendants and visitors' : 'students, parents and visitors'}. Instant WhatsApp booking.`;
 
   return buildPage({
     slug,
@@ -385,7 +385,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
     title,
     metaDescription,
     h1: `${intentLabel} near ${inst.name}`,
-    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY does not have its own stay there — our currently held properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no stay near ${inst.name}.` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted stay nearby — with 24/7 check-in, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
+    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY does not have its own stay there — our currently held properties are XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no stay near ${inst.name}.` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted stay nearby — with check-in until 11:30 PM, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
     sections: [
       {
         heading: away ? `Getting to ${inst.name}` : `Distance & Transport from XTSY to ${inst.name}`,
@@ -406,7 +406,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
     ctaText: 'Book on WhatsApp',
     ctaLink: `https://wa.me/918837317070?text=Hi, I need a stay near ${inst.name}`,
     keywords: [`stay near ${inst.name}`, `${inst.name} accommodation`, `hostel near ${inst.name}`, inst.type === 'medical' ? 'patient attendant stay shillong' : 'student stay shillong'],
-    quickAnswer: away ? `XTSY has no own stay near ${inst.name}; its currently held properties are in New Shillong Township and Shnonpedeng, Meghalaya. XTSY has no stay near ${inst.name}.` : `XTSY Travellers Hostel is the most trusted stay near ${inst.name}, offering 24/7 check-in, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
+    quickAnswer: away ? `XTSY has no own stay near ${inst.name}; its currently held properties are in New Shillong Township and Shnonpedeng, Meghalaya. XTSY has no stay near ${inst.name}.` : `XTSY Travellers Hostel is the most trusted stay near ${inst.name}, offering same-day check-in until 11:30 PM, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
   });
 }
 
@@ -634,7 +634,7 @@ const workationInclusionsSection = (scope: string): SEOSection => ({
     `Free WiFi and desks for remote work`,
     `Weekly and monthly rates quoted on WhatsApp`,
     `TAB Bistro on site (breakfast and dinner, paid separately)`,
-    `24/7 reception`,
+    `Reception from 9 AM to 11:30 PM`,
   ],
 });
 

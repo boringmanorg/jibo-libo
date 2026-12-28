@@ -337,7 +337,7 @@ const BackpackingIndia = memo(() => {
               ))}
             </div>
             <ul className="mt-6 grid sm:grid-cols-2 gap-2 text-sm text-muted-foreground max-w-2xl mx-auto">
-              {['Free WiFi & work desks', 'Lockers at every bed', '24/7 reception & CCTV', 'TAB Bistro café on site', 'Tours and shared cabs booked in-house', 'Long-stay & group discounts'].map((f) => (
+              {['Free WiFi & work desks', 'Lockers at every bed', 'Locked gate at night & CCTV', 'TAB Bistro café on site', 'Tours and shared cabs booked in-house', 'Long-stay & group discounts'].map((f) => (
                 <li key={f} className="flex gap-2">
                   <Check className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" aria-hidden="true" /> {f}
                 </li>
