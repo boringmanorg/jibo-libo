@@ -72,7 +72,7 @@ export default function AboutV2() {
           <div className="xt-reveal flex flex-col gap-3 rounded-[32px] bg-xt-cream p-8 sm:p-12">
             <Eyebrow>The company</Eyebrow>
             <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">XTSY<sup className="text-[18px]">™</sup> Ventures Private Limited</h2>
-            <p className="m-0 max-w-3xl text-[17px] leading-relaxed text-xt-mute">{BRAND.legalName} is {BRAND.companyDescription} Incorporated on {BRAND.incorporationLabel}. Its core business domains are www.xtsy.one and www.posbyxtsy.club. XTSY™ is a trademark of {BRAND.legalName}.</p>
+            <p className="m-0 max-w-3xl text-[17px] leading-relaxed text-xt-mute">{BRAND.legalName} is {BRAND.companyDescription} Incorporated on {BRAND.incorporationLabel}. Its website is www.xtsy.one. XTSY™ is a trademark of {BRAND.legalName}.</p>
           </div>
         </section>
 

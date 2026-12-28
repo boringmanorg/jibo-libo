@@ -63,3 +63,5 @@
 - After running scripts/generateTourPackageSitemap.ts, remove the Sikkim tours (including pelling-kanchenjunga-winter-views) and meghalaya-honeymoon-cloud-retreat again: they stay out of the sitemap. 
 - Honeymoon trips are Meghalaya and Kerala (owner, 25 Dec 2026): Kerala has one, with the Alleppey houseboat. Honeymoon guide pages stay Meghalaya only.
 - The southern tours in southRates.ts are worked out from the owner's rates (cab ₹4,500 a day, rooms as in Shillong, houseboat ₹12,000 to ₹28,000 a night for two without meals, plus tolls, and 15% more on the car fare when a tour starts and ends in different states). Driving on every tour with a driver is 8 AM to 8 PM; the wording lives in drivingHours.ts.
+
+- xtsy.one does not name or link the POS website (posbyxtsy.club), hidden company data and llms files included (owner, 28 Dec 2026).

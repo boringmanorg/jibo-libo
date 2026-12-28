@@ -28,7 +28,8 @@ export const BRAND = {
   incorporationDate: '2026-09-29',
   incorporationLabel: '29 September 2026',
   companyDescription: 'A Coimbatore-based startup offering franchise-model businesses across hostels, restaurants and tourism, plus SaaS development support for its infrastructure and businesses across India.',
-  coreDomains: ['https://xtsy.one', 'https://posbyxtsy.club'],
+  /** xtsy.one only: this site does not name or link the POS website (owner, 28 Dec 2026). */
+  coreDomains: ['https://xtsy.one'],
   whatsapp: '+918837317070',
   whatsappDisplay: '+91 88373 17070',
 } as const;
@@ -104,7 +105,7 @@ export const GROUP_VENTURES = [
   },
   {
     name: 'XTSY Hospitality Tech',
-    summary: 'SaaS development support for XTSY infrastructure and businesses across India, including POS by XTSY at www.posbyxtsy.club.',
+    summary: 'SaaS development support for XTSY infrastructure and businesses across India.',
   },
   {
     name: "Asia's First Stargazing Resort (upcoming)",
@@ -136,7 +137,7 @@ export const whyXTSYSection = (): SEOSection => ({
 
 export const aboutXTSYGroupSection = (): SEOSection => ({
   heading: `About ${BRAND.brand} — Powered by ${BRAND.legalName}`,
-  content: `${BRAND.legalName} is ${BRAND.companyDescription} Incorporated on ${BRAND.incorporationLabel}. Its core domains are www.xtsy.one and www.posbyxtsy.club. ${OPERATING_MODEL} The company is based in ${BRAND.hqCity}, ${BRAND.hqState}.`,
+  content: `${BRAND.legalName} is ${BRAND.companyDescription} Incorporated on ${BRAND.incorporationLabel}. Its website is www.xtsy.one. ${OPERATING_MODEL} The company is based in ${BRAND.hqCity}, ${BRAND.hqState}.`,
   listItems: GROUP_VENTURES.map(v => `${v.name} — ${v.summary}`).concat([
     `${PARTNER_NETWORK_NOTE}`,
   ]),

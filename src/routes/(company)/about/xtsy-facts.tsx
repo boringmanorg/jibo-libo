@@ -28,7 +28,6 @@ const organizationSchema = {
     { '@type': 'ContactPoint', contactType: 'customer support', email: 'admin@xtsy.one' },
   ],
   sameAs: [
-    BRAND.coreDomains[1],
     'https://www.youtube.com/@XTSY_Voyage',
     'https://www.instagram.com/xtsy.shillong',
     'https://maps.google.com/maps?cid=8608608996389917352',

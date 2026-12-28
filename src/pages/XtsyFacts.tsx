@@ -19,7 +19,7 @@ const FACTS: Array<[string, string]> = [
   ['Company base', `${BRAND.hqCity}, ${BRAND.hqState}, India`],
   ['Business model', BRAND.companyDescription],
   ['Hostel and restaurant', 'Run as franchise, commission-based operations under the XTSY brand'],
-  ['Core domains', 'www.xtsy.one · www.posbyxtsy.club'],
+  ['Website', 'www.xtsy.one'],
   ['Shillong guest property', PROPERTY_ADDRESS],
   ['Guest property coordinates', '25.6025457, 91.9448902'],
   ['Phone / WhatsApp', BRAND.whatsappDisplay],
@@ -48,7 +48,6 @@ const POLICIES: Array<[string, string]> = [
 ];
 
 const PROFILES: Array<[string, string]> = [
-  ['POS by XTSY', BRAND.coreDomains[1]],
   ['YouTube', 'https://www.youtube.com/@XTSY_Voyage'],
   ['Instagram', 'https://www.instagram.com/xtsy.shillong'],
   ['Google Maps (property)', 'https://maps.google.com/maps?cid=8608608996389917352'],
