@@ -4,6 +4,11 @@ import { SOHRA_SEARCH } from './cherrapunjiHomestay';
 import { BISTRO_HOURS_META } from './tabBistroHours';
 export const STATIC_PAGE_DIRECTORY = [
   {
+    path: '/guides/budget-trip-meghalaya',
+    title: 'Meghalaya Budget Trip: 5-Day Costs & Booking Guide',
+    description: 'Plan a Meghalaya budget trip: compare four-night dorm costs, a 5-day private tour, exclusions and booking terms. Transport and activity costs need quotes.',
+  },
+  {
     "path": "/",
     "title": "Best Hostel in Shillong | XTSY Travellers Hostel, from ₹450",
     "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, women-only dorm, King Room ₹2,600, glass suite ₹5,400 and TAB Bistro on site."

@@ -1,5 +1,12 @@
 # Roadmap — Master SEO prompt (xtsy.one)
 
+## Existing Meghalaya budget-trip guide — 28 December 2026
+- [x] Verify the deployed room and private-tour calculations without changing rates or the guide URL.
+- [x] Replace unsupported all-in totals and fares; explain accommodation-only totals, exclusions and booking terms.
+- [x] Add relevant hostel, Sohra, camp, transport and private-tour links; align visible FAQs and search wording.
+- [ ] Verify the guide, metadata, discovery entry and linked pages in the running preview.
+- [ ] Publish the updated guide (owner action).
+
 ## Camp and Sohra search visibility — 21 December 2026
 - [x] Confirm both pages are indexed and review page-specific search queries.
 - [x] Keep House of XTSY 1011, Sohra as confirmed by owner; preserve URLs and prices.

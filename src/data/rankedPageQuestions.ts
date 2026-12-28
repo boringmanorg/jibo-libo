@@ -50,9 +50,10 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     enquiryQuestion,
   ],
   '/guides/budget-trip-meghalaya': [
-    { q: 'What costs should I include in a Meghalaya trip budget?', a: 'Allow for accommodation, meals, transfers, day-trip transport, attraction entry and activities. Shared transport and splitting a cab can help control costs; get current quotes before committing to a total budget.' },
-    { q: 'Can I stay in Shillong and explore Meghalaya?', a: 'Shillong can be a base for day trips, while overnight stays closer to distant stops reduce return driving. XTSY’s own stay is in New Shillong Township; accommodation elsewhere is arranged through partners.' },
-    enquiryQuestion,
+    { q: 'Can I visit Meghalaya for under ₹10,000?', a: 'It is not a guaranteed all-in budget. Add accommodation, transfers, sightseeing transport, meals, entry tickets and activities for your dates. The published four-guest private-tour price excludes meals and activities; an independent trip needs current quotes before you can confirm its total.' },
+    { q: 'What costs should I include in a Meghalaya trip budget?', a: 'Allow for four nights of accommodation, five days of meals, arrival and departure transfers, local and day-trip transport, attraction entry, chosen activities and a separate contingency. Accommodation-only totals are not full trip prices.' },
+    { q: 'Can I stay in Shillong and explore Meghalaya?', a: 'Shillong can be a base for day trips, while overnight stays closer to distant stops reduce return driving. XTSY Travellers Hostel is in New Shillong Township, not Police Bazaar. House of XTSY, Sohra and Shnonpedeng riverside camping are separate stay choices; changing the five-day fixed-base tour requires a revised quote.' },
+    { q: 'How do I book a hostel bed or a private tour?', a: 'For hostel beds, check dates, availability, the final total and booking terms on ZimmerStack. A WhatsApp conversation alone is not a confirmed booking. For a private tour, ask the desk to confirm your guest count, itinerary, stays, inclusions, payment and cancellation terms before paying.' },
   ],
   '/guides/backpacking-northeast-india': [
     { q: 'What does the Northeast India backpacking guide cover?', a: 'The guide covers routes, budgets, permits, stays and travel planning across the Northeast, including Meghalaya and Sikkim. Plan each state separately rather than assuming one route or permit rule covers the whole region.' },
