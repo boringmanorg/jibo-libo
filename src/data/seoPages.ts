@@ -1,5 +1,5 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
-import { coupleLine, couplePrice, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
+import { coupleLine, couplePrice, MIN_GUESTS, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
 import { TRENDING_NE_PAGES, TRENDING_NB_PAGES } from './trendingPages';
@@ -14,6 +14,8 @@ import { NEPAL_BHUTAN_NEW_PAGES } from './nepalBhutan';
 import { EXPANSION_SEO_PAGES } from './seoPagesExpansion';
 import { publicRate } from './publicRates';
 import { STAY_TIMES_TEXT, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from './hostelPolicies';
+import { CAMP_PLANS } from './shnonpedengCamp';
+import { CHERRAPUNJI_HOMESTAY } from './cherrapunjiHomestay';
 const inr = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
 import { PILLAR_PAGES } from './seoPillarPages';
 import { DESTINATION_PAGES } from './seoDestinationPages';
@@ -767,17 +769,44 @@ const guidePages: SEOPageData[] = [
     ['dawki river guide', 'umngot river travel', 'dawki boating', 'crystal clear river india']
   ),
 
-  guide('budget-trip-meghalaya', 'Budget Trip to Meghalaya — Complete Guide Under ₹10K', 'How to plan a budget trip to Meghalaya under ₹10,000. Budget-friendly transport, hostels, free attractions. Complete 5-day budget itinerary.', 'Budget Trip to Meghalaya — Under ₹10,000', 'Yes, you can explore Meghalaya on a tight budget! This guide shows you how to plan an amazing 5-day trip for under ₹10,000 including stay, food, transport, and attractions.',
+  { ...guide('budget-trip-meghalaya', 'Meghalaya Budget Trip: 5-Day Costs & Booking Guide', 'Plan a Meghalaya budget trip: compare four-night dorm costs, a 5-day private tour, exclusions and booking terms. Transport and activity costs need quotes.', 'Meghalaya Budget Trip: Plan Your 5-Day Costs', 'Build your Meghalaya budget trip from accommodation, transport, meals and activities rather than a guaranteed all-in total. This proposed five-day, four-night route starts and ends in Guwahati and uses Shillong as a base. The accommodation figures below come from the site’s published catalogue; the private-tour figures follow the already deployed owner-set calculation. Neither is a promise of availability. Shared transport, food and attraction charges need current quotes for your dates, so this guide does not promise that every traveller can complete the route for under ₹10,000.',
     [
-      { heading: '5-Day Budget Itinerary (Under ₹10K)', content: 'Day-by-day budget plan:', listItems: ['Day 1: Guwahati → Shillong (shared Sumo ₹500) → XTSY dorm (₹450)', 'Day 2: Shillong Peak, Elephant Falls, Laitlum (free entry) — Transport ₹400', 'Day 3: Cherrapunji day trip (shared Sumo ₹600) — Entry ₹200', 'Day 4: Dawki + Mawlynnong (shared transport ₹700)', 'Day 5: Local markets → Departure (shared Sumo ₹500)'] },
-      { heading: 'Budget Breakdown', content: 'Total 5-day cost:', listItems: ['Accommodation (4 nights XTSY dorm): ₹2,000', 'Transport (shared): ₹2,700', 'Food (budget): ₹2,000', 'Entry fees & activities: ₹1,000', 'Miscellaneous: ₹800', 'TOTAL: ~₹8,500'] },
+      { heading: 'Four-night accommodation: what you are paying for', content: 'Dorm prices are per person per night, not for a whole room. Multiply your chosen bed rate by four nights and by the number of travellers. These are accommodation-only calculations, not complete trip budgets. Breakfast and payment gateway charges are excluded; review the final total for your dates on ZimmerStack.', listItems: [
+        `8-bed mixed dorm: ${inr('8-bed-mixed-dorm')} a bed a night × 4 = ${rupees(publicRate('8-bed-mixed-dorm') * 4)} per person.`,
+        `6-bed standard dorm (without lockers): ${inr('6-bed-standard-dorm')} × 4 = ${rupees(publicRate('6-bed-standard-dorm') * 4)} per person.`,
+        `6-bed mixed dorm: ${inr('6-bed-mixed-dorm')} × 4 = ${rupees(publicRate('6-bed-mixed-dorm') * 4)} per person.`,
+        `4-bed women-only dorm: ${inr('4-bed-female-only-dorm')} × 4 = ${rupees(publicRate('4-bed-female-only-dorm') * 4)} per person.`,
+        `King Room: ${inr('king-double-room')} a room a night for up to two guests; four nights cost ${rupees(publicRate('king-double-room') * 4)} per room, or ${rupees(publicRate('king-double-room') * 4 / 2)} each when two share.`,
+      ], links: [{ to: '/guides/shillong-dormitory', label: 'Compare the four Shillong dorm choices' }, { to: '/stays/best-hostel-in-shillong', label: 'Check the hostel location and room options' }] },
+      { heading: 'Five-day private tour: compare like for like', content: `${priceLine('5d')}. The calculation is for ${MIN_GUESTS} guests sharing one private car: five days at ${rupees(RATES.cabPerDay)} per car per day divided by four = ${rupees(5 * RATES.cabPerDay / MIN_GUESTS)} transport per person. Add four Shillong nights at ${rupees(RATES.shillongBed)} per dorm bed, or two private rooms at ${rupees(RATES.shillongRoom)} per room per night shared by four. The dorm package uses the 6-bed mixed dorm, not the lowest-priced 8-bed dorm.`, listItems: [
+        'Includes a private 5-seater car with driver, pickup and drop in Guwahati, and four Shillong nights.',
+        'Excludes meals, entry tickets, boating, trek guide fees, flights or trains to Guwahati, personal expenses and tips.',
+        PACKAGE_TERMS,
+        'A party smaller than four must ask for a separate quote; do not divide the four-guest package price by a different group size.',
+      ], links: [{ to: '/guides/meghalaya-tour-package-5-days', label: 'View the five-day Meghalaya private tour' }, { to: '/tours', label: 'Compare current trips and request a quote' }] },
+      { heading: 'Variable costs and estimates: no guaranteed total', content: 'For independent travel, use this planning formula: four-night accommodation + arrival and departure transfers + local and day-trip transport + five days of meals + entry tickets and chosen activities + a contingency. Until those variable items have quotes, the result is an estimate, not a bookable package. This replaces the former ₹8,500 example and unsupported shared-Sumo fares; no published room or tour price has been changed.', listItems: [
+        'Ask transport operators about the pickup point, destination, last return, luggage and any onward transfer to New Shillong Township. Do not assume shared taxis serve each sightseeing stop.',
+        'Price meals from the menu or accommodation meal plan you actually choose; they are not included in a dorm bed or this five-day tour.',
+        'Confirm entry, parking, boat and guide charges locally before travel. Do not assume viewpoints or attractions are free.',
+        'Keep a separate contingency for weather, changed routes and an extra night; decide its amount from your own travel needs.',
+      ], links: [{ to: '/travel-guide/guwahati-to-shillong-transport', label: 'Plan the Guwahati–Shillong arrival transfer' }, { to: '/tab-bistro', label: 'See TAB Bistro dining and menu information' }] },
+      { heading: 'Proposed five-day route, not a confirmed booking', content: 'Use this as a starting plan and confirm stops, transport and opening conditions before paying. XTSY Travellers Hostel is in New Shillong Township, not Police Bazaar; include local transfers in your budget. Returning to the same base each night can mean more driving than staying near a distant stop.', listItems: [
+        'Day 1: Guwahati to Shillong; allow time for arrival and the transfer to your accommodation.',
+        'Day 2: Shillong sightseeing, choosing stops such as Elephant Falls or Laitlum around the available time and transport.',
+        'Day 3: Sohra (Cherrapunji) sightseeing; agree the waterfall and cave stops and return journey in advance.',
+        'Day 4: Dawki and Mawlynnong; confirm whether boating is operating and whether it is part of your quote.',
+        'Day 5: Local time if your departure allows, then return to Guwahati with a travel buffer.',
+      ] },
+      { heading: 'Stay closer to Sohra or the river', content: 'These are alternatives to a Shillong night, not inclusions in the five-day fixed-base package. A changed route needs a revised transport and stay quote. Confirm the property, meal plan and availability before setting out.', listItems: [
+        `${CHERRAPUNJI_HOMESTAY.name}: ${rupees(CHERRAPUNJI_HOMESTAY.plans[0].price)} per night for two, stay only. A ${CHERRAPUNJI_HOMESTAY.advancePercent}% non-refundable advance is required; availability is confirmed through the WhatsApp desk.`,
+        `Shnonpedeng riverside camping: ${rupees(CAMP_PLANS.tent.price)} per tent per night for two. Solo tent: ${rupees(CAMP_PLANS.bed.price)} per person per night. Meals and river activities are separate; ask the desk to confirm your choices and conditions.`,
+      ], links: [{ to: '/stays/cherrapunji-homestay', label: 'See House of XTSY, Sohra and its booking terms' }, { to: '/stays/campsite-dawki', label: 'See Shnonpedeng riverside tents and meal options' }] },
+      { heading: 'Booking terms: check before you commit', content: `For hostel beds and rooms, use ZimmerStack to select dates, check availability and review the final total. Standard check-in is ${HOSTEL_POLICIES.checkIn}; check-out is ${HOSTEL_POLICIES.checkOut}. ${STAY_TIMES_TEXT.gate} ${STAY_TIMES_TEXT.arrival} Early check-in is not guaranteed. A WhatsApp conversation alone is not a confirmed booking.`, listItems: [BOOKING_POLICY_TEXT.payment, BOOKING_POLICY_TEXT.cancellation, BOOKING_POLICY_TEXT.dateChange, 'For tours, send dates, guest count and preferred stops to the desk and confirm the written itinerary, inclusions, payment and cancellation terms before booking. Do not assume hostel terms apply to a tour, the camp or House of XTSY, Sohra.'], links: [{ to: '/about/pricing-cancellation-policy', label: 'Read the published pricing and cancellation policy' }] },
     ],
-    [
-      { question: 'Can I visit Meghalaya in ₹10,000?', answer: 'Absolutely! With hostel dorms at ₹450, shared transport, and budget eating, a 5-day Meghalaya trip costs under ₹10,000.' },
-    ],
-    ['meghalaya-backpacking-guide', 'meghalaya-trip-cost', 'budget-hostels-shillong'],
-    ['budget trip meghalaya', 'budget-friendly meghalaya tour', 'meghalaya in budget', 'meghalaya trip under 10000']
-  ),
+    [],
+    ['shillong-dormitory', 'meghalaya-tour-package-5-days', 'meghalaya-itinerary-planning'],
+    ['meghalaya budget trip', 'budget trip meghalaya', 'meghalaya trip costs', '5 day meghalaya budget']
+  ), quickAnswer: 'A five-day Meghalaya budget needs four nights of accommodation plus transfers, sightseeing transport, meals and activities. Compare the accommodation-only totals and the four-guest private-tour calculation below; independent-travel totals remain estimates until you have current quotes.', keyFacts: [{ k: 'Plan', v: '5 days / 4 nights; proposed route' }, { k: 'Start and finish', v: 'Guwahati' }, { k: 'Independent travel', v: 'Total needs current transport, meal and activity quotes' }, { k: 'Private tour', v: `${priceLine('5d')}; minimum 4 guests; exclusions below` }] },
 
   guide('meghalaya-itinerary-planning', 'Meghalaya Itinerary Planning — 3 to 10 Day Plans', 'Plan your perfect Meghalaya itinerary. Day-by-day plans for 3, 5, 7, 10-day trips. Routes, timings, and booking tips. Updated for 2026.', 'Meghalaya Itinerary Planning Guide — 3 to 10 Days', 'Not sure how to plan your Meghalaya trip? This guide provides ready-made itineraries for 3-day weekends to 10-day adventures, with flexible options for every travel style.',
     [
