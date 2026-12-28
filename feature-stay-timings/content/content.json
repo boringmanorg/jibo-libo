@@ -4421,7 +4421,7 @@
  {
   "url": "/guides",
   "status": 200,
-  "words": 4398,
+  "words": 4407,
   "findings": [],
   "seo": {
    "title": "Shillong & Meghalaya Guides, Adventure Routes | XTSY",
@@ -6925,17 +6925,22 @@
  {
   "url": "/guides/budget-trip-meghalaya",
   "status": 200,
-  "words": 1457,
-  "findings": [],
+  "words": 2426,
+  "findings": [
+   {
+    "rule": "price:old rate ₹2200",
+    "detail": "ckers): ₹500 × 4 = ₹2,000 per person. ✓ 6-bed mixed dorm: ₹550 × 4 = ₹2,200 per person. ✓ 4-bed women-only dorm: ₹650 "
+   }
+  ],
   "seo": {
-   "title": "Budget Trip to Meghalaya — Complete Guide Under ₹10K",
-   "titleLen": 52,
-   "desc": "How to plan a budget trip to Meghalaya under ₹10,000. Budget-friendly transport, hostels, free attractions. Complete 5-day budget itinerary.",
-   "descLen": 140,
+   "title": "Meghalaya Budget Trip: 5-Day Costs & Booking Guide",
+   "titleLen": 50,
+   "desc": "Plan a Meghalaya budget trip: compare four-night dorm costs, a 5-day private tour, exclusions and booking terms. Transport and activity costs need quotes.",
+   "descLen": 154,
    "canonical": "https://xtsy.one/guides/budget-trip-meghalaya",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
-    "Budget Trip to Meghalaya — Under ₹10,000"
+    "Meghalaya Budget Trip: Plan Your 5-Day Costs"
    ],
    "ogImage": true,
    "imgs": 15,
@@ -6957,14 +6962,23 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 3,
-   "questionHeadings": 6,
-   "firstParagraphWords": 29,
+   "faqSchemaQuestions": 4,
+   "questionHeadings": 7,
+   "firstParagraphWords": 35,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
   },
-  "info": []
+  "info": [
+   {
+    "rule": "info:check-in time seen",
+    "detail": "12p"
+   },
+   {
+    "rule": "info:check-out time seen",
+    "detail": "11a"
+   }
+  ]
  },
  {
   "url": "/guides/cafes-in-shillong",

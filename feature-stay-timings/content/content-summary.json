@@ -1,7 +1,7 @@
 {
  "site": "http://localhost:4174",
  "pages": 505,
- "pagesWithFindings": 47,
+ "pagesWithFindings": 48,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -19,10 +19,10 @@
  },
  "info": {
   "info:check-in time seen": {
-   "12p": 125
+   "12p": 126
   },
   "info:check-out time seen": {
-   "11a": 74,
+   "11a": 75,
    "10p": 1,
    "12p": 1
   }
@@ -38,11 +38,11 @@
     "/guides/rooms-near-shillong-technology-park — 2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\"",
     "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
-    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
+    "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/where-to-go-in-india-2027 — 2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\"",
-    "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
-    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \"",
+    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
    ]
   },
   "price:king/private room": {
@@ -62,12 +62,12 @@
   "aeo:FAQ schema question not on page": {
    "pages": 6,
    "examples": [
-    "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
     "/destinations/meghalaya/shillong/umiam-lake — 3/6: What is the entry fee for Umiam Lake?",
+    "/destinations/meghalaya/dawki/dawki-umngot-river — 1/4: How far is Dawki – Umngot River from Shillong?",
     "/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint — 2/7: What is the entry fee for Nongjrong Sunrise Viewpoint?",
     "/destinations/meghalaya/cherrapunji/seven-sisters-falls — 1/4: How far is Seven Sisters Falls from Shillong?",
-    "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?",
-    "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?"
+    "/destinations/meghalaya/cherrapunji/kynrem-falls — 5/8: What is the entry fee for Kynrem Falls?",
+    "/destinations/meghalaya/dawki/dawki-suspension-bridge — 1/4: How far is Dawki Suspension Bridge from Shillong?"
    ]
   },
   "aeo:no FAQ or question headings": {
@@ -76,13 +76,6 @@
     "/about/privacy-policy — ",
     "/about/terms-of-service — ",
     "/expeditions — "
-   ]
-  },
-  "placeholder:coming soon": {
-   "pages": 2,
-   "examples": [
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "seo:description > 160 chars": {
@@ -97,6 +90,13 @@
    "examples": [
     "/tours/xtsy-rentals — 83",
     "/stays/best-hostel-in-shillong — 112"
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 2,
+   "examples": [
+    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "contact:email": {
@@ -142,6 +142,12 @@
    "pages": 1,
    "examples": [
     "/guides/shillong-dormitory — ₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm, per person per \""
+   ]
+  },
+  "price:old rate ₹2200": {
+   "pages": 1,
+   "examples": [
+    "/guides/budget-trip-meghalaya — ckers): ₹500 × 4 = ₹2,000 per person. ✓ 6-bed mixed dorm: ₹550 × 4 = ₹2,200 per person. ✓ 4-bed women-only dorm: ₹650 "
    ]
   }
  }
