@@ -374,7 +374,7 @@ const accommodationExpansionPages: SEOPageData[] = [
       { heading: 'Dorm Amenities', content: 'Every bed includes:', listItems: ['Comfortable mattress & clean linen', 'Privacy curtain', 'Personal locker (bring your own lock)', 'Reading light & USB charging', 'Hot shower in attached bathroom'] },
     ],
     [
-      { question: 'Are dorms safe?', answer: 'Yes! XTSY dorms have personal lockers, CCTV in common areas, and a gate that is locked at night. Our female-only dorm provides an extra layer of security.' },
+      { question: 'Are dorms safe?', answer: 'Yes! XTSY dorms have personal lockers, CCTV in common areas, in-house night security, and a gate that is locked at 11:30 PM. Our female-only dorm provides an extra layer of security.' },
     ],
     ['shillong-dormitory', 'budget-hostels-shillong', 'budget-stay-shillong'],
     ['dorms in shillong', 'dormitory room shillong', 'dorm stay shillong', 'shared room shillong']

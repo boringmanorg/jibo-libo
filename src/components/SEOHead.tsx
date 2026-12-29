@@ -73,7 +73,7 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
   },
   'female-travellers': {
     title: "Safe Stays for Women — Female Dorms | XTSY Shillong",
-    description: "Female-only dorms with 24/7 security, CCTV, personal lockers. India's safest hostel for solo women travellers in Shillong.",
+    description: "Female-only dorms with in-house night security, CCTV, personal lockers. India's safest hostel for solo women travellers in Shillong.",
     keywords: "female hostel Shillong, women solo travel India, safe hostel women, girls dorm Meghalaya",
   },
   'work-from-home': {
