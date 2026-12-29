@@ -350,7 +350,6 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "heading": "Top Benefits of Budget Hostels",
         "listItems": [
           "Opportunities to meet fellow international travellers",
-          "Luggage storage options",
           "Knowledgeable staff for local sightseeing tips"
         ]
       },
@@ -688,7 +687,6 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Stable business internet for remote work and coordination",
           "Spacious communal lounge for group meetings",
-          "Dedicated luggage storage for early arrivals",
           "Free parking",
           "In-house kitchen for bulk meal preparations",
           "Filtered drinking water stations on every floor"

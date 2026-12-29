@@ -357,7 +357,7 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 267 Google reviews, in New Shillong Township with in-house dining.',
     [
       { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹450/night', '6-Bed Mixed Dorm — ₹550/night', '4-Bed Female-Only Dorm — ₹650/night', 'King Room with Mountain View — ₹2,600/night', 'Experience by XTSY — ₹5,400/night'] },
-      { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, lounge access, and luggage storage. Reception is open from 9 AM to 11:30 PM. In-house TAB Bistro restaurant for meals.' },
+      { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, and lounge access. Reception is open from 9 AM to 11:30 PM. In-house TAB Bistro restaurant for meals.' },
     ],
     [
       { question: 'Which is the best area to stay in Shillong?', answer: 'New Shillong Township (where XTSY is located) offers a peaceful environment about 12 km, or 30 minutes by road, from Police Bazaar. It\'s ideal for travelers who want convenience without city noise.' },

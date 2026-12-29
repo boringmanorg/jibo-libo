@@ -20,7 +20,7 @@ export const hostelDealFaqs: HostelFaq[] = [
   },
   {
     q: 'Is it more affordable to book a hostel direct or on Hostelworld / Booking.com?',
-    a: 'Direct is more affordable. OTAs charge the property a 15–18% commission that is built into the displayed rate, plus a booking deposit. Booking direct at xtsy.one gives you the same bed at the base rate, direct support from the XTSY desk, and free extras (luggage storage, TAB Bistro breakfast discount) that OTA bookings do not include.',
+    a: 'Direct is more affordable. OTAs charge the property a 15–18% commission that is built into the displayed rate, plus a booking deposit. Booking direct at xtsy.one gives you the same bed at the base rate, direct support from the XTSY desk, and a TAB Bistro breakfast discount that OTA bookings do not include.',
   },
   {
     q: 'Are there group, long-stay or student discounts?',

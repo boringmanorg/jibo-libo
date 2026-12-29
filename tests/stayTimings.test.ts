@@ -15,4 +15,8 @@ describe('stay timings (owner, 28 Dec 2026)', () => {
     const bad = /24 ?[/x] ?7 (check-in|(manned |staffed )?reception|arrival)|reception (is |runs )?(staffed )?(24 ?[/x] ?7|round the clock)|flexible check-in|check in at any time|late check-?out on request|locked at midnight/i;
     expect(files.filter((f) => bad.test(readFileSync(f, 'utf8')))).toEqual([]);
   });
+  it('does not mention luggage storage (owner, 29 Dec 2026)', () => {
+    const bad = /luggage (storage|held)|(store|leave) your (bags|luggage) with us|confirmed storage provider/i;
+    expect(files.filter((f) => bad.test(readFileSync(f, 'utf8')))).toEqual([]);
+  });
 });

@@ -74,7 +74,6 @@ const HostelNearMe = memo(() => {
     amenityFeature: [
       { '@type': 'LocationFeatureSpecification', name: 'Free WiFi', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Reception, 9 AM to 11:30 PM', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Luggage Storage', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Female-only Dorm', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Locker Storage', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'CCTV Security', value: true },
