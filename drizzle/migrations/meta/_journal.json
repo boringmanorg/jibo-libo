@@ -484,6 +484,13 @@
       "when": 1798445441943,
       "tag": "0068_stamp_public_timestamps_and_lock_invoice_pricing",
       "breakpoints": true
+    },
+    {
+      "idx": 69,
+      "version": "7",
+      "when": 1798534101106,
+      "tag": "0069_block_cancelled_settlement_cap_invoice_total_and_check_inviter",
+      "breakpoints": true
     }
   ]
 }
