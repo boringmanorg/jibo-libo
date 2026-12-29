@@ -3,6 +3,9 @@ export const HOSTEL_POLICIES = {
   checkIn: '12 PM',
   checkOut: '11 AM',
   quietHours: '10 PM – 7 AM',
+  /** Owner, 28 Dec 2026: the gate and reception close at 11:30 PM and open at 9 AM. */
+  gateOpens: '9 AM',
+  gateCloses: '11:30 PM',
   /**
    * Owner, 21 Dec 2026 (replacing "adults only, every guest 18+" of 3 Dec): the main guest must be 18 or
    * older; children may stay in private rooms only, never in dorms, with no extra charge under 5.
@@ -22,6 +25,14 @@ export const HOSTEL_POLICIES = {
   /** Used only by the retired website booking engine and the console, both being removed. */
   advancePercent: 25,
   balancePercent: 75,
+} as const;
+
+/** Arrival, gate and extension rules (owner, 28 Dec 2026), worded once for every page. */
+export const STAY_TIMES_TEXT = {
+  gate: `The gate and reception close at ${HOSTEL_POLICIES.gateCloses} and open at ${HOSTEL_POLICIES.gateOpens}.`,
+  arrival: `Please arrive before ${HOSTEL_POLICIES.gateCloses}. There is no check-in overnight; the gate opens again at ${HOSTEL_POLICIES.gateOpens}.`,
+  extension: 'Late check-out is not included. If your room or bed is free, you can extend your stay by the hour for a fee; ask the desk.',
+  nightly: 'Bookings are per night. There are no hourly bookings.',
 } as const;
 
 /** House rules on age, children and smoking (owner, 21 Dec 2026), worded once for every page. */

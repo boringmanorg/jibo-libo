@@ -65,11 +65,11 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
     return {
       heading: (t) => `Booking Your ${t}`,
       content: (t) =>
-        `Securing the right ${t.toLowerCase()} is easiest direct with XTSY. Skip OTA mark-ups and get a verified rate, instant WhatsApp confirmation and flexible check-in. Our Shillong reception runs 24/7, so late arrivals and same-day requests are never a problem.`,
+        `Securing the right ${t.toLowerCase()} is easiest direct with XTSY. Skip OTA mark-ups and get a verified rate, instant WhatsApp confirmation and same-day check-in from 12 PM until 11:30 PM, when the gate closes for the night.`,
       items: (t) => [
         `Direct rates with no OTA commission added`,
         `Instant confirmation on WhatsApp ${WA}`,
-        `24/7 check-in for red-eye and late arrivals`,
+        `Same-day check-in from 12 PM until 11:30 PM`,
         `Female-safe dorms, secure lockers and hot showers`,
         `Weekly and monthly long-stay rates on request`,
         `Honest guidance on the best room for your ${t.toLowerCase()}`,
@@ -146,7 +146,7 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
       `New Shillong Township base with a travel desk for day trips`,
       `Transport and local Khasi guides arranged on request`,
       `Best-time and route advice from people on the ground`,
-      `Verified, budget-friendly stays with 24/7 check-in`,
+      `Verified, budget-friendly stays with check-in until 11:30 PM`,
       `Combine ${t.toLowerCase()} with nearby attractions`,
       `Plan the whole trip on WhatsApp ${WA}`,
     ],
@@ -158,7 +158,7 @@ const extraFaqsFor = (cat: SEOPageCategory, topic: string): SEOFaq[] => {
   if (STAY_CATS.includes(cat)) {
     return [
       { question: `How do I get the best rate for ${low}?`, answer: `Book direct with XTSY on WhatsApp ${WA} — you skip OTA commission, get a verified rate and instant confirmation, with no listing-site markup.` },
-      { question: `Is 24/7 check-in available?`, answer: `Yes. Reception is staffed round the clock, so late-night and early-morning arrivals for ${low} are always covered.` },
+      { question: `How late can I check in?`, answer: `Check-in is from 12 PM until 11:30 PM, when the gate closes. It opens again at 9 AM, so please plan to arrive before 11:30 PM.` },
     ];
   }
   if (cat === 'restaurants' || cat === 'food-dining') {
@@ -194,12 +194,12 @@ const TITLE_SUFFIX: Partial<Record<SEOPageCategory, string>> = {
   'destinations': 'Travel Guide & Stays',
   'attractions': 'Visit Guide & Stays',
   'activities': 'Guide, Gear & Stays',
-  'accommodation': 'Rooms & Dorms, 24/7 Check-in',
-  'hostels': 'Dorms, Privates & 24/7 Check-in',
+  'accommodation': 'Rooms, Dorms & Direct Rates',
+  'hostels': 'Dorms, Privates & Direct Rates',
   'hotels': 'Verified Rooms & Best Rates',
   'homestays': 'Verified Stays & Best Rates',
   'glamping': 'Stays & Best Rates',
-  'hospitals': 'Stay Near, 24/7 Check-in',
+  'hospitals': 'Stay Near, Direct Rates',
   'tours': 'Custom Itineraries by XTSY',
   'group-tours': 'Custom Group Itineraries',
   'corporate': 'Offsites & Retreats by XTSY',

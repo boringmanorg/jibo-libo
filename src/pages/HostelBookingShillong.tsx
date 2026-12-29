@@ -54,7 +54,7 @@ const HostelBookingShillong = memo(() => {
     ],
     amenityFeature: [
       { '@type': 'LocationFeatureSpecification', name: 'Free WiFi', value: true },
-      { '@type': 'LocationFeatureSpecification', name: '24/7 Reception', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Reception, 9 AM to 11:30 PM', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Hot Shower', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Female-only Dorm', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Locker Storage', value: true },

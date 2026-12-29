@@ -5,7 +5,7 @@ import Footer from '@/components/Footer';
 import { Helmet } from '@/lib/seo/helmet';
 import { CreditCard, XCircle, Calendar, Shield, AlertTriangle, FileText, IndianRupee, Clock, CheckCircle, Info } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
-import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { STAY_TIMES_TEXT, BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 
 /**
  * Pricing and Cancellation Policies page for XTSY
@@ -80,7 +80,8 @@ export const PricingCancellationPolicy: React.FC = () => {
               <h3 className="text-xl font-medium mb-3 mt-6 text-foreground">2.3 Additional Charges</h3>
               <ul className="list-disc pl-6 space-y-2">
                 <li><strong>Extra Guest:</strong> Charges apply for guests beyond room capacity</li>
-                <li><strong>Early Check-in / Late Check-out:</strong> Subject to availability and charges</li>
+                <li><strong>Early Check-in:</strong> Not guaranteed; ask the desk before you arrive</li>
+                <li><strong>Extending past Check-out:</strong> {STAY_TIMES_TEXT.extension} {STAY_TIMES_TEXT.nightly}</li>
                 <li><strong>Damage/Loss:</strong> Guests are liable for damages to property</li>
                 <li><strong>Cleaning Fee:</strong> May apply for excessive cleaning requirements</li>
               </ul>

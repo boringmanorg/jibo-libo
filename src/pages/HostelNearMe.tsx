@@ -59,8 +59,8 @@ const HostelNearMe = memo(() => {
       {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59',
+        opens: '09:00',
+        closes: '23:30',
       },
     ],
     checkinTime: '12:00',
@@ -73,8 +73,7 @@ const HostelNearMe = memo(() => {
     },
     amenityFeature: [
       { '@type': 'LocationFeatureSpecification', name: 'Free WiFi', value: true },
-      { '@type': 'LocationFeatureSpecification', name: '24/7 Reception', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Luggage Storage', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Reception, 9 AM to 11:30 PM', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Female-only Dorm', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Locker Storage', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'CCTV Security', value: true },
@@ -241,12 +240,13 @@ const HostelNearMe = memo(() => {
             <div className="grid gap-6 md:grid-cols-2 text-muted-foreground">
               <div>
                 <h3 className="text-lg font-semibold text-foreground mb-2">
-                  <Clock className="inline h-5 w-5 mr-1 text-primary" /> Late arrivals from Guwahati
+                  <Clock className="inline h-5 w-5 mr-1 text-primary" /> Evening arrivals from Guwahati
                 </h3>
                 <p>
                   Most travellers land at GAU by evening and reach Shillong after dark. Share your
                   arrival time with the XTSY desk and we can arrange the transfer straight to
-                  Mawdiangdiang Road, so you are not hunting for a cab at night.
+                  Mawdiangdiang Road, so you are not hunting for a cab at night. The gate closes at
+                  11:30 PM, so plan to reach us before then.
                 </p>
               </div>
               <div>

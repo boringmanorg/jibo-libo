@@ -8,7 +8,7 @@
 import { BRAND } from '@/data/brandFacts';
 import { PANORAMA_DECORATION } from '@/data/panoramaPricing';
 import { BISTRO_BREAKFAST } from '@/data/tabBistroHours';
-import { HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
+import { HOSTEL_POLICIES, STAY_TIMES_TEXT, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
 import { RENTAL_TERMS } from '@/data/rentalTerms';
 import { inr } from './catalogue.server';
 
@@ -76,7 +76,7 @@ export const ASKS: Ask[] = [
   { when: /\btowels?\b|\bblankets?\b|\bpillows?\b|\bbed ?sheets?\b|\blinens?\b/, not: /\btents?\b|\bcamp/, at: [HOSTEL, /towels and lockers/], pick: /linens|Towels/ },
   { when: /\bpad ?lock\b|\b(own|bring|need) .*\block\b/, at: [HOSTEL, /towels and lockers/], pick: /padlock/ },
   { when: /\blockers?\b/, at: [g('shillong-dormitory'), /Dorm Amenities and Locker/i] },
-  { when: /\bcurfew\b|\bgates?\b.*\b(close|shut|lock|open)\w*|\bcome (back|in) late\b/, not: AWAY, say: `Reception is staffed round the clock and quiet hours are 10 PM to 7 AM. The site does not mention a gate closing time, so please ask the Help desk if you plan a late night out.`, desk: true },
+  { when: /\bcurfew\b|\bgates?\b.*\b(close|shut|lock|open)\w*|\bcome (back|in) late\b/, not: AWAY, say: `${STAY_TIMES_TEXT.gate} Please be back before then. Quiet hours are ${HOSTEL_POLICIES.quietHours}.`, link: RULES },
   { when: /\bvisitors?\b|\boutside guests?\b|\bfriends?\b.*\b(visit|come to|meet me|room)\b/, not: /\b\d+ friends?\b|\bprice\b|\bstay\b|\btour|\btrip/, say: `${HOUSE_RULES_TEXT.visitors} To stay the night, each person needs their own booking, and a room cannot take more than its limit.`, link: RULES },
   { when: /\blocal (id|guests?|people|resident)\b|\bfrom shillong\b.*\bstay\b|\bshillong id\b/, say: `${HOUSE_RULES_TEXT.localGuests} Tell the Help desk the reason for your stay when you book.`, link: RULES, desk: true },
   { when: /\bpan card\b|\bcollege id\b|\b(which|what) id\b/, say: 'Please carry an original government photo ID, such as Aadhaar, Voter ID, passport or driving licence. If you only have another card, check with the Help desk first. Do not send your ID in this chat.' },
@@ -87,14 +87,15 @@ export const ASKS: Ask[] = [
   { when: /\b(good|best|suitable|nice)\b.*\bsolo\b|\bsolo\b.*\b(good|suitable|hostel|stay)\b/, not: /\btour|\btrip|\bpackage|\bjoin/, at: [g('solo-travel-hostel-shillong'), /^The Ultimate Guide/] },
   { when: /\bsafe\b.*\b(women|solo|alone)\b|\b(women|alone)\b.*\bsafe\b|\bsafety\b.*\bwomen\b/, not: /\bhostel\b|\bdorm|\bstay\b/, at: [SAFE, /safe for solo female/] },
   { when: /\bfemale staff\b|\bwomen staff\b|\bcctv\b|\bsecurity (camera|guard)|\b(hostel|stay|dorm\w*)\b.*\bsafe\b|\bsafe\b.*\b(hostel|stay|dorm\w*)\b/, not: /\bcamp|\btent/, at: ['/about/faq', /^Is it safe for solo women/] },
-  { when: /\bhot water\b|\bgeysers?\b|\bhot showers?\b|\bkitchen\b|\bcan i cook\b|\bself cook\w*|\bluggage\b|\b(keep|store|leave)\b.*\bbags?\b/, not: AWAY, at: [g('stays-in-shillong'), /^What's Included/] },
+  { when: /\bluggage\b|\bbaggage\b|\b(keep|store|leave)\b.*\bbags?\b/, not: AWAY, say: notYet('a rule on keeping bags at the hostel'), desk: true },
+  { when: /\bhot water\b|\bgeysers?\b|\bhot showers?\b|\bkitchen\b|\bcan i cook\b|\bself cook\w*/, not: AWAY, at: [g('stays-in-shillong'), /^What's Included/] },
   { when: /\b(rent|quiet|noisy|noise|loud)\b.*\b(noisy|noise|quiet|loud)\b|\bnoisy\b/, say: 'Quiet hours are 10 PM to 7 AM. The hostel is in New Shillong Township, away from the city centre, and the private rooms are quieter than the dorms.' },
   { when: /\bwashing machine\b|\blaundry\b|\bwash clothes\b/, say: 'Laundry is a paid extra at the hostel, and it is included in the monthly workation plan. Please ask the Help desk for the price.', desk: true },
   { when: /\bextra (bed|mattress|person|guest)\b/, not: /\btour|\bhouseofxtsy|\bsohra/, at: ['/about/faq', /extra bed/] },
   { when: /\b(double|single|queen|king size|twin) bed\b|\bbed (double|size|type)\b|\bbed is\b/, not: /\bsuite\b/, say: 'The King Room is for up to 2 guests and the Triple Room for up to 3. The site does not list bed sizes, so please ask the Help desk before you book.', desk: true },
-  { when: /\b(reach\w*|arriv\w*|land\w*)\b.*\bin the morning\b|\bcheckin\b.*\b([1-9]|10|11) ?(:\d\d)? ?am\b|\b(reach|arriv\w*|come|coming)\b.*\b([1-9]|10|11) ?am\b|\b(6|7|8|9) in the morning\b/, not: /\btours?\b|\bdriver\b/, say: 'Check-in starts at 12 PM, and I cannot promise a room earlier. Reception is staffed round the clock and you can leave your bags with us until your room is ready. Tell the Help desk your arrival time.', desk: true },
-  { when: /\b(reach|arriv\w*|come|coming|checkin)\b.*\b(late|midnight|night|\d{1,2} ?pm)\b|\blate night\b|\b24 ?(x|\/|hours?)\b.*\b(reception|checkin|desk)\b|\breception\b/, not: /\bguwahati\b|\btaxi\b|\btrek/, at: [g('solo-travel-hostel-shillong'), /arrive late at night/] },
-  { when: /\bhourly\b|\b(1|2|3|4|few|some) hours?\b.*\b(room|stay|book)\b|\b(room|stay|book)\b.*\b(1|2|3|4|few) hours?\b|\bday use\b/, not: /\bcheckout\b/, say: 'Rooms and beds are priced per night, and the site has no hourly rate. Please ask the Help desk if you only need a few hours.', desk: true },
+  { when: /\b(reach\w*|arriv\w*|land\w*)\b.*\bin the morning\b|\bcheckin\b.*\b([1-9]|10|11) ?(:\d\d)? ?am\b|\b(reach|arriv\w*|come|coming)\b.*\b([1-9]|10|11) ?am\b|\b(6|7|8|9) in the morning\b/, not: /\btours?\b|\bdriver\b/, say: `Check-in starts at ${HOSTEL_POLICIES.checkIn}, and I cannot promise a room earlier. The gate opens at ${HOSTEL_POLICIES.gateOpens}. Tell the Help desk your arrival time.`, desk: true },
+  { when: /\b(reach|arriv\w*|come|coming|checkin)\b.*\b(late|midnight|night|\d{1,2} ?pm)\b|\blate night\b|\b24 ?(x|\/|hours?)\b.*\b(reception|checkin|desk)\b|\breception\b/, not: /\bguwahati\b|\btaxi\b|\btrek/, say: `Check-in is from ${HOSTEL_POLICIES.checkIn}. ${STAY_TIMES_TEXT.gate} ${STAY_TIMES_TEXT.arrival}`, desk: true },
+  { when: /\bhourly\b|\b(1|2|3|4|few|some) hours?\b.*\b(room|stay|book)\b|\b(room|stay|book)\b.*\b(1|2|3|4|few) hours?\b|\bday use\b/, not: /\bcheckout\b/, say: `${STAY_TIMES_TEXT.nightly} If you are already staying and your room or bed is free, you can extend by the hour for a fee. Please ask the Help desk.`, desk: true },
   { when: /\btransfer\b.*\bbooking\b|\bchange (the )?(guest )?name\b|\bbooking\b.*\bto (my )?friend\b/, say: 'I cannot change a booking. The site does not cover passing a booking to someone else, so please ask the Help desk before your check-in date.', desk: true },
   { when: /\binvoice\b|\bgst bill\b|\bbill for company\b/, say: 'XTSY does not add GST to its prices. For a bill or invoice for your stay, please ask the Help desk.', desk: true },
   { when: /\bbooking\.?com\b|\bagoda\b|\bmakemytrip\b|\bmmt\b|\bgoibibo\b|\bairbnb\b|\bhostelworld\b|\bota\b/, say: 'If you booked through another website, please make changes or cancel in that website or app, because it holds your booking. XTSY does not refund a cancelled booking for any reason.', desk: true },

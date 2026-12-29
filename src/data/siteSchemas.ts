@@ -19,7 +19,7 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   name: "XTSY Travellers Hostel",
   alternateName: ["XTSY Hostel", "XTSY Shillong", "XTSY Traveller's Hostel"],
   description:
-    "Backpacker hostel in New Shillong Township, Shillong, Meghalaya (near IIM Shillong and NIFT Shillong): mixed and women-only dorms, King Room with Mountain Views, Experience by XTSY glass suite, TAB Bistro restaurant on site, pet-friendly (cats and birds; dogs by breed and size), 24/7 arrival support.",
+    "Backpacker hostel in New Shillong Township, Shillong, Meghalaya (near IIM Shillong and NIFT Shillong): mixed and women-only dorms, King Room with Mountain Views, Experience by XTSY glass suite, TAB Bistro restaurant on site, pet-friendly (cats and birds; dogs by breed and size).",
   url: "https://xtsy.one",
   image: [
     "https://xtsy.one/img/o/xtsy-hostel-front-1280.webp",
@@ -32,7 +32,7 @@ export const HOSTEL_SCHEMA: Record<string, unknown> = {
   currenciesAccepted: "INR",
   paymentAccepted: PAYMENT_ACCEPTED,
   areaServed: ["Shillong", "Meghalaya", "Northeast India"],
-  amenityFeature: ["Free Wi-Fi", "On-site restaurant (TAB Bistro)", "Women-only dorm", "Lockers", "24/7 arrival support", "Pet friendly", "Parking", "Co-working desks", "Tour desk"].map((name) => ({ "@type": "LocationFeatureSpecification", name, value: true })),
+  amenityFeature: ["Free Wi-Fi", "On-site restaurant (TAB Bistro)", "Women-only dorm", "Lockers", "Pet friendly", "Parking", "Co-working desks", "Tour desk"].map((name) => ({ "@type": "LocationFeatureSpecification", name, value: true })),
   containsPlace: { "@id": "https://xtsy.one/tab-bistro#restaurant" },
   sameAs: [
     "https://www.tripadvisor.com/Hotel_Review-g15012368-d33031050-Reviews-Xtsy_Travellers_Hostel-Mawdiangdiang_East_Khasi_Hills_District_Meghalaya.html",

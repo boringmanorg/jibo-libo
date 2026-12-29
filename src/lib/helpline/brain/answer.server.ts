@@ -7,7 +7,7 @@
  */
 import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS } from '@/data/brandFacts';
 import { BOOKING_URL } from '@/data/booking';
-import { BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
+import { STAY_TIMES_TEXT, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
 import { RATE_BASIS_LONG } from '@/data/publicRates';
 import { PANORAMA_DECORATION } from '@/data/panoramaPricing';
 import { CAMP, CAMP_MEALS, CAMP_PLANS } from '@/data/shnonpedengCamp';
@@ -369,7 +369,7 @@ function hostelRule({ text }: Frame): HelplineReply | undefined {
   if (/\b(bathroom|washroom|toilet)s?\b/.test(text) && !/\bsuite\b/.test(text)) return say('Bathrooms are shared for the dorms and for the private rooms. Experience by XTSY has its own ensuite washroom.');
   if (/\bwifi\b/.test(text)) return say('Yes, Wi-Fi is available at the hostel. For the speed on your dates, please ask the Help desk.', { next: ['Workation plans', 'What are the room prices?'] });
   if (/\bunmarried\b|\bcouple friendly\b/.test(text)) return say('Couples are welcome, and there are private rooms for two. Both guests need an original government photo ID, and the main guest must be 18 or older. For anything else about your stay together, please ask the Help desk.', { desk: true, cards: [roomCard(room('king-double-room')), roomCard(room('xtsy-270'))], link: BOOK });
-  if (/\bearly (checkin|arriv)|\blate\b.*\barriv|\blate (checkin|checkout|arriv)|\b(checkin|checkout)\b.*\b(early|late)\b/.test(text)) return say(`Check-in is from ${HOSTEL_POLICIES.checkIn} and check-out is strictly by ${HOSTEL_POLICIES.checkOut}. I cannot promise early check-in or late check-out. If you will arrive late at night, tell the Help desk your arrival time.`, { desk: true });
+  if (/\bearly (checkin|arriv)|\blate\b.*\barriv|\blate (checkin|checkout|arriv)|\b(checkin|checkout)\b.*\b(early|late)\b/.test(text)) return say(`Check-in is from ${HOSTEL_POLICIES.checkIn} and check-out is strictly by ${HOSTEL_POLICIES.checkOut}. I cannot promise early check-in. ${STAY_TIMES_TEXT.arrival} ${STAY_TIMES_TEXT.extension}`, { desk: true });
   if (/\bcheckin\b|\bcheckout\b/.test(text)) return say(`Check-in is from ${HOSTEL_POLICIES.checkIn} and check-out is strictly by ${HOSTEL_POLICIES.checkOut}.`, { link: BOOK, next: ['Can I check in early?', 'What is the cancellation policy?', 'How do I reach XTSY?'] });
   if (/\b(change|modify|shift|postpone|reschedul\w*|move)\b.*\b(date|dates|booking|stay)\b|\breschedul|\bpostpone/.test(text)) return say(BOOKING_POLICY_TEXT.dateChange, { desk: true, link: POLICY });
   const mine = /\bmy (booking|reservation)|\bi (have )?booked/.test(text);
