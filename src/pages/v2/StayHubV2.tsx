@@ -144,7 +144,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <h2 id="before-booking" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Before you book</h2>
         <p className="m-0 text-[16px] leading-relaxed">Open ZimmerStack to choose dates, compare available beds or rooms and review the final total. A WhatsApp conversation is not a confirmed booking; follow the booking confirmation and payment instructions there.</p>
         <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-3">{PAY_AT_HOTEL_POINTS.map((point) => <li key={point} className="rounded-2xl bg-white p-4 text-[15px] leading-relaxed">{point}</li>)}</ul>
-        <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Check-in is {HOSTEL_POLICIES.checkIn}; check-out is strictly {HOSTEL_POLICIES.checkOut}. {STAY_TIMES_TEXT.gate} {STAY_TIMES_TEXT.arrival} Early check-in is not guaranteed. {STAY_TIMES_TEXT.extension} <Link to="/guides/shillong-dormitory" className="font-bold text-xt-crimson underline underline-offset-4">Compare all four dorm choices</Link>.</p>
+        <p className="m-0 text-[15px] leading-relaxed text-xt-mute">Check-in is {HOSTEL_POLICIES.checkIn}; check-out is strictly {HOSTEL_POLICIES.checkOut}. {STAY_TIMES_TEXT.gate} {STAY_TIMES_TEXT.arrival} Early check-in is not guaranteed. {STAY_TIMES_TEXT.leaving} {STAY_TIMES_TEXT.extension} <Link to="/guides/shillong-dormitory" className="font-bold text-xt-crimson underline underline-offset-4">Compare all four dorm choices</Link>.</p>
       </section>}
 
       <section className={`${PAD} grid gap-8 pb-14 lg:grid-cols-2`}>
