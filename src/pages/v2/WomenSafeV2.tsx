@@ -1,3 +1,4 @@
+import { STAY_TIMES_TEXT } from '@/data/hostelPolicies';
 /**
  * /stays/female-travellers — Women safe stays (redesign).
  */
@@ -12,7 +13,7 @@ import PageNotes from '@/components/PageNotes';
 
 const FAQS = [
   { q: 'Do you have a women-only dorm?', a: 'Yes. The 4-bed female-only dorm has secure access, individual bed curtains and personal lockers.' },
-  { q: 'What safety measures do you have?', a: '24/7 security, CCTV in common areas, secure female dorm access, well-lit premises and female staff available round the clock.' },
+  { q: 'What safety measures do you have?', a: `${STAY_TIMES_TEXT.security} There is CCTV in common areas, secure access to the female dorm, well-lit premises and female staff on call.` },
   { q: 'Is Shillong safe to explore solo?', a: 'Meghalaya is one of India’s safer regions for women travellers. Our staff share local tips, safe routes and trusted transport, and the desk can plan a private trip on your dates.' },
   { q: 'Where is the hostel?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, near NIFT Shillong and IIM Shillong — a quiet, green part of the city.' },
 ];
@@ -24,7 +25,7 @@ export default function WomenSafeV2() {
     <>
       <SEOHead
         title="Safe Stays for Women — Female-Only Dorm in Shillong | XTSY"
-        description="Female-only dorm with 24/7 security, CCTV and personal lockers at XTSY Travellers Hostel, New Shillong Township, Meghalaya."
+        description="Female-only dorm with in-house night security, CCTV and personal lockers at XTSY Travellers Hostel, New Shillong Township, Meghalaya."
         keywords="female hostel Shillong, women solo travel India, safe hostel women, girls dorm Meghalaya, female traveller hostel northeast India"
         canonicalUrl="https://xtsy.one/female-travellers"
       />
@@ -36,7 +37,7 @@ export default function WomenSafeV2() {
           eyebrowColor="#F7C9D1"
           eyebrow="Women safe stays · Female-only dorm"
           title="Travel safe. Travel bold."
-          text="Women-only dorm and spaces, female staff any time of day, and a community of women exploring the Northeast together."
+          text="Women-only dorm and spaces, female staff on call, and a community of women exploring the Northeast together."
           actions={<><Btn to={BOOKING_URL} kind="light">Book the female dorm · {price}</Btn><Btn to={waLink()} kind="outline-light">Speak to our team</Btn></>}
           media={
             <div className="relative flex aspect-square items-center justify-center">
@@ -47,7 +48,7 @@ export default function WomenSafeV2() {
         />
 
         <section className={`${PAD} grid gap-6 py-16 md:grid-cols-2 lg:py-24`}>
-          <CheckPanel icon="shield" title="Your safety, our priority" items={['24/7 security and CCTV', 'Women-only dorm', 'Female staff available any time', 'Well-lit corridors and common areas', 'Lockers with individual keys', 'Trusted cabs booked by the desk']} />
+          <CheckPanel icon="shield" title="Your safety, our priority" items={['In-house night security and CCTV', 'Gate locked at 11:30 PM', 'Women-only dorm', 'Female staff on call', 'Well-lit corridors and common areas', 'Lockers with individual keys', 'Trusted cabs booked by the desk']} />
           <CheckPanel icon="heart" bg="#F3E3E6" color="#8A1D3A" title="Comfort & care" items={['Individual bed curtains', 'Hair dryers and mirrors', 'Hygiene products on hand', 'Reading corners', 'Quiet wellness space', 'Safety guidance and local tips']} />
         </section>
 
