@@ -13,7 +13,7 @@ import PageNotes from '@/components/PageNotes';
 
 const FAQS = [
   { q: 'Do you have a women-only dorm?', a: 'Yes. The 4-bed female-only dorm has secure access, individual bed curtains and personal lockers.' },
-  { q: 'What safety measures do you have?', a: `${STAY_TIMES_TEXT.security} There is CCTV in common areas, secure access to the female dorm, well-lit premises and female staff on call.` },
+  { q: 'What safety measures do you have?', a: `${STAY_TIMES_TEXT.security} ${STAY_TIMES_TEXT.leaving} There is CCTV in common areas, secure access to the female dorm, well-lit premises and female staff on call.` },
   { q: 'Is Shillong safe to explore solo?', a: 'Meghalaya is one of India’s safer regions for women travellers. Our staff share local tips, safe routes and trusted transport, and the desk can plan a private trip on your dates.' },
   { q: 'Where is the hostel?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, near NIFT Shillong and IIM Shillong — a quiet, green part of the city.' },
 ];

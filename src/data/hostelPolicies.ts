@@ -31,7 +31,9 @@ export const HOSTEL_POLICIES = {
 export const STAY_TIMES_TEXT = {
   gate: `The gate and reception close at ${HOSTEL_POLICIES.gateCloses} and open at ${HOSTEL_POLICIES.gateOpens}.`,
   arrival: `Please arrive before ${HOSTEL_POLICIES.gateCloses}. There is no check-in overnight; the gate opens again at ${HOSTEL_POLICIES.gateOpens}.`,
-  extension: 'Late check-out is not included. If your room or bed is free, you can extend your stay by the hour for a fee; ask the desk.',
+  extension: 'There is no late check-out and no hourly extension. To stay on, book another full night at the nightly rate, if your room or bed is free.',
+  /** Owner, 29 Dec 2026: guests can open the gate from inside. */
+  leaving: `Leaving before ${HOSTEL_POLICIES.gateOpens}? You can open the gate from inside. Please tell reception beforehand.`,
   /** Owner, 29 Dec 2026. */
   security: `In-house security is on site at night, and the gate is locked at ${HOSTEL_POLICIES.gateCloses}.`,
   nightly: 'Bookings are per night. There are no hourly bookings.',
