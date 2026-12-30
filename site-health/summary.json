@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-29T09:41:41.921Z",
+ "checkedAt": "2026-12-30T09:25:51.656Z",
  "site": "https://xtsy.one",
  "sitemaps": [
   {
@@ -57,8 +57,8 @@
  "healthy": 501,
  "withIssues": 0,
  "byIssue": {},
- "medianMs": 315,
- "p95Ms": 477,
+ "medianMs": 30,
+ "p95Ms": 66,
  "withStructuredData": 501,
  "withQuickAnswer": 324,
  "extra": {
