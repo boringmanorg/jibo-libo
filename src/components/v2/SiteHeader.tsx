@@ -1,6 +1,6 @@
 import { WaAnchor } from '@/components/WaAnchor';
 /**
- * SiteHeader (v2) — sand header with announcement strip, main nav, search,
+ * SiteHeader (v2) — white header with announcement strip, main nav, search,
  * sign-in / account, "Book now" and a full-screen mobile menu.
  */
 import { lazy, Suspense, useEffect, useState } from 'react';
@@ -106,7 +106,7 @@ export default function SiteHeader() {
         <span aria-hidden="true" className="hidden opacity-50 lg:inline">·</span>
         <span className="hidden whitespace-nowrap lg:inline">New Shillong Township, near IIM &amp; NIFT Shillong</span>
       </div>
-      <header className="flex h-[68px] items-center justify-between gap-2 border-b border-xt-line bg-xt-sand/95 px-4 backdrop-blur sm:h-[84px] sm:gap-4 sm:px-8 lg:px-14">
+      <header className="flex h-[68px] items-center justify-between gap-2 bg-white/95 px-4 backdrop-blur sm:h-[84px] sm:gap-4 sm:px-8 lg:px-14">
         <Link to="/" aria-label="XTSY home" className="flex min-h-[48px] shrink-0 items-center">
           {/* Low priority: a 5 KB mark must not be requested ahead of the page's main photo. */}
           <img src={xtsyLogo} alt="XTSY" width={264} height={96} fetchPriority="low" decoding="async" className="h-9 w-auto sm:h-12" />
@@ -173,7 +173,7 @@ export default function SiteHeader() {
           <div className="grid gap-10 px-4 pb-16 pt-6 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:px-14">
             {MENU_GROUPS.map((g) => (
               <div key={g.title} className="flex flex-col gap-3">
-                <div className="font-display text-[18px] tracking-[0.2em] text-xt-rose">{g.title}</div>
+                <div className="text-[16px] font-extrabold text-xt-rose">{g.title}</div>
                 {g.links.map((l) => (
                   <Link key={l.to} to={l.to} onClick={() => setMenuOpen(false)} className="flex min-h-12 items-center font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
                     {l.label}

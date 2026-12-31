@@ -3,7 +3,7 @@ import { currentGreeting, type Greeting } from '@/data/celebration';
 import { BOOKING_URL } from '@/data/booking';
 import { Link } from '@/lib/router-compat';
 import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
-import { Photo } from './primitives';
+import { SceneArt } from './SceneArt';
 
 /** Checked in the browser, not on the server: some pages are built once and would keep an old greeting. */
 export function useGreeting(): Greeting | null {
@@ -38,11 +38,11 @@ export function CelebrationBand() {
           <p className="m-0 text-[15px] font-bold text-xt-paper">{greeting.eyebrow}</p>
           <h2 id="celebration-title" className="m-0 font-display text-[clamp(42px,5vw,76px)] leading-none">{greeting.title}</h2>
           <p className="m-0 max-w-[46ch] text-[17px] leading-relaxed">{greeting.text}</p>
-          <Link to={BOOKING_URL} className="mt-2 inline-flex min-h-12 items-center rounded-full bg-xt-paper px-6 text-[15px] font-bold text-xt-ink hover:bg-white">
+          <Link to={BOOKING_URL} className="mt-2 xt-btn inline-flex min-h-12 items-center bg-xt-paper px-6 text-[15px] font-bold text-xt-ink hover:bg-white">
             Celebrate with a stay
           </Link>
         </div>
-        <Photo src="/img/o/xtsy-hostel-front-1280.webp" alt="The bamboo entrance and lit sign at XTSY Travellers Hostel, New Shillong" tone="pine" className="min-h-[260px] md:min-h-[400px]" position="85% 60%" />
+        <SceneArt afterLoad name="hostel-front-phone" className="min-h-[260px] md:min-h-[400px]" position="85% 60%" />
       </div>
     </section>
   );

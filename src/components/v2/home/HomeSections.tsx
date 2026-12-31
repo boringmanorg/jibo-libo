@@ -1,6 +1,6 @@
 /**
  * Homepage sections below the hero (v2). All prices come from the booking
- * engine / package catalogue, all photos are real XTSY or Voyage by XTSY photos.
+ * engine / package catalogue. Rooms show their real photos; every other card is illustrated (owner, 31 Dec 2026).
  */
 import { ShnonpedengStayCard } from '../ShnonpedengStayCard';
 import { CherrapunjiStayCard } from '../CherrapunjiStayCard';
@@ -11,13 +11,14 @@ import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SIGNATURE_PACKAGES, formatPackagePrice } from '@/data/signaturePackages';
 import { IMG, COVERS, first } from '@/data/v2Images';
-import { Eyebrow, LiveDot, Marquee, Photo, SectionHead, SpinningMark, waLink } from '../primitives';
+import { LiveDot, Marquee, Photo, SectionHead } from '../primitives';
 import { inr, lowestDormPrice, roomPrice } from '../pricing';
 import { HAPPY_GUESTS } from '@/data/brandFacts';
 import { TOUR_CATALOGUE_TOTAL } from '@/data/tourCatalogueCount';
 import { BOOKING_URL } from '@/data/booking';
 import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_HOURS_SHORT } from '@/data/tabBistroHours';
 import { BistroArt } from '../bistro/BistroArt';
+import { SceneArt, type SceneName } from '../SceneArt';
 
 const PAD = 'px-4 sm:px-8 lg:px-14';
 
@@ -38,9 +39,9 @@ export function StatsStrip() {
     { value: '24/7', label: 'Travel support' },
   ];
   return (
-    <section className={`xt-reveal mx-4 grid grid-cols-2 border-y-[1.5px] border-xt-ink sm:mx-8 lg:mx-14 lg:grid-cols-4`}>
+    <section className="xt-reveal mx-4 mt-14 grid grid-cols-2 overflow-hidden rounded-[20px] bg-white sm:mx-8 lg:mx-14 lg:grid-cols-4">
       {stats.map((s) => (
-        <div key={s.label} className="flex flex-col gap-1.5 border-r border-xt-line px-5 py-7 last:border-r-0 sm:px-7 sm:py-8">
+        <div key={s.label} className="flex flex-col gap-1.5 px-5 py-6 sm:px-8 sm:py-8">
           <span className="font-display text-[44px] leading-none text-xt-crimson sm:text-[60px]">{s.value}</span>
           <span className="text-[14px] font-bold text-xt-mute sm:text-[15px]">{s.label}</span>
         </div>
@@ -59,24 +60,24 @@ export function PromiseMarquee() {
 }
 
 const TRENDING = [
-  { n: 'Nohkalikai Falls', r: 'Cherrapunji', img: IMG.nohkalikai, to: '/destinations/meghalaya/cherrapunji/nohkalikai-falls' },
-  { n: 'Dawki, Umngot River', r: 'East Khasi Hills', img: IMG.dawki, to: '/destinations/meghalaya/dawki/dawki-umngot-river' },
-  { n: 'Double Decker Root Bridge', r: 'Nongriat', img: IMG.rootBridge, to: '/destinations/meghalaya/cherrapunji/double-decker-living-root-bridge' },
-  { n: 'Laitlum Canyons', r: 'Near Shillong', img: IMG.laitlum, to: '/destinations/meghalaya/shillong/laitlum-canyons' },
-  { n: 'Umiam Lake', r: 'Near Shillong', img: IMG.umiam, to: '/destinations/meghalaya/shillong/umiam-lake' },
-  { n: 'Krang Suri Falls', r: 'Jaintia Hills', img: IMG.krangSuri, to: '/destinations/meghalaya/jowai/krang-suri-falls' },
+  { n: 'Nohkalikai Falls', r: 'Cherrapunji', art: 'falls' as SceneName, to: '/destinations/meghalaya/cherrapunji/nohkalikai-falls' },
+  { n: 'Dawki, Umngot River', r: 'East Khasi Hills', art: 'dawki' as SceneName, to: '/destinations/meghalaya/dawki/dawki-umngot-river' },
+  { n: 'Double Decker Root Bridge', r: 'Nongriat', art: 'bridge' as SceneName, to: '/destinations/meghalaya/cherrapunji/double-decker-living-root-bridge' },
+  { n: 'Laitlum Canyons', r: 'Near Shillong', art: 'laitlum' as SceneName, to: '/destinations/meghalaya/shillong/laitlum-canyons' },
+  { n: 'Umiam Lake', r: 'Near Shillong', art: 'umiam' as SceneName, to: '/destinations/meghalaya/shillong/umiam-lake' },
+  { n: 'Krang Suri Falls', r: 'Jaintia Hills', art: 'krang' as SceneName, to: '/destinations/meghalaya/jowai/krang-suri-falls' },
 ];
 
 export function Trending() {
   return (
-    <section className={`${PAD} flex flex-col gap-8 pb-10 pt-20 lg:pt-[88px]`}>
-      <SectionHead eyebrow="Trending now" title="Where travellers are heading" aside={<Link to="/destinations" className="text-[16px] font-extrabold hover:text-xt-crimson">All destinations →</Link>} />
-      <div className="-mx-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:overflow-visible sm:px-0 lg:grid-cols-6">
+    <section className={`${PAD} mt-20 flex flex-col gap-9 bg-xt-pine py-16 text-xt-paper lg:mt-24 lg:py-[88px]`}>
+      <SectionHead title="Where travellers are heading" aside={<Link to="/destinations" className="text-[16px] font-extrabold text-xt-paper underline underline-offset-4 hover:text-white">All destinations</Link>} />
+      <div className="-mx-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 lg:grid-cols-3">
         {TRENDING.map((t) => (
-          <Link key={t.n} to={t.to} className="xt-reveal xt-lift flex w-[62vw] shrink-0 snap-start flex-col gap-2.5 rounded-[20px] text-xt-ink hover:text-xt-ink sm:w-auto">
-            <Photo afterLoad src={t.img} alt={t.n} className="aspect-[208/280] rounded-[20px]" tone="pine" sizes="(max-width: 639px) 62vw, (max-width: 1023px) 33vw, 16vw" />
-            <span className="px-1 text-[17px] font-extrabold">{t.n}</span>
-            <span className="px-1 text-[13px] text-xt-mute">{t.r}</span>
+          <Link key={t.n} to={t.to} className="xt-reveal xt-lift flex w-[76vw] shrink-0 snap-start flex-col gap-1 rounded-[20px] text-xt-paper hover:text-xt-paper sm:w-auto">
+            <SceneArt afterLoad name={t.art} className="mb-2 aspect-[4/3] rounded-[20px]" sizes="(max-width: 639px) 76vw, (max-width: 1023px) 46vw, 31vw" />
+            <span className="px-1 text-[19px] font-extrabold">{t.n}</span>
+            <span className="px-1 text-[15px] text-xt-fog">{t.r}</span>
           </Link>
         ))}
       </div>
@@ -93,11 +94,10 @@ export function Stays() {
     { title: 'Experience by XTSY', price: `from ${inr(suite.now)}`, text: '₹5,400 a night (stay only). Decoration +₹2,500 per stay.', img: first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
   ];
   return (
-    <section className={`${PAD} flex flex-col gap-8 py-12`}>
+    <section className={`${PAD} flex flex-col gap-8 pb-14 pt-20`}>
       <SectionHead
-        eyebrow={<span className="flex items-center gap-2.5"><LiveDot />Available stays now</span>}
         title="Pick your bed in the pines"
-        aside={<Link to={BOOKING_URL} className="text-[16px] font-extrabold hover:text-xt-crimson">See all rooms →</Link>}
+        aside={<Link to={BOOKING_URL} className="text-[16px] font-extrabold underline underline-offset-4 hover:text-xt-crimson">See all rooms</Link>}
       />
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {stays.map((s) => (
@@ -131,7 +131,7 @@ export function Stays() {
 export function CampsiteBanner() {
   return (
     <section className={`${PAD} pb-20 pt-10`} aria-label="Stays beyond Shillong">
-      <div className="mb-8"><SectionHead eyebrow="Stay a little longer" title="By the river. In Sohra." /></div>
+      <div className="mb-8"><SectionHead title="By the river. In Sohra." /></div>
       <div className="grid auto-rows-fr items-stretch gap-6 md:grid-cols-2">
       <ShnonpedengStayCard dark />
       <CherrapunjiStayCard />
@@ -140,24 +140,26 @@ export function CampsiteBanner() {
   );
 }
 
-const STATES = [
-  { n: 'Meghalaya', blurb: 'XTSY’s home state', to: '/destinations/meghalaya', bg: '#2F4A3F', fg: '#EAF0EA' },
-  { n: 'Assam', blurb: 'Tours & road trips', to: '/destinations/assam', bg: '#FFFFFF', fg: '#1F2230' },
-  { n: 'Arunachal', blurb: 'Tours & road trips', to: '/destinations/arunachal-pradesh', bg: '#EFE6DA', fg: '#1F2230' },
-  { n: 'Nagaland', blurb: 'Tours & road trips', to: '/destinations/nagaland', bg: '#2E3548', fg: '#F4EFE8' },
-  { n: 'Manipur', blurb: 'Tours & road trips', to: '/destinations/manipur', bg: '#F3E3E6', fg: '#1F2230' },
+const STATES: { n: string; blurb: string; to: string; art: SceneName }[] = [
+  { n: 'Meghalaya', blurb: 'XTSY’s home state', to: '/destinations/meghalaya', art: 'wards' },
+  { n: 'Assam', blurb: 'Tours & road trips', to: '/destinations/assam', art: 'assam' },
+  { n: 'Arunachal', blurb: 'Tours & road trips', to: '/destinations/arunachal-pradesh', art: 'tawang' },
+  { n: 'Nagaland', blurb: 'Tours & road trips', to: '/destinations/nagaland', art: 'nagaland' },
+  { n: 'Manipur', blurb: 'Tours & road trips', to: '/destinations/manipur', art: 'manipur' },
 ];
 
 export function StateExplorer() {
   return (
     <section className={`${PAD} flex flex-col gap-8 pb-20`}>
-      <SectionHead eyebrow="Destination explorer" title="Explore the Northeast by state" />
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-5">
-        {STATES.map((s) => (
-          <Link key={s.n} to={s.to} className="xt-reveal xt-lift flex min-h-[180px] min-w-0 flex-col gap-2.5 overflow-hidden rounded-3xl p-6 sm:min-h-[200px] sm:p-7" style={{ background: s.bg, color: s.fg }}>
-            <span className="font-display text-[clamp(24px,1.7vw,32px)] leading-[1.05] break-words">{s.n}</span>
-            <span className="text-[15px] font-bold opacity-85">{s.blurb}</span>
-            <span className="mt-auto text-[15px] font-extrabold">Explore →</span>
+      <SectionHead title="Explore the Northeast by state" />
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-6 lg:gap-6">
+        {STATES.map((s, i) => (
+          <Link key={s.n} to={s.to} className={`xt-reveal xt-lift flex min-w-0 flex-col overflow-hidden rounded-[20px] bg-white text-xt-ink hover:text-xt-ink ${i === 0 ? 'col-span-2 lg:col-span-3' : i === 1 ? 'lg:col-span-3' : 'lg:col-span-2'}`}>
+            <SceneArt afterLoad name={s.art} className={i < 2 ? 'aspect-[16/9]' : 'aspect-[4/3]'} position="50% 62%" sizes={i < 2 ? '(max-width: 1023px) 92vw, 46vw' : '(max-width: 1023px) 46vw, 31vw'} />
+            <span className="flex flex-col gap-0.5 p-4 sm:p-6">
+              <span className="text-[19px] font-extrabold leading-tight sm:text-[22px]">{s.n}</span>
+              <span className="text-[14px] text-xt-mute sm:text-[15px]">{s.blurb}</span>
+            </span>
           </Link>
         ))}
       </div>
@@ -169,28 +171,28 @@ export function StateExplorer() {
 export function PrimeRail() {
   const suite = roomPrice('xtsy-270');
   const prime = [
-    { t: 'Experience by XTSY', cat: 'INDIA’S MOST ROMANTIC COUPLE EN-SUITE', d: 'A 270° panoramic glass suite for couples, proposals and anniversaries.', price: inr(suite.now), note: `per night · was ${inr(suite.was)}`, img: IMG.suite[1] ?? first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
-    { t: 'Pet Friendly Stays', cat: 'PET TRAVEL', d: 'Cats and birds most welcome; dogs depending on breed and size.', price: 'Ask the desk', note: 'about any extra charges', img: COVERS.pet, to: '/stays/pet-friendly', tone: 'pine' as const },
-    { t: 'Group Trips', cat: 'GROUPS OF 6–60', d: 'Whole-dorm stays, colleges, families and company offsites, with transport and TAB Bistro meals.', price: 'Per-person rates', note: 'quote in ~1 hour', img: COVERS.groups, to: '/stays/group-bookings-meghalaya', tone: 'sand' as const },
-    { t: 'Female Travellers', cat: 'WOMEN SAFETY', d: 'Women-only dorm, secure lockers and female staff on call.', price: inr(roomPrice('4-bed-female-only-dorm').now), note: 'per bed / night', img: COVERS.women, to: '/stays/female-travellers', tone: 'crimson' as const },
-    { t: 'Work From Home', cat: 'DIGITAL NOMAD', d: 'Stable business internet, a desk with a view and TAB Bistro downstairs.', price: 'Weekly plans', note: 'ask the desk', img: COVERS.workation, to: '/stays/workation', tone: 'slate' as const },
-    { t: 'XTSY Rentals', cat: 'VEHICLE RENTAL', d: 'Cars and Royal Enfields, booked through trusted rental partners.', price: '₹1,300', note: 'per day onwards', img: IMG.royalEnfield, to: '/tours/xtsy-rentals', tone: 'crimson' as const },
+    { t: 'Experience by XTSY', d: 'A 270° panoramic glass suite for couples, proposals and anniversaries.', price: inr(suite.now), note: `per night · was ${inr(suite.was)}`, img: IMG.suite[1] ?? first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
+    { t: 'Pet Friendly Stays', d: 'Cats and birds most welcome; dogs depending on breed and size.', price: 'Ask the desk', note: 'about any extra charges', art: 'pets' as SceneName, to: '/stays/pet-friendly', tone: 'pine' as const },
+    { t: 'Group Trips', d: 'Whole-dorm stays, colleges, families and company offsites, with transport and TAB Bistro meals.', price: 'Per-person rates', note: 'quote in ~1 hour', art: 'groups' as SceneName, to: '/stays/group-bookings-meghalaya', tone: 'sand' as const },
+    { t: 'Female Travellers', d: 'Women-only dorm, secure lockers and female staff on call.', price: inr(roomPrice('4-bed-female-only-dorm').now), note: 'per bed / night', img: COVERS.women, to: '/stays/female-travellers', tone: 'crimson' as const },
+    { t: 'Work From Home', d: 'Stable business internet, a desk with a view and TAB Bistro downstairs.', price: 'Weekly plans', note: 'ask the desk', art: 'work' as SceneName, to: '/stays/workation', tone: 'slate' as const },
+    { t: 'XTSY Rentals', d: 'Cars and Royal Enfields, booked through trusted rental partners.', price: '₹1,300', note: 'per day onwards', art: 'road' as SceneName, to: '/tours/xtsy-rentals', tone: 'crimson' as const },
   ];
   return (
     <section className="flex flex-col gap-9 overflow-hidden bg-xt-ink py-20 text-xt-paper lg:py-[88px]">
       <div className={`${PAD} xt-reveal flex flex-col gap-4 md:flex-row md:items-end md:justify-between`}>
         <div className="flex flex-col gap-2.5">
-          <Eyebrow light>Premium experiences</Eyebrow>
           <h2 className="xt-display m-0 text-[56px] leading-[0.95] sm:text-[76px]">XTSY Prime</h2>
         </div>
         <p className="m-0 max-w-[460px] text-[16px] leading-relaxed text-xt-fog">What sets us apart, from India’s Most Romantic Couple En-suite to stays where pets are family.</p>
       </div>
       <div className={`${PAD} grid gap-5 sm:grid-cols-2 lg:grid-cols-3`}>
         {prime.map((p) => (
-          <Link key={p.t} to={p.to} className="xt-lift xt-reveal flex flex-col overflow-hidden rounded-3xl bg-[#2A2F42] text-xt-paper hover:text-xt-paper">
-            <Photo afterLoad src={p.img} alt={p.t} tone={p.tone} className="h-[200px] sm:h-[220px]" sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
+          <Link key={p.t} to={p.to} className="xt-lift xt-reveal flex flex-col overflow-hidden rounded-3xl bg-[#2B3250] text-xt-paper hover:text-xt-paper">
+            {'art' in p && p.art
+              ? <SceneArt afterLoad name={p.art} className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw" />
+              : <Photo afterLoad src={'img' in p ? p.img : undefined} alt={p.t} tone={p.tone} className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw" />}
             <div className="flex flex-col gap-2 p-[22px]">
-              <span className="text-[12px] font-extrabold tracking-wider text-xt-rose">{p.cat}</span>
               <span className="text-[21px] font-extrabold">{p.t}</span>
               <span className="text-[14px] leading-normal text-xt-fog">{p.d}</span>
               <span className="mt-1.5 text-[18px] font-extrabold">{p.price} <span className="text-[13px] font-semibold text-[#A3ABC2]">{p.note}</span></span>
@@ -205,12 +207,11 @@ export function PrimeRail() {
 export function GlampFeature() {
   const suite = roomPrice('xtsy-270');
   return (
-    <section className={`relative grid items-center gap-12 overflow-hidden bg-xt-night pb-24 pt-4 text-xt-paper lg:grid-cols-2 lg:gap-16 ${PAD}`}>
+    <section className={`relative grid items-center gap-12 overflow-hidden bg-xt-night py-16 text-xt-paper lg:py-20 lg:grid-cols-2 lg:gap-16 ${PAD}`}>
       <Photo afterLoad src={IMG.suite[2] ?? first(IMG.suite)} alt="Experience by XTSY, the 270° panoramic glass suite" tone="slate" className="xt-reveal aspect-[632/520] rounded-[28px]" />
       <div className="xt-reveal flex flex-col gap-5">
-        <Eyebrow light>India’s Most Romantic Couple En-suite</Eyebrow>
         <h2 className="xt-display m-0 text-[60px] leading-[0.92] sm:text-[84px]">Experience by XTSY</h2>
-        <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[18px]">A 270° panoramic glass suite in the pines of New Shillong. One suite, one couple a night.</p>
+        <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[18px]">India’s most romantic couple en-suite: a 270° panoramic glass suite in the pines of New Shillong. One suite, one couple a night.</p>
         <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-3 p-0 text-[16px] font-semibold sm:grid-cols-2">
           <li>270° glass walls</li><li>Queen bed, hotel-grade linen</li><li>Private en-suite</li><li>4K QLED TV with Netflix</li>
         </ul>
@@ -230,8 +231,7 @@ export function BistroFeature() {
   return (
     <section className={`${PAD} grid items-center gap-12 py-20 lg:grid-cols-2 lg:gap-16 lg:py-24`}>
       <div className="xt-reveal flex flex-col gap-5">
-        <Eyebrow>TAB Bistro by XTSY</Eyebrow>
-        <h2 className="xt-display m-0 text-[56px] leading-[0.92] sm:text-[84px]">Forest dining under the pines.</h2>
+        <h2 className="xt-display m-0 text-[56px] leading-[0.92] sm:text-[84px]">TAB Bistro, under the pines</h2>
         <p className="m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[18px]">Dosa, sandwiches and Maggi in the morning; biryani, curries, Chinese, tandoori and pasta in the evening, next door to your bed. Breakfast {BISTRO_BREAKFAST.label}, dinner {BISTRO_EVENING.label} daily; lunch by preorder.</p>
         <div className="flex flex-wrap gap-2">
           {['Breakfast', 'Sandwiches', 'South Indian', 'Indian', 'Biryani', 'Chinese', 'Tandoori', 'Pasta'].map((c) => (
@@ -255,18 +255,18 @@ export function ToursRow() {
   const picks = ['6n-7d-meghalaya-tour', '4n-5d-shillong-meghalaya-tour', '5n-6d-tawang-tour']
     .map((s) => SIGNATURE_PACKAGES.find((p) => p.slug === s))
     .filter((p): p is (typeof SIGNATURE_PACKAGES)[number] => Boolean(p));
-  const photos: Record<string, string> = {
-    '6n-7d-meghalaya-tour': IMG.laitlum,
-    '4n-5d-shillong-meghalaya-tour': IMG.dawki,
-    '5n-6d-tawang-tour': IMG.arunachal,
+  const art: Record<string, SceneName> = {
+    '6n-7d-meghalaya-tour': 'laitlum',
+    '4n-5d-shillong-meghalaya-tour': 'dawki',
+    '5n-6d-tawang-tour': 'tawang',
   };
   return (
     <section className={`${PAD} flex flex-col gap-10 bg-xt-cream py-20 lg:py-24`}>
-      <SectionHead eyebrow="Voyage by XTSY · 30+ packages" title="Go further than the hostel" aside={<Link to="/tours" className="text-[16px] font-extrabold hover:text-xt-crimson">All tour packages →</Link>} />
+      <SectionHead title="Tours by Voyage by XTSY" aside={<Link to="/tours" className="text-[16px] font-extrabold underline underline-offset-4 hover:text-xt-crimson">All tour packages</Link>} />
       <div className="grid gap-6 md:grid-cols-3">
         {picks.map((p) => (
           <Link key={p.slug} to={`/tours/${p.slug}`} className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
-            <Photo afterLoad src={photos[p.slug]} alt={p.title} tone="pine" className="aspect-[426/250]" sizes="(max-width: 767px) 92vw, 31vw" />
+            <SceneArt afterLoad name={art[p.slug] ?? 'journey'} className="aspect-[4/3]" sizes="(max-width: 767px) 92vw, 31vw" />
             <div className="flex flex-col gap-2.5 p-6">
               <span className="self-start rounded-full bg-xt-sand px-3 py-1.5 text-[13px] font-extrabold">{p.duration}</span>
               <h3 className="m-0 text-[21px] font-extrabold leading-tight">{p.title}</h3>
@@ -293,7 +293,6 @@ export function TonightDeals() {
   return (
     <section className={`${PAD} flex flex-col gap-7 pb-10 pt-20`}>
       <SectionHead
-        eyebrow={<span className="flex items-center gap-2.5"><LiveDot />Tonight’s rates</span>}
         title="Booking for tonight?"
         aside={<span className="max-w-[420px] text-[14px] leading-normal text-xt-mute">Tap Book to see what’s actually free tonight in our booking engine.</span>}
       />
@@ -316,14 +315,13 @@ export function TonightDeals() {
 export function ExpeditionsBanner() {
   return (
     <section className={`${PAD} pb-20 pt-12`}>
-      <Link to="/expeditions" className="xt-reveal xt-lift relative flex flex-col gap-8 overflow-hidden rounded-[32px] bg-xt-slate p-8 text-xt-paper hover:text-xt-paper sm:p-14 lg:flex-row lg:items-center lg:justify-between">
-        <SpinningMark fill="#F4EFE8" className="-right-16 -top-20 h-[360px] w-[360px] opacity-[0.08]" />
-        <div className="relative flex max-w-[720px] flex-col gap-3.5">
-          <Eyebrow light>Expeditions · motorbike &amp; 4x4</Eyebrow>
+      <Link to="/expeditions" className="xt-reveal xt-lift grid overflow-hidden rounded-[28px] bg-[#F0CA9D] text-xt-ink hover:text-xt-ink lg:grid-cols-[1fr_1.3fr]">
+        <div className="order-2 flex flex-col items-start justify-center gap-4 p-7 sm:p-12 lg:order-1">
           <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">Ride the Northeast.</h2>
-          <p className="m-0 text-[16px] leading-relaxed text-xt-fog sm:text-[17px]">Guwahati to Shillong, Tawang via Assam, Kohima via Assam, and the Meghalaya loop through Dawki, Mawlynnong and Cherrapunji. Hotels on the road are included in the tour.</p>
+          <span className="text-[16px] leading-relaxed sm:text-[17px]">Motorbike and 4x4 expeditions: Guwahati to Shillong, Tawang via Assam, Kohima via Assam, and the Meghalaya loop through Dawki, Mawlynnong and Cherrapunji. Hotels on the road are included in the tour.</span>
+          <span className="xt-btn mt-1 inline-flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white">See the routes</span>
         </div>
-        <span className="xt-btn relative flex h-14 items-center self-start whitespace-nowrap rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white lg:self-auto">See the routes</span>
+        <SceneArt afterLoad name="road" className="order-1 aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[460px]" position="50% 90%" sizes="(max-width: 1023px) 92vw, 52vw" />
       </Link>
     </section>
   );
@@ -372,7 +370,7 @@ export function SeoLinks() {
     <section className="xt-reveal mx-4 mb-16 grid gap-7 rounded-[28px] border-[1.5px] border-xt-line p-7 sm:mx-8 sm:grid-cols-2 sm:p-10 lg:mx-14 lg:grid-cols-4">
       {SEO_COLS.map((col) => (
         <nav key={col.t} aria-label={col.t} className="flex flex-col gap-2.5">
-          <span className="font-display text-[18px] tracking-[0.18em] text-xt-crimson">{col.t}</span>
+          <span className="text-[16px] font-extrabold text-xt-ink">{col.t}</span>
           {col.links.map(([label, to]) => (
             <Link key={`${col.t}-${label}-${to}`} to={to} className="text-[14px] font-semibold text-xt-ink hover:text-xt-crimson">{label}</Link>
           ))}

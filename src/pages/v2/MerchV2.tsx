@@ -105,7 +105,7 @@ export default function MerchV2() {
               const on = !!asked[p.id];
               return (
                 <article key={p.id} className="xt-reveal flex flex-col gap-3.5">
-                  <Mockup kind={p.id} bg={p.cat === 'travel' ? '#EFE6DA' : '#E4E7EE'} className="xt-lift aspect-square overflow-hidden rounded-[20px]" />
+                  <Mockup kind={p.id} bg={p.cat === 'travel' ? '#DFE8E4' : '#E4E7EE'} className="xt-lift aspect-square overflow-hidden rounded-[20px]" />
                   <div className="font-display text-[15px] tracking-[3px] text-xt-crimson">{p.cat === 'travel' ? 'Travel' : 'Work from anywhere'}</div>
                   <h3 className="m-0 text-[20px] font-extrabold leading-tight">{p.name}</h3>
                   <p className="m-0 min-h-[46px] text-[15px] leading-normal text-xt-mute">{p.detail}</p>

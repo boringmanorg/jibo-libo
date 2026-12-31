@@ -1,4 +1,5 @@
 /** Shared sections for the destination wedding pages. */
+import { SceneArt } from './SceneArt';
 import type { ReactNode } from 'react';
 import { Link } from '@/lib/router-compat';
 import { cn } from '@/lib/utils';
@@ -125,18 +126,16 @@ export function WeddingPrices() {
 
 /** Promotes Meghalaya weddings on other pages. */
 export function WeddingBand({ className }: { className?: string }) {
-  const p = WEDDING_PLACES[0];
   return (
     <section className={cn(PAD, 'py-10', className)}>
-      <div className="relative isolate flex min-h-[460px] flex-col justify-end overflow-hidden rounded-[32px] text-xt-paper">
-        <Photo src={p.hero.src} alt={p.hero.alt} position={p.hero.position} tone="night" sizes="100vw" className="!absolute inset-0 -z-10" />
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1F2230]/90 via-[#1F2230]/55 to-transparent" />
-        <div className="flex flex-col gap-4 p-7 sm:p-12">
-          <h2 className="xt-display m-0 max-w-[900px] text-[48px] leading-[0.92] sm:text-[80px]">Get married in Meghalaya</h2>
-          <p className="m-0 max-w-[600px] text-[17px] leading-relaxed sm:text-[19px]">Vows above the clouds at Nongjrong, or by the clear river at Dawki, with a glass suite for the two of you.</p>
+      <div className="relative isolate overflow-hidden rounded-[28px] bg-[#FBE7CF] text-xt-ink lg:min-h-[640px]">
+        <SceneArt name="wedding" position="78% 100%" sizes="(max-width: 1023px) 92vw, 94vw" className="aspect-[4/3] lg:absolute! lg:inset-0 lg:-z-10 lg:aspect-auto" />
+        <div className="flex flex-col gap-4 p-7 sm:p-12 lg:max-w-[52%]">
+          <h2 className="xt-display m-0 text-[48px] leading-[0.92] sm:text-[80px]">Get married in Meghalaya</h2>
+          <p className="m-0 max-w-[520px] text-[17px] font-semibold leading-relaxed sm:text-[19px]">Vows above the clouds at Nongjrong, or by the clear river at Dawki, with a glass suite for the two of you.</p>
           <div className="flex flex-wrap gap-3">
             <Btn to={WEDDING_HUB}>Plan a Meghalaya wedding</Btn>
-            {WEDDING_PLACES.map((x) => <Btn key={x.slug} to={x.path} kind="outline-light">{x.concept}</Btn>)}
+            {WEDDING_PLACES.map((x) => <Btn key={x.slug} to={x.path} kind="white">{x.concept}</Btn>)}
           </div>
         </div>
       </div>
