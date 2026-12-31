@@ -2,7 +2,7 @@
 import { getAllTours, type TourPackage } from '@/data/travelData';
 import { SIGNATURE_PACKAGES, signaturePackageToTourPackage } from '@/data/signaturePackages';
 import { publicRate } from '@/data/publicRates';
-import { menuSections } from '@/data/tabBistroMenu';
+import { menuSections, type Diet } from '@/data/tabBistroMenu';
 import { normalise, words } from './language';
 
 export const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
@@ -42,9 +42,9 @@ export const ROOMS: Room[] = [
 ];
 export const roomRate = (r: Room) => publicRate(r.id);
 
-export type Dish = { name: string; price: string; category: string; section: string; key: Set<string> };
+export type Dish = { name: string; price: string; diet: Diet; category: string; section: string; key: Set<string> };
 let dishList: Dish[] | undefined;
 export function dishes(): Dish[] {
-  dishList ??= menuSections.flatMap((s) => s.categories.flatMap((c) => c.items.map((i) => ({ name: i.name, price: i.price, category: c.title, section: s.label, key: new Set(words(normalise(`${i.name} ${c.title}`))) }))));
+  dishList ??= menuSections.flatMap((s) => s.categories.flatMap((c) => c.items.map((i) => ({ name: i.name, price: i.price, diet: i.diet, category: c.title, section: s.label, key: new Set(words(normalise(`${i.name} ${c.title}`))) }))));
   return dishList;
 }

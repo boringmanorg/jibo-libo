@@ -16,6 +16,8 @@ import { inr, lowestDormPrice, roomPrice } from '../pricing';
 import { HAPPY_GUESTS } from '@/data/brandFacts';
 import { TOUR_CATALOGUE_TOTAL } from '@/data/tourCatalogueCount';
 import { BOOKING_URL } from '@/data/booking';
+import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_HOURS_SHORT } from '@/data/tabBistroHours';
+import { BistroArt } from '../bistro/BistroArt';
 
 const PAD = 'px-4 sm:px-8 lg:px-14';
 
@@ -230,9 +232,9 @@ export function BistroFeature() {
       <div className="xt-reveal flex flex-col gap-5">
         <Eyebrow>TAB Bistro by XTSY</Eyebrow>
         <h2 className="xt-display m-0 text-[56px] leading-[0.92] sm:text-[84px]">Forest dining under the pines.</h2>
-        <p className="m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[18px]">Breakfast, live tandoor, wok-tossed Indo-Chinese, dum biriyani and hand-crafted pasta, next door to your bed. Breakfast 8:45 AM–12 PM, dinner 5–11 PM daily; lunch by preorder.</p>
+        <p className="m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[18px]">Dosa, sandwiches and Maggi in the morning; biryani, curries, Chinese, tandoori and pasta in the evening, next door to your bed. Breakfast {BISTRO_BREAKFAST.label}, dinner {BISTRO_EVENING.label} daily; lunch by preorder.</p>
         <div className="flex flex-wrap gap-2">
-          {['North Indian', 'Tandoor', 'Indo-Chinese', 'Dum Biriyani', 'South Indian', 'Pasta'].map((c) => (
+          {['Breakfast', 'Sandwiches', 'South Indian', 'Indian', 'Biryani', 'Chinese', 'Tandoori', 'Pasta'].map((c) => (
             <span key={c} className="rounded-full border-[1.5px] border-xt-stone px-3.5 py-2 text-[14px] font-bold">{c}</span>
           ))}
         </div>
@@ -242,8 +244,8 @@ export function BistroFeature() {
         </div>
       </div>
       <div className="xt-reveal relative">
-        <Photo afterLoad src={first(IMG.bistro)} alt="TAB Bistro by XTSY" tone="pine" className="aspect-[632/500] rounded-[28px]" />
-        <div className="xt-float absolute -left-2 bottom-10 rounded-2xl bg-white px-5 py-4 text-[15px] font-extrabold shadow-lg sm:-left-6">Open daily · Breakfast 8:45 AM–12 PM · Dinner 5–11 PM</div>
+        <BistroArt name="menu-cover" sizes="(min-width: 1024px) 45vw, 95vw" className="h-auto w-full rounded-[28px]" />
+        <p className="absolute inset-x-4 bottom-4 m-0 rounded-2xl bg-[#B3262E] px-5 py-3 text-center text-[15px] font-extrabold text-white">{BISTRO_HOURS_SHORT}</p>
       </div>
     </section>
   );

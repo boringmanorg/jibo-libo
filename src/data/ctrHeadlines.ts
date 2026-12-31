@@ -25,7 +25,7 @@ const OFFER = `${D}% off dine-in, ${ID}% with a nearby student or staff ID`;
 const DORM_FROM = `₹${publicRate('8-bed-mixed-dorm').toLocaleString('en-IN')}`;
 const campus = (name: string, km: number, who: string): Headline => ({
   title: `Restaurant Near ${name}: ${km} km, ${ID}% Off With Your ID`,
-  description: `TAB Bistro is ${km} km from ${name}: tandoor, biriyani, Indo-Chinese, breakfast. ${who} get ${ID}% off dine-in with an ID; everyone else ${D}%.`,
+  description: `TAB Bistro is ${km} km from ${name}: tandoor, biryani, Indo-Chinese, breakfast. ${who} get ${ID}% off dine-in with an ID; everyone else ${D}%.`,
 });
 
 export const CTR_HEADLINES: Record<string, Headline> = {
@@ -264,7 +264,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/guides/biryani-in-shillong': {
     title: `Biryani & Tandoor in Shillong: ${D}% Off Dine-In | TAB Bistro`,
-    description: `XTSY dum biriyani for one or Mandi biriyani for four, live-tandoor chicken and naan in New Shillong. ${OFFER}.`,
+    description: `XTSY chicken biryani ₹300 or egg biryani ₹260, tandoori chicken tikka and naan in New Shillong. ${OFFER}.`,
   },
   '/guides/birthday-party-restaurant-shillong': {
     title: `Birthday & Group Dinners in Shillong: ${D}% Off Dine-In`,
@@ -276,15 +276,15 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/guides/pure-veg-restaurant-shillong': {
     title: 'Pure Veg & Vegetarian Food in Shillong: Where to Eat',
-    description: `Pure-veg spots and vegetarian picks in Shillong, plus TAB Bistro’s paneer tikka, veg biriyani and dal makhani in New Shillong: ${D}% off dine-in.`,
+    description: `Pure-veg spots and vegetarian picks in Shillong, plus TAB Bistro’s paneer tikka, kadhai paneer and dal makhani in New Shillong: ${D}% off dine-in.`,
   },
   '/guides/best-chinese-restaurant-in-shillong': {
     title: 'Indo-Chinese in Shillong: Chilli Chicken to Hakka Noodles',
-    description: `Chilli chicken, Manchurian, schezwan fried rice and hakka noodles at TAB Bistro, New Shillong Township. ${OFFER}.`,
+    description: `Chilli chicken, chilli paneer, fried rice and hakka noodles at TAB Bistro, New Shillong Township. ${OFFER}.`,
   },
   '/guides/breakfast-in-shillong': {
     title: `Breakfast in Shillong From 8:45 AM: Dosa, Parathas, ${D}% Off`,
-    description: `Masala dosa, parathas, omelettes and pancakes with Assam tea or espresso at TAB Bistro, daily 8:45 AM–12 PM. ${D}% off dine-in, ${ID}% with an ID.`,
+    description: `Masala dosa, parathas, omelettes, sandwiches and Maggi with chai or espresso at TAB Bistro, daily 8:45–11:30 AM. ${D}% off dine-in, ${ID}% with an ID.`,
   },
   '/guides/restaurants-in-new-shillong-township': {
     title: `Restaurants in New Shillong Township: ${D}% Off Dine-In`,

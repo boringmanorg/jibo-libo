@@ -193,7 +193,7 @@ function restaurantPage(slug: string, p: NSPlace): Page {
     metaDescription: `TAB Bistro by XTSY is ${away(p)}. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and Indo-Chinese.`,
     h1: `Restaurant near ${p.name}: TAB Bistro by XTSY`,
     intro: `TAB Bistro by XTSY is at XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, ${away(p)} (${p.locality}). ${BISTRO_HOURS_SENTENCE}`,
-    quickAnswer: `TAB Bistro by XTSY is ${away(p)}. ${BISTRO_HOURS_SENTENCE} It serves tandoor, dum biryani and Indo-Chinese, and leaves local dishes to local kitchens.`,
+    quickAnswer: `TAB Bistro by XTSY is ${away(p)}. ${BISTRO_HOURS_SENTENCE} It serves tandoor, biryani and Indo-Chinese, and leaves local dishes to local kitchens.`,
     sections: [
       { heading: 'Hours', content: BISTRO_HOURS_SENTENCE, listItems: [] },
       { heading: `About ${p.name}`, content: p.facts.join(' '), listItems: [] },

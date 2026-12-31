@@ -11,7 +11,7 @@
  * tests/tabBistroFaqs.test.ts fails if any of them stops matching tabBistroMenu.ts or
  * NS_PLACES in newShillong.ts.
  */
-import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_LAST_ORDER, BISTRO_LUNCH_DETAILS } from './tabBistroHours';
+import { BISTRO_BREAKFAST, BISTRO_BREAKFAST_LAST_ORDER, BISTRO_EVENING, BISTRO_LAST_ORDER, BISTRO_LUNCH_DETAILS } from './tabBistroHours';
 import { OFFER_SENTENCE, OFFER_TERMS } from './tabBistroOffer';
 import { PLUXEE_FAQ } from './pluxee';
 
@@ -19,16 +19,19 @@ export interface BistroFaq { q: string; a: string }
 
 /** Menu prices quoted below, keyed by the exact menu item name (checked by the test). */
 export const FAQ_MENU_PRICES: Record<string, string> = {
-  'XTSY Chicken Biriyani (Serves 1)': '₹280',
-  'Tandoori Chicken (Half/Full)': '₹380/₹740',
-  'Paneer Butter Masala': '₹300',
-  'Naan (Plain/Butter)': '₹60/₹80',
-  Cappuccino: '₹100',
-  'Tandoori Paneer Tikka': '₹300',
-  'XTSY Veg/Egg Biriyani (Serves 1)': '₹260',
+  'XTSY Chicken Biryani': '₹300',
+  'XTSY Egg Biryani': '₹260',
+  'Tandoori Chicken Tikka': '₹340',
+  'Tandoori Paneer Tikka': '₹320',
+  'Paneer Butter Masala': '₹320',
+  'Butter Naan': '₹60',
+  'Veg & Cheese Sandwich': '₹150',
+  'Cheese Maggi': '₹130',
+  Cappuccino: '₹120',
   'XTSY Spl. Dal Makhani': '₹280',
-  'Kadhai Paneer': '₹300',
+  'Kadhai Paneer': '₹320',
   'Masala Dosa': '₹180',
+  'North Indian Poha': '₹140',
 };
 /** Road km from XTSY quoted below, keyed by NS_PLACES id (checked by the test). */
 export const FAQ_ROAD_KM: Record<string, number> = { neiah: 1.2, nift: 1.6, neigrihms: 2.2, iim: 3.1, 'police-bazar': 12 };
@@ -39,7 +42,7 @@ const k = FAQ_ROAD_KM;
 export const tabBistroFaqs: BistroFaq[] = [
   {
     q: 'What are TAB Bistro’s opening hours?',
-    a: `TAB Bistro is open every day for breakfast ${BISTRO_BREAKFAST.label} and dinner ${BISTRO_EVENING.label}, with last orders at ${BISTRO_LAST_ORDER.label}. ${BISTRO_LUNCH_DETAILS}`,
+    a: `TAB Bistro is open every day for breakfast ${BISTRO_BREAKFAST.label} (last order ${BISTRO_BREAKFAST_LAST_ORDER.label}) and for the evening and dinner ${BISTRO_EVENING.label} (last order ${BISTRO_LAST_ORDER.label}). Coffee, tea, shakes and fresh lime are served in both windows. ${BISTRO_LUNCH_DETAILS}`,
   },
   {
     q: 'Is there a discount at TAB Bistro?',
@@ -56,7 +59,7 @@ export const tabBistroFaqs: BistroFaq[] = [
   },
   {
     q: 'What does TAB Bistro serve, and how much does it cost?',
-    a: `North Indian gravies, a live tandoor, XTSY dum biriyani, Indo-Chinese, South Indian, pasta and breakfast. Examples from the menu: chicken biriyani ${p['XTSY Chicken Biriyani (Serves 1)']} (serves 1), tandoori chicken ${p['Tandoori Chicken (Half/Full)']} (half/full), paneer butter masala ${p['Paneer Butter Masala']}, naan ${p['Naan (Plain/Butter)']} (plain/butter), cappuccino ${p.Cappuccino}.`,
+    a: `Breakfast, sandwiches and Maggi in the morning; South Indian, pasta, Indian curries, biryani, Chinese, tandoori and desserts in the evening; coffee and shakes in both. Examples from the menu: masala dosa ${p['Masala Dosa']}, veg and cheese sandwich ${p['Veg & Cheese Sandwich']}, chicken biryani ${p['XTSY Chicken Biryani']} (serves one), tandoori chicken tikka ${p['Tandoori Chicken Tikka']}, paneer butter masala ${p['Paneer Butter Masala']}, butter naan ${p['Butter Naan']}, cappuccino ${p.Cappuccino}. Tandoori dishes are served only when the tandoor is open.`,
   },
   {
     q: 'Is GST added to TAB Bistro menu prices?',
@@ -64,7 +67,7 @@ export const tabBistroFaqs: BistroFaq[] = [
   },
   {
     q: 'Are there vegetarian options at TAB Bistro?',
-    a: `Yes. Veg dishes include paneer tikka ${p['Tandoori Paneer Tikka']}, veg or egg biriyani ${p['XTSY Veg/Egg Biriyani (Serves 1)']}, dal makhani ${p['XTSY Spl. Dal Makhani']}, kadhai paneer ${p['Kadhai Paneer']}, veg Manchurian and hakka noodles, and masala dosa and parathas at breakfast. The kitchen also cooks non-veg, so it is not a pure-veg restaurant.`,
+    a: `Yes, and the menu marks every item as veg, contains egg or non-veg. Veg dishes include paneer tikka ${p['Tandoori Paneer Tikka']}, dal makhani ${p['XTSY Spl. Dal Makhani']}, kadhai paneer ${p['Kadhai Paneer']}, paneer or mushroom chilli, veg fried rice and hakka noodles, and at breakfast masala dosa ${p['Masala Dosa']}, stuffed parathas and poha. The kitchen also cooks non-veg, so it is not a pure-veg restaurant.`,
   },
   // Owner, 25 Dec 2026.
   {
@@ -78,7 +81,7 @@ export const tabBistroFaqs: BistroFaq[] = [
   },
   {
     q: 'Does TAB Bistro serve breakfast?',
-    a: `Yes, every day ${BISTRO_BREAKFAST.label}: Assam tea and espresso, omelettes, aloo and paneer parathas, poha, puri sabji, masala dosa ${p['Masala Dosa']} and pancakes.`,
+    a: `Yes, every day ${BISTRO_BREAKFAST.label}, last order ${BISTRO_BREAKFAST_LAST_ORDER.label}: poha ${p['North Indian Poha']}, stuffed parathas, puri sabji, masala dosa ${p['Masala Dosa']}, omelettes, toast, sandwiches and Maggi, with coffee, chai or a shake. Sandwiches and Maggi are made at breakfast only.`,
   },
   {
     q: 'Can I host a birthday or a group dinner at TAB Bistro?',

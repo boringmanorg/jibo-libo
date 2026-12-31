@@ -22,7 +22,11 @@ describe('TAB Bistro lunch preorder requests', () => {
     expect(isValidBistroRequestTime('table', '08:45', tableTimes)).toBe(true);
     expect(isValidBistroRequestTime('table', '17:00', tableTimes)).toBe(true);
   });
-  it('no longer offers 16:30, which was the pre-correction dinner opening', () => {
-    expect(isValidBistroRequestTime('table', '16:30', tableTimes)).toBe(false);
+  it('follows the printed menu: evening from 16:30, last breakfast table 11:15, last dinner table 22:30', () => {
+    expect(isValidBistroRequestTime('table', '16:30', tableTimes)).toBe(true);
+    expect(isValidBistroRequestTime('table', '11:15', tableTimes)).toBe(true);
+    expect(isValidBistroRequestTime('table', '22:30', tableTimes)).toBe(true);
+    expect(isValidBistroRequestTime('table', '11:45', tableTimes)).toBe(false);
+    expect(isValidBistroRequestTime('table', '16:00', tableTimes)).toBe(false);
   });
 });

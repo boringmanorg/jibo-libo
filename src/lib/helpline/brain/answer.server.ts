@@ -216,11 +216,11 @@ function bistro(f: Frame): HelplineReply | undefined {
   const scored = dishes().map((d) => ({ d, hit: [...asked].filter((w) => d.key.has(w)).length })).filter((x) => x.hit);
   const best = Math.max(0, ...scored.map((x) => x.hit));
   let found = scored.filter((x) => x.hit === best).map((x) => x.d);
-  if (/\bnonveg\b/.test(text) && !found.length) found = dishes().filter((d) => /non veg|biriyani/i.test(d.category));
+  if (/\bnonveg\b/.test(text) && [...asked].every((w) => /^(nonveg|non|veg|have|option)$/.test(w))) found = dishes().filter((d) => d.diet === 'non-veg');
   if (f.budget) found = (found.length ? found : dishes()).filter((d) => Number(/\d+/.exec(d.price)?.[0]) <= f.budget!);
-  const wish = /\b(pizzas?|burgers?|momos?|maggi|sushi|ice cream|thukpa|pork|beef|fish curry|sandwich\w*|shawarma|dosa|idli|noodles)\b/.exec(text)?.[0];
+  const wish = /\b(pizzas?|burgers?|momos?|maggi|sushi|ice cream|thukpa|pork|beef|fish curry|sandwich\w*|shawarma|dosa|idli|noodles|prawns?|seafood|fish|pancakes?|mojitos?|mocktails?|manchurian|chopsuey|thalis?|mutton)\b/.exec(text)?.[0];
   if (wish && !found.length) return say(`I do not see ${wish} on the TAB Bistro menu.`, { link, next: ['Show me the breakfast menu', 'Do you have biryani?'] });
-  if (/\b(cheapest|lowest)\b/.test(text)) found = [...dishes()].filter((d) => /^₹\d+$/.test(d.price) && !/Water/.test(d.name)).sort((a, b) => Number(a.price.slice(1)) - Number(b.price.slice(1))).slice(0, 5);
+  if (/\b(cheapest|lowest)\b/.test(text)) found = [...dishes()].filter((d) => /^₹\d+$/.test(d.price) && !/Water/.test(d.name) && !/^Add-ons/.test(d.category)).sort((a, b) => Number(a.price.slice(1)) - Number(b.price.slice(1))).slice(0, 5);
   if (f.budget && !found.length) return say(`I could not find that on the TAB Bistro menu under ${inr(f.budget)}.`, { link });
   if (found.length) {
     return say(`${plural(found.length, 'item')} on the TAB Bistro menu ${found.length === 1 ? 'matches' : 'match'}${found.length > 6 ? '; here are the first six' : ''}. No GST is added.`, {
