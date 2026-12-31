@@ -1,3 +1,5 @@
+import { PaintedCover } from '@/components/v2/PaintedCover';
+import { tourCoverKey } from '@/data/tourCover';
 import { WaAnchor } from '@/components/WaAnchor';
 import { tourFaqs } from '@/data/tourFaqs';
 /**
@@ -170,7 +172,7 @@ export default function TourDetailV2() {
             </div>
           </div>
           <div className="lg:col-span-5">
-            <SceneArt name={tourScene(tour, slug)} eager className="xt-in xt-d2 aspect-[4/3] rounded-[28px]" />
+            <PaintedCover photo={tourCoverKey(tour, slug)} scene={tourScene(tour, slug)} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[4/3] rounded-[28px]" figureClassName="xt-in xt-d2" />
           </div>
         </section>
 

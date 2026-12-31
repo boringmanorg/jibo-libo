@@ -7,6 +7,7 @@
  * dynamically: on the first (server-rendered) load they run on the server only and the result is
  * embedded in the HTML; on in-app navigation the browser fetches this chunk on demand.
  */
+import { coverKey, paintedPreload } from '@/data/paintedCovers';
 import { GUIDE_COVER_SIZES, scenePreload, type SceneName } from '@/components/v2/SceneArt';
 import { guideScene } from '@/data/guideScenes';
 import type { RouteHeadInput } from '@/lib/seo-head';
@@ -68,6 +69,8 @@ export type ProgrammaticPayload =
       showHero: boolean;
       /** The page's illustrated cover (src/data/guideScenes.ts). */
       cover: SceneName;
+      /** The painting shown on the cover, or null for the drawn scene (src/data/paintedCovers.ts). */
+      painted: string | null;
       /** An all-India discovery page (src/data/indiaDiscovery.ts). */
       discovery: boolean;
       label: string;
@@ -124,6 +127,7 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
   // Deeper sections/FAQs for the top guides, merged before the JSON-LD so both stay identical.
   model.page = withGuideDepth(model.page);
   const cover = guideScene(page.slug);
+  const painted = coverKey(`/guides/${page.slug}`, showHero ? hero.src : null);
   const head: RouteHeadInput = {
     path: `/guides/${CANONICAL_TWIN[page.slug] ?? page.slug}`,
     title: page.title,
@@ -134,7 +138,7 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     noIndexFollow: model.noindex,
     image: showHero ? (hero.src.startsWith('https://') ? hero.src : `https://xtsy.one${hero.src}`) : undefined,
     ogType: page.schemaType === 'Article' || page.schemaType === 'TravelGuide' ? 'article' : 'website',
-    ...scenePreload(cover, GUIDE_COVER_SIZES),
+    ...(painted ? paintedPreload(painted, GUIDE_COVER_SIZES) : scenePreload(cover, GUIDE_COVER_SIZES)),
     // All structured data is server-rendered so AI crawlers that don't run JS still see it.
     jsonLd: schemaFor(model.page),
   };
@@ -142,6 +146,7 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     status: 'ok',
     head,
     cover,
+    painted,
     model,
     showHero,
     discovery,

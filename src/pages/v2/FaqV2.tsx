@@ -19,7 +19,7 @@ export default function FaqV2() {
     <>
       <PageShell cta={{ title: 'Still wondering?', sub: 'Ask the XTSY desk on WhatsApp. We reply day and night.' }}>
         <section className={`${PAD} relative grid items-center gap-10 overflow-hidden bg-xt-ink py-16 text-xt-paper lg:grid-cols-2 lg:gap-14 lg:py-20`}>
-          <PageCover className="order-2" />
+          <PageCover figureClassName="order-2" captionColor="text-white/80" />
           <div className="relative order-1 flex max-w-3xl flex-col gap-5">
             <div className="xt-eyebrow text-[15px] text-[#F7C9D1]!">Your stay, answered</div>
             <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel FAQs</h1>

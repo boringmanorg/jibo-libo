@@ -1,5 +1,4 @@
-import { SceneArt } from '@/components/v2/SceneArt';
-import { COVER_SIZES } from '@/components/v2/RouteHeroCard';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { NextReads } from '@/components/v2/NextReads';
@@ -41,7 +40,7 @@ export default function GuwahatiToShillongTransport() {
           <h1 className="max-w-4xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Guwahati to Shillong by taxi, bus or car: road planning guide</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-muted-foreground">Choose an arrival transfer, build a realistic onward route and know what to check before you travel. Practical planning, with official sources—not a live road report.</p>
           <p className="mt-4 text-sm text-muted-foreground">Prepared by {BRAND.brand} · Sources reviewed <time dateTime={TRANSPORT_REFERENCE.reviewedIso}>{TRANSPORT_REFERENCE.reviewed}</time></p>
-          <SceneArt name="road" eager sizes={COVER_SIZES} className="my-7 aspect-[16/9] w-full rounded-[28px] sm:aspect-[21/9]" />
+          <PageCover figureClassName="my-7" className="aspect-[16/9] sm:aspect-[21/9]" />
         </header>
 
         <section className="border-y border-border py-7" aria-labelledby="quick-answer">

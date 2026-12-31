@@ -10,6 +10,8 @@
  *
  * Server only (imported from src/server.ts): the CSS text never enters the browser's scripts.
  */
+import { coverKey, paintedAvifSet, WIDE_PAINTED } from '@/data/paintedCovers';
+import { getDestinationImages } from '@/data/meghalayaDestinations';
 import appCssText from '../styles.css?inline';
 import { routeHero } from '@/data/routeHeroes';
 import { pageScene } from '@/data/tourScenes';
@@ -60,8 +62,9 @@ export function inlineStyle(css = appCssText): string {
 
 const attr = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
-const scenePreloadTag = (name: SceneName, sizes: string) =>
-  `<link rel="preload" as="image" type="image/avif" imagesrcset="${attr(sceneAvifSet(name))}" imagesizes="${attr(sizes)}" fetchpriority="high"/>`;
+const avifPreloadTag = (srcset: string, sizes: string) =>
+  `<link rel="preload" as="image" type="image/avif" imagesrcset="${attr(srcset)}" imagesizes="${attr(sizes)}" fetchpriority="high"/>`;
+const scenePreloadTag = (name: SceneName, sizes: string) => avifPreloadTag(sceneAvifSet(name), sizes);
 
 function imagePreload(src: string, sizes: string): string {
   const opt = responsiveImage(src);
@@ -83,8 +86,14 @@ export function routeHeroPreload(pathname: string): string {
     const first = guidesPayload().groups[0];
     return first ? scenePreloadTag(TOPIC_SCENES[first.label] ?? 'journey', TOPIC_SIZES) : '';
   }
+  if (path === '/guides/things-to-do-in-meghalaya') return avifPreloadTag(paintedAvifSet('laitlum-wide', WIDE_PAINTED['laitlum-wide'][1]), '100vw');
   const scene = pageScene(path);
-  if (scene) return scenePreloadTag(scene, '(max-width: 768px) 100vw, 45vw');
+  if (scene) {
+    const attraction = /^\/destinations\/meghalaya\/[^/]+\/([^/]+)$/.exec(path)?.[1];
+    const own = attraction ? getDestinationImages(attraction, 6).find((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt))?.src : routeHero(path)?.src;
+    const painted = coverKey(path, own);
+    return painted ? avifPreloadTag(paintedAvifSet(painted), '(max-width: 768px) 100vw, 45vw') : scenePreloadTag(scene, '(max-width: 768px) 100vw, 45vw');
+  }
   const hero = routeHero(path);
   return hero ? imagePreload(hero.src, '(max-width: 768px) 100vw, 45vw') : '';
 }

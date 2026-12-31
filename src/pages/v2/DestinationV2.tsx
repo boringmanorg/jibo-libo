@@ -3,6 +3,8 @@
  * Meghalaya attraction guide (redesign). Same data, 404/410 handling,
  * schema, FAQs, booking CTAs and analytics as before.
  */
+import { PaintedCover } from '@/components/v2/PaintedCover';
+import { coverKey } from '@/data/paintedCovers';
 import type { ReactNode } from 'react';
 import { DESTINATION_NEWS_FAQS } from '@/data/timelyUpdates';
 import { Helmet } from '@/lib/seo/helmet';
@@ -19,7 +21,6 @@ import { getDestinationBySlug, getDestinationImages, meghalayaDestinations, type
 import { destinationPath, getCitySlugForDestination, getCityBySlug } from '@/data/neTaxonomy';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { SceneArt } from '@/components/v2/SceneArt';
 import { COVER_SIZES } from '@/components/v2/RouteHeroCard';
 import { placeScene, sceneIsStandIn } from '@/data/placeScenes';
 import { DestinationCardPhoto } from '@/components/v2/TravelCardPhoto';
@@ -231,7 +232,7 @@ export default function DestinationV2() {
             </div>
             {cover && (
               <div className="lg:col-span-5">
-                <SceneArt name={cover} eager decorative={sceneIsStandIn(destination.slug)} sizes={COVER_SIZES} className="xt-in xt-d2 aspect-[520/420] rounded-[28px]" />
+                <PaintedCover photo={coverKey(destinationPath(destination.slug), realImages[0]?.src)} scene={cover} sceneDecorative={sceneIsStandIn(destination.slug)} sizes={COVER_SIZES} className="aspect-[520/420] rounded-[28px]" figureClassName="xt-in xt-d2" captionColor="text-[#C8D6CC]" />
               </div>
             )}
           </div>

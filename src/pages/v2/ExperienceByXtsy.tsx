@@ -70,7 +70,7 @@ export default function ExperienceByXtsy() {
       <PageShell bar={{ label: 'Book a stay', to: wa, note: `Experience by XTSY · ${inr(now)} a night` }} cta={{ title: 'One suite. One night. Yours?', sub: 'Reserve on WhatsApp. Book 48 hours ahead for decoration and concierge.' }}>
         <section className="xt-suite-motion relative overflow-hidden pt-14 sm:pt-20" style={{ background: '#1F2438', color: '#F4EFE8' }}>
           <div className={`${PAD} relative mx-auto flex max-w-[1400px] flex-col items-center gap-6 text-center`}>
-            <PageCover className="aspect-[16/10] max-w-[860px] sm:aspect-[16/8]" />
+            <PageCover className="aspect-[16/10] sm:aspect-[16/8]" figureClassName="w-full max-w-[860px]" />
             <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]" style={{ color: '#E07A8B' }}>India’s Most Romantic Couple <span className="relative inline-block">En-suite<img loading="lazy" src="/img/emoji/glowing_star_3d.png" alt="" aria-hidden="true" width={40} height={40} className="xt-love pointer-events-none absolute -top-8 left-1/2 h-7 w-7 -translate-x-1/2 sm:-top-10 sm:h-9 sm:w-9" /></span></div>
             <div className="relative w-full px-6 sm:px-12">
               {LOVE.map(([f,c,k]) => (

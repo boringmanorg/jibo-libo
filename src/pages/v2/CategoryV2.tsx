@@ -128,7 +128,7 @@ const CategoryV2 = () => {
           title={<>Best {category.name} in Meghalaya</>}
           text={category.description}
           actions={<><Btn to="#list">See all {destinations.length}</Btn><Btn to="/tours/meghalaya-tour-packages" kind="outline-light">Tour packages</Btn></>}
-          media={<PageCover />}
+          media={<PageCover captionColor="text-white/80" />}
         />
 
         <section className={`${PAD} py-10`}>

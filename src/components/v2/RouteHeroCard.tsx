@@ -10,7 +10,8 @@ import { routeHero } from '@/data/routeHeroes';
 import { cn } from '@/lib/utils';
 import { pageScene } from '@/data/tourScenes';
 import { Photo, PhotoCaption } from './primitives';
-import { SceneArt } from './SceneArt';
+import { PaintedCover } from './PaintedCover';
+import { coverKey } from '@/data/paintedCovers';
 
 export const COVER_SIZES = '(max-width: 768px) 100vw, 45vw';
 
@@ -23,8 +24,7 @@ export function useRouteHero() {
 export function RouteHeroCard({ className, dark = false }: { className?: string; dark?: boolean }) {
   const pathname = useLocation({ select: (l) => l.pathname });
   const hero = useRouteHero();
-  const scene = pageScene(pathname);
-  if (scene) return <div className={className} data-route-hero><SceneArt name={scene} eager sizes={COVER_SIZES} className="aspect-[628/520] w-full rounded-[28px]" /></div>;
+  if (pageScene(pathname)) return <div className={className} data-route-hero><PageCover captionColor={dark ? 'text-white/80' : undefined} /></div>;
   if (!hero) return null;
   return (
     <figure className={cn('m-0 flex flex-col gap-1.5', className)} data-route-hero>
@@ -34,11 +34,12 @@ export function RouteHeroCard({ className, dark = false }: { className?: string;
   );
 }
 
-/** The page's illustrated cover at the shared size, so the head preload in inlineStylesheet.server.ts matches it. */
-export function PageCover({ className, decorative }: { className?: string; decorative?: boolean }) {
+/** The page's painted cover at the shared size, so the head preload in inlineStylesheet.server.ts matches it. */
+export function PageCover({ className, figureClassName, captionColor }: { className?: string; figureClassName?: string; captionColor?: string }) {
   const pathname = useLocation({ select: (l) => l.pathname });
   const scene = pageScene(pathname);
-  return scene ? <SceneArt name={scene} eager decorative={decorative} sizes={COVER_SIZES} className={cn('aspect-[628/520] w-full rounded-[28px]', className)} /> : null;
+  if (!scene) return null;
+  return <PaintedCover photo={coverKey(pathname, routeHero(pathname)?.src)} scene={scene} sizes={COVER_SIZES} className={cn('aspect-[628/520] w-full rounded-[28px]', className)} figureClassName={figureClassName} captionColor={captionColor} />;
 }
 
 /** The real, credited photo of the place an illustrated page is about, for the inside of the page. */
