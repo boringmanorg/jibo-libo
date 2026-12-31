@@ -12,7 +12,7 @@ export const Route = createFileRoute("/(tours)/tours/destination-wedding-dawki")
       path: "/tours/destination-wedding-dawki",
       title: place.title,
       description: place.description,
-      ...paintedPreload("dawki-wide", "100vw", [640, 1280, 1600]),
+      ...paintedPreload("dawki-wide", "100vw", [736, 1280, 1600]),
     }),
   component: () => <WeddingPlacePage slug="dawki" />,
 });

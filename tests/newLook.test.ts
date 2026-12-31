@@ -87,7 +87,7 @@ describe('January 2027 look', () => {
   });
   it('every painted cover has its files, a description and a real original', () => {
     for (const [key, [, shows]] of Object.entries(PAINTED)) {
-      for (const f of [`/img/cover/${key}-480.avif`, `/img/cover/${key}-960.avif`, `/img/cover/${key}-640.webp`, paintedOriginal(key)]) expect(existsSync(`${ROOT}public${f}`), f).toBe(true);
+      for (const f of [`/img/cover/${key}-480.avif`, `/img/cover/${key}-736.avif`, `/img/cover/${key}-960.avif`, `/img/cover/${key}-640.webp`, paintedOriginal(key)]) expect(existsSync(`${ROOT}public${f}`), f).toBe(true);
       expect(shows.length, key).toBeGreaterThan(4);
       // The old "Voyage by XTSY" library photos and the gate photo are never used.
       expect(key).not.toMatch(/^xtsyvoyage|property-images-8$/);

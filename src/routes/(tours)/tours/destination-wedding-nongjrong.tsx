@@ -12,7 +12,7 @@ export const Route = createFileRoute("/(tours)/tours/destination-wedding-nongjro
       path: "/tours/destination-wedding-nongjrong",
       title: place.title,
       description: place.description,
-      ...paintedPreload("nongjrong-wide", "100vw", [640, 1280, 1600]),
+      ...paintedPreload("nongjrong-wide", "100vw", [736, 1280, 1600]),
     }),
   component: () => <WeddingPlacePage slug="nongjrong" />,
 });

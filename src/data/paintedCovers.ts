@@ -1,6 +1,6 @@
 /**
  * Painted page covers (owner, 31 Dec 2026): soft paintings made from real, credited photos, in
- * public/img/cover as <key>-480/960.avif with a 640 px WebP fallback. Each entry gives the folder and
+ * public/img/cover as <key>-480/736/960.avif (736 suits most phones) with a 640 px WebP fallback. Each entry gives the folder and
  * width of the original photo (for its credit) and what the picture shows.
  */
 import { COVER_PHOTO } from './coverPhotos';
@@ -179,14 +179,14 @@ export function paintedOriginal(key: string): string {
   const [dir, width] = PAINTED[key][0].split('/');
   return `/img/${dir}/${key}-${width}.webp`;
 }
-export const paintedAvifSet = (key: string, widths: readonly number[] = [480, 960]) => widths.map((w) => `/img/cover/${key}-${w}.avif ${w}w`).join(', ');
+export const paintedAvifSet = (key: string, widths: readonly number[] = [480, 736, 960]) => widths.map((w) => `/img/cover/${key}-${w}.avif ${w}w`).join(', ');
 
 /** Full-width paintings: [photo they were made from, AVIF widths, WebP width, height at that width, alt text]. */
 export const WIDE_PAINTED = {
-  'nongjrong-wide': ['dest-nongjrong-sunrise-viewpoint', [640, 1280, 1600], 1280, 720, 'Painting: a walker above the clouds at Nongjrong, Meghalaya'],
-  'dawki-wide': ['vx-dawki', [640, 1280, 1600], 1280, 720, 'Painting: the Umngot River at Dawki, Meghalaya'],
-  'laitlum-wide': ['vx-laitlum', [640, 1280, 1600], 1280, 720, 'Painting: the Laitlum canyons, Meghalaya'],
-  'hostel-wide': ['xtsy-hostel-front', [640, 1280, 1890], 1280, 975, 'Painting: the bamboo entrance on the left and the thatched hut with the lit XTSY sign at XTSY Travellers Hostel'],
+  'nongjrong-wide': ['dest-nongjrong-sunrise-viewpoint', [736, 1280, 1600], 1280, 720, 'Painting: a walker above the clouds at Nongjrong, Meghalaya'],
+  'dawki-wide': ['vx-dawki', [736, 1280, 1600], 1280, 720, 'Painting: the Umngot River at Dawki, Meghalaya'],
+  'laitlum-wide': ['vx-laitlum', [736, 1280, 1600], 1280, 720, 'Painting: the Laitlum canyons, Meghalaya'],
+  'hostel-wide': ['xtsy-hostel-front', [736, 1280, 1890], 1280, 975, 'Painting: the bamboo entrance on the left and the thatched hut with the lit XTSY sign at XTSY Travellers Hostel'],
 } as const satisfies Record<string, readonly [string, readonly number[], number, number, string]>;
 export const HOME_COVER_SIZES = '(max-width: 1023px) 100vw, 62vw';
 export type WideName = keyof typeof WIDE_PAINTED;
@@ -203,7 +203,7 @@ export function coverKey(path: string, ownPhoto?: string | null): string | null 
 
 /** Head preload of a painted cover: the same files and sizes as <PaintedCover>, so it downloads once. */
 export const paintedPreload = (key: string, sizes: string, widths?: readonly number[]) => ({
-  preloadImage: `/img/cover/${key}-${(widths ?? [480, 960])[1]}.avif`,
+  preloadImage: `/img/cover/${key}-${(widths ?? [480, 736, 960])[1]}.avif`,
   preloadImageSrcSet: paintedAvifSet(key, widths),
   preloadImageSizes: sizes,
 });
