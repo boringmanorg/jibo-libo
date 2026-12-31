@@ -2,6 +2,7 @@
  * /tab-bistro/catering and /tab-bistro/catering — TAB Bistro catering (redesign).
  * Enquiries are saved to catering_enquiries (admin is notified).
  */
+import { RealPhotosButton } from '@/components/v2/RealPhotosButton';
 import { useState, type FormEvent } from 'react';
 import { toast } from 'sonner';
 import SEOHead from '@/components/SEOHead';
@@ -51,7 +52,7 @@ export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/ca
           fg="#2B1608"
           muted="#4A3322"
           eyebrowColor="#A31F28"
-          media={<BistroArt name="catering-spread" eager sizes="(min-width: 1024px) 45vw, 95vw" className="h-auto w-full" />}
+          media={<div className="relative w-full"><BistroArt name="catering-spread" eager sizes="(min-width: 1024px) 45vw, 95vw" className="h-auto w-full" /><RealPhotosButton /></div>}
         />
         {/* The offer is for eating in at the bistro, not catering orders; the banner says so. */}
         <div className={`${PAD} pt-4`}><DineInOffer compact /></div>

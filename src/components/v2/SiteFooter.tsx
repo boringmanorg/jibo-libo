@@ -48,6 +48,7 @@ const COLS = [
       { to: '/about/merch', label: 'Merch' },
       { to: '/tours/destination-wedding-meghalaya', label: 'Meghalaya weddings' },
       { to: '/stays', label: 'All XTSY stays' },
+      { to: '/gallery', label: 'Real photo gallery' },
       { to: '/guides/meghalaya-festivals', label: 'Meghalaya festivals' },
       { to: '/about', label: 'About us' },
     ],
