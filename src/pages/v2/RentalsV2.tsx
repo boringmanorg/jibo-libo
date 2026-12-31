@@ -88,7 +88,7 @@ export default function RentalsV2() {
           title="XTSY Rentals — Assam & Meghalaya."
           text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a TVS NTorq scooty in Shillong at ${inr(SCOOTY_RATE.day)} a day (${inr(SCOOTY_RATE.twoDays)} for 2 days), a 17-seat Force Urbania and 12-, 17- and 25-seat non-AC travellers on enquiry, and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
           actions={<><Btn to="#fleet">See the fleet</Btn><Btn to={waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals')} kind="outline-light">Ask on WhatsApp</Btn></>}
-          media={<PageCover />}
+          media={<PageCover captionColor="text-white/80" />}
         />
 
         <Section id="fleet">

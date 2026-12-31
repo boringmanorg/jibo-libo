@@ -1,6 +1,9 @@
 /**
  * /expeditions and /expeditions/$type/$route — motorbike & 4x4 route guides (redesign).
  */
+import { PaintedCover } from '@/components/v2/PaintedCover';
+import { coverKey } from '@/data/paintedCovers';
+import { reviewedPhoto } from '@/data/tourPhotos';
 import { Link, useParams } from '@/lib/router-compat';
 import NotFound from '@/pages/NotFound';
 import { EXPEDITION_ROUTES, EXPEDITION_TYPES, getExpeditionRoute, type ExpeditionType, type ExpeditionRouteStub } from '@/data/neTaxonomy';
@@ -41,7 +44,7 @@ export function ExpeditionsIndexV2() {
         title="Roads worth the ride."
         text="Start in Shillong or Guwahati and compare four real road circuits: the Meghalaya loop, Guwahati–Shillong, Tawang via Assam and Kohima via Dimapur. Each guide covers distance, road conditions, best season, permits and a motorbike or 4x4 option. Check current access and weather before setting off."
         actions={<><Btn to="#routes">See the routes</Btn><Btn to={waLink('Hi XTSY! I want to plan an expedition. Route: … Dates: … Riders: …')} kind="outline-light">Ask on WhatsApp</Btn></>}
-        media={<SceneArt name="pass-ride" eager className="aspect-[628/520] rounded-[28px]" />}
+        media={<PaintedCover photo={coverKey("/expeditions")} scene="pass-ride" sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[628/520] rounded-[28px]" captionColor="text-white/80" />}
       />
       <section className={`${PAD} pt-14`}>
         <nav aria-label="Adventure planning guides" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -103,7 +106,7 @@ export function ExpeditionRouteV2() {
         title={`${expedition.name.split(' — ')[0]} by ${label.toLowerCase()}`}
         text={intro}
         actions={<><Btn to={wa}>Ask on WhatsApp</Btn><Btn to={BOOKING_URL} kind="outline">Check availability</Btn></>}
-        media={<SceneArt name={routeScene(expedition.slug)} eager className="aspect-[4/3] rounded-[28px]" />}
+        media={<PaintedCover photo={coverKey(`/expeditions/${type}/${expedition.slug}`, reviewedPhoto(`exp-${expedition.slug}`))} scene={routeScene(expedition.slug)} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[4/3] rounded-[28px]" />}
       />
 
       {highAltitude && (

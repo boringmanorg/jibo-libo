@@ -18,7 +18,7 @@ export default function HostelSafetyV2() {
   return (
     <PageShell cta={{ title: 'A question before you arrive?', sub: 'Speak with the XTSY desk about your stay.' }}>
       <section className={`${PAD} relative grid items-center gap-10 overflow-hidden bg-xt-ink py-16 text-xt-paper lg:grid-cols-2 lg:gap-14 lg:py-20`}>
-        <PageCover className="order-2" />
+        <PageCover figureClassName="order-2" captionColor="text-white/80" />
         <div className="relative order-1 flex max-w-3xl flex-col gap-5">
           <div className="xt-eyebrow text-[15px] text-[#F7C9D1]!">Stay with respect</div>
           <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel<br />Safety & house rules</h1>

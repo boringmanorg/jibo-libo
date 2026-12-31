@@ -6,6 +6,9 @@ import { getAllTours, mergeItinerary } from '@/data/travelData';
 import { SIGNATURE_PACKAGES, signaturePackageToTourPackage } from '@/data/signaturePackages';
 import { packageScene, tourScene } from '@/data/tourScenes';
 import { photosByDay } from '@/data/tourRealPhotos';
+import { coverKey, PAINTED, paintedOriginal, WIDE_PAINTED } from '@/data/paintedCovers';
+import { COVER_PHOTO } from '@/data/coverPhotos';
+import { creditFor } from '@/data/photoCredits';
 import { pageScene } from '@/data/tourScenes';
 import { placeScene } from '@/data/placeScenes';
 import { guideScene } from '@/data/guideScenes';
@@ -69,8 +72,9 @@ describe('January 2027 look', () => {
       const data = programmaticPayload(slug);
       if (data.status !== 'ok') { expect(pageScene(p) ?? (slug === 'meghalaya-photo-gallery' ? 'gallery' : null), p).toBeTruthy(); continue; }
       expect(scenes, p).toContain(data.cover);
-      expect(data.head.preloadImage, p).toContain('/img/art/');
-      if (/hospital|neigrihms-/.test(slug)) expect(guideScene(slug)).toBe('desk');
+      expect(data.head.preloadImage, p).toContain(data.painted ? `/img/cover/${data.painted}` : '/img/art/');
+      // Patient pages never show a picture standing in for the hospital.
+      if (/neigrihms-/.test(slug)) expect(data.painted).toBe('hero-shillong');
       if (!/kerala|india|getaway|bangalore|chennai|coimbatore/.test(slug)) expect(data.cover, p).not.toMatch(/houseboat|munnar|gopuram|train|desert|ghats/);
     }
   });
@@ -80,5 +84,23 @@ describe('January 2027 look', () => {
       expect(src).toContain('<Photo');
       expect(src).not.toContain('<SceneArt');
     }
+  });
+  it('every painted cover has its files, a description and a real original', () => {
+    for (const [key, [, shows]] of Object.entries(PAINTED)) {
+      for (const f of [`/img/cover/${key}-480.avif`, `/img/cover/${key}-736.avif`, `/img/cover/${key}-960.avif`, `/img/cover/${key}-640.webp`, paintedOriginal(key)]) expect(existsSync(`${ROOT}public${f}`), f).toBe(true);
+      expect(shows.length, key).toBeGreaterThan(4);
+      // The old "Voyage by XTSY" library photos and the gate photo are never used.
+      expect(key).not.toMatch(/^xtsyvoyage|property-images-8$/);
+      if (!paintedOriginal(key).startsWith('/img/o/')) expect(creditFor(paintedOriginal(key)), `${key} credit`).toBeTruthy();
+    }
+    for (const [name, [from, widths, w]] of Object.entries(WIDE_PAINTED)) {
+      expect(PAINTED[from], name).toBeTruthy();
+      for (const f of [...widths.map((x) => `${name}-${x}.avif`), `${name}-${w}.webp`]) expect(existsSync(`${ROOT}public/img/cover/${f}`), f).toBe(true);
+    }
+    for (const [path, key] of Object.entries(COVER_PHOTO)) if (key) expect(PAINTED[key], path).toBeTruthy();
+  });
+  it('an attraction without a photo of its own keeps its drawing', () => {
+    expect(coverKey('/destinations/meghalaya/shillong/sweet-falls', null)).toBeNull();
+    expect(coverKey('/destinations/meghalaya/cherrapunji/nohkalikai-falls', '/img/pl/vx-nohkalikai-1280.webp')).toBe('vx-nohkalikai');
   });
 });

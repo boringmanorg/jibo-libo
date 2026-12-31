@@ -40,7 +40,7 @@ export default function WomenSafeV2() {
           title="Travel safe. Travel bold."
           text="Women-only dorm and spaces, female staff on call, and a community of women exploring the Northeast together."
           actions={<><Btn to={BOOKING_URL} kind="light">Book the female dorm · {price}</Btn><Btn to={waLink()} kind="outline-light">Speak to our team</Btn></>}
-          media={<PageCover />}
+          media={<PageCover captionColor="text-white/80" />}
         />
 
         <section className={`${PAD} grid gap-6 py-16 md:grid-cols-2 lg:py-24`}>

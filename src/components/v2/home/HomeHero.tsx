@@ -1,5 +1,5 @@
 /**
- * Homepage hero (v2): the hostel's illustrated front with one booking button (ZimmerStack, owner 3 Dec
+ * Homepage hero (v2): the hostel's painted front with one booking button (ZimmerStack, owner 3 Dec
  * 2026: no date search on the homepage) and the pet-friendly promo.
  */
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
@@ -7,7 +7,7 @@ import { LISTING_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
 import { useComponentTracking } from '@/hooks/useComponentTracking';
 import { BOOKING_URL } from '@/data/booking';
-import { PHONE_COVER_SIZES, sceneAlt, sceneAvifSet, sceneSrc } from '../SceneArt';
+import { HOME_COVER_SIZES, WIDE_PAINTED, paintedAvifSet } from '@/data/paintedCovers';
 
 function PeekingCat() {
   return (
@@ -33,13 +33,13 @@ export default function HomeHero() {
   const { trackCTA } = useComponentTracking({ section: 'hero_v2' });
   return (
     <>
-      {/* The hostel's real front, illustrated: bamboo tunnel left, hut with the lit XTSY sign right (owner, 31 Dec 2026).
-          Wide screens put the text in the mist beside it; below 1024px the picture sits under the text, so the sign is never covered. */}
-      <section className="relative isolate overflow-hidden bg-[#C3DADA] text-xt-ink lg:h-[clamp(600px,52vw,880px)]">
+      {/* The hostel's real front, painted from our own photo: bamboo tunnel on the left, hut with the lit XTSY sign on the
+          right (owner, 31 Dec 2026). Wide screens put the text in the mist beside it, so nothing covers the entrance. */}
+      <section className="relative isolate overflow-hidden bg-[#D5DEDF] text-xt-ink lg:h-[clamp(560px,48vw,860px)]">
         <div className="px-5 pb-9 pt-10 sm:px-8 sm:pt-14 lg:px-14">
-          <div className="lg:max-w-[clamp(430px,44vw,700px)]">
+          <div className="lg:max-w-[clamp(400px,37vw,640px)]">
             <p className="m-0 mb-3 text-[15px] font-bold sm:text-[16px]">Best hostel in Shillong, New Shillong Township</p>
-            <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] lg:text-[clamp(64px,6.4vw,104px)]">XTSY Travellers Hostel</h1>
+            <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] lg:text-[clamp(60px,6vw,104px)]">XTSY Travellers Hostel</h1>
             <p className="m-0 mt-4 max-w-[540px] text-[17px] font-semibold leading-normal sm:text-[19px]">Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Experience by XTSY ₹5,400 a night.</p>
             <div className="mt-5 flex flex-wrap gap-3">
               <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
@@ -47,12 +47,9 @@ export default function HomeHero() {
             </div>
           </div>
         </div>
-        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 -z-10 hidden w-[52%] bg-linear-to-r from-[#CFE0DE]/90 via-[#CFE0DE]/55 to-transparent [mask-image:linear-gradient(to_bottom,#000_45%,transparent_66%)] lg:block" />
-        <picture className="block lg:contents">
-          <source media="(max-width: 1023px)" type="image/avif" srcSet={sceneAvifSet('hostel-front-phone')} sizes={PHONE_COVER_SIZES} />
-          <source media="(max-width: 1023px)" srcSet={sceneSrc('hostel-front-phone')} />
-          <source type="image/avif" srcSet={sceneAvifSet('hostel-front')} sizes="100vw" />
-          <img src={sceneSrc('hostel-front')} width={1600} height={911} alt={sceneAlt('hostel-front')} className="block aspect-[4/3] h-auto w-full object-cover lg:absolute lg:inset-0 lg:-z-20 lg:aspect-auto lg:h-full" style={{ objectPosition: '100% 100%' }} fetchPriority="high" decoding="async" />
+        <picture className="block lg:absolute lg:inset-y-0 lg:right-0 lg:-z-10 lg:w-[62%]">
+          <source type="image/avif" srcSet={paintedAvifSet('hostel-wide', WIDE_PAINTED['hostel-wide'][1])} sizes={HOME_COVER_SIZES} />
+          <img src="/img/cover/hostel-wide-1280.webp" width={1280} height={975} alt={WIDE_PAINTED['hostel-wide'][4]} fetchPriority="high" className="block aspect-[4/3] h-auto w-full object-cover lg:aspect-auto lg:h-full lg:object-left lg:[mask-image:linear-gradient(to_right,transparent,#000_16%)]" />
         </picture>
       </section>
       <div className="flex justify-center bg-white px-5 py-4 sm:px-8 lg:px-14">

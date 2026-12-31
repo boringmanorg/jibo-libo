@@ -22,7 +22,7 @@ export default function WeddingPlacePage({ slug }: { slug: WeddingPlace['slug'] 
     <>
       <Helmet><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>
       <PageShell bar={{ label: 'Get a quote', to: weddingWa(p.place), note: `${p.place} wedding` }} cta={{ title: 'Let’s write yours.', sub: 'Share your dates and guest count on WhatsApp and we’ll send a first plan.' }}>
-        <WeddingHero scene={p.scene} concept={`${p.place} wedding, Meghalaya`} title={p.concept} text={p.answer}>
+        <WeddingHero painting={p.painting} concept={`${p.place} wedding, Meghalaya`} title={p.concept} text={p.answer}>
           <Btn to="#enquire">Plan your wedding</Btn><Btn to={weddingWa(p.place)} kind="outline-light">WhatsApp us</Btn>
         </WeddingHero>
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Meghalaya weddings', to: WEDDING_HUB }, { label: p.place }]} />

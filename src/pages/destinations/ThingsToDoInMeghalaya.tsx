@@ -1,4 +1,4 @@
-import { SceneArt } from '@/components/v2/SceneArt';
+import { PaintedWide, WideCredit } from '@/components/v2/PaintedCover';
 import { guidePath } from '@/lib/guidePath';
 import { destinationPath } from '@/data/neTaxonomy';
 import { useState } from 'react';
@@ -101,7 +101,8 @@ const ThingsToDoInMeghalaya = () => {
         <section className="relative py-16 md:py-24 overflow-hidden">
           {/* Hero background image */}
           <div className="absolute inset-0">
-            <SceneArt name="journey" eager sizes="100vw" className="h-full w-full" />
+            <PaintedWide name="laitlum-wide" className="h-full w-full" />
+            <WideCredit name="laitlum-wide" className="absolute bottom-2 right-4 z-10" />
             <div className="absolute inset-0 bg-[#1F2230]/70 md:bg-transparent md:bg-gradient-to-r md:from-[#1F2230]/95 md:via-[#1F2230]/75 md:to-[#1F2230]/10" />
           </div>
           <div className="relative container mx-auto px-4 max-w-5xl">

@@ -188,7 +188,7 @@ export function Marquee({ words, className, markFill = '#BD2E30' }: { words: str
 }
 
 /** "Photo: name on Pexels" / "Photo: name, CC BY-SA 4.0, via Wikimedia Commons" / "Photo: Voyage by XTSY". */
-export function PhotoCaption({ src, className, color = 'text-xt-mute' }: { src?: string; className?: string; /** Text colour class. */ color?: string }) {
+export function PhotoCaption({ src, className, color = 'text-xt-mute', prefix = 'Photo:' }: { src?: string; /** Words before the name. */ prefix?: string; className?: string; /** Text colour class. */ color?: string }) {
   const c = creditFor(src);
   if (!c) return null;
   const a = (href: string | undefined, text: string) => href
@@ -196,7 +196,7 @@ export function PhotoCaption({ src, className, color = 'text-xt-mute' }: { src?:
     : <>{text}</>;
   return (
     <p className={cn('m-0 text-[12px] leading-snug', color, className)}>
-      Photo: {a(c.byUrl, c.by)}
+      {prefix} {a(c.byUrl, c.by)}
       {c.license && <>, {a(c.licenseUrl, c.license)}</>}
       {c.source && <>{c.source === 'Pexels' ? ' on ' : ', via '}{a(c.sourceUrl, c.source)}</>}
     </p>

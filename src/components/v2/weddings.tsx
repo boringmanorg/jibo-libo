@@ -1,5 +1,7 @@
 /** Shared sections for the destination wedding pages. */
-import { SceneArt, type SceneName } from './SceneArt';
+import { SceneArt } from './SceneArt';
+import { PaintedWide, WideCredit } from './PaintedCover';
+import type { WideName } from '@/data/paintedCovers';
 import type { ReactNode } from 'react';
 import { Link } from '@/lib/router-compat';
 import { cn } from '@/lib/utils';
@@ -11,16 +13,17 @@ import { Photo, waLink } from './primitives';
 
 export const weddingWa = (place = 'Meghalaya') => waLink(`Hi XTSY! We are planning a wedding in ${place}. Dates: … Guests: …`, 'weddings');
 
-/** Full-width illustration with the page's promise on it. */
-export function WeddingHero({ scene, concept, title, text, children }: { scene: SceneName; concept: string; title: string; text: string; children: ReactNode }) {
+/** Full-width painting with the page's promise on it. */
+export function WeddingHero({ painting, concept, title, text, children }: { painting: WideName; concept: string; title: string; text: string; children: ReactNode }) {
   return (
     <section className="bg-xt-ink text-xt-paper">
-      <SceneArt name={scene} eager sizes="100vw" position="50% 72%" className="h-[300px] sm:h-[420px] lg:h-[560px]" />
+      <PaintedWide name={painting} position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" />
       <div className={cn(PAD, 'flex flex-col gap-5 py-10 sm:py-14')}>
         <p className="xt-in m-0 text-[18px] font-bold sm:text-[22px]">{concept}</p>
         <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{title}</h1>
         <p data-quick-answer className="xt-in xt-d2 m-0 max-w-[640px] text-[17px] leading-relaxed sm:text-[20px]">{text}</p>
         <div className="xt-in xt-d3 flex flex-wrap gap-3">{children}</div>
+        <WideCredit name={painting} />
       </div>
     </section>
   );
