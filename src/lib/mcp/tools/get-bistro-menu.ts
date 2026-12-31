@@ -1,17 +1,18 @@
 import { defineTool } from "@lovable.dev/mcp-js";
 import { z } from "zod";
-import { menuSections } from "../../../data/tabBistroMenu";
+import { DIET_LABEL, menuSections, SERVING_LABEL } from "../../../data/tabBistroMenu";
+import { BISTRO_HOURS_SENTENCE } from "../../../data/tabBistroHours";
 
 export default defineTool({
   name: "get_bistro_menu",
   title: "Get TAB Bistro menu",
   description:
-    "Get the TAB Bistro by XTSY menu (Shillong) — beverages, food, fusion dishes and more, with INR prices. Optionally filter to one menu section.",
+    "Get the TAB Bistro by XTSY menu (Shillong) — breakfast, sandwiches, coffee, South Indian, Indian, biryani, Chinese, tandoori, pasta and desserts, with INR prices, veg / egg / non-veg markers and serving times. Optionally filter to one menu section.",
   inputSchema: {
     section: z
       .string()
       .optional()
-      .describe("Optional section id or label to filter, e.g. 'beverages'."),
+      .describe("Optional section id or label to filter, e.g. 'breakfast' or 'tandoori'."),
   },
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: ({ section }) => {
@@ -35,15 +36,15 @@ export default defineTool({
           .map(
             (c) =>
               `  ${c.title}:\n` +
-              c.items.map((it) => `    - ${it.name} — ${it.price}`).join("\n"),
+              c.items.map((it) => `    - ${it.name} — ${it.price} (${DIET_LABEL[it.diet]})`).join("\n"),
           )
           .join("\n");
-        return `${s.label}\n${cats}`;
+        return `${s.label} (${SERVING_LABEL[s.serving]}${s.note ? `; ${s.note}` : ""})\n${cats}`;
       })
       .join("\n\n");
 
     return {
-      content: [{ type: "text", text: `TAB Bistro by XTSY menu:\n\n${text}` }],
+      content: [{ type: "text", text: `TAB Bistro by XTSY menu. ${BISTRO_HOURS_SENTENCE}\n\n${text}` }],
       structuredContent: JSON.parse(JSON.stringify({ sections })),
     };
   },

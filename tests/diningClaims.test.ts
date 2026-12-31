@@ -28,7 +28,13 @@ const NOT_ON_THE_MENU: [RegExp, string][] = [
   [/\bthai\b/i, 'no Thai dishes'],
   [/khasi (food|dish|plate|special|cuisine)/i, 'Khasi dishes are deliberately not served'],
   [/\bjadoh\b|\bdoh khlieh\b|\btungrymbai\b/i, 'Khasi dishes are deliberately not served'],
-  [/\bfish (curry|fry|and chips|& chips)\b/i, 'no fish — prawns are the only seafood'],
+  [/\bfish (curry|fry|and chips|& chips)\b/i, 'no fish'],
+  // Menu of 1 January 2027 (owner): no prawns, Manchurian, pancakes, mocktails, mandi or combos.
+  [/\bprawns?\b|\bseafood\b/i, 'no prawns or fish'],
+  [/\bmanchurian\b|\bkung pao\b|\bchopsuey\b|\bhoney chilli\b/i, 'left the Chinese section'],
+  [/\bpancakes?\b|\bmojitos?\b|\bmocktails?\b|\boreo\b|\bkitkat\b|\bfruit (bowl|salad)s?\b/i, 'left the breakfast, drinks and dessert sections'],
+  [/\bmandi\b|\bveg biryani\b|\bdum bir/i, 'biryani is egg or chicken, one serving'],
+  [/\brasam\b|\bcurd rice\b|\bghee rice\b|\bmushroom tikka\b|\btandoori chicken\b(?! tikka)|\bcombos?\b/i, 'not on the menu'],
   [/\bidli\b|\bvada\b|\buttapam\b/i, 'not on the South Indian section'],
   [/\bfilter coffee\b/i, 'espresso and cappuccino only'],
   [/\bcold brew\b/i, 'no cold brew'],
@@ -126,13 +132,13 @@ describe('dining pages never advertise food TAB Bistro does not serve', () => {
 
   it('restaurant pages quote the Bistro hours from the single source of truth', async () => {
     const { BISTRO_BREAKFAST }: any = await import('../src/data/tabBistroHours');
-    const stale = ['9 AM', '9:00 AM', '11:45 AM', '4:30 PM', '16:30'];
+    const stale = ['9 AM', '9:00 AM', '11:45 AM', '8:45 AM–12', 'to 12 PM', '5–11 PM', '5 PM – 11'];
     const offenders: string[] = [];
     for (const page of await allRestaurantPages()) {
       const text = JSON.stringify([page.metaDescription, page.intro, page.sections, page.faqs, page.quickAnswer]);
       if (stale.some((t) => text.includes(t))) offenders.push(page.slug);
     }
-    expect(BISTRO_BREAKFAST.label).toBe('8:45 AM – 12 PM');
+    expect(BISTRO_BREAKFAST.label).toBe('8:45 – 11:30 AM');
     expect(offenders).toEqual([]);
   });
 });

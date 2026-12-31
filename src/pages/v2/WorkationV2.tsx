@@ -9,11 +9,13 @@ import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, PriceCards, StatRow, FaqList, PAD } from '@/components/v2/blocks';
 import { Photo, LiveDot, waLink } from '@/components/v2/primitives';
 import { menuSections } from '@/data/tabBistroMenu';
+import { BistroArt } from '@/components/v2/bistro/BistroArt';
+import { DietMark } from '@/components/v2/bistro/BistroMenu';
 import { BISTRO_BREAKFAST } from '@/data/tabBistroHours';
 
 const rupee = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 /** The TAB Bistro breakfast menu, straight from the menu data so prices never drift. */
-const BREAKFAST_MENU = menuSections.find((s) => s.id === 'breakfast')?.categories ?? [];
+const BREAKFAST_MENU = menuSections.filter((s) => s.serving === 'morning').flatMap((s) => s.categories);
 
 const FAQS = [
   { q: 'What is the internet like?', a: 'Stable business internet across the property. Power backup covers the restaurant area only, so work from TAB Bistro during a power cut.' },
@@ -66,6 +68,9 @@ export default function WorkationV2() {
           <p className="m-0 mb-8 max-w-[720px] text-[17px] leading-relaxed text-xt-mute">
             Weekly and monthly plans include breakfast every morning at TAB Bistro, served {BISTRO_BREAKFAST.label}. You choose from the bistro’s breakfast menu; the prices shown are its menu prices. The quarterly plan is room only, and breakfast there is ordered from the same menu.
           </p>
+          <div className="mb-8 flex flex-wrap items-center justify-center gap-6 rounded-[28px] lg:justify-between bg-[#FFC21A] px-6 py-5 sm:px-10">
+            {(['dosa', 'masala-omelette', 'aloo-paratha', 'sandwiches', 'maggi'] as const).map((n) => <BistroArt key={n} name={n} sizes="170px" className="h-[96px] w-auto object-contain sm:h-[130px]" />)}
+          </div>
           <div className="grid gap-6 md:grid-cols-2">
             {BREAKFAST_MENU.map((c) => (
               <div key={c.title} className="rounded-[28px] bg-white p-7 sm:p-8">
@@ -73,7 +78,7 @@ export default function WorkationV2() {
                 <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
                   {c.items.map((i) => (
                     <li key={i.name} className="flex items-baseline justify-between gap-4 text-[16px]">
-                      <span>{i.name}</span>
+                      <span className="flex items-start gap-2"><DietMark diet={i.diet} />{i.name}</span>
                       <span className="shrink-0 font-bold tabular-nums">{i.price}</span>
                     </li>
                   ))}

@@ -1,32 +1,31 @@
 /**
- * /tab-bistro — TAB Bistro by XTSY (redesign) with the full official menu.
+ * /tab-bistro — TAB Bistro by XTSY, in the look of the printed menu (January 2027): its cover, its
+ * illustrations and the full menu with veg, egg and non-veg marks.
  */
-import { useState } from 'react';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
 import { Link } from '@/lib/router-compat';
-import { menuSections } from '@/data/tabBistroMenu';
 import { TAB_BISTRO_FAQ_SCHEMA } from '@/data/tabBistroFaqs';
 import { useRestaurantReviews } from '@/hooks/useRestaurantReviews';
 import { featuredBistroReviews } from '@/data/featuredGoogleReviews';
 import { buildMenuSchema } from '@/data/tabBistroSchema';
 import { IMG, first } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, PAD } from '@/components/v2/blocks';
-import { Photo, Marquee, Eyebrow, waLink, PhotoCaption } from '@/components/v2/primitives';
+import { Photo, Marquee, Eyebrow, waLink } from '@/components/v2/primitives';
 import { TableBookingForm } from '@/components/v2/TableBookingForm';
 import { DineInOffer } from '@/components/v2/DineInOffer';
 import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
 import { LiveTables } from '@/components/v2/LiveTables';
-import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_HOURS_SENTENCE, BISTRO_LUNCH_DETAILS } from '@/data/tabBistroHours';
+import { BISTRO_BREAKFAST, BISTRO_BREAKFAST_LAST_ORDER, BISTRO_EVENING, BISTRO_HOURS_SENTENCE, BISTRO_HOURS_SHORT, BISTRO_LAST_ORDER, BISTRO_LUNCH_DETAILS } from '@/data/tabBistroHours';
+import { BistroArt } from '@/components/v2/bistro/BistroArt';
+import { BistroMenu } from '@/components/v2/bistro/BistroMenu';
 import { BOOKING_URL } from '@/data/booking';
 
 const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=TAB+Bistro+by+XTSY+Mawdiangdiang+New+Shillong+Township';
 
 export default function BistroV2() {
   const { reviews } = useRestaurantReviews();
-  const [section, setSection] = useState(menuSections[0]?.id ?? '');
-  const current = menuSections.find((s) => s.id === section) ?? menuSections[0];
   // One Restaurant entity only: the route head's RESTAURANT_SCHEMA (siteSchemas.ts). A second block here
   // used to repeat it with hostel-stay reviews, which do not describe the restaurant.
   // Best Google reviews pin first; approved diner reviews fill the rest.
@@ -50,82 +49,51 @@ export default function BistroV2() {
       <SEOHead
         structuredDataOnly
         title="TAB Bistro New Shillong: Tandoor, Biryani & Indo-Chinese"
-        description="Browse TAB Bistro’s menu in New Shillong Township: tandoor, biryani and Indo-Chinese. Request a breakfast or dinner table; lunch by confirmed preorder only."
+        description="Browse TAB Bistro’s menu in New Shillong Township: breakfast, sandwiches, biryani, tandoori and Indo-Chinese. Request a breakfast or dinner table; lunch by confirmed preorder only."
         canonicalUrl="https://xtsy.one/tab-bistro"
       />
       <Helmet>
         <script type="application/ld+json">{JSON.stringify(TAB_BISTRO_FAQ_SCHEMA)}</script>
         <script type="application/ld+json">{JSON.stringify(buildMenuSchema())}</script>
       </Helmet>
-      <PageShell bar={{ label: 'Book a table', to: '#book-a-table', note: `${DINE_IN_DISCOUNT}% off dine-in · Breakfast 8:45 AM–12 PM · Dinner 5–11 PM` }} cta={{ title: 'Hungry? Dinner runs till 11 PM.', sub: 'Book a table online or order on WhatsApp. Staying at XTSY? Breakfast is a short walk away.', bookTo: BOOKING_URL, bookLabel: 'Stay at XTSY' }}>
+      <PageShell bar={{ label: 'Book a table', to: '#book-a-table', note: `${DINE_IN_DISCOUNT}% off dine-in · ${BISTRO_HOURS_SHORT}` }} cta={{ title: 'Hungry? Dinner runs till 11 PM.', sub: 'Book a table online or order on WhatsApp. Staying at XTSY? Breakfast is a short walk away.', bookTo: BOOKING_URL, bookLabel: 'Stay at XTSY' }}>
         <PageHero
           size="md"
-          bg="#2F4A3F"
-          fg="#EAF0EA"
-          muted="#C8D6CC"
-          eyebrowColor="#F2B8C2"
-          eyebrow="TAB Bistro by XTSY · New Shillong Township"
-           title="TAB Bistro by XTSY"
+          bg="#F7E2B5"
+          fg="#2B1608"
+          muted="#4A3322"
+          eyebrowColor="#A31F28"
+          eyebrow="Flavour. Food. Fusion."
+          title="TAB Bistro by XTSY"
           text={
             <>
-              <p className="m-0">Looking for restaurants in Shillong? TAB Bistro by XTSY brings North Indian, tandoor, Indo-Chinese, biryani, South Indian and pasta to forest dining in New Shillong Township. Browse the menu and request a table for breakfast or dinner.</p>
-              <p className="m-0 mt-5 flex items-center gap-2.5 text-[16px] font-bold text-[#EAF0EA]">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
-                {BISTRO_HOURS_SENTENCE}
-              </p>
+              <p className="m-0">Looking for restaurants in Shillong? TAB Bistro by XTSY is in the pines of New Shillong Township: dosa, parathas, sandwiches and Maggi in the morning; South Indian, Indian, biryani, Chinese, tandoori and pasta in the evening; coffee and shakes in both.</p>
+              <dl className="m-0 mt-6 grid grid-cols-1 gap-x-6 gap-y-3 text-[16px] text-[#2B1608] sm:grid-cols-3">
+                {[
+                  ['Breakfast', BISTRO_BREAKFAST.label, `Last order ${BISTRO_BREAKFAST_LAST_ORDER.label}`],
+                  ['Lunch', 'By pre-order only', ''],
+                  ['Dinner', BISTRO_EVENING.label, `Last order ${BISTRO_LAST_ORDER.label}`],
+                ].map(([name, time, last]) => (
+                  <div key={name} className="border-l-4 border-[#B3262E] pl-3">
+                    <dt className="font-display text-[22px] leading-none tracking-[0.03em] text-[#A31F28]">{name}</dt>
+                    <dd className="m-0 mt-1 font-extrabold leading-snug">{time}{last && <span className="block text-[14px] font-semibold">{last}</span>}</dd>
+                  </div>
+                ))}
+              </dl>
             </>
           }
-          actions={<><Btn to="#book-a-table">Book a table</Btn><Btn to="#menu" kind="outline-light">View the menu</Btn><Btn to={reserve} kind="outline-light">WhatsApp us</Btn></>}
-          media={
-            <div className="relative">
-              <Photo src={first(IMG.bistro)} alt="TAB Bistro by XTSY" eager tone="sand" className="aspect-[628/600] rounded-[32px]" />
-              <div className="xt-float absolute right-6 top-6 rounded-xl bg-xt-ink px-4 py-3 font-display text-[18px] tracking-[0.1em] text-xt-paper">Rooftop terrace · café coming soon</div>
-              <PhotoCaption src={first(IMG.bistro)} className="mt-1.5" />
-            </div>
-          }
+          actions={<><Btn to="#book-a-table">Book a table</Btn><Btn to="#menu" kind="outline">View the menu</Btn><Btn to={reserve} kind="outline">WhatsApp us</Btn></>}
+          media={<BistroArt name="menu-cover" eager sizes="(min-width: 1024px) 45vw, 100vw" className="mx-auto h-auto w-full max-w-[620px] rounded-[32px]" />}
         />
-        <Marquee className="bg-xt-cream text-xt-pine" markFill="#A12444" words={['North Indian', 'Tandoor', 'Indo-Chinese', 'Biryani', 'South Indian', 'Pasta', 'Breakfast', 'All-day café']} />
+        <Marquee className="bg-[#B3262E] text-[#FFFDF6]" markFill="#FFC21A" words={['Breakfast', 'Sandwiches', 'Coffee & shakes', 'South Indian', 'Indian', 'Biryani', 'Chinese', 'Tandoori', 'Pasta']} />
         <div className={`${PAD} pt-10`}><DineInOffer /></div>
 
-        <Section id="menu">
-          <H2 eyebrow="The menu">What’s cooking</H2>
-          <div role="tablist" aria-label="Menu sections" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
-            {menuSections.map((s) => (
-              <button
-                key={s.id}
-                role="tab"
-                aria-selected={s.id === section}
-                onClick={() => setSection(s.id)}
-                className={`xt-chip h-11 shrink-0 rounded-full border-[1.5px] px-5 text-[15px] font-bold ${s.id === section ? 'border-xt-pine bg-xt-pine text-[#EAF0EA]' : 'border-xt-stone bg-transparent text-xt-ink'}`}
-              >
-                {s.label}
-              </button>
-            ))}
-          </div>
-          {/* Every section is in the HTML so search engines and AI assistants can read the whole menu;
-              the tabs only choose which one is visible. */}
-          {menuSections.map((sec) => (
-            <div key={sec.id} role="tabpanel" aria-label={sec.label} hidden={sec.id !== current?.id} className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-              {sec.categories.map((c, i) => (
-                <div key={c.title} className="xt-pop flex flex-col gap-3 rounded-3xl bg-white p-7" style={{ animationDelay: `${i * 0.05}s` }}>
-                  <h3 className="m-0 text-[20px] font-extrabold">{c.title}</h3>
-                  <ul className="m-0 flex list-none flex-col gap-2 p-0">
-                    {c.items.map((it) => (
-                      <li key={it.name} className="flex items-baseline justify-between gap-3 border-b border-dashed border-xt-line pb-2 text-[15px] last:border-0">
-                        <span>{it.name}</span>
-                        <span className="whitespace-nowrap font-extrabold text-xt-crimson">{it.price}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  {c.note && <p className="m-0 text-[13px] text-xt-mute">{c.note}</p>}
-                </div>
-              ))}
-            </div>
-          ))}
-          <p className="m-0 text-[13px] text-xt-mute">Prices in INR from the official TAB Bistro menu.</p>
+        <Section id="menu" className="mt-10 bg-[#F7E2B5]">
+          <H2>The menu</H2>
+          <BistroMenu />
         </Section>
 
-        <Section id="book-a-table" className="scroll-mt-24 pt-0">
+        <Section id="book-a-table" className="scroll-mt-24">
           <LiveTables />
           <TableBookingForm />
         </Section>
@@ -134,16 +102,19 @@ export default function BistroV2() {
           <H2 eyebrow="Restaurants in Shillong">Plan a meal at TAB Bistro</H2>
           <div className="grid gap-8 md:grid-cols-3">
             <div className="flex flex-col gap-3">
+              <BistroArt name="puri-sabji" decorative sizes="180px" className="h-[150px] w-auto self-start object-contain" />
               <h3 className="m-0 text-[22px] font-extrabold">Breakfast in New Shillong</h3>
-              <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Breakfast is served daily from {BISTRO_BREAKFAST.label}. View the menu above and send your date, time and group size through the table form.</p>
+              <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Breakfast is served daily, {BISTRO_BREAKFAST.label}, last order {BISTRO_BREAKFAST_LAST_ORDER.label}. Dosa, parathas, omelettes, sandwiches and Maggi are made in this window only. View the menu above and send your date, time and group size through the table form.</p>
               <Btn to="#menu" kind="outline">Browse the menu</Btn>
             </div>
             <div className="flex flex-col gap-3">
+              <BistroArt name="tikka-plate" decorative sizes="180px" className="h-[150px] w-auto self-start object-contain" />
               <h3 className="m-0 text-[22px] font-extrabold">Evening &amp; dinner</h3>
-              <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Join us from {BISTRO_EVENING.label} for multi-cuisine dining among the pines. Table requests go to the team on WhatsApp for confirmation.</p>
+              <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Join us {BISTRO_EVENING.label} for biryani, curries, Chinese, pasta and tandoori among the pines, last order {BISTRO_LAST_ORDER.label}. Table requests go to the team on WhatsApp for confirmation.</p>
               <Btn to="#book-a-table" kind="outline">Book a table</Btn>
             </div>
             <div className="flex flex-col gap-3">
+              <BistroArt name="south-indian" decorative sizes="180px" className="h-[150px] w-auto self-start object-contain" />
               <h3 className="m-0 text-[22px] font-extrabold">Lunch — preorder only</h3>
               <p className="m-0 text-[16px] leading-relaxed text-xt-mute">{BISTRO_LUNCH_DETAILS} Choose “Lunch — preorder only” in the form and share your order; the team confirms availability and price on WhatsApp.</p>
               <Btn to="#book-a-table" kind="outline">Request a lunch preorder</Btn>
@@ -153,31 +124,37 @@ export default function BistroV2() {
         </Section>
 
 
-        <section className={`${PAD} grid gap-6 pb-20 md:grid-cols-3`}>
-          {[
-            { t: 'In the pines', d: 'Tables among the trees of New Shillong, a few steps from the hostel.' },
-            { t: 'Laptop-friendly', d: 'Wi-Fi and plugs for remote workers, from breakfast to dinner.' },
-            { t: 'Rooftop deck soon', d: 'A dining deck with panoramic views is on the way.' },
-          ].map((y) => (
-            <div key={y.t} className="xt-reveal flex flex-col gap-2.5 rounded-3xl bg-xt-cream p-8">
-              <h3 className="xt-display m-0 text-[34px] leading-none">{y.t}</h3>
-              <p className="m-0 text-[16px] leading-normal text-xt-mute">{y.d}</p>
-            </div>
-          ))}
+        <section className={`${PAD} grid items-stretch gap-6 pb-20 lg:grid-cols-2`}>
+          <Photo src={first(IMG.bistro)} alt="TAB Bistro by XTSY" tone="sand" className="min-h-[320px] rounded-[32px]" />
+          <ul className="m-0 flex list-none flex-col justify-center gap-6 rounded-[32px] bg-[#0B5A34] p-8 text-[#FFFDF6] sm:p-10">
+            {[
+              { t: 'In the pines', d: 'Tables among the trees of New Shillong, a few steps from the hostel.', a: 'latte' as const },
+              { t: 'Laptop-friendly', d: 'Wi-Fi and plugs for remote workers during breakfast and dinner service.', a: 'cold-coffee' as const },
+              { t: 'Rooftop deck soon', d: 'A dining deck with panoramic views is on the way.', a: 'fresh-lime' as const },
+            ].map((y) => (
+              <li key={y.t} className="flex items-center gap-5">
+                <BistroArt name={y.a} decorative sizes="96px" className="h-auto w-[84px] shrink-0" />
+                <div>
+                  <h3 className="xt-display m-0 text-[32px] font-normal leading-none">{y.t}</h3>
+                  <p className="m-0 mt-1.5 text-[16px] leading-normal text-[#DCEBDF]">{y.d}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <section className={`${PAD} pb-20`}>
-          <div className="grid items-center gap-10 rounded-[32px] bg-xt-ink p-8 text-xt-paper sm:p-14 lg:grid-cols-2">
+          <div className="grid items-center gap-10 rounded-[32px] bg-[#24120D] p-8 text-xt-paper sm:p-14 lg:grid-cols-2">
             <div className="xt-reveal flex flex-col gap-4">
               <Eyebrow light>Catering &amp; events</Eyebrow>
               <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">Weddings, offices and big birthdays</h2>
-              <p className="m-0 text-[17px] leading-relaxed text-xt-fog">Custom menus cooked by the TAB kitchen and served wherever you need us.</p>
+              <p className="m-0 text-[17px] leading-relaxed text-xt-fog">Custom menus cooked by the TAB Bistro kitchen and served wherever you need us.</p>
               <div className="flex flex-wrap gap-3">
                 <Btn to="/tab-bistro/catering">Plan an event</Btn>
                 <Btn to="/tours/destination-wedding-shillong" kind="outline-light">Wedding catering</Btn>
               </div>
             </div>
-            <Photo src={IMG.bistro[1] ?? first(IMG.bistro)} alt="TAB Bistro dining" tone="crimson" className="xt-reveal aspect-[560/380] rounded-3xl" />
+            <BistroArt name="catering-spread" sizes="(min-width: 1024px) 45vw, 90vw" className="xt-reveal h-auto w-full" />
           </div>
         </section>
 

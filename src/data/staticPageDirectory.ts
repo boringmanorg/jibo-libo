@@ -242,7 +242,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/tab-bistro",
     "title": "Restaurant in New Shillong: Tandoor, Biryani & Indo-Chinese",
-    "description": `TAB Bistro, New Shillong: tandoor, dum biryani & Indo-Chinese. ${BISTRO_HOURS_META}`
+    "description": `TAB Bistro, New Shillong: tandoor, biryani & Indo-Chinese. ${BISTRO_HOURS_META}`
   },
   {
     "path": "/about/terms-of-service",

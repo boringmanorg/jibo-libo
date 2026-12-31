@@ -26,6 +26,7 @@ import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { QuickFactsBar, TransitTable, RouteCalculator } from '@/components/v2/GuideTransit';
 import { BOOKING_URL } from '@/data/booking';
 import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
+import { BistroStrip } from '@/components/v2/bistro/BistroStrip';
 import { DineInOffer } from '@/components/v2/DineInOffer';
 
 const NE_STATES = [
@@ -101,7 +102,7 @@ export default function ProgrammaticV2() {
         </header>
 
         {transit && <div className={`${PAD} pb-6`}><QuickFactsBar t={transit} /></div>}
-        {page.category === 'restaurants' && <div className={`${PAD} pb-8`}><DineInOffer /></div>}
+        {page.category === 'restaurants' && <div className={`${PAD} flex flex-col gap-6 pb-8`}><BistroStrip slug={page.slug} /><DineInOffer /></div>}
 
         <section className={`${PAD} grid gap-6 pb-10 lg:grid-cols-12`}>
           <div className="rounded-[24px] bg-xt-blush p-6 lg:col-span-7">

@@ -149,7 +149,7 @@ const hostelPages: SEOPageData[] = [
       { question: 'Is XTSY a party hostel?', answer: 'XTSY is a social hostel with a vibrant atmosphere. We have a common lounge, bonfire area, and organize social events. However, we maintain quiet hours after 11 PM for guests who want to rest.' },
       { question: 'Can I book a bed in a dormitory?', answer: 'Yes! Individual bed bookings are available in all our dormitories. You can book online or walk in.' },
       { question: 'Is there a female-only dorm?', answer: 'Yes, we have a dedicated 4-bed female-only dormitory with secure lockers and private bathroom.' },
-      { question: 'Do you provide meals?', answer: 'TAB Bistro, our in-house restaurant, serves breakfast, lunch, and dinner. We also have a common kitchen for self-cooking.' },
+      { question: 'Do you provide meals?', answer: 'TAB Bistro, our in-house restaurant, serves breakfast and dinner, with lunch by preorder. We also have a common kitchen for self-cooking.' },
     ],
     ['budget-hostels-shillong', 'shillong-dormitory', 'budget-stay-shillong', 'hostel-near-police-bazar-shillong'],
     ['backpacker hostel shillong', 'hostel in shillong', 'shillong backpacker hostel', 'best hostel shillong for backpackers']

@@ -155,7 +155,7 @@ const institutionPage = (i: Institution): SEOPageData => ({
     {
       heading: `What people from ${i.short} come in for`,
       content:
-        `The menu runs across North Indian gravies and a live tandoor, Indo-Chinese, dum biryani, South Indian ` +
+        `The menu runs across North Indian gravies and a live tandoor, Indo-Chinese, biryani, South Indian ` +
         `breakfast and hand-crafted pasta, so a table of six rarely has to agree on one cuisine. Portions are ` +
         `sized to share and the kitchen is comfortable with large orders given notice.`,
       listItems: i.occasions,
@@ -165,13 +165,13 @@ const institutionPage = (i: Institution): SEOPageData => ({
       content:
         `Everything listed here is on the current menu.`,
       listItems: [
-        'Tandoor — tandoori chicken, chicken tikka, paneer tikka, malai broccoli, tandoori prawns',
-        'North Indian — butter masala, kadhai, lababdar, chicken kosha, dal makhani, fresh naan and kulcha',
-        'Indo-Chinese — Manchurian, Schezwan and Kung Pao, Hakka noodles, fried rice and chopsuey',
-        'XTSY dum biryani — veg, egg and chicken, plus chicken mandi for two or four',
-        'South Indian — masala dosa, egg dosa, Kerala parotta, curd rice, steamed rice with rasam',
-        'Breakfast — poha, omelettes, parathas, puri sabji and pancakes',
-        'Pasta, shakes, mojitos and fresh lemonades',
+        'Tandoor — chicken tikka, paneer tikka, malai broccoli, naan and kulcha, when the tandoor is open',
+        'Indian — paneer butter masala, kadhai paneer, lababdar, chicken kosha, dal makhani, laccha paratha and jeera rice',
+        'Chinese — paneer, mushroom and chicken chilli, Wings and Drums of Heaven, hakka noodles, fried rice and soups',
+        'XTSY biryani — egg ₹260 or chicken ₹300, each serves one',
+        'South Indian — dosa at breakfast; parotta rolls, parotta with gravy and Chicken 65 in the evening',
+        'Breakfast — poha, omelettes, stuffed parathas, puri sabji, sandwiches and Maggi',
+        'Pasta, fries, coffee, milkshakes and fresh lime',
       ],
     },
     {
