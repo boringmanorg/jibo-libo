@@ -3,6 +3,7 @@
  * XTSY brand story and cross-promotions (tours and rentals; different on each step).
  * Copy uses only owner-stated facts and the site's existing tour and rental prices.
  */
+import { SceneArt, type SceneName } from '@/components/v2/SceneArt';
 import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowRight, Images, MapPin, X } from 'lucide-react';
@@ -70,7 +71,7 @@ export function LocationPicker({ onPick }: { onPick: (l: BookLocation) => void }
       <div className="mt-8 grid gap-5 md:grid-cols-2">
         {LOCATIONS.map((l, li) => (
           <button key={l.id} type="button" onClick={() => onPick(l.id)}
-            className="group overflow-hidden rounded-[28px] border border-xt-line bg-[#FBF8F3] text-left transition-shadow hover:shadow-[0_18px_40px_-20px_rgba(31,34,48,.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
+            className="group overflow-hidden rounded-[28px] border border-xt-line bg-[#FFFFFF] text-left transition-shadow hover:shadow-[0_18px_40px_-20px_rgba(31,34,48,.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
             <div className="relative aspect-[16/10] overflow-hidden">
               <SizedImg src={l.photo} alt={`${l.name}, ${l.place}`} sizes="(max-width: 768px) 100vw, 50vw" eager={li === 0} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
               <span className="absolute left-4 top-4 flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-sm font-bold text-xt-ink"><MapPin className="h-4 w-4 text-xt-crimson" aria-hidden />{l.place}</span>
@@ -123,12 +124,12 @@ export function PhotoStrip({ photos }: { photos: { src: string; alt: string }[] 
 }
 
 const FAMILY = [
-  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', img: COVERS.home },
+  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', art: 'hostel-front-phone' as SceneName },
   { name: 'Experience by XTSY', line: 'A glass suite for two on the same property. Sky visibility depends on the weather.', to: '/stays/experience-by-xtsy', img: IMG.suite[0] },
   { name: CAMP.name, line: 'Riverside camping beside the Umngot at Shnonpedeng. Check availability with the XTSY desk on WhatsApp.', to: '/stays/campsite-dawki', img: CAMP_PHOTOS[0]?.src },
   { name: SOHRA.name, line: 'A wood-panelled room for two in Sohra (Cherrapunji). See the rooms and check availability on WhatsApp.', to: '/stays/cherrapunji-homestay', img: SOHRA.photos[1].src },
   { name: 'TAB Bistro by XTSY', line: 'Breakfast from 8:45 AM and dinner from 4:30 PM, on the property and on Zomato and Swiggy.', to: '/tab-bistro', img: '/img/bistro/menu-cover-s.webp' },
-  { name: 'Voyage by XTSY', line: 'Tours across Meghalaya and the Northeast, plus self-drive cars and Royal Enfield rentals.', to: '/tours/meghalaya-tour-packages', img: IMG.nohkalikai },
+  { name: 'Voyage by XTSY', line: 'Tours across Meghalaya and the Northeast, plus self-drive cars and Royal Enfield rentals.', to: '/tours/meghalaya-tour-packages', art: 'journey' as SceneName },
 ];
 
 export function BrandStory() {
@@ -144,10 +145,11 @@ export function BrandStory() {
       </div>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {FAMILY.map((f) => (
-          <Link key={f.name} to={f.to} className="group overflow-hidden rounded-[24px] border border-xt-line bg-[#FBF8F3] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
-            {f.img && <SizedImg src={f.img} alt="" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="aspect-[4/3] w-full object-cover" />}
+          <Link key={f.name} to={f.to} className="group overflow-hidden rounded-[20px] bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
+            {'art' in f && f.art && <SceneArt decorative name={f.art} position="80% 60%" className="aspect-[4/3] w-full" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />}
+            {'img' in f && f.img && <SizedImg src={f.img} alt="" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="aspect-[4/3] w-full object-cover" />}
             <div className="space-y-1.5 p-4">
-              <p className="xt-display text-2xl leading-none text-xt-ink">{f.name}</p>
+              <p className="m-0 text-[19px] font-extrabold leading-tight text-xt-ink">{f.name}</p>
               <p className="text-sm text-xt-mute">{f.line}</p>
             </div>
           </Link>

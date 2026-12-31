@@ -76,9 +76,10 @@ export function PageShell({
   );
 }
 
-type BtnKind = 'primary' | 'dark' | 'outline' | 'light' | 'outline-light';
+type BtnKind = 'primary' | 'white' | 'dark' | 'outline' | 'light' | 'outline-light';
 const BTN: Record<BtnKind, string> = {
   primary: 'bg-xt-crimson text-white hover:text-white',
+  white: 'bg-white text-xt-ink hover:text-xt-ink',
   dark: 'bg-xt-ink text-xt-paper hover:text-xt-paper',
   outline: 'border-[1.5px] border-xt-ink text-xt-ink hover:text-xt-ink',
   light: 'bg-xt-paper text-xt-ink hover:text-xt-ink',
@@ -108,7 +109,7 @@ export function PageHero({
   text,
   actions,
   media,
-  bg = '#EFE6DA',
+  bg = '#DFE8E4',
   fg = '#1F2230',
   muted = '#4F566A',
   eyebrowColor,

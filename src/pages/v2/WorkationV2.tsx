@@ -90,7 +90,7 @@ export default function WorkationV2() {
 
         <section className={`${PAD} grid gap-6 pb-16 md:grid-cols-2`}>
           {[
-            { t: 'The workspace', bg: '#EFE6DA', items: ['Dedicated co-working', 'Mountain-view desks', 'Quiet and team zones', 'Printing and scanning'] },
+            { t: 'The workspace', bg: '#DFE8E4', items: ['Dedicated co-working', 'Mountain-view desks', 'Quiet and team zones', 'Printing and scanning'] },
             { t: 'Life around work', bg: '#E4E7EE', items: ['Daily housekeeping', 'Laundry service', 'Secure lockers', 'Reception from 9 AM to 11:30 PM'] },
           ].map((b) => (
             <div key={b.t} className="xt-reveal flex flex-col gap-5 rounded-[28px] p-8 sm:p-10" style={{ background: b.bg }}>

@@ -20,14 +20,10 @@
   Cache-Control: no-store, max-age=0
 
 # ── Homepage LCP preload ─────────────────────────────────────────────
-# Preload the hero AVIF as the LCP resource so Cloudflare's HTTP/2 push
-# and 103 Early Hints can start the fetch before HTML parse.
+# The page's own <head> preloads the right cover for each screen width (src/routes/index.tsx).
+# A header can't choose by width, so it would download a second cover.
 /
-  Link: </img/o/xtsy-hostel-front-portrait-828.avif>; rel=preload; as=image; type=image/avif; fetchpriority=high
   Cache-Control: public, max-age=0, must-revalidate
-
-/index.html
-  Link: </img/o/xtsy-hostel-front-portrait-828.avif>; rel=preload; as=image; type=image/avif; fetchpriority=high
 
 # ── Immutable hashed assets ──────────────────────────────────────────
 /assets/*

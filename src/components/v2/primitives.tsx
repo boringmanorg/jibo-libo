@@ -133,7 +133,7 @@ export function Photo({
   const activeSrc = substituted ? fallbackSrc : src;
   const opt = original ? undefined : responsive(activeSrc);
   const avif = opt?.avifSrcSet ?? avifSrcSet(opt?.srcSet);
-  const bg = { sand: '#E6DACA', slate: '#45506A', crimson: '#8A1D3A', pine: '#2F4A3F', night: '#1F2438' }[tone];
+  const bg = { sand: '#D6DFD9', slate: '#45506A', crimson: '#8A1D3A', pine: '#17332F', night: '#1F2438' }[tone];
   return (
     <div className={cn('relative overflow-hidden', className)} style={{ background: bg }}>
       <XtsyMark className="absolute -right-[12%] -top-[14%] h-[70%] w-[70%] opacity-[0.12]" fill="#F4EFE8" />
