@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-B89yHzFm.js",
-      "totalBytes": 1193982,
-      "mappedBytes": 1193982,
+      "bundleName": ".output/public/assets/guidePageData-DpQ67R4o.js",
+      "totalBytes": 1193989,
+      "mappedBytes": 1193989,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -12,7 +12,7 @@
           "size": 1625
         },
         "../../../src/data/guideScenes.ts": {
-          "size": 4205
+          "size": 4212
         },
         "../../../src/data/medicalTravel.ts": {
           "size": 20331

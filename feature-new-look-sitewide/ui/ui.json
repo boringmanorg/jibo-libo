@@ -421,14 +421,14 @@
     "id": "color-contrast",
     "impact": "serious",
     "help": "Elements must meet minimum color contrast ratio thresholds",
-    "count": 6,
+    "count": 5,
     "examples": [
-     ".xt-eyebrow",
      "#faq-tab-tours",
-     "#faq-tab-booking"
+     "#faq-tab-booking",
+     "#faq-tab-food"
     ],
     "detail": [
-     "Fix any of the following:\n  Element has insufficient color contrast of 2.08 (foreground color: #a12444, background color: #1f2438, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1",
+     "Fix any of the following:\n  Element has insufficient color contrast of 1.31 (foreground color: #1f2438, background color: #05060b, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1",
      "Fix any of the following:\n  Element has insufficient color contrast of 1.31 (foreground color: #1f2438, background color: #05060b, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1",
      "Fix any of the following:\n  Element has insufficient color contrast of 1.31 (foreground color: #1f2438, background color: #05060b, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
     ]
@@ -1091,20 +1091,7 @@
   "status": 200,
   "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
   "design": "v2",
-  "axe": [
-   {
-    "id": "color-contrast",
-    "impact": "serious",
-    "help": "Elements must meet minimum color contrast ratio thresholds",
-    "count": 1,
-    "examples": [
-     ".xt-eyebrow"
-    ],
-    "detail": [
-     "Fix any of the following:\n  Element has insufficient color contrast of 2.08 (foreground color: #a12444, background color: #1f2438, font size: 11.3pt (15px), font weight: bold). Expected contrast ratio of 4.5:1"
-    ]
-   }
-  ],
+  "axe": [],
   "ui": {
    "firstTab": "Skip to content",
    "focusVisible": true,
