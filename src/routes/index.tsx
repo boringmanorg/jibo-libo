@@ -4,7 +4,7 @@ import { buildRouteHead } from "@/lib/seo-head";
 import { HOSTEL_SCHEMA } from "@/data/siteSchemas";
 import { HERO_IMAGE } from "@/data/v2Images";
 import { responsive } from "@/components/v2/primitives";
-import { HOME_COVER_SIZES, WIDE_PAINTED, paintedPreload } from "@/data/paintedCovers";
+import { WIDE_PAINTED, paintedAvifSet, paintedPreload } from "@/data/paintedCovers";
 
 const hero = responsive(HERO_IMAGE.src);
 
@@ -18,7 +18,8 @@ export const Route = createFileRoute("/")({
       keywords:
         "best hostel in Shillong, hostel in Shillong, hostels in Shillong, dorm in Shillong, backpacker hostel Meghalaya",
       // Preload the painted cover (typed AVIF; other browsers use the WebP). Shared links keep the real photo.
-      ...paintedPreload("hostel-wide", HOME_COVER_SIZES, WIDE_PAINTED["hostel-wide"][1]),
+      ...paintedPreload("hostel-pano", "100vw", WIDE_PAINTED["hostel-pano"][1]),
+      preloadMobile: { href: "/img/cover/hostel-wide-736.avif", srcSet: paintedAvifSet("hostel-wide", WIDE_PAINTED["hostel-wide"][1]), type: "image/avif" },
       image: hero?.src ?? HERO_IMAGE.src,
       jsonLd: [HOSTEL_SCHEMA],
     }),

@@ -7,7 +7,7 @@ import { LISTING_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
 import { useComponentTracking } from '@/hooks/useComponentTracking';
 import { BOOKING_URL } from '@/data/booking';
-import { HOME_COVER_SIZES, WIDE_PAINTED, paintedAvifSet } from '@/data/paintedCovers';
+import { WIDE_PAINTED, paintedAvifSet } from '@/data/paintedCovers';
 
 function PeekingCat() {
   return (
@@ -35,21 +35,24 @@ export default function HomeHero() {
     <>
       {/* The hostel's real front, painted from our own photo: bamboo tunnel on the left, hut with the lit XTSY sign on the
           right (owner, 31 Dec 2026). Wide screens put the text in the mist beside it, so nothing covers the entrance. */}
-      <section className="relative isolate overflow-hidden bg-[#D5DEDF] text-xt-ink lg:h-[clamp(560px,48vw,860px)]">
+      <section className="relative isolate overflow-hidden bg-[#D5DEDF] text-xt-ink xl:aspect-[1600/716] xl:max-h-[900px] xl:w-full">
         <div className="px-5 pb-9 pt-10 sm:px-8 sm:pt-14 lg:px-14">
-          <div className="lg:max-w-[clamp(400px,37vw,640px)]">
+          <div className="xl:max-w-[calc(39vw-56px)]">
             <p className="m-0 mb-3 text-[15px] font-bold sm:text-[16px]">Best hostel in Shillong, New Shillong Township</p>
-            <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] lg:text-[clamp(60px,6vw,104px)]">XTSY Travellers Hostel</h1>
-            <p className="m-0 mt-4 max-w-[540px] text-[17px] font-semibold leading-normal sm:text-[19px]">Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Experience by XTSY ₹5,400 a night.</p>
+            <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] xl:text-[min(5.4vw,104px)]">XTSY Travellers Hostel</h1>
+            <p className="m-0 mt-4 max-w-[540px] text-[17px] xl:max-w-[calc(32vw-56px)] font-semibold leading-normal sm:text-[19px]">Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Experience by XTSY ₹5,400 a night.</p>
             <div className="mt-5 flex flex-wrap gap-3">
               <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
               <Link to="/tours" className="xt-btn flex h-14 items-center bg-white px-7 text-[16px] font-extrabold text-xt-ink hover:text-xt-ink">Explore Northeast India</Link>
             </div>
           </div>
         </div>
-        <picture className="block lg:absolute lg:inset-y-0 lg:right-0 lg:-z-10 lg:w-[62%]">
-          <source type="image/avif" srcSet={paintedAvifSet('hostel-wide', WIDE_PAINTED['hostel-wide'][1])} sizes={HOME_COVER_SIZES} />
-          <img src="/img/cover/hostel-wide-1280.webp" width={1280} height={975} alt={WIDE_PAINTED['hostel-wide'][4]} fetchPriority="high" className="block aspect-[4/3] h-auto w-full object-cover lg:aspect-auto lg:h-full lg:object-left lg:[mask-image:linear-gradient(to_right,transparent,#000_16%)]" />
+        {/* The picture stays sharp from edge to edge: the words sit on its own fog, with no fade or tint. */}
+        <picture className="block xl:absolute xl:inset-0 xl:-z-10">
+          <source media="(min-width: 768px)" type="image/avif" srcSet={paintedAvifSet('hostel-pano', WIDE_PAINTED['hostel-pano'][1])} sizes="100vw" />
+          <source media="(min-width: 768px)" srcSet="/img/cover/hostel-pano-1600.webp" />
+          <source type="image/avif" srcSet={paintedAvifSet('hostel-wide', WIDE_PAINTED['hostel-wide'][1])} sizes="100vw" />
+          <img src="/img/cover/hostel-wide-1280.webp" width={1280} height={975} alt={WIDE_PAINTED['hostel-wide'][4]} fetchPriority="high" className="block aspect-[4/3] h-auto w-full object-cover object-bottom md:aspect-[1600/716] xl:aspect-auto xl:h-full" />
         </picture>
       </section>
       <div className="flex justify-center bg-white px-5 py-4 sm:px-8 lg:px-14">

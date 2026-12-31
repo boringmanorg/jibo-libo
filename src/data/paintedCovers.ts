@@ -187,8 +187,9 @@ export const WIDE_PAINTED = {
   'dawki-wide': ['vx-dawki', [736, 1280, 1600], 1280, 720, 'Painting: the Umngot River at Dawki, Meghalaya'],
   'laitlum-wide': ['vx-laitlum', [736, 1280, 1600], 1280, 720, 'Painting: the Laitlum canyons, Meghalaya'],
   'hostel-wide': ['xtsy-hostel-front', [736, 1280, 1890], 1280, 975, 'Painting: the bamboo entrance on the left and the thatched hut with the lit XTSY sign at XTSY Travellers Hostel'],
+  /** Homepage on tablets and computers: the whole hostel front, with only the fog on the far left widened to make room for the words. */
+  'hostel-pano': ['xtsy-hostel-front', [1280, 1920, 2415], 1600, 716, 'Painting: the bamboo entrance on the left and the thatched hut with the lit XTSY sign at XTSY Travellers Hostel'],
 } as const satisfies Record<string, readonly [string, readonly number[], number, number, string]>;
-export const HOME_COVER_SIZES = '(max-width: 1023px) 100vw, 62vw';
 export type WideName = keyof typeof WIDE_PAINTED;
 
 /**
