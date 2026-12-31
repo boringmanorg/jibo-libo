@@ -1,7 +1,7 @@
 {
  "site": "https://xtsy.one",
  "pages": 505,
- "pagesWithFindings": 48,
+ "pagesWithFindings": 47,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 21231
+   "bytes": 21234
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 25828
+   "bytes": 25831
   }
  },
  "info": {
@@ -40,8 +40,8 @@
     "/guides/meghalaya-permit-for-tourists — 2025 — \"Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2025) and The Northeast Post (25 May 2026) on\"",
     "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
-    "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
     "/guides/where-to-go-in-india-2027 — 2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\"",
+    "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
     "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
    ]
   },
@@ -73,16 +73,16 @@
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
+    "/about/terms-of-service — ",
     "/about/privacy-policy — ",
-    "/expeditions — ",
-    "/about/terms-of-service — "
+    "/expeditions — "
    ]
   },
   "seo:description > 160 chars": {
    "pages": 2,
    "examples": [
-    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
-    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
+    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…",
+    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
    ]
   },
   "aeo:no concise answer paragraph under H1": {
@@ -90,13 +90,6 @@
    "examples": [
     "/tours/xtsy-rentals — 83",
     "/stays/best-hostel-in-shillong — 112"
-   ]
-  },
-  "placeholder:coming soon": {
-   "pages": 2,
-   "examples": [
-    "/tab-bistro — on. Book a table View the menu WhatsApp us Rooftop terrace · café coming soon Photo: XTSY Travellers Hostel North ",
-    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "contact:email": {
@@ -124,6 +117,12 @@
    "pages": 1,
    "examples": [
     "/stays/cherrapunji-homestay — House of XTSY, Sohra: {\"@type\":\"PostalAddress\",\"addressLocality\":\"Sohra (Cherrapunji)\",\"addressRegion\":\"Meghalaya\",\"addressCountry\":\"IN\"}"
+   ]
+  },
+  "placeholder:coming soon": {
+   "pages": 1,
+   "examples": [
+    "/about/merch — lso ask Is XTSY merchandise available to buy now? The collection is coming soon. The page offers a Notify me enquiry r"
    ]
   },
   "location:wrong area": {
