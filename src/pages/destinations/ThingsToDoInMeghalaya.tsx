@@ -1,11 +1,8 @@
+import { SceneArt } from '@/components/v2/SceneArt';
 import { guidePath } from '@/lib/guidePath';
 import { destinationPath } from '@/data/neTaxonomy';
 import { useState } from 'react';
-import { IMG } from '@/data/v2Images';
-import { PhotoCaption } from '@/components/v2/primitives';
-import { ResponsiveImg } from '@/components/ResponsiveImg';
 
-const heroImage = IMG.nohkalikai;
 import { Link, useNavigate } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -14,7 +11,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import DestinationCard from '@/components/destinations/DestinationCard';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import { PhotoGallery } from '@/components/ui/photo-gallery';
-import { MapPin, Calendar, Mountain, TreePine, Waves, ChevronDown } from 'lucide-react';
+import { Calendar, Mountain, TreePine, Waves, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   meghalayaDestinations,
@@ -104,18 +101,11 @@ const ThingsToDoInMeghalaya = () => {
         <section className="relative py-16 md:py-24 overflow-hidden">
           {/* Hero background image */}
           <div className="absolute inset-0">
-            <ResponsiveImg
-              src={heroImage}
-              alt="Nohkalikai Falls, Cherrapunji, Meghalaya"
-              className="w-full h-full object-cover"
-              fetchPriority="high"
-              loading="eager"
-            />
-            <div className="absolute inset-0 bg-black/65" />
-            <PhotoCaption src={heroImage} color="text-white/85" className="absolute bottom-2 right-4 [&_a]:text-white/85" />
+            <SceneArt name="journey" eager sizes="100vw" className="h-full w-full" />
+            <div className="absolute inset-0 bg-[#1F2230]/70 md:bg-transparent md:bg-gradient-to-r md:from-[#1F2230]/95 md:via-[#1F2230]/75 md:to-[#1F2230]/10" />
           </div>
           <div className="relative container mx-auto px-4 max-w-5xl">
-            <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do in Meghalaya' }]} />
+            <div className="[&_a]:text-white/85 [&_li]:text-white/85 [&_span]:text-white"><Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do in Meghalaya' }]} /></div>
             <h1 className="mt-6 text-3xl md:text-5xl font-bold text-white leading-tight">
               Things to Do in Meghalaya: 50 Most Beautiful Places to Visit
             </h1>

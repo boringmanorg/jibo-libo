@@ -1,3 +1,5 @@
+import { SceneArt } from '@/components/v2/SceneArt';
+import { COVER_SIZES } from '@/components/v2/RouteHeroCard';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { NextReads } from '@/components/v2/NextReads';
@@ -39,10 +41,7 @@ export default function GuwahatiToShillongTransport() {
           <h1 className="max-w-4xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Guwahati to Shillong by taxi, bus or car: road planning guide</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-muted-foreground">Choose an arrival transfer, build a realistic onward route and know what to check before you travel. Practical planning, with official sources—not a live road report.</p>
           <p className="mt-4 text-sm text-muted-foreground">Prepared by {BRAND.brand} · Sources reviewed <time dateTime={TRANSPORT_REFERENCE.reviewedIso}>{TRANSPORT_REFERENCE.reviewed}</time></p>
-          <figure className="my-7">
-            <img src={image?.src ?? IMG.umiam} srcSet={image?.srcSet} sizes="(max-width: 1024px) 100vw, 960px" alt="Umiam Lake in Meghalaya" width={image?.w ?? 1280} height={image?.h ?? 853} decoding="async" fetchPriority="high" className="aspect-[16/9] w-full rounded-lg object-cover sm:aspect-[21/9]" />
-            <figcaption className="mt-2 text-sm text-muted-foreground">Umiam Lake · An optional stop when your arrival time and onward plans allow.<PhotoCaption src={image?.src ?? IMG.umiam} className="mt-1" /></figcaption>
-          </figure>
+          <SceneArt name="road" eager sizes={COVER_SIZES} className="my-7 aspect-[16/9] w-full rounded-[28px] sm:aspect-[21/9]" />
         </header>
 
         <section className="border-y border-border py-7" aria-labelledby="quick-answer">
@@ -50,6 +49,10 @@ export default function GuwahatiToShillongTransport() {
           <p className={paragraphClass}>Meghalaya Tourism identifies Guwahati Airport and Guwahati Railway Station as gateways for Shillong, with onward travel by taxi, shared cab or bus. Its airport-to-Shillong estimate is about three hours, but the pickup and final address matter: a city-centre stop is not the same as reaching New Shillong Township. Confirm the full journey, not just the intercity leg. The XTSY desk can arrange a car with a driver, or a self-drive car with free pickup at Guwahati Airport or Railway Station; <Link to="/tours/xtsy-rentals" className={textLinkClass}>see the vehicles</Link> and ask for a quote on WhatsApp.</p>
           <SourceLink id="arrival" />
         </section>
+          <figure className="my-7">
+            <img src={image?.src ?? IMG.umiam} srcSet={image?.srcSet} sizes="(max-width: 1024px) 100vw, 960px" alt="Umiam Lake in Meghalaya" width={image?.w ?? 1280} height={image?.h ?? 853} decoding="async" loading="lazy" className="aspect-[16/9] w-full rounded-lg object-cover sm:aspect-[21/9]" />
+            <figcaption className="mt-2 text-sm text-muted-foreground">Umiam Lake · An optional stop when your arrival time and onward plans allow.<PhotoCaption src={image?.src ?? IMG.umiam} className="mt-1" /></figcaption>
+          </figure>
         <nav aria-label="On this page" className="flex flex-wrap gap-x-6 gap-y-1 border-b border-border py-4">
           {[['arrival', 'Arrival options'], ['routes', 'Onward routes'], ['weather', 'Rain & safety'], ['checklist', 'Transfer checklist'], ['sources', 'Sources & scope']].map(([id, label]) => <a key={id} href={`#${id}`} className="inline-flex min-h-12 items-center text-sm font-semibold text-primary underline underline-offset-4">{label}</a>)}
         </nav>

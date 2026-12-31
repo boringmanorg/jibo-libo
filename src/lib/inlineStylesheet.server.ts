@@ -13,8 +13,8 @@
 import appCssText from '../styles.css?inline';
 import { routeHero } from '@/data/routeHeroes';
 import { pageScene } from '@/data/tourScenes';
-import { sceneAvifSet } from '@/components/v2/SceneArt';
-import { guideTopicPhoto } from '@/data/guideTopicPhotos';
+import { sceneAvifSet, type SceneName } from '@/components/v2/SceneArt';
+import { TOPIC_SCENES, TOPIC_SIZES } from '@/data/topicScenes';
 import { guidesPayload } from '@/lib/seo/guidePageData';
 import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
 import { pruneCss } from './cssPrune';
@@ -60,6 +60,9 @@ export function inlineStyle(css = appCssText): string {
 
 const attr = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
+const scenePreloadTag = (name: SceneName, sizes: string) =>
+  `<link rel="preload" as="image" type="image/avif" imagesrcset="${attr(sceneAvifSet(name))}" imagesizes="${attr(sizes)}" fetchpriority="high"/>`;
+
 function imagePreload(src: string, sizes: string): string {
   const opt = responsiveImage(src);
   const avif = opt?.avifSrcSet ?? avifSrcSet(opt?.srcSet);
@@ -78,10 +81,10 @@ export function routeHeroPreload(pathname: string): string {
   const path = pathname.replace(/\/+$/, '') || '/';
   if (path === '/guides') {
     const first = guidesPayload().groups[0];
-    return first ? imagePreload(guideTopicPhoto(first.label).src, '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw') : '';
+    return first ? scenePreloadTag(TOPIC_SCENES[first.label] ?? 'journey', TOPIC_SIZES) : '';
   }
   const scene = pageScene(path);
-  if (scene) return `<link rel="preload" as="image" type="image/avif" imagesrcset="${attr(sceneAvifSet(scene))}" imagesizes="(max-width: 768px) 100vw, 45vw" fetchpriority="high"/>`;
+  if (scene) return scenePreloadTag(scene, '(max-width: 768px) 100vw, 45vw');
   const hero = routeHero(path);
   return hero ? imagePreload(hero.src, '(max-width: 768px) 100vw, 45vw') : '';
 }

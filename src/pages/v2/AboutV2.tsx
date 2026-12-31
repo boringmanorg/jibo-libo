@@ -1,13 +1,14 @@
 /**
  * /about — About XTSY (redesign). Keeps the Organization + Hostel JSON-LD.
  */
+import { HostelPhotos } from '@/components/v2/HostelPhotos';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead, { getSEOConfig } from '@/components/SEOHead';
 import { Link } from '@/lib/router-compat';
 import neitaCertificate from '@/assets/neita-award-certificate.jpeg';
-import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Section, H2, StatRow, SplitFeature, PAD, Btn, FaqList } from '@/components/v2/blocks';
-import { Photo, Eyebrow, XtsyMark, SpinningMark } from '@/components/v2/primitives';
+import { Eyebrow, XtsyMark, SpinningMark } from '@/components/v2/primitives';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { BRAND, HAPPY_GUESTS } from '@/data/brandFacts';
 import { BOOKING_URL } from '@/data/booking';
@@ -61,8 +62,9 @@ export default function AboutV2() {
           size="md"
           decoration={<SpinningMark className="-right-40 -top-32 h-[620px] w-[620px] opacity-[0.06]" />}
           text="XTSY is one home in the pines of New Shillong, with food and journeys that reach across the Northeast. We want Indian travel to feel personal, well designed and worth talking about."
-          media={<Photo src={COVERS.about} alt="XTSY Travellers Hostel, New Shillong Township" eager tone="pine" className="aspect-[628/520] rounded-[32px]" />}
+          media={<PageCover />}
         />
+        <HostelPhotos />
 
         <section className={`${PAD} pt-16`}>
           <StatRow stats={[{ v: HAPPY_GUESTS.display, l: 'Happy guests' }, { v: '4.7', l: 'Google rating (267)' }, { v: HOSTELWORLD_SCORE, l: 'Hostelworld (out of 10)' }, { v: '30+', l: 'Tour packages' }]} />

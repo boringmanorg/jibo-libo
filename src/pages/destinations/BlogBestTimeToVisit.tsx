@@ -1,11 +1,11 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { NextReads } from '@/components/v2/NextReads';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import { Calendar, Sun, CloudRain, Leaf, Snowflake } from 'lucide-react';
+import { Sun, CloudRain, Leaf, Snowflake } from 'lucide-react';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import PageFaq from '@/components/seo/PageFaq';
 import { MEGHALAYA_MONTHS, MONTH_ORDER, BEST_TIME_FOR } from '@/data/meghalayaMonths';
@@ -42,6 +42,8 @@ const BlogBestTimeToVisit = () => (
             ))}
           </dl>
         </section>
+
+        <RoutePhoto className="mt-10" />
 
         <section className="mt-10" aria-labelledby="by-month">
           <h2 id="by-month" className="text-2xl font-bold text-foreground">Meghalaya month by month</h2>

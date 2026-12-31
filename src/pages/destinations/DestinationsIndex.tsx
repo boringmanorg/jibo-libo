@@ -1,3 +1,5 @@
+import { SceneArt } from '@/components/v2/SceneArt';
+import { pageScene } from '@/data/tourScenes';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
@@ -25,7 +27,9 @@ const DestinationsIndex = () => (
 
         <div className="grid gap-5 md:grid-cols-2">
           {NE_STATES.map(state => (
-            <article key={state.slug} className="rounded-2xl border border-border p-6 bg-card">
+            <article key={state.slug} className="overflow-hidden rounded-2xl border border-border bg-card">
+              <SceneArt name={pageScene(`/destinations/${state.slug}`) ?? 'journey'} decorative className="aspect-[16/8]" sizes="(max-width: 767px) 92vw, 480px" />
+              <div className="p-6">
               <h2 className="text-xl font-semibold mb-2">
                 <Link to={`/destinations/${state.slug}`} className="hover:underline">
                   {state.name}
@@ -44,6 +48,7 @@ const DestinationsIndex = () => (
                   </li>
                 ))}
               </ul>
+              </div>
             </article>
           ))}
         </div>

@@ -3,6 +3,7 @@
  * and the New Shillong property. XTSY has not published any past wedding, so pages never imply one, never claim a
  * "first" and never call a package popular. The suite is never sold on stars (owner, 13 Nov 2026).
  */
+import type { SceneName } from '@/components/v2/SceneArt';
 import { reviewedPhoto } from './tourPhotos';
 import { coupleLine, RATES, rupees } from './meghalayaRates';
 
@@ -18,6 +19,8 @@ export interface WeddingPlace {
   line: string;
   answer: string;
   hero: { src: string; alt: string; position?: string };
+  /** The illustrated cover and card. The real `hero` photo is shown inside the page. */
+  scene: SceneName;
   photos: { src: string; alt: string; position?: string }[];
   /** Short facts for couples comparing places. */
   facts: { l: string; v: string }[];
@@ -39,6 +42,7 @@ export const WEDDING_PLACES: WeddingPlace[] = [
     slug: 'nongjrong',
     path: '/tours/destination-wedding-nongjrong',
     concept: 'Above the Clouds',
+    scene: 'wedding',
     place: 'Nongjrong',
     line: 'Say your vows on a ridge at sunrise, with the valley under a sea of clouds.',
     answer: 'A Nongjrong wedding is a small sunrise ceremony on a ridge in the East Khasi Hills, about 60 km from Shillong. XTSY plans the travel, stays, food, décor and film.',
@@ -81,6 +85,7 @@ export const WEDDING_PLACES: WeddingPlace[] = [
     slug: 'dawki',
     path: '/tours/destination-wedding-dawki',
     concept: 'Where Love Floats',
+    scene: 'wedding-river',
     place: 'Dawki',
     line: 'Arrive by boat on the clear Umngot River and marry on its bank.',
     answer: 'A Dawki wedding is a riverside ceremony on the Umngot, about 3 hours from Shillong, with a boat arrival and green hills on both sides. XTSY plans the travel, stays, food, décor and film.',

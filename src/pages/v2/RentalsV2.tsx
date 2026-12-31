@@ -1,10 +1,10 @@
 /**
  * /tours/xtsy-rentals — car & bike rentals from Shillong. Fleet and rates: src/data/rentalFleet.ts.
  */
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { useState } from 'react';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
-import { IMG } from '@/data/v2Images';
 import { inr } from '@/components/v2/pricing';
 import { PageShell, PageHero, Btn, Section, H2, FeatureCards, FaqList } from '@/components/v2/blocks';
 import { Photo, PhotoCaption, waLink } from '@/components/v2/primitives';
@@ -88,7 +88,7 @@ export default function RentalsV2() {
           title="XTSY Rentals — Assam & Meghalaya."
           text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a TVS NTorq scooty in Shillong at ${inr(SCOOTY_RATE.day)} a day (${inr(SCOOTY_RATE.twoDays)} for 2 days), a 17-seat Force Urbania and 12-, 17- and 25-seat non-AC travellers on enquiry, and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
           actions={<><Btn to="#fleet">See the fleet</Btn><Btn to={waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals')} kind="outline-light">Ask on WhatsApp</Btn></>}
-          media={<figure className="m-0 flex flex-col gap-1.5"><Photo src={IMG.royalEnfield} alt="Royal Enfield Himalayan (India)" eager tone="night" className="aspect-[628/520] rounded-[32px]" /><PhotoCaption src={IMG.royalEnfield} /></figure>}
+          media={<PageCover />}
         />
 
         <Section id="fleet">

@@ -84,7 +84,7 @@ const LuxuryGlampingShillong = memo(() => {
       <Helmet>
         <title>Luxury Glamping in Shillong — Experience by XTSY | XTSY Meghalaya</title>
         <meta name="description" content={`India's first 270° panoramic glass suite in Shillong. Luxury glamping with mountain views and sunrise from bed. Perfect for couples, anniversaries, proposals. From ${GLAMP_NIGHT}/night.`} />
-        <meta name="keywords" content="glamping in Shillong, luxury glamping Meghalaya, glass suite Shillong, stargazing room India, romantic stay Shillong, luxury stay Meghalaya, couple friendly hotel Shillong, honeymoon Shillong, unique stays India" />
+        <meta name="keywords" content="glamping in Shillong, luxury glamping Meghalaya, glass suite Shillong, romantic stay Shillong, luxury stay Meghalaya, couple friendly hotel Shillong, honeymoon Shillong, unique stays India" />
         <link rel="canonical" href="https://xtsy.one/luxury-glamping-shillong" />
         <meta property="og:title" content="Experience by XTSY — Luxury Glamping in Shillong" />
         <meta property="og:description" content="India's first panoramic glass suite. Mountain views and sunrise from bed. Perfect for couples." />

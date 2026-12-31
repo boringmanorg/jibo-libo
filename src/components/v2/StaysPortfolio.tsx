@@ -6,17 +6,22 @@ import { ShnonpedengStayCard } from './ShnonpedengStayCard';
 import { BOOKING_URL } from '@/data/booking';
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { Photo } from '@/components/v2/primitives';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { Btn, PAD } from '@/components/v2/blocks';
 
 export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' }: { heading?: string; as?: 'h1' | 'h2' }) {
   const suite = roomPrice('xtsy-270');
   return (
     <section className={`${PAD} flex flex-col gap-8 py-12`} aria-labelledby="xtsy-stays">
+      <div className={Heading === 'h1' ? 'grid items-center gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,42%)]' : undefined}>
       <div className="flex max-w-3xl flex-col gap-3">
         <Heading id="xtsy-stays" className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">{heading}</Heading>
         <p className="m-0 text-[17px] leading-relaxed text-xt-mute">
           Stay in New Shillong, beside the river at Shnonpedeng, or in Sohra (Cherrapunji). Only XTSY Travellers Hostel has online booking and live availability; check the camp and House of XTSY, Sohra on WhatsApp.
         </p>
+      </div>
+      {/* /stays opens with an illustrated cover; every stay card below keeps its real photo. */}
+      {Heading === 'h1' && <PageCover className="aspect-[4/3]" />}
       </div>
 
       {/* Flagship: the one property XTSY runs itself, so it gets the full width. */}

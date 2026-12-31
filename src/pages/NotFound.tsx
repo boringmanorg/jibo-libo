@@ -1,3 +1,4 @@
+import { DestinationCardPhoto } from '@/components/v2/TravelCardPhoto';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link, useLocation, useNavigate } from "@/lib/router-compat";
 import { useEffect, useMemo, useState } from "react";
@@ -8,7 +9,7 @@ import SiteFooter from "@/components/v2/SiteFooter";
 import { SpinningMark } from "@/components/v2/primitives";
 import { GONE_SLUGS } from "@/data/seoGoneSlugs";
 import { useGoneStatus } from "@/hooks/useGoneStatus";
-import { meghalayaDestinations, getDestinationImages } from "@/data/meghalayaDestinations";
+import { meghalayaDestinations } from "@/data/meghalayaDestinations";
 import { BOOKING_URL } from '@/data/booking';
 
 interface NotFoundProps {
@@ -75,7 +76,6 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
           name: d.name,
           slug: d.slug,
           region: d.region,
-          img: getDestinationImages(d.slug, 1)[0]?.src,
         })),
     []
   );
@@ -182,7 +182,7 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
                   className="xt-lift group relative aspect-[4/3] overflow-hidden rounded-3xl bg-xt-pine"
                   aria-label={`Visit ${d.name} guide`}
                 >
-                  {d.img && <img src={d.img} alt={`${d.name}, ${d.region}`} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />}
+                  <DestinationCardPhoto slug={d.slug} name="" className="absolute! inset-0 h-full w-full" sizes="(max-width: 767px) 46vw, 31vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-4 text-left">
                     <p className="m-0 text-[16px] font-extrabold text-white">{d.name}</p>

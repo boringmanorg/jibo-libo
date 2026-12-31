@@ -1,4 +1,4 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -96,7 +96,9 @@ const CityHub = () => {
             </p>
           )}
 
-          {guide && (
+          <RoutePhoto className="mt-14 max-w-3xl" />
+
+        {guide && (
             <section className="mt-14 max-w-3xl" aria-labelledby="city-guide">
               <h2 id="city-guide" className="text-2xl font-semibold mb-5">Getting there, when to go and where to stay</h2>
               <div className="flex flex-col gap-5">

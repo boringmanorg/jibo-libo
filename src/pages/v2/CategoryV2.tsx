@@ -1,3 +1,4 @@
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link, useLocation } from '@/lib/router-compat';
 import NotFound from '@/pages/NotFound';
@@ -127,7 +128,7 @@ const CategoryV2 = () => {
           title={<>Best {category.name} in Meghalaya</>}
           text={category.description}
           actions={<><Btn to="#list">See all {destinations.length}</Btn><Btn to="/tours/meghalaya-tour-packages" kind="outline-light">Tour packages</Btn></>}
-          media={<Photo src={hero} alt={destinations[0]?.name ?? category.name} eager tone="pine" className="aspect-[628/480] rounded-[32px]" />}
+          media={<PageCover />}
         />
 
         <section className={`${PAD} py-10`}>

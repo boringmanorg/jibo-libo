@@ -1,3 +1,4 @@
+import { GUIDE_COVER_SIZES, SceneArt } from '@/components/v2/SceneArt';
 import { guidePath } from '@/lib/guidePath';
 import { WaAnchor } from '@/components/WaAnchor';
 /**
@@ -66,7 +67,7 @@ export default function ProgrammaticV2() {
   const data = route.useLoaderData();
   // The loader already 404s/redirects missing and thin pages; this only guards odd states.
   if (!data || data.status !== 'ok') return <NotFound />;
-  const { model, label, town, related, sameCat, wheel, beyond, transit, showHero, discovery } = data;
+  const { model, label, town, related, sameCat, wheel, beyond, transit, showHero, cover, discovery } = data;
   const { page, hero, hub, quickAnswer, facts } = model;
   const answer = firstWords(quickAnswer, 70);
   const isTezpurRoute = page.slug === GUWAHATI_TEZPUR.slug;
@@ -80,7 +81,7 @@ export default function ProgrammaticV2() {
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label, to: hub }, { label: page.h1 }]} />
       <article>
         <header className={`${PAD} grid items-end gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
-          <div className={`flex flex-col gap-4 ${showHero ? 'lg:col-span-7' : 'lg:col-span-10'}`}>
+          <div className={`flex flex-col gap-4 lg:col-span-7`}>
             <div className="xt-eyebrow text-[14px]">{label} · Updated {updated}</div>
             <h1 className="xt-display m-0 text-[44px] leading-[0.92] sm:text-[68px]">{page.h1}</h1>
             {/* Answer first: a short paragraph right under the H1 that answer engines can quote. */}
@@ -90,15 +91,7 @@ export default function ProgrammaticV2() {
               <WaAnchor href={waLink(`Hi XTSY! I'm looking at: ${page.h1}`)} className="xt-btn flex h-11 items-center rounded-full border-[1.5px] border-xt-ink px-5 text-[14px] font-extrabold text-xt-ink hover:text-xt-ink">Ask on WhatsApp</WaAnchor>
             </div>
           </div>
-          {showHero && <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
-          <div className="relative overflow-hidden rounded-[28px] bg-xt-slate">
-            <picture>
-              {avifSrcSet(hero.srcSet) && <source type="image/avif" srcSet={avifSrcSet(hero.srcSet)!} sizes="(max-width: 1024px) 100vw, 40vw" />}
-              <img src={hero.src} srcSet={hero.srcSet} sizes="(max-width: 1024px) 100vw, 40vw" width={hero.w} height={hero.h} alt={hero.alt} fetchPriority="high" decoding="async" className="aspect-[16/11] h-auto w-full object-cover" />
-            </picture>
-          </div>
-          <PhotoCaption src={hero.src} />
-          </figure>}
+          <SceneArt name={cover} eager sizes={GUIDE_COVER_SIZES} className="aspect-[4/3] rounded-[28px] lg:col-span-5" />
         </header>
 
         {transit && <div className={`${PAD} pb-6`}><QuickFactsBar t={transit} /></div>}
@@ -128,6 +121,18 @@ export default function ProgrammaticV2() {
 
         <div className={`${PAD} grid gap-10 pb-12 lg:grid-cols-12`}>
           <div className="flex min-w-0 flex-col gap-9 lg:col-span-8">
+            {/* The real, credited photo of what the page is about: the cover above is illustrated. */}
+            {showHero && (
+              <figure className="m-0 flex flex-col gap-1.5">
+                <div className="overflow-hidden rounded-[20px] bg-xt-slate">
+                  <picture>
+                    {avifSrcSet(hero.srcSet) && <source type="image/avif" srcSet={avifSrcSet(hero.srcSet)!} sizes="(max-width: 1024px) 100vw, 60vw" />}
+                    <img src={hero.src} srcSet={hero.srcSet} sizes="(max-width: 1024px) 100vw, 60vw" width={hero.w} height={hero.h} alt={hero.alt} loading="lazy" decoding="async" className="aspect-[16/9] h-auto w-full object-cover" />
+                  </picture>
+                </div>
+                <PhotoCaption src={hero.src} />
+              </figure>
+            )}
             {page.sections.map((s) => (
               <section key={s.heading} className="flex flex-col gap-3">
                 <h2 className="xt-display m-0 text-[32px] leading-none sm:text-[40px]">{s.heading}</h2>

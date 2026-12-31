@@ -1,3 +1,4 @@
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { WeddingBand } from '@/components/v2/weddings';
 import { responsiveImage } from '@/data/cdnImages';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
@@ -29,11 +30,6 @@ function stripSrc(src: string): string {
   return /^\/img\/(o|px)\/.+\.webp$/.test(pick[1]) ? pick[1].replace(/\.webp$/, '.avif') : pick[1];
 }
 
-const STARS = [
-  [80, 60, 1.6, 0], [210, 140, 1.2, 1], [330, 40, 2, 2], [470, 110, 1.4, 1], [560, 30, 1.1, 0], [640, 170, 1.7, 2],
-  [760, 70, 1.3, 0], [880, 24, 2, 1], [1010, 90, 1.2, 2], [1120, 40, 1.6, 0], [1230, 130, 1.1, 1], [1360, 60, 1.8, 2],
-  [40, 300, 1.2, 1], [150, 720, 1.5, 0], [690, 760, 1.3, 2], [1400, 320, 1.4, 0], [720, 420, 1, 2], [610, 620, 1.6, 1],
-];
 
 const LOVE: [string, string, number][] = [
   ['sparkles_3d', '-left-1 top-0 h-9 w-9 sm:left-0 sm:h-14 sm:w-14', 0],
@@ -73,21 +69,15 @@ export default function ExperienceByXtsy() {
       <SEOHead title="Experience by XTSY | Glass Glamping for Two, New Shillong" description="Stay in a 270° panoramic glass suite for two in New Shillong Township, Meghalaya. View photos, amenities and rates; enquire on WhatsApp for availability." keywords={(XTSY270_DATA as { seoKeywords?: string }).seoKeywords} canonicalUrl={XTSY270_DATA.canonicalUrl} ogType="product" />
       <PageShell bar={{ label: 'Book a stay', to: wa, note: `Experience by XTSY · ${inr(now)} a night` }} cta={{ title: 'One suite. One night. Yours?', sub: 'Reserve on WhatsApp. Book 48 hours ahead for decoration and concierge.' }}>
         <section className="xt-suite-motion relative overflow-hidden pt-14 sm:pt-20" style={{ background: '#1F2438', color: '#F4EFE8' }}>
-          <svg viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full">
-            <g fill="#F4EFE8">
-              {STARS.map(([x, y, r, k]) => (
-                <circle key={`${x}-${y}`} cx={x} cy={y} r={r} className="xt-twinkle" style={{ animationDuration: `${2.6 + k * 0.9}s`, animationDelay: `${k * 0.8}s`, opacity: 0.7 }} />
-              ))}
-            </g>
-          </svg>
           <div className={`${PAD} relative mx-auto flex max-w-[1400px] flex-col items-center gap-6 text-center`}>
-            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]" style={{ color: '#E07A8B' }}>India’s Most Romantic Couple <span className="relative inline-block">En-suite<img src="/img/emoji/glowing_star_3d.png" alt="" aria-hidden="true" width={40} height={40} className="xt-love pointer-events-none absolute -top-8 left-1/2 h-7 w-7 -translate-x-1/2 sm:-top-10 sm:h-9 sm:w-9" /></span> · Sleep under the stars</div>
+            <PageCover className="aspect-[16/10] max-w-[860px] sm:aspect-[16/8]" />
+            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]" style={{ color: '#E07A8B' }}>India’s Most Romantic Couple <span className="relative inline-block">En-suite<img loading="lazy" src="/img/emoji/glowing_star_3d.png" alt="" aria-hidden="true" width={40} height={40} className="xt-love pointer-events-none absolute -top-8 left-1/2 h-7 w-7 -translate-x-1/2 sm:-top-10 sm:h-9 sm:w-9" /></span></div>
             <div className="relative w-full px-6 sm:px-12">
               {LOVE.map(([f,c,k]) => (
-                <img key={f} src={`/img/emoji/${f}.png`} alt="" aria-hidden="true" width={64} height={64} decoding="async" className={`xt-love pointer-events-none absolute select-none drop-shadow-[0_8px_18px_rgba(224,122,139,0.45)] ${c}`} style={{ animationDuration: `${4 + k * 1.1}s`, animationDelay: `${k * 0.7}s` }} />
+                <img loading="lazy" key={f} src={`/img/emoji/${f}.png`} alt="" aria-hidden="true" width={64} height={64} decoding="async" className={`xt-love pointer-events-none absolute select-none drop-shadow-[0_8px_18px_rgba(224,122,139,0.45)] ${c}`} style={{ animationDuration: `${4 + k * 1.1}s`, animationDelay: `${k * 0.7}s` }} />
               ))}
               {[12, 30, 70, 88].map((x, i) => (
-                <img key={x} src="/img/emoji/two_hearts_3d.png" alt="" aria-hidden="true" width={28} height={28} decoding="async" className="xt-heart-rise pointer-events-none absolute bottom-0 h-5 w-5 sm:h-7 sm:w-7" style={{ left: `${x}%`, animationDelay: `${i * 1.6}s` }} />
+                <img loading="lazy" key={x} src="/img/emoji/two_hearts_3d.png" alt="" aria-hidden="true" width={28} height={28} decoding="async" className="xt-heart-rise pointer-events-none absolute bottom-0 h-5 w-5 sm:h-7 sm:w-7" style={{ left: `${x}%`, animationDelay: `${i * 1.6}s` }} />
               ))}
               <h1 className="xt-in xt-d1 xt-display m-0 text-balance break-words text-[34px] leading-[0.95] sm:text-[52px] lg:text-[64px]">Experience by XTSY: The Romantic Couple Stay in India is now at New Shillong, Meghalaya</h1>
             </div>

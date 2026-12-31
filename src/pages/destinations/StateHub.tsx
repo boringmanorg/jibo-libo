@@ -1,4 +1,4 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -121,7 +121,9 @@ const StateHub = () => {
             </section>
           )}
 
-          {content && (
+          <RoutePhoto className="mb-12 max-w-3xl" />
+
+        {content && (
             <section className="mb-12">
               <h2 className="text-2xl font-semibold mb-4">Best time to visit {state.name}</h2>
               <div className="grid gap-4 sm:grid-cols-2">

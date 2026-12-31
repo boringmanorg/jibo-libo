@@ -1,11 +1,11 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { priceRange, publicRate } from '@/data/publicRates';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Hotel, Star, Check, ArrowRight, MapPin, Shield, Wifi, Car } from 'lucide-react';
+import { Hotel, Star, Check, MapPin, Shield, Wifi, Car } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
@@ -169,7 +169,9 @@ const HotelsInShillong = memo(() => {
             </div>
           </section>
 
-          <section aria-labelledby="areas">
+          <RoutePhoto className="" />
+
+        <section aria-labelledby="areas">
             <h2 id="areas" className="text-2xl md:text-3xl font-bold text-foreground">Where to stay in Shillong: area by area</h2>
             <dl className="mt-6 divide-y divide-border border-y border-border">
               {AREAS.map((a) => (

@@ -3,7 +3,7 @@
  * Northeast festivals. Dates follow each community's calendar, so the page gives the usual month
  * and tells readers to confirm the year's dates locally. Drive times come from routing.ts.
  */
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import PageFaq from '@/components/seo/PageFaq';
@@ -110,7 +110,9 @@ export default function MeghalayaFestivalsV2() {
         <div className="grid gap-6 md:grid-cols-3">{NEARBY.map((f) => <FestivalCard key={f.name} f={f} />)}</div>
       </section>
 
-      <section className={`${PAD} flex flex-col gap-3 pb-6`}>
+      <RoutePhoto className="mx-auto mb-14 max-w-[800px] px-4" />
+
+        <section className={`${PAD} flex flex-col gap-3 pb-6`}>
         <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Tips for festival visitors</h2>
         <ul className="m-0 flex max-w-[860px] list-disc flex-col gap-2 pl-5 text-[15px] leading-relaxed text-xt-mute">
           <li>Many festivals are religious ceremonies first. Dress modestly, follow the organisers' instructions and ask before photographing people.</li>
