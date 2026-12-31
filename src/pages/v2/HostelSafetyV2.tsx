@@ -20,7 +20,7 @@ export default function HostelSafetyV2() {
       <section className={`${PAD} relative grid items-center gap-10 overflow-hidden bg-xt-ink py-16 text-xt-paper lg:grid-cols-2 lg:gap-14 lg:py-20`}>
         <PageCover className="order-2" />
         <div className="relative order-1 flex max-w-3xl flex-col gap-5">
-          <div className="xt-eyebrow text-[15px]">Stay with respect</div>
+          <div className="xt-eyebrow text-[15px] text-[#F7C9D1]!">Stay with respect</div>
           <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel<br />Safety & house rules</h1>
           <p className="max-w-xl text-[17px] leading-relaxed">A shared home for travellers in New Shillong Township. Rest well, respect your roommates, and reach out whenever you need help.</p>
           <div className="flex flex-wrap gap-3"><Btn to={BOOKING_URL}>Book a stay</Btn><Btn to="/about/faq" kind="light">Hostel FAQs</Btn></div>

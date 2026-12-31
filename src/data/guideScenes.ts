@@ -45,7 +45,7 @@ const RULES: [RegExp, SceneName][] = [
   [/glamping/, 'suite'], [/wifi|workation|^long-stay/, 'work'], [/corporate-retreat|group/, 'groups'],
   [/new-shillong|assembly|technology-park|(near-(iim|mlcu|nehu|neiah|nift|nielit|windermere))/, 'township'],
   [/airport/, 'road'], [/police-bazar/, 'wards'], [/laitumkhrah/, 'cathedral'], [/near-neigri/, 'desk'],
-  [/solo-travel-hostel|hostel-.*(tonight|today|weekend|zostel)|stay-tonight/, 'groups'],
+  [/solo-travel-hostel|hostel-.*(tonight|today|weekend)|hostel-near-z|stay-tonight/, 'groups'],
   [/hostel|dorm|rooms|stay|hotels/, 'hostel-front-phone'],
   // Planning
   [/bike-trip-guwahati/, 'brahmaputra'], [/bike-trip/, 'road'], [/budget-trip/, 'village'], [/things-to-do/, 'falls'],
