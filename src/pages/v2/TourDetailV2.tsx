@@ -16,10 +16,12 @@ import { mealsExtra } from '@/data/meghalayaRates';
 import { DRIVING_EXCLUSION, DRIVING_HOURS, hasDriver } from '@/data/drivingHours';
 import { partnerStaysFor } from '@/data/partnerStays';
 import { useApp } from '@/contexts/AppContext';
-import { photoFor } from '@/data/v2TourImages';
-import { reviewedPhoto, reviewedAlt } from '@/data/tourPhotos';
+import { tourScene } from '@/data/tourScenes';
+import { photosByDay } from '@/data/tourRealPhotos';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { Photo, PhotoCaption, waLink } from '@/components/v2/primitives';
+import { SceneArt } from '@/components/v2/SceneArt';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { GOOGLE_RATING } from '@/data/brandFacts';
 
 const toSlug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -45,8 +47,8 @@ export default function TourDetailV2() {
 
   if (!tour) return <NotFound />;
 
-  const photoKey = slug && getSignaturePackageBySlug(slug) ? `sig-${slug}` : `tour-${tour.id}`;
-  const photo = reviewedPhoto(photoKey) || photoFor(tour.title, tour.location);
+  // One real photo per day, where the day visits a place with a photo of its own.
+  const dayPhotos = photosByDay(tour.itinerary ?? []);
   const schemaImages = tour.images?.length ? [tour.image, ...tour.images] : [tour.image];
   const basePrice = parseInt(tour.price.replace(/[^\d]/g, ''));
   // Tours quoted per trip carry price "On request" (no digits): no per-person figure, no booking calculator.
@@ -167,10 +169,9 @@ export default function TourDetailV2() {
               <span className="text-[15px] font-extrabold">{onRequest ? 'Price on request' : `${displayPrice} per person${alt ? ` · ${alt.price} ${alt.short}` : ''}`}</span>
             </div>
           </div>
-          <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
-            <Photo src={photo} alt={reviewedAlt(photoKey) ?? tour.title} eager tone="pine" className="xt-in xt-d2 aspect-[560/380] rounded-[28px]" />
-            <PhotoCaption src={photo} />
-          </figure>
+          <div className="lg:col-span-5">
+            <SceneArt name={tourScene(tour, slug)} eager className="xt-in xt-d2 aspect-[4/3] rounded-[28px]" />
+          </div>
         </section>
 
         <section className={`${PAD} grid gap-10 pb-16 lg:grid-cols-12`}>
@@ -214,6 +215,7 @@ export default function TourDetailV2() {
                     <div className="grid gap-2.5 sm:grid-cols-2">
                       {tour.highlights.map((h) => <div key={h} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {h}</div>)}
                     </div>
+                    <RealPhotos places={[...tour.highlights, ...(tour.itinerary ?? []).flatMap((d) => [d.title, ...d.activities])]} />
                   </div>
                 </div>
 
@@ -229,6 +231,12 @@ export default function TourDetailV2() {
                         <ul className="m-0 mt-2 flex list-disc flex-col gap-1 pl-5 text-[15px] text-xt-mute">
                           {day.activities.map((act, j) => <li key={j}>{act}</li>)}
                         </ul>
+                        {dayPhotos[i] && (
+                          <figure className="m-0 mt-4 flex max-w-[460px] flex-col gap-1">
+                            <Photo src={dayPhotos[i]!.photo.src} alt={dayPhotos[i]!.caption} tone="pine" className="aspect-[16/9] rounded-[14px]" sizes="(max-width: 640px) 70vw, 460px" />
+                            <figcaption className="flex flex-col gap-0.5"><span className="text-[14px] font-bold">{dayPhotos[i]!.caption}</span><PhotoCaption src={dayPhotos[i]!.photo.src} /></figcaption>
+                          </figure>
+                        )}
                         {day.overnight && <p className="m-0 mt-2 text-[14px] font-bold text-xt-crimson">Overnight: {day.overnight}</p>}
                       </li>
                     ))}
@@ -389,9 +397,12 @@ function RelatedTours({ current, currentSlug }: { current: TourPackage; currentS
       <ul className="m-0 mt-5 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
         {picks.map((t) => (
           <li key={t.id}>
-            <Link to={`/tours/${toSlug(t.title)}`} className="flex min-h-12 flex-col gap-1 rounded-2xl border border-xt-line bg-white p-5 text-xt-ink no-underline hover:border-xt-crimson">
-              <span className="text-[16px] font-extrabold">{t.title}</span>
-              <span className="text-[14px] text-xt-mute">{t.location} · {t.duration}</span>
+            <Link to={`/tours/${toSlug(t.title)}`} className="xt-lift flex h-full min-h-12 flex-col overflow-hidden rounded-2xl bg-white text-xt-ink no-underline hover:text-xt-crimson">
+              <SceneArt name={tourScene(t)} decorative className="aspect-[4/3]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw" />
+              <span className="flex flex-col gap-1 p-5">
+                <span className="text-[16px] font-extrabold">{t.title}</span>
+                <span className="text-[14px] text-xt-mute">{t.location} · {t.duration}</span>
+              </span>
             </Link>
           </li>
         ))}

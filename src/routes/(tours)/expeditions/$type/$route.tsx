@@ -1,6 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ExpeditionRouteV2 as ExpeditionRoutePage } from "@/pages/v2/ExpeditionsV2";
 import { buildRouteHead } from "@/lib/seo-head";
+import { scenePreload } from "@/components/v2/SceneArt";
+import { routeScene } from "@/data/tourScenes";
 import { getExpeditionRoute, type ExpeditionType } from "@/data/neTaxonomy";
 
 export const Route = createFileRoute("/(tours)/expeditions/$type/$route")({
@@ -23,6 +25,7 @@ export const Route = createFileRoute("/(tours)/expeditions/$type/$route")({
 
     return buildRouteHead({
       path,
+      ...scenePreload(routeScene(expedition.slug)),
       title: expedition.slug === "meghalaya-loop" && params.type === "4x4"
         ? "4x4 Expedition Meghalaya: Loop, Season & Cost | XTSY"
         : `${((expedition.slug === "meghalaya-loop" ? "Meghalaya Loop" : expedition.name) + " " + label + " Route").slice(0, 54).trimEnd()} | XTSY`,

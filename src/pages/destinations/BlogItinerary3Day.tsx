@@ -1,4 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -40,6 +41,8 @@ const BlogItinerary3Day = () => (
             </div>
           ))}
         </div>
+
+        <RealPhotos className="mt-10" max={3} places={['Umiam', 'Elephant Falls', 'Laitlum']} />
 
         <PageNotes
           variant="plain"

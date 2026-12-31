@@ -65,9 +65,9 @@ export function buildRouteHead(routeInput: RouteHeadInput) {
     : avifPreload(input.preloadImage, input.preloadImageSrcSet);
   const url = canonicalFor(input.path);
   // Every page gets a social preview image (SEO audit, 4 Dec 2026): its own image, else its hero,
-  // else the hostel. Relative paths become absolute, as og:image needs.
+  // else the hostel. Relative paths become absolute, as og:image needs. Never an AVIF: link previews can't show it.
   const abs = (src?: string) => (!src ? undefined : src.startsWith('https://') ? src : src.startsWith('/') ? `${SITE_URL}${src}` : undefined);
-  const image = abs(input.image) ?? abs(input.preloadImage) ?? FALLBACK_OG_IMAGE;
+  const image = abs(input.image) ?? (input.preloadImage?.endsWith('.avif') ? undefined : abs(input.preloadImage)) ?? FALLBACK_OG_IMAGE;
 
   // Freshness and authorship for answer engines (SEO/AEO audit, 11 Dec 2026): a page whose own
   // schema carries no dateModified gets one WebPage node with dates, author and publisher.

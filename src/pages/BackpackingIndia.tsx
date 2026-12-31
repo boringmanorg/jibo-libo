@@ -1,4 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -361,6 +362,7 @@ const BackpackingIndia = memo(() => {
         {/* Internal links */}
         <section className="py-14 px-4">
           <div className="container mx-auto max-w-3xl text-center">
+            <RealPhotos className="mb-10" title="The Meghalaya leg in photos" places={['Dawki', 'Nohkalikai', 'Mawlynnong']} />
             <h2 className="text-2xl font-bold font-playfair text-foreground mb-3">Plan the Meghalaya Leg</h2>
             <p className="text-sm text-muted-foreground">
               <Link to="/stays/best-hostel-in-shillong" className="underline hover:text-primary">Best hostel in Shillong</Link>

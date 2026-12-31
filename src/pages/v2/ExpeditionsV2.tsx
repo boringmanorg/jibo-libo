@@ -4,13 +4,12 @@
 import { Link, useParams } from '@/lib/router-compat';
 import NotFound from '@/pages/NotFound';
 import { EXPEDITION_ROUTES, EXPEDITION_TYPES, getExpeditionRoute, type ExpeditionType, type ExpeditionRouteStub } from '@/data/neTaxonomy';
-import { photoFor } from '@/data/v2TourImages';
-import { reviewedPhoto, reviewedAlt } from '@/data/tourPhotos';
-import { IMG } from '@/data/v2Images';
+import { routeScene } from '@/data/tourScenes';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { PageShell, PageHero, Btn, Section, H2, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { Photo, waLink } from '@/components/v2/primitives';
-import { TravelCardPhoto } from '@/components/v2/TravelCardPhoto';
+import { waLink } from '@/components/v2/primitives';
+import { SceneArt } from '@/components/v2/SceneArt';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { BOOKING_URL } from '@/data/booking';
 
 const typeLabel = (t: string) => (t === '4x4' ? '4x4' : 'Motorbike');
@@ -18,15 +17,9 @@ const PARTNER_NOTE = 'XTSY’s own stay is in New Shillong Township. Vehicles, h
 
 function RouteCard({ r, type }: { r: ExpeditionRouteStub; type: ExpeditionType }) {
   const d = r.byType[type];
-  const region = r.slug.includes('tawang') ? 'Arunachal Pradesh' : r.slug.includes('kohima') ? 'Nagaland' : 'Meghalaya';
-  const fallback = region === 'Arunachal Pradesh' ? IMG.arunachal : region === 'Nagaland' ? IMG.nagaland : IMG.dawki;
   return (
     <Link to={`/expeditions/${type}/${r.slug}`} className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
-      <TravelCardPhoto src={reviewedPhoto(`exp-${r.slug}`) || photoFor(r.name, r.highlights.join(' '))}
-        alt={reviewedAlt(`exp-${r.slug}`) ?? `${region} travel scene`}
-        caption="Route illustration" fallbackSrc={fallback}
-        fallbackAlt={region === 'Meghalaya' ? 'Dawki river in Meghalaya, a regional route illustration' : `${region} landscape, a regional route illustration`}
-        fallbackCaption={`${region} · regional route photo`} className="aspect-[421/220]" />
+      <SceneArt name={routeScene(r.slug)} decorative className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 23vw" />
       <div className="flex flex-col gap-2 p-6">
         <span className="text-[20px] font-extrabold leading-tight">{r.name}</span>
         <span className="text-[14px] text-xt-mute">{r.distanceKm} km · {r.difficulty} · {d?.duration}</span>
@@ -48,7 +41,7 @@ export function ExpeditionsIndexV2() {
         title="Roads worth the ride."
         text="Start in Shillong or Guwahati and compare four real road circuits: the Meghalaya loop, Guwahati–Shillong, Tawang via Assam and Kohima via Dimapur. Each guide covers distance, road conditions, best season, permits and a motorbike or 4x4 option. Check current access and weather before setting off."
         actions={<><Btn to="#routes">See the routes</Btn><Btn to={waLink('Hi XTSY! I want to plan an expedition. Route: … Dates: … Riders: …')} kind="outline-light">Ask on WhatsApp</Btn></>}
-        media={<Photo src={IMG.bumla} alt="Bumla Pass bike expedition" eager tone="night" className="aspect-[628/520] rounded-[32px]" />}
+        media={<SceneArt name="pass-ride" eager className="aspect-[628/520] rounded-[28px]" />}
       />
       <section className={`${PAD} pt-14`}>
         <nav aria-label="Adventure planning guides" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -110,7 +103,7 @@ export function ExpeditionRouteV2() {
         title={`${expedition.name.split(' — ')[0]} by ${label.toLowerCase()}`}
         text={intro}
         actions={<><Btn to={wa}>Ask on WhatsApp</Btn><Btn to={BOOKING_URL} kind="outline">Check availability</Btn></>}
-        media={<Photo src={reviewedPhoto(`exp-${expedition.slug}`) || photoFor(expedition.name, expedition.highlights.join(' '))} alt={expedition.name} eager tone="slate" className="aspect-[628/480] rounded-[32px]" />}
+        media={<SceneArt name={routeScene(expedition.slug)} eager className="aspect-[4/3] rounded-[28px]" />}
       />
 
       {highAltitude && (
@@ -153,6 +146,7 @@ export function ExpeditionRouteV2() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {expedition.highlights.map((h) => <div key={h} className="xt-reveal rounded-2xl bg-white p-5 text-[15px] font-bold">{h}</div>)}
         </div>
+        <RealPhotos places={expedition.highlights} />
         <div className="xt-reveal flex flex-col gap-3 text-[16px] leading-relaxed text-xt-mute">
           <h3 className="m-0 text-[20px] font-extrabold text-xt-ink">Road and riding conditions</h3>
           <p className="m-0">{expedition.roadNotes}</p>
