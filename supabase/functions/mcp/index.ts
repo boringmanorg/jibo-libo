@@ -2182,7 +2182,7 @@ var menuSections = [
     label: "Biryani",
     serving: "evening",
     note: "Each serves one.",
-    categories: [{ title: "Biryani", items: [egg("XTSY Egg Biryani", 260), non("XTSY Chicken Biryani", 300)] }]
+    categories: [{ title: "Biryani", items: [veg("XTSY Veg Biryani", 260), egg("XTSY Egg Biryani", 290), non("XTSY Chicken Biryani", 340), non("XTSY Chicken 65 Biryani", 380)] }]
   },
   {
     id: "chinese",
