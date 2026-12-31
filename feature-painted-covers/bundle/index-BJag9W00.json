@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-eu1kJ9RW.js",
-      "totalBytes": 429512,
-      "mappedBytes": 411662,
+      "bundleName": ".output/public/assets/index-BJag9W00.js",
+      "totalBytes": 429520,
+      "mappedBytes": 411670,
       "unmappedBytes": 17760,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -387,7 +387,7 @@
           "size": 6744
         },
         "../../../src/data/paintedCovers.ts": {
-          "size": 10946
+          "size": 10954
         },
         "../../../src/routes/index.tsx": {
           "size": 566
