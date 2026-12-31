@@ -1,3 +1,4 @@
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { createFileRoute } from '@tanstack/react-router';
 import { Breadcrumbs, Btn, PageShell, PAD, Section, H2, FaqList } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
@@ -58,9 +59,9 @@ function CherrapunjiRooms() {
           <Btn to="/stays" kind="outline" className="h-12">All stays</Btn>
         </div>
         <div className="flex min-w-0 flex-col gap-4" aria-label="Cherrapunji room photos">
-          <Photo eager src={STAY.photos[1].src} alt={STAY.photos[1].alt} className="aspect-[4/3] rounded-3xl" />
+          <PageCover className="aspect-[4/3]" />
           <div className="grid gap-4 sm:grid-cols-2">
-            {STAY.photos.filter((_, index) => index !== 1).map((photo) => <Photo key={photo.src} src={photo.src} alt={photo.alt} className="aspect-[4/3] rounded-2xl" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />)}
+            {[STAY.photos[1], ...STAY.photos.filter((_, index) => index !== 1)].map((photo) => <Photo key={photo.src} src={photo.src} alt={photo.alt} className="aspect-[4/3] rounded-2xl" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />)}
           </div>
         </div>
       </section>

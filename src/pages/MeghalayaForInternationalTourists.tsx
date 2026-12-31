@@ -1,4 +1,4 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { NextReads } from '@/components/v2/NextReads';
@@ -39,6 +39,8 @@ export default function MeghalayaForInternationalTourists() {
             widely spoken and Meghalaya is one of India's safest states for solo travellers.
           </p>
         </section>
+
+        <RoutePhoto className="mb-10" />
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold mb-4">1. Indian e-Visa basics</h2>

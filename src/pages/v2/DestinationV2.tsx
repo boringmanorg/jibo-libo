@@ -19,7 +19,9 @@ import { getDestinationBySlug, getDestinationImages, meghalayaDestinations, type
 import { destinationPath, getCitySlugForDestination, getCityBySlug } from '@/data/neTaxonomy';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { Photo, PhotoCaption } from '@/components/v2/primitives';
+import { SceneArt } from '@/components/v2/SceneArt';
+import { COVER_SIZES } from '@/components/v2/RouteHeroCard';
+import { placeScene, sceneIsStandIn } from '@/data/placeScenes';
 import { DestinationCardPhoto } from '@/components/v2/TravelCardPhoto';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
@@ -64,6 +66,7 @@ export default function DestinationV2() {
   if ((slug && GONE_SLUGS.has(slug)) || runtimeStatus === 410) return <NotFound statusCode={410} />;
   if (!destination) return <NotFound />;
   const quick = quickFactsFor(destination);
+  const cover = placeScene(destination.slug);
 
   const images = getDestinationImages(destination.slug, 6);
   // Regional stand-ins ("not a photograph of the named attraction") are not shown (owner, 4 Dec 2026).
@@ -221,15 +224,14 @@ export default function DestinationV2() {
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Things to do', to: '/guides/things-to-do-in-meghalaya' }, { label: destination.name }]} />
         <section className="relative mt-4 overflow-hidden bg-xt-pine text-[#EAF0EA]">
           <div className={`${PAD} relative grid items-end gap-8 py-14 lg:grid-cols-12 lg:py-20`}>
-            <div className={`relative flex flex-col gap-4 ${realImages[0] ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
+            <div className={`relative flex flex-col gap-4 ${cover ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
               <Link to={categoryLink.to} className="xt-in text-[15px] font-bold text-[#EAF0EA] hover:text-white">← {categoryLink.label}</Link>
               <h1 className="xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:text-[104px] lg:text-[124px]">{destination.name}</h1>
               <p className="xt-in xt-d2 m-0 max-w-[640px] font-serif text-[19px] leading-relaxed text-[#C8D6CC] sm:text-[22px]">{destination.heroTagline ?? destination.shortDescription}</p>
             </div>
-            {realImages[0] && (
+            {cover && (
               <div className="lg:col-span-5">
-                <Photo src={realImages[0].src} alt={realImages[0].alt} eager tone="pine" className="xt-in xt-d2 aspect-[520/420] rounded-[28px]" />
-                <PhotoCaption src={realImages[0].src} className="mt-1.5" color="text-[#C8D6CC]" />
+                <SceneArt name={cover} eager decorative={sceneIsStandIn(destination.slug)} sizes={COVER_SIZES} className="xt-in xt-d2 aspect-[520/420] rounded-[28px]" />
               </div>
             )}
           </div>
@@ -270,6 +272,12 @@ export default function DestinationV2() {
               <H2>Overview</H2>
               <p className="m-0 whitespace-pre-line font-serif text-[18px] leading-[1.7] sm:text-[20px]">{destination.description}</p>
             </section>
+            {realImages.length > 0 && (
+              <section className="flex flex-col gap-4">
+                <H2>Photo gallery</H2>
+                <DestinationGallery images={realImages} destinationName={destination.name} />
+              </section>
+            )}
             <BookingCTA destination={destination} placement="top" />
             {quick && <StayAndTourCTA place={destination.name} />}
             {showShillongHostelLink && <ShillongHostelLinkBlock nearName={destination.name} source={`destination_${destination.slug}`} />}
@@ -279,12 +287,6 @@ export default function DestinationV2() {
                 <p className="m-0 whitespace-pre-line font-serif text-[18px] leading-[1.7] sm:text-[20px]">{livePrice(b.body)}</p>
               </section>
             ))}
-            {realImages.length > 0 && (
-              <section className="flex flex-col gap-4">
-                <H2>Photo gallery</H2>
-                <DestinationGallery images={realImages} destinationName={destination.name} />
-              </section>
-            )}
             <section className="xt-reveal flex flex-col gap-3">
               <H2>Best time to visit</H2>
               <p className="m-0 font-serif text-[18px] leading-[1.7]">{destination.bestTimeToVisit}</p>

@@ -3,7 +3,7 @@ import { Helmet } from '@/lib/seo/helmet';
 import { cn } from '@/lib/utils';
 import { Breadcrumbs, Btn, FaqList, H2, PAD, PageShell, Section } from '@/components/v2/blocks';
 import { EnquiryForm } from '@/components/v2/EnquiryForm';
-import { Photo } from '@/components/v2/primitives';
+import { Photo, PhotoCaption } from '@/components/v2/primitives';
 import { weddingWa, WeddingDay, WeddingFilm, WeddingHero, WeddingIncluded, WeddingPlaceCards, WeddingPrices, WeddingSuite } from '@/components/v2/weddings';
 import { WEDDING_HUB, weddingPlace, type WeddingPlace } from '@/data/weddings';
 
@@ -22,7 +22,7 @@ export default function WeddingPlacePage({ slug }: { slug: WeddingPlace['slug'] 
     <>
       <Helmet><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>
       <PageShell bar={{ label: 'Get a quote', to: weddingWa(p.place), note: `${p.place} wedding` }} cta={{ title: 'Let’s write yours.', sub: 'Share your dates and guest count on WhatsApp and we’ll send a first plan.' }}>
-        <WeddingHero photo={p.hero} concept={`${p.place} wedding, Meghalaya`} title={p.concept} text={p.answer}>
+        <WeddingHero scene={p.scene} concept={`${p.place} wedding, Meghalaya`} title={p.concept} text={p.answer}>
           <Btn to="#enquire">Plan your wedding</Btn><Btn to={weddingWa(p.place)} kind="outline-light">WhatsApp us</Btn>
         </WeddingHero>
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Meghalaya weddings', to: WEDDING_HUB }, { label: p.place }]} />
@@ -42,11 +42,14 @@ export default function WeddingPlacePage({ slug }: { slug: WeddingPlace['slug'] 
           </dl>
         </section>
 
-        {p.photos.length > 0 && (
-          <div className={cn(PAD, 'grid gap-4 sm:grid-cols-3')}>
-            {p.photos.map((x) => <Photo key={x.src} src={x.src} alt={x.alt} tone="pine" sizes="(max-width: 640px) 100vw, 33vw" className="xt-reveal aspect-[4/5] rounded-[24px]" />)}
-          </div>
-        )}
+        <div className={cn(PAD, 'grid gap-4', p.photos.length > 0 && 'sm:grid-cols-2 lg:grid-cols-4')}>
+          {[p.hero, ...p.photos].map((x) => (
+            <figure key={x.src} className="m-0 flex flex-col gap-1.5">
+              <Photo src={x.src} alt={x.alt} position={x.position} tone="pine" sizes={p.photos.length ? '(max-width: 640px) 100vw, 25vw' : '92vw'} className={cn('xt-reveal rounded-[24px]', p.photos.length ? 'aspect-[4/5]' : 'aspect-[4/3] sm:aspect-[21/9]')} />
+              <PhotoCaption src={x.src} />
+            </figure>
+          ))}
+        </div>
 
         <WeddingDay place={p.place} day={p.day} />
         <WeddingFilm title={p.film.title} text={p.film.text} />

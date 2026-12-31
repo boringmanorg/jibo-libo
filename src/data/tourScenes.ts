@@ -4,6 +4,8 @@
  * inside the page (src/data/tourRealPhotos.ts).
  */
 import type { SceneName } from '@/components/v2/SceneArt';
+import { PAGE_SCENES } from './pageScenes';
+import { placeScene } from './placeScenes';
 
 /** By tour id (src/data/travelData.ts). */
 const BY_ID: Record<string, SceneName> = {
@@ -33,22 +35,6 @@ const BY_SLUG: Record<string, SceneName> = {
   '7n-8d-tawang-tour': 'sela',
 };
 
-/** The other pages under /tours and /expeditions, by address. */
-const BY_PATH: Record<string, SceneName> = {
-  '/tours': 'journey',
-  '/tours/backpacking-india': 'train',
-  '/tours/3-day-meghalaya-itinerary': 'umiam',
-  '/tours/5-day-meghalaya-itinerary': 'bridge',
-  '/tours/budget-trip-to-meghalaya': 'village',
-  '/tours/meghalaya-adventure-tour': 'bridge',
-  '/tours/motorbike-expedition-northeast-india': 'pass-ride',
-  '/tours/4x4-expedition-meghalaya': 'road',
-  '/tours/meghalaya-couple-tour-package': 'umiam',
-  '/tours/meghalaya-tour-packages': 'journey',
-  '/tours/plan-trip-with-ai': 'journey',
-  '/tours/shillong-tour-package': 'wards',
-};
-
 /** Expedition routes (src/data/neTaxonomy.ts) by the place in their address. */
 const BY_ROUTE: [RegExp, SceneName][] = [[/tawang/, 'sela'], [/kohima/, 'nagaland'], [/loop/, 'dawki'], [/shillong/, 'road']];
 
@@ -62,5 +48,10 @@ export function tourScene(tour: { id?: string | number; location?: string }, slu
 }
 export const packageScene = (slug: string): SceneName => BY_SLUG[slug] ?? 'journey';
 export const routeScene = (slug: string): SceneName => BY_ROUTE.find(([re]) => re.test(slug))?.[1] ?? 'road';
-/** The illustrated cover of a page that isn't a single tour, or null when it keeps its photo. */
-export const pageScene = (path: string): SceneName | null => BY_PATH[path.replace(/\/+$/, '')] ?? null;
+/** The illustrated cover of any page that isn't a single tour or a guide, or null when it has none here. */
+export function pageScene(path: string): SceneName | null {
+  const p = path.replace(/\/+$/, '');
+  if (PAGE_SCENES[p]) return PAGE_SCENES[p];
+  const attraction = /^\/destinations\/[^/]+\/[^/]+\/([^/]+)$/.exec(p)?.[1];
+  return attraction ? placeScene(attraction) : null;
+}

@@ -3,6 +3,7 @@
  * The camp is an XTSY franchise accommodation partner; the partner runs the camp and its meals,
  * and the XTSY desk takes the booking. Prices come from src/data/shnonpedengCamp.ts.
  */
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { PageShell, PageHero, Btn, Section, H2, PriceCards, FaqList, PAD } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
 import { CAMP, CAMP_MEALS, CAMP_PHOTOS, CAMP_PLANS, CAMP_SEARCH } from '@/data/shnonpedengCamp';
@@ -31,7 +32,7 @@ export default function CampsiteV2() {
           title={CAMP.name}
           text={`Riverside tents at Shnonpedeng with a bonfire in the evening. ${CAMP.name} is an XTSY franchise accommodation partner: the partner runs the camp and its kitchen, and the XTSY desk takes your booking and stays your contact.`}
           actions={<><Btn to={wa} className="h-auto min-h-14 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn></>}
-          media={<Photo src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? 'Riverside tents on the Umngot'} eager tone="slate" className="aspect-[628/560] rounded-[32px]" />}
+          media={<PageCover />}
         />
 
         <Section id="packages">

@@ -1,5 +1,5 @@
 /** Shared sections for the destination wedding pages. */
-import { SceneArt } from './SceneArt';
+import { SceneArt, type SceneName } from './SceneArt';
 import type { ReactNode } from 'react';
 import { Link } from '@/lib/router-compat';
 import { cn } from '@/lib/utils';
@@ -7,22 +7,20 @@ import { COVERS } from '@/data/v2Images';
 import { RATES, rupees } from '@/data/meghalayaRates';
 import { WEDDING_HUB, WEDDING_INCLUDED, WEDDING_PLACES, WEDDING_PRICES, type WeddingPlace } from '@/data/weddings';
 import { Btn, H2, PAD, PriceCards, Section } from './blocks';
-import { Photo, PhotoCaption, waLink } from './primitives';
+import { Photo, waLink } from './primitives';
 
 export const weddingWa = (place = 'Meghalaya') => waLink(`Hi XTSY! We are planning a wedding in ${place}. Dates: … Guests: …`, 'weddings');
 
-/** Full-width photo with the page's promise on it. */
-export function WeddingHero({ photo, concept, title, text, children }: { photo: WeddingPlace['hero']; concept: string; title: string; text: string; children: ReactNode }) {
+/** Full-width illustration with the page's promise on it. */
+export function WeddingHero({ scene, concept, title, text, children }: { scene: SceneName; concept: string; title: string; text: string; children: ReactNode }) {
   return (
-    <section className="relative isolate flex min-h-[620px] flex-col justify-end overflow-hidden bg-xt-ink text-xt-paper sm:min-h-[720px]">
-      <Photo src={photo.src} alt={photo.alt} position={photo.position} eager tone="night" sizes="100vw" className="!absolute inset-0 -z-10" />
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1F2230]/90 via-[#1F2230]/55 to-transparent" />
-      <div className={cn(PAD, 'flex flex-col gap-5 pb-14 pt-40 sm:pb-20')}>
+    <section className="bg-xt-ink text-xt-paper">
+      <SceneArt name={scene} eager sizes="100vw" position="50% 72%" className="h-[300px] sm:h-[420px] lg:h-[560px]" />
+      <div className={cn(PAD, 'flex flex-col gap-5 py-10 sm:py-14')}>
         <p className="xt-in m-0 text-[18px] font-bold sm:text-[22px]">{concept}</p>
         <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{title}</h1>
         <p data-quick-answer className="xt-in xt-d2 m-0 max-w-[640px] text-[17px] leading-relaxed sm:text-[20px]">{text}</p>
         <div className="xt-in xt-d3 flex flex-wrap gap-3">{children}</div>
-        <PhotoCaption src={photo.src} color="text-white/80" />
       </div>
     </section>
   );
@@ -35,7 +33,7 @@ export function WeddingPlaceCards({ except }: { except?: WeddingPlace['slug'] })
     <div className={cn('grid gap-6', list.length > 1 && 'lg:grid-cols-2')}>
       {list.map((p) => (
         <Link key={p.slug} to={p.path} className="xt-reveal xt-lift group relative isolate flex min-h-[440px] flex-col justify-end overflow-hidden rounded-[32px] text-xt-paper hover:text-xt-paper sm:min-h-[540px]">
-          <Photo src={p.hero.src} alt={p.hero.alt} position={p.hero.position} tone="night" className="!absolute inset-0 -z-10" />
+          <SceneArt name={p.scene} sizes="(max-width: 1023px) 92vw, 46vw" className="absolute! inset-0 -z-10" />
           <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1F2230]/95 via-[#1F2230]/55 to-transparent" />
           <span className="flex flex-col gap-3 p-7 sm:p-10">
             <span className="text-[17px] font-bold">{p.place}, Meghalaya</span>

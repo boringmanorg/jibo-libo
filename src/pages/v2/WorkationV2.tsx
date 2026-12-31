@@ -2,12 +2,13 @@
  * /stays/workation — Workation (redesign). Plan prices are the same as the
  * previous page (₹5,400 / ₹22,999 / ₹64,999).
  */
+import { HostelPhotos } from '@/components/v2/HostelPhotos';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import SEOHead from '@/components/SEOHead';
 import { WORKATION_PLANS as PLANS } from '@/data/workationPlans';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
-import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, PriceCards, StatRow, FaqList, PAD } from '@/components/v2/blocks';
-import { Photo, LiveDot, waLink } from '@/components/v2/primitives';
+import { LiveDot, waLink } from '@/components/v2/primitives';
 import { menuSections } from '@/data/tabBistroMenu';
 import { BistroArt } from '@/components/v2/bistro/BistroArt';
 import { DietMark } from '@/components/v2/bistro/BistroMenu';
@@ -41,8 +42,9 @@ export default function WorkationV2() {
           title="Work from the pines."
           text="Stable business internet, a real workspace and breakfast every morning. Shillong stays around 15–25°C most of the year, so the only thing running hot is your laptop."
           actions={<><Btn to="#plans">See plans</Btn><Btn to={wa()} kind="outline">Ask about dates</Btn></>}
-          media={<Photo src={COVERS.workation} alt="XTSY Travellers Hostel, New Shillong Township" eager tone="slate" className="aspect-[628/560] rounded-[32px]" />}
+          media={<PageCover />}
         />
+        <HostelPhotos />
 
         <section className={`${PAD} pt-16`}>
           <StatRow stats={[{ v: 'Stable', l: 'Business internet' }, { v: 'Free', l: 'Parking' }, { v: '15–25°C', l: 'Most of the year' }, { v: '4.7', l: 'Google rating' }]} />

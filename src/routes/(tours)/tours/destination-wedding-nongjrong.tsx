@@ -1,11 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import WeddingPlacePage from "@/pages/v2/WeddingPlacePage";
 import { buildRouteHead } from "@/lib/seo-head";
-import { responsiveImage } from "@/data/cdnImages";
+import { scenePreload } from "@/components/v2/SceneArt";
 import { weddingPlace } from "@/data/weddings";
 
 const place = weddingPlace("nongjrong");
-const hero = responsiveImage(place.hero.src);
 
 export const Route = createFileRoute("/(tours)/tours/destination-wedding-nongjrong")({
   head: () =>
@@ -13,7 +12,7 @@ export const Route = createFileRoute("/(tours)/tours/destination-wedding-nongjro
       path: "/tours/destination-wedding-nongjrong",
       title: place.title,
       description: place.description,
-      ...(hero ? { preloadImage: hero.src, preloadImageSrcSet: hero.srcSet, preloadImageSizes: "100vw" } : {}),
+      ...scenePreload("wedding", "100vw"),
     }),
   component: () => <WeddingPlacePage slug="nongjrong" />,
 });

@@ -9,6 +9,8 @@ import { cn } from '@/lib/utils';
 
 const CARD = [480, 960] as const;
 const WIDE = [640, 1280, 1920] as const;
+/** The cover card on guide pages. */
+export const GUIDE_COVER_SIZES = '(max-width: 1024px) 100vw, 40vw';
 
 /** AVIF widths, WebP width, height at that width, background while loading, and the alt text. */
 const SCENES = {
@@ -24,7 +26,7 @@ const SCENES = {
   wards: [CARD, 640, 480, '#86B9A4', "Illustration of the arched footbridge at Ward's Lake, Shillong"],
   laitlum: [CARD, 640, 480, '#8DB594', 'Illustration of two walkers above the Laitlum canyons'],
   krang: [CARD, 640, 480, '#3FA8A8', 'Illustration of Krang Suri Falls and its turquoise pool'],
-  assam: [CARD, 640, 480, '#A8BF72', 'Illustration of a one-horned rhino in the grassland of Kaziranga, Assam'],
+  assam: [CARD, 640, 480, '#A8BF72', 'Illustration of a one-horned rhino in tall grassland'],
   tawang: [CARD, 640, 480, '#A9C3D1', 'Illustration of a hilltop monastery below snowy mountains in Arunachal Pradesh'],
   nagaland: [CARD, 640, 480, '#E9B48C', 'Illustration of a hornbill over a hill village in Nagaland'],
   manipur: [CARD, 640, 480, '#7FB0BC', 'Illustration of a canoe among the floating islands of Loktak Lake, Manipur'],
@@ -63,6 +65,46 @@ const SCENES = {
   murugan: [CARD, 640, 480, '#93A66F', 'Illustration of a hilltop temple and a peacock in Tamil Nadu'],
   pokhara: [CARD, 640, 480, '#6F9FC0', 'Illustration of boats on Phewa Lake below the Annapurna peaks, Nepal'],
   'tigers-nest': [CARD, 640, 480, '#8A958C', "Illustration of the Tiger's Nest monastery on its cliff, Bhutan"],
+  stupa: [CARD, 640, 480, '#C9B68F', 'Illustration of Boudhanath Stupa in Kathmandu with prayer flags'],
+  basecamp: [CARD, 640, 480, '#9FB3C6', 'Illustration of trekking tents below snow peaks in the Himalayas of Nepal'],
+  dzong: [CARD, 640, 480, '#7FA98F', 'Illustration of a Bhutanese dzong beside a river'],
+  pagoda: [CARD, 640, 480, '#D9A57A', 'Illustration of a pagoda temple and floating lamps by a river in Nepal'],
+  aizawl: [CARD, 640, 480, '#7F9F78', 'Illustration of houses climbing a hill in Mizoram'],
+  neermahal: [CARD, 640, 480, '#D9A78A', 'Illustration of the Neermahal lake palace in Tripura'],
+  ziro: [CARD, 640, 480, '#93BF62', 'Illustration of rice fields and bamboo houses in the Ziro valley, Arunachal Pradesh'],
+  suite: [CARD, 640, 480, '#4F4F78', 'Illustration of a couple outside a lit glass suite among pine trees'],
+  monsoon: [CARD, 640, 480, '#6F9A7F', 'Illustration of walkers with bamboo rain shields in front of monsoon waterfalls in Meghalaya'],
+  christmas: [CARD, 640, 480, '#4F5F8A', 'Illustration of the blue cathedral in Shillong and a lit Christmas tree'],
+  festival: [CARD, 640, 480, '#DDB07A', 'Illustration of dancers and drummers at a Meghalaya festival'],
+  ghats: [CARD, 640, 480, '#D9A078', 'Illustration of boats at the ghats of Varanasi at sunrise'],
+  desert: [CARD, 640, 480, '#E3AE6A', 'Illustration of camels in front of a desert fort in Rajasthan'],
+  valley: [CARD, 640, 480, '#B9CFDC', 'Illustration of a snowy Himalayan village by a river'],
+  brahmaputra: [CARD, 640, 480, '#B59A8F', 'Illustration of a river cruise boat on the Brahmaputra at Guwahati'],
+  kayak: [CARD, 640, 480, '#3FA3A3', 'Illustration of two kayaks on clear green water'],
+  zipline: [CARD, 640, 480, '#8FBCA4', 'Illustration of a rider on a zip line above a forest valley'],
+  township: [CARD, 640, 480, '#93B48A', 'Illustration of a road through New Shillong Township with pine hills behind'],
+  garage: [CARD, 640, 480, '#7F9A84', 'Illustration of a van, a yellow car and a motorbike on a hill road'],
+  desk: [CARD, 640, 480, '#C99A62', 'Illustration of a guest at a bamboo travel desk with a route map'],
+  planner: [CARD, 640, 480, '#B08A5A', 'Illustration of a trip map, a passport, a camera and a coffee on a table'],
+  women: [CARD, 640, 480, '#D9B08A', 'Illustration of four women travellers looking out over the hills'],
+  clouds: [CARD, 640, 480, '#D9A79A', 'Illustration of two travellers above a sea of clouds at sunrise'],
+  monoliths: [CARD, 640, 480, '#8FB07A', 'Illustration of the tall stone monoliths of the Jaintia Hills'],
+  birds: [CARD, 640, 480, '#A9CBA4', 'Illustration of two forest birds on a branch'],
+  couple: [CARD, 640, 480, '#D9B39A', 'Illustration of a couple in a hill meadow during a photo shoot'],
+  tiered: [CARD, 640, 480, '#5F8A80', 'Illustration of a wide waterfall in three tiers'],
+  steps: [CARD, 640, 480, '#A98A64', 'Illustration of a stepped waterfall and a turquoise pool'],
+  slender: [CARD, 640, 480, '#5F8A6A', 'Illustration of a slender waterfall on a green cliff'],
+  rainbow: [CARD, 640, 480, '#5F8F96', 'Illustration of a waterfall with a rainbow over its pool'],
+  twin: [CARD, 640, 480, '#6F9A7A', 'Illustration of two waterfalls side by side on a forest cliff'],
+  cavewalk: [CARD, 640, 480, '#7A5040', 'Illustration of walkers inside a cave with stalactites'],
+  bamboo: [CARD, 640, 480, '#9FA889', 'Illustration of a bamboo trail along a cliff'],
+  hotspring: [CARD, 640, 480, '#9FB08A', 'Illustration of bathers in a warm spring in the hills'],
+  lookout: [CARD, 640, 480, '#8FB49A', 'Illustration of visitors at a viewpoint above a hill town'],
+  suspension: [CARD, 640, 480, '#5FA398', 'Illustration of a suspension bridge over a clear river'],
+  bistro: [CARD, 640, 480, '#7A5038', 'Illustration of noodles, biryani, paneer curry and coffee on a table at TAB Bistro'],
+  'bistro-morning': [CARD, 640, 480, '#BD8F5C', 'Illustration of a breakfast table with an omelette, a dosa, puri and coffee'],
+  'bistro-tandoor': [CARD, 640, 480, '#523530', 'Illustration of a table of tikka, skewers and curry'],
+  'wedding-river': [[640, 1280, 1600], 1280, 960, '#8FA898', 'Illustration of a couple under a flower arch on a bamboo raft on the Umngot river'],
 } as const satisfies Record<string, readonly [readonly number[], number, number, string, string]>;
 
 /** Phones take the 828px cover even on very sharp screens: the 1200px one is almost twice the download for no visible gain. */
@@ -75,10 +117,10 @@ export const sceneSrc = (name: SceneName): string => `/img/art/${name}-${SCENES[
 export const sceneAvifSet = (name: SceneName): string => SCENES[name][0].map((w) => `/img/art/${name}-${w}.avif ${w}w`).join(', ');
 
 /** Head preload for a page whose cover is <SceneArt eager> with the default sizes; the same files, so it downloads once. */
-export const scenePreload = (name: SceneName) => ({
+export const scenePreload = (name: SceneName, sizes = '(max-width: 768px) 100vw, 50vw') => ({
   preloadImage: `/img/art/${name}-${SCENES[name][0][1]}.avif`,
   preloadImageSrcSet: sceneAvifSet(name),
-  preloadImageSizes: '(max-width: 768px) 100vw, 50vw',
+  preloadImageSizes: sizes,
 });
 
 export function SceneArt({ name, className, sizes = '(max-width: 768px) 100vw, 50vw', position, decorative, afterLoad, eager, style }: {

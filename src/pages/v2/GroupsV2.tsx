@@ -1,12 +1,13 @@
 /**
  * /stays/group-bookings-meghalaya — group trips, offsites and whole-dorm stays (redesign).
  */
+import { HostelPhotos } from '@/components/v2/HostelPhotos';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
-import { COVERS } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, Section, H2, FaqList, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { EnquiryForm } from '@/components/v2/EnquiryForm';
-import { Photo, waLink } from '@/components/v2/primitives';
+import { waLink } from '@/components/v2/primitives';
 import { BOOKING_URL } from '@/data/booking';
 
 const GROUP_WA = waLink('Hi XTSY! Group enquiry. Group size: __, dates: __, trip type: __.');
@@ -71,8 +72,9 @@ export default function GroupsV2() {
           title="One team for the whole group."
           text="Private trips for your own group, corporate offsites, whole-dorm stays at XTSY Travellers Hostel and group catering by TAB Bistro. Quote within ~1 hour · per-person group rates · direct desk coordination."
           actions={<><Btn to={GROUP_WA}>Get a group quote</Btn><Btn to={BOOKING_URL} kind="outline">Book a group stay</Btn></>}
-          media={<Photo src={COVERS.groups} alt="The games room at XTSY Travellers Hostel, New Shillong Township" eager tone="sand" className="aspect-[628/520] rounded-[32px]" />}
+          media={<PageCover />}
         />
+        <HostelPhotos />
 
         <Section>
           <H2 eyebrow="What we arrange">Five ways to travel together</H2>

@@ -2,10 +2,10 @@
  * /about/faq — FAQs with topic tabs (redesign). All answers are also emitted as
  * FAQPage structured data (rendered server-side by the route head).
  */
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { useState } from 'react';
 import { PageShell, PAD, Btn } from '@/components/v2/blocks';
-import { Photo, PhotoCaption, waLink } from "@/components/v2/primitives";
-import { COVERS } from '@/data/v2Images';
+import { waLink } from "@/components/v2/primitives";
 import { Button } from '@/components/ui/button';
 import { buildTopics } from './faqData';
 import { BOOKING_URL } from '@/data/booking';
@@ -19,12 +19,9 @@ export default function FaqV2() {
     <>
       <PageShell cta={{ title: 'Still wondering?', sub: 'Ask the XTSY desk on WhatsApp. We reply day and night.' }}>
         <section className={`${PAD} relative grid items-center gap-10 overflow-hidden bg-xt-ink py-16 text-xt-paper lg:grid-cols-2 lg:gap-14 lg:py-20`}>
-          <figure className="order-2 m-0 flex flex-col gap-1.5">
-            <Photo src={COVERS.home} alt="XTSY Travellers Hostel in New Shillong Township" eager className="aspect-[628/520] rounded-[28px]" sizes="(max-width: 1024px) 100vw, 45vw" />
-            <figcaption><PhotoCaption src={COVERS.home} color="text-white/80" className="[&_a]:text-white" /></figcaption>
-          </figure>
+          <PageCover className="order-2" />
           <div className="relative order-1 flex max-w-3xl flex-col gap-5">
-            <div className="xt-eyebrow text-[15px]">Your stay, answered</div>
+            <div className="xt-eyebrow text-[15px] text-[#F7C9D1]!">Your stay, answered</div>
             <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel FAQs</h1>
             <p className="max-w-xl text-[17px] leading-relaxed">Dorms from ₹450. New Shillong Township. Check-in 12 PM · check-out strictly 11 AM.</p>
             <div className="flex flex-wrap gap-3"><Btn to={BOOKING_URL}>Choose your stay</Btn><Btn to="/about/safety-house-rules" kind="light">Safety & house rules</Btn></div>

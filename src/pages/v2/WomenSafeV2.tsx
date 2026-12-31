@@ -1,3 +1,4 @@
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { STAY_TIMES_TEXT } from '@/data/hostelPolicies';
 /**
  * /stays/female-travellers — Women safe stays (redesign).
@@ -39,12 +40,7 @@ export default function WomenSafeV2() {
           title="Travel safe. Travel bold."
           text="Women-only dorm and spaces, female staff on call, and a community of women exploring the Northeast together."
           actions={<><Btn to={BOOKING_URL} kind="light">Book the female dorm · {price}</Btn><Btn to={waLink()} kind="outline-light">Speak to our team</Btn></>}
-          media={
-            <div className="relative flex aspect-square items-center justify-center">
-              <span aria-hidden="true" className="xt-live absolute h-[80%] w-[80%] rounded-full border-2 border-[#F7C9D1]" />
-              <Photo src={first(IMG.femaleDorm)} alt="The 4-bed female-only dorm" eager tone="sand" className="aspect-square w-[80%] rounded-full" />
-            </div>
-          }
+          media={<PageCover />}
         />
 
         <section className={`${PAD} grid gap-6 py-16 md:grid-cols-2 lg:py-24`}>

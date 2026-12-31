@@ -1,4 +1,4 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -145,7 +145,9 @@ const PlacesToVisitMeghalaya = () => {
             slugs={['dawki-umngot-river', 'double-decker-living-root-bridge', 'nohkalikai-falls', 'mawlynnong-village']}
           />
 
-          <section className="mt-12">
+          <RoutePhoto className="mt-12" />
+
+        <section className="mt-12">
             <h2 className="text-2xl font-bold text-foreground">Frequently Asked Questions</h2>
             <div className="mt-4 space-y-4">
               {FAQS.map((f) => (

@@ -1,4 +1,4 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { NextReads } from '@/components/v2/NextReads';
@@ -39,6 +39,8 @@ export default function HowToReachMeghalaya() {
             the nearest railheads are Guwahati (GHY) and Kamakhya (KYQ).
           </p>
         </section>
+
+        <RoutePhoto className="mb-10" />
 
         <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-12">
           <Card className="p-5">

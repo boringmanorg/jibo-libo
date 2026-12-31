@@ -3,8 +3,9 @@
  * JSON-LD is rendered by the route head (server-side); this page shows the same
  * facts, prices (static owner-approved catalogue) and FAQs.
  */
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
-import { COVERS, HERO_IMAGE, IMG, first } from '@/data/v2Images';
+import { COVERS, IMG, first } from '@/data/v2Images';
 import { cdn } from '@/data/cdnImages';
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
@@ -13,7 +14,7 @@ import { GOOGLE_RATING } from '@/data/brandFacts';
 import { fromXtsy } from '@/lib/travel/routing';
 import { XTSY_MAPS_URL } from '@/data/siteSchemas';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { Photo, PhotoCaption } from '@/components/v2/primitives';
+import { Photo } from '@/components/v2/primitives';
 import { Reviews } from '@/components/v2/home/HomeReviews';
 import { BOOKING_URL } from '@/data/booking';
 import { STAY_TIMES_TEXT, HOSTEL_POLICIES, PAY_AT_HOTEL_POINTS } from '@/data/hostelPolicies';
@@ -88,10 +89,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
             <Link to="/stays" className="xt-btn flex h-12 items-center rounded-full border-[1.5px] border-xt-ink px-6 text-[15px] font-extrabold text-xt-ink hover:text-xt-ink">All XTSY stays</Link>
           </div>
         </div>
-        <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
-          <Photo src={COVERS.home} alt="XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township" eager tone="pine" position={HERO_IMAGE.position} sizes="(max-width: 1024px) 100vw, 40vw" className="aspect-[4/5] rounded-[28px] sm:aspect-[5/4]" />
-          <PhotoCaption src={COVERS.home} />
-        </figure>
+        <div className="lg:col-span-5"><PageCover className="aspect-[5/4]" /></div>
       </section>
 
       {/* Key facts in one table, worded the same as the schema, so searches and AI answers can quote them. */}

@@ -1,8 +1,9 @@
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { ShieldCheck, Moon, Clock, Users, LockKeyhole, MessageCircle } from 'lucide-react';
 import { PageShell, PAD, Btn } from '@/components/v2/blocks';
-import { Photo, PhotoCaption, waLink } from "@/components/v2/primitives";
+import { Photo, waLink } from "@/components/v2/primitives";
 import { COVERS } from '@/data/v2Images';
-import { STAY_TIMES_TEXT, BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
+import { STAY_TIMES_TEXT, BOOKING_POLICY_ANSWER, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
 import { PROPERTY_ADDRESS, BRAND } from '@/data/brandFacts';
 import { roomPrice, inr } from '@/components/v2/pricing';
 import { BOOKING_URL } from '@/data/booking';
@@ -17,12 +18,9 @@ export default function HostelSafetyV2() {
   return (
     <PageShell cta={{ title: 'A question before you arrive?', sub: 'Speak with the XTSY desk about your stay.' }}>
       <section className={`${PAD} relative grid items-center gap-10 overflow-hidden bg-xt-ink py-16 text-xt-paper lg:grid-cols-2 lg:gap-14 lg:py-20`}>
-        <figure className="order-2 m-0 flex flex-col gap-1.5">
-          <Photo src={COVERS.home} alt="XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township" eager className="aspect-[628/520] rounded-[28px]" sizes="(max-width: 1024px) 100vw, 45vw" />
-          <figcaption><PhotoCaption src={COVERS.home} color="text-white/80" className="[&_a]:text-white" /></figcaption>
-        </figure>
+        <PageCover className="order-2" />
         <div className="relative order-1 flex max-w-3xl flex-col gap-5">
-          <div className="xt-eyebrow text-[15px]">Stay with respect</div>
+          <div className="xt-eyebrow text-[15px] text-[#F7C9D1]!">Stay with respect</div>
           <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel<br />Safety & house rules</h1>
           <p className="max-w-xl text-[17px] leading-relaxed">A shared home for travellers in New Shillong Township. Rest well, respect your roommates, and reach out whenever you need help.</p>
           <div className="flex flex-wrap gap-3"><Btn to={BOOKING_URL}>Book a stay</Btn><Btn to="/about/faq" kind="light">Hostel FAQs</Btn></div>

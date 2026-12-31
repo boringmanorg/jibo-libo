@@ -84,7 +84,7 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
   'xtsy-270': {
     title: "Experience by XTSY — Glass Suite in New Shillong | XTSY",
     description: "India's first 270° panoramic glass suite in Shillong. Mountain views, luxury glamping. Perfect for couples & anniversaries.",
-    keywords: "glass suite Shillong, stargazing room India, luxury glamping Meghalaya, romantic stay Shillong",
+    keywords: "glass suite Shillong, luxury glamping Meghalaya, romantic stay Shillong",
   },
   'xtsy-rentals': {
     title: "Bike & Car Rentals in Shillong | XTSY Rentals",
