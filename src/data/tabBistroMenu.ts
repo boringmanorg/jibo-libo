@@ -1,5 +1,5 @@
 /**
- * TAB Bistro by XTSY — official menu (Flavour. Food. Fusion.), effective 1 January 2027.
+ * TAB Bistro by XTSY — official menu (Flavour. Food. Fusion.), effective 3 January 2027.
  *
  * Source of truth: the current printed menu. Item order follows the printed card so the two can
  * be checked line by line. `name` is the full dish name used on its own by Google, AI assistants
