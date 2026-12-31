@@ -12,6 +12,8 @@
  */
 import appCssText from '../styles.css?inline';
 import { routeHero } from '@/data/routeHeroes';
+import { pageScene } from '@/data/tourScenes';
+import { sceneAvifSet } from '@/components/v2/SceneArt';
 import { guideTopicPhoto } from '@/data/guideTopicPhotos';
 import { guidesPayload } from '@/lib/seo/guidePageData';
 import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
@@ -78,6 +80,8 @@ export function routeHeroPreload(pathname: string): string {
     const first = guidesPayload().groups[0];
     return first ? imagePreload(guideTopicPhoto(first.label).src, '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw') : '';
   }
+  const scene = pageScene(path);
+  if (scene) return `<link rel="preload" as="image" type="image/avif" imagesrcset="${attr(sceneAvifSet(scene))}" imagesizes="(max-width: 768px) 100vw, 45vw" fetchpriority="high"/>`;
   const hero = routeHero(path);
   return hero ? imagePreload(hero.src, '(max-width: 768px) 100vw, 45vw') : '';
 }

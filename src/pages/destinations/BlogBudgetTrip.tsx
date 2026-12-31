@@ -1,4 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -58,6 +59,8 @@ const BlogBudgetTrip = () => (
             <div className="flex justify-between border-t border-border pt-2 mt-2"><span className="font-bold text-foreground">Total</span><span className="font-bold text-foreground text-lg">₹8,000</span></div>
           </div>
         </div>
+
+        <RealPhotos className="mt-10" max={3} places={['Dawki', 'Double-decker', 'Nohkalikai']} />
 
         <PageNotes
           variant="plain"

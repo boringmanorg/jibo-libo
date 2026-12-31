@@ -1,4 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -47,6 +48,8 @@ const BlogItinerary5Day = () => (
             </div>
           ))}
         </div>
+
+        <RealPhotos className="mt-10" max={6} places={['Umiam', 'Dawki', 'Double-decker', 'Nohkalikai', 'Laitlum', 'Mawlynnong']} />
 
         <PageNotes
           variant="plain"

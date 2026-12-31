@@ -1,4 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -101,7 +102,9 @@ const MeghalayaTourPackages = () => {
             ))}
           </div>
 
-          <div className="mt-12"><StayAndTourCTA /></div>
+          <RealPhotos className="mt-10" max={6} places={['Dawki', 'Double-decker', 'Krang Suri', 'Umiam', 'Laitlum', 'Mawlynnong']} />
+
+        <div className="mt-12"><StayAndTourCTA /></div>
 
           <nav className="mt-12 border-t border-border pt-8">
             <h2 className="text-lg font-semibold text-foreground mb-4">Related Pages</h2>

@@ -1,4 +1,5 @@
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -74,6 +75,8 @@ const MeghalayaCoupleTourPackage = () => (
             Book via WhatsApp
           </button>
         </div>
+
+        <RealPhotos className="mt-10" max={3} places={['Laitlum', 'Dawki', 'Mawlynnong']} />
 
         <PageNotes
           variant="plain"

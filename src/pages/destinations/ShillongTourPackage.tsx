@@ -1,5 +1,6 @@
 import { PACKAGE_TERMS, priceLine } from '@/data/meghalayaRates';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -63,7 +64,9 @@ const ShillongTourPackage = () => {
             {nearShillong.map(d => <DestinationCard key={d.slug} destination={d} />)}
           </div>
 
-          <section className="mt-12 bg-primary/10 rounded-2xl p-8 text-center">
+          <RealPhotos className="mt-10" max={3} places={['Umiam', 'Elephant Falls', 'Laitlum']} />
+
+        <section className="mt-12 bg-primary/10 rounded-2xl p-8 text-center">
             <h2 className="text-2xl font-bold text-foreground">Book the 3-day Shillong tour</h2>
             <p className="mt-2 text-muted-foreground">{priceLine('3d')}. Includes your stay, a private 5-seater car with driver, and pickup and drop in Guwahati. {PACKAGE_TERMS}</p>
             <button
