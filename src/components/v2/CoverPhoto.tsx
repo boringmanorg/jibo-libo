@@ -25,7 +25,8 @@ export function CoverPhoto({ photo, sizes, className, figureClassName, captionCo
 export function CoverFigure({ src, alt, sizes, className, figureClassName, captionColor }: { src: string; alt: string; sizes: string; className?: string; figureClassName?: string; captionColor?: string }) {
   return (
     <figure className={cn('m-0 flex flex-col gap-1.5', figureClassName)}>
-      <Photo src={src} alt={alt} eager sizes={sizes} className={className} />
+      {/* The hostel's front: keep the whole lit sign in the frame. */}
+      <Photo src={src} alt={alt} eager sizes={sizes} position={src.includes('xtsy-hostel-front') ? '88% 50%' : undefined} className={className} />
       <span className="flex flex-wrap items-center justify-between gap-2 pt-1.5"><PhotoRow className="p-0" /><RealPhotosButton /></span>
       {/* XTSY's own photos need no credit; everyone else's keep theirs, as their licences ask. */}
       {/^\/img\/(pl|px|sp)\//.test(src) && <figcaption><PhotoCaption src={src} color={captionColor} className={captionColor ? '[&_a]:text-inherit' : undefined} /></figcaption>}
