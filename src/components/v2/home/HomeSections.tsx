@@ -277,7 +277,7 @@ export function ToursRow() {
     .map((s) => SIGNATURE_PACKAGES.find((p) => p.slug === s))
     .filter((p): p is (typeof SIGNATURE_PACKAGES)[number] => Boolean(p));
   const photos: Record<string, { src: string; alt: string }> = {
-    '6n-7d-meghalaya-tour': { src: '/img/px/sig-6n-7d-meghalaya-tour-1280.webp', alt: 'The hills of Mawphanlur, Meghalaya' },
+    '6n-7d-meghalaya-tour': { src: '/img/px/tour-6-1280.webp', alt: 'Krang Suri Falls, Meghalaya' },
     '4n-5d-shillong-meghalaya-tour': { src: '/img/px/sig-4n-5d-shillong-meghalaya-tour-1280.webp', alt: 'Boats on a lake in Meghalaya' },
     '5n-6d-tawang-tour': { src: '/img/px/sig-5n-6d-tawang-tour-1280.webp', alt: 'Snowy mountains in Tawang' },
   };

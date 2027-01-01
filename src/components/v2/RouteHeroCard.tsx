@@ -70,7 +70,7 @@ export function HeroSplit({ children, className, dark }: { children: ReactNode; 
   const hero = useRouteHero();
   if (!hero && !pageCoverKey(pathname)) return <>{children}</>;
   return (
-    <div className={cn('grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,42%)] md:gap-10', className)}>
+    <div className={cn('mb-8 grid items-center gap-8 md:grid-cols-[minmax(0,1fr)_minmax(0,42%)] md:gap-10', className)}>
       <div className="min-w-0">{children}</div>
       <RouteHeroCard dark={dark} />
     </div>
