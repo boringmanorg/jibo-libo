@@ -2,11 +2,11 @@
  {
   "route": "/",
   "status": 200,
-  "wallMs": 9610,
-  "ttfb": 155,
-  "fcp": 548,
+  "wallMs": 9676,
+  "ttfb": 156,
+  "fcp": 648,
   "lcp": {
-   "t": 1952,
+   "t": 1992,
    "size": 76050,
    "url": "http://localhost:4174/img/cover/hostel-wide-1280.avif",
    "tag": "IMG",
@@ -15,7 +15,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 548,
+    "t": 648,
     "size": 46410,
     "url": "",
     "tag": "H1",
@@ -23,7 +23,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 1952,
+    "t": 1992,
     "size": 76050,
     "url": "http://localhost:4174/img/cover/hostel-wide-1280.avif",
     "tag": "IMG",
@@ -33,7 +33,7 @@
   ],
   "cls": 0,
   "shifts": [],
-  "requests": 93,
+  "requests": 91,
   "byType": {
    "image": {
     "n": 12,
@@ -54,10 +54,6 @@
    "stylesheet": {
     "n": 2,
     "kb": 178
-   },
-   "other": {
-    "n": 2,
-    "kb": 0
    }
   },
   "biggest": [
@@ -138,11 +134,11 @@
  {
   "route": "/best-hostel-in-shillong",
   "status": 200,
-  "wallMs": 9329,
-  "ttfb": 308,
-  "fcp": 636,
+  "wallMs": 9422,
+  "ttfb": 312,
+  "fcp": 700,
   "lcp": {
-   "t": 636,
+   "t": 700,
    "size": 106602,
    "url": "",
    "tag": "P",
@@ -151,7 +147,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 636,
+    "t": 700,
     "size": 106602,
     "url": "",
     "tag": "P",
@@ -262,11 +258,11 @@
  {
   "route": "/cheap-hostels-shillong",
   "status": 200,
-  "wallMs": 9327,
-  "ttfb": 307,
-  "fcp": 632,
+  "wallMs": 9408,
+  "ttfb": 308,
+  "fcp": 684,
   "lcp": {
-   "t": 632,
+   "t": 684,
    "size": 58028,
    "url": "",
    "tag": "P",
@@ -275,7 +271,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 632,
+    "t": 684,
     "size": 58028,
     "url": "",
     "tag": "P",
@@ -284,21 +280,7 @@
    }
   ],
   "cls": 0,
-  "shifts": [
-   {
-    "v": 0.0001,
-    "t": 1156,
-    "nodes": [
-     "LI.flex items-center gap-1.5 min-w-0"
-    ],
-    "rects": [
-     "65,124 146x34 -> 68,124 147x34"
-    ],
-    "text": [
-     "Hostel beds in Shillong"
-    ]
-   }
-  ],
+  "shifts": [],
   "requests": 82,
   "byType": {
    "document": {
@@ -400,11 +382,11 @@
  {
   "route": "/shillong-dormitory",
   "status": 200,
-  "wallMs": 9355,
-  "ttfb": 308,
-  "fcp": 604,
+  "wallMs": 9395,
+  "ttfb": 312,
+  "fcp": 632,
   "lcp": {
-   "t": 604,
+   "t": 632,
    "size": 92364,
    "url": "",
    "tag": "P",
@@ -413,7 +395,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 604,
+    "t": 632,
     "size": 92364,
     "url": "",
     "tag": "P",
@@ -425,7 +407,7 @@
   "shifts": [
    {
     "v": 0.0003,
-    "t": 1138,
+    "t": 1166,
     "nodes": [
      "LI.flex items-center gap-1.5 min-w-0",
      "LI.flex items-center gap-1.5 shrink-0"
@@ -545,11 +527,11 @@
  {
   "route": "/xtsy-270",
   "status": 200,
-  "wallMs": 11649,
-  "ttfb": 308,
-  "fcp": 620,
+  "wallMs": 11647,
+  "ttfb": 307,
+  "fcp": 676,
   "lcp": {
-   "t": 1884,
+   "t": 1972,
    "size": 81812,
    "url": "http://localhost:4174/img/cover/xtsy-270-xtsy270-6-960.avif",
    "tag": "IMG",
@@ -558,7 +540,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 620,
+    "t": 676,
     "size": 46170,
     "url": "",
     "tag": "H1",
@@ -566,7 +548,7 @@
     "text": "Experience by XTSY: The Romantic Couple Stay in India is now"
    },
    {
-    "t": 1884,
+    "t": 1972,
     "size": 81812,
     "url": "http://localhost:4174/img/cover/xtsy-270-xtsy270-6-960.avif",
     "tag": "IMG",
@@ -578,7 +560,7 @@
   "shifts": [
    {
     "v": 0.0058,
-    "t": 1177,
+    "t": 1208,
     "nodes": [
      "#text.",
      "DIV.xt-in xt-d2 flex items-end gap-4",
@@ -587,11 +569,11 @@
      "IMG.xt-love pointer-events-none absolute -top-8 left-1/2 h-7 w-7 -translate-x-1/2 sm"
     ],
     "rects": [
-     "14,597 362x78 -> 14,597 362x78",
-     "25,689 342x70 -> 16,689 359x70",
-     "60,397 271x23 -> 57,397 277x23",
+     "14,598 362x78 -> 14,598 362x78",
+     "25,690 342x70 -> 16,690 359x70",
+     "60,398 271x23 -> 57,398 277x23",
      "62,835 267x9 -> 59,835 273x9",
-     "298,366 27x27 -> 290,367 27x27"
+     "298,367 27x27 -> 290,367 27x27"
     ],
     "text": [
      "A 270° panoramic glass suite in the pine",
@@ -707,11 +689,11 @@
  {
   "route": "https://xtsy.one/",
   "status": 200,
-  "wallMs": 9815,
-  "ttfb": 176,
-  "fcp": 600,
+  "wallMs": 9820,
+  "ttfb": 171,
+  "fcp": 672,
   "lcp": {
-   "t": 2284,
+   "t": 2312,
    "size": 85410,
    "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -720,7 +702,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 600,
+    "t": 672,
     "size": 38556,
     "url": "",
     "tag": "H1",
@@ -728,7 +710,7 @@
     "text": "XTSY Travellers Hostel"
    },
    {
-    "t": 2284,
+    "t": 2312,
     "size": 85410,
     "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -740,7 +722,7 @@
   "shifts": [
    {
     "v": 0.0091,
-    "t": 2173,
+    "t": 2243,
     "nodes": [
      "H1.xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl",
      "DIV.mt-7 flex flex-wrap gap-3",
@@ -761,7 +743,7 @@
     ]
    }
   ],
-  "requests": 89,
+  "requests": 88,
   "byType": {
    "image": {
     "n": 12,
@@ -784,10 +766,6 @@
     "kb": 178
    },
    "fetch": {
-    "n": 1,
-    "kb": 0
-   },
-   "other": {
     "n": 1,
     "kb": 0
    }
