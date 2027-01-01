@@ -841,7 +841,7 @@ img.lazy-below-fold {
    Light "mist" theme (January 2027 look) with Staatliches display type and Manrope body.
    Pages opt in by wrapping content in .xt (see src/components/v2). */
 @theme inline {
-  --font-display: "Staatliches", "Staatliches Fallback", Impact, sans-serif;
+  --font-display: "XTSY TM", "Staatliches", "Staatliches Fallback", Impact, sans-serif;
   --font-manrope: "Manrope", "Manrope Fallback", system-ui, sans-serif;
   --color-xt-crimson: #A12444;
   --color-xt-crimson-dark: #8A1D3A;
@@ -865,7 +865,7 @@ img.lazy-below-fold {
 
 .xt { background: #EEF3F1; color: #1F2438; font-family: "Manrope", "Manrope Fallback", system-ui, sans-serif; }
 .xt a:not([class*="text-"]) { color: inherit; }
-.xt-display { font-family: "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-weight: 400; letter-spacing: 0.01em; }
+.xt-display { font-family: "XTSY TM", "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-weight: 400; letter-spacing: 0.01em; }
 .xt-eyebrow { font-family: "Manrope", "Manrope Fallback", system-ui, sans-serif; font-weight: 700; letter-spacing: 0; text-transform: none; color: #A12444; }
 
 @keyframes xtRise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
@@ -1002,7 +1002,7 @@ body.reduce-motion .xt-suite-motion :is(.tgh-tile, .tgh-tablet-track, .xt-love, 
   color: hsl(var(--foreground));
   font-family: "Manrope", "Manrope Fallback", system-ui, sans-serif;
 }
-.public-design :where(h1, h2):not(.xt *) { font-family: "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-weight: 400; letter-spacing: 0; }
+.public-design :where(h1, h2):not(.xt *) { font-family: "XTSY TM", "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-weight: 400; letter-spacing: 0; }
 .public-design :where(main > section, article > section) { scroll-margin-top: 7rem; }
 .public-design :where(input, textarea, select) { font-size: max(16px, 1em); }
 .public-design .xt { --background: 156 17% 94%; --foreground: 229 21% 15%; }
@@ -1047,7 +1047,7 @@ body.reduce-motion .xt-suite-motion :is(.tgh-tile, .tgh-tablet-track, .xt-love, 
   color-scheme: light;
 }
 .xt-console :where(input, textarea, select) { font-size: max(16px, 1em); }
-.xt-console :where(h1, h2).xt-display { font-family: "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-weight: 400; letter-spacing: 0.01em; }
+.xt-console :where(h1, h2).xt-display { font-family: "XTSY TM", "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-weight: 400; letter-spacing: 0.01em; }
 .xt-console :where([data-slot="card"], .rounded-lg.border.bg-card) { box-shadow: 0 1px 0 rgba(31, 34, 48, 0.04); }
 
 /* Guest tap targets: every button and standalone link is at least 48px tall on touch screens.
@@ -1088,7 +1088,7 @@ body.reduce-motion .xt-suite-motion :is(.tgh-tile, .tgh-tablet-track, .xt-love, 
   .checkin-a4-brand img { width: 72mm; height: auto; }
   .checkin-a4-heading { margin-top: 7mm; }
   .checkin-a4-heading p { margin: 0; color: #b8324f; font-size: 10pt; font-weight: 800; letter-spacing: 0.18em; }
-  .checkin-a4-heading h1 { margin: 2mm 0 0; font-family: "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-size: 38pt; font-weight: 400; line-height: 1; }
+  .checkin-a4-heading h1 { margin: 2mm 0 0; font-family: "XTSY TM", "Staatliches", "Staatliches Fallback", Impact, sans-serif; font-size: 38pt; font-weight: 400; line-height: 1; }
   .checkin-a4-heading h2 { margin: 3mm 0 0; font-size: 20pt; line-height: 1.2; }
   .checkin-a4-heading span { display: block; margin-top: 1.5mm; color: #5b5e6c; font-size: 11pt; }
   .checkin-a4-scan { margin-top: 5mm; }

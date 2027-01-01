@@ -1411,28 +1411,6 @@ export const OPTIMIZED_IMAGES: Record<string, { w: number; h: number; srcs: [num
    ]
   ]
  },
- "/__l5e/assets-v1/25f05fa4-5f52-4eda-ab5a-216c4b4b5772/xtsy-tab-bistro-by-xtsy.jpeg": {
-  "w": 5712,
-  "h": 3213,
-  "srcs": [
-   [
-    480,
-    "/img/o/xtsy-tab-bistro-by-xtsy-480.webp"
-   ],
-   [
-    640,
-    "/img/o/xtsy-tab-bistro-by-xtsy-640.webp"
-   ],
-   [
-    828,
-    "/img/o/xtsy-tab-bistro-by-xtsy-828.webp"
-   ],
-   [
-    1280,
-    "/img/o/xtsy-tab-bistro-by-xtsy-1280.webp"
-   ]
-  ]
- },
  "/__l5e/assets-v1/7c3e89c9-cddc-4c6a-894d-fdc3baf45b1a/xtsyvoyage-arunachal-pradesh-cover-image.jpeg": {
   "w": 500,
   "h": 550,

@@ -18,7 +18,7 @@ export const IMG = {
   // (Property Image 1 and Images 4 are curtain close-ups. Images 2 and 3, the gate and driveway, were removed at the owner's request on 25 Dec 2026.)
   property: cdnMany(['xtsy/Property Images 8.jpg', 'xtsy/Property Images 6.jpg', 'xtsy/Property Images 15.jpg', 'xtsy/Property Images 9.jpg', 'xtsy/Property Images 13.jpg', 'xtsy/Property Images 22.jpg', 'xtsy/Property Images 25.JPG', 'xtsy/Property Images 21.jpg']),
   king: ROOM_IMAGES['king-double-room'] ?? [],
-  bistro: [BISTRO_COVER, ...cdnMany(['xtsy/TAB Bistro by XTSY.jpeg'])],
+  bistro: [BISTRO_COVER],
   campsite: cdnMany([
     'xtsy-adventure-campsite/Dawki Campsite 4.jpeg',
     'xtsy-adventure-campsite/Dawki Campsite 1.jpeg',

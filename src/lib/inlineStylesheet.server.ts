@@ -90,8 +90,7 @@ export function routeHeroPreload(pathname: string): string {
   }
   if (path === '/guides/things-to-do-in-meghalaya') return imagePreload(photoFile('vx-laitlum'), '100vw');
   if (path === '/stays/cherrapunji-homestay') return imagePreload(SOHRA_COVER.src, COVER_SIZES);
-  if (path === '/tab-bistro') return imagePreload(first(IMG.bistro), BISTRO_SIZES);
-  if (path === '/tab-bistro/catering') return imagePreload(IMG.bistro[1] ?? '', BISTRO_SIZES);
+  if (/^\/tab-bistro(\/catering)?$/.test(path)) return imagePreload(first(IMG.bistro), BISTRO_SIZES);
   const attraction = /^\/destinations\/meghalaya\/[^/]+\/([^/]+)$/.exec(path)?.[1];
   const own = attraction ? getDestinationImages(attraction, 6).find((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt))?.src : routeHero(path)?.src;
   // Single tours, expeditions, weddings and most guides put their cover's preload in their own head.

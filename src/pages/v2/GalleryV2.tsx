@@ -27,7 +27,7 @@ export default function GalleryV2() {
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Gallery' }]} />
       <section className={`${PAD} flex flex-col gap-5 pb-8 pt-8`}>
         <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[104px]">Real photos</h1>
-        <p data-quick-answer className="m-0 max-w-[680px] text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Our covers are painted; these are the real rooms, stays and places. Photos of dorms, the King Room and Experience by XTSY in New Shillong, House of XTSY in Sohra, the Shnonpedeng camp and TAB Bistro. Tap any photo to see it large.</p>
+        <p data-quick-answer className="m-0 max-w-[680px] text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Real photos of our rooms, stays and places: the dorms, the King Room and Experience by XTSY in New Shillong, House of XTSY in Sohra, the Shnonpedeng camp and TAB Bistro. Tap any photo to see it large.</p>
         <nav aria-label="Photo albums" className="flex flex-wrap gap-2">
           {CHIPS.map((c) => <a key={c.id} href={`#${c.id}`} className="flex min-h-11 items-center rounded-full border-[1.5px] border-xt-stone bg-white px-4 text-[14px] font-bold text-xt-ink hover:border-xt-ink hover:text-xt-ink">{tm(c.label)}</a>)}
         </nav>

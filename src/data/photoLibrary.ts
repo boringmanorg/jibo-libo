@@ -173,7 +173,6 @@ export const LIBRARY: Record<string, readonly [original: string, shows: string]>
   'xtsy-property-images-22': ['o/1280', 'Prayer flags on the terrace at XTSY Travellers Hostel'],
   'xtsy-property-images-27': ['o/1242', 'A terrace seat facing the pines at XTSY Travellers Hostel'],
   'xtsy-property-images-9': ['o/1280', 'The building of XTSY Travellers Hostel'],
-  'xtsy-tab-bistro-by-xtsy': ['o/1280', 'TAB Bistro by XTSY in New Shillong Township'],
   'xtsy-tab-bistro-by-xtsy-1': ['o/1280', 'TAB Bistro by XTSY in New Shillong Township'],
   'xtsy-wari-chora': ['o/948', 'The Wari Chora gorge, Garo Hills'],
 };
