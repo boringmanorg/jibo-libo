@@ -20,6 +20,7 @@ import { LiveTables } from '@/components/v2/LiveTables';
 import { BISTRO_BREAKFAST, BISTRO_BREAKFAST_LAST_ORDER, BISTRO_EVENING, BISTRO_HOURS_SENTENCE, BISTRO_HOURS_SHORT, BISTRO_LAST_ORDER, BISTRO_LUNCH_DETAILS } from '@/data/tabBistroHours';
 import { BistroArt } from '@/components/v2/bistro/BistroArt';
 import { BistroMenu } from '@/components/v2/bistro/BistroMenu';
+import { BistroThanks } from '@/components/v2/bistro/BistroThanks';
 import { BOOKING_URL } from '@/data/booking';
 
 const MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=TAB+Bistro+by+XTSY+Mawdiangdiang+New+Shillong+Township';
@@ -175,6 +176,8 @@ export default function BistroV2() {
             <Link to="/tours/destination-wedding-shillong" className="text-[16px] font-extrabold hover:text-xt-crimson">Destination weddings →</Link>
           </div>
         </section>
+
+        <div className={`${PAD} pt-10`}><BistroThanks /></div>
 
         {/* The dine-in questions render in the shared “People also ask” block (rankedPageQuestions.ts). */}
       </PageShell>

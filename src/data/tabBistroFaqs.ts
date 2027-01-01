@@ -19,8 +19,9 @@ export interface BistroFaq { q: string; a: string }
 
 /** Menu prices quoted below, keyed by the exact menu item name (checked by the test). */
 export const FAQ_MENU_PRICES: Record<string, string> = {
-  'XTSY Chicken Biryani': '₹300',
-  'XTSY Egg Biryani': '₹260',
+  'XTSY Veg Biryani': '₹260',
+  'XTSY Chicken Biryani': '₹340',
+  'XTSY Egg Biryani': '₹290',
   'Tandoori Chicken Tikka': '₹340',
   'Tandoori Paneer Tikka': '₹320',
   'Paneer Butter Masala': '₹320',
@@ -67,7 +68,7 @@ export const tabBistroFaqs: BistroFaq[] = [
   },
   {
     q: 'Are there vegetarian options at TAB Bistro?',
-    a: `Yes, and the menu marks every item as veg, contains egg or non-veg. Veg dishes include paneer tikka ${p['Tandoori Paneer Tikka']}, dal makhani ${p['XTSY Spl. Dal Makhani']}, kadhai paneer ${p['Kadhai Paneer']}, paneer or mushroom chilli, veg fried rice and hakka noodles, and at breakfast masala dosa ${p['Masala Dosa']}, stuffed parathas and poha. The kitchen also cooks non-veg, so it is not a pure-veg restaurant.`,
+    a: `Yes, and the menu marks every item as veg, contains egg or non-veg. Veg dishes include paneer tikka ${p['Tandoori Paneer Tikka']}, dal makhani ${p['XTSY Spl. Dal Makhani']}, kadhai paneer ${p['Kadhai Paneer']}, veg biryani ${p['XTSY Veg Biryani']}, paneer chilli, veg fried rice and hakka noodles, and at breakfast masala dosa ${p['Masala Dosa']}, stuffed parathas and poha. The kitchen also cooks non-veg, so it is not a pure-veg restaurant.`,
   },
   // Owner, 25 Dec 2026.
   {
