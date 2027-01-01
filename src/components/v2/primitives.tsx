@@ -99,6 +99,8 @@ export function Photo({
   fallbackSrc,
   fallbackAlt,
   onFallback,
+  peek,
+  peekTo,
 }: {
   src?: string;
   alt: string;
@@ -118,6 +120,10 @@ export function Photo({
   fallbackSrc?: string;
   fallbackAlt?: string;
   onFallback?: () => void;
+  /** Real photos to open on a tap: a page address or "album:<id>" (RealPhotoHost.tsx). */
+  peek?: string;
+  /** Where "View details" goes when the photo is not inside a link. */
+  peekTo?: string;
 }) {
   const [failed, setFailed] = useState(false);
   const [original, setOriginal] = useState(false);
@@ -135,7 +141,7 @@ export function Photo({
   const avif = opt?.avifSrcSet ?? avifSrcSet(opt?.srcSet);
   const bg = { sand: '#D6DFD9', slate: '#45506A', crimson: '#8A1D3A', pine: '#17332F', night: '#1F2438' }[tone];
   return (
-    <div className={cn('relative overflow-hidden', className)} style={{ background: bg }}>
+    <div className={cn('relative overflow-hidden', peek && 'cursor-pointer', className)} style={{ background: bg }} data-peek={peek} data-peek-to={peekTo}>
       <XtsyMark className="absolute -right-[12%] -top-[14%] h-[70%] w-[70%] opacity-[0.12]" fill="#F4EFE8" />
       {activeSrc && !failed && ready && (
         <picture>
@@ -166,6 +172,7 @@ export function Photo({
         />
         </picture>
       )}
+      {peek && <span aria-hidden="true" className="xt-real" />}
       {children}
     </div>
   );

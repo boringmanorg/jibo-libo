@@ -5,6 +5,7 @@
 import { PAINTED, paintedAvifSet, paintedOriginal, WIDE_PAINTED, type WideName } from '@/data/paintedCovers';
 import { cn } from '@/lib/utils';
 import { PhotoCaption } from './primitives';
+import { RealPhotosButton } from './RealPhotosButton';
 import { SceneArt, type SceneName } from './SceneArt';
 
 export function PaintedCover({ photo, scene, sceneDecorative, sizes, className, figureClassName, captionColor }: {
@@ -28,6 +29,7 @@ export function PaintedCover({ photo, scene, sceneDecorative, sizes, className, 
           <source type="image/avif" srcSet={paintedAvifSet(photo)} sizes={sizes} />
           <img src={`/img/cover/${photo}-640.webp`} alt={`Painting: ${PAINTED[photo][1]}`} width={640} height={480} fetchPriority="high" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
         </picture>
+        <RealPhotosButton />
       </span>
       {/* XTSY's own photos need no credit; everyone else's keep theirs, as their licences ask. */}
       {!original.startsWith('/img/o/') && <figcaption><PhotoCaption src={original} prefix="Painted from a photo by" color={captionColor} className={captionColor ? '[&_a]:text-inherit' : undefined} /></figcaption>}
