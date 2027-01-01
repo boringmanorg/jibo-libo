@@ -87,6 +87,10 @@ describe('January 2027 look', () => {
     expect(readdirSync(`${ROOT}public/img/o`).filter((f) => /^xtsy-tab-bistro-by-xtsy-\d{3,}\./.test(f))).toEqual([]);
     for (const f of ['src/data/cdnImageMap.ts', 'src/data/optimizedImages.ts', 'src/data/photoLibrary.ts', 'src/data/photoAlbums.ts', 'supabase/functions/mcp/index.ts']) expect(readFileSync(`${ROOT}${f}`, 'utf8'), f).not.toMatch(/25f05fa4|TAB Bistro by XTSY\.jpeg|'xtsy-tab-bistro-by-xtsy'/);
   });
+  it('the Mawphanlur hills photo is never shown (owner, 1 Jan 2027)', () => {
+    expect(readdirSync(`${ROOT}public/img/px`).filter((f) => f.startsWith('sig-6n-7d-meghalaya-tour'))).toEqual([]);
+    expect(readFileSync(`${ROOT}src/data/pagePhotos.json`, 'utf8')).not.toContain('sig-6n-7d-meghalaya-tour');
+  });
   it('the homepage cover is the original hostel photo, sharp and uncovered', () => {
     const src = readFileSync(`${ROOT}src/components/v2/home/HomeHero.tsx`, 'utf8');
     expect(src).toContain('HERO_IMAGE');

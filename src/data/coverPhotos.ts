@@ -10,10 +10,10 @@ export const COVER_PHOTO: Record<string, string> = {
   ...g('/guides/', {
     // Meghalaya, by subject and month
     'meghalaya-waterfalls': 'tour-201', 'meghalaya-caves': 'vx-mawsmai', 'meghalaya-villages': 'vx-mawlynnong', 'meghalaya-viewpoints': 'vx-laitlum',
-    'meghalaya-travel-guide': 'sig-6n-7d-meghalaya-tour', 'things-to-do-meghalaya': 'vx-krang-suri', 'things-to-do-in-meghalaya': 'vx-laitlum', 'meghalaya-itinerary': 'sig-4n-5d-shillong-meghalaya-tour',
+    'meghalaya-travel-guide': 'vx-seven-sisters', 'things-to-do-meghalaya': 'vx-krang-suri', 'things-to-do-in-meghalaya': 'vx-laitlum', 'meghalaya-itinerary': 'sig-4n-5d-shillong-meghalaya-tour',
     'trekking-in-meghalaya': 'vx-root-bridge', 'meghalaya-backpacking-guide': 'tour-701', 'meghalaya-tour-packages-pillar': 'tour-4', 'backpacking-northeast-india': 'exp-guwahati-to-tawang',
     'budget-trip-meghalaya': 'vx-mawlynnong', '4-day-meghalaya-itinerary': 'vx-dawki', '6-day-meghalaya-itinerary': 'sig-6d-shillong-meghalaya-tour', '7-day-meghalaya-itinerary': 'tour-1',
-    '8-day-meghalaya-itinerary': 'tour-6', '10-day-meghalaya-itinerary': 'sig-6n-7d-meghalaya-tour', 'solo-trip-meghalaya': 'vx-laitlum', 'north-east-trip-guide': 'hero-ziro',
+    '8-day-meghalaya-itinerary': 'tour-6', '10-day-meghalaya-itinerary': 'sig-5d-meghalaya-trip-package', 'solo-trip-meghalaya': 'vx-laitlum', 'north-east-trip-guide': 'hero-ziro',
     'offbeat-meghalaya': 'dest-phe-phe-falls', 'meghalaya-in-january': 'dest-nongjrong-sunrise-viewpoint', 'meghalaya-in-february': 'vx-umiam', 'meghalaya-in-march': 'dest-mawphlang-sacred-forest',
     'meghalaya-in-april': 'vx-umiam', 'meghalaya-in-may': 'vx-laitlum', 'meghalaya-in-june': 'tour-8', 'meghalaya-in-july': 'vx-seven-sisters', 'meghalaya-in-august': 'tour-701',
     'meghalaya-in-september': 'sig-6d-shillong-meghalaya-tour', 'meghalaya-in-october': 'vx-dawki', 'meghalaya-in-november': 'act-cherry-blossom-shillong', 'meghalaya-in-december': 'ne-shillong-cathedral',
@@ -57,4 +57,6 @@ export const COVER_PHOTO: Record<string, string> = {
   '/expeditions': 'tour-702',
   '/travel-guide/guwahati-to-shillong-transport': 'exp-guwahati-to-shillong',
   '/destinations/manipur': 'town-loktak',
+  '/destinations': 'tour-1',
+  '/destinations/meghalaya': 'vx-seven-sisters',
 };

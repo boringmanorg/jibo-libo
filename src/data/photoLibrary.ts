@@ -73,7 +73,6 @@ export const LIBRARY: Record<string, readonly [original: string, shows: string]>
   'sig-5n-6d-tawang-tour': ['px/1280', 'Snowy mountains in Tawang'],
   'sig-6d-shillong-meghalaya-tour': ['px/1280', 'Nohkalikai Falls, Cherrapunji'],
   'sig-6n-7d-arunachal-pradesh-tour': ['px/1280', 'Cosmos flowers in Ziro, Arunachal Pradesh'],
-  'sig-6n-7d-meghalaya-tour': ['px/1280', 'The hills of Mawphanlur, Meghalaya'],
   'sig-7n-8d-tawang-tour': ['px/1280', 'A mountain lake in Tawang'],
   'sig-7n-guwahati-shillong-kaziranga-tour': ['px/1280', 'One-horned rhino, Kaziranga'],
   'tour-1': ['px/1280', 'Living root bridge at Riwai, Meghalaya'],

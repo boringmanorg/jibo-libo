@@ -1217,33 +1217,6 @@ export const PEXELS_PHOTOS: Record<string, PexelsPhoto> = {
   "pexelsUrl": "https://www.pexels.com/photo/colorful-boats-on-beautiful-lake-in-meghalaya-33668119/",
   "pexelsId": 33668119
  },
- "sig-6n-7d-meghalaya-tour": {
-  "w": 1280,
-  "h": 823,
-  "srcs": [
-   [
-    480,
-    "/img/px/sig-6n-7d-meghalaya-tour-480.webp"
-   ],
-   [
-    640,
-    "/img/px/sig-6n-7d-meghalaya-tour-640.webp"
-   ],
-   [
-    828,
-    "/img/px/sig-6n-7d-meghalaya-tour-828.webp"
-   ],
-   [
-    1280,
-    "/img/px/sig-6n-7d-meghalaya-tour-1280.webp"
-   ]
-  ],
-  "alt": "Scenic view of rolling hills in Mawphanlur, Meghalaya, India under a bright sky.",
-  "photographer": "Sayan Samanta",
-  "photographerUrl": "https://www.pexels.com/@stillzonwheelz",
-  "pexelsUrl": "https://www.pexels.com/photo/rolling-hills-of-mawphanlur-meghalaya-india-29659106/",
-  "pexelsId": 29659106
- },
  "sig-6d-shillong-meghalaya-tour": {
   "w": 1280,
   "h": 852,
