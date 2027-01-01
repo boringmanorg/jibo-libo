@@ -33,8 +33,10 @@ const NOT_ON_THE_MENU: [RegExp, string][] = [
   [/\bprawns?\b|\bseafood\b/i, 'no prawns or fish'],
   [/\bmanchurian\b|\bkung pao\b|\bchopsuey\b|\bhoney chilli\b/i, 'left the Chinese section'],
   [/\bpancakes?\b|\bmojitos?\b|\bmocktails?\b|\boreo\b|\bkitkat\b|\bfruit (bowl|salad)s?\b/i, 'left the breakfast, drinks and dessert sections'],
-  [/\bmandi\b|\bveg biryani\b|\bdum bir/i, 'biryani is egg or chicken, one serving'],
+  [/\bmandi\b|\bdum bir/i, 'biryani is veg, egg, chicken or Chicken 65, one serving'],
   [/\brasam\b|\bcurd rice\b|\bghee rice\b|\bmushroom tikka\b|\btandoori chicken\b(?! tikka)|\bcombos?\b/i, 'not on the menu'],
+  // Owner: dishes no longer on the menu.
+  [/\bmushrooms?\b|\bpakodas?\b|\bdo pyaza\b|\blababdar\b|\bbroccoli\b|\bparotta rolls?\b/i, 'taken off the menu'],
   [/\bidli\b|\bvada\b|\buttapam\b/i, 'not on the South Indian section'],
   [/\bfilter coffee\b/i, 'espresso and cappuccino only'],
   [/\bcold brew\b/i, 'no cold brew'],

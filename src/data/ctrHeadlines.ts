@@ -264,7 +264,7 @@ export const CTR_HEADLINES: Record<string, Headline> = {
   },
   '/guides/biryani-in-shillong': {
     title: `Biryani & Tandoor in Shillong: ${D}% Off Dine-In | TAB Bistro`,
-    description: `XTSY chicken biryani ₹300 or egg biryani ₹260, tandoori chicken tikka and naan in New Shillong. ${OFFER}.`,
+    description: `XTSY veg biryani ₹260, egg ₹290, chicken ₹340 or Chicken 65 ₹380 in New Shillong. ${OFFER}.`,
   },
   '/guides/birthday-party-restaurant-shillong': {
     title: `Birthday & Group Dinners in Shillong: ${D}% Off Dine-In`,

@@ -1,4 +1,5 @@
 import { menuSections, type Serving } from "./tabBistroMenu";
+import { TAB_BISTRO_GOOGLE, TAB_BISTRO_INSTAGRAM } from "./tabBistroLinks";
 import { BISTRO_COVER } from "./bistroCover";
 import { BISTRO_BREAKFAST, BISTRO_EVENING } from "./tabBistroHours";
 import { PAYMENT_ACCEPTED } from './pluxee';
@@ -15,8 +16,7 @@ export const TAB_BISTRO_IMAGE = new URL(BISTRO_COVER, TAB_BISTRO_URL).href;
 export const TAB_BISTRO_PHONE = "+918837317070";
 export const TAB_BISTRO_OPENS = BISTRO_BREAKFAST.opens;
 export const TAB_BISTRO_CLOSES = BISTRO_EVENING.closes;
-export const TAB_BISTRO_INSTAGRAM = "https://www.instagram.com/tabbistro.shillong";
-export const TAB_BISTRO_GOOGLE = "https://g.page/tabbistrobyxtsy";
+export { TAB_BISTRO_GOOGLE, TAB_BISTRO_INSTAGRAM };
 export const TAB_BISTRO_SAME_AS = [TAB_BISTRO_INSTAGRAM, TAB_BISTRO_GOOGLE];
 
 // Only cuisines the kitchen actually serves. Checked against tabBistroMenu.ts:

@@ -2117,9 +2117,9 @@ var menuSections = [
     serving: "morning",
     categories: [
       { title: "Indian", items: [veg("North Indian Poha", 140), veg("Aloo Stuffed Paratha", 150), veg("Puri Sabji (3 pcs)", 160), veg("Paneer Stuffed Paratha", 180), veg("Cheese Aloo Stuffed Paratha", 190)] },
-      { title: "Dosa", items: [veg("Masala Dosa", 180), egg("Egg Dosa", 180), veg("Ghee Dosa", 200)] },
-      { title: "Eggs", items: [egg("Plain Omelette", 120), egg("Masala Omelette", 150), egg("Bread Omelette", 160), egg("Cheese Omelette", 170), egg("Mushroom & Cheese Omelette", 190)] },
-      { title: "Toast (2 pcs)", items: [veg("Butter Toast", 90), veg("Chilli Cheese Toast", 150)] }
+      { title: "Toast (2 pcs)", items: [veg("Butter Toast", 90), veg("Chilli Cheese Toast", 150)] },
+      { title: "Eggs", items: [egg("Plain Omelette", 120), egg("Masala Omelette", 150), egg("Bread Omelette", 160), egg("Cheese Omelette", 170)] },
+      { title: "Dosa", items: [veg("Masala Dosa", 180), egg("Egg Dosa", 180), veg("Ghee Dosa", 200)] }
     ]
   },
   {
@@ -2154,7 +2154,7 @@ var menuSections = [
     serving: "evening",
     categories: [
       { title: "Starters", items: [non("Crispy Chicken 65", 280), non("Chicken Hot Pepper", 320)] },
-      { title: "Parotta", items: [egg("Egg Parotta Roll", 150), veg("Paneer Parotta Roll", 180), egg("2 Parotta + Egg Gravy", 180), non("Chicken Parotta Roll", 190), non("2 Parotta + Chicken Gravy", 240)] }
+      { title: "Parotta with gravy", items: [veg("2 Parotta + Plain Gravy", 150), egg("2 Parotta + Egg Gravy", 180), non("2 Parotta + Chicken Gravy", 240)] }
     ]
   },
   {
@@ -2171,10 +2171,10 @@ var menuSections = [
     label: "Indian",
     serving: "evening",
     categories: [
-      { title: "Snacks & one-plate", items: [veg("Roasted Papad (2 pcs)", 50), veg("Veg Pakoda", 180), veg("XTSY Spl. Dal Khichdi", 260)] },
-      { title: "Veg curries & dal", items: [veg("Yellow Dal Tadka", 240), veg("Mixed Vegetable Gravy", 280), veg("XTSY Spl. Dal Makhani", 280), veg("Matar Mushroom Masala", 300), veg("Kadhai Paneer", 320), veg("Paneer Butter Masala", 320), veg("Paneer Lababdar", 340)] },
-      { title: "Chicken & egg curries", items: [egg("Egg Curry", 200), egg("Egg Masala", 220), non("Chicken Curry", 280), non("Chicken Do Pyaza", 320), non("Chicken Pepper Masala", 320), non("Kadhai Chicken", 340), non("XTSY Chicken Kosha", 340)] },
-      { title: "Rice & breads", items: [veg("Tawa Roti (1 pc)", 40), veg("Butter Tawa Roti (1 pc)", 60), veg("Laccha Paratha", 60), veg("Steamed Rice", 100), veg("Jeera Rice", 140)] }
+      { title: "Veg curries & dal", items: [veg("Yellow Dal Tadka", 240), veg("Mixed Vegetable Gravy", 280), veg("XTSY Spl. Dal Makhani", 280), veg("Matar Paneer Masala", 300), veg("Kadhai Paneer", 320), veg("Paneer Butter Masala", 320)] },
+      { title: "Rice, papad & khichdi", items: [veg("Roasted Papad (2 pcs)", 50), veg("Steamed Rice", 100), veg("Jeera Rice", 140), veg("XTSY Spl. Dal Khichdi", 260)] },
+      { title: "Chicken & egg curries", items: [egg("Egg Curry", 200), egg("Egg Masala", 220), non("Chicken Curry", 280), non("Chicken Pepper Masala", 320), non("Chicken Butter Masala", 340), non("Kadhai Chicken", 340), non("XTSY Chicken Kosha", 340)] },
+      { title: "Breads", items: [veg("Tawa Roti (1 pc)", 40), veg("Butter Tawa Roti (1 pc)", 60), veg("Laccha Paratha", 60)] }
     ]
   },
   {
@@ -2182,14 +2182,14 @@ var menuSections = [
     label: "Biryani",
     serving: "evening",
     note: "Each serves one.",
-    categories: [{ title: "Biryani", items: [egg("XTSY Egg Biryani", 260), non("XTSY Chicken Biryani", 300)] }]
+    categories: [{ title: "Biryani", items: [veg("XTSY Veg Biryani", 260), egg("XTSY Egg Biryani", 290), non("XTSY Chicken Biryani", 340), non("XTSY Chicken 65 Biryani", 380)] }]
   },
   {
     id: "chinese",
     label: "Chinese",
     serving: "evening",
     categories: [
-      { title: "Starters", items: [veg("Paneer Chilli, dry or gravy", 300), veg("Mushroom Chilli, dry or gravy", 300), veg("Hot Schezwan Mushroom, dry", 300), non("Chicken Chilli, dry or gravy", 320), non("Wings of Heaven, 6 pcs", 320), non("Drums of Heaven, 6 pcs", 340), non("Wings of Heaven, 12 pcs", 640), non("Drums of Heaven, 12 pcs", 680)] },
+      { title: "Starters", note: "All starters are dry.", items: [veg("Paneer Chilli, dry", 300, "Paneer Chilli"), veg("Hot Schezwan Paneer, dry", 300, "Hot Schezwan Paneer"), veg("Burned Garlic Paneer, dry", 300, "Burned Garlic Paneer"), non("Chicken Chilli, dry", 320, "Chicken Chilli"), non("Wings of Heaven, 6 pcs", 320), non("Drums of Heaven, 6 pcs", 340), non("Wings of Heaven, 12 pcs", 640), non("Drums of Heaven, 12 pcs", 680)] },
       { title: "Fried rice", items: [veg("Burned Garlic Veg Fried Rice", 250, "Burned Garlic Veg"), veg("Hot Schezwan Veg Fried Rice", 250, "Hot Schezwan Veg"), non("Burned Garlic Chicken Fried Rice", 290, "Burned Garlic Chicken"), non("Hot Schezwan Chicken Fried Rice", 290, "Hot Schezwan Chicken")] },
       { title: "Soups", items: [veg("Manchow Soup, Veg", 160, "Manchow, Veg"), veg("Hot & Sour Soup, Veg", 160, "Hot & Sour, Veg"), veg("Clear Soup, Veg", 160), non("Clear Soup, Non-veg", 160), non("Manchow Soup, Chicken", 190, "Manchow, Chicken"), non("Hot & Sour Soup, Chicken", 190, "Hot & Sour, Chicken")] },
       { title: "Hakka noodles", items: [veg("Burned Garlic Veg Hakka Noodles", 260, "Burned Garlic Veg"), veg("Hot Schezwan Veg Hakka Noodles", 260, "Hot Schezwan Veg"), non("Burned Garlic Chicken Hakka Noodles", 300, "Burned Garlic Chicken"), non("Hot Schezwan Chicken Hakka Noodles", 300, "Hot Schezwan Chicken")] }
@@ -2201,9 +2201,10 @@ var menuSections = [
     serving: "evening",
     note: "Only when the tandoor is open.",
     categories: [
-      { title: "Starters", items: [veg("Tandoori Malai Broccoli", 280), veg("Tandoori Paneer Tikka", 320), non("Tandoori Chicken Tikka", 340)] },
-      { title: "Tandoori gravies", items: [non("Chicken Butter Masala", 340), veg("Paneer Tikka Masala", 340), non("Chicken Tikka Masala", 360)] },
-      { title: "Breads", items: [veg("Tandoori Roti (1 pc)", 40), veg("Plain Naan", 50), veg("Butter Tandoori Roti (1 pc)", 50), veg("Butter Naan", 60), veg("Plain Kulcha", 60), veg("Garlic Naan", 80), veg("Onion Kulcha", 80), veg("Masala Kulcha", 100), veg("Cheese Kulcha", 140)] }
+      { title: "Starters", items: [veg("Tandoori Paneer Tikka", 320), non("Tandoori Chicken Tikka", 340)] },
+      { title: "Roti & naan", items: [veg("Tandoori Roti (1 pc)", 40), veg("Butter Tandoori Roti (1 pc)", 50), veg("Plain Naan", 50), veg("Butter Naan", 60), veg("Garlic Naan", 80)] },
+      { title: "Tandoori gravies", items: [veg("Paneer Tikka Masala", 340), non("Chicken Tikka Masala", 360)] },
+      { title: "Kulcha", items: [veg("Plain Kulcha", 60), veg("Onion Kulcha", 80), veg("Masala Kulcha", 100), veg("Cheese Kulcha", 140)] }
     ]
   },
   {

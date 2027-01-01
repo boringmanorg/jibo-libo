@@ -12,6 +12,7 @@
  * that goes nowhere -- guests are pointed at the Google listing instead, where a
  * review actually counts.
  */
+import { TAB_BISTRO_REVIEW } from "@/data/tabBistroLinks";
 import { useCallback, useMemo, useState } from "react";
 import { bistroGoogleReviews } from "@/data/bistroGoogleReviews";
 import { BISTRO_GOOGLE_RATING } from "@/data/brandFacts";
@@ -61,7 +62,7 @@ export function useRestaurantReviews() {
   const submitReview = useCallback(
     async (_input: ReviewSubmission): Promise<{ success: boolean; error?: string }> => {
       // Reviews are collected on Google, not stored on the site.
-      if (typeof window !== "undefined") window.location.href = "https://g.page/tabbistrobyxtsy";
+      if (typeof window !== "undefined") window.location.href = TAB_BISTRO_REVIEW;
       return { success: true };
     },
     []
