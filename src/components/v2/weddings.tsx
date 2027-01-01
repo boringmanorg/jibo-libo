@@ -1,4 +1,5 @@
 /** Shared sections for the destination wedding pages. */
+import { tm } from '@/lib/tm';
 import { SceneArt } from './SceneArt';
 import { RealPhotosButton } from './RealPhotosButton';
 import { PaintedWide, WideCredit } from './PaintedCover';
@@ -21,7 +22,7 @@ export function WeddingHero({ painting, concept, title, text, children }: { pain
       <div className="relative"><PaintedWide name={painting} position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><RealPhotosButton className="sm:bottom-5 sm:right-8" /></div>
       <div className={cn(PAD, 'flex flex-col gap-5 py-10 sm:py-14')}>
         <p className="xt-in m-0 text-[18px] font-bold sm:text-[22px]">{concept}</p>
-        <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{title}</h1>
+        <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{tm(title)}</h1>
         <p data-quick-answer className="xt-in xt-d2 m-0 max-w-[640px] text-[17px] leading-relaxed sm:text-[20px]">{text}</p>
         <div className="xt-in xt-d3 flex flex-wrap gap-3">{children}</div>
         <WideCredit name={painting} />
@@ -81,7 +82,7 @@ export function WeddingDay({ place, day }: { place: string; day: WeddingPlace['d
         {day.map((d) => (
           <li key={d.t} className="xt-reveal flex flex-col gap-2 border-t-2 border-xt-crimson pt-5">
             <span className="text-[15px] font-bold text-xt-crimson">{d.when}</span>
-            <h3 className="m-0 text-[22px] font-extrabold leading-tight">{d.t}</h3>
+            <h3 className="m-0 text-[22px] font-extrabold leading-tight">{tm(d.t)}</h3>
             <p className="m-0 text-[16px] leading-relaxed text-xt-mute">{d.d}</p>
           </li>
         ))}
@@ -111,7 +112,7 @@ export function WeddingIncluded() {
 export function WeddingFilm({ title, text }: { title: string; text: string }) {
   return (
     <section className={cn(PAD, 'grid items-end gap-8 bg-xt-crimson py-16 text-white lg:grid-cols-[1.3fr_1fr] lg:gap-16 lg:py-24')}>
-      <h2 className="xt-reveal xt-display m-0 text-[56px] leading-[0.9] sm:text-[96px]">{title}</h2>
+      <h2 className="xt-reveal xt-display m-0 text-[56px] leading-[0.9] sm:text-[96px]">{tm(title)}</h2>
       <p className="xt-reveal m-0 text-[18px] leading-relaxed sm:text-[20px]">{text} The film is yours to keep, and we share it only if you say yes.</p>
     </section>
   );

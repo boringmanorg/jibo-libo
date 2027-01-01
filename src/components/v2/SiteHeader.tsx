@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { WaAnchor } from '@/components/WaAnchor';
 /**
  * SiteHeader (v2) — white header with announcement strip, main nav, search,
@@ -98,11 +99,11 @@ export default function SiteHeader() {
       <div className={greeting ? 'hidden' : 'flex h-9 items-center justify-center gap-3 overflow-hidden bg-xt-slate px-4 text-[12px] font-semibold text-xt-paper sm:h-10 sm:text-[14px]'}>
         {/* Owner, 12 Dec 2026: the strip features the two other XTSY brands instead of the dorm price. */}
         <Link to="/tours" className="flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">
-          <span className="font-extrabold">Voyage by XTSY</span><span className="hidden opacity-80 sm:inline">tours &amp; rentals across the Northeast</span>
+          <span className="font-extrabold">Voyage by XTSY™</span><span className="hidden opacity-80 sm:inline">tours &amp; rentals across the Northeast</span>
         </Link>
         <span aria-hidden="true" className="opacity-50">·</span>
         <Link to="/tab-bistro" className="flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">
-          <span className="font-extrabold">TAB Bistro by XTSY</span><span className="hidden opacity-80 sm:inline">{DINE_IN_DISCOUNT}% off dine-in</span>
+          <span className="font-extrabold">TAB Bistro by XTSY™</span><span className="hidden opacity-80 sm:inline">{DINE_IN_DISCOUNT}% off dine-in</span>
         </Link>
         <span aria-hidden="true" className="hidden opacity-50 lg:inline">·</span>
         <span className="hidden whitespace-nowrap lg:inline">New Shillong Township, near IIM &amp; NIFT Shillong</span>
@@ -126,7 +127,7 @@ export default function SiteHeader() {
                   active ? 'border-xt-crimson text-xt-crimson' : 'border-transparent text-xt-ink',
                 )}
               >
-                {l.label}
+                {tm(l.label)}
               </Link>
             );
           })}
@@ -177,7 +178,7 @@ export default function SiteHeader() {
                 <div className="text-[16px] font-extrabold text-xt-rose">{g.title}</div>
                 {g.links.map((l) => (
                   <Link key={l.to} to={l.to} onClick={() => setMenuOpen(false)} className="flex min-h-12 items-center font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
-                    {l.label}
+                    {tm(l.label)}
                   </Link>
                 ))}
               </div>

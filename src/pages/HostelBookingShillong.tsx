@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { memo } from 'react';
 import { priceRange } from '@/data/publicRates';
 import { Link } from '@/lib/router-compat';
@@ -172,7 +173,7 @@ const HostelBookingShillong = memo(() => {
         <section className="py-14 px-4">
           <div className="container mx-auto max-w-5xl">
             <h2 className="text-2xl sm:text-3xl font-bold text-center mb-8 font-playfair">
-              Why Book Your Hostel Direct with XTSY
+              Why Book Your Hostel Direct with XTSY™
             </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
@@ -184,7 +185,7 @@ const HostelBookingShillong = memo(() => {
                 <Card key={f.title} className="border-border/50">
                   <CardContent className="p-5">
                     <f.icon className="w-6 h-6 text-primary mb-3" />
-                    <h3 className="font-semibold mb-1.5 text-sm">{f.title}</h3>
+                    <h3 className="font-semibold mb-1.5 text-sm">{tm(f.title)}</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">{f.desc}</p>
                   </CardContent>
                 </Card>
@@ -212,7 +213,7 @@ const HostelBookingShillong = memo(() => {
                         {r.tag}
                       </span>
                     </div>
-                    <h3 className="font-semibold text-foreground mb-1">{r.name}</h3>
+                    <h3 className="font-semibold text-foreground mb-1">{tm(r.name)}</h3>
                     <p className="text-2xl font-bold text-primary">{r.price}</p>
                     <p className="text-xs text-muted-foreground mb-4">{r.per}</p>
                     <Button asChild size="sm" className="w-full">

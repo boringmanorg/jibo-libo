@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
@@ -152,7 +153,7 @@ const PlacesToVisitMeghalaya = () => {
             <div className="mt-4 space-y-4">
               {FAQS.map((f) => (
                 <div key={f.q} className="rounded-xl border border-border p-5">
-                  <h3 className="font-semibold text-foreground">{f.q}</h3>
+                  <h3 className="font-semibold text-foreground">{tm(f.q)}</h3>
                   <p className="mt-2 text-muted-foreground">{f.a}</p>
                 </div>
               ))}

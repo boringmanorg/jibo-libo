@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { WeddingBand } from '@/components/v2/weddings';
 import { responsiveImage } from '@/data/cdnImages';
@@ -79,7 +80,7 @@ export default function ExperienceByXtsy() {
               {[12, 30, 70, 88].map((x, i) => (
                 <img loading="lazy" key={x} src="/img/emoji/two_hearts_3d.png" alt="" aria-hidden="true" width={28} height={28} decoding="async" className="xt-heart-rise pointer-events-none absolute bottom-0 h-5 w-5 sm:h-7 sm:w-7" style={{ left: `${x}%`, animationDelay: `${i * 1.6}s` }} />
               ))}
-              <h1 className="xt-in xt-d1 xt-display m-0 text-balance break-words text-[34px] leading-[0.95] sm:text-[52px] lg:text-[64px]">Experience by XTSY: The Romantic Couple Stay in India is now at New Shillong, Meghalaya</h1>
+              <h1 className="xt-in xt-d1 xt-display m-0 text-balance break-words text-[34px] leading-[0.95] sm:text-[52px] lg:text-[64px]">Experience by XTSY™: The Romantic Couple Stay in India is now at New Shillong, Meghalaya</h1>
             </div>
             <p data-quick-answer className="xt-in xt-d2 m-0 max-w-[620px] text-[17px] leading-relaxed sm:text-[20px]" style={{ color: '#C9CFDD' }}>A 270° panoramic glass suite in the pine forests of New Shillong, near IIM Shillong. One suite, one couple, one night at a time.</p>
             <div className="xt-in xt-d2 flex items-end gap-4">
@@ -137,7 +138,7 @@ export default function ExperienceByXtsy() {
               {couples.map((p) => (
                 <Link key={p.slug} to={`/tours/${p.slug}`} className="xt-reveal xt-lift flex flex-col gap-2.5 rounded-3xl border-[1.5px] border-xt-line p-8 text-xt-ink hover:text-xt-ink">
                   <span className="self-start rounded-full bg-xt-blush px-3 py-1.5 text-[13px] font-extrabold text-xt-crimson-dark">{p.duration}</span>
-                  <h3 className="m-0 text-[22px] font-extrabold">{p.title}</h3>
+                  <h3 className="m-0 text-[22px] font-extrabold">{tm(p.title)}</h3>
                   <p className="m-0 text-[15px] text-xt-mute">{p.shortDescription}</p>
                   <span className="mt-2 text-[20px] font-extrabold">{formatPackagePrice(p.pricePerPerson)} <span className="text-[13px] font-semibold text-xt-mute">/person</span></span>
                 </Link>

@@ -22,7 +22,7 @@ export default function FaqV2() {
           <PageCover figureClassName="order-2" captionColor="text-white/80" />
           <div className="relative order-1 flex max-w-3xl flex-col gap-5">
             <div className="xt-eyebrow text-[15px] text-[#F7C9D1]!">Your stay, answered</div>
-            <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel FAQs</h1>
+            <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY™ Travellers Hostel FAQs</h1>
             <p className="max-w-xl text-[17px] leading-relaxed">Dorms from ₹450. New Shillong Township. Check-in 12 PM · check-out strictly 11 AM.</p>
             <div className="flex flex-wrap gap-3"><Btn to={BOOKING_URL}>Choose your stay</Btn><Btn to="/about/safety-house-rules" kind="light">Safety & house rules</Btn></div>
           </div>

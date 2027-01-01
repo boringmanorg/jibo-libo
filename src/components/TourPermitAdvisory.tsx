@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { AlertTriangle, FileCheck, Mountain } from "lucide-react";
 
 interface Advisory {
@@ -67,7 +68,7 @@ const TourPermitAdvisory = ({ location, title }: { location?: string; title?: st
             >
               <Icon className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" aria-hidden />
               <div>
-                <h3 className="mb-1 text-sm font-semibold text-amber-900">{a.title}</h3>
+                <h3 className="mb-1 text-sm font-semibold text-amber-900">{tm(a.title)}</h3>
                 <p className="text-sm leading-relaxed text-xt-ink">{a.body}</p>
               </div>
             </div>

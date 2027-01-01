@@ -2,6 +2,7 @@
  * Visible FAQ block plus FAQPage markup for one page. Content lives in src/data/pageFaqs.ts.
  * Uses <details> so it works without JavaScript and needs no extra state.
  */
+import { tm } from '@/lib/tm';
 import { PAGE_FAQS } from '@/data/pageFaqs';
 
 export default function PageFaq({ path, className = '' }: { path: string; className?: string }) {
@@ -21,7 +22,7 @@ export default function PageFaq({ path, className = '' }: { path: string; classN
         {faqs.map((f) => (
           <details key={f.q} className="group px-5 py-4">
             <summary className="cursor-pointer list-none text-[16px] font-semibold marker:hidden">
-              <h3 className="m-0 inline text-[16px] font-semibold">{f.q}</h3>
+              <h3 className="m-0 inline text-[16px] font-semibold">{tm(f.q)}</h3>
             </summary>
             <p className="mt-2 text-[15px] leading-relaxed opacity-80">{f.a}</p>
           </details>

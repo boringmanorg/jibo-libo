@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { CHERRAPUNJI_HOMESTAY as STAY, CHERRAPUNJI_AVAILABILITY_MESSAGE } from '@/data/cherrapunjiHomestay';
 import { Btn } from './blocks';
 import { Photo, waLink } from './primitives';
@@ -9,7 +10,7 @@ export function CherrapunjiStayCard() {
       <Photo peek="album:sohra" peekTo="/stays/cherrapunji-homestay" src={STAY.photos[1].src} alt={STAY.photos[1].alt} className="h-44 shrink-0 sm:h-48" sizes="(max-width: 768px) 100vw, 50vw" />
       <div className="flex flex-1 flex-col gap-3 p-5">
         <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Trusted accommodation partner</span>
-        <h3 className="m-0 text-[22px] font-extrabold leading-tight">{STAY.name}</h3>
+        <h3 className="m-0 text-[22px] font-extrabold leading-tight">{tm(STAY.name)}</h3>
         <p className="m-0 text-[15px] text-xt-mute">{STAY.location}. A wood-panelled room for two, with a double bed and space to unwind.</p>
         <div className="grid gap-2 rounded-2xl bg-xt-cream p-3">
           {STAY.plans.map((plan) => (

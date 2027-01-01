@@ -3,6 +3,7 @@
  * illustration and serving time, every dish with its veg / egg / non-veg mark. Nothing is hidden behind
  * a tab, so guests, search engines and AI assistants all read the same menu.
  */
+import { tm } from '@/lib/tm';
 import { DIET_LABEL, menuSections, SERVING_LABEL, type Diet, type MenuCategory, type MenuSection } from '@/data/tabBistroMenu';
 import { BISTRO_BREAKFAST, BISTRO_BREAKFAST_LAST_ORDER, BISTRO_EVENING, BISTRO_LAST_ORDER } from '@/data/tabBistroHours';
 import { BistroArt, type BistroArtName } from './BistroArt';
@@ -46,12 +47,12 @@ export function DietMark({ diet, labelled = true }: { diet: Diet; labelled?: boo
 function Category({ c, look, hideTitle }: { c: MenuCategory; look: Look; hideTitle: boolean }) {
   return (
     <div className={`mb-7 ${hideTitle ? '' : 'break-inside-avoid'}`}>
-      {!hideTitle && <h4 className="m-0 mb-1 px-3 py-1.5 font-display text-[21px] font-normal leading-none tracking-[0.03em]" style={{ background: look.bar, color: look.barFg }}>{c.title}</h4>}
+      {!hideTitle && <h4 className="m-0 mb-1 px-3 py-1.5 font-display text-[21px] font-normal leading-none tracking-[0.03em]" style={{ background: look.bar, color: look.barFg }}>{tm(c.title)}</h4>}
       <ul className="m-0 list-none p-0">
         {c.items.map((it) => (
           <li key={it.name} className={`flex break-inside-avoid items-start gap-2.5 border-b border-[#E7DCC8] text-[#2B1608] last:border-0 ${look.big ? 'py-3 text-[18px] leading-snug sm:text-[22px]' : 'py-2 text-[16px] leading-snug'}`}>
             <DietMark diet={it.diet} />
-            <span className="grow font-semibold">{it.label ?? it.name}</span>
+            <span className="grow font-semibold">{tm(it.label ?? it.name)}</span>
             <span className="shrink-0 font-extrabold tabular-nums" style={{ color: look.price }}>{it.price}</span>
           </li>
         ))}
@@ -75,7 +76,7 @@ function Band({ s }: { s: MenuSection }) {
         {look.ground && <span aria-hidden="true" className="absolute inset-0" style={{ background: look.ground }} />}
         <div className="relative z-10 flex max-w-[58%] flex-col items-start gap-3 sm:max-w-[46%]">
           <span className="border-[1.5px] border-current px-2 py-0.5 font-display text-[15px] leading-tight tracking-[0.08em]">{SERVING_LABEL[s.serving]}</span>
-          <h3 id={`menu-${s.id}-title`} className={`xt-display m-0 font-normal leading-[0.9] ${long ? 'text-[34px] sm:text-[56px]' : 'text-[42px] sm:text-[64px]'}`}>{s.label}</h3>
+          <h3 id={`menu-${s.id}-title`} className={`xt-display m-0 font-normal leading-[0.9] ${long ? 'text-[34px] sm:text-[56px]' : 'text-[42px] sm:text-[64px]'}`}>{tm(s.label)}</h3>
           <p className="m-0 inline-flex items-center gap-1.5 px-2.5 py-1.5 text-[14px] font-extrabold leading-tight" style={{ background: look.pill, color: look.pillFg }}>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" aria-hidden="true" className="shrink-0"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
             {time.pill}

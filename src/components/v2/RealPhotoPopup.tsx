@@ -1,4 +1,5 @@
 /** The real photos of one stay, tour or place, with the way on to its page. */
+import { tm } from '@/lib/tm';
 import { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 import { Dialog, DialogClose, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog';
@@ -47,7 +48,7 @@ export default function RealPhotoPopup({ request, onClose }: { request: PeekRequ
         onKeyDown={(e) => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); }}
       >
         <div className="flex items-center justify-between gap-3 py-3 pl-5 pr-3">
-          <DialogTitle className="m-0 text-[18px] font-extrabold leading-tight tracking-normal">{title}</DialogTitle>
+          <DialogTitle className="m-0 text-[18px] font-extrabold leading-tight tracking-normal">{tm(title)}</DialogTitle>
           <DialogClose aria-label="Close photos" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-xt-sand text-xt-ink"><X aria-hidden="true" className="h-5 w-5" /></DialogClose>
         </div>
         <div className="relative bg-xt-ink">

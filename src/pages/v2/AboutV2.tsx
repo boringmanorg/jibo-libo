@@ -116,7 +116,7 @@ export default function AboutV2() {
           <div className="xt-reveal grid gap-8 rounded-[32px] bg-xt-slate p-8 text-xt-paper sm:p-12 lg:grid-cols-2">
             <div className="flex flex-col gap-3">
               <Eyebrow light>Location & how to reach</Eyebrow>
-              <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">XTSY Travellers Hostel</h2>
+              <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">XTSY™ Travellers Hostel</h2>
               <address className="text-[16px] not-italic leading-relaxed text-xt-fog">
                 Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018, India
                 <br />Near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University

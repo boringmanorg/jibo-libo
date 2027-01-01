@@ -41,7 +41,7 @@ export default function HomeHero() {
         <div className="px-5 pb-9 pt-10 sm:px-8 sm:pt-14 lg:px-14">
           <div className="xl:max-w-[calc(39vw-56px)]">
             <p className="m-0 mb-3 text-[15px] font-bold sm:text-[16px]">Best hostel in Shillong, New Shillong Township</p>
-            <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] xl:text-[min(5.4vw,104px)]">XTSY Travellers Hostel</h1>
+            <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] xl:text-[min(5.4vw,104px)]">XTSY™ Travellers Hostel</h1>
             <p className="m-0 mt-4 max-w-[540px] text-[17px] xl:max-w-[calc(32vw-56px)] font-semibold leading-normal sm:text-[19px]">Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Experience by XTSY ₹5,400 a night.</p>
             <div className="mt-5 flex flex-wrap gap-3">
               <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>

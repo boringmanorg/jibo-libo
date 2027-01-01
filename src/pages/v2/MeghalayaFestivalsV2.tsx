@@ -3,6 +3,7 @@
  * Northeast festivals. Dates follow each community's calendar, so the page gives the usual month
  * and tells readers to confirm the year's dates locally. Drive times come from routing.ts.
  */
+import { tm } from '@/lib/tm';
 import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
@@ -63,7 +64,7 @@ const NEARBY: Festival[] = [
 function FestivalCard({ f }: { f: Festival }) {
   return (
     <article className="xt-reveal flex flex-col gap-3 rounded-3xl bg-white p-6">
-      <h3 className="xt-display m-0 text-[28px] leading-none">{f.name}</h3>
+      <h3 className="xt-display m-0 text-[28px] leading-none">{tm(f.name)}</h3>
       <dl className="m-0 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[15px]">
         <dt className="font-bold">When</dt><dd className="m-0 text-xt-mute">{f.when}</dd>
         <dt className="font-bold">Where</dt><dd className="m-0 text-xt-mute">{f.where}</dd>

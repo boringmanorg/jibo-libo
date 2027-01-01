@@ -3,6 +3,7 @@
  * Policy (from XTSY): cats and birds most welcome; dogs depending on breed and
  * size; guests contact the XTSY desk for any additional charges.
  */
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import type { CSSProperties } from 'react';
 import SEOHead from '@/components/SEOHead';
@@ -82,7 +83,7 @@ export default function PetFriendlyV2() {
                 { t: 'Emergency vet contacts', d: 'Trusted local vets on call if anything goes wrong.' },
               ].map((s) => (
                 <div key={s.t} className="xt-reveal flex flex-col gap-2.5 rounded-[20px] bg-[#3A4359] p-7">
-                  <h3 className="m-0 text-[20px] font-extrabold">{s.t}</h3>
+                  <h3 className="m-0 text-[20px] font-extrabold">{tm(s.t)}</h3>
                   <p className="m-0 text-[15px] leading-normal text-xt-fog">{s.d}</p>
                 </div>
               ))}

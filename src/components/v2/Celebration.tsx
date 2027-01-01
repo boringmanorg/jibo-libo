@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { useEffect, useState } from 'react';
 import { currentGreeting, type Greeting } from '@/data/celebration';
 import { BOOKING_URL } from '@/data/booking';
@@ -36,7 +37,7 @@ export function CelebrationBand() {
       <div className="grid overflow-hidden rounded-3xl bg-xt-pine text-xt-paper md:grid-cols-2">
         <div className="flex flex-col items-start justify-center gap-4 p-7 sm:p-10 lg:p-14">
           <p className="m-0 text-[15px] font-bold text-xt-paper">{greeting.eyebrow}</p>
-          <h2 id="celebration-title" className="m-0 font-display text-[clamp(42px,5vw,76px)] leading-none">{greeting.title}</h2>
+          <h2 id="celebration-title" className="m-0 font-display text-[clamp(42px,5vw,76px)] leading-none">{tm(greeting.title)}</h2>
           <p className="m-0 max-w-[46ch] text-[17px] leading-relaxed">{greeting.text}</p>
           <Link to={BOOKING_URL} className="mt-2 xt-btn inline-flex min-h-12 items-center bg-xt-paper px-6 text-[15px] font-bold text-xt-ink hover:bg-white">
             Celebrate with a stay

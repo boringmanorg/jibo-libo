@@ -1,4 +1,5 @@
 /** /gallery: every real XTSY photo by stay, then the real places (owner, 1 Jan 2027). A tap opens the large photo. */
+import { tm } from '@/lib/tm';
 import { Breadcrumbs, Btn, PAD, PageShell } from '@/components/v2/blocks';
 import { Photo, PhotoCaption } from '@/components/v2/primitives';
 import { ALBUMS } from '@/data/photoAlbums';
@@ -28,14 +29,14 @@ export default function GalleryV2() {
         <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[104px]">Real photos</h1>
         <p data-quick-answer className="m-0 max-w-[680px] text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Our covers are painted; these are the real rooms, stays and places. Photos of dorms, the King Room and Experience by XTSY in New Shillong, House of XTSY in Sohra, the Shnonpedeng camp and TAB Bistro. Tap any photo to see it large.</p>
         <nav aria-label="Photo albums" className="flex flex-wrap gap-2">
-          {CHIPS.map((c) => <a key={c.id} href={`#${c.id}`} className="flex min-h-11 items-center rounded-full border-[1.5px] border-xt-stone bg-white px-4 text-[14px] font-bold text-xt-ink hover:border-xt-ink hover:text-xt-ink">{c.label}</a>)}
+          {CHIPS.map((c) => <a key={c.id} href={`#${c.id}`} className="flex min-h-11 items-center rounded-full border-[1.5px] border-xt-stone bg-white px-4 text-[14px] font-bold text-xt-ink hover:border-xt-ink hover:text-xt-ink">{tm(c.label)}</a>)}
         </nav>
       </section>
       {ALBUMS.map((a, ai) => (
         <section key={a.id} id={a.id} aria-labelledby={`${a.id}-title`} className={`${PAD} flex scroll-mt-28 flex-col gap-5 py-10`}>
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="flex flex-col gap-1.5">
-              <h2 id={`${a.id}-title`} className="xt-display m-0 text-[36px] leading-none sm:text-[52px]">{a.title}</h2>
+              <h2 id={`${a.id}-title`} className="xt-display m-0 text-[36px] leading-none sm:text-[52px]">{tm(a.title)}</h2>
               <p className="m-0 text-[16px] text-xt-mute">{a.town === 'Shillong' ? 'New Shillong Township' : a.town}. {a.line}</p>
             </div>
             <Btn to={a.to} kind="outline" className="h-12 self-start sm:self-auto">{a.cta}</Btn>

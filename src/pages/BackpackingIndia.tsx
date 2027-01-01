@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { RealPhotos } from '@/components/v2/RealPhotos';
 import { memo } from 'react';
@@ -217,7 +218,7 @@ const BackpackingIndia = memo(() => {
                     {i + 1}
                   </span>
                   <div>
-                    <h3 className="font-semibold text-foreground">{s.label}</h3>
+                    <h3 className="font-semibold text-foreground">{tm(s.label)}</h3>
                     <p className="text-sm text-muted-foreground mt-1 leading-relaxed">{s.detail}</p>
                   </div>
                 </li>
@@ -278,7 +279,7 @@ const BackpackingIndia = memo(() => {
                 <Card key={t.title} className="border-border/50">
                   <CardContent className="p-5">
                     <t.icon className="w-5 h-5 text-primary mb-2" aria-hidden="true" />
-                    <h3 className="font-semibold text-sm text-foreground mb-1.5">{t.title}</h3>
+                    <h3 className="font-semibold text-sm text-foreground mb-1.5">{tm(t.title)}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{t.text}</p>
                   </CardContent>
                 </Card>

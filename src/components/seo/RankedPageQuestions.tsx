@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { useLocation } from '@tanstack/react-router';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 
@@ -13,7 +14,7 @@ export default function RankedPageQuestions({ path }: { path?: string }) {
         <div className="divide-y divide-xt-line lg:col-span-8">
           {questions.map(({ q, a }) => (
             <div key={q} className="py-5 first:pt-0 last:pb-0">
-              <h3 className="m-0 text-[17px] font-extrabold leading-relaxed">{q}</h3>
+              <h3 className="m-0 text-[17px] font-extrabold leading-relaxed">{tm(q)}</h3>
               <p className="m-0 mt-2 text-[16px] leading-relaxed text-xt-mute">{a}</p>
             </div>
           ))}

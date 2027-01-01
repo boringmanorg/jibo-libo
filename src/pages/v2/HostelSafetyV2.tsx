@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { ShieldCheck, Moon, Clock, Users, LockKeyhole, MessageCircle } from 'lucide-react';
 import { PageShell, PAD, Btn } from '@/components/v2/blocks';
@@ -21,7 +22,7 @@ export default function HostelSafetyV2() {
         <PageCover figureClassName="order-2" captionColor="text-white/80" />
         <div className="relative order-1 flex max-w-3xl flex-col gap-5">
           <div className="xt-eyebrow text-[15px] text-[#F7C9D1]!">Stay with respect</div>
-          <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY Travellers Hostel<br />Safety & house rules</h1>
+          <h1 className="xt-display m-0 text-[52px] leading-none sm:text-[80px]">XTSY™ Travellers Hostel<br />Safety & house rules</h1>
           <p className="max-w-xl text-[17px] leading-relaxed">A shared home for travellers in New Shillong Township. Rest well, respect your roommates, and reach out whenever you need help.</p>
           <div className="flex flex-wrap gap-3"><Btn to={BOOKING_URL}>Book a stay</Btn><Btn to="/about/faq" kind="light">Hostel FAQs</Btn></div>
         </div>
@@ -30,7 +31,7 @@ export default function HostelSafetyV2() {
         <div className="grid gap-x-12 gap-y-8 md:grid-cols-2">
           {essentials.map(({ icon: Icon, title, text }) => <div key={title} className="border-b border-xt-line pb-8">
             <Icon className="mb-4 h-7 w-7 text-xt-crimson" aria-hidden="true" />
-            <h2 className="mb-3 text-[23px] font-extrabold text-xt-ink">{title}</h2>
+            <h2 className="mb-3 text-[23px] font-extrabold text-xt-ink">{tm(title)}</h2>
             <p className="m-0 text-[16px] leading-relaxed text-xt-mute">{text}</p>
           </div>)}
         </div>

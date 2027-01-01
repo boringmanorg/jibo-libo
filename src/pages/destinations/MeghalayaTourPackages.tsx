@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
@@ -75,7 +76,7 @@ const MeghalayaTourPackages = () => {
                     {pkg.tag}
                   </span>
                 )}
-                <h2 className="text-xl font-bold text-foreground">{pkg.title}</h2>
+                <h2 className="text-xl font-bold text-foreground">{tm(pkg.title)}</h2>
                 <div className="flex items-center gap-4 mt-2 text-muted-foreground text-sm">
                   <span className="flex items-center gap-1"><Calendar className="h-4 w-4" />{pkg.duration}</span>
                 </div>

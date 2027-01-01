@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PaintedCover } from '@/components/v2/PaintedCover';
 import { tourCoverKey } from '@/data/tourCover';
 import { WaAnchor } from '@/components/WaAnchor';
@@ -154,9 +155,9 @@ export default function TourDetailV2() {
             <div className="xt-in flex flex-wrap gap-2">
               <span className="rounded-full bg-xt-slate px-3.5 py-1.5 text-[13px] font-extrabold capitalize text-xt-paper">{tour.category}</span>
               <span className="rounded-full bg-xt-sand px-3.5 py-1.5 text-[13px] font-extrabold">{tour.difficulty}</span>
-              {tour.exclusive && <span className="rounded-full bg-xt-crimson px-3.5 py-1.5 text-[13px] font-extrabold text-white">XTSY Exclusive</span>}
+              {tour.exclusive && <span className="rounded-full bg-xt-crimson px-3.5 py-1.5 text-[13px] font-extrabold text-white">XTSY™ Exclusive</span>}
             </div>
-            <h1 className="xt-in xt-d1 xt-display m-0 text-[52px] leading-[0.9] sm:text-[80px]">{tour.h1 || tour.title}</h1>
+            <h1 className="xt-in xt-d1 xt-display m-0 text-[52px] leading-[0.9] sm:text-[80px]">{tm(tour.h1 || tour.title)}</h1>
             <div className="xt-in xt-d2 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-bold text-xt-mute">
               <span title="XTSY's rating on Google">★ {GOOGLE_RATING.label}</span>
               <span>{tour.location}</span>
@@ -229,7 +230,7 @@ export default function TourDetailV2() {
                         <div className="flex flex-wrap items-center gap-2 text-[13px] font-extrabold text-xt-mute">
                           <span>{day.day}</span>{day.route && <span>· {day.route}</span>}
                         </div>
-                        <h4 className="m-0 mt-1 text-[18px] font-extrabold">{day.title}</h4>
+                        <h4 className="m-0 mt-1 text-[18px] font-extrabold">{tm(day.title)}</h4>
                         <ul className="m-0 mt-2 flex list-disc flex-col gap-1 pl-5 text-[15px] text-xt-mute">
                           {day.activities.map((act, j) => <li key={j}>{act}</li>)}
                         </ul>
@@ -267,7 +268,7 @@ export default function TourDetailV2() {
                   <div className="flex flex-col gap-3">
                     {faqs.map((f) => (
                       <div key={f.q} className="rounded-2xl bg-white px-6 py-4">
-                        <h3 className="m-0 text-[16px] font-extrabold">{f.q}</h3>
+                        <h3 className="m-0 text-[16px] font-extrabold">{tm(f.q)}</h3>
                         <p className="m-0 mt-2 text-[15px] leading-relaxed text-xt-mute">{f.a}</p>
                       </div>
                     ))}

@@ -206,7 +206,7 @@ const HostelNearMe = memo(() => {
         {/* Nearby distances */}
         <section className="py-14 px-4">
           <div className="container mx-auto max-w-5xl">
-            <h2 className="text-3xl font-bold mb-2">What's near XTSY</h2>
+            <h2 className="text-3xl font-bold mb-2">What's near XTSY™</h2>
             <p className="text-muted-foreground mb-8">
               XTSY is in New Shillong Township, not central Shillong. These are the landmarks around us,
               and how to reach the places most travellers ask about.
@@ -235,7 +235,7 @@ const HostelNearMe = memo(() => {
         <section className="py-14 px-4 bg-muted/30">
           <div className="container mx-auto max-w-5xl">
             <h2 className="text-3xl font-bold mb-6">
-              Why travellers choose XTSY in New Shillong Township
+              Why travellers choose XTSY™ in New Shillong Township
             </h2>
             <div className="grid gap-6 md:grid-cols-2 text-muted-foreground">
               <div>

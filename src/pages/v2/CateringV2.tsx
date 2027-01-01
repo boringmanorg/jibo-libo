@@ -2,6 +2,7 @@
  * /tab-bistro/catering and /tab-bistro/catering — TAB Bistro catering (redesign).
  * Enquiries are saved to catering_enquiries (admin is notified).
  */
+import { tm } from '@/lib/tm';
 import { RealPhotosButton } from '@/components/v2/RealPhotosButton';
 import { useState, type FormEvent } from 'react';
 import { toast } from 'sonner';
@@ -59,7 +60,7 @@ export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/ca
         <section className={`${PAD} grid gap-5 py-16 sm:grid-cols-2 lg:grid-cols-4`}>
           {KINDS.map((k) => (
             <div key={k.t} className={`xt-reveal xt-lift flex min-h-[180px] flex-col gap-2.5 rounded-3xl p-7 ${k.cls}`}>
-              <h2 className="xt-display m-0 text-[32px] leading-none">{k.t}</h2>
+              <h2 className="xt-display m-0 text-[32px] leading-none">{tm(k.t)}</h2>
               <p className="m-0 text-[16px] font-semibold leading-normal">{k.d}</p>
               <BistroArt name={k.art} decorative sizes="150px" className="mt-auto h-[120px] w-auto self-end object-contain" />
             </div>

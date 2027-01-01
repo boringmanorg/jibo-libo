@@ -2,6 +2,7 @@
  * SiteFooter (v2) — crimson word marquee + ink footer with the real address,
  * the partner-facilitation note and every key link.
  */
+import { tm } from '@/lib/tm';
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
 import { LISTING_LOGOS, SOCIAL_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
@@ -84,14 +85,14 @@ export default function SiteFooter() {
               <span className="font-display text-[40px] tracking-[0.15em] text-xt-paper">XTSY<sup className="text-[14px] tracking-normal">™</sup></span>
             </div>
             <address className="text-[14px] not-italic leading-relaxed">
-              <strong className="text-xt-paper">XTSY Travellers Hostel</strong>
+              <strong className="text-xt-paper">XTSY™ Travellers Hostel</strong>
               <br />
               Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018
               <br />
               Near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University
             </address>
             <p className="m-0 text-[13px] leading-relaxed text-[#9EA6B8]">
-              XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.
+              XTSY™ currently holds this hostel and Shnonpedeng Riverside Camping by XTSY™. Across the rest of Northeast India, XTSY plans tours, transport and rentals.
             </p>
             <p className="m-0 text-[14px] leading-loose">
               <a href="tel:+918837317070" className="inline-block py-1.5 text-xt-paper hover:text-xt-rose">{WHATSAPP_DISPLAY}</a>
@@ -105,10 +106,10 @@ export default function SiteFooter() {
           </div>
           {COLS.map((col) => (
             <nav key={col.title} aria-label={col.title} className="flex flex-col gap-2.5">
-              <div className="text-[16px] font-extrabold text-white">{col.title}</div>
+              <div className="text-[16px] font-extrabold text-white">{tm(col.title)}</div>
               {col.links.map((l) => (
                 <Link key={l.to + l.label} to={l.to} className="inline-block py-1.5 text-[14px] text-[#DFE5EE] hover:text-white">
-                  {l.label}
+                  {tm(l.label)}
                 </Link>
               ))}
             </nav>

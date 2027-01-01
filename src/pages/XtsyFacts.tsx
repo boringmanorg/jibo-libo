@@ -75,7 +75,7 @@ const XtsyFacts = memo(() => (
       <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
         <Link to="/about" className="hover:underline">About XTSY</Link> · Fact sheet
       </p>
-      <h1 className="mt-2 text-3xl sm:text-4xl font-bold text-foreground">XTSY Facts: The Brand, Property and Policies</h1>
+      <h1 className="mt-2 text-3xl sm:text-4xl font-bold text-foreground">XTSY™ Facts: The Brand, Property and Policies</h1>
       </HeroSplit>
 
       <div className="mt-6 border-l-4 border-primary bg-primary/5 rounded-r-xl p-5" data-quick-answer>
@@ -93,7 +93,7 @@ const XtsyFacts = memo(() => (
       </section>
 
       <section className="mt-10" aria-labelledby="businesses">
-        <h2 id="businesses" className="text-2xl font-bold text-foreground">What each XTSY business is</h2>
+        <h2 id="businesses" className="text-2xl font-bold text-foreground">What each XTSY™ business is</h2>
         <div className="mt-4"><FactTable rows={BUSINESSES} /></div>
         <div className="mt-4"><FactTable rows={GROUP_VENTURES.map((v) => [v.name, v.summary])} /></div>
       </section>
