@@ -43,7 +43,7 @@ export const COVER_PHOTO: Record<string, string> = {
     'northeast-ecological-immersion': 'dest-mawphlang-sacred-forest', 'tri-nation-himalayan-motorbike-expedition': 'exp-guwahati-to-tawang',
     'shillong-winter-cultural-sojourn': 'ne-shillong-cathedral', 'bumla-pass-bike-expedition': 'vx-bumla', '4x4-expedition-meghalaya': 'exp-meghalaya-loop', 'motorbike-expedition-northeast-india': 'tour-703',
     'meghalaya-adventure-tour': 'vx-root-bridge', 'xtsy-rentals': 'in-car-innova-crysta', 'destination-wedding-shillong': 'xtsy-270-xtsy270-6', 'meghalaya-couple-tour-package': 'couple-meghalaya-1',
-    'destination-wedding-meghalaya': 'dest-nongjrong-sunrise-viewpoint', 'destination-wedding-nongjrong': 'dest-nongjrong-sunrise-viewpoint', 'destination-wedding-dawki': 'vx-dawki',
+    'destination-wedding-meghalaya': 'couple-laitlum', 'destination-wedding-nongjrong': 'dest-nongjrong-sunrise-viewpoint', 'destination-wedding-dawki': 'vx-dawki',
   }),
   ...g('/stays', {
     '': 'xtsy-property-images-27', '/best-hostel-in-shillong': 'xtsy-hostel-front', '/budget-hostels-shillong': 'xtsy-property-images-21', '/hostel-near-me': 'xtsy-property-images-9', '/experience-by-xtsy': 'xtsy-270-xtsy270-6', '/campsite-dawki': 'shnonpedeng-camp-3',

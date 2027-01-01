@@ -3,6 +3,7 @@
  * Written so AI engines can cite verifiable entity facts: legal name, founder,
  * address, businesses, policies and official profiles. No marketing claims.
  */
+import { SOCIAL_PROFILES } from '@/data/socialProfiles';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
@@ -33,7 +34,7 @@ const FACTS: Array<[string, string]> = [
 const BUSINESSES: Array<[string, string]> = [
   ['XTSY Travellers Hostel', 'Backpacker hostel in New Shillong Township, Shillong. Mixed dorms from ₹450/night, a women-only dorm (currently sold out), and private rooms including the Mountain Views by XTSY: Nestled in Pines room type.'],
   ['Experience by XTSY', 'A 270° panoramic glass suite ("India’s most romantic couple en-suite") for two at the same New Shillong property. ₹5,400 per night for two guests. Stargazing depends on day-to-day weather and sky visibility and is never guaranteed.'],
-  ['Voyage by XTSY', 'Curated tours across Meghalaya and Northeast India, plus the YouTube channel @XTSY_Voyage.'],
+  ['Voyage by XTSY', 'Curated tours across Meghalaya and Northeast India, plus the YouTube channel @voyagebyxtsy.'],
   ['TAB Bistro by XTSY', 'Multi-cuisine restaurant at the hostel. Breakfast 8:45–11:30 AM, dinner 4:30–11 PM (last order 10:30 PM); lunch by preorder only.'],
   ['XTSY Rentals', 'Bike and car rentals from the Shillong property.'],
 ];
@@ -49,8 +50,7 @@ const POLICIES: Array<[string, string]> = [
 ];
 
 const PROFILES: Array<[string, string]> = [
-  ['YouTube', 'https://www.youtube.com/@XTSY_Voyage'],
-  ['Instagram', 'https://www.instagram.com/xtsy.shillong'],
+  ...SOCIAL_PROFILES.map((p): [string, string] => [`${p.network} (${p.name})`, p.url]),
   ['Google Maps (property)', 'https://maps.google.com/maps?cid=8608608996389917352'],
 ];
 

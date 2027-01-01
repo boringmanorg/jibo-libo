@@ -6,6 +6,7 @@ import { photosByDay } from '@/data/tourRealPhotos';
 import { coverKey, coverPreload, LIBRARY, photoFile } from '@/data/photoLibrary';
 import { tourCoverKey } from '@/data/tourCover';
 import { TOPIC_PHOTOS } from '@/data/topicPhotos';
+import { SOCIAL_PROFILES } from '@/data/socialProfiles';
 import { COVER_PHOTO } from '@/data/coverPhotos';
 import { creditFor } from '@/data/photoCredits';
 import { programmaticPayload } from '@/lib/seo/guidePageData';
@@ -90,6 +91,10 @@ describe('January 2027 look', () => {
   it('the Mawphanlur hills photo is never shown (owner, 1 Jan 2027)', () => {
     expect(readdirSync(`${ROOT}public/img/px`).filter((f) => f.startsWith('sig-6n-7d-meghalaya-tour'))).toEqual([]);
     expect(readFileSync(`${ROOT}src/data/pagePhotos.json`, 'utf8')).not.toContain('sig-6n-7d-meghalaya-tour');
+  });
+  it('social links come from one list, with no dead handle', () => {
+    expect(SOCIAL_PROFILES.map((p) => p.network)).toEqual(['Instagram', 'Instagram', 'Facebook', 'YouTube', 'LinkedIn']);
+    for (const f of ['src/routes/__root.tsx', 'src/pages/XtsyFacts.tsx', 'src/pages/v2/AboutV2.tsx', 'src/routes/(company)/about/xtsy-facts.tsx']) expect(readFileSync(`${ROOT}${f}`, 'utf8'), f).not.toMatch(/XTSY_Voyage|facebook\.com\/xtsy\.one/);
   });
   it('the homepage cover is the original hostel photo, sharp and uncovered', () => {
     const src = readFileSync(`${ROOT}src/components/v2/home/HomeHero.tsx`, 'utf8');

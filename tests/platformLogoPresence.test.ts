@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { LISTING_LOGOS, SOCIAL_LOGOS } from '../src/data/platformLogos';
+import { LISTING_LOGOS } from '../src/data/platformLogos';
+import { SOCIAL_PROFILES } from '../src/data/socialProfiles';
 
 describe('Brand logo presence strips', () => {
   it('never turns a listing logo into a redirect off xtsy.one', () => {
@@ -10,8 +11,9 @@ describe('Brand logo presence strips', () => {
   });
 
   it('keeps the social strip links to the owned channels', () => {
-    expect(SOCIAL_LOGOS.find((l) => l.name === 'Instagram')?.href).toContain('instagram.com/xtsy.shillong');
-    expect(SOCIAL_LOGOS.find((l) => l.name === 'TAB Bistro Instagram')?.href).toContain('instagram.com/tabbistro.shillong');
-    expect(SOCIAL_LOGOS.find((l) => l.name === 'YouTube')?.href).toContain('youtube.com/@voyagebyxtsy');
+    expect(SOCIAL_PROFILES.map((p) => p.url)).toEqual([
+      'https://www.instagram.com/xtsy.shillong', 'https://www.instagram.com/tabbistro.shillong', 'https://www.facebook.com/1361457253715282',
+      'https://www.youtube.com/@voyagebyxtsy', 'https://www.linkedin.com/company/xtsy-ventures',
+    ]);
   });
 });

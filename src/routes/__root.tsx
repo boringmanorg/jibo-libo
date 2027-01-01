@@ -2,6 +2,7 @@
  * Root route — TanStack Start migration of the old index.html <head>,
  * src/main.tsx init code, and src/App.tsx provider stack.
  */
+import { XTSY_SAME_AS } from "@/data/socialProfiles";
 import { isSyntheticVisit } from "@/lib/analytics/isSynthetic";
 import type { QueryClient } from "@tanstack/react-query";
 import { QueryClientProvider } from "@tanstack/react-query";
@@ -87,7 +88,7 @@ const JSONLD_ORGANIZATION = JSON.stringify({
   logo: 'https://xtsy.one/lovable-uploads/160f683c-a41c-41fd-8bdb-700d74a7e027.png',
   email: 'booking@xtsy.one', telephone: BRAND.whatsapp,
   address: { '@type': 'PostalAddress', addressLocality: BRAND.hqCity, addressRegion: BRAND.hqState, addressCountry: 'IN' },
-  sameAs: ['https://www.instagram.com/xtsy.shillong', 'https://www.facebook.com/xtsy.one'],
+  sameAs: XTSY_SAME_AS,
   knowsAbout: ['Hostel franchises', 'Restaurant franchises', 'Tourism', 'SaaS development'],
   contactPoint: [{ '@type': 'ContactPoint', telephone: BRAND.whatsapp, contactType: 'reservations', areaServed: 'IN', availableLanguage: ['en', 'hi'] }],
 });

@@ -10,7 +10,7 @@ export const Route = createFileRoute("/(tours)/tours/destination-wedding-meghala
       path: "/tours/destination-wedding-meghalaya",
       title: "Destination Wedding in Meghalaya: Places and Cost | XTSY",
       description: "Get married in Meghalaya: sunrise vows at Nongjrong, a riverside wedding at Dawki or pine hills in New Shillong. Costs, best months and stays, from ₹6 lakh.",
-      ...coverPreload("dest-nongjrong-sunrise-viewpoint", "100vw"),
+      ...coverPreload("couple-laitlum", "100vw"),
     }),
   component: WeddingsMeghalaya,
 });
