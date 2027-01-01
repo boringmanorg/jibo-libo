@@ -1,6 +1,7 @@
 // SEO Pages Expansion — 230+ new keyword-targeted pages
 // Competitor capture, transport, travel agency, experience, accommodation, long-tail tourism
 
+import { longStayAnswer, stayTotal } from './publicRates';
 import { priceLine } from './meghalayaRates';
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
@@ -64,7 +65,7 @@ const transportPages: SEOPageData[] = [
       { heading: 'Popular Routes from Guwahati', content: 'Our cars are perfect for:', listItems: ['Guwahati → Shillong (98 km, 2.5 hrs)', 'Guwahati → Kaziranga (193 km, 4 hrs)', 'Guwahati → Tawang (via Tezpur, 12 hrs)', 'Guwahati → Meghalaya Circuit (5-7 days)'] },
     ],
     [
-      { question: 'What documents do I need?', answer: 'Valid driving license, Aadhaar/passport for ID, and a security deposit of ₹5,000 (refundable). Credit card preferred for deposit.' },
+      { question: 'What documents do I need?', answer: 'Valid driving license, Aadhaar/passport for ID and, if the front desk asks, a refundable security deposit of ₹5,000. The deposit depends on group size; small groups of 6 to 8 usually do not pay one.' },
       { question: 'Is fuel included in the rental?', answer: 'No, fuel is at your own cost. Cars are provided with a full tank and should be returned with a full tank.' },
     ],
     ['self-drive-car-guwahati', 'car-rental-shillong', 'self-drive-car-shillong'],
@@ -291,7 +292,7 @@ const experiencePages: SEOPageData[] = [
     'Group Booking Shillong — Dorms & Rooms | XTSY', 'Book group accommodation in Shillong. Dorms & rooms for 4-50+ guests. Special group rates, common areas, event spaces. Book at XTSY.',
     'Group Booking in Shillong', 'Planning a group trip to Shillong? XTSY offers special group rates for colleges, corporates, friend groups, and travel clubs. Accommodation for 4 to 50+ guests.',
     [
-      { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹450/bed/night', 'Travel Clubs: Special monthly rates', 'Includes common area & event space access'] },
+      { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹450/bed/night', 'Includes common area & event space access'] },
       { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Private guided trips for your group', 'Private rooms + dorms combo for mixed groups'] },
     ],
     [
@@ -357,7 +358,7 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 267 Google reviews, in New Shillong Township with in-house dining.',
     [
       { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹450/night', '6-Bed Mixed Dorm — ₹550/night', '4-Bed Female-Only Dorm — ₹650/night', 'King Room with Mountain View — ₹2,600/night', 'Experience by XTSY — ₹5,400/night'] },
-      { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, and lounge access. Reception is open from 9 AM to 11:30 PM. In-house TAB Bistro restaurant for meals.' },
+      { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, an attached bathroom in every room, and lounge access. Reception is open from 9 AM to 11:30 PM. In-house TAB Bistro restaurant for meals.' },
     ],
     [
       { question: 'Which is the best area to stay in Shillong?', answer: 'New Shillong Township (where XTSY is located) offers a peaceful environment about 12 km, or 30 minutes by road, from Police Bazaar. It\'s ideal for travelers who want convenience without city noise.' },
@@ -831,13 +832,13 @@ const hospitalExpansionPages: SEOPageData[] = [
   ),
 
   mkPage('patient-attendant-stay-neigrihms', 'hospitals', 'LodgingBusiness',
-    'Patient Attendant Stay Near NEIGRIHMS — From ₹450', 'Affordable stays for patient attendants near NEIGRIHMS Shillong. Clean rooms, kitchen, WiFi. Long-stay discounts. Book XTSY.',
-    'Patient Attendant Stay Near NEIGRIHMS', 'Looking for affordable accommodation while attending a patient at NEIGRIHMS? XTSY offers clean, comfortable stays with kitchen access and long-stay discounts.',
+    'Patient Attendant Stay Near NEIGRIHMS — From ₹450', 'Affordable stays for patient attendants near NEIGRIHMS Shillong. Clean rooms, attached bathrooms, WiFi, TAB Bistro on site. Book XTSY.',
+    'Patient Attendant Stay Near NEIGRIHMS', 'Looking for affordable accommodation while attending a patient at NEIGRIHMS? XTSY offers clean, comfortable stays with attached bathrooms and TAB Bistro on site.',
     [
-      { heading: 'Why XTSY for Attendants', content: 'We understand your needs:', listItems: ['Budget beds from ₹450/night', 'Kitchen access for home cooking', 'Quiet environment for rest', 'Flexible booking — extend easily', 'Weekly rates: ₹2,999/week (dorm)', 'Monthly rates available on request'] },
+      { heading: 'Why XTSY for Attendants', content: 'We understand your needs:', listItems: ['Budget beds from ₹450/night', 'TAB Bistro on site for breakfast and dinner', 'Quiet environment for rest', 'Flexible booking — extend easily', `8-bed dorm: ₹${stayTotal('8-bed-mixed-dorm', 7).toLocaleString('en-IN')} for 7 nights, ₹${stayTotal('8-bed-mixed-dorm', 30).toLocaleString('en-IN')} for 30, stay only`] },
     ],
     [
-      { question: 'Do you offer long-stay discounts?', answer: "Yes, longer stays can get a weekly or monthly rate. Share your dates and the bed or room you want with the XTSY desk on WhatsApp for a quote." },
+      { question: 'Do you offer long-stay discounts?', answer: longStayAnswer() },
     ],
     ['hospital-accommodation-shillong', 'hotel-near-neigrihms-shillong', 'budget-stay-shillong'],
     ['patient attendant stay neigrihms', 'neigrihms patient accommodation', 'stay near neigrihms hospital', 'attendant room neigrihms']

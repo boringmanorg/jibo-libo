@@ -1,4 +1,5 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
+import { longStayAnswer, longStayList } from './publicRates';
 import { coupleLine, couplePrice, MIN_GUESTS, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
@@ -137,9 +138,9 @@ const activity = (slug: string, title: string, metaDesc: string, h1: string, int
 // ============================================================================
 
 const hostelPages: SEOPageData[] = [
-  hostel('backpacker-hostel-shillong', 'Best Backpacker Hostel in Shillong 2026 | XTSY', 'Top-rated backpacker hostel in Shillong with dorms from ₹450. Free WiFi, common kitchen, social lounge. Perfect for solo travelers & groups.', 'Best Backpacker Hostel in Shillong', 'Looking for a lively, affordable backpacker hostel in Shillong? XTSY Travellers Hostel is the top-rated hostel for solo travelers, backpackers, and groups exploring Meghalaya. Located on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong.',
+  hostel('backpacker-hostel-shillong', 'Best Backpacker Hostel in Shillong 2026 | XTSY', 'Top-rated backpacker hostel in Shillong with dorms from ₹450. Free WiFi, TAB Bistro on site, social lounge. Perfect for solo travelers & groups.', 'Best Backpacker Hostel in Shillong', 'Looking for a lively, affordable backpacker hostel in Shillong? XTSY Travellers Hostel is the top-rated hostel for solo travelers, backpackers, and groups exploring Meghalaya. Located on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong.',
     [
-      { heading: 'Why Backpackers Love XTSY Hostel', content: 'XTSY is designed ground-up for the backpacker community. Our vibrant common areas, fully-equipped kitchen, and social lounge make it the perfect basecamp for exploring Meghalaya.', listItems: ['Mixed & female-only dormitories from ₹450/night', 'Stable business internet throughout the property', 'Common kitchen with free tea & coffee', 'Social lounge with board games & Netflix', 'Laundry service', 'Reception from 9 AM to 11:30 PM, with local travel advice'] },
+      { heading: 'Why Backpackers Love XTSY Hostel', content: 'XTSY is designed ground-up for the backpacker community. Our common areas, TAB Bistro on site and social lounge make it the perfect basecamp for exploring Meghalaya.', listItems: ['Mixed & female-only dormitories from ₹450/night', 'Stable business internet throughout the property', 'TAB Bistro on site for meals, tea and coffee', 'Social lounge with board games & Netflix', 'Laundry service', 'Reception from 9 AM to 11:30 PM, with local travel advice'] },
       { heading: 'Location & Accessibility', content: 'Situated on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong, IIM Shillong and NEIGRIHMS, XTSY is a cab ride from Police Bazaar and serves as the perfect base for day trips to Cherrapunji, Dawki, and Mawlynnong.' },
       { heading: 'Room Types & Pricing', content: 'We offer a range of accommodation to suit every budget:', listItems: ['8-Bed Mixed Dormitory — ₹450/night', '6-Bed Mixed Dormitory — ₹550/night', '4-Bed Female Dormitory — ₹650/night', 'King Room with Mountain View — ₹2,600/night'] },
       { heading: 'Activities & Experiences', content: 'XTSY isn\'t just a place to sleep — it\'s an experience. Join our community events, guided treks, city walks, and bonfire nights. Meet fellow travelers and create memories that last a lifetime.' },
@@ -149,7 +150,7 @@ const hostelPages: SEOPageData[] = [
       { question: 'Is XTSY a party hostel?', answer: "No. XTSY is a social hostel: there is a bonfire every night for in-house guests and it is easy to meet people. Quiet hours are 10 PM to 7 AM so everyone can rest." },
       { question: 'Can I book a bed in a dormitory?', answer: 'Yes! Individual bed bookings are available in all our dormitories. You can book online or walk in.' },
       { question: 'Is there a female-only dorm?', answer: "Yes, a 4-bed women-only dorm with secure access and personal lockers." },
-      { question: 'Do you provide meals?', answer: 'TAB Bistro, our in-house restaurant, serves breakfast and dinner, with lunch by preorder. We also have a common kitchen for self-cooking.' },
+      { question: 'Do you provide meals?', answer: 'TAB Bistro, our in-house restaurant, serves breakfast and dinner, with lunch by preorder. There is no kitchen for guests to cook in.' },
     ],
     ['budget-hostels-shillong', 'shillong-dormitory', 'budget-stay-shillong', 'hostel-near-police-bazar-shillong'],
     ['backpacker hostel shillong', 'hostel in shillong', 'shillong backpacker hostel', 'best hostel shillong for backpackers']
@@ -157,13 +158,13 @@ const hostelPages: SEOPageData[] = [
 
   hostel('cheap-hostel-shillong', 'Budget-Friendly Hostel in Shillong — Beds from ₹450 | XTSY', 'Best budget-friendly hostel in Shillong with beds from ₹450/night. Clean dorms, free WiFi, hot showers. Best value budget accommodation in Meghalaya.', 'Best Budget-Friendly Hostel in Shillong — Starting ₹450', 'Find the most affordable hostel stay in Shillong at XTSY Travellers Hostel. With dormitory beds starting at just ₹450 per night, enjoy clean rooms, hot showers, free WiFi, and a social atmosphere without breaking the bank.',
     [
-      { heading: 'Budget-Friendly Pricing', content: 'At XTSY, we believe great experiences shouldn\'t cost a fortune. Our competitive pricing makes Shillong accessible to every traveler.', listItems: ['Dorm beds from ₹450/night — the lowest in Shillong', 'No hidden charges — WiFi, hot water included', 'Weekly & monthly discounts available', 'Group booking discounts for 4+ guests'] },
-      { heading: 'What You Get for ₹450', content: 'Every bed at XTSY comes with a comfortable mattress, clean linen, personal locker, reading light, charging point, and access to all common facilities including kitchen, lounge, and outdoor areas.' },
+      { heading: 'Budget-Friendly Pricing', content: 'At XTSY, we believe great experiences shouldn\'t cost a fortune. Our competitive pricing makes Shillong accessible to every traveler.', listItems: ['Dorm beds from ₹450/night — the lowest in Shillong', 'No hidden charges — WiFi, hot water included', 'Group booking discounts for 4+ guests'] },
+      { heading: 'What You Get for ₹450', content: 'Every bed at XTSY comes with a comfortable mattress, clean linen, reading light, charging point, a personal locker (except in the 6-bed standard dorm), and access to all common areas, including the lounge and outdoor spaces.' },
     ],
     [
       { question: 'What is the best budget-friendly room at XTSY?', answer: 'Our 8-bed mixed dormitory starts at ₹450 per night per bed, making it the most affordable option in Shillong.' },
-      { question: 'Are there any hidden charges?', answer: 'No hidden charges. WiFi, hot water, common kitchen access, and locker usage are all included in the room price.' },
-      { question: 'Can I get a discount for longer stays?', answer: 'Yes! We offer weekly and monthly discounts. Contact us on WhatsApp for special long-stay rates.' },
+      { question: 'Are there any hidden charges?', answer: 'No hidden charges. WiFi, hot water and parking are included in the room price. Meals and the online payment fee are extra.' },
+      { question: 'Can I get a discount for longer stays?', answer: longStayAnswer() },
     ],
     ['backpacker-hostel-shillong', 'budget-stay-shillong', 'shillong-dormitory'],
     ['budget-friendly hostel shillong', 'best budget-friendly hostel in shillong', 'affordable hostel shillong', 'low budget stay shillong']
@@ -193,12 +194,12 @@ const hostelPages: SEOPageData[] = [
     [
       { heading: 'Budget Accommodation Options', content: 'We offer accommodation for every budget level — from social dorm beds to private rooms that rival budget hotels in Shillong:', listItems: ['Dormitory beds from ₹450/night', 'Private rooms from ₹2,600/night', 'King Room with Mountain Views from ₹2,600/night', 'Group packages for 6+ travelers'] },
       { heading: 'Budget Hotels vs Hostel Stays in Shillong', content: 'Most budget hotels in Shillong charge ₹1,500–2,500 for a basic room with few extras. At XTSY you get a private room from ₹2,600 with free stable business internet, hot water, an in-house restaurant (TAB Bistro), and a tour desk — plus the option to drop to a ₹450 dorm bed when you want to travel even leaner. You also book direct, so there are no OTA markups inflating your nightly rate.' },
-      { heading: 'Save Money in Shillong', content: 'Tips to make your Shillong trip affordable:', listItems: ['Cook in our free common kitchen', 'Join shared day trips to split transport costs', 'Visit free attractions like Laitlum Canyons', 'Use shared taxis instead of private cabs', 'Book direct for best rates — no OTA markups', 'Travel in shoulder season (June–September) for lower rates'] },
-      { heading: 'What\'s Included in Your Stay', content: 'Every booking at XTSY includes WiFi, hot water, common area access, kitchen usage, and local travel advice. No hidden fees or surprise charges — the price you see is the price you pay, whether you book a dorm bed or a private room.' },
+      { heading: 'Save Money in Shillong', content: 'Tips to make your Shillong trip affordable:', listItems: ['Join shared day trips to split transport costs', 'Visit free attractions like Laitlum Canyons', 'Use shared taxis instead of private cabs', 'Book direct for best rates — no OTA markups', 'Travel in shoulder season (June–September) for lower rates'] },
+      { heading: 'What\'s Included in Your Stay', content: 'Every booking at XTSY includes WiFi, hot water, common area access, and local travel advice. No hidden fees or surprise charges — the price you see is the price you pay, whether you book a dorm bed or a private room.' },
       { heading: 'Location — New Shillong Township', content: 'XTSY sits on Mawdiangdiang Road in New Shillong Township, near NIFT and IIM Shillong — a cab ride from Police Bazaar and a comfortable base for day trips to Cherrapunji, Dawki, and Mawlynnong. For a budget stay you get genuinely convenient access without paying a city-centre premium.' },
     ],
     [
-      { question: 'What is the best budget-friendly way to stay in Shillong?', answer: 'XTSY dorm beds at ₹450/night are the most affordable quality accommodation in Shillong. Combined with self-cooking in our kitchen, you can manage a Shillong trip on ₹1,500/day.' },
+      { question: 'What is the best budget-friendly way to stay in Shillong?', answer: 'XTSY dorm beds at ₹450/night are the most affordable quality accommodation in Shillong. Add meals at local eateries or TAB Bistro and a share of a cab to work out your daily cost.' },
       { question: 'Are there good budget hotels in Shillong?', answer: 'Budget hotels in Shillong typically start around ₹1,500–2,500. XTSY\'s private rooms from ₹2,600 offer comparable comfort plus free WiFi, hot water, an in-house restaurant, and a tour desk — making them one of the best-value budget stays in the city.' },
       { question: 'Is Shillong expensive for tourists?', answer: 'Shillong is quite affordable compared to other tourist destinations. Budget travelers can explore comfortably on ₹1,500-2,500 per day including stay, food, and local transport.' },
       { question: 'Do budget stays in Shillong include WiFi and hot water?', answer: 'At XTSY, yes — free stable business internet and hot water are included in every room and dorm at no extra cost. Always confirm with smaller budget hotels, as some charge extra for these.' },
@@ -240,7 +241,7 @@ const hostelPages: SEOPageData[] = [
       { heading: 'Romantic Experiences', content: 'Make your Shillong trip special with candlelight dinner at TAB Bistro, sunset views from Laitlum Canyons, private Dawki boating, and stargazing from Experience by XTSY.' },
     ],
     [
-      { question: 'Is XTSY couple-friendly?', answer: "Yes. Couples, married or not, are welcome with valid photo ID for both guests. The King Room with Mountain View is a private room for two, and Experience by XTSY is a glass suite for two with its own en-suite bathroom." },
+      { question: 'Is XTSY couple-friendly?', answer: "Yes. Couples, married or not, are welcome with valid photo ID for both guests. The King Room with Mountain View is a private room for two with an attached bathroom, and Experience by XTSY is a glass suite for two with its own en-suite bathroom." },
       { question: 'What is the best room for couples?', answer: "Experience by XTSY: a glass suite for two with a queen bed, a private en-suite bathroom and forest views, at ₹5,400 a night, stay only. Breakfast is ordered separately from TAB Bistro. We do not promise stargazing, as it depends on the sky and the glass reduces visibility." },
     ],
     ['backpacker-hostel-shillong', 'luxury-glamping-shillong'],
@@ -273,13 +274,13 @@ const hostelPages: SEOPageData[] = [
     ['solo travel hostel shillong', 'solo traveler shillong', 'shillong solo trip', 'solo backpacking meghalaya']
   ),
 
-  hostel('long-stay-hostel-shillong', 'Long Stay Hostel Shillong — Weekly & Monthly | XTSY', 'Long-term hostel stay in Shillong with weekly & monthly discounts. Stable business internet, coworking space. Ideal for remote workers & digital nomads.', 'Long Stay Hostel in Shillong — Weekly & Monthly Rates', 'XTSY offers special long-stay packages for digital nomads, remote workers, and travelers who want to experience Shillong beyond a weekend trip. Weekly and monthly discounts make extended stays affordable.',
+  hostel('long-stay-hostel-shillong', 'Long Stay Hostel Shillong — Weekly & Monthly | XTSY', 'Long-term hostel stay in Shillong by the week or month, at the nightly rate. Stable business internet, coworking space. Ideal for remote workers & digital nomads.', 'Long Stay Hostel in Shillong — Weekly & Monthly Rates', 'XTSY offers special long-stay packages for digital nomads, remote workers, and travelers who want to experience Shillong beyond a weekend trip. Weekly and monthly stays are charged at the nightly rate, without meals.',
     [
-      { heading: 'Long Stay Packages', content: 'Special rates for extended stays:', listItems: ['Weekly stay: 15% discount on daily rate', 'Monthly stay: 30% discount on daily rate', 'Includes: WiFi, kitchen, laundry access', 'Coworking-friendly common areas', 'Extend by the night at the nightly rate, if the room is free'] },
+      { heading: 'Long Stay Packages', content: 'Long stays are charged at the nightly rate for every night, stay only, without meals:', listItems: [...longStayList(7).map((t) => `7 nights: ${t}`), ...longStayList(30).map((t) => `30 nights: ${t}`), 'Includes: WiFi and paid laundry', 'Coworking-friendly common areas', 'Extend by the night at the nightly rate, if the room is free'] },
       { heading: 'Why Stay Long in Shillong', content: 'Shillong\'s pleasant climate, affordable living costs, and stunning surroundings make it ideal for remote work. XTSY provides stable business internet, quiet workspaces, and a community of like-minded travelers.' },
     ],
     [
-      { question: 'What is the monthly rate at XTSY?', answer: "Monthly rates depend on the bed or room and the season. Share your dates with the XTSY desk on WhatsApp for a quote." },
+      { question: 'What is the monthly rate at XTSY?', answer: longStayAnswer() },
       { question: 'Is the WiFi good enough for remote work?', answer: 'Yes. XTSY has stable business internet across the property, good for video calls and everyday work.' },
     ],
     ['backpacker-hostel-shillong', 'budget-stay-shillong'],
@@ -306,18 +307,18 @@ const hotelPages: SEOPageData[] = [
 
   hotel('hotel-near-neigrihms-shillong', 'Hotel Near NEIGRIHMS Shillong — XTSY Hostel', 'Affordable hotel near NEIGRIHMS Hospital Shillong. Private rooms from ₹2,600. Clean, safe & comfortable. Near the NEIGRIHMS campus.', 'Hotel Near NEIGRIHMS Hospital, Shillong', 'Need accommodation near NEIGRIHMS Hospital in Shillong? XTSY Travellers Hostel is located in New Shillong Township, close to the NEIGRIHMS campus. Ideal for patients\' families and visitors.',
     [
-      { heading: 'Proximity to NEIGRIHMS', content: 'XTSY is conveniently located near NEIGRIHMS:', listItems: ['10 minutes by auto-rickshaw from NEIGRIHMS', 'Affordable daily & weekly rates', 'Home-cooked meals at TAB Bistro', 'Quiet, peaceful environment', 'Long-stay discounts for patient families'] },
+      { heading: 'Proximity to NEIGRIHMS', content: 'XTSY is conveniently located near NEIGRIHMS:', listItems: ['10 minutes by auto-rickshaw from NEIGRIHMS', 'Affordable daily & weekly rates', 'Home-cooked meals at TAB Bistro', 'Quiet, peaceful environment', 'Stay as many nights as you need'] },
       { heading: 'Amenities for Hospital Visitors', content: 'We understand the needs of hospital visitors. XTSY offers quiet rooms, check-in until 11:30 PM, breakfast and dinner at TAB Bistro, WiFi for staying connected, and a supportive staff.' },
     ],
     [
       { question: 'How far is XTSY from NEIGRIHMS?', answer: 'XTSY is 2.2 km by road from NEIGRIHMS.' },
-      { question: 'Do you offer discounts for long stays?', answer: 'Yes, we offer weekly and monthly discounts for patients\' attendants. Please contact us for special rates.' },
+      { question: 'Do you offer discounts for long stays?', answer: longStayAnswer() },
     ],
     ['guest-house-neigrihms-shillong', 'lodge-neigrihms-shillong', 'homestay-neigrihms-shillong'],
     ['hotel near neigrihms shillong', 'accommodation near neigrihms', 'stay near neigrihms hospital', 'hotel near neigrihms']
   ),
 
-  hotel('guest-house-neigrihms-shillong', 'Guest House Near NEIGRIHMS Shillong | XTSY', 'Guest house accommodation near NEIGRIHMS Hospital. Private rooms, home-cooked meals, weekly discounts. Safe & clean stay at XTSY.', 'Guest House Near NEIGRIHMS, Shillong', 'XTSY offers guest house-style accommodation near NEIGRIHMS Hospital in Shillong. Private rooms with attached bathrooms, home-cooked meals, and a peaceful environment for hospital visitors.',
+  hotel('guest-house-neigrihms-shillong', 'Guest House Near NEIGRIHMS Shillong | XTSY', 'Guest house accommodation near NEIGRIHMS Hospital. Private rooms, home-cooked meals, stay by the night or week. Safe & clean stay at XTSY.', 'Guest House Near NEIGRIHMS, Shillong', 'XTSY offers guest house-style accommodation near NEIGRIHMS Hospital in Shillong. Private rooms with attached bathrooms, home-cooked meals, and a peaceful environment for hospital visitors.',
     [
       { heading: 'Guest House Facilities', content: 'A comfortable home away from home:', listItems: ['Private rooms with attached bathroom', 'Home-cooked meals at TAB Bistro', 'Hot water & clean linen daily', 'WiFi for staying connected', 'Friendly staff for local assistance'] },
     ],
@@ -330,7 +331,7 @@ const hotelPages: SEOPageData[] = [
 
   hotel('lodge-neigrihms-shillong', 'Lodge Near NEIGRIHMS Shillong — Affordable Stay', 'Affordable lodge near NEIGRIHMS Hospital Shillong. Clean rooms from ₹999. Daily & weekly rates. Safe location for hospital visitors.', 'Lodge Near NEIGRIHMS Hospital, Shillong', 'Looking for an affordable lodge near NEIGRIHMS? XTSY offers clean, comfortable rooms close to the hospital at budget-friendly rates. Perfect for patient attendants and visitors.',
     [
-      { heading: 'Affordable Lodging Options', content: 'Budget-friendly stays near NEIGRIHMS:', listItems: ['Dorm beds from ₹450/night', 'Private rooms from ₹2,600/night', 'Weekly discounts available', 'Meal packages at TAB Bistro'] },
+      { heading: 'Affordable Lodging Options', content: 'Budget-friendly stays near NEIGRIHMS:', listItems: ['Dorm beds from ₹450/night', 'Private rooms from ₹2,600/night', 'Meal packages at TAB Bistro'] },
     ],
     [
       { question: 'Is there a more affordable option than hotels near NEIGRIHMS?', answer: 'Yes! XTSY dorm beds start at ₹450/night and private rooms at ₹2,600 — significantly more affordable than most hotels in the area.' },
@@ -341,7 +342,7 @@ const hotelPages: SEOPageData[] = [
 
   hotel('homestay-neigrihms-shillong', 'Homestay Near NEIGRIHMS Shillong | XTSY', 'Cozy homestay-style accommodation near NEIGRIHMS Shillong. Home-cooked meals, family environment. Weekly & monthly rates available.', 'Homestay Near NEIGRIHMS Hospital, Shillong', 'XTSY offers a homestay-like experience near NEIGRIHMS Hospital with home-cooked meals, a warm family environment, and rates that won\'t strain your budget during a stressful time.',
     [
-      { heading: 'Homestay Experience at XTSY', content: 'Experience the warmth of a homestay:', listItems: ['Home-cooked meals at TAB Bistro', 'Warm, family-like atmosphere', 'Personal attention from staff', 'Quiet environment for rest', 'Kitchen access for dietary needs'] },
+      { heading: 'Homestay Experience at XTSY', content: 'Experience the warmth of a homestay:', listItems: ['Home-cooked meals at TAB Bistro', 'Warm, family-like atmosphere', 'Personal attention from staff', 'Quiet environment for rest'] },
     ],
     [
       { question: 'Does XTSY feel like a homestay?', answer: "The private rooms are quiet and homely, with TAB Bistro on site and a team at reception from 9 AM to 11:30 PM. In-house security is on site at night." },
@@ -428,7 +429,7 @@ const rentalPages: SEOPageData[] = [
       { heading: 'Rental Packages', content: 'Multi-day packages for popular routes:', listItems: ['Shillong Local — ₹2,500/day', 'Shillong-Cherrapunji — ₹3,500/day', 'Shillong-Dawki-Mawlynnong — ₹4,000/day', 'Full Meghalaya Circuit (5 days) — ₹15,000', 'Airport Transfer (Guwahati-Shillong) — ₹3,500 one way'] },
     ],
     [
-      { question: 'Can I rent a self-drive car in Shillong?', answer: 'Yes! We offer self-drive cars with Indian driving license. Minimum age 18, valid license required. ₹5,000 security deposit (refundable).' },
+      { question: 'Can I rent a self-drive car in Shillong?', answer: 'Yes! We offer self-drive cars with Indian driving license. Minimum age 18, valid license required. A refundable security deposit of ₹5,000 may be asked for by the front desk, depending on your group size; small groups of 6 to 8 usually do not pay one.' },
       { question: 'Is it safe to self-drive in Meghalaya?', answer: 'Roads in Meghalaya can be narrow and winding. If you\'re experienced with hill driving, self-drive is fine. Otherwise, our local chauffeur-drivers are recommended.' },
       { question: 'Do you offer airport pickup?', answer: 'Yes! Guwahati Airport to Shillong transfer costs ₹3,500 one way (2.5-hour drive). We also offer Shillong Helipad transfers.' },
     ],
@@ -453,7 +454,7 @@ const rentalPages: SEOPageData[] = [
   rental('self-drive-car-shillong', 'Self Drive Car Rental Shillong — From ₹2,500/Day', 'Self-drive car rental in Shillong. Sedan & SUV available from ₹2,500/day. Explore Meghalaya at your pace. Easy booking via WhatsApp.', 'Self Drive Car Rental in Shillong', 'Want the freedom to explore Meghalaya on your own schedule? XTSY self-drive car rentals let you pick up a vehicle in Shillong and drive to Cherrapunji, Dawki, Mawlynnong, and beyond.',
     [
       { heading: 'Self-Drive Benefits', content: 'Freedom to explore at your pace:', listItems: ['No schedule constraints', 'Stop anywhere for photos', 'Explore off-beat destinations', 'Cost-effective for couples/small groups', 'GPS navigation included'] },
-      { heading: 'Requirements', content: 'To rent a self-drive car:', listItems: ['Valid Indian driving license', 'Minimum age: 18 years', 'Security deposit: ₹5,000 (refundable)', 'Aadhar/Passport ID verification', 'Fuel at your own cost'] },
+      { heading: 'Requirements', content: 'To rent a self-drive car:', listItems: ['Valid Indian driving license', 'Minimum age: 18 years', 'Security deposit: ₹5,000 (refundable), only if the front desk asks; it depends on group size', 'Aadhar/Passport ID verification', 'Fuel at your own cost'] },
     ],
     [
       { question: 'Is self-drive available for out-of-state visitors?', answer: 'Yes! Any valid Indian driving license works. We also accept International Driving Permits for foreign visitors.' },
@@ -666,7 +667,7 @@ const guidePages: SEOPageData[] = [
   guide('meghalaya-backpacking-guide', 'Meghalaya Backpacking Guide 2026 — Budget Tips & Routes', 'Complete backpacking guide to Meghalaya. Budget tips, routes, hostels, local transport. Explore Meghalaya on ₹1,500/day. Backpacker tested.', 'Meghalaya Backpacking Guide — Budget Travel', 'Meghalaya is emerging as one of India\'s top backpacking destinations. This guide covers everything you need to know about budget travel in Meghalaya — from ₹450 hostel beds to shared transport hacks and free attractions.',
     [
       { heading: 'Daily Budget Breakdown', content: 'Meghalaya on a budget:', listItems: ['Hostel dorm bed: ₹450–600/night', 'Food (local restaurants): ₹300-500/day', 'Local transport (shared): ₹200-400/day', 'Entry fees: ₹50-200/attraction', 'Total: ₹1,200-1,800/day'] },
-      { heading: 'Budget Travel Tips', content: 'Save money while exploring:', listItems: ['Stay at XTSY — best budget-friendly quality hostel in Shillong', 'Use shared Sumo/taxi instead of private cars', 'Cook at the hostel common kitchen', 'Split a cab with other guests', 'Visit free attractions: Laitlum, Sacred Forest, viewpoints', 'Travel in shoulder season (March-May) for lower prices'] },
+      { heading: 'Budget Travel Tips', content: 'Save money while exploring:', listItems: ['Stay at XTSY — best budget-friendly quality hostel in Shillong', 'Use shared Sumo/taxi instead of private cars', 'Split a cab with other guests', 'Visit free attractions: Laitlum, Sacred Forest, viewpoints', 'Travel in shoulder season (March-May) for lower prices'] },
       { heading: 'Best Backpacking Routes', content: 'Tested routes for backpackers:', listItems: ['Route 1: Guwahati → Shillong → Cherrapunji → Dawki (5 days)', 'Route 2: Shillong → Jowai → Krang Suri → Dawki (4 days)', 'Route 3: Shillong → Nongriat Trek → Shillong (3 days)', 'Route 4: Full Circuit including Tura & Garo Hills (10 days)'] },
     ],
     [

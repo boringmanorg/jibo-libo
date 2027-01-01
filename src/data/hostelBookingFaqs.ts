@@ -16,7 +16,7 @@ export const hostelDealFaqs: HostelFaq[] = [
   },
   {
     q: 'How do I get the best hostel deals?',
-    a: 'Five things move the price the most: (1) book direct instead of through Hostelworld or Booking.com so no 15–18% commission is priced in, (2) travel midweek — Sunday to Thursday beds are more affordable than Friday/Saturday, (3) stay 3+ nights to trigger the long-stay discount, (4) travel in the June–September monsoon shoulder when Meghalaya is greenest and rates are lowest, and (5) message us on WhatsApp before booking — we can often match or beat any OTA rate you have found.',
+    a: 'Four things move the price the most: (1) book direct instead of through Hostelworld or Booking.com so no 15–18% commission is priced in, (2) travel midweek — Sunday to Thursday beds are more affordable than Friday/Saturday, (3) travel in the June–September monsoon shoulder when Meghalaya is greenest and rates are lowest, and (4) message us on WhatsApp before booking — we can often match or beat any OTA rate you have found.',
   },
   {
     q: 'Is it more affordable to book a hostel direct or on Hostelworld / Booking.com?',
@@ -24,7 +24,7 @@ export const hostelDealFaqs: HostelFaq[] = [
   },
   {
     q: 'Are there group, long-stay or student discounts?',
-    a: 'Yes. Groups of 6+ get a dedicated group rate and can block a whole dorm; stays of 7+ nights get a weekly rate; digital nomads and remote workers get a monthly work-from-hills package. Student and solo-female-traveller offers run seasonally — ask on WhatsApp at +91 88373 17070 before booking.',
+    a: 'Yes. Groups of 6+ get a dedicated group rate and can block a whole dorm; long stays are charged at the nightly rate for every night, without meals; remote workers can ask about the workation plans. Student and solo-female-traveller offers run seasonally — ask on WhatsApp at +91 88373 17070 before booking.',
   },
   {
     q: 'What happens if I need to cancel or change my dates?',

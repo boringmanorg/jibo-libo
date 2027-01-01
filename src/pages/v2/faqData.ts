@@ -1,3 +1,4 @@
+import { longStayAnswer } from '@/data/publicRates';
 import { XTSY_STAYS_TEXT } from '@/data/hostelPolicies';
 /** /about/faq content and FAQPage JSON-LD — kept out of the page component so the route head
  *  (bundled into every page) doesn't pull the whole FAQ page into the main chunk. */
@@ -35,7 +36,9 @@ export function buildTopics(): Topic[] {
       ['Are there ATMs and medical shops nearby?', FACILITIES_TEXT.nearby],
       ['What are the quiet hours?', `Quiet hours are ${HOSTEL_POLICIES.quietHours}. Keep voices and phone calls low, use headphones, and avoid disturbing guests who are sleeping. The Safety & House Rules page has the full guest conduct rules.`],
       ['What should I bring to a hostel?', 'Bring your identification, booking or enquiry reference, personal toiletries and any medication you need. A padlock and earplugs can be useful; ask the desk about locker locks and any item you want to borrow before arrival.'],
-      ['Are bathrooms shared?', 'Dorm guests use shared facilities. If a private bathroom is essential, check the exact room facilities with the desk before booking; Experience by XTSY has an ensuite washroom.'],
+      ['Are bathrooms shared?', 'Every room has an attached bathroom. In the King Room, the Triple Room and Experience by XTSY it is only for you; in a dorm it is shared by the guests of that dorm.'],
+      ['Is there a kitchen guests can use?', 'No, there is no kitchen for guests. TAB Bistro by XTSY is on site for breakfast and dinner, with lunch by pre-order.'],
+      ['What are the weekly and monthly rates?', longStayAnswer()],
       ['Is Wi-Fi and food available?', 'Wi-Fi is available at XTSY and TAB Bistro by XTSY is on site for meals and beverages. Meals are paid separately; breakfast is not included in the displayed room rates. Ask the desk about laundry or work-space requirements before booking.'],
       ['Why book direct?', "You see the current direct rate and live availability for your dates, with no travel-site commission added, and you can reach the XTSY desk directly if your plans raise a question."],
     ] },

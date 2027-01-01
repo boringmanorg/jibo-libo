@@ -20,11 +20,11 @@ import { BIKES, CARS, CAR_FROM, BIKE_FROM, SCOOTY_RATE, type Vehicle } from '@/d
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS } from '@/data/rentalTerms';
 
 const FAQS = [
-  { q: 'What documents are required for renting?', a: 'Valid driving license, government ID proof (Aadhaar/Passport), and a security deposit. For bikes, a motorcycle endorsement on your license is required.' },
+  { q: 'What documents are required for renting?', a: 'Valid driving license, government ID proof (Aadhaar/Passport) and, if the front desk asks, a refundable ₹5,000 security deposit. It depends on your group size; small groups of 6 to 8 usually do not pay one. For bikes, a motorcycle endorsement on your license is required.' },
   { q: 'What is the fuel policy?', a: "Vehicles are provided with a full tank. Please return with a full tank or we'll charge ₹150/litre above market price." },
   { q: 'Is a driver available?', a: 'Yes! We provide experienced local drivers at ₹800-1200/day extra depending on the vehicle. They know all the scenic routes and hidden spots.' },
   { q: 'Where can I use the rental?', a: 'Rental coverage is Assam and Meghalaya, including Guwahati and Shillong. Confirm your pickup point, route and interstate permissions with the desk before booking.' },
-  { q: 'What is the cancellation policy?', a: 'The booking amount is non-refundable — there is no free cancellation. You can change the pickup date once, subject to availability. No refund for no-shows. The security deposit is refunded when the vehicle is returned.' },
+  { q: 'What is the cancellation policy?', a: 'The booking amount is non-refundable — there is no free cancellation. You can change the pickup date once, subject to availability. No refund for no-shows. If you paid a security deposit, it is refunded when the vehicle is returned.' },
   { q: 'Where do I pick up and drop the vehicle?', a: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
   { q: 'Is there a kilometre limit?', a: `No. There is no kilometre limit on any vehicle; fuel is extra.` },
   { q: 'Who owns the vehicles?', a: RENTAL_TERMS.supplier },

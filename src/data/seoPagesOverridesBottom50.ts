@@ -107,7 +107,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "listItems": [
           "Wi-Fi",
           "Individual lockers with padlock facility回",
-          "Hot water geysers in shared bathrooms",
+          "Hot water geysers and a bathroom in every dorm",
           "Common lounge areas and board games",
           "Filtered drinking water and tea stations"
         ],
@@ -154,7 +154,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What facilities are included in Shillong dormitories?",
-        "answer": "Most budget dorms in Shillong feature high-speed Wi-Fi, hot water showers, communal kitchens, personal lockers, and common areas for socialising."
+        "answer": "Most budget dorms in Shillong feature high-speed Wi-Fi, hot water showers, personal lockers, and common areas for socialising."
       },
       {
         "answer": "Mixed dorms allow all genders, whereas female-only dorms are strictly reserved for women, providing extra privacy and comfort for female backpackers.",
@@ -314,7 +314,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "What amenities can I expect in a Shillong budget hostel?",
-        "answer": "Most budget hostels in Shillong provide essential amenities including high-speed Wi-Fi, hot water showers, communal kitchen access, secure lockers, and common areas for socialising with other travellers."
+        "answer": "Most budget hostels in Shillong provide essential amenities including high-speed Wi-Fi, hot water showers, secure lockers, and common areas for socialising with other travellers."
       },
       {
         "question": "Are budget hostels in Shillong safe for solo travellers?",
@@ -326,7 +326,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Do budget stays in Shillong include breakfast?",
-        "answer": "While some boutique guest houses offer breakfast, most budget dormitories provide access to a shared kitchen or are located near local cafes where affordable traditional Khasi meals are served."
+        "answer": "While some boutique guest houses offer breakfast, most budget dormitories are near local cafes where affordable traditional Khasi meals are served."
       },
       {
         "answer": "Budget stays are conveniently located near the local 'Sumo' and bus stands. Shared taxis operate frequently, making it easy to visit places like Elephant Falls or Laitlum Canyons for a minimal fee.",
@@ -361,7 +361,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
           "Hot water geysers for Shillong’s cool climate",
           "Secure lockers for personal guest belongings",
           "Clean linens and well-maintained washrooms",
-          "Common kitchen areas for meal preparation",
+          "TAB Bistro on site for meals",
           "Free parking"
         ]
       },
