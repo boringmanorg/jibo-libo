@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { remember } from '@/lib/helpline/brain/memory.server';
 import { buildTopics } from '@/pages/v2/faqData';
+import { WORKATION_PLANS } from '@/data/workationPlans';
 import { publicRate } from '@/data/publicRates';
 import { PANORAMA_DECORATION, PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
 
@@ -32,11 +33,17 @@ describe('FAQ answers sitewide', () => {
   it('works out the suite with decoration from the current prices', () => {
     expect(main.get('How much is it?')).toContain(`₹${(PANORAMA_STAY_ONLY + PANORAMA_DECORATION).toLocaleString('en-IN')}`);
   });
-  it('charges long stays at the nightly rate, without meals', () => {
+  it('gives 5% off weekly and monthly stays, except the 8-bed dorm, without meals', () => {
     const a = main.get('What are the weekly and monthly rates?')!;
-    for (const nights of [7, 30]) expect(a).toContain(`₹${(publicRate('8-bed-mixed-dorm') * nights).toLocaleString('en-IN')}`);
+    const inr = (n: number) => `₹${Math.round(n).toLocaleString('en-IN')}`;
+    for (const nights of [7, 30]) {
+      expect(a).toContain(`8-bed mixed dorm bed ${inr(publicRate('8-bed-mixed-dorm') * nights)}`);
+      expect(a).toContain(`King Room ${inr(publicRate('king-double-room') * nights * 0.95)}`);
+      expect(a).toContain(`Experience by XTSY ${inr(publicRate('xtsy-270') * nights * 0.95)}`);
+    }
     expect(a).toContain('without meals');
   });
+  it('keeps the workation plan prices', () => expect(WORKATION_PLANS.map((p) => p.total)).toEqual([5400, 22999, 64999]));
   it('names all three places to stay', () => {
     const a = main.get('Does XTSY have properties in other places?')!;
     for (const name of ['XTSY Travellers Hostel', 'House of XTSY, Sohra', 'Shnonpedeng Riverside Camping']) expect(a).toContain(name);

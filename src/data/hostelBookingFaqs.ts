@@ -24,7 +24,7 @@ export const hostelDealFaqs: HostelFaq[] = [
   },
   {
     q: 'Are there group, long-stay or student discounts?',
-    a: 'Yes. Groups of 6+ get a dedicated group rate and can block a whole dorm; long stays are charged at the nightly rate for every night, without meals; remote workers can ask about the workation plans. Student and solo-female-traveller offers run seasonally — ask on WhatsApp at +91 88373 17070 before booking.',
+    a: 'Yes. Groups of 6+ get a dedicated group rate and can block a whole dorm; stays of 7 nights or more get 5% off every room type except the 8-bed mixed dorm; remote workers can ask about the workation plans. Student and solo-female-traveller offers run seasonally — ask on WhatsApp at +91 88373 17070 before booking.',
   },
   {
     q: 'What happens if I need to cancel or change my dates?',
