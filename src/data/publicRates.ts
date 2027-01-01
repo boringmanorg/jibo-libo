@@ -39,14 +39,20 @@ export function priceRange(): string {
 export const RATE_BASIS = '';
 export const RATE_BASIS_LONG = 'Rates exclude breakfast and payment gateway charges.';
 
-/** A week or a month at the nightly rate, stay only (owner, 1 Jan 2027: long stays are at actuals, without meals). */
-export const stayTotal = (siteRoomId: string, nights: number) => publicRate(siteRoomId) * nights;
+/** Weekly and monthly stays: 5% off every room type except the 8-bed dorm, stay only, without meals (owner, 1 Jan 2027). */
+export const LONG_STAY = { minNights: 7, percent: 5, excluded: '8-bed-mixed-dorm' } as const;
+export const stayTotal = (siteRoomId: string, nights: number) => {
+  const off = nights >= LONG_STAY.minNights && siteRoomId !== LONG_STAY.excluded ? LONG_STAY.percent : 0;
+  return Math.round((publicRate(siteRoomId) * nights * (100 - off)) / 100);
+};
 const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 const LONG_STAY_ROOMS: [string, string][] = [
   ['8-bed-mixed-dorm', '8-bed mixed dorm bed'], ['6-bed-standard-dorm', '6-bed standard dorm bed'], ['6-bed-mixed-dorm', '6-bed mixed dorm bed'],
-  ['4-bed-female-only-dorm', 'women-only dorm bed'], ['king-double-room', 'King Room'], ['triple-room', 'Triple Room'],
+  ['4-bed-female-only-dorm', 'women-only dorm bed'], ['king-double-room', 'King Room'], ['triple-room', 'Triple Room'], ['xtsy-270', 'Experience by XTSY'],
 ];
 export const longStayList = (nights: number) => LONG_STAY_ROOMS.map(([id, name]) => `${name} ${rupees(stayTotal(id, nights))}`);
+/** The offer in one line, for every page that mentions long stays. */
+export const LONG_STAY_OFFER = `Stays of ${LONG_STAY.minNights} nights or more get ${LONG_STAY.percent}% off the nightly rate on every room type except the 8-bed mixed dorm.`;
 /** One answer for weekly and monthly rates, worked out from the nightly rates wherever it appears. */
 export const longStayAnswer = () =>
-  `Long stays are charged at the nightly rate for every night, stay only, without meals. For 7 nights: ${longStayList(7).join(', ')}. For 30 nights: ${longStayList(30).join(', ')}. Nightly rates can change with the season, so check your dates on the booking page.`;
+  `${LONG_STAY_OFFER} The 8-bed dorm stays at its nightly rate. Prices are for the stay only, without meals. For 7 nights: ${longStayList(7).join(', ')}. For 30 nights: ${longStayList(30).join(', ')}. Nightly rates can change with the season, so message the XTSY desk on WhatsApp before you book to confirm your dates and get the discount.`;
