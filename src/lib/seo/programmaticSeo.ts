@@ -127,7 +127,7 @@ export function quickAnswerFor(page: SEOPageData): string {
   const dorm = inr(lowestDormPrice());
   if (STAY_CATS.has(page.category)) {
     if (town) {
-      return `XTSY’s own hostel is in New Shillong Township, Meghalaya. XTSY has no stay in ${town}; XTSY tours there include hotels, cabs and guides, with one point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
+      return `XTSY Travellers Hostel is in New Shillong Township, Meghalaya. XTSY has no stay in ${town}; XTSY tours there include hotels, cabs and guides, with one point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
     }
     return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 12 PM and check-out 11 AM.`;
   }

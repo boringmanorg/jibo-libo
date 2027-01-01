@@ -18,7 +18,8 @@ const FACTS: Array<[string, string]> = [
   ['Role', 'Brand owner and franchisor'],
   ['Company base', `${BRAND.hqCity}, ${BRAND.hqState}, India`],
   ['Business model', BRAND.companyDescription],
-  ['Hostel and restaurant', 'Run as franchise, commission-based operations under the XTSY brand'],
+  ['Hostel and restaurant', 'XTSY Travellers Hostel (with Experience by XTSY) and TAB Bistro by XTSY: direct franchises, commission-based'],
+  ['Accommodation partners', 'House of XTSY, Sohra and Shnonpedeng Riverside Camping by XTSY: trusted accommodation partners of Voyage by XTSY'],
   ['Website', 'www.xtsy.one'],
   ['Shillong guest property', PROPERTY_ADDRESS],
   ['Guest property coordinates', '25.6025457, 91.9448902'],
@@ -43,7 +44,7 @@ const POLICIES: Array<[string, string]> = [
   ['Pets', 'Cats and birds welcome; dogs depending on breed and size — contact the XTSY desk about any extra charges.'],
   ['Couples', 'All adult couples are welcome, married or not. Both guests need a valid government photo ID at check-in.'],
   ['Stargazing', 'Not promoted and never promised. The suite glass is UV-treated, cutting visibility by about 30%, and views depend strictly on day-to-day sky conditions. Please do not call or enquire specifically for stargazing. Bookings are not cancelled or refunded for weather or poor sky visibility.'],
-  ['Property scope', 'XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and hotels are included on multi-day tours.'],
+  ['Property scope', 'XTSY Travellers Hostel in New Shillong Township, with Experience by XTSY, is a direct franchise. House of XTSY, Sohra and Shnonpedeng Riverside Camping by XTSY are trusted accommodation partners of Voyage by XTSY. Elsewhere, the desk helps guests find hotels through its accommodation network across Northeast India, and hotels are included on multi-day tours.'],
   ['Events', 'A bonfire runs every night for in-house guests and stays open till late. Private parties run on the property late into the night. Live music is not a regular fixture, but XTSY can host a music event if it is pre-booked with the desk. The rooftop terrace is not yet a working café.'],
 ];
 
@@ -81,8 +82,7 @@ const XtsyFacts = memo(() => (
         <p className="text-[15px] leading-relaxed text-foreground">
           <strong>In short:</strong> XTSY is the travel and hospitality brand of {BRAND.legalName}, its brand owner and
           franchisor. The company is based in Coimbatore, Tamil Nadu, and was incorporated on {BRAND.incorporationLabel}. {BRAND.companyDescription} {OPERATING_MODEL} The brand also covers
-          Voyage by XTSY tours, XTSY Rentals and Shnonpedeng Riverside Camping by XTSY, another franchise. XTSY has no
-          other stays of its own; the desk helps guests find hotels through its accommodation network across
+          Voyage by XTSY tours and XTSY Rentals. Elsewhere, the desk helps guests find hotels through its accommodation network across
           Northeast India, and multi-day tours include hotels.
         </p>
       </div>

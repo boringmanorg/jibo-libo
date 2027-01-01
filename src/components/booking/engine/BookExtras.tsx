@@ -1,5 +1,5 @@
 /**
- * /book extras around the booking engine: where-to-stay picker (New Shillong hostel, Shnonpedeng franchise camp), the full property gallery, the
+ * /book extras around the booking engine: where-to-stay picker (New Shillong hostel, Shnonpedeng partner camp), the full property gallery, the
  * XTSY brand story and cross-promotions (tours and rentals; different on each step).
  * Copy uses only owner-stated facts and the site's existing tour and rental prices.
  */
@@ -67,7 +67,7 @@ export function LocationPicker({ onPick }: { onPick: (l: BookLocation) => void }
   return (
     <section className="mx-auto max-w-6xl px-4 pt-8" aria-labelledby="where">
       <h1 id="where" className="xt-display text-[clamp(2.75rem,8vw,5.5rem)] leading-[0.9] text-xt-ink">Where would you like to stay?</h1>
-      <p className="mt-3 max-w-2xl text-base text-xt-mute">The XTSY hostel in New Shillong, or riverside camping with an XTSY partner. Pick one to see prices.</p>
+      <p className="mt-3 max-w-2xl text-base text-xt-mute">The XTSY hostel in New Shillong, or riverside camping with a trusted accommodation partner. Pick one to see prices.</p>
       <div className="mt-8 grid gap-5 md:grid-cols-2">
         {LOCATIONS.map((l, li) => (
           <button key={l.id} type="button" onClick={() => onPick(l.id)}

@@ -83,9 +83,9 @@ export const BOOKING_POLICY_TEXT = {
 /** The full answer to "can I cancel or change my booking?". */
 export const BOOKING_POLICY_ANSWER = `${BOOKING_POLICY_TEXT.cancellation} ${BOOKING_POLICY_TEXT.dateChange} ${BOOKING_POLICY_TEXT.payment}`;
 
-/** Where guests can stay with XTSY (owner, 1 Jan 2027: House of XTSY, Sohra counts), worded once for every FAQ. */
+/** Where guests can stay with XTSY (owner, 1 Jan 2027): the hostel is a direct franchise; Sohra and Shnonpedeng are trusted accommodation partners of Voyage by XTSY. */
 export const XTSY_STAYS_TEXT = {
-  list: 'You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs.',
+  list: 'You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot.',
   elsewhere: 'Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels.',
   booking: 'The hostel has online booking; for Sohra and the camp, message the XTSY desk on WhatsApp.',
 } as const;

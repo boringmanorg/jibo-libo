@@ -62,10 +62,10 @@ export const XTSY = {
 };
 
 export const CLUSTERS: Record<ClusterId, Cluster> = {
-  shillong: { id: 'shillong', short: 'Shillong', name: 'Shillong & around', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township (our own stay)', dayTripFromXtsy: true },
-  sohra: { id: 'sohra', short: 'Cherrapunji', name: 'Cherrapunji (Sohra)', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township (our own stay)', dayTripFromXtsy: true, season: 'Waterfalls peak June–September; clearest views October–March.' },
-  'east-khasi': { id: 'east-khasi', short: 'Dawki', name: 'Dawki, Mawlynnong & Shnongpdeng', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township (our own stay), or Shnonpedeng Riverside Camping by XTSY', dayTripFromXtsy: true, season: 'The Umngot is glass-clear November–April; in the monsoon it turns muddy and boating can stop.' },
-  jaintia: { id: 'jaintia', short: 'Jowai', name: 'Jowai & the Jaintia Hills', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township (our own stay)', dayTripFromXtsy: true },
+  shillong: { id: 'shillong', short: 'Shillong', name: 'Shillong & around', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township', dayTripFromXtsy: true },
+  sohra: { id: 'sohra', short: 'Cherrapunji', name: 'Cherrapunji (Sohra)', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township, or House of XTSY, Sohra', dayTripFromXtsy: true, season: 'Waterfalls peak June–September; clearest views October–March.' },
+  'east-khasi': { id: 'east-khasi', short: 'Dawki', name: 'Dawki, Mawlynnong & Shnongpdeng', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township, or Shnonpedeng Riverside Camping by XTSY', dayTripFromXtsy: true, season: 'The Umngot is glass-clear November–April; in the monsoon it turns muddy and boating can stop.' },
+  jaintia: { id: 'jaintia', short: 'Jowai', name: 'Jowai & the Jaintia Hills', state: 'Meghalaya', base: 'xtsy', stay: 'XTSY Travellers Hostel, New Shillong Township', dayTripFromXtsy: true },
   'west-khasi': { id: 'west-khasi', short: 'West Khasi Hills', name: 'West Khasi Hills', state: 'Meghalaya', base: 'nongstoin', stay: 'Hotel near Nongstoin (included on XTSY tours)', dayTripFromXtsy: false, season: 'Roads are slow in the monsoon; October–April is easiest.' },
   garo: { id: 'garo', short: 'Garo Hills', name: 'Garo Hills (Tura, Siju, Baghmara, Wari Chora)', state: 'Meghalaya', base: 'baghmara', stay: 'Hotel in Tura or Baghmara (included on XTSY tours)', dayTripFromXtsy: false, season: 'Wari Chora boat rides need the dry season (November–March).' },
   guwahati: { id: 'guwahati', short: 'Guwahati', name: 'Guwahati', state: 'Assam', base: 'guwahati', stay: 'Hotel in Guwahati (included on XTSY tours)', dayTripFromXtsy: false },

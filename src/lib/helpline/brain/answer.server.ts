@@ -7,7 +7,7 @@
  */
 import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS } from '@/data/brandFacts';
 import { BOOKING_URL } from '@/data/booking';
-import { STAY_TIMES_TEXT, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT } from '@/data/hostelPolicies';
+import { STAY_TIMES_TEXT, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT, XTSY_STAYS_TEXT } from '@/data/hostelPolicies';
 import { RATE_BASIS_LONG } from '@/data/publicRates';
 import { PANORAMA_DECORATION } from '@/data/panoramaPricing';
 import { CAMP, CAMP_MEALS, CAMP_PLANS } from '@/data/shnonpedengCamp';
@@ -178,7 +178,7 @@ function sohra(f: Frame): HelplineReply {
 function elsewhere(text: string): HelplineReply | undefined {
   const place = /\b(guwahati|tawang|goa|delhi|mumbai|kolkata|bangalore|manali|munnar|kerala|ooty|darjeeling|gangtok|sikkim|kaziranga|kohima|imphal|aizawl|agartala|itanagar|jowai|tura|mawlynnong|nongriat|rishikesh|kochi|alleppey|chennai|coimbatore|pokhara|kathmandu|paro|thimphu)\b/.exec(text)?.[1];
   if (!place && !/\bhow many (branches|properties|hostels)\b|\bother (branches|properties|locations)\b|\bbranches\b/.test(text)) return undefined;
-  return say(`${place ? `XTSY does not have its own stay in ${place[0].toUpperCase()}${place.slice(1)}. ` : ''}The stays on the site are XTSY Travellers Hostel with Experience by XTSY in New Shillong Township, ${CHERRAPUNJI_HOMESTAY.name} and the riverside camp at Shnonpedeng.${place ? ' The Help desk helps guests find hotels in other places.' : ''}`, { desk: Boolean(place), link: { label: 'See the stays', to: '/stays' } });
+  return say(`${place ? `XTSY does not have a stay in ${place[0].toUpperCase()}${place.slice(1)}. ` : ''}${XTSY_STAYS_TEXT.list}${place ? ' The Help desk helps guests find hotels in other places.' : ''}`, { desk: Boolean(place), link: { label: 'See the stays', to: '/stays' } });
 }
 
 function houseboat({ text }: Frame): HelplineReply {

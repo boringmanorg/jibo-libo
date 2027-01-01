@@ -81,7 +81,7 @@ describe('XTSY AI Helpline: the brain', () => {
   });
   it.each([
     ['is meghalaya safe', 'most visited states'], ['nearest airport to shillong', 'Umroi'], ['distance to shillong airport', '42 km'], ['are visitors allowed in the room', 'visitors are allowed'],
-    ['can 3 people stay in king room', 'up to 2 guests'], ['is houseboat price for one night', '₹12,000 to ₹28,000'], ['do you have hostel in goa', 'does not have its own stay in Goa'],
+    ['can 3 people stay in king room', 'up to 2 guests'], ['is houseboat price for one night', '₹12,000 to ₹28,000'], ['do you have hostel in goa', 'does not have a stay in Goa'],
     ['security deposit for bike', '₹5,000'], ['temperature in january', '5-15°C'], ['sharab allowed hai kya', 'not allowed in the dorms'], ['is parking free', 'available and free'], ['is there a power backup', 'restaurant area only'], ['is food halal', 'not a halal restaurant'], ['i am from shillong can i stay', 'work or medical'], ['which rooms have balcony', 'King Room and the Triple Room'], ['age limit for renting a bike', '18 or older'], ['shaadi nahi hui hai kya couple reh sakte hai', 'married or unmarried'],
     ['2 rooms for 5 adults how much total', '₹5,850'], ['kids allowed in glass room', 'for one couple'], ['which sim works in meghalaya', 'Jio and Airtel'], ['neigrihms appointment online', 'ors.gov.in'],
   ])('%s', (q, a) => expect(text(q)).toContain(a));

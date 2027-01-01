@@ -71,7 +71,7 @@ Thank you!`;
 };
 
 /**
- * Generate WhatsApp message for XTSY 270°
+ * Generate WhatsApp message for Experience by XTSY
  */
 export const generateXTSY270Message = (params: {
   state: string;

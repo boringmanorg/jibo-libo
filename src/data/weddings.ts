@@ -127,7 +127,7 @@ export const WEDDING_PLACES: WeddingPlace[] = [
       { q: 'Can you have a wedding at Dawki?', a: `Yes, on the riverbank at Shnonpedeng near Dawki. ${PERMISSION}` },
       { q: 'Which month is best for a Dawki wedding?', a: 'November to April, when the Umngot is clearest and rain is light. Avoid June to September.' },
       { q: 'How much does a wedding at Dawki cost?', a: WEDDING_COST },
-      { q: 'Where do guests stay near Dawki?', a: `At Shnonpedeng Riverside Camping by XTSY, a franchise partner camp by the river, where a tent for two is ${rupees(RATES.campTent)} a night. The desk can also arrange hotels, or rooms in New Shillong.` },
+      { q: 'Where do guests stay near Dawki?', a: `At Shnonpedeng Riverside Camping by XTSY, our trusted accommodation partner by the river, where a tent for two is ${rupees(RATES.campTent)} a night. The desk can also arrange hotels, or rooms in New Shillong.` },
       { q: 'Can the couple arrive by boat?', a: 'Yes, when the river is calm. Boatmen decide on the day if it is safe, and life jackets are worn on board.' },
     ],
     title: 'Dawki Wedding, Meghalaya: Vows by the Umngot | XTSY',
