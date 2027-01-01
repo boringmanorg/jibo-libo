@@ -14,8 +14,8 @@ import { Button } from '@/components/ui/button';
 // The directory arrives from the route loader (server function); no guide data is bundled.
 const route = getRouteApi('/(guides)/guides/');
 import { PageShell, PageHero, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { TOPIC_SCENES, TOPIC_SIZES } from '@/data/topicScenes';
-import { SceneArt } from '@/components/v2/SceneArt';
+import { TOPIC_PHOTOS, TOPIC_SIZES } from '@/data/topicPhotos';
+import { CardPhoto } from '@/components/v2/CoverPhoto';
 
 const idOf = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -41,7 +41,7 @@ export default function GuidesDirectoryV2() {
           {groups.map((g, i) => (
             <li key={g.label}>
               <a href={`#${idOf(g.label)}`} onClick={() => setTopic('')} className="xt-lift group flex h-full flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-crimson">
-                <SceneArt name={TOPIC_SCENES[g.label] ?? 'journey'} decorative className="aspect-[4/3]"
+                <CardPhoto photo={TOPIC_PHOTOS[g.label] ?? null} className="aspect-[4/3]"
                   sizes={TOPIC_SIZES}
                   // The first card is the largest thing on a phone's first screen: fetch it at once.
                   eager={i === 0} />

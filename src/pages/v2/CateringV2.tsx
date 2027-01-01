@@ -9,7 +9,8 @@ import { useState, type FormEvent } from 'react';
 import { toast } from 'sonner';
 import SEOHead from '@/components/SEOHead';
 import { PageShell, PageHero, Btn, PAD } from '@/components/v2/blocks';
-import { waLink } from '@/components/v2/primitives';
+import { Photo, waLink } from '@/components/v2/primitives';
+import { IMG } from '@/data/v2Images';
 import PageNotes from '@/components/PageNotes';
 import { BistroArt, type BistroArtName } from '@/components/v2/bistro/BistroArt';
 import { DineInOffer } from '@/components/v2/DineInOffer';
@@ -54,7 +55,7 @@ export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/ca
           fg="#2B1608"
           muted="#4A3322"
           eyebrowColor="#A31F28"
-          media={<div className="relative w-full"><BistroArt name="catering-spread" eager sizes="(min-width: 1024px) 45vw, 95vw" className="h-auto w-full" /><span className="flex flex-wrap items-center justify-between gap-2 pt-3"><PhotoRow kind="animated" className="p-0" /><RealPhotosButton /></span></div>}
+          media={<figure className="m-0 flex flex-col"><Photo src={IMG.bistro[0]} alt="A table under the lit TAB Bistro sign" eager tone="sand" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] rounded-[32px]" /><span className="flex flex-wrap items-center justify-between gap-2 pt-3"><PhotoRow className="p-0" /><RealPhotosButton /></span></figure>}
         />
         {/* The offer is for eating in at the bistro, not catering orders; the banner says so. */}
         <div className={`${PAD} pt-4`}><DineInOffer compact /></div>

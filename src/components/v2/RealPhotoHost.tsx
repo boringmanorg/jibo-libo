@@ -1,5 +1,5 @@
 /**
- * Opens the real photos behind an illustrated card or cover. Any element with data-peek (a page address
+ * Opens the real photos behind a card or cover. Any element with data-peek (a page address
  * or "album:<id>") opens the popup on a plain tap; the card's name and text still go straight to the page.
  * Before this has loaded, or in a new tab, the same tap simply follows the link.
  */

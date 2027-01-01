@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import WeddingPlacePage from "@/pages/v2/WeddingPlacePage";
 import { buildRouteHead } from "@/lib/seo-head";
-import { paintedPreload } from "@/data/paintedCovers";
+import { coverPreload } from "@/data/photoLibrary";
 import { weddingPlace } from "@/data/weddings";
 
 const place = weddingPlace("nongjrong");
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/(tours)/tours/destination-wedding-nongjro
       path: "/tours/destination-wedding-nongjrong",
       title: place.title,
       description: place.description,
-      ...paintedPreload("nongjrong-wide", "100vw", [736, 1280, 1600]),
+      ...coverPreload("dest-nongjrong-sunrise-viewpoint", "100vw"),
     }),
   component: () => <WeddingPlacePage slug="nongjrong" />,
 });

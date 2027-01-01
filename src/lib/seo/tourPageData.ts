@@ -2,15 +2,13 @@
  * Tour page head data (title, schema, hero preload), imported dynamically by the /tours/$slug
  * loader so the full tour and package data never sits in the shared JavaScript bundle.
  */
-import { paintedPreload } from '@/data/paintedCovers';
+import { coverPreload } from '@/data/photoLibrary';
 import { tourCoverKey } from '@/data/tourCover';
 import type { RouteHeadInput } from '@/lib/seo-head';
 import { SIKKIM } from '@/data/seoServiceCoverage';
 import { fitTitle } from './fitTitle';
 import { getAllTours, mergeItinerary } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage } from '@/data/signaturePackages';
-import { tourScene } from '@/data/tourScenes';
-import { scenePreload } from '@/components/v2/SceneArt';
 import { describePage } from './metadataText';
 import { tourFaqs } from '@/data/tourFaqs';
 
@@ -71,8 +69,7 @@ export function tourHead(slug: string): RouteHeadInput {
       { '@type': 'ListItem', position: 3, name: tour.title, item: absolute },
     ],
   };
-  const scene = tourScene(tour, slug);
-  const painted = tourCoverKey(tour, slug);
+  const cover = tourCoverKey(tour, slug);
   return {
     path: url,
     title: fitTitle([
@@ -85,8 +82,8 @@ export function tourHead(slug: string): RouteHeadInput {
     description: describePage(String(tour.description), `Explore the ${tour.duration} itinerary and send your travel dates to the XTSY desk for a WhatsApp enquiry.`),
     keywords: `${tour.title}, ${tour.location} tour, ${tour.category} tour, ${tour.duration} ${tour.location} package, XTSY Travel`,
     image: tour.image,
-    // The illustrated cover, same files and sizes as the page's <SceneArt>, or phones download it twice.
-    ...(painted ? paintedPreload(painted, '(max-width: 768px) 100vw, 50vw') : scenePreload(scene)),
+    // The cover photo, same files and sizes as the page's <CoverPhoto>, or phones download it twice.
+    ...(cover ? coverPreload(cover, '(max-width: 768px) 100vw, 50vw') : {}),
     ogType: 'website',
     ...(sikkim ? { noIndex: true, noIndexFollow: true } : {}),
     jsonLd: [tourSchema, breadcrumb, {

@@ -1,6 +1,6 @@
 /**
- * Which photo each page's painted cover is made from (owner, 31 Dec 2026: covers look like the real
- * place, softly painted; cards keep the flat drawings). A page normally uses its own reviewed photo;
+ * Which real photo each page's cover shows (owner, 1 Jan 2027: original photos on every cover
+ * and card). A page normally uses its own reviewed photo;
  * this list covers pages without one, or where that photo is a general view or shows a close-up face.
  * Every place named here is one the page talks about.
  */
@@ -35,9 +35,9 @@ export const COVER_PHOTO: Record<string, string> = {
     'weekend-getaways-from-kolkata': 'vx-umiam', 'weekend-getaways-from-bangalore': 'tour-86', 'weekend-getaways-from-delhi': 'tour-33', 'weekend-getaways-from-mumbai': 'tour-71', 'weekend-getaways-from-chennai': 'tour-84',
     'weekend-getaways-from-hyderabad': 'tour-75', 'weekend-getaways-from-coimbatore': 'tour-74', 'where-to-go-in-india-2027': 'tour-29', 'where-to-travel-in-india-right-now': 'vx-nohkalikai', 'india-itinerary-2-weeks': 'sig-7n-guwahati-shillong-kaziranga-tour',
     'india-itinerary-3-weeks': 'exp-guwahati-to-tawang', 'best-time-to-visit-india': 'tour-65', 'india-to-nepal-by-road': 'nb-kathmandu', 'offbeat-places-in-india-2027': 'tour-23', 'safest-places-in-india-for-solo-female-travellers': 'tour-76',
-    // TAB Bistro has two photos: share them out
-    'biryani-in-shillong': 'xtsy-tab-bistro-by-xtsy', 'cafes-in-shillong': 'xtsy-tab-bistro-by-xtsy', 'restaurant-near-nift-shillong': 'xtsy-tab-bistro-by-xtsy', 'restaurant-near-neigrims-shillong': 'xtsy-tab-bistro-by-xtsy',
-    'birthday-party-restaurant-shillong': 'xtsy-tab-bistro-by-xtsy', 'pure-veg-restaurant-shillong': 'xtsy-tab-bistro-by-xtsy',
+    // TAB Bistro: its one approved photo (owner, 1 Jan 2027: the counter photo is never shown)
+    'biryani-in-shillong': 'xtsy-tab-bistro-by-xtsy-1', 'cafes-in-shillong': 'xtsy-tab-bistro-by-xtsy-1', 'restaurant-near-nift-shillong': 'xtsy-tab-bistro-by-xtsy-1', 'restaurant-near-neigrims-shillong': 'xtsy-tab-bistro-by-xtsy-1',
+    'birthday-party-restaurant-shillong': 'xtsy-tab-bistro-by-xtsy-1', 'pure-veg-restaurant-shillong': 'xtsy-tab-bistro-by-xtsy-1',
   }),
   ...g('/tours/', {
     'northeast-ecological-immersion': 'dest-mawphlang-sacred-forest', 'tri-nation-himalayan-motorbike-expedition': 'exp-guwahati-to-tawang',
@@ -47,7 +47,7 @@ export const COVER_PHOTO: Record<string, string> = {
   }),
   ...g('/stays', {
     '': 'xtsy-property-images-27', '/best-hostel-in-shillong': 'xtsy-hostel-front', '/budget-hostels-shillong': 'xtsy-property-images-21', '/hostel-near-me': 'xtsy-property-images-9', '/experience-by-xtsy': 'xtsy-270-xtsy270-6', '/campsite-dawki': 'shnonpedeng-camp-3',
-    '/cherrapunji-homestay': 'vx-nohkalikai', '/female-travellers': 'xtsy-property-images-22', '/group-bookings-meghalaya': 'xtsy-property-images-12', '/pet-friendly': 'xtsy-property-images-15', '/workation': 'xtsy-property-images-27',
+    '/cherrapunji-homestay': 'vx-nohkalikai', '/female-travellers': 'xtsy-property-images-22', '/group-bookings-meghalaya': 'xtsy-property-images-12', '/pet-friendly': 'xtsy-property-images-15', '/workation': 'xtsy-hostel-front',
   }),
   ...g('/about', { '': 'xtsy-hostel-front', '/faq': 'xtsy-hostel-front', '/safety-house-rules': 'xtsy-property-images-21' }),
   '/destinations/assam/guwahati': 'exp-guwahati-to-shillong',

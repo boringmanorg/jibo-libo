@@ -1,5 +1,7 @@
-import { SceneArt } from '@/components/v2/SceneArt';
-import { pageScene } from '@/data/tourScenes';
+import { CardPhoto } from '@/components/v2/CoverPhoto';
+import { PhotoRow } from '@/components/v2/PhotoRow';
+import { coverKey } from '@/data/photoLibrary';
+import { routeHero } from '@/data/routeHeroes';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
@@ -28,7 +30,8 @@ const DestinationsIndex = () => (
         <div className="grid gap-5 md:grid-cols-2">
           {NE_STATES.map(state => (
             <article key={state.slug} className="overflow-hidden rounded-2xl border border-border bg-card">
-              <SceneArt name={pageScene(`/destinations/${state.slug}`) ?? 'journey'} decorative className="aspect-[16/8]" sizes="(max-width: 767px) 92vw, 480px" />
+              <CardPhoto photo={coverKey(`/destinations/${state.slug}`, routeHero(`/destinations/${state.slug}`)?.src)} peek={`/destinations/${state.slug}`} className="aspect-[16/8]" sizes="(max-width: 767px) 92vw, 480px" />
+              <PhotoRow peek={`/destinations/${state.slug}`} to={`/destinations/${state.slug}`} className="px-6" />
               <div className="p-6">
               <h2 className="text-xl font-semibold mb-2">
                 <Link to={`/destinations/${state.slug}`} className="hover:underline">

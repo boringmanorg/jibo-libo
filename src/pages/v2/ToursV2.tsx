@@ -12,10 +12,10 @@ import SEOHead from '@/components/SEOHead';
 import { Link, useSearchParams } from '@/lib/router-compat';
 import { getAllTours, isTempleCircuit, type TourPackage } from '@/data/travelData';
 import { SIGNATURE_PACKAGES, formatPackagePrice } from '@/data/signaturePackages';
-import { packageScene, tourScene } from '@/data/tourScenes';
 import { PageShell, PAD, Section, H2 } from '@/components/v2/blocks';
 import { waLink } from '@/components/v2/primitives';
-import { SceneArt, type SceneName } from '@/components/v2/SceneArt';
+import { CardPhoto } from '@/components/v2/CoverPhoto';
+import { tourCoverKey } from '@/data/tourCover';
 
 const toSlug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const NE = ['Meghalaya', 'Arunachal Pradesh', 'Assam', 'Nagaland', 'Manipur', 'Tripura', 'Mizoram', 'Sikkim', 'Northeast India'];
@@ -34,15 +34,15 @@ const GROUPS: { id: string; label: string; test: (t: TourPackage) => boolean }[]
   { id: 'learn', label: 'Learn & wellness', test: (t) => t.category === 'educational' || /yoga/i.test(t.title) },
 ];
 
-function TourCard({ to, title, duration, badge, text, price, scene, enquire }: { to: string; title: string; duration: string; badge?: string; text: string; price: string; scene: SceneName; enquire: string }) {
+function TourCard({ to, title, duration, badge, text, price, photo, enquire }: { to: string; title: string; duration: string; badge?: string; text: string; price: string; photo: string | null; enquire: string }) {
   // Tours without a fixed price ("On request") are quoted per trip.
   const onRequest = !/\d/.test(price);
   return (
     <article className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white">
       <Link to={to} aria-label={title}>
-        <SceneArt name={scene} peek={to} decorative className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw" />
+        <CardPhoto photo={photo} peek={to} className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw" />
       </Link>
-      <PhotoRow kind="animated" peek={to} to={to} className="px-6" />
+      <PhotoRow peek={to} to={to} className="px-6" />
       <div className="flex flex-grow flex-col gap-2.5 p-6">
         <div className="flex flex-wrap gap-1.5">
           <span className="rounded-full bg-xt-sand px-3 py-1.5 text-[13px] font-extrabold">{duration}</span>
@@ -115,7 +115,7 @@ export default function ToursV2() {
                 badge={p.suitePricePerPerson ? `For two · ${formatPackagePrice(p.suitePricePerPerson)} with Experience by XTSY` : p.dormPricePerPerson ? `Min ${p.minGroup} guests · dorm ${formatPackagePrice(p.dormPricePerPerson)}` : p.minGroup ? `Min ${p.minGroup} guests` : p.region}
                 text={p.shortDescription}
                 price={formatPackagePrice(p.pricePerPerson)}
-                scene={packageScene(p.slug)}
+                photo={tourCoverKey({ id: p.slug, title: p.title, location: p.region }, p.slug)}
                 enquire={waLink(`Hi XTSY! I'm interested in the ${p.title}. Dates: … Travellers: …`, 'tours')}
               />
             ))}
@@ -145,7 +145,7 @@ export default function ToursV2() {
                 badge={t.international ? `${t.location} · partner-run` : t.location}
                 text={t.description}
                 price={t.price}
-                scene={tourScene(t)}
+                photo={tourCoverKey(t, toSlug(t.title))}
                 enquire={waLink(`Hi XTSY! I'm interested in ${t.title}. Dates: … Travellers: …`, 'tours')}
               />
             ))}

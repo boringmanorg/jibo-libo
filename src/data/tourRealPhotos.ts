@@ -1,6 +1,5 @@
 /**
- * Real, credited photos of the exact places a tour visits, for the inside of tour pages whose cover
- * is illustrated (owner, 31 Dec 2026). The list is strict on purpose: a photo shows only when the
+ * Real, credited photos of the exact places a tour visits, for the inside of tour pages. The list is strict on purpose: a photo shows only when the
  * text names that very place, so a temple in Tamil Nadu never gets a picture from Tawang.
  */
 import { photoByKey, type PlacePhoto } from './placePhotos';

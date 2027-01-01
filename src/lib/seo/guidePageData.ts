@@ -7,9 +7,8 @@
  * dynamically: on the first (server-rendered) load they run on the server only and the result is
  * embedded in the HTML; on in-app navigation the browser fetches this chunk on demand.
  */
-import { coverKey, paintedPreload } from '@/data/paintedCovers';
-import { GUIDE_COVER_SIZES, scenePreload, type SceneName } from '@/components/v2/SceneArt';
-import { guideScene } from '@/data/guideScenes';
+import { coverKey, coverPreload } from '@/data/photoLibrary';
+import { GUIDE_COVER_SIZES } from '@/components/v2/CoverPhoto';
 import type { RouteHeadInput } from '@/lib/seo-head';
 import { programmaticModel, schemaFor, isThinSEOPage, guideDirectory, CATEGORY_LABELS, townOf, goesBeyondShillong, SEO_CONTENT_UPDATED } from './programmaticSeo';
 import { getRelatedPages, getPagesByCategory } from '@/data/seoPages';
@@ -67,10 +66,8 @@ export type ProgrammaticPayload =
       model: NonNullable<ReturnType<typeof programmaticModel>>;
       /** False when the page's fallback photo shows another place or subject: no photo is shown. */
       showHero: boolean;
-      /** The page's illustrated cover (src/data/guideScenes.ts). */
-      cover: SceneName;
-      /** The painting shown on the cover, or null for the drawn scene (src/data/paintedCovers.ts). */
-      painted: string | null;
+      /** The real photo on the cover (src/data/photoLibrary.ts), or null when the subject has none. */
+      coverPhoto: string | null;
       /** An all-India discovery page (src/data/indiaDiscovery.ts). */
       discovery: boolean;
       label: string;
@@ -126,8 +123,7 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
   if (questions) model.page = { ...page, faqs: questions.map(({ q, a }) => ({ question: q, answer: a })) };
   // Deeper sections/FAQs for the top guides, merged before the JSON-LD so both stay identical.
   model.page = withGuideDepth(model.page);
-  const cover = guideScene(page.slug);
-  const painted = coverKey(`/guides/${page.slug}`, showHero ? hero.src : null);
+  const coverPhoto = coverKey(`/guides/${page.slug}`, showHero ? hero.src : null);
   const head: RouteHeadInput = {
     path: `/guides/${CANONICAL_TWIN[page.slug] ?? page.slug}`,
     title: page.title,
@@ -138,15 +134,14 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     noIndexFollow: model.noindex,
     image: showHero ? (hero.src.startsWith('https://') ? hero.src : `https://xtsy.one${hero.src}`) : undefined,
     ogType: page.schemaType === 'Article' || page.schemaType === 'TravelGuide' ? 'article' : 'website',
-    ...(painted ? paintedPreload(painted, GUIDE_COVER_SIZES) : scenePreload(cover, GUIDE_COVER_SIZES)),
+    ...(coverPhoto ? coverPreload(coverPhoto, GUIDE_COVER_SIZES) : {}),
     // All structured data is server-rendered so AI crawlers that don't run JS still see it.
     jsonLd: schemaFor(model.page),
   };
   return {
     status: 'ok',
     head,
-    cover,
-    painted,
+    coverPhoto,
     model,
     showHero,
     discovery,

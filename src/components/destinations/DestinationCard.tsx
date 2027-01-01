@@ -32,7 +32,7 @@ const DestinationCard = ({ destination, className = '' }: DestinationCardProps) 
         </span>
       </div>
 
-      <PhotoRow kind="animated" peek={hasRealPhotos(path) ? path : undefined} className="px-4" />
+      {hasRealPhotos(path) && <PhotoRow peek={path} className="px-4" />}
       <div className="p-4">
         <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors line-clamp-1">
           {tm(destination.name)}

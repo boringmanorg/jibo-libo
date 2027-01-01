@@ -1,5 +1,6 @@
 import { tm } from '@/lib/tm';
-import { PaintedWide, WideCredit } from '@/components/v2/PaintedCover';
+import { Photo, PhotoCaption } from '@/components/v2/primitives';
+import { photoFile } from '@/data/photoLibrary';
 import { guidePath } from '@/lib/guidePath';
 import { destinationPath } from '@/data/neTaxonomy';
 import { useState } from 'react';
@@ -103,8 +104,8 @@ const ThingsToDoInMeghalaya = () => {
         <section className="relative py-16 md:py-24 overflow-hidden">
           {/* Hero background image */}
           <div className="absolute inset-0">
-            <PaintedWide name="laitlum-wide" className="h-full w-full" />
-            <WideCredit name="laitlum-wide" className="absolute bottom-2 right-4 z-10" />
+            <Photo src={photoFile('vx-laitlum')} alt="Laitlum Canyons, Meghalaya" eager tone="pine" sizes="100vw" className="h-full w-full" />
+            <PhotoCaption src={photoFile('vx-laitlum')} color="text-white/85" className="absolute bottom-2 right-4 z-10 [&_a]:text-white/85" />
             <div className="absolute inset-0 bg-[#1F2230]/70 md:bg-transparent md:bg-gradient-to-r md:from-[#1F2230]/95 md:via-[#1F2230]/75 md:to-[#1F2230]/10" />
           </div>
           <RealPhotosButton className="absolute bottom-9 right-4 z-10" />

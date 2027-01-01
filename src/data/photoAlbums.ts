@@ -1,6 +1,6 @@
 /**
  * The real photo gallery (owner, 1 Jan 2027): XTSY's own photos of every stay and room, grouped the way
- * guests choose them. Covers and activity cards are illustrated; these photos are always one tap away.
+ * guests choose them. One tap away from every cover and card.
  */
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { BOOKING_URL } from './booking';
@@ -58,7 +58,7 @@ export const ALBUMS: Album[] = [
     'Inside the glass suite: bed, red armchair and flower wall', 'The bed and flower wall under the glass roof', 'Red armchairs and glass table in the suite', 'The suite from outside, lit in the evening', 'Terrace seating beside the lit suite', 'The rain shower under the glass roof', 'Washbasin and mirror in the suite',
   ]) },
   { id: 'tab-bistro', town: 'Shillong', title: 'TAB Bistro by XTSY', line: 'The bamboo restaurant at the hostel.', to: '/tab-bistro', cta: 'See the menu', photos: [
-    { src: cdn('xtsy/TAB Bistro by XTSY 1.jpeg'), alt: 'A table under the lit TAB Bistro sign' }, { src: cdn('xtsy/TAB Bistro by XTSY.jpeg'), alt: 'The bamboo counter at TAB Bistro' },
+    { src: cdn('xtsy/TAB Bistro by XTSY 1.jpeg'), alt: 'A table under the lit TAB Bistro sign' },
   ] },
   { id: 'sohra', town: 'Sohra', title: 'House of XTSY, Sohra', line: 'Wood-panelled rooms in Sohra (Cherrapunji).', to: '/stays/cherrapunji-homestay', cta: 'See the house', photos: CHERRAPUNJI_HOMESTAY.photos.map((p) => ({ src: p.src, alt: p.alt })) },
   { id: 'shnonpedeng', town: 'Shnonpedeng', title: 'Shnonpedeng Riverside Camping by XTSY', line: 'The partner camp beside the Umngot.', to: '/stays/campsite-dawki', cta: 'See the camp', photos: CAMP_PHOTOS },

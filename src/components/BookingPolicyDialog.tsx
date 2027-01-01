@@ -20,7 +20,7 @@ export default function BookingPolicyDialog({ onCancel, onProceed, returnFocus }
       >
         <DialogTitle
           className="m-0 pr-8 text-[34px] font-normal leading-none"
-          style={{ fontFamily: '"Staatliches", "Staatliches Fallback", Impact, sans-serif' }}
+          style={{ fontFamily: '"XTSY TM", "Staatliches", "Staatliches Fallback", Impact, sans-serif' }}
         >Pay at hotel policy</DialogTitle>
         <DialogDescription className="m-0 text-[15px] text-xt-ink/75">
           Please read this before you continue to the XTSY booking page.

@@ -14,6 +14,7 @@ import CtaBand from './CtaBand';
 import { Eyebrow, Photo, PhotoCaption, XtsyMark, waLink } from './primitives';
 import { inr, lowestDormPrice } from './pricing';
 import { NextReads } from './NextReads';
+import { Spot, spotFor } from './Spot';
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { useLocation } from '@tanstack/react-router';
@@ -174,7 +175,7 @@ export function FeatureCards({ items, cols = 4 }: { items: { t: string; d?: stri
     <div className={cn('grid gap-5', grid)}>
       {items.map((f) => (
         <div key={f.t} className="xt-reveal xt-lift flex min-h-[150px] flex-col gap-3 rounded-[20px] bg-white p-7">
-          <XtsyMark size={26} />
+          {spotFor(f.t) ?? spotFor(f.d ?? '') ? <Spot name={(spotFor(f.t) ?? spotFor(f.d ?? ''))!} size={64} /> : <XtsyMark size={26} />}
           <h3 className="m-0 text-[19px] font-extrabold">{tm(f.t)}</h3>
           {f.d && <p className="m-0 text-[15px] leading-normal text-xt-mute">{f.d}</p>}
         </div>
@@ -281,7 +282,10 @@ export function FaqList({ faqs, schema = true, title = 'Good to know' }: { faqs:
           })}</script>
         </Helmet>
       )}
-      <h2 className="xt-reveal xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px] lg:col-span-4">{tm(title)}</h2>
+      <div className="xt-reveal flex items-center justify-between gap-6 lg:col-span-4 lg:flex-col lg:items-start lg:justify-start">
+        <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">{tm(title)}</h2>
+        <Spot name="chat" size={120} className="h-20 w-20 lg:h-[120px] lg:w-[120px]" />
+      </div>
       <div className="flex flex-col gap-2.5 lg:col-span-8">
         {faqs.map((f, i) => (
           <div key={f.q} className="xt-reveal overflow-hidden rounded-[18px] bg-white">

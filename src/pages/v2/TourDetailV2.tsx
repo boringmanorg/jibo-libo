@@ -1,6 +1,5 @@
 import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
-import { PaintedCover } from '@/components/v2/PaintedCover';
 import { tourCoverKey } from '@/data/tourCover';
 import { WaAnchor } from '@/components/WaAnchor';
 import { tourFaqs } from '@/data/tourFaqs';
@@ -20,11 +19,10 @@ import { mealsExtra } from '@/data/meghalayaRates';
 import { DRIVING_EXCLUSION, DRIVING_HOURS, hasDriver } from '@/data/drivingHours';
 import { partnerStaysFor } from '@/data/partnerStays';
 import { useApp } from '@/contexts/AppContext';
-import { tourScene } from '@/data/tourScenes';
 import { photosByDay } from '@/data/tourRealPhotos';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { Photo, PhotoCaption, waLink } from '@/components/v2/primitives';
-import { SceneArt } from '@/components/v2/SceneArt';
+import { CardPhoto, CoverPhoto } from '@/components/v2/CoverPhoto';
 import { RealPhotos } from '@/components/v2/RealPhotos';
 import { GOOGLE_RATING } from '@/data/brandFacts';
 
@@ -174,7 +172,7 @@ export default function TourDetailV2() {
             </div>
           </div>
           <div className="lg:col-span-5">
-            <PaintedCover photo={tourCoverKey(tour, slug)} scene={tourScene(tour, slug)} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[4/3] rounded-[28px]" figureClassName="xt-in xt-d2" />
+            <CoverPhoto photo={tourCoverKey(tour, slug)} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[4/3] rounded-[28px]" figureClassName="xt-in xt-d2" />
           </div>
         </section>
 
@@ -402,8 +400,8 @@ function RelatedTours({ current, currentSlug }: { current: TourPackage; currentS
         {picks.map((t) => (
           <li key={t.id}>
             <Link to={`/tours/${toSlug(t.title)}`} className="xt-lift flex h-full min-h-12 flex-col overflow-hidden rounded-2xl bg-white text-xt-ink no-underline hover:text-xt-crimson">
-              <SceneArt name={tourScene(t)} peek={`/tours/${toSlug(t.title)}`} decorative className="aspect-[4/3]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw" />
-              <PhotoRow kind="animated" peek={`/tours/${toSlug(t.title)}`} className="px-5" />
+              <CardPhoto photo={tourCoverKey(t, toSlug(t.title))} peek={`/tours/${toSlug(t.title)}`} className="aspect-[4/3]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw" />
+              <PhotoRow peek={`/tours/${toSlug(t.title)}`} className="px-5" />
               <span className="flex flex-col gap-1 p-5">
                 <span className="text-[16px] font-extrabold">{t.title}</span>
                 <span className="text-[14px] text-xt-mute">{t.location} · {t.duration}</span>

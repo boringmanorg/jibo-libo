@@ -148,7 +148,7 @@ export function BrandStory() {
         {FAMILY.map((f) => (
           <Link key={f.name} to={f.to} className="group flex flex-col overflow-hidden rounded-[20px] bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
             <Photo afterLoad src={f.img} alt={f.name} peek={f.peek} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="aspect-[4/3] w-full" />
-            <PhotoRow kind="original" peek={f.peek} className="px-4" />
+            <PhotoRow peek={f.peek} className="px-4" />
             <div className="space-y-1.5 p-4">
               <p className="m-0 text-[19px] font-extrabold leading-tight text-xt-ink">{tm(f.name)}</p>
               <p className="text-sm text-xt-mute">{f.line}</p>

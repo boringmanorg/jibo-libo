@@ -54,8 +54,8 @@ const Index = memo(() => {
           <CelebrationBand />
           <PromiseMarquee />
 
-          {/* Original photos: stays, rooms and the restaurant */}
-          <PartHeading kind="original" />
+          {/* Stays, rooms and the restaurant */}
+          <PartHeading kind="stay" />
           <BrandStory />
           <Stays />
           <TonightDeals />
@@ -64,8 +64,8 @@ const Index = memo(() => {
           <CampsiteBanner />
           <Reviews />
 
-          {/* Animated pictures: ways to travel, places, tours */}
-          <PartHeading kind="animated" />
+          {/* Ways to travel, places and tours */}
+          <PartHeading kind="explore" />
           <PrimeRail />
           <StateExplorer />
           <Trending />

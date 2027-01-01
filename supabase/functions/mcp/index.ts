@@ -195,7 +195,6 @@ var CDN_IMAGE_MAP = {
   "xtsy/Property Images 8.jpg": "/img/o/xtsy-hostel-front-1280.webp",
   "xtsy/Property Images 9.jpg": "/__l5e/assets-v1/f69c75e2-f1a0-4c50-abfc-e4c31028ed92/xtsy-property-images-9.jpg",
   "xtsy/TAB Bistro by XTSY 1.jpeg": "/__l5e/assets-v1/400db637-bd9f-43ca-b639-5c2e626497e5/xtsy-tab-bistro-by-xtsy-1.jpeg",
-  "xtsy/TAB Bistro by XTSY.jpeg": "/__l5e/assets-v1/25f05fa4-5f52-4eda-ab5a-216c4b4b5772/xtsy-tab-bistro-by-xtsy.jpeg",
   "xtsy/XTSY Travellers Hostel Header Color logo - no background.png": "/__l5e/assets-v1/9abe42de-cc4b-4109-80f9-a255c7e251db/xtsy-xtsy-travellers-hostel-header-color-logo-no-background.png",
   "xtsyvoyage/Arunachal Pradesh Cover Image.jpeg": "/__l5e/assets-v1/7c3e89c9-cddc-4c6a-894d-fdc3baf45b1a/xtsyvoyage-arunachal-pradesh-cover-image.jpeg",
   "xtsyvoyage/Arunachal Winter Cultural Festival.jpeg": "/__l5e/assets-v1/b9108ec6-9694-454d-a8b0-1a63e16f8520/xtsyvoyage-arunachal-winter-cultural-festival.jpeg",
