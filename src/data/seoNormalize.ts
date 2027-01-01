@@ -95,7 +95,7 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
     return {
       heading: (t) => `Customising Your ${t}`,
       content: (t) =>
-        // Owner, 5 Dec 2026: XTSY's own stay is only in New Shillong; the desk finds hotels elsewhere through its accommodation network.
+        // Owner, 5 Dec 2026: the desk finds hotels where XTSY has no stay or accommodation partner through its accommodation network.
         `The XTSY desk in New Shillong Township can adjust this ${t.toLowerCase()} to your dates, pace and group size, and help find hotels along the way through XTSY's accommodation network across Northeast India.`,
       items: () => [
         `Day-by-day plan adjusted to your pace`,

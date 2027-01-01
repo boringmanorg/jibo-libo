@@ -6,8 +6,9 @@
  * URLs. Edit once → propagates everywhere.
  *
  * RULES (also tracked in mem://brand/positioning-master-v1):
- *  - The two currently held properties are XTSY Travellers Hostel on Mawdiangdiang
- *    Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY.
+ *  - XTSY Travellers Hostel (with Experience by XTSY) and TAB Bistro by XTSY are direct franchises.
+ *    House of XTSY, Sohra and Shnonpedeng Riverside Camping by XTSY are trusted accommodation partners
+ *    of Voyage by XTSY (owner, 1 Jan 2027).
  *  - Experience by XTSY is a suite within the hostel, not a separate property.
  *  - Anywhere else, XTSY facilitates stays, transport and travel help
  *    XTSY owns no stay elsewhere; the desk helps guests find hotels through its accommodation network across
@@ -46,7 +47,7 @@ export const PROPERTY_ADDRESS = 'Mawdiangdiang Road, New Shillong Township, Shil
 export const PROPERTY_CHECK_IN = '12:00';
 export const PROPERTY_CHECK_OUT = '11:00';
 
-export const OWN_PROPERTIES = [
+export const XTSY_PLACES_TO_STAY = [
   {
     name: 'XTSY Travellers Hostel',
     tagline: "Northeast India's Best Budget Accommodation",
@@ -55,17 +56,19 @@ export const OWN_PROPERTIES = [
       "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe, with a women-only dorm. Check-in is from 12 PM until the gate closes at 11:30 PM, and check-out is strictly 11 AM.",
   },
   {
+    name: 'House of XTSY, Sohra',
+    tagline: 'Homestay in Cherrapunji',
+    city: 'Sohra, Meghalaya',
+    description:
+      'A trusted accommodation partner of Voyage by XTSY, with three bedrooms, each with a private bathroom. The XTSY desk handles bookings and guest contact.',
+  },
+  {
     name: CAMP.name,
     tagline: 'Riverside camping beside the Umngot',
     city: 'Shnonpedeng, Meghalaya',
     description:
-      'An XTSY franchise-held riverside camp with tents for one or two guests. The franchise partner runs the camp and its kitchen; the XTSY desk handles bookings and guest contact.',
+      'A trusted accommodation partner of Voyage by XTSY: a riverside camp with tents for one or two guests. The partner runs the camp and its kitchen; the XTSY desk handles bookings and guest contact.',
   },
-] as const;
-
-/** Announced only; not bookable, no availability or check-in until the owner makes it live. */
-export const UPCOMING_PROPERTIES = [
-  { name: 'XTSY Bed & Breakfast, Sohra', city: 'Sohra, Meghalaya', status: 'upcoming' },
 ] as const;
 
 export const AWARDS = [
@@ -76,7 +79,7 @@ export const AWARDS = [
 
 /** How the business is set up (owner, 5 Dec 2026). No founder or director is named anywhere on the site. */
 export const OPERATING_MODEL =
-  'XTSY Ventures Private Limited is the brand owner and franchisor of XTSY. XTSY Travellers Hostel (with Experience by XTSY) and TAB Bistro by XTSY in New Shillong Township are run as franchise, commission-based operations under the XTSY brand.';
+  'XTSY Ventures Private Limited is the brand owner and franchisor of XTSY. XTSY Travellers Hostel (with Experience by XTSY) and TAB Bistro by XTSY in New Shillong Township are direct franchises, run as commission-based operations under the XTSY brand. House of XTSY, Sohra and Shnonpedeng Riverside Camping by XTSY are trusted accommodation partners of Voyage by XTSY.';
 
 export const PARTNERS = [
   'Pluxee India (formerly Sodexo) — official hospitality partner for employee benefits',
@@ -115,20 +118,20 @@ export const GROUP_VENTURES = [
 export const BRAND_OPENER =
   "Backed by XTSY — Northeast India's NEITA 2025-nominated hospitality brand, running XTSY Travellers Hostel and the country's most romantic couple en-suite, both in New Shillong Township.";
 
-/** Property-scope disclaimer. Used wherever a non-Shillong stay is mentioned. */
+/** Where guests can stay. Used wherever a non-Shillong stay is mentioned. */
 export const PARTNER_NETWORK_NOTE =
-  "XTSY's only stay is in New Shillong Township. We plan tours, transport and rentals across Northeast India.";
+  "Stay at XTSY Travellers Hostel in New Shillong Township, or with our trusted accommodation partners in Sohra and Shnonpedeng. We plan tours, transport and rentals across Northeast India.";
 
 export const whyXTSYSection = (): SEOSection => ({
   heading: 'Why Travellers Pick XTSY',
   content:
-    `XTSY is a Northeast Indian independent hospitality brand — Shillong-born and traveller-built, with its own stays, curated tours, weddings, catering and rentals. It was nominated for NEITA 2025 and runs XTSY Travellers Hostel and the glass suite Experience by XTSY, both in New Shillong Township.`,
+    `XTSY is a Northeast Indian independent hospitality brand — Shillong-born and traveller-built, with stays, curated tours, weddings, catering and rentals. It was nominated for NEITA 2025 and runs XTSY Travellers Hostel and the glass suite Experience by XTSY, both in New Shillong Township.`,
   listItems: [
     "Experience by XTSY — India's Most Romantic Couple En-suite",
     'Rated 4.7★ on Google from 267 reviews',
     'Pluxee cards (formerly Sodexo) accepted on direct bookings',
     `24/7 WhatsApp booking & on-trip support — ${BRAND.whatsappDisplay}`,
-    'Own stay in New Shillong Township; tours, transport and rentals across Northeast India',
+    'Stays in New Shillong, Sohra and Shnonpedeng; tours, transport and rentals across Northeast India',
   ],
 });
 

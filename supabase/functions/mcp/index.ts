@@ -13,7 +13,7 @@ import { z } from "npm:zod@^3.23.8";
 var MCP_ROOMS = [
   {
     id: "xtsy-270",
-    name: "XTSY 270\xB0 Panorama Glass Ensuite",
+    name: "Experience by XTSY",
     category: "luxury",
     kind: "private",
     capacity: 2,
@@ -2289,7 +2289,7 @@ var HOSTEL_INFO = {
       about: "NEITA 2025-nominated backpacker hostel in New Shillong Township \u2014 female-safe. Check-in is from 12 PM until 11:30 PM; the gate opens at 9 AM."
     },
     {
-      name: "Experience by XTSY (XTSY 270\xB0)",
+      name: "Experience by XTSY",
       tagline: "India's First 270\xB0 Stargaze Glamping Ensuite",
       about: "A first-of-its-kind panoramic glass suite designed for stargazing, anniversaries and slow luxury \u2014 built and operated in Shillong."
     }

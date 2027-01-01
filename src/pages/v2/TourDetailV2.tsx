@@ -276,7 +276,7 @@ export default function TourDetailV2() {
               </div>
             </div>
 
-            <p className="m-0 text-[13px] text-xt-mute">XTSY’s own stay is in New Shillong Township. What this tour covers is listed under Inclusions, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
+            <p className="m-0 text-[13px] text-xt-mute">XTSY Travellers Hostel is in New Shillong Township. What this tour covers is listed under Inclusions, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
           </div>
 
           <aside className="lg:col-span-4">
@@ -349,14 +349,14 @@ function Departures({ pkg, onBook }: { pkg: SignaturePackage; onBook: () => void
   );
 }
 
-/** Where guests sleep on a fixed-departure trip: XTSY's own hostel, then hotels included in the tour. */
+/** Where guests sleep on a fixed-departure trip: the hostel, then hotels included in the tour. */
 function WhereYouStay({ slug }: { slug: string }) {
   const partners = partnerStaysFor(slug);
   return (
     <section aria-labelledby="where-you-stay" className="xt-reveal rounded-3xl bg-white p-6">
       <h2 id="where-you-stay" className="xt-display m-0 text-[32px] leading-none">Where you stay</h2>
       <p className="m-0 mt-3 text-[15px] leading-relaxed text-xt-mute">
-        Nights in Shillong are at XTSY Travellers Hostel, our own place in New Shillong Township.
+        Nights in Shillong are at XTSY Travellers Hostel in New Shillong Township.
         Away from Shillong we book homestays and guest houses run by local families, so your money
         stays in the village you are visiting.
       </p>
@@ -371,7 +371,7 @@ function WhereYouStay({ slug }: { slug: string }) {
         </ul>
       ) : (
         <p className="m-0 mt-3 text-[15px] leading-relaxed text-xt-mute">
-          Stays near Sohra and on the Umngot River are confirmed with our local partners closer to
+          Stays near Sohra and on the Umngot River are confirmed with our trusted accommodation partners closer to
           your departure, and we tell you exactly where you are sleeping before the trip starts.
         </p>
       )}

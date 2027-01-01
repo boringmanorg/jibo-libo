@@ -192,7 +192,7 @@ describe('no Guwahati stay pages for now (owner, 5 Dec 2026)', () => {
   });
 });
 
-describe('XTSY has no stays or stay partners outside New Shillong and the Shnonpedeng camp (owner, 5 Dec 2026)', () => {
+describe('the only accommodation partners are House of XTSY, Sohra and the Shnonpedeng camp (owner, 1 Jan 2027)', () => {
   const PARTNER_STAY = /partner (stay|hotel|homestay|guesthouse|guest house|lodge|cottage|propert|accommodation|network)|trusted (travel |local )?partners?|vetted (accommodation )?partner|via XTSY Partners|booked by XTSY/i;
 
   it('no page offers a partner stay', async () => {

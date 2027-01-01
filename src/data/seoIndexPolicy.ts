@@ -16,7 +16,7 @@ const STAY_PREFIX = /^(hostel|homestay|glamping|hotel)s?-in-/;
 /**
  * Template trip pages taken out of Google (owner, 22 Dec 2026): family-tour, team-outing, company-offsite,
  * romantic-getaway and long-stay variants were "discovered/crawled - not indexed" in Search Console and
- * described services XTSY does not run (no group tours; own stay only in New Shillong). URLs keep working.
+ * described services XTSY does not run (no group tours; stays only at the hostel, Sohra and Shnonpedeng). URLs keep working.
  */
 const RETIRED_TEMPLATE = /^(family-tour|team-outing|company-offsite|romantic-getaway|digital-nomad-stay|long-stay|monthly-stay|remote-work-stay)-/;
 const RETIRED_TEMPLATE_SLUGS = new Set(['workation-meghalaya', 'corporate-retreat-meghalaya']);

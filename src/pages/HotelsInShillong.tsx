@@ -84,7 +84,7 @@ const HotelsInShillong = memo(() => {
         name: 'Can XTSY help me find a hotel outside Shillong?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. XTSY has its own stay only in New Shillong Township, but the desk helps guests find hotels through its accommodation network across Northeast India, and XTSY multi-day tours include hotels.',
+          text: 'Yes. XTSY has trusted accommodation partners in Sohra and Shnonpedeng. Elsewhere, the desk helps guests find hotels through its accommodation network across Northeast India, and XTSY multi-day tours include hotels.',
         },
       },
     ],

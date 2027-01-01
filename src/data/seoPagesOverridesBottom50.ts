@@ -59,7 +59,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "metaDescription": "Searching for a hostel near Police Bazar? XTSY Travellers Hostel is in New Shillong Township, near NIFT and IIM Shillong. Dorms from ₹450, female-only dorm, private rooms. WhatsApp +91 88373 17070.",
@@ -764,7 +764,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "h1": "Hostel in Shillong Today",
@@ -860,7 +860,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "keywords": [
@@ -896,7 +896,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "intro": "Need a bed in Shillong tonight? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for tonight, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
@@ -1000,7 +1000,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ]
   },
@@ -1063,7 +1063,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "title": "Hostel in Shillong Last Minute — XTSY, New Shillong Township"
@@ -1089,7 +1089,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "title": "Hostel in Shillong Tomorrow — XTSY, New Shillong Township",
@@ -1165,7 +1165,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "quickAnswer": "XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township (793018), near NIFT Shillong and IIM Shillong. Book a bed for right now at xtsy.one/book or on WhatsApp +91 88373 17070; dorm beds start at ₹450.",
@@ -1230,7 +1230,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "sections": [

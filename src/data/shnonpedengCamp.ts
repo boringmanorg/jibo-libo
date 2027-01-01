@@ -1,5 +1,5 @@
 /**
- * Shnonpedeng riverside camping: an XTSY franchise accommodation partner, booked through the XTSY desk.
+ * Shnonpedeng riverside camping: a trusted accommodation partner of Voyage by XTSY, booked through the XTSY desk.
  * The partner runs the camp and its meals; TAB Bistro and XTSY Travellers Hostel do not.
  * Owner-set rates (24 Dec 2026), in rupees. WhatsApp enquiry only: no live availability is shown. Browser-safe: used by /book, /book/campsite and
  * /stays/campsite-dawki so every page shows the same figures.
@@ -8,7 +8,7 @@
 export const CAMP = {
   place: 'Shnonpedeng',
   name: 'Shnonpedeng Riverside Camping by XTSY',
-  partnerLine: 'An XTSY franchise accommodation partner',
+  partnerLine: 'A trusted accommodation partner of Voyage by XTSY',
   where: 'By the Umngot river, Shnonpedeng, Meghalaya',
   /** Meals at the camp are prepared by the partner, not by TAB Bistro or XTSY Travellers Hostel. */
   mealsNote: 'Meals at the camp are prepared by the partner, not by TAB Bistro or XTSY Travellers Hostel. Add them with your booking.',
