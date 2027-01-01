@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-CVWu4sxA.js",
-      "totalBytes": 1192615,
-      "mappedBytes": 1192615,
+      "bundleName": ".output/public/assets/guidePageData-CSz97Ux4.js",
+      "totalBytes": 1192993,
+      "mappedBytes": 1192993,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
@@ -24,7 +24,7 @@
           "size": 19669
         },
         "../../../src/data/indiaDiscovery.ts": {
-          "size": 29325
+          "size": 29333
         },
         "../../../src/data/hostelComparison.ts": {
           "size": 5087
@@ -39,13 +39,13 @@
           "size": 26763
         },
         "../../../src/data/newShillong.ts": {
-          "size": 26369
+          "size": 26357
         },
         "../../../src/data/nepalBhutan.ts": {
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 82697
+          "size": 82753
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 55921
@@ -60,7 +60,7 @@
           "size": 6151
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37259
+          "size": 36968
         },
         "../../../scripts/generate-seo-slugs.ts": {
           "size": 6325
@@ -108,13 +108,13 @@
           "size": 4906
         },
         "../../../src/data/seoPagesOverridesBottom50.ts": {
-          "size": 195764
+          "size": 196196
         },
         "../../../src/data/guideUpgrades.ts": {
           "size": 17731
         },
         "../../../src/data/seoPagesOverrides.ts": {
-          "size": 152451
+          "size": 152512
         },
         "../../../src/data/seoNormalize.ts": {
           "size": 10583
@@ -123,13 +123,13 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 129432
+          "size": 129553
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 14968
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
-          "size": 11511
+          "size": 11514
         },
         "../../../src/data/seoLinkingWheel.ts": {
           "size": 4781
