@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-DIoxi3q_.js",
-      "totalBytes": 429510,
-      "mappedBytes": 411660,
-      "unmappedBytes": 17760,
+      "bundleName": ".output/public/assets/index-D4jf8DoJ.js",
+      "totalBytes": 429512,
+      "mappedBytes": 411568,
+      "unmappedBytes": 17854,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 14506
+          "size": 14518
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -381,7 +381,7 @@
           "size": 2530
         },
         "../../../src/data/siteSchemas.ts": {
-          "size": 3229
+          "size": 3125
         },
         "../../../src/data/coverPhotos.ts": {
           "size": 6744
@@ -711,7 +711,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 17760
+          "size": 17854
         },
         "[EOLs]": {
           "size": 90
