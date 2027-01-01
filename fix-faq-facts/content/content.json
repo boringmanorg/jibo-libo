@@ -130,7 +130,7 @@
  {
   "url": "/about/faq",
   "status": 200,
-  "words": 2137,
+  "words": 2267,
   "findings": [],
   "seo": {
    "title": "Hostel FAQs — Shillong Rates, Safety & Booking | XTSY",
@@ -157,8 +157,8 @@
     "Answer",
     "WebPage"
    ],
-   "faqSchemaQuestions": 46,
-   "questionHeadings": 47,
+   "faqSchemaQuestions": 48,
+   "questionHeadings": 49,
    "firstParagraphWords": 14,
    "mentionsBrand": true,
    "mentionsLocation": true,
@@ -6884,7 +6884,7 @@
  {
   "url": "/guides/budget-stay-shillong",
   "status": 200,
-  "words": 1512,
+  "words": 1501,
   "findings": [],
   "seo": {
    "title": "Hostels & Dorm Beds in Shillong from ₹450 | XTSY",
@@ -7121,7 +7121,7 @@
  {
   "url": "/guides/car-rental-guwahati",
   "status": 200,
-  "words": 1290,
+  "words": 1307,
   "findings": [],
   "seo": {
    "title": "Car Rental in Guwahati — Best Rates 2026 | XTSY",
@@ -7737,7 +7737,7 @@
  {
   "url": "/guides/couples-hostel-shillong",
   "status": 200,
-  "words": 1880,
+  "words": 1885,
   "findings": [],
   "seo": {
    "title": "Hostel for Couples in Shillong 2026: XTSY Private Rooms",
@@ -7773,7 +7773,7 @@
    ],
    "faqSchemaQuestions": 6,
    "questionHeadings": 3,
-   "firstParagraphWords": 37,
+   "firstParagraphWords": 38,
    "mentionsBrand": true,
    "mentionsLocation": true,
    "updatedDate": true
@@ -7916,7 +7916,7 @@
  {
   "url": "/guides/dorms-in-shillong",
   "status": 200,
-  "words": 1463,
+  "words": 1464,
   "findings": [],
   "seo": {
    "title": "Dorms in Shillong | Best Hostels & Budget Stays",
@@ -8357,7 +8357,7 @@
  {
   "url": "/guides/group-booking-shillong",
   "status": 200,
-  "words": 1033,
+  "words": 1027,
   "findings": [],
   "seo": {
    "title": "Group Booking Shillong — Dorms & Rooms | XTSY",
@@ -11483,13 +11483,13 @@
  {
   "url": "/guides/long-stay-hostel-shillong",
   "status": 200,
-  "words": 1130,
+  "words": 1068,
   "findings": [],
   "seo": {
    "title": "Long Stay Hostel Shillong — Weekly & Monthly | XTSY",
    "titleLen": 51,
-   "desc": "Long-term hostel stay in Shillong with weekly & monthly discounts. Stable business internet, coworking space. Ideal for remote workers & digital nomads.",
-   "descLen": 152,
+   "desc": "Long-term hostel stay in Shillong by the week or month, at the nightly rate. Stable business internet, coworking space.",
+   "descLen": 119,
    "canonical": "https://xtsy.one/guides/long-stay-hostel-shillong",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -11517,7 +11517,7 @@
     "Question",
     "Answer"
    ],
-   "faqSchemaQuestions": 4,
+   "faqSchemaQuestions": 2,
    "questionHeadings": 2,
    "firstParagraphWords": 56,
    "mentionsBrand": true,
@@ -11525,14 +11525,6 @@
    "updatedDate": true
   },
   "info": [
-   {
-    "rule": "info:check-in time seen",
-    "detail": "12p"
-   },
-   {
-    "rule": "info:check-in time seen",
-    "detail": "12p"
-   },
    {
     "rule": "info:check-in time seen",
     "detail": "12p"
@@ -11897,7 +11889,7 @@
  {
   "url": "/guides/meghalaya-backpacking-guide",
   "status": 200,
-  "words": 1578,
+  "words": 1567,
   "findings": [],
   "seo": {
    "title": "Meghalaya Backpacking Guide 2026 — Budget Travel Tips",
@@ -17011,7 +17003,7 @@
  {
   "url": "/guides/solo-travel-hostel-shillong",
   "status": 200,
-  "words": 1963,
+  "words": 1959,
   "findings": [],
   "seo": {
    "title": "Solo Travel Hostel in Shillong 2026: Why XTSY is Safest",
@@ -17663,7 +17655,7 @@
  {
   "url": "/guides/stays-in-shillong",
   "status": 200,
-  "words": 1023,
+  "words": 1027,
   "findings": [],
   "seo": {
    "title": "Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY",
@@ -18856,7 +18848,7 @@
  {
   "url": "/stays/best-hostel-in-shillong",
   "status": 200,
-  "words": 3169,
+  "words": 3167,
   "findings": [
    {
     "rule": "aeo:no concise answer paragraph under H1",
@@ -18938,7 +18930,7 @@
  {
   "url": "/stays/budget-hostels-shillong",
   "status": 200,
-  "words": 2781,
+  "words": 2772,
   "findings": [],
   "seo": {
    "title": "Hostel Beds in Shillong from ₹450 | XTSY",
@@ -19225,7 +19217,7 @@
  {
   "url": "/stays/hostel-near-me",
   "status": 200,
-  "words": 1505,
+  "words": 1498,
   "findings": [],
   "seo": {
    "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",
@@ -19409,8 +19401,8 @@
   "seo": {
    "title": "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY",
    "titleLen": 52,
-   "desc": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and discounted weekly and monthly long-stay rates.",
-   "descLen": 127,
+   "desc": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and weekly and monthly plans.",
+   "descLen": 106,
    "canonical": "https://xtsy.one/stays/workation",
    "robots": "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
    "h1": [
@@ -20291,7 +20283,7 @@
  {
   "url": "/tours/backpacking-india",
   "status": 200,
-  "words": 1767,
+  "words": 1755,
   "findings": [],
   "seo": {
    "title": "Backpacking India: Routes, Budget & Hostels | XTSY",
@@ -22818,7 +22810,7 @@
  {
   "url": "/tours/xtsy-rentals",
   "status": 200,
-  "words": 1037,
+  "words": 1065,
   "findings": [
    {
     "rule": "seo:description > 160 chars",

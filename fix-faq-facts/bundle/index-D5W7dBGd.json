@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-DqO1-t6i.js",
-      "totalBytes": 428267,
-      "mappedBytes": 409957,
-      "unmappedBytes": 18220,
+      "bundleName": ".output/public/assets/index-D5W7dBGd.js",
+      "totalBytes": 428390,
+      "mappedBytes": 410072,
+      "unmappedBytes": 18228,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -414,7 +414,7 @@
           "size": 312
         },
         "../../../src/pages/v2/faqData.ts": {
-          "size": 8825
+          "size": 9019
         },
         "../../../src/routes/(company)/about/faq.tsx": {
           "size": 451
@@ -534,7 +534,7 @@
           "size": 394
         },
         "../../../src/data/stayHub.ts": {
-          "size": 9623
+          "size": 9586
         },
         "../../../src/routes/(stays)/stays/best-hostel-in-shillong.tsx": {
           "size": 265
@@ -594,7 +594,7 @@
           "size": 593
         },
         "../../../src/routes/(stays)/stays/workation.tsx": {
-          "size": 550
+          "size": 508
         },
         "../../../src/routes/(tours)/expeditions/index.tsx": {
           "size": 759
@@ -717,7 +717,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 18220
+          "size": 18228
         },
         "[EOLs]": {
           "size": 90

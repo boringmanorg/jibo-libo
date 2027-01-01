@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-PmmZJxkO.js",
-      "totalBytes": 1193388,
-      "mappedBytes": 1193388,
+      "bundleName": ".output/public/assets/guidePageData-CirODqVg.js",
+      "totalBytes": 1192603,
+      "mappedBytes": 1192603,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1755
+          "size": 1778
         },
         "../../../src/data/guideScenes.ts": {
           "size": 4212
@@ -27,7 +27,7 @@
           "size": 29325
         },
         "../../../src/data/hostelComparison.ts": {
-          "size": 5087
+          "size": 5085
         },
         "../../../src/data/globalDiscovery.ts": {
           "size": 45438
@@ -45,16 +45,16 @@
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 82677
+          "size": 82697
         },
         "../../../src/data/seoPillarPages.ts": {
-          "size": 55984
+          "size": 55911
         },
         "../../../src/data/seoDestinationPages.ts": {
           "size": 39969
         },
         "../../../src/data/seoLastMinutePages.ts": {
-          "size": 11955
+          "size": 11954
         },
         "../../../src/data/destinationGeography.ts": {
           "size": 6151
@@ -108,13 +108,13 @@
           "size": 4906
         },
         "../../../src/data/seoPagesOverridesBottom50.ts": {
-          "size": 195858
+          "size": 195764
         },
         "../../../src/data/guideUpgrades.ts": {
           "size": 17731
         },
         "../../../src/data/seoPagesOverrides.ts": {
-          "size": 152876
+          "size": 152451
         },
         "../../../src/data/seoNormalize.ts": {
           "size": 10583
@@ -123,10 +123,10 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 129658
+          "size": 129434
         },
         "../../../src/data/staticPageDirectory.ts": {
-          "size": 14989
+          "size": 14968
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
           "size": 11511
@@ -135,7 +135,7 @@
           "size": 4781
         },
         "../../../src/data/guideDepth.ts": {
-          "size": 12358
+          "size": 12370
         },
         "../../../src/lib/seo/guidePageData.ts": {
           "size": 2434
