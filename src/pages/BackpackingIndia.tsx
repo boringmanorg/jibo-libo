@@ -12,7 +12,7 @@ import BookDirectComparison from '@/components/hostel/BookDirectComparison';
 import HostelDealsFAQ from '@/components/hostel/HostelDealsFAQ';
 import { hostelDealFaqEntities } from '@/data/hostelBookingFaqs';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
-import {
+import { BedDouble,
   Backpack, IndianRupee, Train, MapPin, CalendarCheck, MessageCircle,
   Bed, Check, Compass, Sun, Wallet, Shield,
 } from 'lucide-react';
@@ -329,7 +329,7 @@ const BackpackingIndia = memo(() => {
                   <CardContent className="p-5 flex items-start justify-between gap-4">
                     <div>
                       <h3 className="font-semibold text-foreground text-sm flex items-center gap-2">
-                        <Bed className="w-4 h-4 text-primary" aria-hidden="true" /> {r.name}
+                        {r.name.startsWith('Private') ? <BedDouble className="w-4 h-4 text-primary" aria-hidden="true" /> : <Bed className="w-4 h-4 text-primary" aria-hidden="true" />} {r.name}
                       </h3>
                       <p className="text-sm text-muted-foreground mt-1">{r.note}</p>
                     </div>

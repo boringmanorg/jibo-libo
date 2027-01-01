@@ -40,7 +40,7 @@ describe('January 2027 look', () => {
   });
   it('the small illustrations exist and are hidden from screen readers', () => {
     const src = readFileSync(`${ROOT}src/components/v2/Spot.tsx`, 'utf8');
-    for (const [, n] of src.slice(0, src.indexOf('const WORDS')).matchAll(/'([a-z]+)'/g)) expect(existsSync(`${ROOT}public/img/spot/${n}.svg`), n).toBe(true);
+    for (const [, n] of src.slice(src.indexOf('export type SpotName'), src.indexOf('export function Spot(')).matchAll(/'([a-z-]+)'/g)) expect(existsSync(`${ROOT}public/img/spot/${n}.svg`), n).toBe(true);
     expect(src.match(/<img/g)!.length).toBe(src.match(/alt="" aria-hidden="true"/g)!.length);
   });
   it('room cards show real photos', () => {
@@ -91,6 +91,14 @@ describe('January 2027 look', () => {
   it('the Mawphanlur hills photo is never shown (owner, 1 Jan 2027)', () => {
     expect(readdirSync(`${ROOT}public/img/px`).filter((f) => f.startsWith('sig-6n-7d-meghalaya-tour'))).toEqual([]);
     expect(readFileSync(`${ROOT}src/data/pagePhotos.json`, 'utf8')).not.toContain('sig-6n-7d-meghalaya-tour');
+  });
+  it('the dorm bunk is never drawn on a private room page, and no card guesses its drawing', () => {
+    const files = readdirSync(`${ROOT}src`, { recursive: true }).map(String).filter((f) => /\.tsx$/.test(f));
+    const bunk = files.filter((f) => /art: 'bed'|name="bed"|\['bed'/.test(readFileSync(`${ROOT}src/${f}`, 'utf8')));
+    expect(bunk).toEqual(['components/v2/home/HomeSections.tsx']);
+    const suite = readFileSync(`${ROOT}src/pages/v2/ExperienceByXtsy.tsx`, 'utf8');
+    expect(suite).toContain("art: 'double-bed'");
+    expect(suite).not.toMatch(/star_3d|moon_3d/);
   });
   it('social links come from one list, with no dead handle', () => {
     expect(SOCIAL_PROFILES.map((p) => p.network)).toEqual(['Instagram', 'Instagram', 'Facebook', 'YouTube', 'LinkedIn']);

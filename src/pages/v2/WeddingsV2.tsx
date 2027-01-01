@@ -61,12 +61,12 @@ export default function WeddingsV2() {
           <FeatureCards
             cols={3}
             items={[
-              { t: 'Mountain venue', d: 'Open-air ceremony with a Khasi Hills backdrop. Pine forests, misty mornings, golden sunsets.' },
-              { t: 'TAB Bistro catering', d: 'Indian, Continental and Chinese dishes, adjusted for dietary needs.' },
-              { t: 'Guest accommodation', d: 'Dorms, private rooms, and Experience by XTSY for the couple — guests stay on-site.' },
-              { t: 'Photo-ready spaces', d: 'Experience by XTSY, the mountain terrace and the forest trail.' },
-              { t: 'Event coordination', d: 'Décor, music, lighting, seating and day-of coordination.' },
-              { t: 'Intimate setting', d: 'Made for 20–100 guests. Personal and unforgettable — no generic banquet halls.' },
+              { art: 'hills', t: 'Mountain venue', d: 'Open-air ceremony with a Khasi Hills backdrop. Pine forests, misty mornings, golden sunsets.' },
+              { art: 'dish', t: 'TAB Bistro catering', d: 'Indian, Continental and Chinese dishes, adjusted for dietary needs.' },
+              { art: 'key', t: 'Guest accommodation', d: 'Dorms, private rooms, and Experience by XTSY for the couple — guests stay on-site.' },
+              { art: 'camera', t: 'Photo-ready spaces', d: 'Experience by XTSY, the mountain terrace and the forest trail.' },
+              { art: 'calendar', t: 'Event coordination', d: 'Décor, music, lighting, seating and day-of coordination.' },
+              { art: 'flower', t: 'Intimate setting', d: 'Made for 20–100 guests. Personal and unforgettable — no generic banquet halls.' },
             ]}
           />
         </Section>

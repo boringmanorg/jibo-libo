@@ -30,6 +30,18 @@ SPOTS = {
  'backpack': blob(MINT) + P('M44 32c0-16 32-16 32 0') + R(32, 32, 56, 62, 14, RED) + R(41, 60, 38, 26, 6, GOLD) + P('M41 70h38M60 66v8M32 52h56') + P('M32 60h-6a6 6 0 0 0-6 6v14a6 6 0 0 0 6 6h6M88 60h6a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6h-6'),
  'map': blob('#FBE1D2') + P('M18 38l28-9 28 9 28-9v54l-28 9-28-9-28 9z', CREAM) + P('M46 29v54M74 38v54') + P('M30 74c8-14 20 2 28-12').replace(INK, LEAF) + P('M78 40c0-16 24-16 24 0 0 9-12 22-12 22S78 49 78 40z', RED) + C(90, 40, 4, CREAM),
  'cup': blob(SKY) + P('M28 48h52v22a20 20 0 0 1-20 20H48a20 20 0 0 1-20-20z', RED) + P('M80 54h8a9 9 0 0 1 0 18h-9') + P('M44 38c-5-6 5-9 0-16M62 38c-5-6 5-9 0-16') + P('M20 96h68') + P('M36 58c6 4 12-4 18 0s12-4 18 0').replace(INK, GOLD),
+  # Private rooms: one wide bed, never the dorm bunk.
+ 'double-bed': blob('#FBE1D2') + R(20, 34, 80, 34, 8, WOOD) + R(28, 48, 29, 16, 6, CREAM) + R(63, 48, 29, 16, 6, CREAM) + P('M16 88V72c0-6 4-10 10-10h68c6 0 10 4 10 10v16z', RED) + P('M16 76h88') + P('M22 88v8M98 88v8'),
+ 'bath': blob(SKY) + P('M34 92V34a12 12 0 0 1 24 0v4') + P('M44 50a14 12 0 0 1 28 0z', GOLD) + P('M48 58v6M58 58v8M68 58v6M50 72v6M58 74v8M66 72v6') + R(80, 62, 22, 30, 4, RED) + P('M80 72h22') + P('M24 92h80'),
+ 'aircon': blob(MINT) + R(20, 28, 80, 30, 7, CREAM) + P('M30 48h60') + C(88, 38, 2, LEAF) + P('M38 68c-5 6 5 9 0 16M60 68c-5 8 5 12 0 22M82 68c-5 6 5 9 0 16').replace(INK, '#2F6FA3'),
+ 'tv': blob('#FBE1D2') + R(18, 28, 84, 52, 6, INK) + R(25, 35, 70, 38, 3, SKY) + P('M53 45l16 9-16 9z', RED) + P('M44 92h32M60 80v12'),
+ 'window': blob(MINT) + R(20, 24, 80, 68, 6, SKY) + P('M22 84l22-30 14 18 14-22 26 34z', LEAF) + P('M47 24v68M73 24v68') + R(20, 24, 80, 68, 6) + P('M14 96h92'),
+ 'night': blob('#45506A') + P('M78 24a18 18 0 1 0 16 27 15 15 0 0 1-16-27z', GOLD) + P('M12 92l28-40 18 24 16-22 34 38z', LEAF) + P('M44 92V78h16v14z', GOLD),
+ 'key': blob(SKY) + C(44, 48, 18, GOLD) + C(44, 48, 6, CREAM) + P('M57 61l34 33M80 84l9-9M70 74l8-8') + P('M82 24l14 12v18H68V36z', RED) + P('M78 54V44h8v10', CREAM),
+ 'road': blob(MINT) + P('M14 96L46 30h28l32 66z', '#5B6478') + P('M60 38v9M60 56v11M60 77v14').replace(INK, CREAM) + P('M18 62h10M92 62h10M24 46h8M88 46h8', LEAF),
+ 'wrench': blob('#FBE1D2') + P('M84 24a18 18 0 0 0-23 23L28 80a8 8 0 0 0 12 12l33-33a18 18 0 0 0 23-23L84 47l-11-11z', '#9FB3C0') + C(34, 86, 2, INK) + P('M26 40l10-10M20 54h-6M44 24v-8'),
+ 'pines': blob(SKY) + pine(36, 94, 56) + pine(84, 94, 50) + pine(60, 96, 76, '#2F5D4B') + P('M14 96h92'),
+ 'terrace': blob(SKY) + P('M60 20c22 0 36 12 38 26H22c2-14 16-26 38-26z', RED) + P('M60 20v62M46 46c0-14 6-24 14-26M74 46c0-14-6-24-14-26') + P('M36 72h48') + P('M42 72v22M78 72v22') + P('M12 94h96'),
 }
 def write(name, w, h, body):
     with open(f'{OUT}/{name}.svg', 'w') as f: f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">{body}</svg>\n')
@@ -52,5 +64,5 @@ L = 'fill="none" stroke="#F7C9D2" stroke-width="3" stroke-linecap="round" stroke
 def lp(x, y, h): w = h*.3; return f'<path d="M{x} {y}V{y-h}M{x} {y-h}l{w:.0f} {h*.34:.0f}M{x} {y-h}l{-w:.0f} {h*.34:.0f}M{x} {y-h*.72:.0f}l{w*1.25:.0f} {h*.34:.0f}M{x} {y-h*.72:.0f}l{-w*1.25:.0f} {h*.34:.0f}M{x} {y-h*.44:.0f}l{w*1.45:.0f} {h*.3:.0f}M{x} {y-h*.44:.0f}l{-w*1.45:.0f} {h*.3:.0f}" {L}/>'
 night = f'<path d="M0 250c90-70 160-50 230-20s150-80 250-30 100 30 160 10" {L} opacity=".55"/>' + lp(60,330,150) + lp(120,336,110) + lp(560,330,170) + lp(500,338,110)
 night += f'<path d="M206 336v-70h120v70M188 272l78-54 78 54zM250 336v-40h32v40M218 284h18v18h-18zM298 284h18v18h-18z" {L}/><path d="M344 262C400 292 460 270 500 222" {L}/>' + ''.join(f'<circle cx="{x}" cy="{y}" r="5" fill="#FFD166"/>' for x, y in [(366,272),(394,281),(422,280),(450,268),(476,250)])
-night += f'<path d="M408 296c3 11 17 15 17 31a17 17 0 0 1-34 0c0-9 5-12 7-18 4 3 6 6 6 9 4-6 6-13 4-22z" fill="#FFD166"/><path d="M384 350l48-10M384 340l48 10" {L}/><path d="M0 352h640" {L}/><path d="M520 60a30 30 0 1 0 26 44 24 24 0 0 1-26-44z" fill="#FFD166"/>' + ''.join(f'<path d="M{x} {y}v10M{x-5} {y+5}h10" stroke="#FFD166" stroke-width="2.5" stroke-linecap="round"/>' for x, y in [(90,70),(200,40),(310,96),(420,50),(150,130),(590,150)])
-write('night', 640, 380, night)
+night += f'<path d="M408 296c3 11 17 15 17 31a17 17 0 0 1-34 0c0-9 5-12 7-18 4 3 6 6 6 9 4-6 6-13 4-22z" fill="#FFD166"/><path d="M384 350l48-10M384 340l48 10" {L}/><path d="M0 352h640" {L}/><path d="M520 60a30 30 0 1 0 26 44 24 24 0 0 1-26-44z" fill="#FFD166"/>'
+write('night-band', 640, 380, night)

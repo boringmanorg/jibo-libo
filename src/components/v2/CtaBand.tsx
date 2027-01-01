@@ -33,7 +33,7 @@ export default function CtaBand({
           </Link>
         </div>
         </div>
-        <img src="/img/spot/night.svg" alt="" aria-hidden="true" width={640} height={380} loading="lazy" decoding="async" className="h-auto w-full self-end max-lg:order-first max-lg:pt-6" />
+        <img src="/img/spot/night-band.svg" alt="" aria-hidden="true" width={640} height={380} loading="lazy" decoding="async" className="h-auto w-full self-end max-lg:order-first max-lg:pt-6" />
       </div>
     </section>
   );

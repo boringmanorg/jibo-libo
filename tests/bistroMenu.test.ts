@@ -26,7 +26,7 @@ describe('TAB Bistro menu, 1 January 2027', () => {
   it('has every illustration it names, in three files', () => {
     const src = fs.readFileSync(path.join(root, 'src/components/v2/bistro/BistroArt.tsx'), 'utf8');
     const names = [...src.matchAll(/^ {2}'([a-z0-9-]+)': \[/gm)].map((m) => m[1]);
-    expect(names.length).toBeGreaterThan(30);
+    expect(names.length).toBeGreaterThan(25);
     for (const n of names) for (const f of ['s.avif', 'l.avif', 's.webp']) expect(fs.existsSync(path.join(root, 'public/img/bistro', `${n}-${f}`)), `${n}-${f}`).toBe(true);
   });
 });

@@ -3,7 +3,7 @@ import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
-import { MapPin, Waves, Mountain, Home, Droplets, Eye, Trees } from 'lucide-react';
+import { MapPin, Waves, Mountain, Home, Droplets, Eye, Sailboat } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -23,7 +23,7 @@ const CATEGORY_GROUPS: {
   { category: 'lake', title: 'Lakes', blurb: 'Umiam (Barapani) and serene reservoirs framed by pine forest.', icon: Droplets },
   { category: 'cave', title: 'Caves', blurb: 'Mawsmai, Arwah and the longest cave systems in the subcontinent.', icon: Mountain },
   { category: 'viewpoint', title: 'Viewpoints & Peaks', blurb: 'Laitlum canyons, Shillong Peak for the view over the city.', icon: Eye },
-  { category: 'river', title: 'Rivers', blurb: "Boat over the glass-clear Umngot at Dawki and Shnongpdeng.", icon: Trees },
+  { category: 'river', title: 'Rivers', blurb: "Boat over the glass-clear Umngot at Dawki and Shnongpdeng.", icon: Sailboat },
 ];
 
 const FAQS = [

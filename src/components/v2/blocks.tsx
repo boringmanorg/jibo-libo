@@ -11,10 +11,10 @@ import { cn } from '@/lib/utils';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
 import CtaBand from './CtaBand';
-import { Eyebrow, Photo, PhotoCaption, XtsyMark, waLink } from './primitives';
+import { Eyebrow, Photo, PhotoCaption, waLink } from './primitives';
 import { inr, lowestDormPrice } from './pricing';
 import { NextReads } from './NextReads';
-import { Spot, spotFor } from './Spot';
+import { Spot, type SpotName } from './Spot';
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { useLocation } from '@tanstack/react-router';
@@ -169,13 +169,13 @@ export function H2({ eyebrow, children, light, aside }: { eyebrow?: ReactNode; c
   );
 }
 
-export function FeatureCards({ items, cols = 4 }: { items: { t: string; d?: string }[]; cols?: 2 | 3 | 4 }) {
+export function FeatureCards({ items, cols = 4 }: { items: { t: string; d?: string; /** Chosen by hand for each card, never guessed from its words. */ art: SpotName }[]; cols?: 2 | 3 | 4 }) {
   const grid = { 2: 'sm:grid-cols-2', 3: 'sm:grid-cols-2 lg:grid-cols-3', 4: 'sm:grid-cols-2 lg:grid-cols-4' }[cols];
   return (
     <div className={cn('grid gap-5', grid)}>
       {items.map((f) => (
         <div key={f.t} className="xt-reveal xt-lift flex min-h-[150px] flex-col gap-3 rounded-[20px] bg-white p-7">
-          {spotFor(f.t) ?? spotFor(f.d ?? '') ? <Spot name={(spotFor(f.t) ?? spotFor(f.d ?? ''))!} size={64} /> : <XtsyMark size={26} />}
+          <Spot name={f.art} size={64} />
           <h3 className="m-0 text-[19px] font-extrabold">{tm(f.t)}</h3>
           {f.d && <p className="m-0 text-[15px] leading-normal text-xt-mute">{f.d}</p>}
         </div>

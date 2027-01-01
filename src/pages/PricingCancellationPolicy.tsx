@@ -3,7 +3,7 @@ import React from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Helmet } from '@/lib/seo/helmet';
-import { CreditCard, XCircle, Calendar, Shield, AlertTriangle, FileText, IndianRupee, Clock, CheckCircle, Info } from 'lucide-react';
+import { Users, CreditCard, XCircle, Calendar, Shield, AlertTriangle, FileText, IndianRupee, Clock, CheckCircle, Info } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
 import { STAY_TIMES_TEXT, BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 
@@ -191,7 +191,7 @@ export const PricingCancellationPolicy: React.FC = () => {
             {/* Group & Promotional Bookings */}
             <section>
               <h2 className="text-2xl font-semibold mb-4 text-foreground flex items-center gap-2">
-                <AlertTriangle className="h-6 w-6 text-amber-500" />
+                <Users className="h-6 w-6 text-primary" />
                 7. Group & Promotional Bookings
               </h2>
               
