@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-F_aA9yss.js",
-      "totalBytes": 423453,
-      "mappedBytes": 405182,
+      "bundleName": ".output/public/assets/index-BX9Iix1v.js",
+      "totalBytes": 423302,
+      "mappedBytes": 405031,
       "unmappedBytes": 18181,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -393,7 +393,7 @@
           "size": 1117
         },
         "../../../src/data/photoAlbums.ts": {
-          "size": 3677
+          "size": 3597
         },
         "../../../src/routes/(company)/gallery.tsx": {
           "size": 590
@@ -591,10 +591,10 @@
           "size": 508
         },
         "../../../src/data/coverPhotos.ts": {
-          "size": 6738
+          "size": 6750
         },
         "../../../src/data/photoLibrary.ts": {
-          "size": 10488
+          "size": 10405
         },
         "../../../src/routes/(tours)/expeditions/index.tsx": {
           "size": 763
