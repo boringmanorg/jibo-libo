@@ -1,0 +1,1940 @@
+$ tsx scripts/generateWorkerSlimMap.ts && bun run sitemaps:rebuild
+✅ seo-slim-map.json: 345 entries → 76.3 KB
+$ tsx scripts/generateProgrammaticSitemap.ts && tsx scripts/generateSitemaps.ts && tsx scripts/dedupeSitemapsCrossBranch.ts && tsx scripts/generate-image-sitemap.ts && tsx scripts/pruneNoindexFromSitemaps.ts && tsx scripts/writeSitemapIndex.ts
+✅ sitemap-programmatic.xml: 25 URLs (skipped 271 owned by curated branches)
+ ↳ Skipped (owned by other branch) : 293
+ ↳ Skipped (in-branch duplicate)   : 0
+ ↳ Skipped (legacy places redirect): 17
+═══════════════════════════════════════════════
+ SITEMAP GENERATION REPORT
+═══════════════════════════════════════════════
+ Static URLs        : 68
+ Priority URLs      : 0
+ GSC coverage slugs : 88
+ Policy exclusions  : 8
+ Missing from map   : 0
+───────────────────────────────────────────────
+ ✅ All indexable GSC coverage slugs present in sitemap.
+✔ sitemap-destinations.xml: removed 0 cross-branch dupes
+✔ sitemap-hostel.xml: removed 0 cross-branch dupes
+✔ sitemap-tours.xml: removed 0 cross-branch dupes
+✔ sitemap-dining.xml: removed 0 cross-branch dupes
+✔ sitemap-misc.xml: removed 0 cross-branch dupes
+✔ sitemap-guides.xml: removed 0 cross-branch dupes
+✔ sitemap-programmatic.xml: removed 0 cross-branch dupes
+🧹 sitemap-static.xml: removed 5 cross-branch dupes
+
+Total cross-branch dupes removed: 5
+Unique URLs across all branches:  444
+sitemap-images.xml written (2 pages, 40 image refs)
+pruned 5 noindex/redirect URLs from sitemaps
+✅ sitemap_index.xml: sitemap-static.xml, sitemap-hostel.xml, sitemap-tour-packages.xml, sitemap-tours.xml, sitemap-destinations.xml, sitemap-guides.xml, sitemap-programmatic.xml, sitemap-dining.xml, sitemap-misc.xml, sitemap-images.xml
+$ vite build
+[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./scripts/prerenderPages" without a file extension (vite.config.ts:8:32). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+[33mThe plugin "vite-tsconfig-paths" is detected. Vite now supports tsconfig paths resolution natively via the [1mresolve.tsconfigPaths[22m option. You can remove the plugin and set [1mresolve.tsconfigPaths: true[22m in your Vite config instead.[39m
+[36mvite v8.3.6 [32mbuilding client environment for production...[36m[39m
+transforming...
+[33m[plugin tanstack-start-core::server-fn:client] /home/runner/work/jibo-libo/jibo-libo/src/admin/public.functions.ts:6:30 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+✓ 4293 modules transformed.
+rendering chunks...
+computing gzip size...
+.output/public/assets/xtsy-color-logo-DLbAB-SC.webp                                                                                         5.45 kB
+.output/public/assets/staatliches-latin-ext-DrUetcJP.woff2                                                                                  9.46 kB
+.output/public/assets/manrope-latin-ext-Ch3YOpNY.woff2                                                                                     15.12 kB
+.output/public/assets/staatliches-latin-CssKf2bH.woff2                                                                                     16.07 kB
+.output/public/assets/manrope-latin-DHIcAJRg.woff2                                                                                         24.83 kB
+.output/public/assets/nainital-lake-district-DxymWnJN.jpg                                                                                  60.13 kB
+.output/public/assets/wilderness-survival-authentic-BCQxFBnI.jpg                                                                           87.97 kB
+.output/public/assets/char-dham-yatra-CjqRoJfR.jpg                                                                                         91.06 kB
+.output/public/assets/re-himalayan-expedition-cover-vkitOxqR.jpg                                                                           93.18 kB
+.output/public/assets/krem-chympe-cave-expedition-B3-Hb7pT.jpg                                                                            102.47 kB
+.output/public/assets/arunachal-tribal-premium-yZIXLQlJ.jpg                                                                               115.85 kB
+.output/public/assets/assam-tea-gardens-premium-D8dogDNy.jpg                                                                              128.70 kB
+.output/public/assets/gurudongmar-lake-high-altitude-stock-BMtYUONt.jpg                                                                   136.00 kB
+.output/public/assets/neita-award-certificate-F-Gahi_g.jpeg                                                                               142.90 kB
+.output/public/assets/kullu-valley-adventure-stock-D2hoTqcl.jpg                                                                           146.73 kB
+.output/public/assets/wari-chora-authentic-DYZkiFyN.jpg                                                                                   152.95 kB
+.output/public/assets/shillong-cherry-blossom-DMwzfQrW.jpg                                                                                161.45 kB
+.output/public/assets/xtsy-270-milkyway-BIwMbTWA.jpeg                                                                                     169.62 kB
+.output/public/assets/tripura-bamboo-heritage-wOfmCIoN.jpg                                                                                176.96 kB
+.output/public/assets/mizoram-bamboo-premium-D4wI-hP1.jpg                                                                                 184.67 kB
+.output/public/assets/bumla-pass-bike-expedition-DC4X8bet.jpg                                                                             214.91 kB
+.output/public/assets/moopun-waterfall-Js0Kox5x.jpg                                                                                       242.23 kB
+.output/public/assets/motorcycle-mountain-road-Cj4I5OEy.jpg                                                                               242.44 kB
+.output/public/assets/phi-phi-waterfall-meghalaya-DrBiByvb.jpg                                                                            242.77 kB
+.output/public/assets/xtsy-270-aerial-CWWl7qpM.jpeg                                                                                       286.76 kB
+.output/public/assets/meghalaya-biodiversity-authentic-Bh60Dqvt.jpg                                                                       288.06 kB
+.output/public/assets/xtsy-270-stargazing-8YxgOSuv.jpeg                                                                                   320.59 kB
+.output/public/assets/dawki-crystal-clear-authentic-CBEXJGC0.jpg                                                                          430.63 kB
+.output/public/assets/xtsy-270-interior-7awwuAV8.jpeg                                                                                     870.44 kB
+.output/public/assets/hostel-hero-9068-Dd5VlcR1.jpeg                                                                                    3,631.34 kB
+.output/public/assets/styles-BaDu9N5z.css                                                                                                 174.00 kB │ gzip:  30.53 kB
+.output/public/assets/client-BnVnwE_5.js                                                                                                    0.04 kB │ gzip:   0.06 kB
+.output/public/assets/booking-BLkEPj7Q.js                                                                                                   0.07 kB │ gzip:   0.08 kB
+.output/public/assets/searchIndex-DUueTLxP.js                                                                                               0.07 kB │ gzip:   0.08 kB
+.output/public/assets/meghalaya-caves-D8tJ1R5E.js                                                                                           0.07 kB │ gzip:   0.08 kB
+.output/public/assets/meghalaya-viewpoints-D8tJ1R5E.js                                                                                      0.07 kB │ gzip:   0.08 kB
+.output/public/assets/meghalaya-villages-D8tJ1R5E.js                                                                                        0.07 kB │ gzip:   0.08 kB
+.output/public/assets/meghalaya-waterfalls-D8tJ1R5E.js                                                                                      0.07 kB │ gzip:   0.08 kB
+.output/public/assets/_attraction-DZ1oMmWW.js                                                                                               0.07 kB │ gzip:   0.09 kB
+.output/public/assets/_route-Cm7cgpee.js                                                                                                    0.07 kB │ gzip:   0.09 kB
+.output/public/assets/_slug-DZ1oMmWW.js                                                                                                     0.07 kB │ gzip:   0.09 kB
+.output/public/assets/expeditions-Cf_wLyfX.js                                                                                               0.07 kB │ gzip:   0.09 kB
+.output/public/assets/panoramaPricing-DdPIrbjZ.js                                                                                           0.09 kB │ gzip:   0.10 kB
+.output/public/assets/tm-DCOoV8x1.js                                                                                                        0.12 kB │ gzip:   0.13 kB
+.output/public/assets/destination-wedding-dawki-toHd43cr.js                                                                                 0.16 kB │ gzip:   0.15 kB
+.output/public/assets/destination-wedding-nongjrong-BDd_osVV.js                                                                             0.16 kB │ gzip:   0.15 kB
+.output/public/assets/contact-us-B5jlc4J8.js                                                                                                0.16 kB │ gzip:   0.15 kB
+.output/public/assets/privacy-B5jlc4J8.js                                                                                                   0.16 kB │ gzip:   0.15 kB
+.output/public/assets/refund-cancellation-policy-B5jlc4J8.js                                                                                0.16 kB │ gzip:   0.15 kB
+.output/public/assets/travel-B5jlc4J8.js                                                                                                    0.16 kB │ gzip:   0.15 kB
+.output/public/assets/budget-hostels-shillong--Y5roW_n.js                                                                                   0.17 kB │ gzip:   0.16 kB
+.output/public/assets/best-hostel-in-shillong-CZHNBbXR.js                                                                                   0.17 kB │ gzip:   0.16 kB
+.output/public/assets/4x4-expedition-meghalaya-BeOI9DRP.js                                                                                  0.18 kB │ gzip:   0.16 kB
+.output/public/assets/meghalaya-adventure-tour-r7ai5oFY.js                                                                                  0.18 kB │ gzip:   0.16 kB
+.output/public/assets/motorbike-expedition-northeast-india--Jm_2qD0.js                                                                      0.19 kB │ gzip:   0.17 kB
+.output/public/assets/vendor-icons~meghalaya-tour-packages~meghalaya-couple-tour-package~backpacking-india~luxury~nopf6anl-C4KEAcA4.js      0.20 kB │ gzip:   0.20 kB
+.output/public/assets/vendor-icons~_slug~experience-by-xtsy~things-to-do-in-meghalaya-0iZeKfFc.js                                           0.21 kB │ gzip:   0.19 kB
+.output/public/assets/vendor-icons~RealPhotoPopup~_slug~_slug~meghalaya-photo-gallery~_attraction-CxufDPwk.js                               0.21 kB │ gzip:   0.20 kB
+.output/public/assets/vendor-icons~RealPhotoPopup~shillong-tour-package~meghalaya-tour-packages~meghalaya-couple-~on8ut67q-7ExgFAxU.js      0.21 kB │ gzip:   0.20 kB
+.output/public/assets/tabBistroLinks-Ckc0fzhF.js                                                                                            0.21 kB │ gzip:   0.19 kB
+.output/public/assets/vendor-icons~_slug~luxury-glamping-shillong~things-to-do-in-meghalaya~places-to-visit-in-me~j9d2l6ih-CHD9HAQk.js      0.22 kB │ gzip:   0.21 kB
+.output/public/assets/vendor-icons~BookingPolicyDialog~DeferredToasters~RealPhotoPopup~HomeReviews~index~backpack~gklt4f2y-WoKohZeU.js      0.23 kB │ gzip:   0.21 kB
+.output/public/assets/vendor-icons~index~shillong-tour-package~index~workation~experience-by-xtsy~budget-hostels-~b7fpqjgr-vaAyWx_W.js      0.24 kB │ gzip:   0.22 kB
+.output/public/assets/vendor-icons~index-MXUzzAl3.js                                                                                        0.25 kB │ gzip:   0.22 kB
+.output/public/assets/vendor-icons~_slug~hostel-near-me~hostel-booking~how-to-reach-meghalaya~safety-house-rules~~cjwr7ux8-DO-WjHTT.js      0.25 kB │ gzip:   0.22 kB
+.output/public/assets/SoldOutTag-DNOO5N5p.js                                                                                                0.25 kB │ gzip:   0.22 kB
+.output/public/assets/vendor-icons~index~IntelligentSearchOverlay-Bi-qgucW.js                                                               0.25 kB │ gzip:   0.23 kB
+.output/public/assets/vendor-icons~IntelligentSearchOverlay-20hA9ZqV.js                                                                     0.25 kB │ gzip:   0.23 kB
+.output/public/assets/vendor-icons~meghalaya-for-international-tourists-C-xAV_GB.js                                                         0.28 kB │ gzip:   0.24 kB
+.output/public/assets/WaAnchor-BCQwW-3l.js                                                                                                  0.28 kB │ gzip:   0.22 kB
+.output/public/assets/vendor-icons~hostel-booking~pricing-cancellation-policy-CCgIH6-a.js                                                   0.29 kB │ gzip:   0.25 kB
+.output/public/assets/vendor-icons~luxury-glamping-shillong~safety-house-rules-Cr0g4LMN.js                                                  0.30 kB │ gzip:   0.26 kB
+.output/public/assets/vendor-icons~shillong-tour-package~meghalaya-tour-packages~meghalaya-couple-tour-package~bu~f6myj7b7-Wn_cPGSZ.js      0.31 kB │ gzip:   0.22 kB
+.output/public/assets/pricing-873XHk6Z.js                                                                                                   0.33 kB │ gzip:   0.25 kB
+.output/public/assets/vendor-icons~backpacking-india~hostel-near-me-C0cZAcCY.js                                                             0.33 kB │ gzip:   0.27 kB
+.output/public/assets/vendor-icons~guwahati-to-shillong-transport-mq-RokEz.js                                                               0.33 kB │ gzip:   0.26 kB
+.output/public/assets/vendor-icons~safety-house-rules-BEBudsV2.js                                                                           0.33 kB │ gzip:   0.28 kB
+.output/public/assets/vendor-icons~shillong-tour-package~meghalaya-tour-packages~meghalaya-couple-tour-package~5-~m2c1dssq-FBUP1fA2.js      0.34 kB │ gzip:   0.26 kB
+.output/public/assets/vendor-icons~meghalaya-couple-tour-package~luxury-glamping-shillong-B_Naii6v.js                                       0.34 kB │ gzip:   0.28 kB
+.output/public/assets/vendor-icons~_slug~experience-by-xtsy-o_gcgLyr.js                                                                     0.36 kB │ gzip:   0.26 kB
+.output/public/assets/vendor-icons~backpacking-india~meghalaya-for-international-tourists-Dv1gTeM_.js                                       0.37 kB │ gzip:   0.27 kB
+.output/public/assets/vendor-icons~budget-trip-to-meghalaya~backpacking-india~hostel-near-me~hostel-booking~prici~koso91w5-CBOFpKNS.js      0.37 kB │ gzip:   0.27 kB
+.output/public/assets/vendor-icons~budget-trip-to-meghalaya~5-day-meghalaya-itinerary~3-day-meghalaya-itinerary~_~dcj1tska-DqCOfWrL.js      0.38 kB │ gzip:   0.27 kB
+.output/public/assets/vendor-icons~budget-trip-to-meghalaya~backpacking-india~5-day-meghalaya-itinerary~3-day-meg~olox5qqq-CA6oFzva.js      0.38 kB │ gzip:   0.28 kB
+.output/public/assets/vendor-icons~hostel-near-me~meghalaya-for-international-tourists~how-to-reach-meghalaya~index-Cgaon931.js             0.39 kB │ gzip:   0.31 kB
+.output/public/assets/vendor-icons~things-to-do-in-meghalaya-DpkbLIdl.js                                                                    0.39 kB │ gzip:   0.28 kB
+.output/public/assets/vendor-icons~unsubscribe-B19uf-fH.js                                                                                  0.39 kB │ gzip:   0.29 kB
+.output/public/assets/vendor-icons~hostel-booking-vWT1NQdo.js                                                                               0.40 kB │ gzip:   0.28 kB
+.output/public/assets/vendor-icons~_slug~hostel-near-me~hostel-booking-CUHm-FJK.js                                                          0.40 kB │ gzip:   0.29 kB
+.output/public/assets/hostelPlatformScores-B_FFYvFi.js                                                                                      0.42 kB │ gzip:   0.21 kB
+.output/public/assets/tourBookingService-DChPcIYG.js                                                                                        0.43 kB │ gzip:   0.29 kB
+.output/public/assets/ResponsiveImg-BOFz4NLY.js                                                                                             0.43 kB │ gzip:   0.31 kB
+.output/public/assets/vendor-icons~budget-trip-to-meghalaya~_slug~_slug~_attraction~HelplinePanel-DN45XarD.js                               0.44 kB │ gzip:   0.32 kB
+.output/public/assets/vendor-icons~backpacking-india~how-to-reach-meghalaya-2c_8kAvD.js                                                     0.46 kB │ gzip:   0.31 kB
+.output/public/assets/vendor-icons~backpacking-india-VE0oRNrG.js                                                                            0.47 kB │ gzip:   0.29 kB
+.output/public/assets/vendor-icons~budget-trip-to-meghalaya~hotels-in-shillong~hostel-near-me~meghalaya-for-inter~k705ybnu-Dj5sww_M.js      0.49 kB │ gzip:   0.35 kB
+.output/public/assets/vendor-icons~things-to-do-in-meghalaya~places-to-visit-in-meghalaya-B0619phU.js                                       0.51 kB │ gzip:   0.27 kB
+.output/public/assets/redirect-D2YulXhr.js                                                                                                  0.51 kB │ gzip:   0.29 kB
+.output/public/assets/vendor-icons~how-to-reach-meghalaya~guwahati-to-shillong-transport-BQpnZO4v.js                                        0.53 kB │ gzip:   0.35 kB
+.output/public/assets/vendor-icons~backpacking-india~luxury-glamping-shillong~best-time-to-visit-meghalaya-aNoRnU1Q.js                      0.55 kB │ gzip:   0.32 kB
+.output/public/assets/vendor-icons~luxury-glamping-shillong~hotels-in-shillong~hostel-near-me~hostel-booking-CT8kTmW0.js                    0.55 kB │ gzip:   0.36 kB
+.output/public/assets/vendor-ui~_slug~experience-by-xtsy-BXW2S6HC.js                                                                        0.56 kB │ gzip:   0.41 kB
+.output/public/assets/vendor-ui~BookingPolicyDialog~DeferredToasters~RealPhotoPopup~HomeReviews~index~_slug~worka~idh3b5fx-D_6Im3Su.js      0.57 kB │ gzip:   0.42 kB
+.output/public/assets/vendor-icons~_slug~luxury-glamping-shillong~IntelligentSearchOverlay~ContactDock-ChU2jIx0.js                          0.57 kB │ gzip:   0.34 kB
+.output/public/assets/vendor-icons~index-CM1wCXUM.js                                                                                        0.57 kB │ gzip:   0.32 kB
+.output/public/assets/vendor-icons~hotels-in-shillong-3jpwe33h.js                                                                           0.59 kB │ gzip:   0.34 kB
+.output/public/assets/vendor-icons~hostel-near-me-SVThdrJU.js                                                                               0.62 kB │ gzip:   0.41 kB
+.output/public/assets/dist-NilkmuZg.js                                                                                                      0.64 kB │ gzip:   0.39 kB
+.output/public/assets/tabBistroOffer-CsLEB-Sh.js                                                                                            0.64 kB │ gzip:   0.43 kB
+.output/public/assets/vendor-icons~meghalaya-for-international-tourists~guwahati-to-shillong-transport~safety-house-rules-CviNZ2Xt.js       0.65 kB │ gzip:   0.42 kB
+.output/public/assets/TravelCardPhoto-H7lfojPX.js                                                                                           0.67 kB │ gzip:   0.43 kB
+.output/public/assets/input-BPKLn9HG.js                                                                                                     0.69 kB │ gzip:   0.41 kB
+.output/public/assets/vendor-icons~experience-by-xtsy-ERR-U7FK.js                                                                           0.76 kB │ gzip:   0.43 kB
+.output/public/assets/vendor-icons~places-to-visit-in-meghalaya-DYfKAfqr.js                                                                 0.76 kB │ gzip:   0.47 kB
+.output/public/assets/tourPhotos-C5lpEog1.js                                                                                                0.80 kB │ gzip:   0.46 kB
+.output/public/assets/unsubscribe-DiXG1Nco.js                                                                                               0.86 kB │ gzip:   0.51 kB
+.output/public/assets/HostelPhotos-B-dRdhVi.js                                                                                              0.86 kB │ gzip:   0.50 kB
+.output/public/assets/vendor-icons~pricing-cancellation-policy-CiJyonUR.js                                                                  0.90 kB │ gzip:   0.48 kB
+.output/public/assets/rolldown-runtime-BWaJ3C7D.js                                                                                          0.91 kB │ gzip:   0.51 kB
+.output/public/assets/vendor-icons~HelplinePanel-A41oO2KC.js                                                                                0.91 kB │ gzip:   0.50 kB
+.output/public/assets/performanceEnhancer-CzzU38Kh.js                                                                                       0.91 kB │ gzip:   0.54 kB
+.output/public/assets/textarea-vujLodp5.js                                                                                                  0.92 kB │ gzip:   0.49 kB
+.output/public/assets/rentalTerms-GwYuus_5.js                                                                                               0.93 kB │ gzip:   0.58 kB
+.output/public/assets/RankedPageQuestions-IvB79mlm.js                                                                                       1.07 kB │ gzip:   0.56 kB
+.output/public/assets/vendor-icons~_slug-N3ZwqBcs.js                                                                                        1.08 kB │ gzip:   0.59 kB
+.output/public/assets/card-CFxFw29u.js                                                                                                      1.11 kB │ gzip:   0.44 kB
+.output/public/assets/vendor-icons~best-time-to-visit-meghalaya-WaX2IKRs.js                                                                 1.14 kB │ gzip:   0.59 kB
+.output/public/assets/PageNotes-CO8kcBlx.js                                                                                                 1.18 kB │ gzip:   0.49 kB
+.output/public/assets/vendor-icons~_slug~_slug~_attraction-C8x_c4lh.js                                                                      1.18 kB │ gzip:   0.62 kB
+.output/public/assets/RealPhotosButton-Cwi8fXOp.js                                                                                          1.19 kB │ gzip:   0.65 kB
+.output/public/assets/vendor-icons~index~BookingPolicyDialog~DeferredToasters~RealPhotoPopup~index~HomeReviews~xt~n72zl7in-r_Vvq9je.js      1.24 kB │ gzip:   0.71 kB
+.output/public/assets/use-toast-kZoqsrmg.js                                                                                                 1.24 kB │ gzip:   0.65 kB
+.output/public/assets/realPhotoPaths-Cq0Vms1M.js                                                                                            1.28 kB │ gzip:   0.67 kB
+.output/public/assets/locationDetection-BmpLleYw.js                                                                                         1.34 kB │ gzip:   0.73 kB
+.output/public/assets/relevantTravelPhotos-B4UZXXzE.js                                                                                      1.36 kB │ gzip:   0.70 kB
+.output/public/assets/StayAndTourCTA-CqaZmgDW.js                                                                                            1.38 kB │ gzip:   0.77 kB
+.output/public/assets/seoDate-CJSzOpRh.js                                                                                                   1.44 kB │ gzip:   0.70 kB
+.output/public/assets/rentalFleet-BNruat0M.js                                                                                               1.60 kB │ gzip:   0.75 kB
+.output/public/assets/preload-helper-7y9sWmk5.js                                                                                            1.61 kB │ gzip:   0.82 kB
+.output/public/assets/performanceOptimizer-DVw2HkSE.js                                                                                      1.62 kB │ gzip:   0.79 kB
+.output/public/assets/placeScenes-DCjtWIVb.js                                                                                               1.70 kB │ gzip:   0.77 kB
+.output/public/assets/heroPhotoFit-PpfWD5x1.js                                                                                              1.70 kB │ gzip:   0.80 kB
+.output/public/assets/guwahatiTezpurReference-B1uYdYZ2.js                                                                                   1.74 kB │ gzip:   0.92 kB
+.output/public/assets/BookingPolicyDialog-DwsNu07Q.js                                                                                       1.86 kB │ gzip:   0.90 kB
+.output/public/assets/DestinationCard-BC3jw2Lx.js                                                                                           1.97 kB │ gzip:   0.90 kB
+.output/public/assets/v2TourImages-vQ9VR_xM.js                                                                                              2.04 kB │ gzip:   1.07 kB
+.output/public/assets/seoServiceCoverage-tJDfqT_a.js                                                                                        2.05 kB │ gzip:   0.97 kB
+.output/public/assets/DineInOffer-Bz2Y-jkX.js                                                                                               2.08 kB │ gzip:   0.94 kB
+.output/public/assets/shnonpedengCamp-BNetbb8W.js                                                                                           2.15 kB │ gzip:   1.05 kB
+.output/public/assets/PaintedCover-B0BoPhYC.js                                                                                              2.17 kB │ gzip:   0.92 kB
+.output/public/assets/stays-BzavhVwH.js                                                                                                     2.26 kB │ gzip:   1.12 kB
+.output/public/assets/dialog-aZ9kOkqa.js                                                                                                    2.48 kB │ gzip:   1.09 kB
+.output/public/assets/BistroArt-DlbzQIMY.js                                                                                                 2.48 kB │ gzip:   1.31 kB
+.output/public/assets/Breadcrumbs-DpU158fK.js                                                                                               2.52 kB │ gzip:   1.04 kB
+.output/public/assets/tourPageData-DQQ_Cp5_.js                                                                                              2.53 kB │ gzip:   1.24 kB
+.output/public/assets/tourFaqs-Dses2MIu.js                                                                                                  2.58 kB │ gzip:   1.19 kB
+.output/public/assets/StayEatExplore-DhOkZfmK.js                                                                                            2.66 kB │ gzip:   1.27 kB
+.output/public/assets/ReviewCard-FplX3NC4.js                                                                                                2.74 kB │ gzip:   1.18 kB
+.output/public/assets/v2Images-_S3Fk4Wn.js                                                                                                  2.82 kB │ gzip:   1.10 kB
+.output/public/assets/movedPages-7fip9xyr.js                                                                                                2.82 kB │ gzip:   0.76 kB
+.output/public/assets/brandFacts-CO7LoDGO.js                                                                                                2.90 kB │ gzip:   1.39 kB
+.output/public/assets/PlanTripLinks-CZuwXMGC.js                                                                                             3.04 kB │ gzip:   1.31 kB
+.output/public/assets/vendor-icons~index-Cu3O1aBP.js                                                                                        3.05 kB │ gzip:   1.32 kB
+.output/public/assets/DestinationGallery-DvBqAoGY.js                                                                                        3.13 kB │ gzip:   1.41 kB
+.output/public/assets/vendor-ui~index~BookingPolicyDialog~DeferredToasters~RealPhotoPopup~index~HomeReviews~shill~mkxan88w-Do-FLaPA.js      3.19 kB │ gzip:   1.44 kB
+.output/public/assets/faq-Bu9A3ILZ.js                                                                                                       3.39 kB │ gzip:   1.52 kB
+.output/public/assets/hidden-places-in-meghalaya-38efEN0a.js                                                                                3.45 kB │ gzip:   1.49 kB
+.output/public/assets/destinations-DHw9l4Fm.js                                                                                              3.46 kB │ gzip:   1.60 kB
+.output/public/assets/hostelPolicies-DDcMX4RO.js                                                                                            3.77 kB │ gzip:   1.69 kB
+.output/public/assets/EnquiryForm-Dt7kJhKN.js                                                                                               3.85 kB │ gzip:   1.64 kB
+.output/public/assets/StaysPortfolio-DjJbcyyR.js                                                                                            3.87 kB │ gzip:   1.62 kB
+.output/public/assets/gallery-CrL9Zcv3.js                                                                                                   3.92 kB │ gzip:   1.67 kB
+.output/public/assets/plan-trip-with-ai-g7J5ERLr.js                                                                                         4.14 kB │ gzip:   1.79 kB
+.output/public/assets/RealPhotoPopup-IT5tHlpJ.js                                                                                            4.18 kB │ gzip:   1.90 kB
+.output/public/assets/WeddingPlacePage-CL_KvCCj.js                                                                                          4.19 kB │ gzip:   1.74 kB
+.output/public/assets/meghalayaMonths-DZipIRIY.js                                                                                           4.31 kB │ gzip:   1.79 kB
+.output/public/assets/ShnonpedengStayCard-CAPtn02K.js                                                                                       4.44 kB │ gzip:   1.34 kB
+.output/public/assets/meghalaya-photo-gallery-D8n8YZGD.js                                                                                   4.62 kB │ gzip:   1.79 kB
+.output/public/assets/3-day-meghalaya-itinerary-BxuQW2z7.js                                                                                 4.71 kB │ gzip:   2.03 kB
+.output/public/assets/shillong-tour-package-CoTDIKeA.js                                                                                     4.78 kB │ gzip:   1.85 kB
+.output/public/assets/destination-wedding-meghalaya-BZ4tVgwO.js                                                                             4.91 kB │ gzip:   2.22 kB
+.output/public/assets/campsite-dawki-CbYmaUJ8.js                                                                                            5.09 kB │ gzip:   2.08 kB
+.output/public/assets/primitives-CoPfQsqf.js                                                                                                5.33 kB │ gzip:   2.58 kB
+.output/public/assets/useAnalytics-BA99RK5O.js                                                                                              5.39 kB │ gzip:   2.01 kB
+.output/public/assets/DeferredToasters-CdL-EgXV.js                                                                                          5.39 kB │ gzip:   2.17 kB
+.output/public/assets/vendor-ui~_slug-CJRx63wq.js                                                                                           5.56 kB │ gzip:   2.11 kB
+.output/public/assets/RealPhotos-Cwzl-UAn.js                                                                                                5.58 kB │ gzip:   2.51 kB
+.output/public/assets/meghalayaTransportReference-Bnswo5bP.js                                                                               5.62 kB │ gzip:   2.56 kB
+.output/public/assets/platformLogos-CfnG2ah6.js                                                                                             5.75 kB │ gzip:   1.20 kB
+.output/public/assets/contentsquareLoader-CSJlL_vE.js                                                                                       5.76 kB │ gzip:   2.54 kB
+.output/public/assets/pet-friendly-D5NnoqQ2.js                                                                                              6.04 kB │ gzip:   2.62 kB
+.output/public/assets/roomInventory-BJY8zAnK.js                                                                                             6.05 kB │ gzip:   1.56 kB
+.output/public/assets/5-day-meghalaya-itinerary-Db01-cPn.js                                                                                 6.11 kB │ gzip:   2.51 kB
+.output/public/assets/guides-CB0bP_ol.js                                                                                                    6.19 kB │ gzip:   2.48 kB
+.output/public/assets/cherrapunji-homestay-BlaMFWNC.js                                                                                      6.20 kB │ gzip:   1.91 kB
+.output/public/assets/workation-sYrEwIYj.js                                                                                                 6.28 kB │ gzip:   2.80 kB
+.output/public/assets/meghalaya-couple-tour-package-DWOCUImG.js                                                                             6.44 kB │ gzip:   2.38 kB
+.output/public/assets/safety-house-rules-CjlL5zFN.js                                                                                        6.46 kB │ gzip:   2.57 kB
+.output/public/assets/_city-BrphRFtj.js                                                                                                     6.52 kB │ gzip:   2.28 kB
+.output/public/assets/hostelBookingFaqs-CzA5DXdr.js                                                                                         6.77 kB │ gzip:   2.84 kB
+.output/public/assets/xtsy-facts-CL-_-50o.js                                                                                                6.99 kB │ gzip:   2.86 kB
+.output/public/assets/NextReads-BxxBeTcZ.js                                                                                                 7.06 kB │ gzip:   2.42 kB
+.output/public/assets/meghalaya-festivals-CYB8j5yz.js                                                                                       7.15 kB │ gzip:   2.74 kB
+.output/public/assets/budget-trip-to-meghalaya-B27cWQqg.js                                                                                  7.20 kB │ gzip:   2.58 kB
+.output/public/assets/meghalayaRates-BSsRX1WH.js                                                                                            7.30 kB │ gzip:   2.34 kB
+.output/public/assets/roomTypes-B4KUIZcV.js                                                                                                 7.42 kB │ gzip:   2.08 kB
+.output/public/assets/places-to-visit-in-meghalaya-4gQw2enK.js                                                                              7.68 kB │ gzip:   2.79 kB
+.output/public/assets/meghalaya-tour-packages-6sJOt6nh.js                                                                                   7.74 kB │ gzip:   2.66 kB
+.output/public/assets/RouteHeroCard-CA7vbrHK.js                                                                                             7.75 kB │ gzip:   2.72 kB
+.output/public/assets/CategoryV2-a0jTItuP.js                                                                                                7.85 kB │ gzip:   3.03 kB
+.output/public/assets/weddings-CdGhjEpD.js                                                                                                  7.88 kB │ gzip:   2.73 kB
+.output/public/assets/catering-BSnBYH72.js                                                                                                  8.09 kB │ gzip:   3.08 kB
+.output/public/assets/ConsentDebugPanel-DyL36L9N.js                                                                                         8.18 kB │ gzip:   2.80 kB
+.output/public/assets/cherrapunjiHomestay-DrUdN-Kf.js                                                                                       8.19 kB │ gzip:   2.99 kB
+.output/public/assets/destination-wedding-shillong-CLRFSWsh.js                                                                              8.20 kB │ gzip:   3.22 kB
+.output/public/assets/SEOHead-BGIojOru.js                                                                                                   8.30 kB │ gzip:   2.88 kB
+.output/public/assets/best-time-to-visit-meghalaya-DwaqPXZs.js                                                                              8.33 kB │ gzip:   2.82 kB
+.output/public/assets/tours-D0KQ6WHt.js                                                                                                     8.41 kB │ gzip:   3.38 kB
+.output/public/assets/about.index-CIQieHHQ.js                                                                                               8.54 kB │ gzip:   3.39 kB
+.output/public/assets/xtsy-rentals-DM96uyuK.js                                                                                              8.68 kB │ gzip:   3.74 kB
+.output/public/assets/group-bookings-meghalaya-pNIEuDI_.js                                                                                  8.68 kB │ gzip:   3.39 kB
+.output/public/assets/vendor-ui~DeferredToasters~experience-by-xtsy-BSIymoLd.js                                                             8.69 kB │ gzip:   3.07 kB
+.output/public/assets/ContactDock-Dr8yPdjg.js                                                                                               9.43 kB │ gzip:   4.22 kB
+.output/public/assets/contact-CvmNERhj.js                                                                                                   9.46 kB │ gzip:   3.36 kB
+.output/public/assets/SceneArt-Cyose06N.js                                                                                                 10.06 kB │ gzip:   3.83 kB
+.output/public/assets/removedPages-BJDat6Ml.js                                                                                             10.40 kB │ gzip:   2.89 kB
+.output/public/assets/luxury-glamping-shillong-rrjZiEoG.js                                                                                 10.52 kB │ gzip:   3.45 kB
+.output/public/assets/meghalaya-for-international-tourists-BCkPhQPA.js                                                                     10.65 kB │ gzip:   3.02 kB
+.output/public/assets/HelplinePanel-D4-JBCxK.js                                                                                            10.71 kB │ gzip:   4.00 kB
+.output/public/assets/ExpeditionsV2-uIin62Dq.js                                                                                            10.72 kB │ gzip:   3.79 kB
+.output/public/assets/sentryInit-0T78IB_j.js                                                                                               11.06 kB │ gzip:   3.61 kB
+.output/public/assets/vendor-ui~DeferredToasters-BpOdxGSw.js                                                                               11.82 kB │ gzip:   4.22 kB
+.output/public/assets/blocks-C1HJkRER.js                                                                                                   12.58 kB │ gzip:   4.21 kB
+.output/public/assets/hotels-in-shillong-CRKVq7yI.js                                                                                       13.00 kB │ gzip:   4.28 kB
+.output/public/assets/AdventureLanding-DhqLVVBf.js                                                                                         13.00 kB │ gzip:   5.07 kB
+.output/public/assets/BistroMenu-BZ8bu5mM.js                                                                                               13.19 kB │ gzip:   4.62 kB
+.output/public/assets/vendor-ui~index~BookingPolicyDialog~DeferredToasters~RealPhotoPopup~HomeReviews~index~_slug~dg61pypa-glkhQtJF.js     13.47 kB │ gzip:   4.71 kB
+.output/public/assets/neTaxonomy-DaiNRF58.js                                                                                               13.61 kB │ gzip:   5.27 kB
+.output/public/assets/how-to-reach-meghalaya-CUUfPa9n.js                                                                                   13.86 kB │ gzip:   3.76 kB
+.output/public/assets/hostel-booking-CXYH6j_w.js                                                                                           14.34 kB │ gzip:   4.29 kB
+.output/public/assets/pricing-cancellation-policy-DAfNCcFL.js                                                                              15.16 kB │ gzip:   4.05 kB
+.output/public/assets/StayHubV2-BtZT0luP.js                                                                                                15.81 kB │ gzip:   4.82 kB
+.output/public/assets/PageFaq-zK4291-A.js                                                                                                  15.95 kB │ gzip:   6.23 kB
+.output/public/assets/hostel-near-me-BmsUXKjn.js                                                                                           16.13 kB │ gzip:   4.92 kB
+.output/public/assets/router-compat-Dr6FXhPM.js                                                                                            16.39 kB │ gzip:   6.55 kB
+.output/public/assets/guwahati-to-shillong-transport-B6LXdv-j.js                                                                           16.78 kB │ gzip:   6.00 kB
+.output/public/assets/terms-of-service-Bpxl4P5C.js                                                                                         17.27 kB │ gzip:   5.00 kB
+.output/public/assets/helmet-DZuGdtUS.js                                                                                                   17.78 kB │ gzip:   6.38 kB
+.output/public/assets/SiteFooter-B8n0mZ4d.js                                                                                               18.23 kB │ gzip:   5.64 kB
+.output/public/assets/privacy-policy-B3seENj5.js                                                                                           18.64 kB │ gzip:   4.77 kB
+.output/public/assets/vendor-ui~BookingPolicyDialog~RealPhotoPopup~HomeReviews~index~_slug~workation~experience-b~kovbeyee-GCIh3lDs.js     18.65 kB │ gzip:   6.89 kB
+.output/public/assets/backpacking-india-FU1F9ud-.js                                                                                        19.73 kB │ gzip:   6.02 kB
+.output/public/assets/vendor-ui~experience-by-xtsy-B90Jxp2z.js                                                                             20.59 kB │ gzip:   7.03 kB
+.output/public/assets/routing-CUVmqRI1.js                                                                                                  20.84 kB │ gzip:   7.49 kB
+.output/public/assets/DestinationV2-eaMJLGax.js                                                                                            21.04 kB │ gzip:   6.76 kB
+.output/public/assets/_slug-YJkEyTKB.js                                                                                                    22.22 kB │ gzip:   7.31 kB
+.output/public/assets/signaturePackages-DutcyuVA.js                                                                                        24.48 kB │ gzip:   6.25 kB
+.output/public/assets/_state-B84L1aeS.js                                                                                                   24.53 kB │ gzip:   7.89 kB
+.output/public/assets/utils-D0T3A-kS.js                                                                                                    27.56 kB │ gzip:   8.73 kB
+.output/public/assets/rankedPageQuestions-D3XYR7k2.js                                                                                      32.82 kB │ gzip:  11.80 kB
+.output/public/assets/dist-BDsjO5I8.js                                                                                                     33.54 kB │ gzip:   9.36 kB
+.output/public/assets/IntelligentSearchOverlay-4VCuHIB5.js                                                                                 33.76 kB │ gzip:  11.31 kB
+.output/public/assets/merch-kgAC7HdP.js                                                                                                    34.65 kB │ gzip:   7.83 kB
+.output/public/assets/tab-bistro-NXKDOG_G.js                                                                                               34.94 kB │ gzip:  12.41 kB
+.output/public/assets/experience-by-xtsy-D251th2Y.js                                                                                       36.78 kB │ gzip:  12.46 kB
+.output/public/assets/vendor-ui~index-CyOoO1zZ.js                                                                                          40.24 kB │ gzip:  14.90 kB
+.output/public/assets/pagePhotos-1AkT8JPp.js                                                                                               42.73 kB │ gzip:   8.37 kB
+.output/public/assets/female-travellers-DXUjK2lX.js                                                                                        43.69 kB │ gzip:  10.91 kB
+.output/public/assets/routes-ETJPPX5D.js                                                                                                   45.86 kB │ gzip:  14.57 kB
+.output/public/assets/meghalayaDestinations-Blipui_Z.js                                                                                    80.47 kB │ gzip:  23.74 kB
+.output/public/assets/_slug-B7nE58mK.js                                                                                                   110.62 kB │ gzip:  32.33 kB
+.output/public/assets/things-to-do-in-meghalaya-BjLENH1L.js                                                                               145.23 kB │ gzip:  46.99 kB
+.output/public/assets/HomeReviews-DjyqnesF.js                                                                                             161.42 kB │ gzip:  57.72 kB
+.output/public/assets/travelData-ClRwxvMS.js                                                                                              165.72 kB │ gzip:  48.87 kB
+.output/public/assets/cdnImages-CykGqj8D.js                                                                                               185.21 kB │ gzip:  30.94 kB
+.output/public/assets/vendor-react-C0TEmgKC.js                                                                                            218.91 kB │ gzip:  68.33 kB
+.output/public/assets/index-WMw-vu9f.js                                                                                                   428.97 kB │ gzip: 132.48 kB
+.output/public/assets/guidePageData-BN1XzZMn.js                                                                                         1,193.21 kB │ gzip: 316.43 kB
+
+[33m[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/data/searchIndex.ts is dynamically imported by src/lib/search/quickSearch.ts but also statically imported by src/components/IntelligentSearchOverlay.tsx, dynamic import will not move module into another chunk.
+[39m
+[32m✓ built in 2.87s[39m
+[36mvite v8.3.6 [32mbuilding ssr environment for production...[36m[39m
+transforming...
+[33m[plugin tanstack-start-core::server-fn:ssr] /home/runner/work/jibo-libo/jibo-libo/src/admin/public.functions.ts?tss-serverfn-split:6:30 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+[33m[plugin tanstack-start-core::server-fn:ssr] /home/runner/work/jibo-libo/jibo-libo/src/admin/public.functions.ts:6:30 createServerFn().inputValidator() is deprecated. Use createServerFn().validator() instead.[39m
+✓ 708 modules transformed.
+rendering chunks...
+computing gzip size...
+node_modules/.nitro/vite/services/ssr/assets/xtsy-color-logo-DLbAB-SC.webp                          5.45 kB
+node_modules/.nitro/vite/services/ssr/assets/staatliches-latin-ext-DrUetcJP.woff2                   9.46 kB
+node_modules/.nitro/vite/services/ssr/assets/manrope-latin-ext-Ch3YOpNY.woff2                      15.12 kB
+node_modules/.nitro/vite/services/ssr/assets/staatliches-latin-CssKf2bH.woff2                      16.07 kB
+node_modules/.nitro/vite/services/ssr/assets/manrope-latin-DHIcAJRg.woff2                          24.83 kB
+node_modules/.nitro/vite/services/ssr/assets/nainital-lake-district-DxymWnJN.jpg                   60.13 kB
+node_modules/.nitro/vite/services/ssr/assets/wilderness-survival-authentic-BCQxFBnI.jpg            87.97 kB
+node_modules/.nitro/vite/services/ssr/assets/char-dham-yatra-CjqRoJfR.jpg                          91.06 kB
+node_modules/.nitro/vite/services/ssr/assets/re-himalayan-expedition-cover-vkitOxqR.jpg            93.18 kB
+node_modules/.nitro/vite/services/ssr/assets/krem-chympe-cave-expedition-B3-Hb7pT.jpg             102.47 kB
+node_modules/.nitro/vite/services/ssr/assets/arunachal-tribal-premium-yZIXLQlJ.jpg                115.85 kB
+node_modules/.nitro/vite/services/ssr/assets/assam-tea-gardens-premium-D8dogDNy.jpg               128.70 kB
+node_modules/.nitro/vite/services/ssr/assets/gurudongmar-lake-high-altitude-stock-BMtYUONt.jpg    136.00 kB
+node_modules/.nitro/vite/services/ssr/assets/neita-award-certificate-F-Gahi_g.jpeg                142.90 kB
+node_modules/.nitro/vite/services/ssr/assets/kullu-valley-adventure-stock-D2hoTqcl.jpg            146.73 kB
+node_modules/.nitro/vite/services/ssr/assets/wari-chora-authentic-DYZkiFyN.jpg                    152.95 kB
+node_modules/.nitro/vite/services/ssr/assets/shillong-cherry-blossom-DMwzfQrW.jpg                 161.45 kB
+node_modules/.nitro/vite/services/ssr/assets/xtsy-270-milkyway-BIwMbTWA.jpeg                      169.62 kB
+node_modules/.nitro/vite/services/ssr/assets/tripura-bamboo-heritage-wOfmCIoN.jpg                 176.96 kB
+node_modules/.nitro/vite/services/ssr/assets/mizoram-bamboo-premium-D4wI-hP1.jpg                  184.67 kB
+node_modules/.nitro/vite/services/ssr/assets/bumla-pass-bike-expedition-DC4X8bet.jpg              214.91 kB
+node_modules/.nitro/vite/services/ssr/assets/moopun-waterfall-Js0Kox5x.jpg                        242.23 kB
+node_modules/.nitro/vite/services/ssr/assets/motorcycle-mountain-road-Cj4I5OEy.jpg                242.44 kB
+node_modules/.nitro/vite/services/ssr/assets/phi-phi-waterfall-meghalaya-DrBiByvb.jpg             242.77 kB
+node_modules/.nitro/vite/services/ssr/assets/xtsy-270-aerial-CWWl7qpM.jpeg                        286.76 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-biodiversity-authentic-Bh60Dqvt.jpg        288.06 kB
+node_modules/.nitro/vite/services/ssr/assets/xtsy-270-stargazing-8YxgOSuv.jpeg                    320.59 kB
+node_modules/.nitro/vite/services/ssr/assets/dawki-crystal-clear-authentic-CBEXJGC0.jpg           430.63 kB
+node_modules/.nitro/vite/services/ssr/assets/xtsy-270-interior-7awwuAV8.jpeg                      870.44 kB
+node_modules/.nitro/vite/services/ssr/assets/hostel-hero-9068-Dd5VlcR1.jpeg                     3,631.34 kB
+node_modules/.nitro/vite/services/ssr/assets/styles-BaDu9N5z.css                                  174.00 kB │ gzip:  30.53 kB
+node_modules/.nitro/vite/services/ssr/assets/client-D3l2gq0v.js                                     0.06 kB │ gzip:   0.08 kB
+node_modules/.nitro/vite/services/ssr/assets/searchIndex-Dxy3UbbJ.js                                0.07 kB │ gzip:   0.09 kB
+node_modules/.nitro/vite/services/ssr/assets/bistroGoogleProfile-BBVvMis2.js                        0.08 kB │ gzip:   0.09 kB
+node_modules/.nitro/vite/services/ssr/assets/serviceClient.server-2kJCvjuZ.js                       0.11 kB │ gzip:   0.10 kB
+node_modules/.nitro/vite/services/ssr/assets/utils-DWGjSd5x.js                                      0.16 kB │ gzip:   0.14 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-caves-ChhyeUgW.js                            0.20 kB │ gzip:   0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/empty-plugin-adapters-CeyhLWeJ.js                      0.20 kB │ gzip:   0.14 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-villages-Bio1bbfv.js                         0.20 kB │ gzip:   0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-viewpoints-dcz3lybY.js                       0.20 kB │ gzip:   0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-waterfalls-CRSYDiyc.js                       0.20 kB │ gzip:   0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/expeditions-DZcqlchE.js                                0.21 kB │ gzip:   0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/_route-DWPUHLXC.js                                     0.22 kB │ gzip:   0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/_attraction-CTAqptev.js                                0.22 kB │ gzip:   0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/best-hostel-in-shillong-YucGLfsR.js                    0.30 kB │ gzip:   0.23 kB
+node_modules/.nitro/vite/services/ssr/assets/budget-hostels-shillong-C1GW6bMh.js                    0.31 kB │ gzip:   0.23 kB
+node_modules/.nitro/vite/services/ssr/assets/destination-wedding-dawki-BcZyc9Nj.js                  0.31 kB │ gzip:   0.22 kB
+node_modules/.nitro/vite/services/ssr/assets/SoldOutTag-HdSno9ij.js                                 0.32 kB │ gzip:   0.26 kB
+node_modules/.nitro/vite/services/ssr/assets/destination-wedding-nongjrong-DPHn-_7M.js              0.32 kB │ gzip:   0.22 kB
+node_modules/.nitro/vite/services/ssr/assets/4x4-expedition-meghalaya-CRNeQ1A6.js                   0.33 kB │ gzip:   0.22 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-adventure-tour-sq1OQmJE.js                   0.33 kB │ gzip:   0.22 kB
+node_modules/.nitro/vite/services/ssr/assets/rolldown-runtime-D8jQpDG7.js                           0.34 kB │ gzip:   0.24 kB
+node_modules/.nitro/vite/services/ssr/assets/_slug-BzI9Njdr.js                                      0.35 kB │ gzip:   0.26 kB
+node_modules/.nitro/vite/services/ssr/assets/motorbike-expedition-northeast-india-BRpkl_9A.js       0.35 kB │ gzip:   0.23 kB
+node_modules/.nitro/vite/services/ssr/assets/offlineBackend-B2L4_zg0.js                             0.54 kB │ gzip:   0.30 kB
+node_modules/.nitro/vite/services/ssr/assets/sentryInit-Bz6hRvPl.js                                 0.56 kB │ gzip:   0.36 kB
+node_modules/.nitro/vite/services/ssr/assets/travel-CbkpUi7V.js                                     0.58 kB │ gzip:   0.41 kB
+node_modules/.nitro/vite/services/ssr/assets/privacy-AbxxeJAL.js                                    0.58 kB │ gzip:   0.41 kB
+node_modules/.nitro/vite/services/ssr/assets/contact-us-C-ZfajMo.js                                 0.59 kB │ gzip:   0.41 kB
+node_modules/.nitro/vite/services/ssr/assets/tm-BH-P_5A0.js                                         0.59 kB │ gzip:   0.43 kB
+node_modules/.nitro/vite/services/ssr/assets/refund-cancellation-policy-s-Mf5GUz.js                 0.60 kB │ gzip:   0.42 kB
+node_modules/.nitro/vite/services/ssr/assets/WaAnchor-CZ_5FmE1.js                                   0.61 kB │ gzip:   0.41 kB
+node_modules/.nitro/vite/services/ssr/assets/tabBistroLinks-CYrgnOZf.js                             0.67 kB │ gzip:   0.42 kB
+node_modules/.nitro/vite/services/ssr/assets/xtsy-270-interior-rto4MjMi.js                          0.73 kB │ gzip:   0.22 kB
+node_modules/.nitro/vite/services/ssr/assets/workationPlans-BxT--B8h.js                             0.75 kB │ gzip:   0.38 kB
+node_modules/.nitro/vite/services/ssr/assets/input-BmrB2C56.js                                      0.76 kB │ gzip:   0.45 kB
+node_modules/.nitro/vite/services/ssr/assets/client.server-B-awhYc8.js                              0.87 kB │ gzip:   0.55 kB
+node_modules/.nitro/vite/services/ssr/assets/hostelPlatformScores-DBC5dQN_.js                       0.91 kB │ gzip:   0.43 kB
+node_modules/.nitro/vite/services/ssr/assets/ResponsiveImg-2WKyoQc2.js                              0.91 kB │ gzip:   0.53 kB
+node_modules/.nitro/vite/services/ssr/assets/tourBookingService-B3qKdgI-.js                         0.99 kB │ gzip:   0.56 kB
+node_modules/.nitro/vite/services/ssr/assets/TravelCardPhoto-CndK5D9i.js                            1.05 kB │ gzip:   0.60 kB
+node_modules/.nitro/vite/services/ssr/assets/shared-CO1uKRxN.js                                     1.14 kB │ gzip:   0.68 kB
+node_modules/.nitro/vite/services/ssr/assets/textarea-BEKfir-1.js                                   1.16 kB │ gzip:   0.56 kB
+node_modules/.nitro/vite/services/ssr/assets/HostelPhotos-Sqfczl-w.js                               1.32 kB │ gzip:   0.70 kB
+node_modules/.nitro/vite/services/ssr/assets/unsubscribe-CvhQsoyd.js                                1.47 kB │ gzip:   0.74 kB
+node_modules/.nitro/vite/services/ssr/assets/performanceEnhancer-Ij9IoBnr.js                        1.49 kB │ gzip:   0.67 kB
+node_modules/.nitro/vite/services/ssr/assets/start-UP-_KMYY.js                                      1.52 kB │ gzip:   0.70 kB
+node_modules/.nitro/vite/services/ssr/assets/card-AJRi2RAU.js                                       1.56 kB │ gzip:   0.49 kB
+node_modules/.nitro/vite/services/ssr/assets/RankedPageQuestions-DS2cREoh.js                        1.56 kB │ gzip:   0.72 kB
+node_modules/.nitro/vite/services/ssr/assets/client.server-Crc7fIyN.js                              1.71 kB │ gzip:   0.76 kB
+node_modules/.nitro/vite/services/ssr/assets/realPhotoPaths-DYQolckq.js                             1.76 kB │ gzip:   0.90 kB
+node_modules/.nitro/vite/services/ssr/assets/PageFaq-C3uebOMm.js                                    1.83 kB │ gzip:   0.93 kB
+node_modules/.nitro/vite/services/ssr/assets/PageNotes-CR59lZUw.js                                  1.88 kB │ gzip:   0.76 kB
+node_modules/.nitro/vite/services/ssr/assets/StayAndTourCTA-CmFRmIfa.js                             1.91 kB │ gzip:   0.94 kB
+node_modules/.nitro/vite/services/ssr/assets/RealPhotosButton-B-j73C3l.js                           2.18 kB │ gzip:   1.04 kB
+node_modules/.nitro/vite/services/ssr/assets/locationDetection-DLVdw2xm.js                          2.32 kB │ gzip:   1.03 kB
+node_modules/.nitro/vite/services/ssr/assets/use-toast-Dt4Lkpff.js                                  2.41 kB │ gzip:   0.92 kB
+node_modules/.nitro/vite/services/ssr/assets/performanceOptimizer-q4mR5A2e.js                       2.54 kB │ gzip:   1.01 kB
+node_modules/.nitro/vite/services/ssr/assets/DestinationCard-y7m0yZ-w.js                            2.60 kB │ gzip:   1.01 kB
+node_modules/.nitro/vite/services/ssr/assets/helpline.server-D3TUTZrx.js                            2.61 kB │ gzip:   1.32 kB
+node_modules/.nitro/vite/services/ssr/assets/BookingPolicyDialog-CBes72rL.js                        2.62 kB │ gzip:   1.07 kB
+node_modules/.nitro/vite/services/ssr/assets/relevantTravelPhotos-DWkRpdKo.js                       2.73 kB │ gzip:   1.26 kB
+node_modules/.nitro/vite/services/ssr/assets/DineInOffer-DAEgY-h_.js                                2.96 kB │ gzip:   1.15 kB
+node_modules/.nitro/vite/services/ssr/assets/stays-Cm0alGlR.js                                      3.03 kB │ gzip:   1.37 kB
+node_modules/.nitro/vite/services/ssr/assets/tourFaqs-Gg1OQDxh.js                                   3.18 kB │ gzip:   1.37 kB
+node_modules/.nitro/vite/services/ssr/assets/router-compat-Bq4MA4l8.js                              3.19 kB │ gzip:   1.22 kB
+node_modules/.nitro/vite/services/ssr/assets/StayEatExplore-uk1hdB3B.js                             3.19 kB │ gzip:   1.38 kB
+node_modules/.nitro/vite/services/ssr/assets/helmet-D8O3Dd2K.js                                     3.20 kB │ gzip:   1.41 kB
+node_modules/.nitro/vite/services/ssr/assets/BistroArt-BXqQkfCn.js                                  3.40 kB │ gzip:   1.47 kB
+node_modules/.nitro/vite/services/ssr/assets/dialog-zEBrP7kW.js                                     3.41 kB │ gzip:   1.16 kB
+node_modules/.nitro/vite/services/ssr/assets/shnonpedengCamp-D4mIZGOJ.js                            3.42 kB │ gzip:   1.51 kB
+node_modules/.nitro/vite/services/ssr/assets/PaintedCover-CY3KyWYS.js                               3.64 kB │ gzip:   1.33 kB
+node_modules/.nitro/vite/services/ssr/assets/ReviewCard-Cgr8wJeV.js                                 3.73 kB │ gzip:   1.42 kB
+node_modules/.nitro/vite/services/ssr/assets/PlanTripLinks-gdrDuuIJ.js                              3.75 kB │ gzip:   1.46 kB
+node_modules/.nitro/vite/services/ssr/assets/Breadcrumbs-BnWspgUS.js                                3.83 kB │ gzip:   1.17 kB
+node_modules/.nitro/vite/services/ssr/assets/tourPageData-BklFFbas.js                               4.06 kB │ gzip:   1.65 kB
+node_modules/.nitro/vite/services/ssr/assets/brandFacts-D3Tc6DLW.js                                 4.24 kB │ gzip:   1.98 kB
+node_modules/.nitro/vite/services/ssr/assets/public.functions-reRnplWK.js                           4.27 kB │ gzip:   1.98 kB
+node_modules/.nitro/vite/services/ssr/assets/v2Images-y4ACfzKh.js                                   4.27 kB │ gzip:   1.68 kB
+node_modules/.nitro/vite/services/ssr/assets/RouteHeroCard-DEPvKcrt.js                              4.35 kB │ gzip:   1.47 kB
+node_modules/.nitro/vite/services/ssr/assets/siteSchemas-WtONZT4t.js                                4.52 kB │ gzip:   1.89 kB
+node_modules/.nitro/vite/services/ssr/assets/DestinationGallery-CTWSngF9.js                         4.58 kB │ gzip:   1.58 kB
+node_modules/.nitro/vite/services/ssr/assets/consent-ANaFdbY5.js                                    4.63 kB │ gzip:   1.90 kB
+node_modules/.nitro/vite/services/ssr/assets/hidden-places-in-meghalaya-CGInGZ1j.js                 4.92 kB │ gzip:   1.78 kB
+node_modules/.nitro/vite/services/ssr/assets/destinations-CtOELKEV.js                               4.98 kB │ gzip:   1.88 kB
+node_modules/.nitro/vite/services/ssr/assets/faq-CWV4p9T-.js                                        4.98 kB │ gzip:   1.91 kB
+node_modules/.nitro/vite/services/ssr/assets/StaysPortfolio-B0TmefSB.js                             5.44 kB │ gzip:   1.92 kB
+node_modules/.nitro/vite/services/ssr/assets/DeferredToasters-CRFN8tYh.js                           5.46 kB │ gzip:   1.68 kB
+node_modules/.nitro/vite/services/ssr/assets/gallery-BlzdvD31.js                                    5.60 kB │ gzip:   2.12 kB
+node_modules/.nitro/vite/services/ssr/assets/EnquiryForm-B194Ni-q.js                                5.74 kB │ gzip:   1.98 kB
+node_modules/.nitro/vite/services/ssr/assets/bistroGoogleSync.server-DhkbJ1Pn.js                    5.86 kB │ gzip:   2.39 kB
+node_modules/.nitro/vite/services/ssr/assets/RealPhotoPopup-CKDLaVfB.js                             5.97 kB │ gzip:   2.21 kB
+node_modules/.nitro/vite/services/ssr/assets/plan-trip-with-ai-Cq6CcjNw.js                          6.01 kB │ gzip:   2.25 kB
+node_modules/.nitro/vite/services/ssr/assets/WeddingPlacePage-BBibuT0E.js                           6.31 kB │ gzip:   2.15 kB
+node_modules/.nitro/vite/services/ssr/assets/ShnonpedengStayCard-DXRsCgHP.js                        6.46 kB │ gzip:   1.62 kB
+node_modules/.nitro/vite/services/ssr/assets/3-day-meghalaya-itinerary-DHW1WGW6.js                  6.73 kB │ gzip:   2.35 kB
+node_modules/.nitro/vite/services/ssr/assets/shillong-tour-package-CYH5mugH.js                      6.97 kB │ gzip:   2.20 kB
+node_modules/.nitro/vite/services/ssr/assets/destination-wedding-meghalaya-CrmeRNsF.js              6.98 kB │ gzip:   2.69 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-photo-gallery-LM0KKvp3.js                    7.01 kB │ gzip:   2.18 kB
+node_modules/.nitro/vite/services/ssr/assets/campsite-dawki-DJTZ-NaF.js                             7.38 kB │ gzip:   2.56 kB
+node_modules/.nitro/vite/services/ssr/assets/tabBistroMenu-C2Z7c339.js                              7.55 kB │ gzip:   2.07 kB
+node_modules/.nitro/vite/services/ssr/assets/platformLogos-8GLoZMm1.js                              7.63 kB │ gzip:   1.59 kB
+node_modules/.nitro/vite/services/ssr/assets/guides-4k9_KGtk.js                                     7.98 kB │ gzip:   2.59 kB
+node_modules/.nitro/vite/services/ssr/assets/RealPhotos-CG0gSG1x.js                                 8.23 kB │ gzip:   3.23 kB
+node_modules/.nitro/vite/services/ssr/assets/pet-friendly-B13fGklm.js                               8.30 kB │ gzip:   3.10 kB
+node_modules/.nitro/vite/services/ssr/assets/hostelBookingFaqs-Cv6uufb1.js                          8.32 kB │ gzip:   3.05 kB
+node_modules/.nitro/vite/services/ssr/assets/workation-Bu8TvWDD.js                                  8.47 kB │ gzip:   3.30 kB
+node_modules/.nitro/vite/services/ssr/assets/5-day-meghalaya-itinerary-CrsWxeI8.js                  8.50 kB │ gzip:   2.85 kB
+node_modules/.nitro/vite/services/ssr/assets/safety-house-rules-DQETVKU2.js                         8.55 kB │ gzip:   2.87 kB
+node_modules/.nitro/vite/services/ssr/assets/NextReads-BbHEi-Tp.js                                  8.56 kB │ gzip:   2.72 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-couple-tour-package-CweIGdpI.js              8.65 kB │ gzip:   2.71 kB
+node_modules/.nitro/vite/services/ssr/assets/ContactDock-3R9Mh9uc.js                                8.65 kB │ gzip:   3.66 kB
+node_modules/.nitro/vite/services/ssr/assets/primitives-CzLolnnt.js                                 9.20 kB │ gzip:   3.81 kB
+node_modules/.nitro/vite/services/ssr/assets/xtsy-facts-_7JhCwUU.js                                 9.27 kB │ gzip:   3.40 kB
+node_modules/.nitro/vite/services/ssr/assets/useAnalytics-BX5PrwpQ.js                               9.31 kB │ gzip:   2.65 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-festivals-BCejS9j4.js                        9.44 kB │ gzip:   3.20 kB
+node_modules/.nitro/vite/services/ssr/assets/cherrapunji-homestay-C0dJybOa.js                       9.61 kB │ gzip:   2.48 kB
+node_modules/.nitro/vite/services/ssr/assets/contentsquareLoader-BbyuG41I.js                        9.70 kB │ gzip:   3.61 kB
+node_modules/.nitro/vite/services/ssr/assets/budget-trip-to-meghalaya-CoJ-73WJ.js                   9.78 kB │ gzip:   2.86 kB
+node_modules/.nitro/vite/services/ssr/assets/SEOHead-nS4yEmKh.js                                   10.23 kB │ gzip:   3.20 kB
+node_modules/.nitro/vite/services/ssr/assets/places-to-visit-in-meghalaya-tAvyag0S.js              10.36 kB │ gzip:   3.18 kB
+node_modules/.nitro/vite/services/ssr/assets/_city-DDlD4pTq.js                                     10.39 kB │ gzip:   2.86 kB
+node_modules/.nitro/vite/services/ssr/assets/destination-wedding-shillong-DOrMAoVn.js              10.65 kB │ gzip:   3.66 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-tour-packages-BcNzVNXv.js                   10.86 kB │ gzip:   3.07 kB
+node_modules/.nitro/vite/services/ssr/assets/BistroMenu-Dus4Lv7i.js                                11.06 kB │ gzip:   3.76 kB
+node_modules/.nitro/vite/services/ssr/assets/weddings-kETb2qiF.js                                  11.20 kB │ gzip:   3.41 kB
+node_modules/.nitro/vite/services/ssr/assets/catering-U1Mkkkgb.js                                  11.32 kB │ gzip:   3.61 kB
+node_modules/.nitro/vite/services/ssr/assets/group-bookings-meghalaya-DkLMPwJ7.js                  11.33 kB │ gzip:   3.90 kB
+node_modules/.nitro/vite/services/ssr/assets/CategoryV2-dVuqN6Z4.js                                11.37 kB │ gzip:   3.59 kB
+node_modules/.nitro/vite/services/ssr/assets/tours-CgGh7DXs.js                                     11.78 kB │ gzip:   4.09 kB
+node_modules/.nitro/vite/services/ssr/assets/xtsy-rentals-WY0DRiP7.js                              11.90 kB │ gzip:   4.41 kB
+node_modules/.nitro/vite/services/ssr/assets/best-time-to-visit-meghalaya-Db6P29k8.js              12.08 kB │ gzip:   3.32 kB
+node_modules/.nitro/vite/services/ssr/assets/roomTypes-6Vs-XwdL.js                                 12.10 kB │ gzip:   3.48 kB
+node_modules/.nitro/vite/services/ssr/assets/about.index-B3WcrCU-.js                               12.22 kB │ gzip:   4.13 kB
+node_modules/.nitro/vite/services/ssr/assets/luxury-glamping-shillong-BkqtdnJ7.js                  13.82 kB │ gzip:   3.78 kB
+node_modules/.nitro/vite/services/ssr/assets/contact-CBgdurGA.js                                   13.93 kB │ gzip:   4.05 kB
+node_modules/.nitro/vite/services/ssr/assets/HelplinePanel-D0GVdP66.js                             14.27 kB │ gzip:   4.61 kB
+node_modules/.nitro/vite/services/ssr/assets/AdventureLanding-D84nBviX.js                          14.66 kB │ gzip:   5.35 kB
+node_modules/.nitro/vite/services/ssr/assets/ExpeditionsV2-BPqcSn_3.js                             15.76 kB │ gzip:   4.53 kB
+node_modules/.nitro/vite/services/ssr/assets/meghalaya-for-international-tourists-mjq-WBCN.js      15.85 kB │ gzip:   3.48 kB
+node_modules/.nitro/vite/services/ssr/assets/pageFaqs-BhPHFPoz.js                                  16.15 kB │ gzip:   5.79 kB
+node_modules/.nitro/vite/services/ssr/assets/neTaxonomy-5FPtbkRl.js                                16.91 kB │ gzip:   5.91 kB
+node_modules/.nitro/vite/services/ssr/assets/blocks-CdYPsVq-.js                                    17.67 kB │ gzip:   5.32 kB
+node_modules/.nitro/vite/services/ssr/assets/hotels-in-shillong-8muYTBJ3.js                        18.27 kB │ gzip:   4.87 kB
+node_modules/.nitro/vite/services/ssr/assets/hostel-booking-BHKp0n4U.js                            19.78 kB │ gzip:   4.71 kB
+node_modules/.nitro/vite/services/ssr/assets/how-to-reach-meghalaya-CB9mG7UG.js                    20.40 kB │ gzip:   4.15 kB
+node_modules/.nitro/vite/services/ssr/assets/pricing-cancellation-policy-Dn5IC161.js               21.27 kB │ gzip:   4.49 kB
+node_modules/.nitro/vite/services/ssr/assets/hostel-near-me-Ci-mWYQ9.js                            21.39 kB │ gzip:   5.36 kB
+node_modules/.nitro/vite/services/ssr/assets/StayHubV2-DHe71Cln.js                                 22.19 kB │ gzip:   5.80 kB
+node_modules/.nitro/vite/services/ssr/assets/guwahati-to-shillong-transport-PHtt81mY.js            22.87 kB │ gzip:   6.57 kB
+node_modules/.nitro/vite/services/ssr/assets/terms-of-service-E3yVculB.js                          23.80 kB │ gzip:   5.45 kB
+node_modules/.nitro/vite/services/ssr/assets/SiteFooter-C6rOFPMU.js                                24.00 kB │ gzip:   6.22 kB
+node_modules/.nitro/vite/services/ssr/assets/privacy-policy-CaKPaktK.js                            26.27 kB │ gzip:   5.23 kB
+node_modules/.nitro/vite/services/ssr/assets/backpacking-india-D8kWvzxR.js                         26.75 kB │ gzip:   6.80 kB
+node_modules/.nitro/vite/services/ssr/assets/things-to-do-in-meghalaya-ChcT2xef.js                 29.50 kB │ gzip:   7.68 kB
+node_modules/.nitro/vite/services/ssr/assets/signaturePackages-C9meCMkb.js                         30.43 kB │ gzip:   6.95 kB
+node_modules/.nitro/vite/services/ssr/assets/_state-XoT5YjlQ.js                                    30.95 kB │ gzip:   8.72 kB
+node_modules/.nitro/vite/services/ssr/assets/DestinationV2-qORjOs6G.js                             31.61 kB │ gzip:   8.35 kB
+node_modules/.nitro/vite/services/ssr/assets/_slug-DyAcSjAH.js                                     32.63 kB │ gzip:   9.29 kB
+node_modules/.nitro/vite/services/ssr/assets/tab-bistro--l9kzBTh.js                                37.91 kB │ gzip:  11.32 kB
+node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-CjLDJKJV.js                40.01 kB │ gzip:   5.34 kB
+node_modules/.nitro/vite/services/ssr/assets/merch-CpV34PDO.js                                     40.18 kB │ gzip:   8.60 kB
+node_modules/.nitro/vite/services/ssr/assets/pagePhotos-Do9wHV7L.js                                46.23 kB │ gzip:   8.54 kB
+node_modules/.nitro/vite/services/ssr/assets/IntelligentSearchOverlay-FXTpKiSM.js                  48.95 kB │ gzip:  14.23 kB
+node_modules/.nitro/vite/services/ssr/assets/female-travellers-R0YPR_l4.js                         49.88 kB │ gzip:  11.46 kB
+node_modules/.nitro/vite/services/ssr/assets/experience-by-xtsy-BUvp6Vnp.js                        54.81 kB │ gzip:  15.20 kB
+node_modules/.nitro/vite/services/ssr/assets/routes-BjlZuRdo.js                                    61.23 kB │ gzip:  17.01 kB
+node_modules/.nitro/vite/services/ssr/assets/_slug-DkPU3I_1.js                                     65.57 kB │ gzip:  15.88 kB
+node_modules/.nitro/vite/services/ssr/assets/server-B-4we-yv.js                                    75.75 kB │ gzip:  19.32 kB
+node_modules/.nitro/vite/services/ssr/assets/answer.server-Ut6EUpX9.js                            111.32 kB │ gzip:  38.43 kB
+node_modules/.nitro/vite/services/ssr/assets/HomeReviews-CcOt2sw6.js                              183.56 kB │ gzip:  59.57 kB
+node_modules/.nitro/vite/services/ssr/assets/travelData-CkegCK3j.js                               200.49 kB │ gzip:  53.12 kB
+node_modules/.nitro/vite/services/ssr/assets/cdnImages-Bft75Zy6.js                                217.75 kB │ gzip:  33.92 kB
+node_modules/.nitro/vite/services/ssr/assets/router-3byTebRN.js                                   341.31 kB │ gzip:  93.48 kB
+node_modules/.nitro/vite/services/ssr/index.js                                                  1,903.46 kB │ gzip: 483.91 kB
+
+[33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/lib/seo/guidePageData.ts is dynamically imported by src/routes/(guides)/guides/$slug.tsx, src/routes/(guides)/guides/index.tsx, src/server.ts but also statically imported by src/lib/helpline/brain/memory.server.ts, src/lib/inlineStylesheet.server.ts, dynamic import will not move module into another chunk.
+[39m
+[33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/lib/bistroGoogleProfile.ts is dynamically imported by src/lib/bistroGoogleSync.server.ts but also statically imported by src/lib/bistroGoogleSync.server.ts, dynamic import will not move module into another chunk.
+[39m
+[33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0msrc/data/searchIndex.ts is dynamically imported by src/lib/search/quickSearch.ts but also statically imported by src/components/IntelligentSearchOverlay.tsx, dynamic import will not move module into another chunk.
+[39m
+[32m✓ built in 1.69s[39m
+[start] [nitro] Building [[35mNitro[39m] [2m(preset: `node-server`, compatibility: `2027-01-01`)[22m
+[success] [nitro] Generated public [36m.output/public[39m
+[36mvite v8.3.6 [32mbuilding nitro environment for production...[36m[39m
+[33m`output.codeSplitting.groups[0].name` is a function. Set `output.codeSplitting.groups[0].debugName` so the bundler timing report can identify this group.[39m
+transforming...
+✓ 4032 modules transformed.
+[info] Tracing dependencies:
+- `tslib` (2.8.1)
+[success] Traced 1 dependencies (4 files) in 46ms.
+[info] Ensure your production environment matches the builder OS and architecture (`linux-x64`) to avoid native module issues.
+rendering chunks...
+computing gzip size...
+.output/server/_ssr/searchIndex-Dxy3UbbJ.mjs                               0.07 kB │ gzip:   0.09 kB
+.output/server/_ssr/bistroGoogleProfile-BBVvMis2.mjs                       0.08 kB │ gzip:   0.09 kB
+.output/server/_ssr/serviceClient.server-2kJCvjuZ.mjs                      0.15 kB │ gzip:   0.13 kB
+.output/server/_ssr/empty-plugin-adapters-CeyhLWeJ.mjs                     0.21 kB │ gzip:   0.15 kB
+.output/server/_ssr/meghalaya-caves-ChhyeUgW.mjs                           0.21 kB │ gzip:   0.17 kB
+.output/server/_ssr/meghalaya-villages-Bio1bbfv.mjs                        0.21 kB │ gzip:   0.17 kB
+.output/server/_ssr/meghalaya-viewpoints-dcz3lybY.mjs                      0.21 kB │ gzip:   0.17 kB
+.output/server/_ssr/meghalaya-waterfalls-CRSYDiyc.mjs                      0.21 kB │ gzip:   0.17 kB
+.output/server/_attraction-CTAqptev.mjs                                    0.22 kB │ gzip:   0.17 kB
+.output/server/_route-DWPUHLXC.mjs                                         0.22 kB │ gzip:   0.17 kB
+.output/server/_ssr/expeditions-DZcqlchE.mjs                               0.22 kB │ gzip:   0.17 kB
+.output/server/_libs/radix-ui__number.mjs                                  0.30 kB │ gzip:   0.23 kB
+.output/server/_slug-BzI9Njdr.mjs                                          0.35 kB │ gzip:   0.27 kB
+.output/server/_ssr/rolldown-runtime-D8jQpDG7.mjs                          0.39 kB │ gzip:   0.27 kB
+.output/server/_ssr/best-hostel-in-shillong-YucGLfsR.mjs                   0.43 kB │ gzip:   0.30 kB
+.output/server/_ssr/budget-hostels-shillong-C1GW6bMh.mjs                   0.44 kB │ gzip:   0.30 kB
+.output/server/_ssr/destination-wedding-dawki-BcZyc9Nj.mjs                 0.44 kB │ gzip:   0.28 kB
+.output/server/_ssr/destination-wedding-nongjrong-DPHn-_7M.mjs             0.45 kB │ gzip:   0.29 kB
+.output/server/_ssr/4x4-expedition-meghalaya-CRNeQ1A6.mjs                  0.46 kB │ gzip:   0.29 kB
+.output/server/_ssr/meghalaya-adventure-tour-sq1OQmJE.mjs                  0.46 kB │ gzip:   0.29 kB
+.output/server/_ssr/SoldOutTag-HdSno9ij.mjs                                0.48 kB │ gzip:   0.34 kB
+.output/server/_ssr/motorbike-expedition-northeast-india-BRpkl_9A.mjs      0.48 kB │ gzip:   0.30 kB
+.output/server/_chunks/ssr-renderer.mjs                                    0.56 kB │ gzip:   0.35 kB
+.output/server/_ssr/sentryInit-Bz6hRvPl.mjs                                0.62 kB │ gzip:   0.41 kB
+.output/server/_ssr/travel-CbkpUi7V.mjs                                    0.71 kB │ gzip:   0.48 kB
+.output/server/_ssr/privacy-AbxxeJAL.mjs                                   0.71 kB │ gzip:   0.48 kB
+.output/server/_ssr/contact-us-C-ZfajMo.mjs                                0.71 kB │ gzip:   0.48 kB
+.output/server/_ssr/refund-cancellation-policy-s-Mf5GUz.mjs                0.73 kB │ gzip:   0.49 kB
+.output/server/_ssr/workationPlans-BxT--B8h.mjs                            0.79 kB │ gzip:   0.41 kB
+.output/server/_libs/radix-ui__react-direction.mjs                         0.79 kB │ gzip:   0.41 kB
+.output/server/_ssr/client.server-B-awhYc8.mjs                             0.90 kB │ gzip:   0.57 kB
+.output/server/_ssr/hostelPlatformScores-DBC5dQN_.mjs                      0.95 kB │ gzip:   0.46 kB
+.output/server/_libs/invariant.mjs                                         1.00 kB │ gzip:   0.56 kB
+.output/server/_ssr/tourBookingService-B3qKdgI-.mjs                        1.03 kB │ gzip:   0.58 kB
+.output/server/_libs/radix-ui__react-label.mjs                             1.04 kB │ gzip:   0.51 kB
+.output/server/_ssr/input-BmrB2C56.mjs                                     1.07 kB │ gzip:   0.55 kB
+.output/server/_ssr/ResponsiveImg-2WKyoQc2.mjs                             1.10 kB │ gzip:   0.60 kB
+.output/server/_ssr/shared-CO1uKRxN.mjs                                    1.18 kB │ gzip:   0.71 kB
+.output/server/_ssr/textarea-BEKfir-1.mjs                                  1.48 kB │ gzip:   0.65 kB
+.output/server/_ssr/start-UP-_KMYY.mjs                                     1.50 kB │ gzip:   0.69 kB
+.output/server/_ssr/performanceEnhancer-Ij9IoBnr.mjs                       1.53 kB │ gzip:   0.70 kB
+.output/server/_ssr/HostelPhotos-Sqfczl-w.mjs                              1.53 kB │ gzip:   0.76 kB
+.output/server/_ssr/client.server-Crc7fIyN.mjs                             1.75 kB │ gzip:   0.81 kB
+.output/server/_ssr/realPhotoPaths-DYQolckq.mjs                            1.80 kB │ gzip:   0.94 kB
+.output/server/_libs/radix-ui__primitive.mjs                               1.81 kB │ gzip:   0.70 kB
+.output/server/_ssr/RankedPageQuestions-DS2cREoh.mjs                       1.89 kB │ gzip:   0.80 kB
+.output/server/_ssr/unsubscribe-CvhQsoyd.mjs                               1.90 kB │ gzip:   0.85 kB
+.output/server/_runtime.mjs                                                1.92 kB │ gzip:   0.86 kB
+.output/server/_libs/next-themes.mjs                                       1.93 kB │ gzip:   1.01 kB
+.output/server/_ssr/card-AJRi2RAU.mjs                                      2.03 kB │ gzip:   0.59 kB
+.output/server/_ssr/PageFaq-C3uebOMm.mjs                                   2.16 kB │ gzip:   1.02 kB
+.output/server/_ssr/StayAndTourCTA-CmFRmIfa.mjs                            2.18 kB │ gzip:   1.02 kB
+.output/server/_libs/ufo.mjs                                               2.20 kB │ gzip:   0.71 kB
+.output/server/_ssr/PageNotes-CR59lZUw.mjs                                 2.30 kB │ gzip:   0.85 kB
+.output/server/_ssr/locationDetection-DLVdw2xm.mjs                         2.36 kB │ gzip:   1.06 kB
+.output/server/_ssr/RealPhotosButton-B-j73C3l.mjs                          2.43 kB │ gzip:   1.11 kB
+.output/server/_ssr/performanceOptimizer-q4mR5A2e.mjs                      2.59 kB │ gzip:   1.05 kB
+.output/server/_ssr/use-toast-Dt4Lkpff.mjs                                 2.62 kB │ gzip:   1.02 kB
+.output/server/_ssr/helpline.server-D3TUTZrx.mjs                           2.65 kB │ gzip:   1.35 kB
+.output/server/_libs/react-fast-compare.mjs                                2.78 kB │ gzip:   0.91 kB
+.output/server/_ssr/BookingPolicyDialog-CBes72rL.mjs                       3.01 kB │ gzip:   1.15 kB
+.output/server/_ssr/DestinationCard-y7m0yZ-w.mjs                           3.01 kB │ gzip:   1.09 kB
+.output/server/_libs/class-variance-authority+clsx.mjs                     3.13 kB │ gzip:   1.23 kB
+.output/server/_ssr/stays-Cm0alGlR.mjs                                     3.17 kB │ gzip:   1.39 kB
+.output/server/_ssr/tourFaqs-Gg1OQDxh.mjs                                  3.20 kB │ gzip:   1.40 kB
+.output/server/_ssr/DineInOffer-DAEgY-h_.mjs                               3.39 kB │ gzip:   1.22 kB
+.output/server/_ssr/BistroArt-BXqQkfCn.mjs                                 3.59 kB │ gzip:   1.56 kB
+.output/server/_ssr/helmet-D8O3Dd2K.mjs                                    3.60 kB │ gzip:   1.55 kB
+.output/server/_ssr/StayEatExplore-uk1hdB3B.mjs                            3.60 kB │ gzip:   1.48 kB
+.output/server/_ssr/router-compat-Bq4MA4l8.mjs                             3.66 kB │ gzip:   1.38 kB
+.output/server/_ssr/dialog-zEBrP7kW.mjs                                    4.05 kB │ gzip:   1.30 kB
+.output/server/_ssr/public.functions-reRnplWK.mjs                          4.08 kB │ gzip:   1.91 kB
+.output/server/_ssr/tourPageData-BklFFbas.mjs                              4.11 kB │ gzip:   1.68 kB
+.output/server/_ssr/PaintedCover-CY3KyWYS.mjs                              4.19 kB │ gzip:   1.40 kB
+.output/server/_ssr/ReviewCard-Cgr8wJeV.mjs                                4.27 kB │ gzip:   1.49 kB
+.output/server/_ssr/PlanTripLinks-gdrDuuIJ.mjs                             4.36 kB │ gzip:   1.56 kB
+.output/server/_ssr/Breadcrumbs-BnWspgUS.mjs                               4.65 kB │ gzip:   1.27 kB
+.output/server/_ssr/RouteHeroCard-DEPvKcrt.mjs                             4.94 kB │ gzip:   1.53 kB
+.output/server/_ssr/DestinationGallery-CTWSngF9.mjs                        5.31 kB │ gzip:   1.71 kB
+.output/server/_ssr/hidden-places-in-meghalaya-CGInGZ1j.mjs                5.61 kB │ gzip:   1.84 kB
+.output/server/_ssr/destinations-CtOELKEV.mjs                              5.65 kB │ gzip:   1.94 kB
+.output/server/_ssr/bistroGoogleSync.server-DhkbJ1Pn.mjs                   5.80 kB │ gzip:   2.40 kB
+.output/server/_ssr/faq-CWV4p9T-.mjs                                       5.84 kB │ gzip:   2.02 kB
+.output/server/_ssr/DeferredToasters-CRFN8tYh.mjs                          6.18 kB │ gzip:   1.81 kB
+.output/server/_ssr/StaysPortfolio-B0TmefSB.mjs                            6.21 kB │ gzip:   1.98 kB
+.output/server/_ssr/gallery-BlzdvD31.mjs                                   6.22 kB │ gzip:   2.17 kB
+.output/server/_ssr/EnquiryForm-B194Ni-q.mjs                               6.61 kB │ gzip:   2.10 kB
+.output/server/_ssr/plan-trip-with-ai-Cq6CcjNw.mjs                         6.75 kB │ gzip:   2.31 kB
+.output/server/_ssr/RealPhotoPopup-CKDLaVfB.mjs                            6.82 kB │ gzip:   2.32 kB
+.output/server/_ssr/ShnonpedengStayCard-DXRsCgHP.mjs                       7.26 kB │ gzip:   1.69 kB
+.output/server/_ssr/WeddingPlacePage-BBibuT0E.mjs                          7.37 kB │ gzip:   2.23 kB
+.output/server/_ssr/3-day-meghalaya-itinerary-DHW1WGW6.mjs                 7.47 kB │ gzip:   2.42 kB
+.output/server/_ssr/tabBistroMenu-C2Z7c339.mjs                             7.60 kB │ gzip:   2.10 kB
+.output/server/_ssr/destination-wedding-meghalaya-CrmeRNsF.mjs             7.84 kB │ gzip:   2.76 kB
+.output/server/_ssr/shillong-tour-package-CYH5mugH.mjs                     7.91 kB │ gzip:   2.26 kB
+.output/server/_libs/radix-ui__react-switch.mjs                            7.94 kB │ gzip:   2.26 kB
+.output/server/_ssr/meghalaya-photo-gallery-LM0KKvp3.mjs                   8.01 kB │ gzip:   2.25 kB
+.output/server/_ssr/campsite-dawki-DJTZ-NaF.mjs                            8.14 kB │ gzip:   2.62 kB
+.output/server/_ssr/RealPhotos-CG0gSG1x.mjs                                8.44 kB │ gzip:   3.27 kB
+.output/server/_ssr/NextReads-BbHEi-Tp.mjs                                 8.78 kB │ gzip:   2.80 kB
+.output/server/_ssr/pet-friendly-B13fGklm.mjs                              9.19 kB │ gzip:   3.15 kB
+.output/server/_ssr/ContactDock-3R9Mh9uc.mjs                               9.24 kB │ gzip:   3.75 kB
+.output/server/_ssr/guides-4k9_KGtk.mjs                                    9.26 kB │ gzip:   2.73 kB
+.output/server/_ssr/hostelBookingFaqs-Cv6uufb1.mjs                         9.29 kB │ gzip:   3.19 kB
+.output/server/_ssr/5-day-meghalaya-itinerary-CrsWxeI8.mjs                 9.36 kB │ gzip:   2.92 kB
+.output/server/_ssr/workation-Bu8TvWDD.mjs                                 9.38 kB │ gzip:   3.35 kB
+.output/server/_ssr/safety-house-rules-DQETVKU2.mjs                        9.67 kB │ gzip:   2.92 kB
+.output/server/_ssr/meghalaya-couple-tour-package-CweIGdpI.mjs             9.70 kB │ gzip:   2.78 kB
+.output/server/_ssr/contentsquareLoader-BbyuG41I.mjs                       9.74 kB │ gzip:   3.65 kB
+.output/server/_ssr/useAnalytics-BX5PrwpQ.mjs                              9.88 kB │ gzip:   2.77 kB
+.output/server/_ssr/xtsy-facts-_7JhCwUU.mjs                               10.40 kB │ gzip:   3.50 kB
+.output/server/_ssr/meghalaya-festivals-BCejS9j4.mjs                      10.45 kB │ gzip:   3.28 kB
+.output/server/_ssr/budget-trip-to-meghalaya-CoJ-73WJ.mjs                 11.11 kB │ gzip:   2.93 kB
+.output/server/_ssr/cherrapunji-homestay-C0dJybOa.mjs                     11.12 kB │ gzip:   2.55 kB
+.output/server/_libs/tanstack__react-query.mjs                            11.48 kB │ gzip:   3.55 kB
+.output/server/_libs/date-fns__tz.mjs                                     11.49 kB │ gzip:   3.31 kB
+.output/server/_ssr/destination-wedding-shillong-DOrMAoVn.mjs             11.54 kB │ gzip:   3.73 kB
+.output/server/_ssr/places-to-visit-in-meghalaya-tAvyag0S.mjs             11.57 kB │ gzip:   3.25 kB
+.output/server/_city-DDlD4pTq.mjs                                         11.66 kB │ gzip:   2.90 kB
+.output/server/_ssr/BistroMenu-Dus4Lv7i.mjs                               12.08 kB │ gzip:   3.86 kB
+.output/server/_ssr/meghalaya-tour-packages-BcNzVNXv.mjs                  12.08 kB │ gzip:   3.13 kB
+.output/server/_ssr/group-bookings-meghalaya-DkLMPwJ7.mjs                 12.24 kB │ gzip:   3.95 kB
+.output/server/_libs/supabase__functions-js.mjs                           12.47 kB │ gzip:   3.44 kB
+.output/server/_libs/tanstack__history.mjs                                12.48 kB │ gzip:   3.69 kB
+.output/server/_ssr/CategoryV2-dVuqN6Z4.mjs                               12.60 kB │ gzip:   3.67 kB
+.output/server/_ssr/catering-U1Mkkkgb.mjs                                 12.68 kB │ gzip:   3.72 kB
+.output/server/_ssr/weddings-kETb2qiF.mjs                                 12.86 kB │ gzip:   3.48 kB
+.output/server/_ssr/xtsy-rentals-WY0DRiP7.mjs                             12.89 kB │ gzip:   4.51 kB
+.output/server/_ssr/tours-CgGh7DXs.mjs                                    12.99 kB │ gzip:   4.19 kB
+.output/server/_libs/radix-ui__react-tooltip.mjs                          13.26 kB │ gzip:   3.38 kB
+.output/server/_ssr/about.index-B3WcrCU-.mjs                              13.65 kB │ gzip:   4.19 kB
+.output/server/_ssr/best-time-to-visit-meghalaya-Db6P29k8.mjs             13.76 kB │ gzip:   3.39 kB
+.output/server/_ssr/AdventureLanding-D84nBviX.mjs                         15.41 kB │ gzip:   5.43 kB
+.output/server/_ssr/luxury-glamping-shillong-BkqtdnJ7.mjs                 15.66 kB │ gzip:   3.91 kB
+.output/server/_ssr/contact-CBgdurGA.mjs                                  15.72 kB │ gzip:   4.15 kB
+.output/server/_ssr/HelplinePanel-D0GVdP66.mjs                            16.05 kB │ gzip:   4.78 kB
+.output/server/_ssr/pageFaqs-BhPHFPoz.mjs                                 16.19 kB │ gzip:   5.82 kB
+.output/server/_ssr/ExpeditionsV2-BPqcSn_3.mjs                            17.79 kB │ gzip:   4.63 kB
+.output/server/_ssr/meghalaya-for-international-tourists-mjq-WBCN.mjs     18.54 kB │ gzip:   3.56 kB
+.output/server/_ssr/blocks-CdYPsVq-.mjs                                   20.03 kB │ gzip:   5.42 kB
+.output/server/_ssr/hotels-in-shillong-8muYTBJ3.mjs                       20.57 kB │ gzip:   4.99 kB
+.output/server/_libs/@radix-ui/react-popover+[...].mjs                    21.71 kB │ gzip:   5.40 kB
+.output/server/_ssr/hostel-booking-BHKp0n4U.mjs                           22.27 kB │ gzip:   4.84 kB
+.output/server/_ssr/how-to-reach-meghalaya-CB9mG7UG.mjs                   24.05 kB │ gzip:   4.25 kB
+.output/server/_ssr/hostel-near-me-Ci-mWYQ9.mjs                           24.20 kB │ gzip:   5.52 kB
+.output/server/_ssr/StayHubV2-DHe71Cln.mjs                                24.75 kB │ gzip:   5.84 kB
+.output/server/_libs/radix-ui__react-toast.mjs                            25.22 kB │ gzip:   5.87 kB
+.output/server/_ssr/guwahati-to-shillong-transport-PHtt81mY.mjs           25.24 kB │ gzip:   6.61 kB
+.output/server/_libs/@floating-ui/dom+[...].mjs                           25.35 kB │ gzip:   6.56 kB
+.output/server/_libs/@floating-ui/core+[...].mjs                          25.52 kB │ gzip:   6.31 kB
+.output/server/_ssr/pricing-cancellation-policy-Dn5IC161.mjs              25.58 kB │ gzip:   4.61 kB
+.output/server/_libs/sentry__core.mjs                                     26.33 kB │ gzip:   6.84 kB
+.output/server/_ssr/terms-of-service-E3yVculB.mjs                         27.89 kB │ gzip:   5.52 kB
+.output/server/_libs/h3+rou3+srvx.mjs                                     28.08 kB │ gzip:   7.38 kB
+.output/server/_libs/@tanstack/router-core+[...].mjs                      29.73 kB │ gzip:   8.06 kB
+.output/server/_libs/react-helmet-async+[...].mjs                         29.79 kB │ gzip:   7.55 kB
+.output/server/_ssr/backpacking-india-D8kWvzxR.mjs                        30.03 kB │ gzip:   6.96 kB
+.output/server/_ssr/signaturePackages-C9meCMkb.mjs                        30.44 kB │ gzip:   6.97 kB
+.output/server/_ssr/privacy-policy-CaKPaktK.mjs                           31.56 kB │ gzip:   5.31 kB
+.output/server/_libs/@floating-ui/react-dom+[...].mjs                     32.52 kB │ gzip:   8.21 kB
+.output/server/_libs/@radix-ui/react-collection+[...].mjs                 32.70 kB │ gzip:   7.49 kB
+.output/server/_ssr/things-to-do-in-meghalaya-ChcT2xef.mjs                32.72 kB │ gzip:   7.79 kB
+.output/server/_state-XoT5YjlQ.mjs                                        32.94 kB │ gzip:   8.77 kB
+.output/server/_ssr/DestinationV2-qORjOs6G.mjs                            34.71 kB │ gzip:   8.45 kB
+.output/server/_slug-DyAcSjAH.mjs                                         36.11 kB │ gzip:   9.39 kB
+.output/server/_libs/supabase__supabase-js.mjs                            38.51 kB │ gzip:  11.35 kB
+.output/server/_tanstack-start-manifest_v-CjLDJKJV.mjs                    40.07 kB │ gzip:   5.38 kB
+.output/server/_ssr/tab-bistro--l9kzBTh.mjs                               41.07 kB │ gzip:  11.30 kB
+.output/server/_ssr/merch-CpV34PDO.mjs                                    41.38 kB │ gzip:   8.70 kB
+.output/server/_libs/h3-v2+rou3+srvx.mjs                                  41.45 kB │ gzip:  11.24 kB
+.output/server/_libs/lucide-react.mjs                                     43.64 kB │ gzip:   8.69 kB
+.output/server/_ssr/SiteFooter-C6rOFPMU.mjs                               44.72 kB │ gzip:  11.45 kB
+.output/server/_ssr/pagePhotos-Do9wHV7L.mjs                               46.30 kB │ gzip:   8.58 kB
+.output/server/_libs/@radix-ui/react-select+[...].mjs                     48.16 kB │ gzip:  10.06 kB
+.output/server/_ssr/female-travellers-R0YPR_l4.mjs                        50.42 kB │ gzip:  11.51 kB
+.output/server/_libs/supabase__phoenix.mjs                                50.52 kB │ gzip:  12.75 kB
+.output/server/_ssr/IntelligentSearchOverlay-FXTpKiSM.mjs                 50.66 kB │ gzip:  14.37 kB
+.output/server/_libs/sonner.mjs                                           53.61 kB │ gzip:  12.09 kB
+.output/server/_ssr/experience-by-xtsy-BUvp6Vnp.mjs                       60.47 kB │ gzip:  15.42 kB
+.output/server/_ssr/routes-BjlZuRdo.mjs                                   67.15 kB │ gzip:  17.11 kB
+.output/server/_slug-DkPU3I_1.mjs                                         72.85 kB │ gzip:  16.08 kB
+.output/server/_ssr/server-B-4we-yv.mjs                                   74.22 kB │ gzip:  19.14 kB
+.output/server/_libs/@radix-ui/react-dialog+[...].mjs                     76.89 kB │ gzip:  17.95 kB
+.output/server/_libs/supabase__realtime-js.mjs                            83.23 kB │ gzip:  21.49 kB
+.output/server/_libs/tailwind-merge.mjs                                   88.90 kB │ gzip:  15.69 kB
+.output/server/_libs/date-fns.mjs                                        103.52 kB │ gzip:  18.46 kB
+.output/server/_ssr/answer.server-Ut6EUpX9.mjs                           110.97 kB │ gzip:  38.29 kB
+.output/server/_libs/supabase__postgrest-js.mjs                          112.03 kB │ gzip:  23.69 kB
+.output/server/_libs/@supabase/storage-js+[...].mjs                      127.69 kB │ gzip:  24.09 kB
+.output/server/_libs/react-day-picker.mjs                                133.56 kB │ gzip:  26.47 kB
+.output/server/_libs/tanstack__query-core.mjs                            136.61 kB │ gzip:  32.59 kB
+.output/server/_libs/zod.mjs                                             156.37 kB │ gzip:  35.64 kB
+.output/server/_ssr/HomeReviews-CcOt2sw6.mjs                             184.95 kB │ gzip:  59.74 kB
+.output/server/_ssr/travelData-CkegCK3j.mjs                              199.61 kB │ gzip:  53.00 kB
+.output/server/_libs/supabase__auth-js.mjs                               321.30 kB │ gzip:  65.29 kB
+.output/server/_libs/framer-motion.mjs                                   347.09 kB │ gzip:  92.17 kB
+.output/server/_ssr/router-3byTebRN.mjs                                  379.35 kB │ gzip: 104.92 kB
+.output/server/_libs/@tanstack/react-router+[...].mjs                    805.72 kB │ gzip: 171.94 kB
+.output/server/index.mjs                                                 888.98 kB │ gzip: 159.17 kB
+.output/server/_ssr/ssr.mjs                                            2,147.91 kB │ gzip: 526.07 kB
+
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/index.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/index.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/CatchBoundary.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/CatchBoundary.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/useRouter.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/useRouter.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/useMatch.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/useMatch.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/useRouterState.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/useRouterState.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/ClientOnly.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/ClientOnly.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/utils.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/utils.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/Match.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/Match.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/link.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/link.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/Matches.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/Matches.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/useNavigate.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/useNavigate.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/RouterProvider.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/RouterProvider.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/useLocation.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/useLocation.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/HeadContent.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/HeadContent.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/useBlocker.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/useBlocker.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/Asset.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/Asset.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/matchContext.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/matchContext.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/Transitioner.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/Transitioner.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-switch/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-switch/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/nonRouteComponentContext.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/nonRouteComponentContext.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-router/dist/esm/routerContext.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-router/dist/esm/routerContext.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-tooltip/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-tooltip/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-primitive/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-primitive/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useSuspenseQuery.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/sonner/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/sonner/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m 'use client';
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useQueries.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useQueries.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useSuspenseQueries.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-toast/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-toast/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useQuery.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useQuery.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/HydrationBoundary.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/HydrationBoundary.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useIsFetching.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useIsFetching.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/IsRestoringProvider.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/IsRestoringProvider.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useMutationState.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useMutationState.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useMutation.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useMutation.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/QueryErrorResetBoundary.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/QueryErrorResetBoundary.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useSuspenseInfiniteQuery.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useInfiniteQuery.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useInfiniteQuery.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/next-themes/dist/index.mjs" may not be preserved when bundling.
+ - module level directive may not be preserved in node_modules/next-themes/dist/index.mjs at 0..13
+ [38;5;240m │[0m 
+ [38;5;240m │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-select/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-select/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-visually-hidden/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-visually-hidden/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-portal/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-portal/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-presence/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-presence/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-popper/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-popper/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-dismissable-layer/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-focus-scope/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-focus-scope/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/errorBoundaryUtils.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/errorBoundaryUtils.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@tanstack/react-query/build/modern/useBaseQuery.js" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@tanstack/react-query/build/modern/useBaseQuery.js:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-dialog/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-dialog/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-velocity.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-velocity.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-time.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-time.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-spring.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-spring.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-will-change/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-will-change/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-label/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-label/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/reduced-motion/use-reduced-motion.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/reduced-motion/use-reduced-motion.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-transform.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-transform.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/animation/hooks/use-animate-style.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/animation/hooks/use-animate-style.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-scroll.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-scroll.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-motion-value.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-motion-value.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/reduced-motion/use-reduced-motion-config.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/reduced-motion/use-reduced-motion-config.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/AnimatePresence/use-presence-data.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/AnimatePresence/use-presence-data.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/AnimatePresence/PresenceChild.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/AnimatePresence/PresenceChild.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/motion/utils/use-visual-state.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/motion/utils/use-visual-state.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-motion-value-event.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-motion-value-event.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/LayoutGroup/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/LayoutGroup/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-collection/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-collection/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/animation/hooks/use-animate.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/animation/hooks/use-animate.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/LayoutGroupContext.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/LayoutGroupContext.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/dom/features-animation.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/dom/features-animation.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-isomorphic-effect.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-isomorphic-effect.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/AnimatePresence/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/AnimatePresence/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/LazyMotion/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/LazyMotion/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-unmount-effect.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-unmount-effect.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-follow-value.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-follow-value.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/MotionConfig/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/MotionConfig/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/dom/features-max.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/dom/features-max.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-inverted-scale.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-inverted-scale.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/DeprecatedLayoutGroupContext.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/DeprecatedLayoutGroupContext.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-page-in-view.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-page-in-view.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-animation-frame.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-animation-frame.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/PresenceContext.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/PresenceContext.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-cycle.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-cycle.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/SwitchLayoutGroupContext.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/SwitchLayoutGroupContext.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/animation/hooks/use-animation.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/animation/hooks/use-animation.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/MotionContext/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/MotionContext/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-in-view.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-in-view.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/AnimatePresence/PopChild.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/AnimatePresence/PopChild.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/animation/hooks/use-animated-state.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/animation/hooks/use-animated-state.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-instant-transition.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-instant-transition.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/dom/features-min.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/dom/features-min.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/events/use-dom-event.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/events/use-dom-event.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/AnimateSharedLayout.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/AnimateSharedLayout.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/MotionConfigContext.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/MotionConfigContext.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-popover/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-popover/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-focus-guards/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-focus-guards/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/AnimatePresence/use-presence.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/AnimatePresence/use-presence.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-motion-template.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-motion-template.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-force-update.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-force-update.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-direction/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-direction/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/@radix-ui/react-arrow/dist/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/@radix-ui/react-arrow/dist/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-computed.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-computed.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/value/use-combine-values.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/value/use-combine-values.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-constant.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-constant.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/Reorder/Item.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/Reorder/Item.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/components/Reorder/Group.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/components/Reorder/Group.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/utils/use-is-mounted.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/utils/use-is-mounted.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/LazyContext.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/LazyContext.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/motion/index.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/motion/index.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/ReorderContext.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/ReorderContext.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/motion/features/layout/MeasureLayout.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/motion/features/layout/MeasureLayout.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/context/MotionContext/create.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/context/MotionContext/create.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/motion/utils/use-visual-element.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/motion/utils/use-visual-element.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/dom/use-render.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/dom/use-render.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/svg/use-svg-visual-state.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/svg/use-svg-visual-state.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/html/use-html-visual-state.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/html/use-html-visual-state.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/motion/utils/use-motion-ref.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/motion/utils/use-motion-ref.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/svg/use-props.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/svg/use-props.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[33m[33m[MODULE_LEVEL_DIRECTIVE] [0mThe semantics of the module level directive "use client" in "node_modules/framer-motion/dist/es/render/html/use-props.mjs" may not be preserved when bundling.
+   [38;5;246m╭[0m[38;5;246m─[0m[38;5;246m[[0m node_modules/framer-motion/dist/es/render/html/use-props.mjs:1:1 [38;5;246m][0m
+   [38;5;246m│[0m
+ [38;5;246m1 │[0m "use client";
+ [38;5;240m  │[0m ──────┬──────  
+ [38;5;240m  │[0m       ╰──────── module level directive may not be preserved
+ [38;5;240m  │[0m 
+ [38;5;240m  │[0m [38;5;115mHelp[0m: For more information, see https://rolldown.rs/in-depth/directives#other-directives
+[38;5;246m───╯[0m
+[39m
+[32m✓ built in 1.95s[39m
+[info] Generated [36m.output/nitro.json[39m
+[success] [nitro] You can preview this build using `npx vite preview`
