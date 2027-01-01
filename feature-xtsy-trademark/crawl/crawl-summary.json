@@ -1,16 +1,16 @@
 {
  "site": "http://localhost:4174",
- "crawled": 508,
- "ok": 507,
+ "crawled": 510,
+ "ok": 508,
  "sitemapUrls": 501,
- "broken": 0,
+ "broken": 1,
  "internalRedirects": 1,
  "orphans": 0,
  "depthHistogram": {
   "0": 1,
-  "1": 63,
-  "2": 175,
-  "3": 268
+  "1": 64,
+  "2": 178,
+  "3": 265
  },
  "deepPages": [],
  "unreachableFromHome": 0,
@@ -65,6 +65,7 @@
   "/about/merch",
   "/tours/destination-wedding-meghalaya",
   "/stays",
+  "/gallery",
   "/guides/meghalaya-festivals",
   "/about",
   "/about/faq",
@@ -74,7 +75,16 @@
   "/about/privacy-policy",
   "/about/terms-of-service"
  ],
- "brokenList": [],
+ "brokenList": [
+  {
+   "url": "/guides/gallery",
+   "status": 404,
+   "from": [
+    "/guides"
+   ],
+   "fromCount": 1
+  }
+ ],
  "redirectList": [
   {
    "url": "/destinations/manipur/loktak",
