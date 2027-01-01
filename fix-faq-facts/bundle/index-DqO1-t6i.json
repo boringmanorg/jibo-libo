@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-B_7cx-HB.js",
-      "totalBytes": 429630,
-      "mappedBytes": 411670,
-      "unmappedBytes": 17870,
+      "bundleName": ".output/public/assets/index-DqO1-t6i.js",
+      "totalBytes": 428267,
+      "mappedBytes": 409957,
+      "unmappedBytes": 18220,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 14515
+          "size": 14032
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -293,14 +293,17 @@
         "../../../src/components/consent/ConsentModal.tsx": {
           "size": 4658
         },
+        "../../../src/components/v2/RealPhotoHost.tsx": {
+          "size": 954
+        },
         "../../../src/components/DeferredFloatingWhatsApp.tsx": {
-          "size": 657
+          "size": 662
         },
         "../../../src/booking/zimmerstackBooking.ts": {
           "size": 1613
         },
         "../../../src/components/BookingPolicyGate.tsx": {
-          "size": 1071
+          "size": 1069
         },
         "../../../src/data/seoGoneSlugs.ts": {
           "size": 79
@@ -363,13 +366,13 @@
           "size": 486
         },
         "../../../src/components/debug/OptionalConsentDebugPanel.tsx": {
-          "size": 554
+          "size": 555
         },
         "../../../src/hooks/useSheetDoorbell.ts": {
           "size": 76
         },
         "../../../src/routes/__root.tsx": {
-          "size": 10496
+          "size": 10515
         },
         "../../../src/lib/seo/contentUpdated.ts": {
           "size": 20
@@ -392,6 +395,15 @@
         "../../../src/routes/index.tsx": {
           "size": 690
         },
+        "../../../src/lib/seo/pageEntitySchema.ts": {
+          "size": 1117
+        },
+        "../../../src/data/photoAlbums.ts": {
+          "size": 3657
+        },
+        "../../../src/routes/(company)/gallery.tsx": {
+          "size": 590
+        },
         "../../../src/routes/(company)/about.index.tsx": {
           "size": 368
         },
@@ -407,11 +419,8 @@
         "../../../src/routes/(company)/about/faq.tsx": {
           "size": 451
         },
-        "../../../src/lib/seo/pageEntitySchema.ts": {
-          "size": 1117
-        },
         "../../../src/routes/(company)/about/merch.tsx": {
-          "size": 657
+          "size": 653
         },
         "../../../src/routes/(company)/about/pricing-cancellation-policy.tsx": {
           "size": 607
@@ -447,7 +456,7 @@
           "size": 330
         },
         "../../../src/routes/(guides)/guides/index.tsx": {
-          "size": 1011
+          "size": 1021
         },
         "../../../src/routes/(guides)/guides/$slug.tsx": {
           "size": 560
@@ -536,9 +545,6 @@
         "../../../src/routes/(stays)/stays/campsite-dawki.tsx": {
           "size": 804
         },
-        "../../../src/data/cherrapunjiHomestay.ts": {
-          "size": 6562
-        },
         "../../../src/routes/(stays)/stays/cherrapunji-homestay.tsx": {
           "size": 1259
         },
@@ -597,7 +603,7 @@
           "size": 449
         },
         "../../../src/routes/(tours)/tours/$slug.tsx": {
-          "size": 611
+          "size": 613
         },
         "../../../src/routes/(tours)/tours/3-day-meghalaya-itinerary.tsx": {
           "size": 630
@@ -690,7 +696,7 @@
           "size": 1424
         },
         "../../../src/routeTree.gen.ts": {
-          "size": 10893
+          "size": 10993
         },
         "../../../src/router.tsx": {
           "size": 624
@@ -711,7 +717,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 17870
+          "size": 18220
         },
         "[EOLs]": {
           "size": 90

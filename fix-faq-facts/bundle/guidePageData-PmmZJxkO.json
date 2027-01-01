@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-DZ5eQ1gZ.js",
-      "totalBytes": 1193102,
-      "mappedBytes": 1193102,
+      "bundleName": ".output/public/assets/guidePageData-PmmZJxkO.js",
+      "totalBytes": 1193388,
+      "mappedBytes": 1193388,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1709
+          "size": 1755
         },
         "../../../src/data/guideScenes.ts": {
           "size": 4212
@@ -39,13 +39,13 @@
           "size": 26763
         },
         "../../../src/data/newShillong.ts": {
-          "size": 26358
+          "size": 26369
         },
         "../../../src/data/nepalBhutan.ts": {
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 82679
+          "size": 82677
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 55984
@@ -54,13 +54,13 @@
           "size": 39969
         },
         "../../../src/data/seoLastMinutePages.ts": {
-          "size": 11957
+          "size": 11955
         },
         "../../../src/data/destinationGeography.ts": {
           "size": 6151
         },
         "../../../src/data/seoPageFactory.ts": {
-          "size": 37260
+          "size": 37259
         },
         "../../../scripts/generate-seo-slugs.ts": {
           "size": 6325
@@ -123,13 +123,13 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 129664
+          "size": 129658
         },
         "../../../src/data/staticPageDirectory.ts": {
-          "size": 14740
+          "size": 14989
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
-          "size": 11512
+          "size": 11511
         },
         "../../../src/data/seoLinkingWheel.ts": {
           "size": 4781
@@ -138,7 +138,7 @@
           "size": 12358
         },
         "../../../src/lib/seo/guidePageData.ts": {
-          "size": 2442
+          "size": 2434
         },
         "[sourceMappingURL]": {
           "size": 0

@@ -10,11 +10,11 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 21234
+   "bytes": 21155
   },
   "/llms-full.txt": {
    "status": 200,
-   "bytes": 25831
+   "bytes": 25752
   }
  },
  "info": {
@@ -22,8 +22,8 @@
    "12p": 126
   },
   "info:check-out time seen": {
-   "10p": 1,
    "11a": 75,
+   "10p": 1,
    "12p": 1
   }
  },
@@ -74,7 +74,7 @@
    "pages": 3,
    "examples": [
     "/tours/xtsy-rentals — 83",
-    "/about/xtsy-facts — 140",
+    "/about/xtsy-facts — 144",
     "/stays/best-hostel-in-shillong — 112"
    ]
   },
@@ -89,8 +89,8 @@
   "seo:description > 160 chars": {
    "pages": 2,
    "examples": [
-    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…",
-    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
+    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
+    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    ]
   },
   "contact:email": {
