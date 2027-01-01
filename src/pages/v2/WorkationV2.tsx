@@ -2,6 +2,7 @@
  * /stays/workation — Workation (redesign). Plan prices are the same as the
  * previous page (₹5,400 / ₹22,999 / ₹64,999).
  */
+import { longStayAnswer } from '@/data/publicRates';
 import { HostelPhotos } from '@/components/v2/HostelPhotos';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import SEOHead from '@/components/SEOHead';
@@ -22,6 +23,7 @@ const FAQS = [
   { q: 'What is the internet like?', a: 'Stable business internet across the property. Power backup covers the restaurant area only, so work from TAB Bistro during a power cut.' },
   { q: 'How’s the weather for working?', a: 'Around 15–25°C most of the year. Monsoon (June–September) brings heavy rain, but the workspaces are covered and powered.' },
   { q: 'Does food delivery work there?', a: 'Swiggy and Zomato deliver, and TAB Bistro by XTSY is on site for meals and coffee.' },
+  { q: 'Can I stay long without a workation plan?', a: longStayAnswer() },
   { q: 'Can I explore on weekends?', a: 'Yes. The XTSY desk plans weekend trips to Cherrapunji, Dawki and Mawlynnong, and your things stay safe at the hostel.' },
 ];
 

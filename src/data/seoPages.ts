@@ -1,5 +1,5 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
-import { longStayAnswer, longStayList } from './publicRates';
+import { LONG_STAY_OFFER, longStayAnswer, longStayList } from './publicRates';
 import { coupleLine, couplePrice, MIN_GUESTS, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
@@ -274,9 +274,9 @@ const hostelPages: SEOPageData[] = [
     ['solo travel hostel shillong', 'solo traveler shillong', 'shillong solo trip', 'solo backpacking meghalaya']
   ),
 
-  hostel('long-stay-hostel-shillong', 'Long Stay Hostel Shillong — Weekly & Monthly | XTSY', 'Long-term hostel stay in Shillong by the week or month, at the nightly rate. Stable business internet, coworking space. Ideal for remote workers & digital nomads.', 'Long Stay Hostel in Shillong — Weekly & Monthly Rates', 'XTSY offers special long-stay packages for digital nomads, remote workers, and travelers who want to experience Shillong beyond a weekend trip. Weekly and monthly stays are charged at the nightly rate, without meals.',
+  hostel('long-stay-hostel-shillong', 'Long Stay Hostel Shillong — Weekly & Monthly | XTSY', 'Long-term hostel stay in Shillong by the week or month, with 5% off most rooms. Stable business internet, coworking space. Ideal for remote workers & digital nomads.', 'Long Stay Hostel in Shillong — Weekly & Monthly Rates', 'XTSY offers special long-stay packages for digital nomads, remote workers, and travelers who want to experience Shillong beyond a weekend trip. Weekly and monthly stays get 5% off every room type except the 8-bed mixed dorm, without meals.',
     [
-      { heading: 'Long Stay Packages', content: 'Long stays are charged at the nightly rate for every night, stay only, without meals:', listItems: [...longStayList(7).map((t) => `7 nights: ${t}`), ...longStayList(30).map((t) => `30 nights: ${t}`), 'Includes: WiFi and paid laundry', 'Coworking-friendly common areas', 'Extend by the night at the nightly rate, if the room is free'] },
+      { heading: 'Long Stay Packages', content: `${LONG_STAY_OFFER} Prices are for the stay only, without meals:`, listItems: [...longStayList(7).map((t) => `7 nights: ${t}`), ...longStayList(30).map((t) => `30 nights: ${t}`), 'Includes: WiFi and paid laundry', 'Coworking-friendly common areas', 'Extend by the night at the nightly rate, if the room is free'] },
       { heading: 'Why Stay Long in Shillong', content: 'Shillong\'s pleasant climate, affordable living costs, and stunning surroundings make it ideal for remote work. XTSY provides stable business internet, quiet workspaces, and a community of like-minded travelers.' },
     ],
     [
