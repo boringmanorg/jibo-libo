@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link, useLocation } from '@/lib/router-compat';
@@ -157,7 +158,7 @@ const CategoryV2 = () => {
           <section className={`${PAD} grid gap-8 pb-16 lg:grid-cols-2`}>
             {category.seoContent.map(({ heading, body }) => (
               <article key={heading} className="xt-reveal flex flex-col gap-3 rounded-3xl bg-white p-8">
-                <h2 className="xt-display m-0 text-[34px] leading-none">{heading}</h2>
+                <h2 className="xt-display m-0 text-[34px] leading-none">{tm(heading)}</h2>
                 <p className="m-0 text-[16px] leading-relaxed text-xt-mute">{body}</p>
               </article>
             ))}
@@ -169,7 +170,7 @@ const CategoryV2 = () => {
           <div className="flex flex-col gap-3 lg:col-span-8">
             {faqs.map(({ q, a }) => (
               <div key={q} className="xt-reveal rounded-[18px] bg-white p-6">
-                <h3 className="m-0 text-[17px] font-extrabold">{q}</h3>
+                <h3 className="m-0 text-[17px] font-extrabold">{tm(q)}</h3>
                 <p className="m-0 mt-2 text-[15px] leading-relaxed text-xt-mute">{a}</p>
               </div>
             ))}

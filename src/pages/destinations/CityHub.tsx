@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
@@ -69,7 +70,7 @@ const CityHub = () => {
                 {nearby.map(item => (
                   <li key={item.label}>
                     <Link to={item.href} className="block h-full border border-border bg-card p-5 hover:bg-muted transition-colors">
-                      <h3 className="font-semibold mb-2">{item.label}</h3>
+                      <h3 className="font-semibold mb-2">{tm(item.label)}</h3>
                       <p className="text-sm text-muted-foreground">{item.detail}</p>
                     </Link>
                   </li>
@@ -110,7 +111,7 @@ const CityHub = () => {
                   ...(guide.note ? [{ h: `Good to know about ${short}`, t: guide.note }] : []),
                 ].map((x) => (
                   <div key={x.h}>
-                    <h3 className="font-semibold mb-1.5">{x.h}</h3>
+                    <h3 className="font-semibold mb-1.5">{tm(x.h)}</h3>
                     <p className="text-muted-foreground">{x.t}</p>
                   </div>
                 ))}
@@ -123,7 +124,7 @@ const CityHub = () => {
               <h2 id="city-see" className="text-2xl font-semibold mb-5">Things to see and do in {short}</h2>
               <ul className="flex flex-col gap-4 list-none p-0">
                 {guide.seeAndDo.map((x) => (
-                  <li key={x.name}><h3 className="font-semibold mb-1">{x.name}</h3><p className="text-muted-foreground m-0">{x.detail}</p></li>
+                  <li key={x.name}><h3 className="font-semibold mb-1">{tm(x.name)}</h3><p className="text-muted-foreground m-0">{x.detail}</p></li>
                 ))}
               </ul>
             </section>
@@ -134,7 +135,7 @@ const CityHub = () => {
             <div className="flex flex-col gap-5">
               {[...(guide?.faqs ?? []), ...cityFaqs(state.slug, state.name, city.name)].map((f) => (
                 <div key={f.q}>
-                  <h3 className="font-semibold mb-1.5">{f.q}</h3>
+                  <h3 className="font-semibold mb-1.5">{tm(f.q)}</h3>
                   <p className="text-muted-foreground">{f.a}</p>
                 </div>
               ))}

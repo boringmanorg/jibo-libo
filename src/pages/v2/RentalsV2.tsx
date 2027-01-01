@@ -1,6 +1,7 @@
 /**
  * /tours/xtsy-rentals — car & bike rentals from Shillong. Fleet and rates: src/data/rentalFleet.ts.
  */
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { useState } from 'react';
 import { Helmet } from '@/lib/seo/helmet';
@@ -111,7 +112,7 @@ export default function RentalsV2() {
                 )}
                 {v.badge && <span className="absolute right-5 top-5 z-10 rounded-full bg-xt-blush px-3 py-1 text-[12px] font-extrabold text-xt-crimson-dark">{v.badge}</span>}
                 <span className="text-[13px] font-extrabold uppercase tracking-wider text-xt-mute">{v.tag}</span>
-                <h3 className="m-0 text-[24px] font-extrabold leading-tight">{v.name}</h3>
+                <h3 className="m-0 text-[24px] font-extrabold leading-tight">{tm(v.name)}</h3>
                 <div className="flex flex-wrap gap-1.5">{v.specs.map((s) => <span key={s} className="rounded-full bg-xt-sand px-3 py-1 text-[13px] font-bold">{s}</span>)}</div>
                 <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-3">
                   {v.price ? (

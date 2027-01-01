@@ -65,3 +65,4 @@
 - The southern tours in southRates.ts are worked out from the owner's rates (cab ₹4,500 a day, rooms as in Shillong, houseboat ₹12,000 to ₹28,000 a night for two without meals, plus tolls, and 15% more on the car fare when a tour starts and ends in different states). Driving on every tour with a driver is 8 AM to 8 PM; the wording lives in drivingHours.ts.
 
 - xtsy.one does not name or link the POS website (posbyxtsy.club), hidden company data and llms files included (owner, 28 Dec 2026).
+- Trademark (owner, 1 Jan 2027): XTSY carries ™ in logos, names and headings on screen through `tm()` in `src/lib/tm.ts`; never in search titles, structured data, addresses, handles, guests' own words or the legal name. Only ™ while the applications are pending.

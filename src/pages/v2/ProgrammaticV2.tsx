@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PaintedCover } from '@/components/v2/PaintedCover';
 import { GUIDE_COVER_SIZES } from '@/components/v2/SceneArt';
 import { guidePath } from '@/lib/guidePath';
@@ -84,7 +85,7 @@ export default function ProgrammaticV2() {
         <header className={`${PAD} grid items-end gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
           <div className={`flex flex-col gap-4 lg:col-span-7`}>
             <div className="xt-eyebrow text-[14px]">{label} · Updated {updated}</div>
-            <h1 className="xt-display m-0 text-[44px] leading-[0.92] sm:text-[68px]">{page.h1}</h1>
+            <h1 className="xt-display m-0 text-[44px] leading-[0.92] sm:text-[68px]">{tm(page.h1)}</h1>
             {/* Answer first: a short paragraph right under the H1 that answer engines can quote. */}
             <p data-quick-answer className="m-0 max-w-[720px] text-[18px] leading-relaxed text-xt-ink">{answer}</p>
             <div className="flex flex-wrap gap-2">
@@ -124,7 +125,7 @@ export default function ProgrammaticV2() {
           <div className="flex min-w-0 flex-col gap-9 lg:col-span-8">
             {page.sections.map((s) => (
               <section key={s.heading} className="flex flex-col gap-3">
-                <h2 className="xt-display m-0 text-[32px] leading-none sm:text-[40px]">{s.heading}</h2>
+                <h2 className="xt-display m-0 text-[32px] leading-none sm:text-[40px]">{tm(s.heading)}</h2>
                 <p className="m-0 text-[17px] leading-[1.75] text-xt-ink/90">{s.content}</p>
                 {s.listItems && s.listItems.length > 0 && (
                   <ul className="m-0 grid list-none gap-2 p-0 sm:grid-cols-2">
@@ -164,7 +165,7 @@ export default function ProgrammaticV2() {
             <section aria-label="About the author" className="flex gap-4 rounded-[20px] bg-white p-6">
               <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-xt-crimson font-display text-[20px] text-white" aria-hidden="true">X</span>
               <div className="flex flex-col gap-1 text-[14px] text-xt-mute">
-                <span className="font-extrabold text-xt-ink">Written by the XTSY travel team, New Shillong Township</span>
+                <span className="font-extrabold text-xt-ink">Written by the XTSY™ travel team, New Shillong Township</span>
                 <span>{page.authorNote ? <>{page.authorNote} Last reviewed {updated}.</> : discovery
                   ? <>We run XTSY Travellers Hostel and plan trips in Northeast India, Nepal, Bhutan, Kerala and Tamil Nadu. Seasonal advice here is our editorial view; check weather, park and road status before you travel. Sources are listed on the page. Last reviewed {updated}.</>
                   : <>We run XTSY Travellers Hostel and plan Northeast India trips every day. Prices on this page come from our live booking engine; drive times are checked against our own trips. Last reviewed {updated}.</>}</span>
@@ -176,7 +177,7 @@ export default function ProgrammaticV2() {
             <div className="sticky top-28 flex flex-col gap-4">
               <div className="flex flex-col gap-3 rounded-[24px] bg-xt-ink p-6 text-xt-paper">
                 <span className="xt-eyebrow text-[13px] text-[#F7C9D1]!">Where to stay</span>
-                <span className="text-[20px] font-extrabold">XTSY Travellers Hostel</span>
+                <span className="text-[20px] font-extrabold">XTSY™ Travellers Hostel</span>
                 <span className="text-[14px] leading-relaxed text-xt-fog">New Shillong Township, near IIM & NIFT Shillong. Dorms from {inr(lowestDormPrice())}, women-only dorm, King Room {inr(roomPrice('king-double-room').now)}, Experience by XTSY glass suite. TAB Bistro on site.</span>
                 <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Check availability</Link>
                 <Link to="/stays/best-hostel-in-shillong" className="text-center text-[13px] font-bold text-xt-fog underline">Why guests pick XTSY</Link>
@@ -212,7 +213,7 @@ export default function ProgrammaticV2() {
             .filter((g) => g.items.length)
             .map((g) => (
               <div key={g.t} className="flex flex-col gap-3">
-                <h2 className="m-0 text-[18px] font-extrabold">{g.t}</h2>
+                <h2 className="m-0 text-[18px] font-extrabold">{tm(g.t)}</h2>
                 <div className="flex flex-wrap gap-2">
                   {g.items.map((l) => <Link key={l.to} to={l.to} className="rounded-full border-[1.5px] border-xt-stone px-4 py-2 text-[14px] font-bold text-xt-ink hover:text-xt-crimson">{l.label}</Link>)}
                 </div>

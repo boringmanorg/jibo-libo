@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -76,7 +77,7 @@ const BlogBestTimeToVisit = () => (
               <div className="flex items-center gap-3">
                 <item.icon className="h-6 w-6 text-primary" />
                 <div>
-                  <h3 className="text-lg font-bold text-foreground">{item.season}</h3>
+                  <h3 className="text-lg font-bold text-foreground">{tm(item.season)}</h3>
                   <p className="text-sm text-muted-foreground">{item.title} · {item.temp}</p>
                 </div>
               </div>

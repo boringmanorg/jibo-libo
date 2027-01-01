@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { CAMP, CAMP_PHOTOS, CAMP_PLANS } from '@/data/shnonpedengCamp';
 import { Btn } from './blocks';
 import { Photo, waLink } from './primitives';
@@ -9,7 +10,7 @@ export function ShnonpedengStayCard({ dark = false }: { dark?: boolean }) {
       <Photo src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? CAMP.name} className="h-44 shrink-0 sm:h-48" sizes="(max-width: 768px) 100vw, 50vw" />
       <div className="flex flex-1 flex-col gap-3 p-5">
         <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Riverside camping · franchise partner</span>
-        <h3 className="m-0 text-[22px] font-extrabold leading-tight">{CAMP.name}</h3>
+        <h3 className="m-0 text-[22px] font-extrabold leading-tight">{tm(CAMP.name)}</h3>
         <p className={`m-0 text-[15px] leading-relaxed ${dark ? 'text-xt-paper/80' : 'text-xt-mute'}`}>Tents beside the Umngot at Shnonpedeng, with an evening bonfire. Run by our partner; meals on request.</p>
         <div className="grid gap-2 rounded-2xl bg-xt-cream p-3 text-xt-ink">
           {[CAMP_PLANS.bed, CAMP_PLANS.tent].map((plan) => (

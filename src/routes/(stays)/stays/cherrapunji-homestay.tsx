@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { createFileRoute } from '@tanstack/react-router';
 import { Breadcrumbs, Btn, PageShell, PAD, Section, H2, FaqList } from '@/components/v2/blocks';
@@ -44,7 +45,7 @@ function CherrapunjiRooms() {
       <section className={`${PAD} grid gap-8 py-10 lg:grid-cols-2`}>
         <div className="flex min-w-0 flex-col gap-4">
           <span className="xt-eyebrow text-xt-crimson">Cherrapunji homestay · See the rooms</span>
-          <h1 className="xt-display m-0 text-[48px] leading-none sm:text-[64px]">{STAY.name}</h1>
+          <h1 className="xt-display m-0 text-[48px] leading-none sm:text-[64px]">{tm(STAY.name)}</h1>
           <p className="m-0 text-[17px] leading-relaxed text-xt-mute">{STAY.location}. A wood-panelled room for {STAY.guests}, with a double bed and space to unwind.</p>
           <div className="grid gap-3 rounded-2xl bg-white p-5">
             {STAY.plans.map((plan) => <div key={plan.name} className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-bold">{plan.name}</span><span className="text-[22px] font-extrabold text-xt-crimson">{inr(plan.price)} <span className="text-[14px] font-semibold text-xt-mute">/ night · {STAY.guests} guests</span></span></div>)}

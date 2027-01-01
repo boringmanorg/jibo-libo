@@ -2,6 +2,7 @@
  * /guides — every live Shillong, Meghalaya and Northeast guide on one crawlable page,
  * grouped by topic. Linked from the footer so no guide is more than two clicks from home.
  */
+import { tm } from '@/lib/tm';
 import { guidePath } from '@/lib/guidePath';
 import { Link } from '@/lib/router-compat';
 import { getRouteApi } from '@tanstack/react-router';
@@ -81,7 +82,7 @@ export default function GuidesDirectoryV2() {
         {shown.map((g) => (
           <section key={g.label} id={idOf(g.label)} aria-labelledby={`h-${idOf(g.label)}`} className="scroll-mt-24">
             <div className="mb-5 flex flex-wrap items-baseline justify-between gap-3 border-b border-xt-line pb-3">
-              <h2 id={`h-${idOf(g.label)}`} className="m-0 text-[26px] font-extrabold text-xt-ink sm:text-[32px]">{g.label}</h2>
+              <h2 id={`h-${idOf(g.label)}`} className="m-0 text-[26px] font-extrabold text-xt-ink sm:text-[32px]">{tm(g.label)}</h2>
               {g.hub && <Link to={g.hub} className="text-[15px] font-extrabold text-xt-crimson hover:underline">Start here →</Link>}
             </div>
             <ul className="m-0 grid list-none gap-x-8 gap-y-0 p-0 md:grid-cols-2">

@@ -168,7 +168,7 @@ export const PricingCancellationPolicy: React.FC = () => {
             <section>
               <h2 className="text-2xl font-semibold mb-4 text-foreground flex items-center gap-2">
                 <Shield className="h-6 w-6 text-blue-500" />
-                6. Property-Initiated Changes (XTSY)
+                6. Property-Initiated Changes (XTSY™)
               </h2>
               
               <div className="bg-blue-500/10 border border-blue-500/30 rounded-lg p-5">

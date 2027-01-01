@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
@@ -40,7 +41,7 @@ const BlogBudgetTrip = () => (
               <div className="flex items-center gap-3">
                 <item.icon className="h-6 w-6 text-primary" />
                 <div>
-                  <h2 className="font-bold text-foreground">{item.title}</h2>
+                  <h2 className="font-bold text-foreground">{tm(item.title)}</h2>
                   <p className="text-sm text-primary font-medium">{item.cost}</p>
                 </div>
               </div>
@@ -75,7 +76,7 @@ const BlogBudgetTrip = () => (
         />
 
         <section className="mt-10 bg-primary/10 rounded-2xl p-8 text-center">
-          <h2 className="text-xl font-bold text-foreground">Stay at XTSY Travellers Hostel</h2>
+          <h2 className="text-xl font-bold text-foreground">Stay at XTSY™ Travellers Hostel</h2>
           <p className="mt-2 text-sm text-muted-foreground">Dorms from ₹450/night (room only). WiFi and the common room included.</p>
           <Link to={BOOKING_URL} className="mt-4 inline-block px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium">Book Now</Link>
         </section>

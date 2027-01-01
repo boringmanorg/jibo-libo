@@ -2,6 +2,7 @@
  * Homepage sections below the hero (v2). All prices come from the booking
  * engine / package catalogue. Rooms show their real photos; every other card is illustrated (owner, 31 Dec 2026).
  */
+import { tm } from '@/lib/tm';
 import { ShnonpedengStayCard } from '../ShnonpedengStayCard';
 import { CherrapunjiStayCard } from '../CherrapunjiStayCard';
 import { Btn } from '../blocks';
@@ -26,7 +27,7 @@ export function LastMinuteBar() {
   return (
     <Link to={BOOKING_URL} className="flex h-[60px] items-center justify-center gap-3 overflow-hidden bg-xt-blush px-4 text-center text-[13px] font-bold leading-snug text-xt-crimson-dark hover:text-xt-crimson sm:h-12 sm:text-[15px]">
       <LiveDot />
-      Last-minute stay tonight? Check availability for dorms, private rooms and Experience by XTSY →
+      Last-minute stay tonight? Check availability for dorms, private rooms and Experience by XTSY™ →
     </Link>
   );
 }
@@ -108,7 +109,7 @@ export function Stays() {
               </span>
             </Photo>
             <div className="flex items-baseline justify-between gap-2 px-1">
-              <h3 className="m-0 text-[19px] font-extrabold">{s.title}</h3>
+              <h3 className="m-0 text-[19px] font-extrabold">{tm(s.title)}</h3>
               <span className="whitespace-nowrap text-[15px] font-extrabold text-xt-crimson">{s.price}</span>
             </div>
             <p className="m-0 px-1 text-[15px] leading-normal text-xt-mute">{s.text}</p>
@@ -182,7 +183,7 @@ export function PrimeRail() {
     <section className="flex flex-col gap-9 overflow-hidden bg-xt-ink py-20 text-xt-paper lg:py-[88px]">
       <div className={`${PAD} xt-reveal flex flex-col gap-4 md:flex-row md:items-end md:justify-between`}>
         <div className="flex flex-col gap-2.5">
-          <h2 className="xt-display m-0 text-[56px] leading-[0.95] sm:text-[76px]">XTSY Prime</h2>
+          <h2 className="xt-display m-0 text-[56px] leading-[0.95] sm:text-[76px]">XTSY™ Prime</h2>
         </div>
         <p className="m-0 max-w-[460px] text-[16px] leading-relaxed text-xt-fog">What sets us apart, from India’s Most Romantic Couple En-suite to stays where pets are family.</p>
       </div>
@@ -210,7 +211,7 @@ export function GlampFeature() {
     <section className={`relative grid items-center gap-12 overflow-hidden bg-xt-night py-16 text-xt-paper lg:py-20 lg:grid-cols-2 lg:gap-16 ${PAD}`}>
       <Photo afterLoad src={IMG.suite[2] ?? first(IMG.suite)} alt="Experience by XTSY, the 270° panoramic glass suite" tone="slate" className="xt-reveal aspect-[632/520] rounded-[28px]" />
       <div className="xt-reveal flex flex-col gap-5">
-        <h2 className="xt-display m-0 text-[60px] leading-[0.92] sm:text-[84px]">Experience by XTSY</h2>
+        <h2 className="xt-display m-0 text-[60px] leading-[0.92] sm:text-[84px]">Experience by XTSY™</h2>
         <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[18px]">India’s most romantic couple en-suite: a 270° panoramic glass suite in the pines of New Shillong. One suite, one couple a night.</p>
         <ul className="m-0 grid list-none grid-cols-1 gap-x-6 gap-y-3 p-0 text-[16px] font-semibold sm:grid-cols-2">
           <li>270° glass walls</li><li>Queen bed, hotel-grade linen</li><li>Private en-suite</li><li>4K QLED TV with Netflix</li>
@@ -269,7 +270,7 @@ export function ToursRow() {
             <SceneArt afterLoad name={art[p.slug] ?? 'journey'} className="aspect-[4/3]" sizes="(max-width: 767px) 92vw, 31vw" />
             <div className="flex flex-col gap-2.5 p-6">
               <span className="self-start rounded-full bg-xt-sand px-3 py-1.5 text-[13px] font-extrabold">{p.duration}</span>
-              <h3 className="m-0 text-[21px] font-extrabold leading-tight">{p.title}</h3>
+              <h3 className="m-0 text-[21px] font-extrabold leading-tight">{tm(p.title)}</h3>
               <p className="m-0 text-[15px] text-xt-mute">{p.shortDescription}</p>
               <div className="mt-1.5 flex items-center justify-between">
                 <span className="text-[18px] font-extrabold">{formatPackagePrice(p.pricePerPerson)} <span className="text-[13px] font-semibold text-xt-mute">/person{p.minGroup ? ` · min ${p.minGroup}` : ''}</span></span>

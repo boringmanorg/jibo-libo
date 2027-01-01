@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import React, { useState, useCallback } from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
@@ -234,7 +235,7 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
               {/* Package Summary Card */}
               <div className="bg-muted/50 rounded-xl p-4 border border-border space-y-2">
                 <div className="flex items-center justify-between">
-                  <h4 className="font-semibold text-foreground text-sm">{tourPackage.title}</h4>
+                  <h4 className="font-semibold text-foreground text-sm">{tm(tourPackage.title)}</h4>
                   <Badge variant="outline" className="text-xs capitalize">{tourPackage.category}</Badge>
                 </div>
                 <div className="flex items-center gap-3 text-xs text-muted-foreground">

@@ -1,6 +1,7 @@
 /**
  * /expeditions and /expeditions/$type/$route — motorbike & 4x4 route guides (redesign).
  */
+import { tm } from '@/lib/tm';
 import { PaintedCover } from '@/components/v2/PaintedCover';
 import { coverKey } from '@/data/paintedCovers';
 import { reviewedPhoto } from '@/data/tourPhotos';
@@ -60,7 +61,7 @@ export function ExpeditionsIndexV2() {
       </section>
       {EXPEDITION_TYPES.map((type, i) => (
         <Section key={type} id={i === 0 ? 'routes' : undefined} className={i % 2 ? 'bg-xt-cream' : undefined}>
-          <H2 eyebrow={`${typeLabel(type)} routes`}>{type === '4x4' ? '4x4 expeditions' : 'Motorbike expeditions'}</H2>
+          <H2 eyebrow={`${typeLabel(type)} routes`}>{tm(type === '4x4' ? '4x4 expeditions' : 'Motorbike expeditions')}</H2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {EXPEDITION_ROUTES.filter((r) => r.types.includes(type)).map((r) => <RouteCard key={r.slug} r={r} type={type} />)}
           </div>
@@ -159,7 +160,7 @@ export function ExpeditionRouteV2() {
 
       <section className={`${PAD} pb-14`}>
         <div className="xt-reveal flex flex-col gap-4 rounded-[28px] bg-xt-crimson p-8 text-white sm:p-10">
-          <h2 className="xt-display m-0 text-[44px] leading-none">Ride it with XTSY</h2>
+          <h2 className="xt-display m-0 text-[44px] leading-none">Ride it with XTSY™</h2>
           <p className="m-0 max-w-[760px] text-[16px] leading-relaxed">XTSY arranges the vehicle, permits, fuel planning, backup contacts and your stay in New Shillong for this route. Beds at XTSY Travellers Hostel start at {inr(lowestDormPrice())} per person per night between legs. {PARTNER_NOTE}</p>
           <div className="flex flex-wrap gap-3">
             <Btn to={BOOKING_URL} kind="light">Check availability</Btn>

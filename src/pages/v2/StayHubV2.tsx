@@ -3,6 +3,7 @@
  * JSON-LD is rendered by the route head (server-side); this page shows the same
  * facts, prices (static owner-approved catalogue) and FAQs.
  */
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { COVERS, IMG, first } from '@/data/v2Images';
@@ -79,7 +80,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
       <section className={`${PAD} grid items-center gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
         <div className="flex flex-col gap-5 lg:col-span-7">
           <div className="xt-eyebrow text-[14px]">{c.eyebrow}</div>
-          <h1 className="xt-display m-0 text-[56px] leading-[0.9] sm:text-[88px]">{c.h1}</h1>
+          <h1 className="xt-display m-0 text-[56px] leading-[0.9] sm:text-[88px]">{tm(c.h1)}</h1>
           <div data-quick-answer className="rounded-[22px] bg-xt-blush p-5">
             <h2 className="xt-eyebrow m-0 mb-2 text-[13px]">Quick answer</h2>
             <p className="m-0 text-[16px] leading-relaxed">{c.quick}</p>
@@ -95,7 +96,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
       {/* Key facts in one table, worded the same as the schema, so searches and AI answers can quote them. */}
       <section className={`${PAD} grid gap-6 pb-14 lg:grid-cols-12`} aria-labelledby="at-a-glance">
         <div className="flex flex-col gap-3 lg:col-span-4">
-          <h2 id="at-a-glance" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">XTSY at a glance</h2>
+          <h2 id="at-a-glance" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">XTSY™ at a glance</h2>
           <p className="m-0 text-[15px] leading-relaxed text-xt-mute">The facts guests ask about most, in one place. Listed prices are catalogue rates; check ZimmerStack for the final total and availability for your dates.</p>
         </div>
         <dl className="m-0 overflow-hidden rounded-[22px] bg-white lg:col-span-8">
@@ -109,7 +110,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
       </section>
 
       <section className={`${PAD} flex flex-col gap-5 pb-14`} aria-labelledby="inside-xtsy">
-        <h2 id="inside-xtsy" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Inside XTSY Travellers Hostel</h2>
+        <h2 id="inside-xtsy" className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Inside XTSY™ Travellers Hostel</h2>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
           {GALLERY.map((g, i) => (
             <figure key={g.src} className={`m-0 ${i === 0 ? 'col-span-2 row-span-2' : ''}`}>
@@ -147,7 +148,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
 
       <section className={`${PAD} grid gap-8 pb-14 lg:grid-cols-2`}>
         <div className="flex flex-col gap-4">
-          <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Why guests pick XTSY</h2>
+          <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Why guests pick XTSY™</h2>
           <ul className="m-0 grid list-none gap-2.5 p-0 sm:grid-cols-2">
             {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Lockers in mixed and women-only dorms; the 6-bed standard dorm has no lockers', `TAB Bistro restaurant downstairs. ${BISTRO_HOURS_SENTENCE}`, 'Pet-friendly: cats & birds; dogs by breed and size', 'A bonfire every night for in-house guests', 'Groups of 20 or more: book whole dorms', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
               <li key={x} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {x}</li>

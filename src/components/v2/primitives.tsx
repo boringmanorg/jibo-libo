@@ -1,6 +1,7 @@
 /**
  * Shared building blocks for the 2026 redesign (v2).
  */
+import { tm } from '@/lib/tm';
 import { useEffect, useState, type ReactNode } from 'react';
 import { cn } from '@/lib/utils';
 import { responsiveImage, avifSrcSet } from '@/data/cdnImages';
@@ -47,7 +48,7 @@ export function SpinningMark({ className, fill = '#A12444' }: { className?: stri
 
 export function Eyebrow({ children, className, light }: { children: ReactNode; className?: string; light?: boolean }) {
   return (
-    <div className={cn('xt-eyebrow text-[15px] sm:text-[17px]', light && 'text-[#F7C9D1]!', className)}>{children}</div>
+    <div className={cn('xt-eyebrow text-[15px] sm:text-[17px]', light && 'text-[#F7C9D1]!', className)}>{tm(children)}</div>
   );
 }
 
@@ -72,7 +73,7 @@ export function SectionHead({
     <div className={cn('xt-reveal flex flex-col gap-4 md:flex-row md:items-end md:justify-between', className)}>
       <div className="flex flex-col gap-2.5">
         {eyebrow && <Eyebrow light={light}>{eyebrow}</Eyebrow>}
-        <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[56px] lg:text-[68px]">{title}</h2>
+        <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[56px] lg:text-[68px]">{tm(title)}</h2>
       </div>
       {aside}
     </div>

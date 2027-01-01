@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { WaAnchor } from '@/components/WaAnchor';
 /**
  * /about/merch — XTSY travel & work-from-anywhere merch (coming soon; "Notify me").
@@ -107,7 +108,7 @@ export default function MerchV2() {
                 <article key={p.id} className="xt-reveal flex flex-col gap-3.5">
                   <Mockup kind={p.id} bg={p.cat === 'travel' ? '#DFE8E4' : '#E4E7EE'} className="xt-lift aspect-square overflow-hidden rounded-[20px]" />
                   <div className="font-display text-[15px] tracking-[3px] text-xt-crimson">{p.cat === 'travel' ? 'Travel' : 'Work from anywhere'}</div>
-                  <h3 className="m-0 text-[20px] font-extrabold leading-tight">{p.name}</h3>
+                  <h3 className="m-0 text-[20px] font-extrabold leading-tight">{tm(p.name)}</h3>
                   <p className="m-0 min-h-[46px] text-[15px] leading-normal text-xt-mute">{p.detail}</p>
                   <div className="flex items-center justify-between gap-3">
                     <span className="text-[14px] font-bold text-xt-mute">Price at launch</span>
@@ -136,7 +137,7 @@ export default function MerchV2() {
             { t: 'Notify me, not spam', d: 'Tap Notify me on any piece and we will message you once, when it is ready to order.' },
           ].map((c) => (
             <div key={c.t} className="xt-reveal flex flex-col gap-3 rounded-[20px] bg-white p-8">
-              <h3 className="m-0 text-[20px] font-extrabold">{c.t}</h3>
+              <h3 className="m-0 text-[20px] font-extrabold">{tm(c.t)}</h3>
               <p className="m-0 text-[15px] leading-relaxed text-xt-mute">{c.d}</p>
             </div>
           ))}

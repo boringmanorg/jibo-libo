@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
 import { MapPin, ArrowRight } from 'lucide-react';
@@ -31,7 +32,7 @@ const DestinationCard = ({ destination, className = '' }: DestinationCardProps) 
 
       <div className="p-4">
         <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors line-clamp-1">
-          {destination.name}
+          {tm(destination.name)}
         </h3>
         <div className="flex items-center gap-1.5 mt-1 text-sm text-muted-foreground">
           <MapPin className="h-3.5 w-3.5" />

@@ -2,6 +2,7 @@
  * /tab-bistro — TAB Bistro by XTSY, in the look of the printed menu (January 2027): its cover, its
  * illustrations and the full menu with veg, egg and non-veg marks.
  */
+import { tm } from '@/lib/tm';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
@@ -136,7 +137,7 @@ export default function BistroV2() {
               <li key={y.t} className="flex items-center gap-5">
                 <BistroArt name={y.a} decorative sizes="96px" className="h-auto w-[84px] shrink-0" />
                 <div>
-                  <h3 className="xt-display m-0 text-[32px] font-normal leading-none">{y.t}</h3>
+                  <h3 className="xt-display m-0 text-[32px] font-normal leading-none">{tm(y.t)}</h3>
                   <p className="m-0 mt-1.5 text-[16px] leading-normal text-[#DCEBDF]">{y.d}</p>
                 </div>
               </li>

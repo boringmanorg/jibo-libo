@@ -1,6 +1,7 @@
 /**
  * /stays/group-bookings-meghalaya — group trips, offsites and whole-dorm stays (redesign).
  */
+import { tm } from '@/lib/tm';
 import { HostelPhotos } from '@/components/v2/HostelPhotos';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { Helmet } from '@/lib/seo/helmet';
@@ -81,7 +82,7 @@ export default function GroupsV2() {
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {BRANCHES.map((b) => (
               <article key={b.t} className={`xt-reveal xt-lift flex flex-col gap-4 rounded-[26px] p-8 ${b.cls}`}>
-                <h3 className="xt-display m-0 text-[36px] leading-none">{b.t}</h3>
+                <h3 className="xt-display m-0 text-[36px] leading-none">{tm(b.t)}</h3>
                 <p className="m-0 text-[15px] leading-relaxed opacity-90">{b.d}</p>
                 <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[14px] font-bold">
                   {b.pts.map((p) => <li key={p}>✓ {p}</li>)}

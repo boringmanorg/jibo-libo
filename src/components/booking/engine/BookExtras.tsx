@@ -3,6 +3,7 @@
  * XTSY brand story and cross-promotions (tours and rentals; different on each step).
  * Copy uses only owner-stated facts and the site's existing tour and rental prices.
  */
+import { tm } from '@/lib/tm';
 import { SceneArt, type SceneName } from '@/components/v2/SceneArt';
 import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
@@ -191,7 +192,7 @@ export function Promotions({ step }: { step: 1 | 2 }) {
   const promos = step === 1 ? STEP_ONE_PROMOS : STEP_TWO_PROMOS;
   return (
     <section className="mx-auto mt-16 max-w-6xl px-4" aria-labelledby={`promos-${step}`}>
-      <h2 id={`promos-${step}`} className="xt-display text-4xl text-xt-ink">{step === 1 ? 'Make a trip of it' : 'Before you go'}</h2>
+      <h2 id={`promos-${step}`} className="xt-display text-4xl text-xt-ink">{tm(step === 1 ? 'Make a trip of it' : 'Before you go')}</h2>
       <div className="mt-5 grid gap-5 md:grid-cols-2">
         {promos.map((p) => {
           const body = (

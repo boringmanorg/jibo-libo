@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { WaAnchor } from '@/components/WaAnchor';
 import { Link } from '@/lib/router-compat';
 import { WHATSAPP_DISPLAY, waLink } from './primitives';
@@ -20,7 +21,7 @@ export default function CtaBand({
       <div className="xt-reveal grid overflow-hidden rounded-[28px] bg-xt-crimson text-white lg:grid-cols-[1.15fr_1fr]">
         <div className="flex flex-col justify-center gap-7 px-6 py-10 sm:px-12 lg:py-14">
         <div className="flex max-w-[620px] flex-col gap-3.5">
-          <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">{title}</h2>
+          <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">{tm(title)}</h2>
           <p className="m-0 text-[17px] leading-relaxed text-[#F7E4E8] sm:text-[18px]">{sub}</p>
         </div>
         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">

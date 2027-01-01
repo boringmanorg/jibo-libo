@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PACKAGE_TERMS, priceLine } from '@/data/meghalayaRates';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { RealPhotos } from '@/components/v2/RealPhotos';
@@ -51,7 +52,7 @@ const ShillongTourPackage = () => {
                 <div key={item.day} className="flex gap-4">
                   <div className="flex-shrink-0 w-16 font-bold text-primary text-sm">{item.day}</div>
                   <div>
-                    <h3 className="font-semibold text-foreground">{item.title}</h3>
+                    <h3 className="font-semibold text-foreground">{tm(item.title)}</h3>
                     <p className="text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>

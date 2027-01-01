@@ -5,6 +5,7 @@
  * and then opens WhatsApp with the same details. A request is not a confirmed table — the
  * desk replies to confirm availability.
  */
+import { tm } from '@/lib/tm';
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { localEnquiryRef } from '@/lib/localEnquiry';
 import { Link } from '@/lib/router-compat';
@@ -142,7 +143,7 @@ export function TableBookingForm({ id = 'table-booking-form' }: { id?: string })
     const first = f.name.trim().split(' ')[0] || 'friend';
     return (
       <div id={id} className="xt-reveal flex scroll-mt-28 flex-col gap-4 rounded-[28px] bg-white p-7 text-xt-ink sm:p-10">
-        <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[48px]">{saved.ref ? (lunch ? 'Lunch preorder requested' : 'Table request sent') : 'Send your request on WhatsApp'}</h2>
+        <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[48px]">{tm(saved.ref ? (lunch ? 'Lunch preorder requested' : 'Table request sent') : 'Send your request on WhatsApp')}</h2>
         <p className="m-0 text-[17px] leading-relaxed">
           {saved.ref ? (
             <>

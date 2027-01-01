@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -62,7 +63,7 @@ export default function GuwahatiToShillongTransport() {
           <p className={`mt-4 ${paragraphClass}`}>Shillong Airport at Umroi is another gateway, but Meghalaya Tourism describes its flights as limited. Check your airline's current schedule and plan the airport-to-accommodation leg separately. Do not assume an intercity road transfer, airport transfer and sightseeing vehicle are interchangeable bookings. For a broader arrival overview, see <Link to="/travel-guide/how-to-reach-meghalaya" className={textLinkClass}>how to reach Meghalaya</Link>.</p>
           <SourceLink id="arrival" />
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
-            {choices.map(({ title, icon: Icon, fit, check }) => <article key={title} className="rounded-lg border border-border p-5"><Icon className="mb-3 h-6 w-6 text-primary" aria-hidden /><h3 className="text-xl font-semibold">{title}</h3><p className="mt-2 text-sm font-medium text-primary">{fit}</p><p className="mt-3 text-sm leading-7 text-muted-foreground">{check}</p></article>)}
+            {choices.map(({ title, icon: Icon, fit, check }) => <article key={title} className="rounded-lg border border-border p-5"><Icon className="mb-3 h-6 w-6 text-primary" aria-hidden /><h3 className="text-xl font-semibold">{tm(title)}</h3><p className="mt-2 text-sm font-medium text-primary">{fit}</p><p className="mt-3 text-sm leading-7 text-muted-foreground">{check}</p></article>)}
           </div>
           <p className={`mt-5 ${paragraphClass}`}>This reference does not publish a current fare table or fixed departure schedule: those were not established by the official sources checked. Request a dated quote from the operator. Compare the total, including terminal transfers and the final accommodation drop-off, before choosing.</p>
         </section>

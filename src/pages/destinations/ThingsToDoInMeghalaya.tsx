@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { PaintedWide, WideCredit } from '@/components/v2/PaintedCover';
 import { guidePath } from '@/lib/guidePath';
 import { destinationPath } from '@/data/neTaxonomy';
@@ -264,7 +265,7 @@ const ThingsToDoInMeghalaya = () => {
                 <div key={item.day} className="flex gap-4 items-start">
                   <div className="flex-shrink-0 w-20 text-sm font-bold text-primary">{item.day}</div>
                   <div>
-                    <h3 className="font-semibold text-foreground">{item.title}</h3>
+                    <h3 className="font-semibold text-foreground">{tm(item.title)}</h3>
                     <p className="text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
@@ -282,7 +283,7 @@ const ThingsToDoInMeghalaya = () => {
             <div className="mt-6 space-y-6">
               {(faqData.mainEntity as any[]).map((faq, i) => (
                 <div key={i}>
-                  <h3 className="font-semibold text-foreground">{faq.name}</h3>
+                  <h3 className="font-semibold text-foreground">{tm(faq.name)}</h3>
                   <p className="mt-1 text-muted-foreground text-sm">{faq.acceptedAnswer.text}</p>
                 </div>
               ))}

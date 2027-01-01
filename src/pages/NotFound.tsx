@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { DestinationCardPhoto } from '@/components/v2/TravelCardPhoto';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link, useLocation, useNavigate } from "@/lib/router-compat";
@@ -128,7 +129,7 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
           <div className="relative mx-auto flex max-w-3xl flex-col items-center gap-5 text-center">
             <div className="xt-in xt-eyebrow text-[15px] text-[#F7C9D1]! sm:text-[18px]">{finalStatus} · {isGone ? "removed" : "lost in the clouds"}</div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[56px] leading-[0.9] sm:text-[96px]">
-              {isGone ? "This page has been removed." : "This trail doesn’t go anywhere."}
+              {tm(isGone ? "This page has been removed." : "This trail doesn’t go anywhere.")}
             </h1>
             <p className="xt-in xt-d2 m-0 text-[17px] leading-relaxed text-xt-fog">
               <code className="rounded bg-white/10 px-1.5 py-0.5 text-[14px]">{location.pathname}</code>{" "}

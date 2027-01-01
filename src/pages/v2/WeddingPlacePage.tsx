@@ -1,4 +1,5 @@
 /** /tours/destination-wedding-nongjrong and /tours/destination-wedding-dawki. */
+import { tm } from '@/lib/tm';
 import { Helmet } from '@/lib/seo/helmet';
 import { cn } from '@/lib/utils';
 import { Breadcrumbs, Btn, FaqList, H2, PAD, PageShell, Section } from '@/components/v2/blocks';
@@ -29,7 +30,7 @@ export default function WeddingPlacePage({ slug }: { slug: WeddingPlace['slug'] 
 
         <section className={cn(PAD, 'grid items-start gap-10 py-16 lg:grid-cols-[1.3fr_1fr] lg:gap-20 lg:py-24')}>
           <div className="xt-reveal flex flex-col gap-6">
-            <h2 className="xt-display m-0 text-[48px] leading-[0.94] sm:text-[76px]">{p.story.title}</h2>
+            <h2 className="xt-display m-0 text-[48px] leading-[0.94] sm:text-[76px]">{tm(p.story.title)}</h2>
             <p className="m-0 max-w-[640px] text-[19px] leading-relaxed text-xt-mute sm:text-[21px]">{p.story.text}</p>
           </div>
           <dl className="xt-reveal m-0">
@@ -60,7 +61,7 @@ export default function WeddingPlacePage({ slug }: { slug: WeddingPlace['slug'] 
           <div className="grid gap-x-12 gap-y-9 sm:grid-cols-2">
             {p.plan.map((x) => (
               <div key={x.t} className="xt-reveal flex flex-col gap-2">
-                <h3 className="m-0 text-[21px] font-extrabold leading-tight">{x.t}</h3>
+                <h3 className="m-0 text-[21px] font-extrabold leading-tight">{tm(x.t)}</h3>
                 <p className="m-0 max-w-[560px] text-[16px] leading-relaxed text-xt-mute">{x.d}</p>
               </div>
             ))}

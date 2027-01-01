@@ -2,6 +2,7 @@
  * /stays/workation — Workation (redesign). Plan prices are the same as the
  * previous page (₹5,400 / ₹22,999 / ₹64,999).
  */
+import { tm } from '@/lib/tm';
 import { HostelPhotos } from '@/components/v2/HostelPhotos';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import SEOHead from '@/components/SEOHead';
@@ -76,7 +77,7 @@ export default function WorkationV2() {
           <div className="grid gap-6 md:grid-cols-2">
             {BREAKFAST_MENU.map((c) => (
               <div key={c.title} className="rounded-[28px] bg-white p-7 sm:p-8">
-                <h3 className="m-0 mb-4 text-[20px] font-extrabold">{c.title}</h3>
+                <h3 className="m-0 mb-4 text-[20px] font-extrabold">{tm(c.title)}</h3>
                 <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
                   {c.items.map((i) => (
                     <li key={i.name} className="flex items-baseline justify-between gap-4 text-[16px]">
@@ -96,7 +97,7 @@ export default function WorkationV2() {
             { t: 'Life around work', bg: '#E4E7EE', items: ['Daily housekeeping', 'Laundry service', 'Secure lockers', 'Reception from 9 AM to 11:30 PM'] },
           ].map((b) => (
             <div key={b.t} className="xt-reveal flex flex-col gap-5 rounded-[28px] p-8 sm:p-10" style={{ background: b.bg }}>
-              <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[48px]">{b.t}</h2>
+              <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[48px]">{tm(b.t)}</h2>
               <ul className="m-0 grid list-none grid-cols-1 gap-x-5 gap-y-3 p-0 sm:grid-cols-2">
                 {b.items.map((x) => <li key={x} className="text-[16px] font-bold">{x}</li>)}
               </ul>

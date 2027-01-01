@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -82,21 +83,21 @@ export default function AdventureLanding({ guide }: { guide: AdventureGuideKey }
       <div className="container mx-auto grid max-w-5xl items-center gap-8 px-4 pt-10 md:grid-cols-[minmax(0,1fr)_minmax(0,42%)] md:gap-10">
         <div className="min-w-0">
           <Link to="/expeditions" className="text-sm text-primary underline">All expeditions</Link>
-          <h1 className="mt-4 text-3xl font-bold sm:text-5xl">{content.title}</h1>
+          <h1 className="mt-4 text-3xl font-bold sm:text-5xl">{tm(content.title)}</h1>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{content.lead}</p>
         </div>
         <RouteHeroCard />
       </div>
       <div className="container mx-auto max-w-4xl px-4">
         <div className="mt-12 space-y-10">{content.sections.map(([heading, body]) => <section key={heading}>
-          <h2 className="text-2xl font-semibold">{heading}</h2>
+          <h2 className="text-2xl font-semibold">{tm(heading)}</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">{body}</p>
         </section>)}</div>
         <RealPhotos className="mt-12" places={content.sections.map(([, body]) => body)} />
         <section className="mt-12 border-t border-border pt-8">
           <h2 className="text-2xl font-semibold">Before you travel</h2>
           <div className="mt-5 space-y-6">{content.faqs.map(([question, answer]) => <div key={question}>
-            <h3 className="text-lg font-semibold">{question}</h3>
+            <h3 className="text-lg font-semibold">{tm(question)}</h3>
             <p className="mt-2 leading-relaxed text-muted-foreground">{answer}</p>
           </div>)}</div>
         </section>

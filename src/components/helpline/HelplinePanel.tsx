@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { useEffect, useRef, useState, type Dispatch, type FormEvent, type ReactNode, type SetStateAction } from 'react';
 import { ArrowRight, ArrowUp, BedDouble, Bike, MapPin, MessageCircle, Mountain, RotateCcw, ScrollText, UtensilsCrossed, X } from 'lucide-react';
 import { WaAnchor } from '@/components/WaAnchor';
@@ -132,7 +133,7 @@ export default function HelplinePanel({ entries, setEntries, busy, setBusy, onCl
       <header className="flex items-center gap-3 border-b border-xt-line py-2.5 pl-4 pr-2">
         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-xt-crimson"><XtsyMark size={22} fill="#FFFFFF" /></span>
         <div className="min-w-0 flex-1">
-          <h2 className="m-0 text-[16px] font-extrabold leading-tight text-xt-ink">{HELPLINE_NAME}</h2>
+          <h2 className="m-0 text-[16px] font-extrabold leading-tight text-xt-ink">{tm(HELPLINE_NAME)}</h2>
           <p className="m-0 mt-0.5 text-[13px] leading-tight text-xt-mute">Answers from xtsy.one</p>
         </div>
         {entries.length > 0 && (

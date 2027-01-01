@@ -1,4 +1,5 @@
 /** /tours/destination-wedding-meghalaya: the main page for XTSY Destination Weddings. */
+import { tm } from '@/lib/tm';
 import { Helmet } from '@/lib/seo/helmet';
 import { Link } from '@/lib/router-compat';
 import { Breadcrumbs, Btn, FaqList, H2, PAD, PageShell, Section } from '@/components/v2/blocks';
@@ -51,7 +52,7 @@ export default function WeddingsMeghalaya() {
           <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
             {WHY.map((w) => (
               <div key={w.t} className="xt-reveal flex flex-col gap-2">
-                <h3 className="m-0 text-[21px] font-extrabold leading-tight">{w.t}</h3>
+                <h3 className="m-0 text-[21px] font-extrabold leading-tight">{tm(w.t)}</h3>
                 <p className="m-0 text-[16px] leading-relaxed text-xt-mute">{w.d}</p>
               </div>
             ))}

@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -166,7 +167,7 @@ export default function MeghalayaForInternationalTourists() {
           <div className="space-y-4">
             {internationalFaqs.map((f) => (
               <div key={f.q} className="border-l-4 border-primary/40 pl-4">
-                <h3 className="font-semibold mb-1">{f.q}</h3>
+                <h3 className="font-semibold mb-1">{tm(f.q)}</h3>
                 <p className="text-foreground/80 text-sm leading-relaxed">{f.a}</p>
               </div>
             ))}
