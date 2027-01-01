@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-Cv8EwpCZ.js",
-      "totalBytes": 428636,
-      "mappedBytes": 410256,
+      "bundleName": ".output/public/assets/index-DflbK_Bn.js",
+      "totalBytes": 428709,
+      "mappedBytes": 410329,
       "unmappedBytes": 18290,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -534,7 +534,7 @@
           "size": 394
         },
         "../../../src/data/stayHub.ts": {
-          "size": 9586
+          "size": 9659
         },
         "../../../src/routes/(stays)/stays/best-hostel-in-shillong.tsx": {
           "size": 265

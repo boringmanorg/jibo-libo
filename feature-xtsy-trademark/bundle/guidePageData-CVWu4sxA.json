@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-DPy8OdNi.js",
-      "totalBytes": 1192603,
-      "mappedBytes": 1192603,
+      "bundleName": ".output/public/assets/guidePageData-CVWu4sxA.js",
+      "totalBytes": 1192615,
+      "mappedBytes": 1192615,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1778
+          "size": 1787
         },
         "../../../src/data/guideScenes.ts": {
           "size": 4212
@@ -27,7 +27,7 @@
           "size": 29325
         },
         "../../../src/data/hostelComparison.ts": {
-          "size": 5085
+          "size": 5087
         },
         "../../../src/data/globalDiscovery.ts": {
           "size": 45438
@@ -48,13 +48,13 @@
           "size": 82697
         },
         "../../../src/data/seoPillarPages.ts": {
-          "size": 55911
+          "size": 55921
         },
         "../../../src/data/seoDestinationPages.ts": {
           "size": 39969
         },
         "../../../src/data/seoLastMinutePages.ts": {
-          "size": 11954
+          "size": 11955
         },
         "../../../src/data/destinationGeography.ts": {
           "size": 6151
@@ -123,7 +123,7 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 129434
+          "size": 129432
         },
         "../../../src/data/staticPageDirectory.ts": {
           "size": 14968
@@ -135,10 +135,10 @@
           "size": 4781
         },
         "../../../src/data/guideDepth.ts": {
-          "size": 12370
+          "size": 12358
         },
         "../../../src/lib/seo/guidePageData.ts": {
-          "size": 2434
+          "size": 2438
         },
         "[sourceMappingURL]": {
           "size": 0
