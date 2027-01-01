@@ -3,7 +3,12 @@
   "url": "/",
   "status": 200,
   "words": 2339,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \" XTSY desk about any additional charges. Plan a stay with your pet → 11,116 Happy guests 4.7 Google rating 74 Tour pa\""
+   }
+  ],
   "seo": {
    "title": "XTSY Hostel, New Shillong: Dorms, Glass Suite & Bonfires",
    "titleLen": 56,
@@ -46,7 +51,16 @@
   "url": "/about",
   "status": 200,
   "words": 769,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"ell designed and worth talking about. Photo: XTSY Travellers Hostel 11,116 Happy guests 4.7 Google rating (267) 8.6 \""
+   },
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"ravellers Hostel is rated 4.7★ from 267 Google reviews and has hosted 11,116 guests. TAB Bistro by XTSY has its own Goog\""
+   }
+  ],
   "seo": {
    "title": "About XTSY — NEITA 2025-Nominated Hostel in Shillong",
    "titleLen": 52,
@@ -4461,7 +4475,12 @@
   "url": "/guides/10-day-meghalaya-itinerary",
   "status": 200,
   "words": 2300,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "10-Day Meghalaya Itinerary: Route, Stays & Trek Tips | XTSY",
    "titleLen": 59,
@@ -4510,7 +4529,12 @@
   "url": "/guides/2-day-arunachal-pradesh-itinerary",
   "status": 200,
   "words": 1489,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "2 Day Arunachal Itinerary: Itanagar, Ita Fort & Ganga Lake",
    "titleLen": 58,
@@ -4554,7 +4578,12 @@
   "url": "/guides/2-day-assam-itinerary",
   "status": 200,
   "words": 1482,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "2 Day Assam Itinerary: Guwahati, Kamakhya & Pobitora",
    "titleLen": 52,
@@ -4598,7 +4627,12 @@
   "url": "/guides/2-day-meghalaya-trip",
   "status": 200,
   "words": 1566,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "2 Day Meghalaya Trip Plan (2026) – Cost, Route & Stays",
    "titleLen": 54,
@@ -4642,7 +4676,12 @@
   "url": "/guides/2-day-mizoram-itinerary",
   "status": 200,
   "words": 1565,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "2 Day Mizoram Itinerary: Aizawl & Reiek",
    "titleLen": 39,
@@ -4686,7 +4725,12 @@
   "url": "/guides/2-day-nagaland-itinerary",
   "status": 200,
   "words": 1625,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "2 Day Nagaland Itinerary: Kohima, Kisama & Khonoma",
    "titleLen": 50,
@@ -4730,7 +4774,12 @@
   "url": "/guides/2-day-shillong-itinerary",
   "status": 200,
   "words": 1318,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "2-Day Shillong Itinerary — Perfect Weekend Plan",
    "titleLen": 47,
@@ -4774,7 +4823,12 @@
   "url": "/guides/2-day-tripura-itinerary",
   "status": 200,
   "words": 1500,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "2 Day Tripura Itinerary: Agartala, Neermahal & Udaipur",
    "titleLen": 54,
@@ -4818,7 +4872,12 @@
   "url": "/guides/3-day-arunachal-pradesh-itinerary",
   "status": 200,
   "words": 1642,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "3 Day Arunachal Itinerary: Ziro Valley & Apatani Villages",
    "titleLen": 57,
@@ -4862,7 +4921,12 @@
   "url": "/guides/3-day-assam-itinerary",
   "status": 200,
   "words": 1498,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "3 Day Assam Itinerary: Guwahati & Kaziranga Safari",
    "titleLen": 50,
@@ -4906,7 +4970,12 @@
   "url": "/guides/3-day-mizoram-itinerary",
   "status": 200,
   "words": 1590,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "3 Day Mizoram Itinerary: Aizawl, Reiek & Vantawng Falls",
    "titleLen": 55,
@@ -4950,7 +5019,12 @@
   "url": "/guides/3-day-nagaland-itinerary",
   "status": 200,
   "words": 1568,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "3 Day Nagaland Itinerary: Kohima, Khonoma & Dzükou Valley",
    "titleLen": 57,
@@ -4994,7 +5068,12 @@
   "url": "/guides/3-day-tripura-itinerary",
   "status": 200,
   "words": 1542,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "3 Day Tripura Itinerary: Agartala, Neermahal & Unakoti",
    "titleLen": 54,
@@ -5038,7 +5117,12 @@
   "url": "/guides/4-day-arunachal-pradesh-itinerary",
   "status": 200,
   "words": 1545,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "4 Day Arunachal Itinerary: Dirang, Sela Pass & Tawang",
    "titleLen": 53,
@@ -5082,7 +5166,12 @@
   "url": "/guides/4-day-assam-itinerary",
   "status": 200,
   "words": 1477,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "4 Day Assam Itinerary: Kaziranga, Jorhat & Majuli Island",
    "titleLen": 56,
@@ -5126,7 +5215,12 @@
   "url": "/guides/4-day-meghalaya-itinerary",
   "status": 200,
   "words": 1322,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "4-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
    "titleLen": 56,
@@ -5170,7 +5264,12 @@
   "url": "/guides/6-day-meghalaya-itinerary",
   "status": 200,
   "words": 1333,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "6-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
    "titleLen": 56,
@@ -5214,7 +5313,12 @@
   "url": "/guides/7-day-meghalaya-itinerary",
   "status": 200,
   "words": 2335,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "7-Day Meghalaya Itinerary 2026: The XTSY Deep Dive",
    "titleLen": 50,
@@ -5258,7 +5362,12 @@
   "url": "/guides/8-day-meghalaya-itinerary",
   "status": 200,
   "words": 1338,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "8-Day Meghalaya Itinerary 2026 — Day-by-Day Guide | XTSY",
    "titleLen": 56,
@@ -5302,7 +5411,12 @@
   "url": "/guides/annapurna-base-camp-trek",
   "status": 200,
   "words": 932,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Annapurna Base Camp Trek & Annapurna Circuit Guide",
    "titleLen": 50,
@@ -5346,7 +5460,12 @@
   "url": "/guides/arunachal-pradesh-tour-packages",
   "status": 200,
   "words": 1452,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Tour packages Arunachal Pradesh (2026) | XTSY",
    "titleLen": 45,
@@ -5390,7 +5509,12 @@
   "url": "/guides/assam-tour-packages",
   "status": 200,
   "words": 1429,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Tour packages Assam (2026) | XTSY",
    "titleLen": 33,
@@ -5434,7 +5558,12 @@
   "url": "/guides/backpacking-northeast-india",
   "status": 200,
   "words": 1506,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Backpacking Northeast India 2026 — Complete Guide",
    "titleLen": 49,
@@ -5478,7 +5607,12 @@
   "url": "/guides/best-chinese-restaurant-in-shillong",
   "status": 200,
   "words": 1372,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Indo-Chinese in Shillong: Chilli Chicken to Hakka Noodles",
    "titleLen": 57,
@@ -5522,7 +5656,12 @@
   "url": "/guides/best-family-trips-in-india",
   "status": 200,
   "words": 1372,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Best Family Trips in India: 12 Places, Best Months",
    "titleLen": 50,
@@ -5566,7 +5705,12 @@
   "url": "/guides/best-glamping-in-shillong",
   "status": 200,
   "words": 1101,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Best Glamping in Shillong (2026) | XTSY",
    "titleLen": 39,
@@ -5617,7 +5761,12 @@
   "url": "/guides/best-solo-trips-in-india",
   "status": 200,
   "words": 1401,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Best Solo Trips in India: 12 Places and When to Go",
    "titleLen": 50,
@@ -5662,6 +5811,10 @@
   "status": 200,
   "words": 1681,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \"REA’s analysis of CPCB data ranked it India’s cleanest city in August 2025. Book a stay Ask on WhatsApp The deta\""
@@ -5773,6 +5926,10 @@
   "words": 1403,
   "findings": [
    {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
+   {
     "rule": "stale:year",
     "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
    },
@@ -5824,7 +5981,12 @@
   "url": "/guides/best-trips-for-couples-in-india",
   "status": 200,
   "words": 1417,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Best Trips for Couples in India: 12 Places, Best Months",
    "titleLen": 55,
@@ -5868,7 +6030,12 @@
   "url": "/guides/bhutan-trip-from-india",
   "status": 200,
   "words": 1227,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bhutan Trip from India: Permit, SDF ₹1,200 & Routes",
    "titleLen": 51,
@@ -5912,7 +6079,12 @@
   "url": "/guides/bike-trip-agartala",
   "status": 200,
   "words": 1465,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Agartala 2026 — Route, Permits & Stays",
    "titleLen": 48,
@@ -5956,7 +6128,12 @@
   "url": "/guides/bike-trip-aizawl",
   "status": 200,
   "words": 1497,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Aizawl 2026 — Route, Permits & Stays",
    "titleLen": 46,
@@ -6000,7 +6177,12 @@
   "url": "/guides/bike-trip-arunachal-pradesh",
   "status": 200,
   "words": 1467,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Arunachal Pradesh 2026",
    "titleLen": 32,
@@ -6044,7 +6226,12 @@
   "url": "/guides/bike-trip-assam",
   "status": 200,
   "words": 1422,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Assam 2026 — Route, Permits & Stays",
    "titleLen": 45,
@@ -6088,7 +6275,12 @@
   "url": "/guides/bike-trip-cherrapunji",
   "status": 200,
   "words": 1520,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Cherrapunji 2026 — Route, Permits & Stays",
    "titleLen": 51,
@@ -6132,7 +6324,12 @@
   "url": "/guides/bike-trip-dawki",
   "status": 200,
   "words": 1543,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Dawki 2026 — Route, Permits & Stays",
    "titleLen": 45,
@@ -6176,7 +6373,12 @@
   "url": "/guides/bike-trip-guwahati",
   "status": 200,
   "words": 1505,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Guwahati 2026 — Route, Permits & Stays",
    "titleLen": 48,
@@ -6220,7 +6422,12 @@
   "url": "/guides/bike-trip-imphal",
   "status": 200,
   "words": 1476,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Imphal 2026 — Route, Permits & Stays",
    "titleLen": 46,
@@ -6264,7 +6471,12 @@
   "url": "/guides/bike-trip-jowai",
   "status": 200,
   "words": 1506,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Jowai 2026 — Route, Permits & Stays",
    "titleLen": 45,
@@ -6308,7 +6520,12 @@
   "url": "/guides/bike-trip-kaziranga",
   "status": 200,
   "words": 1524,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Kaziranga 2026 — Route, Permits & Stays",
    "titleLen": 49,
@@ -6352,7 +6569,12 @@
   "url": "/guides/bike-trip-kohima",
   "status": 200,
   "words": 1499,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Kohima 2026 — Route, Permits & Stays",
    "titleLen": 46,
@@ -6396,7 +6618,12 @@
   "url": "/guides/bike-trip-mawlynnong",
   "status": 200,
   "words": 1538,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Mawlynnong 2026 — Route, Permits & Stays",
    "titleLen": 50,
@@ -6440,7 +6667,12 @@
   "url": "/guides/bike-trip-meghalaya",
   "status": 200,
   "words": 1435,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Meghalaya 2026 — Route, Permits & Stays",
    "titleLen": 49,
@@ -6484,7 +6716,12 @@
   "url": "/guides/bike-trip-nongjrong",
   "status": 200,
   "words": 1502,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Nongjrong 2026 — Route, Permits & Stays",
    "titleLen": 49,
@@ -6528,7 +6765,12 @@
   "url": "/guides/bike-trip-shillong",
   "status": 200,
   "words": 1432,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Shillong 2026 — Route, Permits & Stays",
    "titleLen": 48,
@@ -6572,7 +6814,12 @@
   "url": "/guides/bike-trip-shnongpdeng",
   "status": 200,
   "words": 1530,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Shnongpdeng 2026 — Route, Permits & Stays",
    "titleLen": 51,
@@ -6616,7 +6863,12 @@
   "url": "/guides/bike-trip-tawang",
   "status": 200,
   "words": 1578,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Tawang 2026 — Route, Permits & Stays",
    "titleLen": 46,
@@ -6660,7 +6912,12 @@
   "url": "/guides/bike-trip-ziro",
   "status": 200,
   "words": 1555,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Bike Trip Ziro 2026 — Route, Permits & Stays",
    "titleLen": 44,
@@ -6704,7 +6961,12 @@
   "url": "/guides/birdwatching-meghalaya",
   "status": 200,
   "words": 1146,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Birdwatching in Meghalaya 2026 — Species Guide | XTSY",
    "titleLen": 53,
@@ -6748,7 +7010,12 @@
   "url": "/guides/birthday-party-restaurant-shillong",
   "status": 200,
   "words": 1162,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Birthday & Group Dinners in Shillong: 10% Off Dine-In",
    "titleLen": 53,
@@ -6792,7 +7059,12 @@
   "url": "/guides/biryani-in-shillong",
   "status": 200,
   "words": 1196,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Biryani & Tandoor in Shillong: 10% Off Dine-In | TAB Bistro",
    "titleLen": 59,
@@ -6836,7 +7108,12 @@
   "url": "/guides/breakfast-in-shillong",
   "status": 200,
   "words": 1200,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Breakfast in Shillong From 8:45 AM: Dosa, Parathas, 10% Off",
    "titleLen": 59,
@@ -6880,7 +7157,12 @@
   "url": "/guides/budget-stay-shillong",
   "status": 200,
   "words": 1508,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostels & Dorm Beds in Shillong from ₹450 | XTSY",
    "titleLen": 48,
@@ -6930,6 +7212,10 @@
    {
     "rule": "price:old rate ₹2200",
     "detail": "ckers): ₹500 × 4 = ₹2,000 per person. ✓ 6-bed mixed dorm: ₹550 × 4 = ₹2,200 per person. ✓ 4-bed women-only dorm: ₹650 "
+   },
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
    }
   ],
   "seo": {
@@ -6984,7 +7270,12 @@
   "url": "/guides/cafes-in-shillong",
   "status": 200,
   "words": 1392,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "12 Best Cafés in Shillong (2026): Prices & One With 10% Off",
    "titleLen": 59,
@@ -7028,7 +7319,12 @@
   "url": "/guides/camping-in-shnongpdeng",
   "status": 200,
   "words": 1246,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Camping in Shnongpdeng Meghalaya 2026 | XTSY",
    "titleLen": 44,
@@ -7073,7 +7369,12 @@
   "url": "/guides/car-booking-shillong",
   "status": 200,
   "words": 1111,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Car Booking Shillong — Instant Online | XTSY Rentals",
    "titleLen": 52,
@@ -7117,7 +7418,12 @@
   "url": "/guides/car-rental-guwahati",
   "status": 200,
   "words": 1271,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Car Rental in Guwahati — Best Rates 2026 | XTSY",
    "titleLen": 47,
@@ -7161,7 +7467,12 @@
   "url": "/guides/cherrapunji-tour-package",
   "status": 200,
   "words": 2252,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Cherrapunji Tour Package 2026: XTSY Root Bridge Tours",
    "titleLen": 53,
@@ -7205,7 +7516,12 @@
   "url": "/guides/chitwan-national-park-guide",
   "status": 200,
   "words": 961,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Chitwan National Park: Rhino Safari, Best Time & Getting Th…",
    "titleLen": 60,
@@ -7249,7 +7565,12 @@
   "url": "/guides/christmas-in-shillong",
   "status": 200,
   "words": 1733,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Christmas & New Year in Shillong 2026: What to Expect",
    "titleLen": 53,
@@ -7293,7 +7614,12 @@
   "url": "/guides/corporate-retreat-aizawl",
   "status": 200,
   "words": 1513,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Aizawl 2026 – XTSY",
    "titleLen": 39,
@@ -7337,7 +7663,12 @@
   "url": "/guides/corporate-retreat-assam",
   "status": 200,
   "words": 1348,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Assam 2026 – XTSY",
    "titleLen": 38,
@@ -7381,7 +7712,12 @@
   "url": "/guides/corporate-retreat-dawki",
   "status": 200,
   "words": 1551,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Dawki 2026 – XTSY",
    "titleLen": 38,
@@ -7425,7 +7761,12 @@
   "url": "/guides/corporate-retreat-guwahati",
   "status": 200,
   "words": 1513,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Guwahati 2026 – XTSY",
    "titleLen": 41,
@@ -7469,7 +7810,12 @@
   "url": "/guides/corporate-retreat-jowai",
   "status": 200,
   "words": 1513,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Jowai 2026 – XTSY",
    "titleLen": 38,
@@ -7513,7 +7859,12 @@
   "url": "/guides/corporate-retreat-kaziranga",
   "status": 200,
   "words": 1532,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Kaziranga 2026 – XTSY",
    "titleLen": 42,
@@ -7557,7 +7908,12 @@
   "url": "/guides/corporate-retreat-nongjrong",
   "status": 200,
   "words": 1428,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Nongjrong 2026 – XTSY",
    "titleLen": 42,
@@ -7601,7 +7957,12 @@
   "url": "/guides/corporate-retreat-shillong",
   "status": 200,
   "words": 867,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Shillong — Team Offsite | XTSY",
    "titleLen": 51,
@@ -7645,7 +8006,12 @@
   "url": "/guides/corporate-retreat-shnongpdeng",
   "status": 200,
   "words": 1456,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Shnongpdeng 2026 – XTSY",
    "titleLen": 44,
@@ -7689,7 +8055,12 @@
   "url": "/guides/corporate-retreat-tawang",
   "status": 200,
   "words": 1583,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Corporate Retreat in Tawang 2026 – XTSY",
    "titleLen": 39,
@@ -7733,7 +8104,12 @@
   "url": "/guides/couples-hostel-shillong",
   "status": 200,
   "words": 1902,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel for Couples in Shillong 2026: XTSY Private Rooms",
    "titleLen": 55,
@@ -7779,7 +8155,12 @@
   "url": "/guides/dawki-river-boating",
   "status": 200,
   "words": 1705,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Dawki Boating Price: ₹600–1,200 per Boat, Timings & Tips",
    "titleLen": 56,
@@ -7824,7 +8205,12 @@
   "url": "/guides/dawki-to-mawlynnong-guide",
   "status": 200,
   "words": 1524,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Dawki to Mawlynnong Day Trip Guide 2026 | XTSY",
    "titleLen": 46,
@@ -7868,7 +8254,12 @@
   "url": "/guides/dawki-tour-package",
   "status": 200,
   "words": 2256,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Dawki Tour Package 2026: Clear River & Camping | XTSY",
    "titleLen": 53,
@@ -7912,7 +8303,12 @@
   "url": "/guides/dorms-in-shillong",
   "status": 200,
   "words": 1459,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Dorms in Shillong | Best Hostels & Budget Stays",
    "titleLen": 47,
@@ -7958,7 +8354,12 @@
   "url": "/guides/everest-base-camp-trek",
   "status": 200,
   "words": 1048,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Everest Base Camp Trek: Route, Days, Altitude & Season",
    "titleLen": 54,
@@ -8002,7 +8403,12 @@
   "url": "/guides/fishing-in-dawki",
   "status": 200,
   "words": 1226,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Fishing in Dawki Meghalaya 2026 — Guide | XTSY",
    "titleLen": 46,
@@ -8047,7 +8453,12 @@
   "url": "/guides/glamping-in-shillong-last-minute",
   "status": 200,
   "words": 1104,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Glamping in Shillong Last Minute (2026) | XTSY",
    "titleLen": 46,
@@ -8098,7 +8509,12 @@
   "url": "/guides/glamping-in-shillong-this-weekend",
   "status": 200,
   "words": 1104,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Glamping in Shillong This Weekend (2026) | XTSY",
    "titleLen": 47,
@@ -8149,7 +8565,12 @@
   "url": "/guides/glamping-in-shillong-today",
   "status": 200,
   "words": 1102,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Glamping in Shillong Today (2026) | XTSY",
    "titleLen": 40,
@@ -8200,7 +8621,12 @@
   "url": "/guides/glamping-in-shillong-tomorrow",
   "status": 200,
   "words": 1102,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Glamping in Shillong Tomorrow (2026) | XTSY",
    "titleLen": 43,
@@ -8251,7 +8677,12 @@
   "url": "/guides/glamping-in-shillong-tonight",
   "status": 200,
   "words": 1102,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Glamping in Shillong Tonight (2026) | XTSY",
    "titleLen": 42,
@@ -8302,7 +8733,12 @@
   "url": "/guides/glamping-near-shillong-airport",
   "status": 200,
   "words": 1101,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Airport Glamping in Shillong (2026) | XTSY",
    "titleLen": 42,
@@ -8353,7 +8789,12 @@
   "url": "/guides/group-booking-shillong",
   "status": 200,
   "words": 1016,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Group Booking Shillong — Dorms & Rooms | XTSY",
    "titleLen": 45,
@@ -8416,7 +8857,12 @@
   "url": "/guides/group-stay-shillong",
   "status": 200,
   "words": 1520,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Group Stay in Shillong — 4 to 20 Guests | XTSY",
    "titleLen": 46,
@@ -8471,7 +8917,12 @@
   "url": "/guides/guwahati-to-baghmara",
   "status": 200,
   "words": 1712,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Baghmara (2026) | XTSY",
    "titleLen": 34,
@@ -8515,7 +8966,12 @@
   "url": "/guides/guwahati-to-bomdila",
   "status": 200,
   "words": 1733,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Bomdila (2026) | XTSY",
    "titleLen": 33,
@@ -8559,7 +9015,12 @@
   "url": "/guides/guwahati-to-cherrapunji",
   "status": 200,
   "words": 1706,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Cherrapunji (2026) | XTSY",
    "titleLen": 37,
@@ -8603,7 +9064,12 @@
   "url": "/guides/guwahati-to-dawki",
   "status": 200,
   "words": 1729,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Dawki (2026) | XTSY",
    "titleLen": 31,
@@ -8647,7 +9113,12 @@
   "url": "/guides/guwahati-to-dzukou-valley",
   "status": 200,
   "words": 1663,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Dzukou Valley (2026) | XTSY",
    "titleLen": 39,
@@ -8691,7 +9162,12 @@
   "url": "/guides/guwahati-to-itanagar",
   "status": 200,
   "words": 1682,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Itanagar (2026) | XTSY",
    "titleLen": 34,
@@ -8735,7 +9211,12 @@
   "url": "/guides/guwahati-to-jorhat",
   "status": 200,
   "words": 1674,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Jorhat (2026) | XTSY",
    "titleLen": 32,
@@ -8779,7 +9260,12 @@
   "url": "/guides/guwahati-to-jowai",
   "status": 200,
   "words": 1691,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Jowai (2026) | XTSY",
    "titleLen": 31,
@@ -8823,7 +9309,12 @@
   "url": "/guides/guwahati-to-kamakhya",
   "status": 200,
   "words": 1674,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Kamakhya (2026) | XTSY",
    "titleLen": 34,
@@ -8867,7 +9358,12 @@
   "url": "/guides/guwahati-to-kaziranga",
   "status": 200,
   "words": 1694,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Kaziranga (2026) | XTSY",
    "titleLen": 35,
@@ -8911,7 +9407,12 @@
   "url": "/guides/guwahati-to-kohima",
   "status": 200,
   "words": 1650,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Kohima (2026) | XTSY",
    "titleLen": 32,
@@ -8955,7 +9456,12 @@
   "url": "/guides/guwahati-to-majuli",
   "status": 200,
   "words": 1686,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Majuli (2026) | XTSY",
    "titleLen": 32,
@@ -8999,7 +9505,12 @@
   "url": "/guides/guwahati-to-mawlynnong",
   "status": 200,
   "words": 1724,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Mawlynnong (2026) | XTSY",
    "titleLen": 36,
@@ -9043,7 +9554,12 @@
   "url": "/guides/guwahati-to-mawsynram",
   "status": 200,
   "words": 1708,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Mawsynram (2026) | XTSY",
    "titleLen": 35,
@@ -9087,7 +9603,12 @@
   "url": "/guides/guwahati-to-meghalaya-road-trip",
   "status": 200,
   "words": 1476,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Meghalaya Road Trip Guide 2026 | XTSY",
    "titleLen": 49,
@@ -9131,7 +9652,12 @@
   "url": "/guides/guwahati-to-mon",
   "status": 200,
   "words": 1614,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Mon (2026) | XTSY — Routes, Costs & Stays",
    "titleLen": 53,
@@ -9175,7 +9701,12 @@
   "url": "/guides/guwahati-to-nongstoin",
   "status": 200,
   "words": 1680,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Nongstoin (2026) | XTSY",
    "titleLen": 35,
@@ -9219,7 +9750,12 @@
   "url": "/guides/guwahati-to-pasighat",
   "status": 200,
   "words": 1681,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Pasighat (2026) | XTSY",
    "titleLen": 34,
@@ -9263,7 +9799,12 @@
   "url": "/guides/guwahati-to-shillong",
   "status": 200,
   "words": 1936,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Shillong: Taxi, Bus, Fares and Time (2026)",
    "titleLen": 54,
@@ -9316,7 +9857,12 @@
   "url": "/guides/guwahati-to-sivasagar",
   "status": 200,
   "words": 1674,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Sivasagar (2026) | XTSY",
    "titleLen": 35,
@@ -9360,7 +9906,12 @@
   "url": "/guides/guwahati-to-tawang",
   "status": 200,
   "words": 1733,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Tawang (2026) | XTSY",
    "titleLen": 32,
@@ -9404,7 +9955,12 @@
   "url": "/guides/guwahati-to-tezpur",
   "status": 200,
   "words": 1529,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Tezpur (2026) | XTSY",
    "titleLen": 32,
@@ -9448,7 +10004,12 @@
   "url": "/guides/guwahati-to-tura",
   "status": 200,
   "words": 1725,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Tura (2026) | XTSY",
    "titleLen": 30,
@@ -9492,7 +10053,12 @@
   "url": "/guides/guwahati-to-williamnagar",
   "status": 200,
   "words": 1679,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Williamnagar (2026) | XTSY",
    "titleLen": 38,
@@ -9536,7 +10102,12 @@
   "url": "/guides/guwahati-to-ziro",
   "status": 200,
   "words": 1717,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Guwahati to Ziro (2026) | XTSY",
    "titleLen": 30,
@@ -9581,6 +10152,10 @@
   "status": 200,
   "words": 1033,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\""
@@ -9670,7 +10245,12 @@
   "url": "/guides/honeymoon-package-meghalaya",
   "status": 200,
   "words": 1405,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Honeymoon Package Meghalaya 2026 – Custom by XTSY",
    "titleLen": 49,
@@ -9714,7 +10294,12 @@
   "url": "/guides/honeymoon-package-shillong",
   "status": 200,
   "words": 1403,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Honeymoon Package Shillong 2026 – Custom by XTSY",
    "titleLen": 48,
@@ -9758,7 +10343,12 @@
   "url": "/guides/hospital-accommodation-shillong",
   "status": 200,
   "words": 968,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hospital Accommodation Shillong — Near NEIGRIHMS",
    "titleLen": 48,
@@ -9817,7 +10407,12 @@
   "url": "/guides/hostel-in-shillong-last-minute",
   "status": 200,
   "words": 1187,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel in Shillong Last Minute — XTSY, New Shillong Township",
    "titleLen": 60,
@@ -9880,7 +10475,12 @@
   "url": "/guides/hostel-in-shillong-now",
   "status": 200,
   "words": 1188,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel in Shillong Right Now — XTSY, New Shillong Township",
    "titleLen": 58,
@@ -9943,7 +10543,12 @@
   "url": "/guides/hostel-in-shillong-this-weekend",
   "status": 200,
   "words": 1189,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel in Shillong This Weekend",
    "titleLen": 31,
@@ -10006,7 +10611,12 @@
   "url": "/guides/hostel-in-shillong-tomorrow",
   "status": 200,
   "words": 1178,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel in Shillong Tomorrow — XTSY, New Shillong Township",
    "titleLen": 57,
@@ -10069,7 +10679,12 @@
   "url": "/guides/hostel-in-shillong-tonight",
   "status": 200,
   "words": 1181,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel in Shillong Tonight — XTSY, New Shillong Township",
    "titleLen": 56,
@@ -10132,7 +10747,12 @@
   "url": "/guides/hostel-near-meghalaya-assembly",
   "status": 200,
   "words": 1120,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near the new Assembly | XTSY New Shillong",
    "titleLen": 48,
@@ -10193,7 +10813,12 @@
   "url": "/guides/hostel-near-mlcu-sti-hub",
   "status": 200,
   "words": 1133,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near the MLCU STI Hub | XTSY New Shillong",
    "titleLen": 48,
@@ -10254,7 +10879,12 @@
   "url": "/guides/hostel-near-police-bazar-shillong",
   "status": 200,
   "words": 1099,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near Police Bazar: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 59,
@@ -10317,7 +10947,12 @@
   "url": "/guides/hostel-near-shillong-airport",
   "status": 200,
   "words": 1107,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near Shillong Airport (Umroi): XTSY, New Shillong",
    "titleLen": 56,
@@ -10380,7 +11015,12 @@
   "url": "/guides/hostel-near-windermere-resort-shillong",
   "status": 200,
   "words": 1074,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near Windermere Resort | XTSY New Shillong",
    "titleLen": 49,
@@ -10441,7 +11081,12 @@
   "url": "/guides/hostel-near-zostel-shillong",
   "status": 200,
   "words": 1053,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near Zostel Shillong | XTSY New Shillong",
    "titleLen": 47,
@@ -10512,6 +11157,10 @@
     "detail": "25 (expected 267) — \" Google from 267 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Trips: XTSY: Private Meg\""
    },
    {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
+   {
     "rule": "policy:pets",
     "detail": "SY: Cats and birds welcome; dogs depending on breed and size. Zostel: No pets. ✓ Age: XTSY: Main guest 18+; children in"
    },
@@ -10568,7 +11217,12 @@
   "url": "/guides/hostels-in-shillong-today",
   "status": 200,
   "words": 1169,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostels in Shillong Today — Beds from ₹450 | XTSY",
    "titleLen": 49,
@@ -10631,7 +11285,12 @@
   "url": "/guides/hotels-in-shillong-available-now",
   "status": 200,
   "words": 1048,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hotels in Shillong Available Now (1 January 1970)",
    "titleLen": 49,
@@ -10694,7 +11353,12 @@
   "url": "/guides/how-to-reach-cherrapunji",
   "status": 200,
   "words": 1477,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "How to Reach Cherrapunji 2026 — From Shillong & More",
    "titleLen": 52,
@@ -10738,7 +11402,12 @@
   "url": "/guides/how-to-reach-dawki",
   "status": 200,
   "words": 1506,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "How to Reach Dawki 2026 — Crystal River Guide | XTSY",
    "titleLen": 52,
@@ -10782,7 +11451,12 @@
   "url": "/guides/how-to-reach-meghalaya-from-bangalore",
   "status": 200,
   "words": 1343,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "How to Reach Meghalaya from Bangalore 2026 — Guide",
    "titleLen": 50,
@@ -10826,7 +11500,12 @@
   "url": "/guides/how-to-reach-meghalaya-from-delhi",
   "status": 200,
   "words": 1366,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "How to Reach Meghalaya from Delhi 2026 — Best Routes",
    "titleLen": 52,
@@ -10870,7 +11549,12 @@
   "url": "/guides/how-to-reach-meghalaya-from-kolkata",
   "status": 200,
   "words": 1346,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "How to Reach Meghalaya from Kolkata 2026 — Guide",
    "titleLen": 48,
@@ -10914,7 +11598,12 @@
   "url": "/guides/how-to-reach-meghalaya-from-mumbai",
   "status": 200,
   "words": 1379,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "How to Reach Meghalaya from Mumbai 2026 — Guide",
    "titleLen": 47,
@@ -10958,7 +11647,12 @@
   "url": "/guides/how-to-reach-shillong",
   "status": 200,
   "words": 1525,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "How to Reach Shillong by Air, Train and Road (2026)",
    "titleLen": 51,
@@ -11003,6 +11697,10 @@
   "status": 200,
   "words": 1339,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \"oad distances: OSRM. Shillong air: CREA snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\""
@@ -11052,6 +11750,10 @@
   "status": 200,
   "words": 1332,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
@@ -11104,7 +11806,12 @@
   "url": "/guides/india-to-nepal-by-road",
   "status": 200,
   "words": 1437,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "India to Nepal by Road: Border Crossings, Documents, Routes",
    "titleLen": 59,
@@ -11149,6 +11856,10 @@
   "status": 200,
   "words": 1554,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \"ents advise Official advice, as published: ✓ United States (16 June 2025): Manipur Level 4, do not travel; Northe\""
@@ -11205,7 +11916,12 @@
   "url": "/guides/janakpur-dham-guide",
   "status": 200,
   "words": 939,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Janakpur Dham, Nepal: Janaki Mandir & How to Reach",
    "titleLen": 50,
@@ -11249,7 +11965,12 @@
   "url": "/guides/kathmandu-to-pokhara",
   "status": 200,
   "words": 916,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Kathmandu to Pokhara: Bus, Car or Flight, Time & Stops",
    "titleLen": 54,
@@ -11293,7 +12014,12 @@
   "url": "/guides/kathmandu-travel-guide",
   "status": 200,
   "words": 971,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Kathmandu Guide: Pashupatinath, Stupas & Durbar Squares",
    "titleLen": 55,
@@ -11337,7 +12063,12 @@
   "url": "/guides/kayaking-in-meghalaya",
   "status": 200,
   "words": 1114,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Kayaking in Meghalaya — Dawki & Shnongpdeng | XTSY",
    "titleLen": 50,
@@ -11381,7 +12112,12 @@
   "url": "/guides/kongthong-whistling-village",
   "status": 200,
   "words": 1561,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Kongthong — The Whistling Village of Meghalaya",
    "titleLen": 46,
@@ -11427,6 +12163,10 @@
   "status": 200,
   "words": 1855,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \"our plastic back up with you. Sources KRC Times and Virthli, 1 July 2025 (guide order); Tour Meghalaya and Discov\""
@@ -11479,7 +12219,12 @@
   "url": "/guides/long-stay-hostel-shillong",
   "status": 200,
   "words": 1114,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Long Stay Hostel Shillong — Weekly & Monthly | XTSY",
    "titleLen": 51,
@@ -11542,7 +12287,12 @@
   "url": "/guides/long-weekends-2027-india-trips",
   "status": 200,
   "words": 1768,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Long Weekends 2027 in India: Dates and Where to Go",
    "titleLen": 50,
@@ -11586,7 +12336,12 @@
   "url": "/guides/lumbini-travel-guide",
   "status": 200,
   "words": 922,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Lumbini Travel Guide: Buddha's Birthplace from India",
    "titleLen": 52,
@@ -11630,7 +12385,12 @@
   "url": "/guides/luxury-resorts-for-couples-shillong",
   "status": 200,
   "words": 1037,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Luxury Resorts for Couples in Shillong | Experience by XTSY",
    "titleLen": 59,
@@ -11693,7 +12453,12 @@
   "url": "/guides/luxury-stays-in-india",
   "status": 200,
   "words": 998,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Luxury Stays in India — Unique Experiences | XTSY",
    "titleLen": 49,
@@ -11756,7 +12521,12 @@
   "url": "/guides/manipur-tour-packages",
   "status": 200,
   "words": 1487,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Tour packages Manipur (2026) | XTSY",
    "titleLen": 35,
@@ -11801,6 +12571,10 @@
   "status": 200,
   "words": 1727,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\""
@@ -11849,7 +12623,12 @@
   "url": "/guides/meghalaya-adventure-package",
   "status": 200,
   "words": 1239,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Adventure Package — Trek, Camp, Explore",
    "titleLen": 49,
@@ -11893,7 +12672,12 @@
   "url": "/guides/meghalaya-backpacking-guide",
   "status": 200,
   "words": 1565,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Backpacking Guide 2026 — Budget Travel Tips",
    "titleLen": 53,
@@ -12018,7 +12802,12 @@
   "url": "/guides/meghalaya-honeymoon-package",
   "status": 200,
   "words": 1305,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Honeymoon Package: Prices for Couples | XTSY",
    "titleLen": 54,
@@ -12062,7 +12851,12 @@
   "url": "/guides/meghalaya-in-april",
   "status": 200,
   "words": 1386,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in April 2026 — Weather & Guide | XTSY",
    "titleLen": 48,
@@ -12106,7 +12900,12 @@
   "url": "/guides/meghalaya-in-august",
   "status": 200,
   "words": 1369,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in August 2026 — Weather & Guide | XTSY",
    "titleLen": 49,
@@ -12150,7 +12949,12 @@
   "url": "/guides/meghalaya-in-december",
   "status": 200,
   "words": 1370,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in December 2026 — Weather & Guide | XTSY",
    "titleLen": 51,
@@ -12194,7 +12998,12 @@
   "url": "/guides/meghalaya-in-february",
   "status": 200,
   "words": 1387,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in February 2026 — Weather & Guide | XTSY",
    "titleLen": 51,
@@ -12238,7 +13047,12 @@
   "url": "/guides/meghalaya-in-january",
   "status": 200,
   "words": 1405,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in January: Cold, Clear and Worth It?",
    "titleLen": 47,
@@ -12282,7 +13096,12 @@
   "url": "/guides/meghalaya-in-july",
   "status": 200,
   "words": 1376,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in July 2026 — Weather & Guide | XTSY",
    "titleLen": 47,
@@ -12326,7 +13145,12 @@
   "url": "/guides/meghalaya-in-june",
   "status": 200,
   "words": 1375,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in June 2026 — Weather & Guide | XTSY",
    "titleLen": 47,
@@ -12370,7 +13194,12 @@
   "url": "/guides/meghalaya-in-march",
   "status": 200,
   "words": 1385,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in March 2026 — Weather & Guide | XTSY",
    "titleLen": 48,
@@ -12414,7 +13243,12 @@
   "url": "/guides/meghalaya-in-may",
   "status": 200,
   "words": 1372,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in May 2026 — Weather & Guide | XTSY",
    "titleLen": 46,
@@ -12458,7 +13292,12 @@
   "url": "/guides/meghalaya-in-november",
   "status": 200,
   "words": 1366,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in November 2026 — Weather & Guide | XTSY",
    "titleLen": 51,
@@ -12502,7 +13341,12 @@
   "url": "/guides/meghalaya-in-october",
   "status": 200,
   "words": 1374,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in October 2026 — Weather & Guide | XTSY",
    "titleLen": 50,
@@ -12546,7 +13390,12 @@
   "url": "/guides/meghalaya-in-september",
   "status": 200,
   "words": 1364,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in September 2026 — Weather & Guide | XTSY",
    "titleLen": 52,
@@ -12591,6 +13440,10 @@
   "status": 200,
   "words": 1797,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \" 2026, two sources each. Trekking rule: KRC Times and Virthli, 1 July 2025. Drive times are planning estimates. Che\""
@@ -12639,7 +13492,12 @@
   "url": "/guides/meghalaya-monsoon-travel-guide",
   "status": 200,
   "words": 1401,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya in Monsoon — Rainy Season Travel Guide",
    "titleLen": 48,
@@ -12684,6 +13542,10 @@
   "status": 200,
   "words": 1668,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \"a do not. Sources Meghalaya Tourism FAQs; Outlook Traveller (19 Jun 2025) on guest registration; NE Now (16 Jun 2\""
@@ -12777,7 +13639,12 @@
   "url": "/guides/meghalaya-photography-tour",
   "status": 200,
   "words": 1218,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Photography Tour — Capture the Beauty",
    "titleLen": 47,
@@ -12821,7 +13688,12 @@
   "url": "/guides/meghalaya-road-trip-guide",
   "status": 200,
   "words": 1491,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Road Trip Guide — Routes, Tips & Stops",
    "titleLen": 48,
@@ -12869,6 +13741,10 @@
    {
     "rule": "price:king/private room",
     "detail": "₹4100 — \"nd trek guide fees Pricing ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Prices are per \""
+   },
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
    }
   ],
   "seo": {
@@ -12914,7 +13790,12 @@
   "url": "/guides/meghalaya-tour-package-5-days",
   "status": 200,
   "words": 1332,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "5 Day Meghalaya Tour Package with Stay and Cab | XTSY",
    "titleLen": 53,
@@ -12958,7 +13839,12 @@
   "url": "/guides/meghalaya-tour-package-7-days",
   "status": 200,
   "words": 1243,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "7 Day Meghalaya Tour Package with Stays and Cab | XTSY",
    "titleLen": 54,
@@ -13002,7 +13888,12 @@
   "url": "/guides/meghalaya-tour-packages-pillar",
   "status": 200,
   "words": 2041,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Tour Packages 2026 | Local Experts at XTSY",
    "titleLen": 52,
@@ -13046,7 +13937,12 @@
   "url": "/guides/meghalaya-travel-guide",
   "status": 200,
   "words": 2550,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Travel Guide 2026 — Ultimate Planning Resource",
    "titleLen": 56,
@@ -13090,7 +13986,12 @@
   "url": "/guides/meghalaya-trip-cost",
   "status": 200,
   "words": 1413,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Meghalaya Trip Cost 2026 — Complete Budget Breakdown",
    "titleLen": 52,
@@ -13260,7 +14161,12 @@
   "url": "/guides/mizoram-tour-packages",
   "status": 200,
   "words": 1509,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Tour packages Mizoram (2026) | XTSY",
    "titleLen": 35,
@@ -13304,7 +14210,12 @@
   "url": "/guides/muktinath-yatra",
   "status": 200,
   "words": 1044,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Muktinath Yatra from India: Route, Permits & Best Time",
    "titleLen": 54,
@@ -13348,7 +14259,12 @@
   "url": "/guides/nagaland-tour-packages",
   "status": 200,
   "words": 1389,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Tour packages Nagaland (2026) | XTSY",
    "titleLen": 36,
@@ -13541,7 +14457,12 @@
   "url": "/guides/nepal-trip-from-india",
   "status": 200,
   "words": 1161,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Nepal Trip from India: Documents, Routes & Best Time",
    "titleLen": 52,
@@ -13586,6 +14507,10 @@
   "status": 200,
   "words": 1457,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \" (53 acres, ₹1,188 crore) had its foundation stone laid on 21 January 2025. It is under construction, with completi\""
@@ -13638,7 +14563,12 @@
   "url": "/guides/new-year-trips-in-india",
   "status": 200,
   "words": 1409,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "New Year Trips in India 2026–27: 10 Places to Ring It In",
    "titleLen": 56,
@@ -13682,7 +14612,12 @@
   "url": "/guides/nongjrong-tour-package",
   "status": 200,
   "words": 1295,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Nongjrong Tour Package from Shillong | XTSY",
    "titleLen": 43,
@@ -13726,7 +14661,12 @@
   "url": "/guides/north-east-trip-guide",
   "status": 200,
   "words": 1459,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "North East India Trip Guide 2026 | XTSY Travel",
    "titleLen": 46,
@@ -13771,6 +14711,10 @@
   "status": 200,
   "words": 1474,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
@@ -13820,6 +14764,10 @@
   "status": 200,
   "words": 1468,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
@@ -13874,6 +14822,10 @@
   "words": 1826,
   "findings": [
    {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
+   {
     "rule": "stale:year",
     "detail": "2024 — \", and The Palanquin, October 2026 (fees); Morung Express, 18 December 2024 (PAP); Northeast Now, 17 November 2026 (\""
    },
@@ -13927,6 +14879,10 @@
   "words": 1956,
   "findings": [
    {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
+   {
     "rule": "stale:year",
     "detail": "2025 — \"Infra News, October 2026. Vehicle rental rule: Northeast Now, 16 June 2025, and The Northeast Post, 25 May 2026. Ch\""
    }
@@ -13975,6 +14931,10 @@
   "status": 200,
   "words": 1556,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
@@ -14031,7 +14991,12 @@
   "url": "/guides/offbeat-meghalaya",
   "status": 200,
   "words": 1420,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Offbeat Places in Meghalaya 2026 — Hidden Gems | XTSY",
    "titleLen": 53,
@@ -14076,6 +15041,10 @@
   "status": 200,
   "words": 1434,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
@@ -14124,7 +15093,12 @@
   "url": "/guides/outdoor-venue-shillong",
   "status": 200,
   "words": 822,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Outdoor Venue in Shillong — Events & Weddings | XTSY",
    "titleLen": 52,
@@ -14168,7 +15142,12 @@
   "url": "/guides/paro-tigers-nest-trek",
   "status": 200,
   "words": 988,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Tiger's Nest Trek, Paro: Altitude, Time & Tips",
    "titleLen": 46,
@@ -14212,7 +15191,12 @@
   "url": "/guides/pashupatinath-temple-guide",
   "status": 200,
   "words": 981,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Pashupatinath Temple, Kathmandu: Visit, Aarti & Rules",
    "titleLen": 53,
@@ -14256,7 +15240,12 @@
   "url": "/guides/places-to-visit-in-india-in-april",
   "status": 200,
   "words": 1492,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in April: 10 Best Picks",
    "titleLen": 48,
@@ -14300,7 +15289,12 @@
   "url": "/guides/places-to-visit-in-india-in-august",
   "status": 200,
   "words": 1635,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in August: 10 Best Picks",
    "titleLen": 49,
@@ -14344,7 +15338,12 @@
   "url": "/guides/places-to-visit-in-india-in-december",
   "status": 200,
   "words": 1539,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in December: 10 Best Picks",
    "titleLen": 51,
@@ -14388,7 +15387,12 @@
   "url": "/guides/places-to-visit-in-india-in-february",
   "status": 200,
   "words": 1537,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in February: 10 Best Picks",
    "titleLen": 51,
@@ -14432,7 +15436,12 @@
   "url": "/guides/places-to-visit-in-india-in-january",
   "status": 200,
   "words": 1563,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in January: 10 Best Picks",
    "titleLen": 50,
@@ -14476,7 +15485,12 @@
   "url": "/guides/places-to-visit-in-india-in-july",
   "status": 200,
   "words": 1598,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in July: 9 Best Picks",
    "titleLen": 46,
@@ -14520,7 +15534,12 @@
   "url": "/guides/places-to-visit-in-india-in-june",
   "status": 200,
   "words": 1584,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in June: 9 Best Picks",
    "titleLen": 46,
@@ -14564,7 +15583,12 @@
   "url": "/guides/places-to-visit-in-india-in-march",
   "status": 200,
   "words": 1494,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in March: 10 Best Picks",
    "titleLen": 48,
@@ -14608,7 +15632,12 @@
   "url": "/guides/places-to-visit-in-india-in-may",
   "status": 200,
   "words": 1481,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in May: 10 Best Picks",
    "titleLen": 46,
@@ -14652,7 +15681,12 @@
   "url": "/guides/places-to-visit-in-india-in-monsoon",
   "status": 200,
   "words": 1468,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in Monsoon: 12 Best Picks",
    "titleLen": 50,
@@ -14696,7 +15730,12 @@
   "url": "/guides/places-to-visit-in-india-in-november",
   "status": 200,
   "words": 1494,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in November: 10 Best Picks",
    "titleLen": 51,
@@ -14740,7 +15779,12 @@
   "url": "/guides/places-to-visit-in-india-in-october",
   "status": 200,
   "words": 1394,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in October: 10 Best Picks",
    "titleLen": 50,
@@ -14784,7 +15828,12 @@
   "url": "/guides/places-to-visit-in-india-in-september",
   "status": 200,
   "words": 1517,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in September: 10 Best Picks",
    "titleLen": 52,
@@ -14828,7 +15877,12 @@
   "url": "/guides/places-to-visit-in-india-in-summer",
   "status": 200,
   "words": 1397,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in Summer: 12 Best Picks",
    "titleLen": 49,
@@ -14872,7 +15926,12 @@
   "url": "/guides/places-to-visit-in-india-in-winter",
   "status": 200,
   "words": 1474,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Places to Visit in India in Winter: 12 Best Picks",
    "titleLen": 49,
@@ -14958,7 +16017,12 @@
   "url": "/guides/pluxee-accepted-shillong",
   "status": 200,
   "words": 1395,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Pluxee Accepted in Shillong: TAB Bistro and XTSY Stays",
    "titleLen": 54,
@@ -15002,7 +16066,12 @@
   "url": "/guides/pokhara-travel-guide",
   "status": 200,
   "words": 914,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Pokhara Travel Guide: Phewa Lake, Sarangkot & Treks",
    "titleLen": 51,
@@ -15046,7 +16115,12 @@
   "url": "/guides/poon-hill-trek",
   "status": 200,
   "words": 1010,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Poon Hill Trek, Nepal: Route, Days, Permits & Best Time",
    "titleLen": 55,
@@ -15090,7 +16164,12 @@
   "url": "/guides/pre-wedding-shoot-meghalaya",
   "status": 200,
   "words": 905,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Pre-Wedding Shoot in Meghalaya — Best Locations 2026",
    "titleLen": 52,
@@ -15134,7 +16213,12 @@
   "url": "/guides/pre-wedding-shoot-venue-shillong",
   "status": 200,
   "words": 1175,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Pre-Wedding Shoot Venue in Shillong | TAB Bistro",
    "titleLen": 48,
@@ -15178,7 +16262,12 @@
   "url": "/guides/private-rooms-in-shillong",
   "status": 200,
   "words": 1256,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms in Shillong for Families & Couples | XTSY",
    "titleLen": 55,
@@ -15231,7 +16320,12 @@
   "url": "/guides/punakha-travel-guide",
   "status": 200,
   "words": 930,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Punakha Travel Guide: Punakha Dzong & Dochula Pass",
    "titleLen": 50,
@@ -15275,7 +16369,12 @@
   "url": "/guides/pure-veg-restaurant-shillong",
   "status": 200,
   "words": 1169,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Pure Veg & Vegetarian Food in Shillong: Where to Eat",
    "titleLen": 52,
@@ -15319,7 +16418,12 @@
   "url": "/guides/restaurant-near-iim-shillong",
   "status": 200,
   "words": 1208,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Restaurant Near IIM Shillong: 3.1 km, 15% Off With Your ID",
    "titleLen": 58,
@@ -15363,7 +16467,12 @@
   "url": "/guides/restaurant-near-mlcu-shillong",
   "status": 200,
   "words": 1207,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Restaurant Near MLCU: 9.6 km, 15% Off With Your ID",
    "titleLen": 50,
@@ -15407,7 +16516,12 @@
   "url": "/guides/restaurant-near-neiah-shillong",
   "status": 200,
   "words": 1208,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Restaurant Near NEIAH: 1.2 km, 15% Off With Your ID",
    "titleLen": 51,
@@ -15451,7 +16565,12 @@
   "url": "/guides/restaurant-near-neigrims-shillong",
   "status": 200,
   "words": 1207,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Restaurant Near NEIGRIHMS: 2.2 km, 15% Off With Your ID",
    "titleLen": 55,
@@ -15495,7 +16614,12 @@
   "url": "/guides/restaurant-near-nift-shillong",
   "status": 200,
   "words": 1224,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Restaurant Near NIFT Shillong: 1.6 km, 15% Off With Your ID",
    "titleLen": 59,
@@ -15539,7 +16663,12 @@
   "url": "/guides/restaurants-in-new-shillong-township",
   "status": 200,
   "words": 1217,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Restaurants in New Shillong Township: 10% Off Dine-In",
    "titleLen": 53,
@@ -15583,7 +16712,12 @@
   "url": "/guides/rooms-near-iim-shillong",
   "status": 200,
   "words": 1137,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near IIM Shillong | XTSY New Shillong",
    "titleLen": 51,
@@ -15636,7 +16770,12 @@
   "url": "/guides/rooms-near-laitumkhrah-shillong",
   "status": 200,
   "words": 1159,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near Laitumkhrah: Family & Couple Stays | XTSY",
    "titleLen": 60,
@@ -15689,7 +16828,12 @@
   "url": "/guides/rooms-near-meghalaya-assembly",
   "status": 200,
   "words": 1173,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near the new Assembly | XTSY New Shillong",
    "titleLen": 55,
@@ -15742,7 +16886,12 @@
   "url": "/guides/rooms-near-mlcu-shillong",
   "status": 200,
   "words": 1155,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near MLCU: Family & Couple Stays | XTSY",
    "titleLen": 53,
@@ -15795,7 +16944,12 @@
   "url": "/guides/rooms-near-mlcu-sti-hub",
   "status": 200,
   "words": 1190,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near the MLCU STI Hub | XTSY New Shillong",
    "titleLen": 55,
@@ -15848,7 +17002,12 @@
   "url": "/guides/rooms-near-nehu",
   "status": 200,
   "words": 1155,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near NEHU: Family & Couple Stays | XTSY",
    "titleLen": 53,
@@ -15901,7 +17060,12 @@
   "url": "/guides/rooms-near-neiah-shillong",
   "status": 200,
   "words": 1142,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near NEIAH: Family & Couple Stays | XTSY",
    "titleLen": 54,
@@ -15954,7 +17118,12 @@
   "url": "/guides/rooms-near-neigrihms",
   "status": 200,
   "words": 1138,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near NEIGRIHMS: Family & Couple Stays | XTSY",
    "titleLen": 58,
@@ -16007,7 +17176,12 @@
   "url": "/guides/rooms-near-nielit-shillong",
   "status": 200,
   "words": 1147,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near NIELIT Shillong | XTSY New Shillong",
    "titleLen": 54,
@@ -16060,7 +17234,12 @@
   "url": "/guides/rooms-near-nift-shillong",
   "status": 200,
   "words": 1139,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near NIFT Shillong | XTSY New Shillong",
    "titleLen": 52,
@@ -16113,7 +17292,12 @@
   "url": "/guides/rooms-near-police-bazar-shillong",
   "status": 200,
   "words": 1146,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near Police Bazar | XTSY New Shillong",
    "titleLen": 51,
@@ -16166,7 +17350,12 @@
   "url": "/guides/rooms-near-shillong-airport",
   "status": 200,
   "words": 1160,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near Shillong Airport | XTSY New Shillong",
    "titleLen": 55,
@@ -16220,6 +17409,10 @@
   "status": 200,
   "words": 1164,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\""
@@ -16277,7 +17470,12 @@
   "url": "/guides/rooms-near-windermere-resort-shillong",
   "status": 200,
   "words": 1153,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Private Rooms near Windermere Resort | XTSY New Shillong",
    "titleLen": 56,
@@ -16332,6 +17530,10 @@
   "words": 1391,
   "findings": [
    {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
+   {
     "rule": "stale:year",
     "detail": "2025 — \"exists. Advisories: US State Department India Travel Advisory (16 Jun 2025); UK FCDO India travel advice (updated 7\""
    }
@@ -16379,7 +17581,12 @@
   "url": "/guides/scooty-rental-shillong",
   "status": 200,
   "words": 1159,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Scooty Rent in Shillong: ₹700 a Day, ₹1,200 for 2 Days",
    "titleLen": 54,
@@ -16423,7 +17630,12 @@
   "url": "/guides/self-drive-car-guwahati",
   "status": 200,
   "words": 1299,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Self Drive Car Rental Guwahati 2026 | XTSY Rentals",
    "titleLen": 50,
@@ -16467,7 +17679,12 @@
   "url": "/guides/shillong-cherry-blossom-festival",
   "status": 200,
   "words": 1420,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Shillong Cherry Blossom Festival 2026: Dates & Stay",
    "titleLen": 51,
@@ -16528,6 +17745,10 @@
    {
     "rule": "price:6-bed dorm",
     "detail": "₹650 — \"he 6-bed standard dorm (no lockers), ₹550 in the 6-bed mixed dorm and ₹650 in the 4-bed women-only dorm, per person per \""
+   },
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
    }
   ],
   "seo": {
@@ -16592,7 +17813,12 @@
   "url": "/guides/shillong-last-minute-stays",
   "status": 200,
   "words": 1114,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Last Minute Stays in Shillong — Available Now (1 January 19…",
    "titleLen": 60,
@@ -16655,7 +17881,12 @@
   "url": "/guides/shillong-stay-tonight",
   "status": 200,
   "words": 1102,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Stay in Shillong Tonight — Rooms & Beds Available (1 Januar…",
    "titleLen": 60,
@@ -16734,7 +17965,12 @@
   "url": "/guides/shillong-to-cherrapunji-road-trip",
   "status": 200,
   "words": 1670,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Shillong to Cherrapunji Distance: 54 km, 2 Hours by Road",
    "titleLen": 56,
@@ -16778,7 +18014,12 @@
   "url": "/guides/shillong-to-dawki-trip",
   "status": 200,
   "words": 1503,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Shillong to Dawki Day Trip: Timing It for Clear Water",
    "titleLen": 53,
@@ -16822,7 +18063,12 @@
   "url": "/guides/shillong-to-nongjrong",
   "status": 200,
   "words": 1524,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Shillong to Nongjrong Distance: 60 km, About 2 Hours",
    "titleLen": 52,
@@ -16874,6 +18120,10 @@
    {
     "rule": "price:king/private room",
     "detail": "₹4100 — \"and Mawphlang Sacred Forest: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Can XTSY help \""
+   },
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
    }
   ],
   "seo": {
@@ -16919,7 +18169,12 @@
   "url": "/guides/shillong-vacation-planner",
   "status": 200,
   "words": 1413,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Shillong Vacation Planner 2026 — Complete Guide",
    "titleLen": 47,
@@ -16963,7 +18218,12 @@
   "url": "/guides/shillong-weekend-trip",
   "status": 200,
   "words": 1336,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Shillong Weekend Trip — 2 Night 3 Day Plan",
    "titleLen": 42,
@@ -17007,7 +18267,12 @@
   "url": "/guides/solo-travel-hostel-shillong",
   "status": 200,
   "words": 1959,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Solo Travel Hostel in Shillong 2026: Why XTSY is Safest",
    "titleLen": 55,
@@ -17053,7 +18318,12 @@
   "url": "/guides/solo-trip-meghalaya",
   "status": 200,
   "words": 1476,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Solo Trip to Meghalaya 2026 — Complete Guide | XTSY",
    "titleLen": 51,
@@ -17097,7 +18367,12 @@
   "url": "/guides/stay-near-iim-shillong",
   "status": 200,
   "words": 1049,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near IIM Shillong: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 59,
@@ -17160,7 +18435,12 @@
   "url": "/guides/stay-near-laitumkhrah-shillong",
   "status": 200,
   "words": 1098,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near Laitumkhrah: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 58,
@@ -17221,7 +18501,12 @@
   "url": "/guides/stay-near-mlcu-shillong",
   "status": 200,
   "words": 1094,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near MLCU: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 51,
@@ -17282,7 +18567,12 @@
   "url": "/guides/stay-near-nehu",
   "status": 200,
   "words": 1055,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near NEHU: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 51,
@@ -17345,7 +18635,12 @@
   "url": "/guides/stay-near-neiah",
   "status": 200,
   "words": 1096,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near NEIAH: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 52,
@@ -17406,7 +18701,12 @@
   "url": "/guides/stay-near-neigrims",
   "status": 200,
   "words": 1051,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near NEIGRIHMS: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 56,
@@ -17469,7 +18769,12 @@
   "url": "/guides/stay-near-nielit-shillong",
   "status": 200,
   "words": 1085,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near NIELIT Shillong | XTSY New Shillong",
    "titleLen": 47,
@@ -17530,7 +18835,12 @@
   "url": "/guides/stay-near-nift-shillong",
   "status": 200,
   "words": 1067,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Hostel near NIFT Shillong: Dorms & Rooms | XTSY New Shillong",
    "titleLen": 60,
@@ -17594,6 +18904,10 @@
   "status": 200,
   "words": 1130,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \" Sources Sources: Meghalaya CM Office, Feb 2022; India Today NE, May 2025. Checked 2026-12-05. Why Travellers Pic\""
@@ -17659,7 +18973,12 @@
   "url": "/guides/stays-in-shillong",
   "status": 200,
   "words": 1006,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY",
    "titleLen": 57,
@@ -17722,7 +19041,12 @@
   "url": "/guides/suv-rental-shillong",
   "status": 200,
   "words": 1118,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "SUV Rental in Shillong — 4x4 for Meghalaya | XTSY",
    "titleLen": 49,
@@ -17766,7 +19090,12 @@
   "url": "/guides/thimphu-travel-guide",
   "status": 200,
   "words": 925,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Thimphu Travel Guide: Dzong, Buddha Dordenma & Days",
    "titleLen": 51,
@@ -17852,7 +19181,12 @@
   "url": "/guides/things-to-do-meghalaya",
   "status": 200,
   "words": 1899,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "50 Best Things to Do in Meghalaya | Activity Guide",
    "titleLen": 50,
@@ -17896,7 +19230,12 @@
   "url": "/guides/tour-operators-meghalaya",
   "status": 200,
   "words": 1230,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Best Tour Operators in Meghalaya 2026 | XTSY",
    "titleLen": 44,
@@ -17940,7 +19279,12 @@
   "url": "/guides/tour-operators-shillong",
   "status": 200,
   "words": 1196,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Tour Operators in Shillong 2026 — Best Rated | XTSY",
    "titleLen": 51,
@@ -17988,6 +19332,10 @@
    {
     "rule": "price:king/private room",
     "detail": "₹4100 — \": ✓ 3-day Shillong weekend: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong ✓ 5-day Shillon\""
+   },
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
    }
   ],
   "seo": {
@@ -18033,7 +19381,12 @@
   "url": "/guides/trekking-in-meghalaya",
   "status": 200,
   "words": 1692,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Trekking in Meghalaya 2026 — 15 Best Trails & Routes",
    "titleLen": 52,
@@ -18077,7 +19430,12 @@
   "url": "/guides/unique-luxury-stay-india",
   "status": 200,
   "words": 1035,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Unique Luxury Stays in India — Experience by XTSY",
    "titleLen": 49,
@@ -18140,7 +19498,12 @@
   "url": "/guides/weekend-getaways-from-bangalore",
   "status": 200,
   "words": 1210,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Bangalore: 8 Trips by Road",
    "titleLen": 48,
@@ -18184,7 +19547,12 @@
   "url": "/guides/weekend-getaways-from-chennai",
   "status": 200,
   "words": 1223,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Chennai: 7 Trips by Road",
    "titleLen": 46,
@@ -18228,7 +19596,12 @@
   "url": "/guides/weekend-getaways-from-coimbatore",
   "status": 200,
   "words": 1244,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Coimbatore: 7 Trips by Road",
    "titleLen": 49,
@@ -18272,7 +19645,12 @@
   "url": "/guides/weekend-getaways-from-delhi",
   "status": 200,
   "words": 1209,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Delhi: 8 Trips by Road",
    "titleLen": 44,
@@ -18316,7 +19694,12 @@
   "url": "/guides/weekend-getaways-from-guwahati",
   "status": 200,
   "words": 1404,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Guwahati: 7 Trips by Road",
    "titleLen": 47,
@@ -18360,7 +19743,12 @@
   "url": "/guides/weekend-getaways-from-hyderabad",
   "status": 200,
   "words": 1193,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Hyderabad: 6 Trips by Road",
    "titleLen": 48,
@@ -18404,7 +19792,12 @@
   "url": "/guides/weekend-getaways-from-kolkata",
   "status": 200,
   "words": 1209,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Kolkata: 7 Trips by Road",
    "titleLen": 46,
@@ -18448,7 +19841,12 @@
   "url": "/guides/weekend-getaways-from-mumbai",
   "status": 200,
   "words": 1229,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Getaways from Mumbai: 7 Trips by Road",
    "titleLen": 45,
@@ -18492,7 +19890,12 @@
   "url": "/guides/weekend-meghalaya-trip",
   "status": 200,
   "words": 1325,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Weekend Meghalaya Trip 2026 — Day-by-Day Guide | XTSY",
    "titleLen": 53,
@@ -18537,6 +19940,10 @@
   "status": 200,
   "words": 1519,
   "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   },
    {
     "rule": "stale:year",
     "detail": "2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\""
@@ -18585,7 +19992,12 @@
   "url": "/guides/where-to-travel-in-india-right-now",
   "status": 200,
   "words": 2996,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Where to Travel in India Right Now: This Month’s Best Picks",
    "titleLen": 59,
@@ -18629,7 +20041,12 @@
   "url": "/guides/wifi-stay-for-nomads-meghalaya",
   "status": 200,
   "words": 1378,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Wifi Stay For Nomads in Meghalaya 2026 – Long-Stay by XTSY",
    "titleLen": 58,
@@ -18675,7 +20092,12 @@
   "url": "/guides/wifi-stay-for-nomads-shillong",
   "status": 200,
   "words": 1378,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Wifi Stay For Nomads in Shillong 2026 – Long-Stay by XTSY",
    "titleLen": 57,
@@ -18721,7 +20143,12 @@
   "url": "/guides/workation-shillong",
   "status": 200,
   "words": 1191,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Workation in Shillong 2026 – Long-Stay by XTSY",
    "titleLen": 46,
@@ -18767,7 +20194,12 @@
   "url": "/guides/zip-lining-meghalaya",
   "status": 200,
   "words": 1098,
-  "findings": [],
+  "findings": [
+   {
+    "rule": "guests:count",
+    "detail": "11,116 — \"hospitality brand — Shillong-born, traveller-built, and having hosted 11,116 guests through owned properties, curated to\""
+   }
+  ],
   "seo": {
    "title": "Zip Lining in Meghalaya 2026 — Adventure Activity",
    "titleLen": 49,
