@@ -99,6 +99,11 @@ describe('January 2027 look', () => {
     }
     for (const [path, key] of Object.entries(COVER_PHOTO)) if (key) expect(PAINTED[key], path).toBeTruthy();
   });
+  it('the homepage cover is sharp behind the words: no fade, blur or tint', () => {
+    const src = readFileSync(`${ROOT}src/components/v2/home/HomeHero.tsx`, 'utf8');
+    expect(src).toContain('hostel-pano');
+    expect(src).not.toMatch(/mask-image|blur|gradient|opacity-/);
+  });
   it('an attraction without a photo of its own keeps its drawing', () => {
     expect(coverKey('/destinations/meghalaya/shillong/sweet-falls', null)).toBeNull();
     expect(coverKey('/destinations/meghalaya/cherrapunji/nohkalikai-falls', '/img/pl/vx-nohkalikai-1280.webp')).toBe('vx-nohkalikai');
