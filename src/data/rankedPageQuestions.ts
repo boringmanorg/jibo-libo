@@ -8,6 +8,7 @@ const dormRate = (id: string) => `₹${publicRate(id).toLocaleString('en-IN')}`;
 import { NONGJRONG_SUNRISE } from './destinationQuickFacts';
 import { PANORAMA_STAY_ONLY } from './panoramaPricing';
 import { TRANSPORT_QUESTIONS } from './meghalayaTransportReference';
+import { tabBistroFaqs } from './tabBistroFaqs';
 
 export type RankedQuestion = { q: string; a: string };
 const suitePrice = `₹${PANORAMA_STAY_ONLY.toLocaleString('en-IN')}`;
@@ -16,13 +17,13 @@ const suiteQuestions: RankedQuestion[] = [
   { q: 'What does an Experience by XTSY stay include?', a: `The ${suitePrice} nightly rate is for the stay only. The suite has a queen bed for two, a private en-suite bathroom, air conditioning and stable business internet. Breakfast is not included.` },
   { q: 'Is stargazing guaranteed from the glass suite?', a: 'No, and we do not promote it. The suite glass is UV-treated, which reduces visibility by around 30%, and what you can see depends strictly on day-to-day sky conditions — clouds, rain and mist. Please do not book or enquire specifically for stargazing. Bookings are not cancelled or refunded for weather or poor sky visibility.' },
 ];
-const partnerQuestion = { q: 'Does XTSY own accommodation here?', a: 'XTSY’s own property is only in New Shillong Township. For nights outside Shillong, XTSY tours include hotels; confirm the hotel and facilities before booking.' };
+const partnerQuestion = { q: 'Where can I stay with XTSY?', a: "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, a direct XTSY franchise, and two trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra in Cherrapunji and Shnonpedeng Riverside Camping by the Umngot. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels." };
 const enquiryQuestion = { q: 'How can I request a tailored itinerary?', a: 'Share your dates, group size, preferred stops and budget with the XTSY desk on WhatsApp. Ask the desk to confirm the itinerary, transport, stays, inclusions and quote before booking.' };
 
 export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
   '/': [
     { q: 'Where is XTSY Travellers Hostel?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018, near NIFT Shillong and IIM Shillong.' },
-    { q: 'Which stays can I enquire about at XTSY?', a: 'Choose an 8-bed or 6-bed mixed dorm, a 4-bed women-only dorm, the King Room private room or Experience by XTSY. Use the booking page to share your dates and send a WhatsApp enquiry; the desk confirms availability.' },
+    { q: 'Which stays can I enquire about at XTSY?', a: "In New Shillong: an 8-bed or 6-bed mixed dorm, a 6-bed standard dorm, a 4-bed women-only dorm (currently sold out), the King Room, the Triple Room and Experience by XTSY. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. You can also ask the desk about House of XTSY, Sohra and Shnonpedeng Riverside Camping." },
     { q: 'Are XTSY stays in other towns owned by XTSY?', a: partnerQuestion.a },
     { q: 'Can I eat at XTSY?', a: `TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE}` },
   ],
@@ -49,9 +50,10 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     enquiryQuestion,
   ],
   '/guides/budget-trip-meghalaya': [
-    { q: 'What costs should I include in a Meghalaya trip budget?', a: 'Allow for accommodation, meals, transfers, day-trip transport, attraction entry and activities. Shared transport and splitting a cab can help control costs; get current quotes before committing to a total budget.' },
-    { q: 'Can I stay in Shillong and explore Meghalaya?', a: 'Shillong can be a base for day trips, while overnight stays closer to distant stops reduce return driving. XTSY’s own stay is in New Shillong Township; accommodation elsewhere is arranged through partners.' },
-    enquiryQuestion,
+    { q: 'Can I visit Meghalaya for under ₹10,000?', a: 'It is not a guaranteed all-in budget. Add accommodation, transfers, sightseeing transport, meals, entry tickets and activities for your dates. The published four-guest private-tour price excludes meals and activities; an independent trip needs current quotes before you can confirm its total.' },
+    { q: 'What costs should I include in a Meghalaya trip budget?', a: 'Allow for four nights of accommodation, five days of meals, arrival and departure transfers, local and day-trip transport, attraction entry, chosen activities and a separate contingency. Accommodation-only totals are not full trip prices.' },
+    { q: 'Can I stay in Shillong and explore Meghalaya?', a: 'Shillong can be a base for day trips, while overnight stays closer to distant stops reduce return driving. XTSY Travellers Hostel is in New Shillong Township, not Police Bazaar. House of XTSY, Sohra and Shnonpedeng riverside camping are separate stay choices; changing the five-day fixed-base tour requires a revised quote.' },
+    { q: 'How do I book a hostel bed or a private tour?', a: 'For hostel beds, check dates, availability, the final total and booking terms on ZimmerStack. A WhatsApp conversation alone is not a confirmed booking. For a private tour, ask the desk to confirm your guest count, itinerary, stays, inclusions, payment and cancellation terms before paying.' },
   ],
   '/guides/backpacking-northeast-india': [
     { q: 'What does the Northeast India backpacking guide cover?', a: 'The guide covers routes, budgets, permits, stays and travel planning across the Northeast, including Meghalaya and Sikkim. Plan each state separately rather than assuming one route or permit rule covers the whole region.' },
@@ -59,9 +61,9 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     enquiryQuestion,
   ],
   '/stays/best-hostel-in-shillong': [
-    { q: 'Which dorm options does XTSY offer in Shillong?', a: 'XTSY offers 8-bed and 6-bed mixed dorms and a 4-bed women-only dorm. Private options include the King Room with Mountain View and Experience by XTSY. Confirm availability for your dates with the desk.' },
+    { q: 'Which dorm options does XTSY offer in Shillong?', a: 'XTSY offers four dorm choices: 8-bed mixed, 6-bed standard without lockers, 6-bed mixed and 4-bed women-only (currently sold out). Private options include King and Triple Rooms with Mountain View and Experience by XTSY. Check live availability for your dates on ZimmerStack.' },
     { q: 'Is XTSY in Police Bazaar?', a: 'No. XTSY is on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong. Plan a cab journey if you want to visit Police Bazaar.' },
-    { q: 'How do I enquire about a hostel bed?', a: 'Choose your room and dates on the XTSY booking page, enter your guest details and send the WhatsApp enquiry. Availability and the booking are confirmed by the desk, not by submitting the enquiry alone.' },
+    { q: 'How do I enquire about a hostel bed?', a: 'Open the hostel’s ZimmerStack booking page to choose dates, check live availability and review the final total. Follow the booking confirmation and payment instructions there. Contact the desk on WhatsApp for room questions; a WhatsApp conversation alone is not a confirmed booking.' },
   ],
   '/travel-guide/guwahati-to-shillong-transport': TRANSPORT_QUESTIONS,
   '/guides/10-day-meghalaya-itinerary': [
@@ -77,7 +79,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
   '/destinations/meghalaya/shillong/nongjrong-sunrise-viewpoint': [
     { q: 'What time is sunrise at Nongjrong?', a: `Mid-month sunrise at Nongjrong (IST): ${NONGJRONG_SUNRISE.map(([m, t]) => `${m} ${t}`).join(', ')}. The sky starts to glow about 25 minutes earlier, so be on the hilltop by then.` },
     { q: 'When should I arrive at Nongjrong for sunrise?', a: 'Be on the hilltop 30 minutes before sunrise. Nongjrong is about 60 km and 2 hours from Shillong, so in November–February leave XTSY in New Shillong around 3:30 AM. Carry warm clothes: mornings are cold.' },
-    { q: 'Which is the best sunrise point near Shillong?', a: 'Nongjrong, about 60 km from Shillong, for a sea of clouds over the valley (most likely November to February, never guaranteed). Closer to the city, Laitlum Canyons is good at first light. Shillong Peak is inside an Air Force area with ID checks, so check access before planning a sunrise there.' },
+    { q: 'Which is the best sunrise point near Shillong?', a: 'Nongjrong, about 60 km from Shillong, for a sea of clouds over the valley (most likely November to February, never guaranteed). Closer to the city, Laitlum Canyons is good at first light. Shillong Peak is inside an Air Force area with ID checks, opens 9 AM to 3:30 PM and is closed on Wednesdays, so it is not a sunrise spot.' },
     { q: 'When is Nongjrong’s sea of clouds most likely?', a: 'The guide recommends November to February for dramatic sea-of-clouds sunrises. Clouds and sunrise visibility are weather-dependent, not guaranteed.' },
     { q: 'What can I do at Nongjrong?', a: 'The guide highlights sunrise photography, sea-of-clouds viewing and village exploration. Check weather and transport before the early-morning trip.' },
   ],
@@ -102,18 +104,17 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'Where is merchandise pickup planned?', a: 'The page lists pickup at XTSY Travellers Hostel or TAB Bistro by XTSY on Mawdiangdiang Road, New Shillong Township. Confirm ordering and pickup availability when the item launches.' },
   ],
   '/guides/shillong-dormitory': [
-    { q: 'How much is a dormitory bed in Shillong?', a: `At XTSY Travellers Hostel in New Shillong: ${dormRate('8-bed-mixed-dorm')} a night in the 8-bed mixed dorm, ${dormRate('6-bed-standard-dorm')} in the 6-bed standard dorm (no lockers), ${dormRate('6-bed-mixed-dorm')} in the 6-bed mixed dorm and ${dormRate('4-bed-female-only-dorm')} in the 4-bed women-only dorm. Rates follow the live booking page and exclude breakfast.` },
-    { q: 'Is there a women-only dormitory in Shillong?', a: `Yes. XTSY has a 4-bed women-only dorm at ${dormRate('4-bed-female-only-dorm')} a night, with lockers, reading lights and charging points.` },
+    { q: 'How much is a dormitory bed in Shillong?', a: `At XTSY Travellers Hostel in New Shillong: ${dormRate('8-bed-mixed-dorm')} in the 8-bed mixed dorm, ${dormRate('6-bed-standard-dorm')} in the 6-bed standard dorm (no lockers) and ${dormRate('6-bed-mixed-dorm')} in the 6-bed mixed dorm, per person per night. The 4-bed women-only dorm is currently sold out. Listed rates exclude breakfast and payment gateway charges; check the final total and live availability on ZimmerStack.` },
+    { q: 'Is there a women-only dormitory in Shillong?', a: `XTSY has a 4-bed women-only dorm, but it is currently sold out. When beds open again it is ${dormRate('4-bed-female-only-dorm')} a night, with lockers, reading lights and charging points.` },
     { q: 'Is the dormitory near Police Bazaar?', a: 'No. XTSY is in New Shillong Township, about 12 km from Police Bazaar, near IIM Shillong and NIFT. The desk can arrange a cab into the city.' },
     { q: 'Does XTSY have a four-bed mixed dorm?', a: 'No. The four-bed bookable dorm is women-only. Mixed dorm options are the six-bed and eight-bed dorms.' },
-    { q: 'What facilities are described for XTSY dorm beds?', a: 'The dorm guide describes lockers, reading lights and charging points. Check the chosen room on the booking page and ask the desk about any specific requirements.' },
+    { q: 'What facilities are described for XTSY dorm beds?', a: 'The 8-bed mixed, 6-bed mixed and 4-bed women-only dorms have lockers, reading lights and charging points. The 6-bed standard dorm has no lockers. Check the chosen room on ZimmerStack and ask the desk about any specific requirements.' },
     { q: 'Where is the dormitory in Shillong?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong, rather than in Police Bazaar.' },
+    { q: 'Can a group book a whole dorm in Shillong?', a: 'Yes, at XTSY. Groups of 4 to 20 or more can ask the desk to hold a whole dorm, or split across dorms and private rooms. Share your dates and headcount on WhatsApp before booking.' },
+    { q: 'Is there anything to do in the evening at the dormitory?', a: 'Yes. A bonfire runs every night for in-house guests and stays open late, and TAB Bistro serves dinner on site with 10% off dine-in.' },
   ],
-  '/tab-bistro': [
-    { q: 'What are TAB Bistro’s official opening hours?', a: BISTRO_HOURS_SENTENCE },
-    { q: 'Can I book a table or request lunch at TAB Bistro?', a: `Use Book a table for a breakfast or dinner request and share the time and party size. ${BISTRO_LUNCH_DETAILS} Lunch requests go to the desk on WhatsApp for confirmation; they are not an extra table-service window.` },
-    { q: 'Is GST added to TAB Bistro menu prices?', a: 'No. The official menu prices are the full price, with no GST added. Check the menu and confirm the total with the desk when ordering or requesting catering.' },
-  ],
+  // Dine-in questions (11 Dec 2026); the same list feeds /tab-bistro's FAQPage schema.
+  '/tab-bistro': tabBistroFaqs,
   '/tours': [
     { q: 'What kinds of trips are in the XTSY tour catalogue?', a: 'The catalogue includes Meghalaya, Northeast India, other Indian destinations and international trips, with filters for interests such as couples, adventure and temple circuits.' },
     { q: 'Does every tour have a fixed price?', a: 'No. Some packages list a price while others are on request. Check the individual tour for duration and inclusions, and confirm a quote for your dates and group size.' },

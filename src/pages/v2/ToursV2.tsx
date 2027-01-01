@@ -1,3 +1,4 @@
+import { PhotoRow } from '@/components/v2/PhotoRow';
 import { WaAnchor } from '@/components/WaAnchor';
 import { RouteHeroCard } from '@/components/v2/RouteHeroCard';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
@@ -11,10 +12,10 @@ import SEOHead from '@/components/SEOHead';
 import { Link, useSearchParams } from '@/lib/router-compat';
 import { getAllTours, isTempleCircuit, type TourPackage } from '@/data/travelData';
 import { SIGNATURE_PACKAGES, formatPackagePrice } from '@/data/signaturePackages';
-import { photoFor } from '@/data/v2TourImages';
-import { reviewedPhoto, reviewedAlt } from '@/data/tourPhotos';
 import { PageShell, PAD, Section, H2 } from '@/components/v2/blocks';
-import { Photo, SpinningMark, waLink } from '@/components/v2/primitives';
+import { waLink } from '@/components/v2/primitives';
+import { CardPhoto } from '@/components/v2/CoverPhoto';
+import { tourCoverKey } from '@/data/tourCover';
 
 const toSlug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const NE = ['Meghalaya', 'Arunachal Pradesh', 'Assam', 'Nagaland', 'Manipur', 'Tripura', 'Mizoram', 'Sikkim', 'Northeast India'];
@@ -33,17 +34,15 @@ const GROUPS: { id: string; label: string; test: (t: TourPackage) => boolean }[]
   { id: 'learn', label: 'Learn & wellness', test: (t) => t.category === 'educational' || /yoga/i.test(t.title) },
 ];
 
-function TourCard({ to, title, duration, badge, text, price, img, alt, fallback, enquire }: { to: string; title: string; duration: string; badge?: string; text: string; price: string; img: string; alt: string; fallback: string; enquire: string }) {
+function TourCard({ to, title, duration, badge, text, price, photo, enquire }: { to: string; title: string; duration: string; badge?: string; text: string; price: string; photo: string | null; enquire: string }) {
   // Tours without a fixed price ("On request") are quoted per trip.
   const onRequest = !/\d/.test(price);
-  const [substituted, setSubstituted] = useState(false);
   return (
     <article className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white">
       <Link to={to} aria-label={title}>
-        <Photo src={img || fallback} alt={alt} fallbackSrc={fallback} fallbackAlt={`Regional travel scene for ${badge ?? title}`} onFallback={() => setSubstituted(true)} tone="pine" className="aspect-[421/220]">
-          {substituted && <span className="absolute bottom-2 left-2 rounded bg-background/90 px-2 py-1 text-xs text-foreground">Regional travel photo</span>}
-        </Photo>
+        <CardPhoto photo={photo} peek={to} className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw" />
       </Link>
+      <PhotoRow peek={to} to={to} className="px-6" />
       <div className="flex flex-grow flex-col gap-2.5 p-6">
         <div className="flex flex-wrap gap-1.5">
           <span className="rounded-full bg-xt-sand px-3 py-1.5 text-[13px] font-extrabold">{duration}</span>
@@ -96,11 +95,10 @@ export default function ToursV2() {
       <Helmet><script type="application/ld+json">{JSON.stringify(itemList)}</script></Helmet>
       <PageShell bar={{ label: 'Get a quote', to: waLink('Hi XTSY! I would like a tour quote. Dates: … Travellers: …', 'tours'), note: 'Meghalaya & Northeast tours' }} cta={{ title: 'Not sure which trip fits?', sub: 'Tell a travel expert your dates and budget on WhatsApp. We’ll shape a plan around you — or try the AI trip builder.', bookTo: '/tours/plan-trip-with-ai', bookLabel: 'Build a trip with AI' }}>
         <section className={`${PAD} relative grid items-center gap-10 overflow-hidden py-14 lg:grid-cols-2 lg:gap-14 lg:py-[72px]`}>
-          <SpinningMark className="-right-24 -top-36 h-[520px] w-[520px] opacity-[0.07]" />
           <div className="relative flex flex-col gap-5">
             <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]">Voyage by XTSY · {tours.length}+ journeys across the Northeast and beyond</div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[72px] leading-[0.86] sm:text-[112px]">Tour packages</h1>
-          <p className="xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Root bridges, caves, Dawki’s clear river, Tawang’s monasteries and a three-country ride. Planned by the team that lives here, with 24/7 support on the road. Every Meghalaya trip can start from our own hostel in New Shillong Township. Beyond the Northeast we also plan Kerala, Tamil Nadu, Kodaikanal and South India’s temple circuits, and abroad Nepal and Bhutan; hotels, cabs and guides further out are included in the tour.</p>
+          <p className="xt-in xt-d2 relative m-0 text-[17px] leading-relaxed text-xt-mute sm:text-[19px]">Root bridges, caves, Dawki’s clear river, Tawang’s monasteries and a three-country ride. Planned by the team that lives here, with 24/7 support on the road. Every Meghalaya trip can start from XTSY Travellers Hostel in New Shillong Township. Beyond the Northeast we also plan Kerala, Tamil Nadu, Kodaikanal and South India’s temple circuits, and abroad Nepal and Bhutan; hotels, cabs and guides further out are included in the tour.</p>
           </div>
           <RouteHeroCard className="xt-in xt-d2 relative" />
         </section>
@@ -114,12 +112,10 @@ export default function ToursV2() {
                 to={`/tours/${p.slug}`}
                 title={p.title}
                 duration={p.duration}
-                badge={p.minGroup ? `Min ${p.minGroup} guests` : p.region}
+                badge={p.suitePricePerPerson ? `For two · ${formatPackagePrice(p.suitePricePerPerson)} with Experience by XTSY` : p.dormPricePerPerson ? `Min ${p.minGroup} guests · dorm ${formatPackagePrice(p.dormPricePerPerson)}` : p.minGroup ? `Min ${p.minGroup} guests` : p.region}
                 text={p.shortDescription}
                 price={formatPackagePrice(p.pricePerPerson)}
-                img={reviewedPhoto(`sig-${p.slug}`) || photoFor(p.title, p.highlights.join(' '), p.region)}
-                alt={reviewedAlt(`sig-${p.slug}`) ?? p.title}
-                fallback={photoFor(p.region, p.highlights.join(' '))}
+                photo={tourCoverKey({ id: p.slug, title: p.title, location: p.region }, p.slug)}
                 enquire={waLink(`Hi XTSY! I'm interested in the ${p.title}. Dates: … Travellers: …`, 'tours')}
               />
             ))}
@@ -149,14 +145,12 @@ export default function ToursV2() {
                 badge={t.international ? `${t.location} · partner-run` : t.location}
                 text={t.description}
                 price={t.price}
-                img={reviewedPhoto(`tour-${t.id}`) || photoFor(t.title, t.location)}
-                alt={reviewedAlt(`tour-${t.id}`) ?? t.title}
-                fallback={reviewedPhoto(`tour-${t.id}`) || photoFor(t.title, t.location) ? photoFor(t.location) : ''}
+                photo={tourCoverKey(t, toSlug(t.title))}
                 enquire={waLink(`Hi XTSY! I'm interested in ${t.title}. Dates: … Travellers: …`, 'tours')}
               />
             ))}
           </div>
-          <p className="m-0 text-[14px] text-xt-mute">XTSY’s own property is only in New Shillong Township. On tours, hotels, vehicles and local guides outside New Shillong are included, with XTSY as your single point of contact.</p>
+          <p className="m-0 text-[14px] text-xt-mute">Stay at XTSY Travellers Hostel in New Shillong Township, or with trusted accommodation partners in Sohra and Shnonpedeng. On tours, hotels, vehicles and local guides outside New Shillong are included, with XTSY as your single point of contact.</p>
         </Section>
         <ReviewShowcase match={/tour|trip|sightseeing|driver|itinerar|\bcab\b|taxi|travel desk|guide/i} badge="Traveller reviews" title="Trips planned by XTSY" description="Guests on tours, cabs and trip help from the XTSY desk, word for word from Google reviews." />
       </PageShell>

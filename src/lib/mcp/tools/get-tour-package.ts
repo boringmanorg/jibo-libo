@@ -29,6 +29,8 @@ export default defineTool({
       region: p.region,
       duration: p.duration,
       pricePerPersonInr: p.pricePerPerson,
+      dormPricePerPersonInr: p.dormPricePerPerson ?? null,
+      experienceByXtsyPricePerPersonInr: p.suitePricePerPerson ?? null,
       minGroup: p.minGroup ?? null,
       pickupDrop: p.pickupDrop,
       idealFor: p.idealFor,

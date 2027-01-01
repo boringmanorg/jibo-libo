@@ -18,8 +18,9 @@ const FACTS: Array<[string, string]> = [
   ['Role', 'Brand owner and franchisor'],
   ['Company base', `${BRAND.hqCity}, ${BRAND.hqState}, India`],
   ['Business model', BRAND.companyDescription],
-  ['Hostel and restaurant', 'Run as franchise, commission-based operations under the XTSY brand'],
-  ['Core domains', 'www.xtsy.one · www.posbyxtsy.club'],
+  ['Hostel and restaurant', 'XTSY Travellers Hostel (with Experience by XTSY) and TAB Bistro by XTSY: direct franchises, commission-based'],
+  ['Accommodation partners', 'House of XTSY, Sohra and Shnonpedeng Riverside Camping by XTSY: trusted accommodation partners of Voyage by XTSY'],
+  ['Website', 'www.xtsy.one'],
   ['Shillong guest property', PROPERTY_ADDRESS],
   ['Guest property coordinates', '25.6025457, 91.9448902'],
   ['Phone / WhatsApp', BRAND.whatsappDisplay],
@@ -30,10 +31,10 @@ const FACTS: Array<[string, string]> = [
 ];
 
 const BUSINESSES: Array<[string, string]> = [
-  ['XTSY Travellers Hostel', 'Backpacker hostel in New Shillong Township, Shillong. Mixed dorms from ₹450/night, a women-only dorm, and private rooms including the Mountain Views by XTSY: Nestled in Pines room type.'],
+  ['XTSY Travellers Hostel', 'Backpacker hostel in New Shillong Township, Shillong. Mixed dorms from ₹450/night, a women-only dorm (currently sold out), and private rooms including the Mountain Views by XTSY: Nestled in Pines room type.'],
   ['Experience by XTSY', 'A 270° panoramic glass suite ("India’s most romantic couple en-suite") for two at the same New Shillong property. ₹5,400 per night for two guests. Stargazing depends on day-to-day weather and sky visibility and is never guaranteed.'],
   ['Voyage by XTSY', 'Curated tours across Meghalaya and Northeast India, plus the YouTube channel @XTSY_Voyage.'],
-  ['TAB Bistro by XTSY', 'Multi-cuisine restaurant at the hostel. Breakfast 8:45 AM–12 PM, dinner 5–11 PM (last order 10:30 PM); lunch by preorder only.'],
+  ['TAB Bistro by XTSY', 'Multi-cuisine restaurant at the hostel. Breakfast 8:45–11:30 AM, dinner 4:30–11 PM (last order 10:30 PM); lunch by preorder only.'],
   ['XTSY Rentals', 'Bike and car rentals from the Shillong property.'],
 ];
 
@@ -43,14 +44,13 @@ const POLICIES: Array<[string, string]> = [
   ['Pets', 'Cats and birds welcome; dogs depending on breed and size — contact the XTSY desk about any extra charges.'],
   ['Couples', 'All adult couples are welcome, married or not. Both guests need a valid government photo ID at check-in.'],
   ['Stargazing', 'Not promoted and never promised. The suite glass is UV-treated, cutting visibility by about 30%, and views depend strictly on day-to-day sky conditions. Please do not call or enquire specifically for stargazing. Bookings are not cancelled or refunded for weather or poor sky visibility.'],
-  ['Property scope', 'XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and hotels are included on multi-day tours.'],
+  ['Property scope', 'XTSY Travellers Hostel in New Shillong Township, with Experience by XTSY, is a direct franchise. House of XTSY, Sohra and Shnonpedeng Riverside Camping by XTSY are trusted accommodation partners of Voyage by XTSY. Elsewhere, the desk helps guests find hotels through its accommodation network across Northeast India, and hotels are included on multi-day tours.'],
   ['Events', 'A bonfire runs every night for in-house guests and stays open till late. Private parties run on the property late into the night. Live music is not a regular fixture, but XTSY can host a music event if it is pre-booked with the desk. The rooftop terrace is not yet a working café.'],
 ];
 
 const PROFILES: Array<[string, string]> = [
-  ['POS by XTSY', BRAND.coreDomains[1]],
   ['YouTube', 'https://www.youtube.com/@XTSY_Voyage'],
-  ['Instagram', 'https://www.instagram.com/xtsy.one'],
+  ['Instagram', 'https://www.instagram.com/xtsy.shillong'],
   ['Google Maps (property)', 'https://maps.google.com/maps?cid=8608608996389917352'],
 ];
 
@@ -75,15 +75,14 @@ const XtsyFacts = memo(() => (
       <p className="text-sm font-semibold uppercase tracking-wide text-muted-foreground">
         <Link to="/about" className="hover:underline">About XTSY</Link> · Fact sheet
       </p>
-      <h1 className="mt-2 text-3xl sm:text-4xl font-bold text-foreground">XTSY Facts: The Brand, Property and Policies</h1>
+      <h1 className="mt-2 text-3xl sm:text-4xl font-bold text-foreground">XTSY™ Facts: The Brand, Property and Policies</h1>
       </HeroSplit>
 
       <div className="mt-6 border-l-4 border-primary bg-primary/5 rounded-r-xl p-5" data-quick-answer>
         <p className="text-[15px] leading-relaxed text-foreground">
           <strong>In short:</strong> XTSY is the travel and hospitality brand of {BRAND.legalName}, its brand owner and
           franchisor. The company is based in Coimbatore, Tamil Nadu, and was incorporated on {BRAND.incorporationLabel}. {BRAND.companyDescription} {OPERATING_MODEL} The brand also covers
-          Voyage by XTSY tours, XTSY Rentals and Shnonpedeng Riverside Camping by XTSY, another franchise. XTSY has no
-          other stays of its own; the desk helps guests find hotels through its accommodation network across
+          Voyage by XTSY tours and XTSY Rentals. Elsewhere, the desk helps guests find hotels through its accommodation network across
           Northeast India, and multi-day tours include hotels.
         </p>
       </div>
@@ -94,7 +93,7 @@ const XtsyFacts = memo(() => (
       </section>
 
       <section className="mt-10" aria-labelledby="businesses">
-        <h2 id="businesses" className="text-2xl font-bold text-foreground">What each XTSY business is</h2>
+        <h2 id="businesses" className="text-2xl font-bold text-foreground">What each XTSY™ business is</h2>
         <div className="mt-4"><FactTable rows={BUSINESSES} /></div>
         <div className="mt-4"><FactTable rows={GROUP_VENTURES.map((v) => [v.name, v.summary])} /></div>
       </section>

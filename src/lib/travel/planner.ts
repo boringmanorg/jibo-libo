@@ -57,7 +57,7 @@ export interface Plan {
   permits: string[];
 }
 
-export const XTSY_STAY = `${XTSY.name}, ${XTSY.area} (our own stay)`;
+export const XTSY_STAY = `${XTSY.name}, ${XTSY.area}`;
 const DAY_BUDGET = 11;
 const r1 = (n: number) => Math.round(n * 4) / 4;
 export const fmtH = (h: number) => (h < 1 ? `${Math.max(15, Math.round(h * 60))} min` : `${r1(h)} h`);

@@ -1,4 +1,5 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { tm } from '@/lib/tm';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -121,7 +122,9 @@ const StateHub = () => {
             </section>
           )}
 
-          {content && (
+          <RoutePhoto className="mb-12 max-w-3xl" />
+
+        {content && (
             <section className="mb-12">
               <h2 className="text-2xl font-semibold mb-4">Best time to visit {state.name}</h2>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -166,7 +169,7 @@ const StateHub = () => {
                   to={`/destinations/${state.slug}/${city.slug}`}
                   className="rounded-xl border border-border p-5 bg-card hover:bg-muted transition-colors"
                 >
-                  <h3 className="font-semibold mb-1">{city.name}</h3>
+                  <h3 className="font-semibold mb-1">{tm(city.name)}</h3>
                   <p className="text-sm text-muted-foreground">{city.blurb}</p>
                 </Link>
               ))}
@@ -208,7 +211,7 @@ const StateHub = () => {
 
           {content && (
             <section className="mb-12">
-              <h2 className="text-2xl font-semibold mb-4">Where to stay & book with XTSY</h2>
+              <h2 className="text-2xl font-semibold mb-4">Where to stay & book with XTSY™</h2>
               <div className="grid gap-4 sm:grid-cols-2">
                 {content.stays.map(s => (
                   <Link
@@ -216,7 +219,7 @@ const StateHub = () => {
                     to={s.href}
                     className="rounded-xl border border-border p-5 bg-card hover:bg-muted transition-colors"
                   >
-                    <h3 className="font-semibold mb-1">{s.label}</h3>
+                    <h3 className="font-semibold mb-1">{tm(s.label)}</h3>
                     <p className="text-sm text-muted-foreground">{s.note}</p>
                   </Link>
                 ))}
@@ -230,7 +233,7 @@ const StateHub = () => {
               <div className="space-y-4 max-w-3xl">
                 {content.faqs.map(f => (
                   <div key={f.q} className="rounded-xl border border-border p-5 bg-card">
-                    <h3 className="font-medium mb-2">{f.q}</h3>
+                    <h3 className="font-medium mb-2">{tm(f.q)}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{f.a}</p>
                   </div>
                 ))}

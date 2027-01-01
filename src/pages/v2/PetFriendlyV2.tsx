@@ -3,6 +3,8 @@
  * Policy (from XTSY): cats and birds most welcome; dogs depending on breed and
  * size; guests contact the XTSY desk for any additional charges.
  */
+import { tm } from '@/lib/tm';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import type { CSSProperties } from 'react';
 import SEOHead from '@/components/SEOHead';
 import { COVERS } from '@/data/v2Images';
@@ -52,7 +54,7 @@ export default function PetFriendlyV2() {
           }
           text="Cats and birds are most welcome. Dogs too, depending on breed and size. Please contact the XTSY desk about any additional charges. Our team can also sort the paperwork for pet travel in India or abroad."
           actions={<><Btn to={BOOKING_URL}>Book now</Btn><Btn to={waLink('Hi XTSY! I would like to stay with my pet. Pet: … Dates: …')} kind="outline">Ask about your pet</Btn></>}
-          media={<Photo src={COVERS.pet} alt="The terrace and pines at XTSY Travellers Hostel, where pets are welcome" eager tone="pine" className="aspect-[628/560] rounded-[32px]" />}
+          media={<PageCover />}
         />
 
         <Section>
@@ -81,7 +83,7 @@ export default function PetFriendlyV2() {
                 { t: 'Emergency vet contacts', d: 'Trusted local vets on call if anything goes wrong.' },
               ].map((s) => (
                 <div key={s.t} className="xt-reveal flex flex-col gap-2.5 rounded-[20px] bg-[#3A4359] p-7">
-                  <h3 className="m-0 text-[20px] font-extrabold">{s.t}</h3>
+                  <h3 className="m-0 text-[20px] font-extrabold">{tm(s.t)}</h3>
                   <p className="m-0 text-[15px] leading-normal text-xt-fog">{s.d}</p>
                 </div>
               ))}

@@ -39,12 +39,12 @@ const cdn = (key: string) => {
 
 // Card thumbnail for each room: ROOM_IMAGES[id][0].
 const EXPECTED_LEAD_PHOTO: Record<string, string> = {
-  'xtsy-270': 'xtsy-270/XTSY270.JPG',
-  '4-bed-female-only-dorm': 'xtsy/4 Bed Female Dormitory.jpg',
+  'xtsy-270': 'xtsy-270/XTSY270 6.JPG',
+  '4-bed-female-only-dorm': 'xtsy/4 Bed Female Dormitory 2.jpg',
   '4-bed-mixed-female-dorm': 'xtsy/4 Bed Mixed Dormitory 1.JPG',
-  '6-bed-mixed-dorm': 'xtsy/6 Bed Mixed Dormitory 1.JPG',
+  '6-bed-mixed-dorm': 'xtsy/6 Bed Mixed Dormitory 2.JPG',
   'king-double-room': 'xtsy/King Double Room.jpg',
-  '8-bed-mixed-dorm': 'xtsy/6 Bed Mixed Dormitory 2.JPG',
+  '8-bed-mixed-dorm': 'xtsy/6 Bed Mixed Dormitory 1.JPG',
 };
 
 describe('ROOM_IMAGES — card thumbnails and gallery integrity', () => {

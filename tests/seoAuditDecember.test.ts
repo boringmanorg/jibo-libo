@@ -109,7 +109,9 @@ describe('no other hostels are named on the site', () => {
   it('has no Zion, Zostel, Isabella or Stargaze Hostel page, mention or sitemap entry; old addresses redirect (owner, 4 Dec 2026)', async () => {
     for (const f of ['src/data/seoPagesExpansion.ts', 'src/data/seoPagesOverridesBottom50.ts', 'public/sitemap-hostel.xml', 'public/search-pages.json', 'public/seo-slim-map.json', 'scripts/generateSEOInlineScript.ts', 'scripts/generate-sitemaps.ts']) {
       // The hostel-near-zostel-shillong distance page (owner, 5 Dec 2026) is the one allowed mention.
-      expect(readFileSync(f, 'utf8').replace(/"[^"]*(?:Zostel Shillong|zostel-shillong)[^"]*"/g, '').replace(/hostel-near-zostel-shillong/g, ''), f).not.toMatch(/zion|zostel|isabella|stargaze[ -]hostel/i);
+      // Owner, 12 Dec 2026: the one factual comparison page (/guides/hostels-in-shillong-compared) may name Zostel.
+      const withoutComparison = readFileSync(f, 'utf8').replace(/\{[^{}]*hostels-in-shillong-compared[^{}]*\}/g, '').replace(/"hostels-in-shillong-compared":\{[^{}]*\}/g, '');
+      expect(withoutComparison.replace(/"[^"]*(?:Zostel Shillong|zostel-shillong)[^"]*"/g, '').replace(/hostel-near-zostel-shillong/g, ''), f).not.toMatch(/zion|zostel|isabella|stargaze[ -]hostel/i);
     }
     const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
     for (const slug of ['zion-backpackers-vs-xtsy', 'isabella-hostel-vs-xtsy', 'stargaze-hostel-vs-xtsy']) {
@@ -157,11 +159,14 @@ describe('copy-cat pages merged into one strong page (SEO plan step 3, 5 Dec 202
     const { ALL_SEO_PAGES } = await import('@/data/seoPages');
     const live = new Set(ALL_SEO_PAGES.map((p) => p.slug));
     const sitemaps = ['hostel', 'programmatic', 'guides'].map((n) => readFileSync(`public/sitemap-${n}.xml`, 'utf8')).join('');
+    const { removedGuideTarget } = await import('@/data/removedPages');
     for (const [slug, target] of Object.entries(MERGED_GUIDES)) {
-      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(target);
+      // A target merged again later (11 Dec 2026 restaurant consolidation) is followed in one hop.
+      const final = (target.startsWith('/guides/') && removedGuideTarget(target.slice(8))) || target;
+      expect(legacyRedirectTarget(`/guides/${slug}`), slug).toBe(final);
       expect(live.has(slug), slug).toBe(false);
       expect(sitemaps.includes(`/guides/${slug}<`), slug).toBe(false);
-      if (target.startsWith('/guides/')) expect(live.has(target.slice(8)), `${slug} → ${target}`).toBe(true);
+      if (final.startsWith('/guides/')) expect(live.has(final.slice(8)), `${slug} → ${final}`).toBe(true);
     }
     expect(legacyRedirectTarget('/guides/hostel-in-kohima-tonight')).toBe('/destinations/nagaland/kohima');
   });
@@ -187,7 +192,7 @@ describe('no Guwahati stay pages for now (owner, 5 Dec 2026)', () => {
   });
 });
 
-describe('XTSY has no stays or stay partners outside New Shillong and the Shnonpedeng camp (owner, 5 Dec 2026)', () => {
+describe('the only accommodation partners are House of XTSY, Sohra and the Shnonpedeng camp (owner, 1 Jan 2027)', () => {
   const PARTNER_STAY = /partner (stay|hotel|homestay|guesthouse|guest house|lodge|cottage|propert|accommodation|network)|trusted (travel |local )?partners?|vetted (accommodation )?partner|via XTSY Partners|booked by XTSY/i;
 
   it('no page offers a partner stay', async () => {
@@ -236,7 +241,8 @@ describe('robots.txt keeps private paths closed to every indexing crawler (owner
   it('blocks the same private paths for search engines, AI crawlers and the default rule', () => {
     const blocks = readFileSync('public/robots.txt', 'utf8').split(/\n\s*\n/).filter((b) => /^User-agent:/m.test(b));
     const social = /User-agent: (Twitterbot|facebookexternalhit|LinkedInBot|PinterestBot)$/m;
-    for (const b of blocks.filter((b) => !social.test(b))) {
+    // AI-training crawlers are closed out completely (owner, 26 Dec 2026; tests/robotsTxt.test.ts).
+    for (const b of blocks.filter((b) => !social.test(b) && !/^Disallow: \/$/m.test(b))) {
       for (const p of ['/admin', '/admin-login', '/all-pages', '/book', '/franchise', '/franchise-login', '/api/']) {
         expect(b, b.split('\n')[0]).toMatch(new RegExp(`^Disallow: ${p}$`, 'm'));
       }
@@ -268,7 +274,8 @@ describe('Northeast itinerary pages (SEO plan step 4, owner approved 5 Dec 2026)
 describe('restaurant copies merged and homestay pages removed (owner, 5 Dec 2026)', () => {
   it('redirects the copies to one page per intent and every homestay page to /stays', async () => {
     const { legacyRedirectTarget } = await import('@/data/legacyRedirects');
-    expect(legacyRedirectTarget('/guides/where-to-eat-in-shillong')).toBe('/guides/best-restaurants-shillong');
+    // best-restaurants-shillong itself was merged into /tab-bistro on 11 Dec 2026; its aliases follow in one hop.
+    expect(legacyRedirectTarget('/guides/where-to-eat-in-shillong')).toBe('/tab-bistro');
     expect(legacyRedirectTarget('/guides/chinese-food-in-shillong')).toBe('/guides/best-chinese-restaurant-in-shillong');
     expect(legacyRedirectTarget('/guides/catering-services-in-shillong')).toBe('/tab-bistro/catering');
     // Shillong homestay searches now land on the private-rooms page (owner, 10 Dec 2026).
@@ -354,7 +361,10 @@ describe('Indexing fixes (GSC, 10 Dec 2026)', () => {
   });
   it('the recrawl list holds only old addresses, never a sitemap page', () => {
     const recrawl = readFileSync('public/redirects-recrawl.xml', 'utf8');
-    expect(recrawl).not.toMatch(/xtsy\.one\/guides\//);
+    const sitemapUrls = new Set(readdirSync('public').filter((f) => /^sitemap.*\.xml$/.test(f))
+      .flatMap((f) => [...readFileSync(`public/${f}`, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1])));
+    const old = [...recrawl.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    expect(old.filter((u) => sitemapUrls.has(u))).toEqual([]);
     expect(readFileSync('public/sitemap_index.xml', 'utf8')).not.toMatch(/redirects-recrawl/);
   });
 });

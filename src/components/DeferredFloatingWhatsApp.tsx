@@ -17,7 +17,7 @@ export default function DeferredFloatingWhatsApp() {
       if (started || cancelled) return;
       started = true;
       cleanup();
-      void import('@/components/FloatingWhatsApp').then(({ default: Component }) => {
+      void import('@/components/ContactDock').then(({ default: Component }) => {
         if (!cancelled) setContact(() => Component);
       }).catch(() => { /* Contact links elsewhere remain usable if this optional chunk fails. */ });
     };

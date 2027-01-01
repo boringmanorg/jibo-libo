@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as companyGalleryRouteImport } from './routes/(company)/gallery'
 import { Route as companyAboutIndexRouteImport } from './routes/(company)/about.index'
 import { Route as companyAboutContactRouteImport } from './routes/(company)/about/contact'
 import { Route as companyAboutContactUsRouteImport } from './routes/(company)/about/contact-us'
@@ -51,6 +52,7 @@ import { Route as staysStaysIndexRouteImport } from './routes/(stays)/stays/inde
 import { Route as staysStaysBestHostelInShillongRouteImport } from './routes/(stays)/stays/best-hostel-in-shillong'
 import { Route as staysStaysBudgetHostelsShillongRouteImport } from './routes/(stays)/stays/budget-hostels-shillong'
 import { Route as staysStaysCampsiteDawkiRouteImport } from './routes/(stays)/stays/campsite-dawki'
+import { Route as staysStaysCherrapunjiHomestayRouteImport } from './routes/(stays)/stays/cherrapunji-homestay'
 import { Route as staysStaysExperienceByXtsyRouteImport } from './routes/(stays)/stays/experience-by-xtsy'
 import { Route as staysStaysFemaleTravellersRouteImport } from './routes/(stays)/stays/female-travellers'
 import { Route as staysStaysGroupBookingsMeghalayaRouteImport } from './routes/(stays)/stays/group-bookings-meghalaya'
@@ -68,6 +70,9 @@ import { Route as toursTours4x4ExpeditionMeghalayaRouteImport } from './routes/(
 import { Route as toursTours5DayMeghalayaItineraryRouteImport } from './routes/(tours)/tours/5-day-meghalaya-itinerary'
 import { Route as toursToursBackpackingIndiaRouteImport } from './routes/(tours)/tours/backpacking-india'
 import { Route as toursToursBudgetTripToMeghalayaRouteImport } from './routes/(tours)/tours/budget-trip-to-meghalaya'
+import { Route as toursToursDestinationWeddingDawkiRouteImport } from './routes/(tours)/tours/destination-wedding-dawki'
+import { Route as toursToursDestinationWeddingMeghalayaRouteImport } from './routes/(tours)/tours/destination-wedding-meghalaya'
+import { Route as toursToursDestinationWeddingNongjrongRouteImport } from './routes/(tours)/tours/destination-wedding-nongjrong'
 import { Route as toursToursDestinationWeddingShillongRouteImport } from './routes/(tours)/tours/destination-wedding-shillong'
 import { Route as toursToursMeghalayaAdventureTourRouteImport } from './routes/(tours)/tours/meghalaya-adventure-tour'
 import { Route as toursToursMeghalayaCoupleTourPackageRouteImport } from './routes/(tours)/tours/meghalaya-couple-tour-package'
@@ -77,6 +82,7 @@ import { Route as toursToursPlanTripWithAiRouteImport } from './routes/(tours)/t
 import { Route as toursToursShillongTourPackageRouteImport } from './routes/(tours)/tours/shillong-tour-package'
 import { Route as toursToursTravelRouteImport } from './routes/(tours)/tours/travel'
 import { Route as toursToursXtsyRentalsRouteImport } from './routes/(tours)/tours/xtsy-rentals'
+import { Route as ApiPublicHelplineRouteImport } from './routes/api/public/helpline'
 import { Route as guidesDestinationsStateIndexRouteImport } from './routes/(guides)/destinations/$state/index'
 import { Route as toursExpeditionsTypeRouteRouteImport } from './routes/(tours)/expeditions/$type/$route'
 import { Route as ApiPublicHooksBistroGoogleSyncRouteImport } from './routes/api/public/hooks/bistro-google-sync'
@@ -86,6 +92,11 @@ import { Route as guidesDestinationsStateCityAttractionRouteImport } from './rou
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const companyGalleryRoute = companyGalleryRouteImport.update({
+  id: '/(company)/gallery',
+  path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
 const companyAboutIndexRoute = companyAboutIndexRouteImport.update({
@@ -315,6 +326,12 @@ const staysStaysCampsiteDawkiRoute = staysStaysCampsiteDawkiRouteImport.update({
   path: '/stays/campsite-dawki',
   getParentRoute: () => rootRouteImport,
 } as any)
+const staysStaysCherrapunjiHomestayRoute =
+  staysStaysCherrapunjiHomestayRouteImport.update({
+    id: '/(stays)/stays/cherrapunji-homestay',
+    path: '/stays/cherrapunji-homestay',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const staysStaysExperienceByXtsyRoute =
   staysStaysExperienceByXtsyRouteImport.update({
     id: '/(stays)/stays/experience-by-xtsy',
@@ -410,6 +427,24 @@ const toursToursBudgetTripToMeghalayaRoute =
     path: '/tours/budget-trip-to-meghalaya',
     getParentRoute: () => rootRouteImport,
   } as any)
+const toursToursDestinationWeddingDawkiRoute =
+  toursToursDestinationWeddingDawkiRouteImport.update({
+    id: '/(tours)/tours/destination-wedding-dawki',
+    path: '/tours/destination-wedding-dawki',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const toursToursDestinationWeddingMeghalayaRoute =
+  toursToursDestinationWeddingMeghalayaRouteImport.update({
+    id: '/(tours)/tours/destination-wedding-meghalaya',
+    path: '/tours/destination-wedding-meghalaya',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const toursToursDestinationWeddingNongjrongRoute =
+  toursToursDestinationWeddingNongjrongRouteImport.update({
+    id: '/(tours)/tours/destination-wedding-nongjrong',
+    path: '/tours/destination-wedding-nongjrong',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const toursToursDestinationWeddingShillongRoute =
   toursToursDestinationWeddingShillongRouteImport.update({
     id: '/(tours)/tours/destination-wedding-shillong',
@@ -462,6 +497,11 @@ const toursToursXtsyRentalsRoute = toursToursXtsyRentalsRouteImport.update({
   path: '/tours/xtsy-rentals',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiPublicHelplineRoute = ApiPublicHelplineRouteImport.update({
+  id: '/api/public/helpline',
+  path: '/api/public/helpline',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const guidesDestinationsStateIndexRoute =
   guidesDestinationsStateIndexRouteImport.update({
     id: '/(guides)/destinations/$state/',
@@ -495,6 +535,7 @@ const guidesDestinationsStateCityAttractionRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/gallery': typeof companyGalleryRoute
   '/about/contact': typeof companyAboutContactRoute
   '/about/contact-us': typeof companyAboutContactUsRoute
   '/about/faq': typeof companyAboutFaqRoute
@@ -530,6 +571,7 @@ export interface FileRoutesByFullPath {
   '/stays/best-hostel-in-shillong': typeof staysStaysBestHostelInShillongRoute
   '/stays/budget-hostels-shillong': typeof staysStaysBudgetHostelsShillongRoute
   '/stays/campsite-dawki': typeof staysStaysCampsiteDawkiRoute
+  '/stays/cherrapunji-homestay': typeof staysStaysCherrapunjiHomestayRoute
   '/stays/experience-by-xtsy': typeof staysStaysExperienceByXtsyRoute
   '/stays/female-travellers': typeof staysStaysFemaleTravellersRoute
   '/stays/group-bookings-meghalaya': typeof staysStaysGroupBookingsMeghalayaRoute
@@ -545,6 +587,9 @@ export interface FileRoutesByFullPath {
   '/tours/5-day-meghalaya-itinerary': typeof toursTours5DayMeghalayaItineraryRoute
   '/tours/backpacking-india': typeof toursToursBackpackingIndiaRoute
   '/tours/budget-trip-to-meghalaya': typeof toursToursBudgetTripToMeghalayaRoute
+  '/tours/destination-wedding-dawki': typeof toursToursDestinationWeddingDawkiRoute
+  '/tours/destination-wedding-meghalaya': typeof toursToursDestinationWeddingMeghalayaRoute
+  '/tours/destination-wedding-nongjrong': typeof toursToursDestinationWeddingNongjrongRoute
   '/tours/destination-wedding-shillong': typeof toursToursDestinationWeddingShillongRoute
   '/tours/meghalaya-adventure-tour': typeof toursToursMeghalayaAdventureTourRoute
   '/tours/meghalaya-couple-tour-package': typeof toursToursMeghalayaCoupleTourPackageRoute
@@ -554,6 +599,7 @@ export interface FileRoutesByFullPath {
   '/tours/shillong-tour-package': typeof toursToursShillongTourPackageRoute
   '/tours/travel': typeof toursToursTravelRoute
   '/tours/xtsy-rentals': typeof toursToursXtsyRentalsRoute
+  '/api/public/helpline': typeof ApiPublicHelplineRoute
   '/about/': typeof companyAboutIndexRoute
   '/destinations/': typeof guidesDestinationsIndexRoute
   '/guides/': typeof guidesGuidesIndexRoute
@@ -570,6 +616,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/gallery': typeof companyGalleryRoute
   '/about/contact': typeof companyAboutContactRoute
   '/about/contact-us': typeof companyAboutContactUsRoute
   '/about/faq': typeof companyAboutFaqRoute
@@ -605,6 +652,7 @@ export interface FileRoutesByTo {
   '/stays/best-hostel-in-shillong': typeof staysStaysBestHostelInShillongRoute
   '/stays/budget-hostels-shillong': typeof staysStaysBudgetHostelsShillongRoute
   '/stays/campsite-dawki': typeof staysStaysCampsiteDawkiRoute
+  '/stays/cherrapunji-homestay': typeof staysStaysCherrapunjiHomestayRoute
   '/stays/experience-by-xtsy': typeof staysStaysExperienceByXtsyRoute
   '/stays/female-travellers': typeof staysStaysFemaleTravellersRoute
   '/stays/group-bookings-meghalaya': typeof staysStaysGroupBookingsMeghalayaRoute
@@ -620,6 +668,9 @@ export interface FileRoutesByTo {
   '/tours/5-day-meghalaya-itinerary': typeof toursTours5DayMeghalayaItineraryRoute
   '/tours/backpacking-india': typeof toursToursBackpackingIndiaRoute
   '/tours/budget-trip-to-meghalaya': typeof toursToursBudgetTripToMeghalayaRoute
+  '/tours/destination-wedding-dawki': typeof toursToursDestinationWeddingDawkiRoute
+  '/tours/destination-wedding-meghalaya': typeof toursToursDestinationWeddingMeghalayaRoute
+  '/tours/destination-wedding-nongjrong': typeof toursToursDestinationWeddingNongjrongRoute
   '/tours/destination-wedding-shillong': typeof toursToursDestinationWeddingShillongRoute
   '/tours/meghalaya-adventure-tour': typeof toursToursMeghalayaAdventureTourRoute
   '/tours/meghalaya-couple-tour-package': typeof toursToursMeghalayaCoupleTourPackageRoute
@@ -629,6 +680,7 @@ export interface FileRoutesByTo {
   '/tours/shillong-tour-package': typeof toursToursShillongTourPackageRoute
   '/tours/travel': typeof toursToursTravelRoute
   '/tours/xtsy-rentals': typeof toursToursXtsyRentalsRoute
+  '/api/public/helpline': typeof ApiPublicHelplineRoute
   '/about': typeof companyAboutIndexRoute
   '/destinations': typeof guidesDestinationsIndexRoute
   '/guides': typeof guidesGuidesIndexRoute
@@ -646,6 +698,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/(company)/gallery': typeof companyGalleryRoute
   '/(company)/about/contact': typeof companyAboutContactRoute
   '/(company)/about/contact-us': typeof companyAboutContactUsRoute
   '/(company)/about/faq': typeof companyAboutFaqRoute
@@ -681,6 +734,7 @@ export interface FileRoutesById {
   '/(stays)/stays/best-hostel-in-shillong': typeof staysStaysBestHostelInShillongRoute
   '/(stays)/stays/budget-hostels-shillong': typeof staysStaysBudgetHostelsShillongRoute
   '/(stays)/stays/campsite-dawki': typeof staysStaysCampsiteDawkiRoute
+  '/(stays)/stays/cherrapunji-homestay': typeof staysStaysCherrapunjiHomestayRoute
   '/(stays)/stays/experience-by-xtsy': typeof staysStaysExperienceByXtsyRoute
   '/(stays)/stays/female-travellers': typeof staysStaysFemaleTravellersRoute
   '/(stays)/stays/group-bookings-meghalaya': typeof staysStaysGroupBookingsMeghalayaRoute
@@ -696,6 +750,9 @@ export interface FileRoutesById {
   '/(tours)/tours/5-day-meghalaya-itinerary': typeof toursTours5DayMeghalayaItineraryRoute
   '/(tours)/tours/backpacking-india': typeof toursToursBackpackingIndiaRoute
   '/(tours)/tours/budget-trip-to-meghalaya': typeof toursToursBudgetTripToMeghalayaRoute
+  '/(tours)/tours/destination-wedding-dawki': typeof toursToursDestinationWeddingDawkiRoute
+  '/(tours)/tours/destination-wedding-meghalaya': typeof toursToursDestinationWeddingMeghalayaRoute
+  '/(tours)/tours/destination-wedding-nongjrong': typeof toursToursDestinationWeddingNongjrongRoute
   '/(tours)/tours/destination-wedding-shillong': typeof toursToursDestinationWeddingShillongRoute
   '/(tours)/tours/meghalaya-adventure-tour': typeof toursToursMeghalayaAdventureTourRoute
   '/(tours)/tours/meghalaya-couple-tour-package': typeof toursToursMeghalayaCoupleTourPackageRoute
@@ -705,6 +762,7 @@ export interface FileRoutesById {
   '/(tours)/tours/shillong-tour-package': typeof toursToursShillongTourPackageRoute
   '/(tours)/tours/travel': typeof toursToursTravelRoute
   '/(tours)/tours/xtsy-rentals': typeof toursToursXtsyRentalsRoute
+  '/api/public/helpline': typeof ApiPublicHelplineRoute
   '/(company)/about/': typeof companyAboutIndexRoute
   '/(guides)/destinations/': typeof guidesDestinationsIndexRoute
   '/(guides)/guides/': typeof guidesGuidesIndexRoute
@@ -723,6 +781,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/gallery'
     | '/about/contact'
     | '/about/contact-us'
     | '/about/faq'
@@ -758,6 +817,7 @@ export interface FileRouteTypes {
     | '/stays/best-hostel-in-shillong'
     | '/stays/budget-hostels-shillong'
     | '/stays/campsite-dawki'
+    | '/stays/cherrapunji-homestay'
     | '/stays/experience-by-xtsy'
     | '/stays/female-travellers'
     | '/stays/group-bookings-meghalaya'
@@ -773,6 +833,9 @@ export interface FileRouteTypes {
     | '/tours/5-day-meghalaya-itinerary'
     | '/tours/backpacking-india'
     | '/tours/budget-trip-to-meghalaya'
+    | '/tours/destination-wedding-dawki'
+    | '/tours/destination-wedding-meghalaya'
+    | '/tours/destination-wedding-nongjrong'
     | '/tours/destination-wedding-shillong'
     | '/tours/meghalaya-adventure-tour'
     | '/tours/meghalaya-couple-tour-package'
@@ -782,6 +845,7 @@ export interface FileRouteTypes {
     | '/tours/shillong-tour-package'
     | '/tours/travel'
     | '/tours/xtsy-rentals'
+    | '/api/public/helpline'
     | '/about/'
     | '/destinations/'
     | '/guides/'
@@ -798,6 +862,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/gallery'
     | '/about/contact'
     | '/about/contact-us'
     | '/about/faq'
@@ -833,6 +898,7 @@ export interface FileRouteTypes {
     | '/stays/best-hostel-in-shillong'
     | '/stays/budget-hostels-shillong'
     | '/stays/campsite-dawki'
+    | '/stays/cherrapunji-homestay'
     | '/stays/experience-by-xtsy'
     | '/stays/female-travellers'
     | '/stays/group-bookings-meghalaya'
@@ -848,6 +914,9 @@ export interface FileRouteTypes {
     | '/tours/5-day-meghalaya-itinerary'
     | '/tours/backpacking-india'
     | '/tours/budget-trip-to-meghalaya'
+    | '/tours/destination-wedding-dawki'
+    | '/tours/destination-wedding-meghalaya'
+    | '/tours/destination-wedding-nongjrong'
     | '/tours/destination-wedding-shillong'
     | '/tours/meghalaya-adventure-tour'
     | '/tours/meghalaya-couple-tour-package'
@@ -857,6 +926,7 @@ export interface FileRouteTypes {
     | '/tours/shillong-tour-package'
     | '/tours/travel'
     | '/tours/xtsy-rentals'
+    | '/api/public/helpline'
     | '/about'
     | '/destinations'
     | '/guides'
@@ -873,6 +943,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/(company)/gallery'
     | '/(company)/about/contact'
     | '/(company)/about/contact-us'
     | '/(company)/about/faq'
@@ -908,6 +979,7 @@ export interface FileRouteTypes {
     | '/(stays)/stays/best-hostel-in-shillong'
     | '/(stays)/stays/budget-hostels-shillong'
     | '/(stays)/stays/campsite-dawki'
+    | '/(stays)/stays/cherrapunji-homestay'
     | '/(stays)/stays/experience-by-xtsy'
     | '/(stays)/stays/female-travellers'
     | '/(stays)/stays/group-bookings-meghalaya'
@@ -923,6 +995,9 @@ export interface FileRouteTypes {
     | '/(tours)/tours/5-day-meghalaya-itinerary'
     | '/(tours)/tours/backpacking-india'
     | '/(tours)/tours/budget-trip-to-meghalaya'
+    | '/(tours)/tours/destination-wedding-dawki'
+    | '/(tours)/tours/destination-wedding-meghalaya'
+    | '/(tours)/tours/destination-wedding-nongjrong'
     | '/(tours)/tours/destination-wedding-shillong'
     | '/(tours)/tours/meghalaya-adventure-tour'
     | '/(tours)/tours/meghalaya-couple-tour-package'
@@ -932,6 +1007,7 @@ export interface FileRouteTypes {
     | '/(tours)/tours/shillong-tour-package'
     | '/(tours)/tours/travel'
     | '/(tours)/tours/xtsy-rentals'
+    | '/api/public/helpline'
     | '/(company)/about/'
     | '/(guides)/destinations/'
     | '/(guides)/guides/'
@@ -949,6 +1025,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  companyGalleryRoute: typeof companyGalleryRoute
   companyAboutContactRoute: typeof companyAboutContactRoute
   companyAboutContactUsRoute: typeof companyAboutContactUsRoute
   companyAboutFaqRoute: typeof companyAboutFaqRoute
@@ -984,6 +1061,7 @@ export interface RootRouteChildren {
   staysStaysBestHostelInShillongRoute: typeof staysStaysBestHostelInShillongRoute
   staysStaysBudgetHostelsShillongRoute: typeof staysStaysBudgetHostelsShillongRoute
   staysStaysCampsiteDawkiRoute: typeof staysStaysCampsiteDawkiRoute
+  staysStaysCherrapunjiHomestayRoute: typeof staysStaysCherrapunjiHomestayRoute
   staysStaysExperienceByXtsyRoute: typeof staysStaysExperienceByXtsyRoute
   staysStaysFemaleTravellersRoute: typeof staysStaysFemaleTravellersRoute
   staysStaysGroupBookingsMeghalayaRoute: typeof staysStaysGroupBookingsMeghalayaRoute
@@ -999,6 +1077,9 @@ export interface RootRouteChildren {
   toursTours5DayMeghalayaItineraryRoute: typeof toursTours5DayMeghalayaItineraryRoute
   toursToursBackpackingIndiaRoute: typeof toursToursBackpackingIndiaRoute
   toursToursBudgetTripToMeghalayaRoute: typeof toursToursBudgetTripToMeghalayaRoute
+  toursToursDestinationWeddingDawkiRoute: typeof toursToursDestinationWeddingDawkiRoute
+  toursToursDestinationWeddingMeghalayaRoute: typeof toursToursDestinationWeddingMeghalayaRoute
+  toursToursDestinationWeddingNongjrongRoute: typeof toursToursDestinationWeddingNongjrongRoute
   toursToursDestinationWeddingShillongRoute: typeof toursToursDestinationWeddingShillongRoute
   toursToursMeghalayaAdventureTourRoute: typeof toursToursMeghalayaAdventureTourRoute
   toursToursMeghalayaCoupleTourPackageRoute: typeof toursToursMeghalayaCoupleTourPackageRoute
@@ -1008,6 +1089,7 @@ export interface RootRouteChildren {
   toursToursShillongTourPackageRoute: typeof toursToursShillongTourPackageRoute
   toursToursTravelRoute: typeof toursToursTravelRoute
   toursToursXtsyRentalsRoute: typeof toursToursXtsyRentalsRoute
+  ApiPublicHelplineRoute: typeof ApiPublicHelplineRoute
   companyAboutIndexRoute: typeof companyAboutIndexRoute
   guidesDestinationsIndexRoute: typeof guidesDestinationsIndexRoute
   guidesGuidesIndexRoute: typeof guidesGuidesIndexRoute
@@ -1030,6 +1112,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/(company)/gallery': {
+      id: '/(company)/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof companyGalleryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(company)/about/': {
@@ -1319,6 +1408,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof staysStaysCampsiteDawkiRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/(stays)/stays/cherrapunji-homestay': {
+      id: '/(stays)/stays/cherrapunji-homestay'
+      path: '/stays/cherrapunji-homestay'
+      fullPath: '/stays/cherrapunji-homestay'
+      preLoaderRoute: typeof staysStaysCherrapunjiHomestayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/(stays)/stays/experience-by-xtsy': {
       id: '/(stays)/stays/experience-by-xtsy'
       path: '/stays/experience-by-xtsy'
@@ -1438,6 +1534,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof toursToursBudgetTripToMeghalayaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/(tours)/tours/destination-wedding-dawki': {
+      id: '/(tours)/tours/destination-wedding-dawki'
+      path: '/tours/destination-wedding-dawki'
+      fullPath: '/tours/destination-wedding-dawki'
+      preLoaderRoute: typeof toursToursDestinationWeddingDawkiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/(tours)/tours/destination-wedding-meghalaya': {
+      id: '/(tours)/tours/destination-wedding-meghalaya'
+      path: '/tours/destination-wedding-meghalaya'
+      fullPath: '/tours/destination-wedding-meghalaya'
+      preLoaderRoute: typeof toursToursDestinationWeddingMeghalayaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/(tours)/tours/destination-wedding-nongjrong': {
+      id: '/(tours)/tours/destination-wedding-nongjrong'
+      path: '/tours/destination-wedding-nongjrong'
+      fullPath: '/tours/destination-wedding-nongjrong'
+      preLoaderRoute: typeof toursToursDestinationWeddingNongjrongRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/(tours)/tours/destination-wedding-shillong': {
       id: '/(tours)/tours/destination-wedding-shillong'
       path: '/tours/destination-wedding-shillong'
@@ -1501,6 +1618,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof toursToursXtsyRentalsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/public/helpline': {
+      id: '/api/public/helpline'
+      path: '/api/public/helpline'
+      fullPath: '/api/public/helpline'
+      preLoaderRoute: typeof ApiPublicHelplineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/(guides)/destinations/$state/': {
       id: '/(guides)/destinations/$state/'
       path: '/destinations/$state'
@@ -1541,6 +1665,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  companyGalleryRoute: companyGalleryRoute,
   companyAboutContactRoute: companyAboutContactRoute,
   companyAboutContactUsRoute: companyAboutContactUsRoute,
   companyAboutFaqRoute: companyAboutFaqRoute,
@@ -1586,6 +1711,7 @@ const rootRouteChildren: RootRouteChildren = {
   staysStaysBestHostelInShillongRoute: staysStaysBestHostelInShillongRoute,
   staysStaysBudgetHostelsShillongRoute: staysStaysBudgetHostelsShillongRoute,
   staysStaysCampsiteDawkiRoute: staysStaysCampsiteDawkiRoute,
+  staysStaysCherrapunjiHomestayRoute: staysStaysCherrapunjiHomestayRoute,
   staysStaysExperienceByXtsyRoute: staysStaysExperienceByXtsyRoute,
   staysStaysFemaleTravellersRoute: staysStaysFemaleTravellersRoute,
   staysStaysGroupBookingsMeghalayaRoute: staysStaysGroupBookingsMeghalayaRoute,
@@ -1601,6 +1727,12 @@ const rootRouteChildren: RootRouteChildren = {
   toursTours5DayMeghalayaItineraryRoute: toursTours5DayMeghalayaItineraryRoute,
   toursToursBackpackingIndiaRoute: toursToursBackpackingIndiaRoute,
   toursToursBudgetTripToMeghalayaRoute: toursToursBudgetTripToMeghalayaRoute,
+  toursToursDestinationWeddingDawkiRoute:
+    toursToursDestinationWeddingDawkiRoute,
+  toursToursDestinationWeddingMeghalayaRoute:
+    toursToursDestinationWeddingMeghalayaRoute,
+  toursToursDestinationWeddingNongjrongRoute:
+    toursToursDestinationWeddingNongjrongRoute,
   toursToursDestinationWeddingShillongRoute:
     toursToursDestinationWeddingShillongRoute,
   toursToursMeghalayaAdventureTourRoute: toursToursMeghalayaAdventureTourRoute,
@@ -1613,6 +1745,7 @@ const rootRouteChildren: RootRouteChildren = {
   toursToursShillongTourPackageRoute: toursToursShillongTourPackageRoute,
   toursToursTravelRoute: toursToursTravelRoute,
   toursToursXtsyRentalsRoute: toursToursXtsyRentalsRoute,
+  ApiPublicHelplineRoute: ApiPublicHelplineRoute,
   companyAboutIndexRoute: companyAboutIndexRoute,
   guidesDestinationsIndexRoute: guidesDestinationsIndexRoute,
   guidesGuidesIndexRoute: guidesGuidesIndexRoute,

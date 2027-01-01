@@ -1063,28 +1063,6 @@ export const OPTIMIZED_IMAGES: Record<string, { w: number; h: number; srcs: [num
    ]
   ]
  },
- "/__l5e/assets-v1/1870fb93-0d3f-4009-b832-d54ed87926fd/xtsy-property-images-2.jpg": {
-  "w": 3024,
-  "h": 4032,
-  "srcs": [
-   [
-    480,
-    "/img/o/xtsy-property-images-2-480.webp"
-   ],
-   [
-    640,
-    "/img/o/xtsy-property-images-2-640.webp"
-   ],
-   [
-    828,
-    "/img/o/xtsy-property-images-2-828.webp"
-   ],
-   [
-    1280,
-    "/img/o/xtsy-property-images-2-1280.webp"
-   ]
-  ]
- },
  "/__l5e/assets-v1/8d914b9e-d4d8-4dbf-887b-476cff745c8c/xtsy-property-images-20.jpg": {
   "w": 3024,
   "h": 4032,
@@ -1267,28 +1245,6 @@ export const OPTIMIZED_IMAGES: Record<string, { w: number; h: number; srcs: [num
    ]
   ]
  },
- "/__l5e/assets-v1/eeb8a73d-e32c-4453-9f77-ab0d81807612/xtsy-property-images-3.jpg": {
-  "w": 3024,
-  "h": 4032,
-  "srcs": [
-   [
-    480,
-    "/img/o/xtsy-property-images-3-480.webp"
-   ],
-   [
-    640,
-    "/img/o/xtsy-property-images-3-640.webp"
-   ],
-   [
-    828,
-    "/img/o/xtsy-property-images-3-828.webp"
-   ],
-   [
-    1280,
-    "/img/o/xtsy-property-images-3-1280.webp"
-   ]
-  ]
- },
  "/__l5e/assets-v1/4f791d50-7db2-4fd2-84b3-3ea9c432b081/xtsy-property-images-4.jpg": {
   "w": 3024,
   "h": 4032,
@@ -1452,28 +1408,6 @@ export const OPTIMIZED_IMAGES: Record<string, { w: number; h: number; srcs: [num
    [
     1920,
     "/img/o/xtsy-tab-bistro-by-xtsy-1-1920.webp"
-   ]
-  ]
- },
- "/__l5e/assets-v1/25f05fa4-5f52-4eda-ab5a-216c4b4b5772/xtsy-tab-bistro-by-xtsy.jpeg": {
-  "w": 5712,
-  "h": 3213,
-  "srcs": [
-   [
-    480,
-    "/img/o/xtsy-tab-bistro-by-xtsy-480.webp"
-   ],
-   [
-    640,
-    "/img/o/xtsy-tab-bistro-by-xtsy-640.webp"
-   ],
-   [
-    828,
-    "/img/o/xtsy-tab-bistro-by-xtsy-828.webp"
-   ],
-   [
-    1280,
-    "/img/o/xtsy-tab-bistro-by-xtsy-1280.webp"
    ]
   ]
  },

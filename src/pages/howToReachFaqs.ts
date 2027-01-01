@@ -2,7 +2,7 @@
 export const howToReachFaqs = [
   {
     q: "What is the nearest airport to Shillong?",
-    a: "Shillong Airport (SHL) at Umroi is 30 km away but has very limited flights. Almost all travellers fly into Guwahati Airport (GAU) in Assam, 100 km from Shillong, and drive 3 to 3.5 hours on NH6.",
+    a: "Shillong Airport (SHL) at Umroi is about 35 km away but has very limited flights. Almost all travellers fly into Guwahati Airport (GAU) in Assam, about 128 km from Shillong, and drive 3 to 3.5 hours on NH6.",
   },
   {
     q: "Can I fly directly to Shillong?",

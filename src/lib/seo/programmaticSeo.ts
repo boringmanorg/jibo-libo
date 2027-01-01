@@ -6,6 +6,7 @@
  * (GPTBot, PerplexityBot, ClaudeBot… which don't run JavaScript) read — and by
  * the page component, so what's in the schema is also visible on the page.
  */
+import { MEDICAL_ASSISTANCE } from '@/data/medicalTravel';
 import { findSEOPage, ALL_SEO_PAGES, type SEOPageData } from '@/data/seoPages';
 import { isIndexableSEOSlug } from '@/data/seoIndexPolicy';
 import { IMG, COVERS, first } from '@/data/v2Images';
@@ -26,6 +27,7 @@ const SITE = 'https://xtsy.one';
 export { SEO_CONTENT_UPDATED } from './contentUpdated';
 import { SEO_CONTENT_UPDATED } from './contentUpdated';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { PAYMENT_ACCEPTED } from '@/data/pluxee';
 
 export const CATEGORY_LABELS: Record<string, string> = {
   hostels: 'Hostels', hotels: 'Hotels', homestays: 'Homestays', glamping: 'Glamping',
@@ -125,9 +127,9 @@ export function quickAnswerFor(page: SEOPageData): string {
   const dorm = inr(lowestDormPrice());
   if (STAY_CATS.has(page.category)) {
     if (town) {
-      return `XTSY’s own hostel is in New Shillong Township, Meghalaya. XTSY has no stay in ${town}; XTSY tours there include hotels, cabs and guides, with one point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
+      return `XTSY Travellers Hostel is in New Shillong Township, Meghalaya. XTSY has no stay in ${town}; XTSY tours there include hotels, cabs and guides, with one point of contact — message +91 88373 17070 on WhatsApp for tonight’s options. Passing through Shillong? Beds at XTSY Travellers Hostel start at ${dorm} a night.`;
     }
-    return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 12 PM and check-out 11 AM.`;
+    return `XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township is a top-rated hostel in Shillong: dorm beds from ${dorm}, a women-only dorm (currently sold out) at ${inr(roomPrice('4-bed-female-only-dorm').now)}, King Room with Mountain Views at ${inr(roomPrice('king-double-room').now)} and the Experience by XTSY glass suite from ${inr(PANORAMA_STAY_ONLY)}. TAB Bistro is on site, pets are welcome, check-in is 12 PM and check-out 11 AM.`;
   }
   const intro = (page.intro || '').replace(/\s+/g, ' ').trim();
   const sentences = intro.match(/[^.!?]+[.!?]+/g) ?? [intro];
@@ -145,6 +147,7 @@ export function quickAnswerFor(page: SEOPageData): string {
 }
 
 export function factsFor(page: SEOPageData): Fact[] {
+  if (page.keyFacts) return page.keyFacts;
   if (page.slug === GUWAHATI_TEZPUR.slug) return [
     { k: 'Road journey', v: `${GUWAHATI_TEZPUR.from} → ${GUWAHATI_TEZPUR.to}` },
     { k: 'Road distance', v: `Approximately ${GUWAHATI_TEZPUR.km} km` },
@@ -183,6 +186,16 @@ export function factsFor(page: SEOPageData): Fact[] {
 export const goesBeyondShillong = (page: SEOPageData) => TRAVEL_CATS.has(page.category) || !!townOf(page);
 
 function mainEntity(page: SEOPageData, url: string, hero: Hero): Record<string, unknown> {
+  if (page.slug === MEDICAL_ASSISTANCE.slug) {
+    const offer = (name: string, price: number, unitText: string) => ({ '@type': 'Offer', name, url, priceCurrency: 'INR', price: String(price), priceSpecification: { '@type': 'UnitPriceSpecification', price: String(price), priceCurrency: 'INR', unitText } });
+    return {
+      '@type': 'Service', '@id': `${url}#main`, name: page.h1, description: page.metaDescription, url,
+      serviceType: 'Medical travel assistance (non-clinical)', provider: { '@id': `${SITE}/#organization` },
+      areaServed: { '@type': 'Place', name: 'NEIGRIHMS, Mawdiangdiang, Shillong, Meghalaya' },
+      hoursAvailable: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '09:00', closes: '21:00' },
+      offers: [offer('Medical travel assistance', MEDICAL_ASSISTANCE.charge, 'per patient, whole visit'), offer('Daytime person with the patient at the hospital', MEDICAL_ASSISTANCE.companionPerDay, 'per day')],
+    };
+  }
   const base: Record<string, unknown> = { '@type': page.schemaType, '@id': `${url}#main`, name: page.h1, description: page.metaDescription, url, image: schemaImage(hero.src) };
   if (['Hostel', 'LodgingBusiness', 'Hotel'].includes(page.schemaType)) {
     const town = townOf(page);
@@ -214,7 +227,7 @@ function mainEntity(page: SEOPageData, url: string, hero: Hero): Record<string, 
     // so Google does not expect ratings, shipping or return fields.
     return { ...base, provider: { '@id': `${SITE}/#organization` }, touristType: CATEGORY_LABELS[page.category] };
   }
-  if (page.schemaType === 'Restaurant') return { ...base, '@id': `${SITE}/tab-bistro#restaurant`, name: 'TAB Bistro by XTSY', servesCuisine: ['North Indian', 'Tandoor', 'Indo-Chinese', 'Biryani', 'South Indian', 'Pasta'], telephone: '+91-8837317070', address: { '@type': 'PostalAddress', streetAddress: 'Mawdiangdiang Road, New Shillong Township', addressLocality: 'Shillong', addressRegion: 'Meghalaya', postalCode: '793018', addressCountry: 'IN' } };
+  if (page.schemaType === 'Restaurant') return { ...base, '@id': `${SITE}/tab-bistro#restaurant`, name: 'TAB Bistro by XTSY', servesCuisine: ['North Indian', 'Tandoor', 'Indo-Chinese', 'Biryani', 'South Indian', 'Pasta'], telephone: '+91-8837317070', paymentAccepted: PAYMENT_ACCEPTED, address: { '@type': 'PostalAddress', streetAddress: 'Mawdiangdiang Road, New Shillong Township', addressLocality: 'Shillong', addressRegion: 'Meghalaya', postalCode: '793018', addressCountry: 'IN' } };
   if (page.schemaType === 'TouristAttraction') {
     const p = placesOf(page)[0];
     return { ...base, ...(p ? { geo: { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } } : {}), address: { '@type': 'PostalAddress', addressRegion: 'Meghalaya', addressCountry: 'IN' } };
@@ -284,9 +297,10 @@ export function programmaticModel(slug: string): ProgrammaticModel | null {
 }
 
 /** Pages too thin to publish render a real 404 (see routes/$slug.tsx). */
+/** 540, not 600, since the shared brand line left the intros (26 Dec 2026): the same guides pass as before. */
 export function isThinSEOPage(page: SEOPageData): boolean {
   const bodyLen = (page.intro?.length || 0) + page.sections.reduce((a, s) => a + (s.content?.length || 0), 0);
-  return page.sections.length < 3 || bodyLen < 600;
+  return page.sections.length < 3 || bodyLen < 540;
 }
 
 const shortLabel = (page: SEOPageData) => {

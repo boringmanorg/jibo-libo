@@ -71,3 +71,12 @@
   descent-override: 35.9%;
   line-gap-override: 0%;
 }
+
+/* A small, raised TM for the big headings (owner, 1 Jan 2027). One character, made by scripts/images/buildTmFont.py;
+   listed before Staatliches, so only the sign changes. Inline, so it never swaps in late. */
+@font-face {
+  font-family: 'XTSY TM';
+  font-weight: 400;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAFYAAoAAAAAApwAAAEPAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAANApEXwE2AiQDCAsGAAQgBWAHKRv9AQAeBW5bQ126anUilrKQT4cRRctWPbcfonpSNAKVjPnkEAYcGqHPOIzglQYJI9sEqliDpJqK6s2TdfZSPMWPHE92adc/PW4BxwHnGFkcBWkgFniaSIIHw3sOOZRT1I5713X5TG+gMRmDFwPc3StBP2gMeCsLHVbdYKW5RdOEu/txxNKfXwFQoKFwhEtAA9R48TozNc10k9lmB5tmPd2iv++8++W/7uMzyGbDKA98r3iUBnogCF+J8hR/fNx1//AH2n9xnn/2dUCnQKgDpHdulRIIAKj05A0jKEcKFAAAmgcBMUJAGRnppE3E0nJDlct9mlRs6n2XegVQSiUqrDVPbG3r5mTuDBJ646n6eAcAAAA=) format('woff2');
+  unicode-range: U+2122;
+}

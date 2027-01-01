@@ -1,19 +1,20 @@
+import { tm } from '@/lib/tm';
+import { Photo, PhotoCaption } from '@/components/v2/primitives';
+import { photoFile } from '@/data/photoLibrary';
 import { guidePath } from '@/lib/guidePath';
 import { destinationPath } from '@/data/neTaxonomy';
 import { useState } from 'react';
-import { IMG } from '@/data/v2Images';
-import { PhotoCaption } from '@/components/v2/primitives';
 
-const heroImage = IMG.nohkalikai;
 import { Link, useNavigate } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
+import { RealPhotosButton } from '@/components/v2/RealPhotosButton';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import DestinationCard from '@/components/destinations/DestinationCard';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import { PhotoGallery } from '@/components/ui/photo-gallery';
-import { MapPin, Calendar, Mountain, TreePine, Waves, ChevronDown } from 'lucide-react';
+import { Calendar, Mountain, TreePine, Waves, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   meghalayaDestinations,
@@ -103,23 +104,18 @@ const ThingsToDoInMeghalaya = () => {
         <section className="relative py-16 md:py-24 overflow-hidden">
           {/* Hero background image */}
           <div className="absolute inset-0">
-            <img
-              src={heroImage}
-              alt="Nohkalikai Falls, Cherrapunji, Meghalaya"
-              className="w-full h-full object-cover"
-              fetchPriority="high"
-              loading="eager"
-            />
-            <div className="absolute inset-0 bg-black/65" />
-            <PhotoCaption src={heroImage} color="text-white/85" className="absolute bottom-2 right-4 [&_a]:text-white/85" />
+            <Photo src={photoFile('vx-laitlum')} alt="Laitlum Canyons, Meghalaya" eager tone="pine" sizes="100vw" className="h-full w-full" />
+            <PhotoCaption src={photoFile('vx-laitlum')} color="text-white/85" className="absolute bottom-2 right-4 z-10 [&_a]:text-white/85" />
+            <div className="absolute inset-0 bg-[#1F2230]/70 md:bg-transparent md:bg-gradient-to-r md:from-[#1F2230]/95 md:via-[#1F2230]/75 md:to-[#1F2230]/10" />
           </div>
+          <RealPhotosButton className="absolute bottom-9 right-4 z-10" />
           <div className="relative container mx-auto px-4 max-w-5xl">
-            <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do in Meghalaya' }]} />
+            <div className="[&_a]:text-white/85 [&_li]:text-white/85 [&_span]:text-white"><Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do in Meghalaya' }]} /></div>
             <h1 className="mt-6 text-3xl md:text-5xl font-bold text-white leading-tight">
               Things to Do in Meghalaya: 50 Most Beautiful Places to Visit
             </h1>
             <p className="mt-4 text-lg text-white/80 max-w-3xl">
-              Meghalaya — the "Abode of Clouds" — is home to India's tallest waterfalls, crystal-clear rivers, living root bridges, and ancient caves. From the dramatic canyons near Shillong to the unexplored Garo Hills, here's your complete guide to the best experiences in Northeast India's most stunning state.
+              Meghalaya — the "Abode of Clouds" — is home to India's tallest plunge waterfall, crystal-clear rivers, living root bridges, and ancient caves. From the dramatic canyons near Shillong to the unexplored Garo Hills, here's your complete guide to the best experiences in Northeast India's most stunning state.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               {destinationCategories.map((cat) => (
@@ -272,7 +268,7 @@ const ThingsToDoInMeghalaya = () => {
                 <div key={item.day} className="flex gap-4 items-start">
                   <div className="flex-shrink-0 w-20 text-sm font-bold text-primary">{item.day}</div>
                   <div>
-                    <h3 className="font-semibold text-foreground">{item.title}</h3>
+                    <h3 className="font-semibold text-foreground">{tm(item.title)}</h3>
                     <p className="text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
@@ -290,7 +286,7 @@ const ThingsToDoInMeghalaya = () => {
             <div className="mt-6 space-y-6">
               {(faqData.mainEntity as any[]).map((faq, i) => (
                 <div key={i}>
-                  <h3 className="font-semibold text-foreground">{faq.name}</h3>
+                  <h3 className="font-semibold text-foreground">{tm(faq.name)}</h3>
                   <p className="mt-1 text-muted-foreground text-sm">{faq.acceptedAnswer.text}</p>
                 </div>
               ))}

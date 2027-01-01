@@ -1,18 +1,21 @@
 /**
- * /book extras around the booking engine: where-to-stay picker (New Shillong hostel, Shnonpedeng franchise camp), the full property gallery, the
+ * /book extras around the booking engine: where-to-stay picker (New Shillong hostel, Shnonpedeng partner camp), the full property gallery, the
  * XTSY brand story and cross-promotions (tours and rentals; different on each step).
  * Copy uses only owner-stated facts and the site's existing tour and rental prices.
  */
+import { PhotoRow } from '@/components/v2/PhotoRow';
+import { tm } from '@/lib/tm';
+import { Photo } from '@/components/v2/primitives';
 import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowRight, Images, MapPin, X } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
-import { COVERS, IMG } from '@/data/v2Images';
+import { COVERS, IMG, first } from '@/data/v2Images';
 import { ROOM_IMAGES } from '@/config/roomTypes';
-import { SATURDAY_GROUP_TOUR } from '@/data/saturdayGroupTour';
 import { cn } from '@/lib/utils';
 import { BIKE_FROM, CAR_FROM } from '@/data/rentalFleet';
 import { CAMP, CAMP_FROM, CAMP_PHOTOS } from '@/data/shnonpedengCamp';
+import { CHERRAPUNJI_HOMESTAY as SOHRA } from '@/data/cherrapunjiHomestay';
 import { responsiveImage, avifSrcSet } from '@/data/cdnImages';
 
 /** Phone-sized versions of an optimised photo (AVIF first, WebP fallback); plain <img> otherwise. */
@@ -66,11 +69,11 @@ export function LocationPicker({ onPick }: { onPick: (l: BookLocation) => void }
   return (
     <section className="mx-auto max-w-6xl px-4 pt-8" aria-labelledby="where">
       <h1 id="where" className="xt-display text-[clamp(2.75rem,8vw,5.5rem)] leading-[0.9] text-xt-ink">Where would you like to stay?</h1>
-      <p className="mt-3 max-w-2xl text-base text-xt-mute">The XTSY hostel in New Shillong, or riverside camping with an XTSY partner. Pick one to see prices.</p>
+      <p className="mt-3 max-w-2xl text-base text-xt-mute">The XTSY hostel in New Shillong, or riverside camping with a trusted accommodation partner. Pick one to see prices.</p>
       <div className="mt-8 grid gap-5 md:grid-cols-2">
         {LOCATIONS.map((l, li) => (
           <button key={l.id} type="button" onClick={() => onPick(l.id)}
-            className="group overflow-hidden rounded-[28px] border border-xt-line bg-[#FBF8F3] text-left transition-shadow hover:shadow-[0_18px_40px_-20px_rgba(31,34,48,.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
+            className="group overflow-hidden rounded-[28px] border border-xt-line bg-[#FFFFFF] text-left transition-shadow hover:shadow-[0_18px_40px_-20px_rgba(31,34,48,.45)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
             <div className="relative aspect-[16/10] overflow-hidden">
               <SizedImg src={l.photo} alt={`${l.name}, ${l.place}`} sizes="(max-width: 768px) 100vw, 50vw" eager={li === 0} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
               <span className="absolute left-4 top-4 flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-sm font-bold text-xt-ink"><MapPin className="h-4 w-4 text-xt-crimson" aria-hidden />{l.place}</span>
@@ -123,15 +126,16 @@ export function PhotoStrip({ photos }: { photos: { src: string; alt: string }[] 
 }
 
 const FAMILY = [
-  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', img: COVERS.home },
-  { name: 'Experience by XTSY', line: 'A glass suite for two on the same property. Sky visibility depends on the weather.', to: '/stays/experience-by-xtsy', img: IMG.suite[0] },
-  { name: 'TAB Bistro by XTSY', line: 'Breakfast from 8:45 AM and dinner from 5 PM, on the property and on Zomato and Swiggy.', to: '/tab-bistro', img: IMG.bistro[0] },
-  { name: 'Voyage by XTSY', line: 'Tours across Meghalaya and the Northeast, plus self-drive cars and Royal Enfield rentals.', to: '/tours/meghalaya-tour-packages', img: IMG.nohkalikai },
+  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', img: COVERS.home, peek: 'album:hostel' },
+  { name: 'Experience by XTSY', line: 'A glass suite for two on the same property. Sky visibility depends on the weather.', to: '/stays/experience-by-xtsy', img: IMG.suite[1], peek: 'album:experience' },
+  { name: CAMP.name, line: 'Riverside camping beside the Umngot at Shnonpedeng. Check availability with the XTSY desk on WhatsApp.', to: '/stays/campsite-dawki', img: CAMP_PHOTOS[0]?.src, peek: 'album:shnonpedeng' },
+  { name: SOHRA.name, line: 'A wood-panelled room for two in Sohra (Cherrapunji). See the rooms and check availability on WhatsApp.', to: '/stays/cherrapunji-homestay', img: SOHRA.photos[1].src, peek: 'album:sohra' },
+  { name: 'TAB Bistro by XTSY', line: 'Breakfast from 8:45 AM and dinner from 4:30 PM, on the property and on Zomato and Swiggy.', to: '/tab-bistro', img: first(IMG.bistro), peek: 'album:tab-bistro' },
 ];
 
 export function BrandStory() {
   return (
-    <section className="mx-auto mt-20 max-w-6xl px-4" aria-labelledby="brand-story">
+    <section className="px-4 pt-4 sm:px-8 lg:px-14" aria-labelledby="brand-story">
       <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] lg:items-end">
         <h2 id="brand-story" className="xt-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[0.9] text-xt-ink">Made in Meghalaya, many ways in</h2>
         <p className="text-[15px] leading-relaxed text-xt-mute">
@@ -140,16 +144,21 @@ export function BrandStory() {
           restaurants rather than against them; TAB Bistro’s menu leaves local dishes to local kitchens.
         </p>
       </div>
-      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {FAMILY.map((f) => (
-          <Link key={f.name} to={f.to} className="group overflow-hidden rounded-[24px] border border-xt-line bg-[#FBF8F3] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
-            {f.img && <SizedImg src={f.img} alt="" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="aspect-[4/3] w-full object-cover" />}
+          <Link key={f.name} to={f.to} className="group flex flex-col overflow-hidden rounded-[20px] bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
+            <Photo afterLoad src={f.img} alt={f.name} peek={f.peek} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="aspect-[4/3] w-full" />
+            <PhotoRow peek={f.peek} className="px-4" />
             <div className="space-y-1.5 p-4">
-              <p className="xt-display text-2xl leading-none text-xt-ink">{f.name}</p>
+              <p className="m-0 text-[19px] font-extrabold leading-tight text-xt-ink">{tm(f.name)}</p>
               <p className="text-sm text-xt-mute">{f.line}</p>
             </div>
           </Link>
         ))}
+        <Link to="/gallery" className="flex min-h-[240px] flex-col justify-between gap-6 rounded-[20px] bg-xt-pine p-6 text-xt-paper hover:text-xt-paper focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
+          <span className="xt-display text-[40px] leading-[0.95]">See every real photo</span>
+          <span className="flex flex-col gap-4 text-[15px] leading-relaxed">Rooms, balconies, bathrooms, the terrace, the camp, House of XTSY, Sohra and TAB Bistro, all in one gallery.<span className="flex h-12 items-center self-start rounded-full bg-white px-6 text-[15px] font-extrabold text-xt-ink">Open the gallery</span></span>
+        </Link>
       </div>
     </section>
   );
@@ -159,9 +168,9 @@ type Promo = { kicker: string; title: string; line: string; price: string; cta: 
 
 const STEP_ONE_PROMOS: Promo[] = [
   {
-    kicker: 'Group tour', title: SATURDAY_GROUP_TOUR.name.replace(/\s*\(.*\)$/, ''), img: IMG.nohkalikai,
-    line: `${SATURDAY_GROUP_TOUR.duration}: ${SATURDAY_GROUP_TOUR.route}. Transport with driver and nights at this hostel with breakfast.`,
-    price: `${inr(SATURDAY_GROUP_TOUR.pricePerPerson)} per person, from ${SATURDAY_GROUP_TOUR.minGroup} guests`, cta: 'See the tour', to: '/tours/meghalaya-tour-packages',
+    kicker: 'Private tour', title: 'Meghalaya on your own dates', img: IMG.nohkalikai,
+    line: 'A private tour from Guwahati for you and your own companions, with a car and driver.',
+    price: 'Priced per person', cta: 'See the tours', to: '/tours/meghalaya-tour-packages',
   },
   {
     kicker: 'Self-drive', title: 'Drive Meghalaya yourself', img: IMG.laitlum,
@@ -187,7 +196,7 @@ export function Promotions({ step }: { step: 1 | 2 }) {
   const promos = step === 1 ? STEP_ONE_PROMOS : STEP_TWO_PROMOS;
   return (
     <section className="mx-auto mt-16 max-w-6xl px-4" aria-labelledby={`promos-${step}`}>
-      <h2 id={`promos-${step}`} className="xt-display text-4xl text-xt-ink">{step === 1 ? 'Make a trip of it' : 'Before you go'}</h2>
+      <h2 id={`promos-${step}`} className="xt-display text-4xl text-xt-ink">{tm(step === 1 ? 'Make a trip of it' : 'Before you go')}</h2>
       <div className="mt-5 grid gap-5 md:grid-cols-2">
         {promos.map((p) => {
           const body = (

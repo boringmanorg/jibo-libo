@@ -21,6 +21,7 @@ const COUPLE_TOURS: Record<string, string> = { 'tour-601': 'couple-meghalaya-1',
  * (scripts/images/photoTargets.ts lists them for the next Pexels run).
  */
 const SHARED_PHOTOS: Record<string, string> = {
+  'sig-6n-7d-meghalaya-tour': 'tour-6', // Krang Suri, on this route (owner, 1 Jan 2027: the Mawphanlur hills photo is never shown)
   'tour-75': 'tour-71', // Alleppey houseboat
   'tour-76': 'tour-73', // Periyar lake, on the Classic Kerala route
   'tour-66': 'tour-64', // Kullu valley, on the Shimla–Manali route

@@ -2,8 +2,8 @@
  * Practical planning notes for each Northeast city hub (/destinations/<state>/<city>): how to get
  * there, when to go, how long to spend and where to stay. Added after the SEO audit of 4 Dec 2026
  * found the city pages thin. Browser-safe, hand-written; travel times are rounded road estimates,
- * never live timetables. XTSY's own stays are only the hostel in New Shillong Township and the
- * Shnonpedeng riverside camp; XTSY owns no stay anywhere else; the desk helps find hotels through its accommodation network (owner, 5 Dec 2026).
+ * never live timetables. Guests can stay at the hostel in New Shillong Township (direct franchise) or with the accommodation
+ * partners in Sohra and Shnonpedeng (owner, 1 Jan 2027); elsewhere the desk helps find hotels through its accommodation network (owner, 5 Dec 2026).
  */
 import { CAMP } from './shnonpedengCamp';
 
@@ -20,28 +20,28 @@ export interface CityGuide {
   faqs?: { q: string; a: string }[];
 }
 
-const HOSTEL = 'XTSY Travellers Hostel in New Shillong Township, our own stay';
+const HOSTEL = 'XTSY Travellers Hostel in New Shillong Township';
 const PARTNER = (where: string) => `XTSY has no stay here. On an XTSY tour, a ${where.replace(/^(guesthouse|homestay|hotel) in /, 'hotel in ')} is included; otherwise book a ${where} directly.`;
 
 export const CITY_GUIDES: Record<string, CityGuide> = {
   // Meghalaya
   'meghalaya/shillong': {
-    gettingThere: 'Fly into Guwahati and drive up to Shillong in about 3 hours, or fly into Shillong Airport at Umroi, about 30 km north of the city. Shared taxis to Shillong also leave from Guwahati through the day.',
+    gettingThere: 'Fly into Guwahati and drive up to Shillong in about 3 hours, or fly into Shillong Airport at Umroi, about 35 km north of the city. Shared taxis to Shillong also leave from Guwahati through the day.',
     bestTime: 'October to May brings clear skies and cool days. June to September is the monsoon: wetter roads, but the waterfalls around the city are at their fullest.',
     howLong: 'Two days covers Umiam Lake, Shillong Peak, Elephant Falls and Laitlum. Add a day each for Cherrapunji and for Dawki and Mawlynnong, which are day trips from the city.',
     stay: `${HOSTEL}, with dorm beds and private rooms. Every day trip on this page starts from its gate.`,
   },
   'meghalaya/cherrapunji': {
-    gettingThere: 'Cherrapunji (Sohra) is about 55 km south of Shillong, roughly 2 hours by road past the Mawkdok valley viewpoint. There is no airport or railway, so travellers come by taxi or on a guided day tour from Shillong.',
+    gettingThere: 'Cherrapunji (Sohra) is about 54 km south of Shillong, roughly 2 hours by road past the Mawkdok valley viewpoint. There is no airport or railway, so travellers come by taxi or on a guided day tour from Shillong.',
     bestTime: 'The waterfalls peak from June to September. October to March gives the clearest views into the gorges and the driest trails down to the root bridges.',
     howLong: 'One full day covers Nohkalikai Falls, Seven Sisters Falls and Mawsmai Cave. The Nongriat double-decker root bridge is a steep walk of about 3,500 steps each way, so give it a second day.',
-    stay: `Most guests visit as a day trip from ${HOSTEL}.`,
+    stay: `House of XTSY, Sohra, a trusted accommodation partner of Voyage by XTSY, or a day trip from ${HOSTEL}.`,
   },
   'meghalaya/dawki': {
     gettingThere: 'Dawki is about 3 hours by road from Shillong, on the highway down to the Tamabil border crossing with Bangladesh. Shnonpedeng, the riverside village for boating and camping, is a short drive upstream.',
     bestTime: 'November to April, when the Umngot runs clear enough to see the riverbed. In the monsoon the water turns cloudy and boating can stop after heavy rain.',
     howLong: 'A long day trip from Shillong covers Dawki, the Umngot boat ride and Mawlynnong. Stay a night by the river to add kayaking and a quiet morning at Shnonpedeng.',
-    stay: `${CAMP.name}, an XTSY franchise camp by the Umngot, or a day trip from ${HOSTEL}.`,
+    stay: `${CAMP.name} beside the Umngot, a trusted accommodation partner of Voyage by XTSY, or a day trip from ${HOSTEL}.`,
     seeAndDo: [
       { name: 'Umngot river boat ride', detail: 'Wooden boats on the clear stretch below the bridge; in the dry months the riverbed shows through several metres of water.' },
       { name: 'Dawki suspension bridge', detail: 'The old bridge over the Umngot, built by the British in 1932, with the best view of the boats below.' },
@@ -50,12 +50,12 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
     ],
     faqs: [
       { q: 'When is the Umngot river clear at Dawki?', a: 'Usually November to April. In the monsoon (June to September) the water turns cloudy and boating can stop after heavy rain.' },
-      { q: 'How far is Dawki from Shillong?', a: 'About 95 km, roughly 3 hours by road. From XTSY in New Shillong it is a long day trip, often combined with Mawlynnong.' },
-      { q: 'Can I stay by the river at Dawki?', a: 'Yes, at the XTSY franchise camp at Shnonpedeng, a short drive upstream, or come for the day from XTSY Travellers Hostel in New Shillong.' },
+      { q: 'How far is Dawki from Shillong?', a: 'About 80 km, roughly 3 hours by road. From XTSY in New Shillong it is a long day trip, often combined with Mawlynnong.' },
+      { q: 'Can I stay by the river at Dawki?', a: 'Yes, at Shnonpedeng Riverside Camping by XTSY, our trusted accommodation partner, a short drive upstream, or come for the day from XTSY Travellers Hostel in New Shillong.' },
     ],
   },
   'meghalaya/mawlynnong': {
-    gettingThere: 'Mawlynnong is about 90 km from Shillong, around 2.5 hours by car. The Riwai single-decker root bridge is a short walk from the village, and Dawki is under an hour further on.',
+    gettingThere: 'Mawlynnong is about 76 km from Shillong, around 2.5 hours by car. The Riwai single-decker root bridge is a short walk from the village, and Dawki is under an hour further on.',
     bestTime: 'October to April for dry paths and clear views from the bamboo Sky View platform. The village is green and lush, but wet, from June to September.',
     howLong: 'Two to three hours is enough for the village walk and the Riwai root bridge. Most travellers pair it with Dawki in one day.',
     stay: `Most guests visit as a day trip from ${HOSTEL}.`,
@@ -66,7 +66,7 @@ export const CITY_GUIDES: Record<string, CityGuide> = {
       { name: 'Balancing rock', detail: 'A large boulder resting on a small stone, a few minutes from the village.' },
     ],
     faqs: [
-      { q: 'How far is Mawlynnong from Shillong?', a: 'About 90 km, around 2.5 hours by car. Dawki is under an hour further, so most people see both in one day.' },
+      { q: 'How far is Mawlynnong from Shillong?', a: 'About 76 km, around 2.5 hours by car. Dawki is under an hour further, so most people see both in one day.' },
       { q: 'Is there an entry fee at Mawlynnong?', a: 'The village and the Sky View platform charge small entry and parking fees that change from time to time; carry cash.' },
       { q: 'Is Mawlynnong worth visiting?', a: 'Yes for a short stop: the village walk, the Riwai root bridge and the Sky View take two to three hours. Go early to avoid the midday tour crowds.' },
     ],

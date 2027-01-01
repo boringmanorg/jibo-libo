@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { WaAnchor } from '@/components/WaAnchor';
 /**
  * Page-building blocks for inner pages of the 2026 redesign.
@@ -12,11 +13,13 @@ import SiteFooter from './SiteFooter';
 import CtaBand from './CtaBand';
 import { Eyebrow, Photo, PhotoCaption, XtsyMark, waLink } from './primitives';
 import { inr, lowestDormPrice } from './pricing';
+import { NextReads } from './NextReads';
+import { Spot, spotFor } from './Spot';
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { useLocation } from '@tanstack/react-router';
 
-export const PAD = 'px-4 sm:px-8 lg:px-16';
+export const PAD = 'px-4 sm:px-8 lg:px-14';
 
 /** The main action for the sticky phone bar. Wording is kept to a small set across the site:
  *  "Book a stay", "Get a quote", "Book this tour", "Reserve a table". */
@@ -67,7 +70,7 @@ export function PageShell({
   return (
     <div className={cn('xt min-h-screen', action && 'pb-[72px] md:pb-0')}>
       <SiteHeader />
-      <main>{children}<RankedPageQuestions /></main>
+      <main>{children}<RankedPageQuestions /><NextReads /></main>
       {cta !== false && <CtaBand {...(cta || {})} />}
       <SiteFooter />
       {action && <MobileBookBar {...action} />}
@@ -75,9 +78,10 @@ export function PageShell({
   );
 }
 
-type BtnKind = 'primary' | 'dark' | 'outline' | 'light' | 'outline-light';
+type BtnKind = 'primary' | 'white' | 'dark' | 'outline' | 'light' | 'outline-light';
 const BTN: Record<BtnKind, string> = {
   primary: 'bg-xt-crimson text-white hover:text-white',
+  white: 'bg-white text-xt-ink hover:text-xt-ink',
   dark: 'bg-xt-ink text-xt-paper hover:text-xt-paper',
   outline: 'border-[1.5px] border-xt-ink text-xt-ink hover:text-xt-ink',
   light: 'bg-xt-paper text-xt-ink hover:text-xt-ink',
@@ -107,7 +111,7 @@ export function PageHero({
   text,
   actions,
   media,
-  bg = '#EFE6DA',
+  bg = '#DFE8E4',
   fg = '#1F2230',
   muted = '#4F566A',
   eyebrowColor,
@@ -130,8 +134,8 @@ export function PageHero({
     <section className={cn('relative grid items-center gap-12 overflow-hidden py-14 sm:py-20 lg:gap-14 lg:py-[88px]', media && 'lg:grid-cols-2', PAD)} style={{ background: bg, color: fg }}>
       {decoration}
       <div className="relative flex flex-col gap-6">
-        {eyebrow && <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]" style={eyebrowColor ? { color: eyebrowColor } : undefined}>{eyebrow}</div>}
-        <h1 className={cn('xt-in xt-d1 xt-display m-0 leading-[0.86]', size === 'lg' ? 'text-[68px] sm:text-[104px] lg:text-[136px]' : 'text-[56px] sm:text-[84px] lg:text-[104px]')}>{title}</h1>
+        {eyebrow && <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]" style={eyebrowColor ? { color: eyebrowColor } : undefined}>{tm(eyebrow)}</div>}
+        <h1 className={cn('xt-in xt-d1 xt-display m-0 leading-[0.86]', size === 'lg' ? 'text-[68px] sm:text-[104px] lg:text-[136px]' : 'text-[56px] sm:text-[84px] lg:text-[104px]')}>{tm(title)}</h1>
         {/* A plain-text intro is a real paragraph straight under the H1: the short answer search and AI engines quote. */}
         {text && (typeof text === 'string'
           ? <p data-quick-answer className="xt-in xt-d2 m-0 max-w-[560px] text-[17px] leading-relaxed sm:text-[20px]" style={{ color: muted }}>{text}</p>
@@ -158,7 +162,7 @@ export function H2({ eyebrow, children, light, aside }: { eyebrow?: ReactNode; c
     <div className="xt-reveal flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
       <div className="flex max-w-[900px] flex-col gap-2.5">
         {eyebrow && <Eyebrow light={light}>{eyebrow}</Eyebrow>}
-        <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[60px] lg:text-[72px]">{children}</h2>
+        <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[60px] lg:text-[72px]">{tm(children)}</h2>
       </div>
       {aside}
     </div>
@@ -171,8 +175,8 @@ export function FeatureCards({ items, cols = 4 }: { items: { t: string; d?: stri
     <div className={cn('grid gap-5', grid)}>
       {items.map((f) => (
         <div key={f.t} className="xt-reveal xt-lift flex min-h-[150px] flex-col gap-3 rounded-[20px] bg-white p-7">
-          <XtsyMark size={26} />
-          <h3 className="m-0 text-[19px] font-extrabold">{f.t}</h3>
+          {spotFor(f.t) ?? spotFor(f.d ?? '') ? <Spot name={(spotFor(f.t) ?? spotFor(f.d ?? ''))!} size={64} /> : <XtsyMark size={26} />}
+          <h3 className="m-0 text-[19px] font-extrabold">{tm(f.t)}</h3>
           {f.d && <p className="m-0 text-[15px] leading-normal text-xt-mute">{f.d}</p>}
         </div>
       ))}
@@ -213,7 +217,7 @@ export function PhotoRow({ photos }: { photos: { src?: string; alt: string; tone
 
 export function StatRow({ stats }: { stats: { v: string; l: string }[] }) {
   return (
-    <div className="xt-reveal grid grid-cols-2 border-y-[1.5px] border-xt-ink lg:grid-cols-4">
+    <div className={cn('xt-reveal grid border-y-[1.5px] border-xt-ink', stats.length === 3 ? 'grid-cols-3' : 'grid-cols-2 lg:grid-cols-4')}>
       {stats.map((s) => (
         <div key={s.l} className="flex flex-col gap-1.5 border-r border-xt-line px-5 py-7 last:border-r-0 sm:px-7 sm:py-8">
           <span className="font-display text-[40px] leading-none text-xt-crimson sm:text-[56px]">{s.v}</span>
@@ -241,7 +245,7 @@ export function PriceCards({ cards }: { cards: PriceCard[] }) {
       {cards.map((p) => (
         <div key={p.t} className={cn('xt-reveal xt-lift relative flex flex-col gap-4 rounded-[28px] p-8 sm:p-10', p.hot ? 'bg-xt-ink text-xt-paper' : 'bg-white')}>
           {p.badge && <span className="absolute right-6 top-6 rounded-full bg-xt-crimson px-3 py-1.5 text-[12px] font-extrabold tracking-wider text-white">{p.badge}</span>}
-          <h3 className="m-0 text-[22px] font-extrabold">{p.t}</h3>
+          <h3 className="m-0 text-[22px] font-extrabold">{tm(p.t)}</h3>
           <span className="font-display text-[56px] leading-[0.9] sm:text-[64px]">{p.price}</span>
           {p.per && <span className={cn('text-[15px]', p.hot ? 'text-[#A3ABC2]' : 'text-xt-mute')}>{p.per}</span>}
           {p.text && <p className={cn('m-0 text-[15px] leading-normal', p.hot ? 'text-xt-fog' : 'text-xt-mute')}>{p.text}</p>}
@@ -278,13 +282,16 @@ export function FaqList({ faqs, schema = true, title = 'Good to know' }: { faqs:
           })}</script>
         </Helmet>
       )}
-      <h2 className="xt-reveal xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px] lg:col-span-4">{title}</h2>
+      <div className="xt-reveal flex items-center justify-between gap-6 lg:col-span-4 lg:flex-col lg:items-start lg:justify-start">
+        <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">{tm(title)}</h2>
+        <Spot name="chat" size={120} className="h-20 w-20 lg:h-[120px] lg:w-[120px]" />
+      </div>
       <div className="flex flex-col gap-2.5 lg:col-span-8">
         {faqs.map((f, i) => (
           <div key={f.q} className="xt-reveal overflow-hidden rounded-[18px] bg-white">
             <h3 className="m-0 text-[17px]">
               <button type="button" aria-expanded={open === i} onClick={() => setOpen(open === i ? -1 : i)} className="flex w-full items-center justify-between gap-4 bg-transparent px-6 py-5 text-left text-[17px] font-extrabold text-xt-ink">
-                <span>{f.q}</span>
+                <span>{tm(f.q)}</span>
                 <span aria-hidden="true" className="text-[26px] font-normal text-xt-crimson">{open === i ? '−' : '+'}</span>
               </button>
             </h3>
@@ -309,10 +316,12 @@ export function SplitFeature({ media, children, reverse, className, style }: { m
 export function Breadcrumbs({ items }: { items: { label: string; to?: string }[] }) {
   return (
     <nav aria-label="Breadcrumb" className={cn(PAD, 'pt-5 text-[13px] font-bold text-xt-mute')}>
-      <ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0">
+      {/* One line on phones: a long page name is cut with "…" (the heading below repeats it). Wrapping
+          here moved the whole page when the brand font arrived. */}
+      <ol className="m-0 flex list-none items-center gap-1.5 overflow-hidden p-0 sm:flex-wrap">
         {items.map((it, i) => (
-          <li key={it.label} className="flex items-center gap-1.5">
-            {it.to ? <Link to={it.to} className="inline-block py-2 hover:text-xt-crimson">{it.label}</Link> : <span aria-current="page" className="text-xt-ink">{it.label}</span>}
+          <li key={it.label} className={cn('flex items-center gap-1.5', i === items.length - 1 ? 'min-w-0' : 'shrink-0')}>
+            {it.to ? <Link to={it.to} className="inline-flex items-center py-2 hover:text-xt-crimson">{tm(it.label)}</Link> : <span aria-current="page" className="truncate py-2 text-xt-ink">{tm(it.label)}</span>}
             {i < items.length - 1 && <span aria-hidden="true">/</span>}
           </li>
         ))}

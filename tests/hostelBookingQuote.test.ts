@@ -26,7 +26,10 @@ describe('approved dorm quotes', () => {
 describe('published hostel times (owner, 3 Dec 2026: same as ZimmerStack)', () => {
   it('checks in at 12 PM', () => expect(HOSTEL_POLICIES.checkIn).toBe('12 PM'));
   it('checks out strictly at 11 AM', () => expect(HOSTEL_POLICIES.checkOut).toBe('11 AM'));
-  it('is adults only', () => expect(HOSTEL_POLICIES.adultsOnly).toBe(true));
+  it('main guest 18+, children in private rooms only (owner, 21 Dec 2026)', () => {
+    expect(HOSTEL_POLICIES.mainGuestMinAge).toBe(18);
+    expect(HOSTEL_POLICIES.childrenFreeUnder).toBe(5);
+  });
   it('keeps quiet hours from 10 PM to 7 AM', () => expect(HOSTEL_POLICIES.quietHours).toBe('10 PM – 7 AM'));
 });
 describe('no old hostel times anywhere guests read them', () => {

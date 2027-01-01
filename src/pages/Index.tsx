@@ -1,15 +1,17 @@
+import { WeddingBand } from '@/components/v2/weddings';
 import { memo } from "react";
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead, { getSEOConfig } from "@/components/SEOHead";
 import { useScrollDepthTracking } from "@/hooks/useScrollDepthTracking";
 import SiteHeader from "@/components/v2/SiteHeader";
 import SiteFooter from "@/components/v2/SiteFooter";
+import { CelebrationBand } from "@/components/v2/Celebration";
 import CtaBand from "@/components/v2/CtaBand";
-import HomeHero from "@/components/v2/home/HomeHero";
+import HomeHero, { PetBand } from "@/components/v2/home/HomeHero";
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import {
-  LastMinuteBar, StatsStrip, PromiseMarquee, Trending, Stays, CampsiteBanner, StateExplorer,
+  LastMinuteBar, PartHeading, StatsStrip, PromiseMarquee, Trending, Stays, CampsiteBanner, StateExplorer,
   PrimeRail, GlampFeature, BistroFeature, ToursRow, TonightDeals, ExpeditionsBanner, Reviews,
   SeoLinks,
 } from "@/components/v2/home/HomeSections";
@@ -49,19 +51,28 @@ const Index = memo(() => {
         <main>
           <HomeHero />
           <StatsStrip />
+          <CelebrationBand />
           <PromiseMarquee />
+
+          {/* Stays, rooms and the restaurant */}
+          <PartHeading kind="stay" />
           <BrandStory />
-          <Trending />
-          <PrimeRail />
           <Stays />
-          <Reviews />
-          <CampsiteBanner />
-          <StateExplorer />
+          <TonightDeals />
           <GlampFeature />
           <BistroFeature />
+          <CampsiteBanner />
+          <Reviews />
+
+          {/* Ways to travel, places and tours */}
+          <PartHeading kind="explore" />
+          <PrimeRail />
+          <StateExplorer />
+          <Trending />
           <ToursRow />
-          <TonightDeals />
           <ExpeditionsBanner />
+          <WeddingBand />
+          <PetBand />
           <RankedPageQuestions path="/" />
           <SeoLinks />
           <CtaBand />

@@ -1,10 +1,17 @@
+import { CAMP_SEARCH } from './shnonpedengCamp';
+import { SOHRA_SEARCH } from './cherrapunjiHomestay';
 /** Verified public route-title snapshot, 12 Nov 2026. Refresh when a static route title changes. */
 import { BISTRO_HOURS_META } from './tabBistroHours';
 export const STATIC_PAGE_DIRECTORY = [
   {
+    path: '/guides/budget-trip-meghalaya',
+    title: 'Meghalaya Budget Trip: 5-Day Costs & Booking Guide',
+    description: 'Plan a Meghalaya budget trip: compare four-night dorm costs, a 5-day private tour, exclusions and booking terms. Transport and activity costs need quotes.',
+  },
+  {
     "path": "/",
     "title": "Best Hostel in Shillong | XTSY Travellers Hostel, from ₹450",
-    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, women-only dorm, King Room ₹2,600, glass suite ₹5,400 and TAB Bistro on site."
+    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, King Room ₹2,600, glass suite ₹5,400 and TAB Bistro on site."
   },
   {
     "path": "/tours/3-day-meghalaya-itinerary",
@@ -38,8 +45,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/best-hostel-in-shillong",
-    "title": "Hostels in Shillong from ₹450: Women-Only Dorm, 4.7★ | XTSY",
-    "description": "Stay among the pines of New Shillong Township at XTSY (4.7★, 261 Google reviews). Dorms from ₹450, a 4-bed women-only dorm, private rooms and TAB Bistro."
+    "title": "Best Hostel in Shillong: XTSY, 4.7★ from 267 Google Reviews",
+    "description": "A pine-forest hostel in New Shillong: mixed dorms, groups of 20 or more, pets welcome, a bonfire every night and TAB Bistro on site."
   },
   {
     "path": "/guides/best-time-to-visit-meghalaya",
@@ -49,7 +56,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/budget-hostels-shillong",
     "title": "Hostel Beds in Shillong from ₹450 | XTSY",
-    "description": "XTSY dorm beds from ₹450, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up."
+    "description": "XTSY dorm beds from ₹450, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up."
   },
   {
     "path": "/tours/budget-trip-to-meghalaya",
@@ -65,6 +72,21 @@ export const STATIC_PAGE_DIRECTORY = [
     "path": "/about/contact",
     "title": "Contact XTSY Shillong: Phone, Address & Map",
     "description": "Reach XTSY Travellers Hostel Shillong on +91 8837317070, message us on WhatsApp, or find directions to New Shillong Township for check-in and group enquiries."
+  },
+  {
+    "path": "/tours/destination-wedding-meghalaya",
+    "title": "Destination Wedding in Meghalaya: Places and Cost | XTSY",
+    "description": "Get married in Meghalaya: sunrise vows at Nongjrong, a riverside wedding at Dawki or pine hills in New Shillong. Costs, best months and stays, from ₹6 lakh."
+  },
+  {
+    "path": "/tours/destination-wedding-nongjrong",
+    "title": "Nongjrong Wedding, Meghalaya: Vows Above the Clouds | XTSY",
+    "description": "Plan a sunrise wedding at Nongjrong, Meghalaya, about 60 km from Shillong. Travel, stays, food, décor and film by XTSY, from ₹6 lakh."
+  },
+  {
+    "path": "/tours/destination-wedding-dawki",
+    "title": "Dawki Wedding, Meghalaya: Vows by the Umngot | XTSY",
+    "description": "Plan a riverside wedding at Dawki, Meghalaya, with a boat arrival on the clear Umngot. Travel, stays, food, décor and film by XTSY, from ₹6 lakh."
   },
   {
     "path": "/tours/destination-wedding-shillong",
@@ -89,7 +111,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/female-travellers",
     "title": "Solo Female Travellers in Shillong: Safe Stay | XTSY",
-    "description": "Safety guidance for solo female travellers in Meghalaya, plus female-only dorms, 24x7 staffed reception and CCTV-covered common areas at XTSY Shillong."
+    "description": "Safety guidance for solo female travellers in Meghalaya, plus a gate locked at night and CCTV-covered common areas at XTSY Shillong."
   },
   {
     "path": "/stays/group-bookings-meghalaya",
@@ -105,7 +127,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/hostel-near-me",
     "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",
-    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 261 Google reviews."
+    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 267 Google reviews."
   },
   {
     "path": "/stays/hotels-in-shillong",
@@ -144,7 +166,7 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/tours/meghalaya-tour-packages",
-    "title": "Meghalaya Tour Packages 2026 — Starting ₹7,999 | XTSY",
+    "title": "Meghalaya Tour Packages 2026: Private Trips | XTSY",
     "description": "Meghalaya tour packages from ₹7,999: Shillong, Cherrapunji, Dawki and the living root bridges, with stays, meals and transport included. Book direct."
   },
   {
@@ -161,6 +183,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "path": "/guides/meghalaya-waterfalls",
     "title": "Waterfalls in Meghalaya: Nohkalikai, Seven Sisters & More",
     "description": "The major Meghalaya waterfalls ranked by height and access: Nohkalikai, Seven Sisters, Elephant Falls and Krang Suri, with best season and entry details."
+  },
+  {
+    "path": "/gallery",
+    "title": "XTSY Photo Gallery: Real Rooms, Stays & Places",
+    "description": "Real photos of XTSY: hostel dorms and rooms in New Shillong, the glass suite, House of XTSY in Sohra, Shnonpedeng riverside camping, TAB Bistro and Meghalaya."
   },
   {
     "path": "/about/merch",
@@ -220,7 +247,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/tab-bistro",
     "title": "Restaurant in New Shillong: Tandoor, Biryani & Indo-Chinese",
-    "description": `TAB Bistro, New Shillong: tandoor, dum biryani & Indo-Chinese. ${BISTRO_HOURS_META}`
+    "description": `TAB Bistro, New Shillong: tandoor, biryani & Indo-Chinese. ${BISTRO_HOURS_META}`
   },
   {
     "path": "/about/terms-of-service",
@@ -234,8 +261,8 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/tours",
-    "title": "Northeast India Tour Packages from ₹7,999 | XTSY Travel",
-    "description": "30+ curated Meghalaya, Nagaland, Assam, Arunachal & Sikkim tours from ₹7,999. Living root bridges, Dawki, tribal festivals. Private itineraries quoted by the XTSY desk."
+    "title": "Northeast India Tour Packages | XTSY Travel",
+    "description": "30+ curated Meghalaya, Nagaland, Assam and Arunachal tours. Living root bridges, Dawki, tribal festivals. Private itineraries quoted by the XTSY desk."
   },
   {
     "path": "/travel-guide/guwahati-to-shillong-transport",
@@ -245,7 +272,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/travel-guide/how-to-reach-meghalaya",
     "title": "How to Reach Meghalaya & Shillong (2026 Guide)",
-    "description": "Flights, trains and road transfers into Meghalaya: fly Guwahati (GAU), 100 km / 3.5 hrs to Shillong. 2026 taxi and bus fares, timings and arrival tips."
+    "description": "Flights, trains and road transfers into Meghalaya: fly Guwahati (GAU), about 3 hours by road to Shillong. 2026 taxi and bus fares, timings and arrival tips."
   },
   {
     "path": "/travel-guide/meghalaya-for-international-tourists",
@@ -255,7 +282,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/workation",
     "title": "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY",
-    "description": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, power backup, quiet hours and discounted weekly and monthly long-stay rates."
+    "description": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and weekly and monthly plans."
   },
   {
     "path": "/stays/experience-by-xtsy",
@@ -263,10 +290,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "Experience by XTSY, India's Most Romantic Couple En-suite: a 270° panoramic glass suite in New Shillong Township. Photos, what's included and rates. Book direct."
   },
   {
-    "path": "/stays/campsite-dawki",
-    "title": "Shnonpedeng Riverside Camping by XTSY | Umngot River",
-    "description": "Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise camp: full tent for two ₹1,400 a night, ₹700 a person, bonfire and meals on request."
+    "path": CAMP_SEARCH.path,
+    "title": CAMP_SEARCH.title,
+    "description": CAMP_SEARCH.description
   },
+  { path: SOHRA_SEARCH.path, title: SOHRA_SEARCH.title, description: SOHRA_SEARCH.description },
   {
     "path": "/tours/xtsy-rentals",
     "title": "Car & Bike Rentals in Assam & Meghalaya | XTSY",

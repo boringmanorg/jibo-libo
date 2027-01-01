@@ -1,3 +1,6 @@
+import { PhotoRow } from '@/components/v2/PhotoRow';
+import { tm } from '@/lib/tm';
+import { tourCoverKey } from '@/data/tourCover';
 import { WaAnchor } from '@/components/WaAnchor';
 import { tourFaqs } from '@/data/tourFaqs';
 /**
@@ -12,12 +15,15 @@ import TourBookingModal from '@/components/TourBookingModal';
 import TourPermitAdvisory from '@/components/TourPermitAdvisory';
 import { getAllTours, mergeItinerary, type TourPackage } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage, upcomingDepartures, type SignaturePackage } from '@/data/signaturePackages';
+import { mealsExtra } from '@/data/meghalayaRates';
+import { DRIVING_EXCLUSION, DRIVING_HOURS, hasDriver } from '@/data/drivingHours';
 import { partnerStaysFor } from '@/data/partnerStays';
 import { useApp } from '@/contexts/AppContext';
-import { photoFor } from '@/data/v2TourImages';
-import { reviewedPhoto, reviewedAlt } from '@/data/tourPhotos';
+import { photosByDay } from '@/data/tourRealPhotos';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { Photo, PhotoCaption, waLink } from '@/components/v2/primitives';
+import { CardPhoto, CoverPhoto } from '@/components/v2/CoverPhoto';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { GOOGLE_RATING } from '@/data/brandFacts';
 
 const toSlug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -43,8 +49,8 @@ export default function TourDetailV2() {
 
   if (!tour) return <NotFound />;
 
-  const photoKey = slug && getSignaturePackageBySlug(slug) ? `sig-${slug}` : `tour-${tour.id}`;
-  const photo = reviewedPhoto(photoKey) || photoFor(tour.title, tour.location);
+  // One real photo per day, where the day visits a place with a photo of its own.
+  const dayPhotos = photosByDay(tour.itinerary ?? []);
   const schemaImages = tour.images?.length ? [tour.image, ...tour.images] : [tour.image];
   const basePrice = parseInt(tour.price.replace(/[^\d]/g, ''));
   // Tours quoted per trip carry price "On request" (no digits): no per-person figure, no booking calculator.
@@ -59,13 +65,14 @@ export default function TourDetailV2() {
     'Vehicle with driver for the itinerary',
     'Trip planning and WhatsApp support from the XTSY desk',
   ];
-  const exclusions = tour.exclusions ?? [
+  const driver = hasDriver(tour.title);
+  const exclusions = [...(tour.exclusions ?? [
     'Lunch and dinner, unless listed',
     'Entry tickets, permits and activity fees, unless listed',
     'Flights or trains to and from the start point',
     'Personal expenses, tips and travel insurance',
-  ];
-  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop : undefined);
+  ]), ...(driver ? [DRIVING_EXCLUSION] : [])];
+  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop : tour.pickupDrop);
 
   const tourUrl = `https://xtsy.one/tours/${slug}`;
   const numericPrice = parseInt(tour.price.replace(/[^\d]/g, '')) || undefined;
@@ -98,9 +105,22 @@ export default function TourDetailV2() {
     mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
-  const answerBlock = `${tour.title} is a ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with hotels and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
+  // The second price: dorm beds for groups of 4, or Experience by XTSY for couples.
+  const alt = tour.suitePrice
+    ? tour.suiteOption
+      ? { price: tour.suitePrice, short: `with ${tour.suiteOption.name}`, label: `With ${tour.suiteOption.name}`, base: `${tour.suiteOption.standard}, 2 guests` }
+      : { price: tour.suitePrice, short: 'with Experience by XTSY', label: 'With Experience by XTSY in Shillong', base: 'Private rooms, 2 guests' }
+    : tour.dormPrice
+      ? { price: tour.dormPrice, short: 'with dorm beds', label: `With dorm beds in ${tour.dormWhere ?? 'Shillong'}`, base: 'Private rooms, 4 guests' }
+      : undefined;
+  const mealsLine = tour.mealsNote ? tour.mealsNote : 'Not included; add on request';
+  const answerBlock = `${tour.title} is ${/^(8|11|18)\b/.test(tour.duration) ? "an" : "a"} ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : alt ? `priced at ${displayPrice} per person with private rooms, or ${alt.price} ${tour.suiteOption ? `${alt.short} (2 guests` : tour.suitePrice ? 'with Experience by XTSY on the Shillong nights (2 guests' : `with dorm beds on the ${tour.dormWhere ?? 'Shillong'} nights (minimum 4 guests`}, ${tour.mealsNote ? `meals: ${tour.mealsNote[0].toLowerCase()}${tour.mealsNote.slice(1)}` : 'meals extra'})` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
+    ...(alt ? [{ label: alt.label, value: alt.price }] : []),
+    ...(mealsExtra(tour.exclusions) ? [{ label: 'Meals', value: mealsLine }] : []),
+    ...(tour.pickupDrop ? [{ label: /^Starts/.test(tour.pickupDrop) ? 'Route' : 'Starts and ends in', value: tour.pickupDrop }] : []),
+    ...(driver ? [{ label: 'Driving hours', value: `${DRIVING_HOURS}; earlier or later may cost extra` }] : []),
     { label: 'Duration', value: tour.duration },
     { label: 'Location', value: tour.location },
     { label: 'Difficulty', value: tour.difficulty },
@@ -134,9 +154,9 @@ export default function TourDetailV2() {
             <div className="xt-in flex flex-wrap gap-2">
               <span className="rounded-full bg-xt-slate px-3.5 py-1.5 text-[13px] font-extrabold capitalize text-xt-paper">{tour.category}</span>
               <span className="rounded-full bg-xt-sand px-3.5 py-1.5 text-[13px] font-extrabold">{tour.difficulty}</span>
-              {tour.exclusive && <span className="rounded-full bg-xt-crimson px-3.5 py-1.5 text-[13px] font-extrabold text-white">XTSY Exclusive</span>}
+              {tour.exclusive && <span className="rounded-full bg-xt-crimson px-3.5 py-1.5 text-[13px] font-extrabold text-white">XTSY™ Exclusive</span>}
             </div>
-            <h1 className="xt-in xt-d1 xt-display m-0 text-[52px] leading-[0.9] sm:text-[80px]">{tour.h1 || tour.title}</h1>
+            <h1 className="xt-in xt-d1 xt-display m-0 text-[52px] leading-[0.9] sm:text-[80px]">{tm(tour.h1 || tour.title)}</h1>
             <div className="xt-in xt-d2 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-bold text-xt-mute">
               <span title="XTSY's rating on Google">★ {GOOGLE_RATING.label}</span>
               <span>{tour.location}</span>
@@ -148,13 +168,12 @@ export default function TourDetailV2() {
               {onRequest
                 ? <WaAnchor href={enquire} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white hover:text-white">Get a quote</WaAnchor>
                 : <button type="button" onClick={() => setIsBookingOpen(true)} className="xt-btn flex h-12 items-center rounded-full bg-xt-crimson px-6 text-[15px] font-extrabold text-white">Book this tour</button>}
-              <span className="text-[15px] font-extrabold">{onRequest ? 'Price on request' : `${displayPrice} per person`}</span>
+              <span className="text-[15px] font-extrabold">{onRequest ? 'Price on request' : `${displayPrice} per person${alt ? ` · ${alt.price} ${alt.short}` : ''}`}</span>
             </div>
           </div>
-          <figure className="m-0 flex flex-col gap-1.5 lg:col-span-5">
-            <Photo src={photo} alt={reviewedAlt(photoKey) ?? tour.title} eager tone="pine" className="xt-in xt-d2 aspect-[560/380] rounded-[28px]" />
-            <PhotoCaption src={photo} />
-          </figure>
+          <div className="lg:col-span-5">
+            <CoverPhoto photo={tourCoverKey(tour, slug)} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[4/3] rounded-[28px]" figureClassName="xt-in xt-d2" />
+          </div>
         </section>
 
         <section className={`${PAD} grid gap-10 pb-16 lg:grid-cols-12`}>
@@ -198,6 +217,7 @@ export default function TourDetailV2() {
                     <div className="grid gap-2.5 sm:grid-cols-2">
                       {tour.highlights.map((h) => <div key={h} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {h}</div>)}
                     </div>
+                    <RealPhotos places={[...tour.highlights, ...(tour.itinerary ?? []).flatMap((d) => [d.title, ...d.activities])]} />
                   </div>
                 </div>
 
@@ -209,10 +229,16 @@ export default function TourDetailV2() {
                         <div className="flex flex-wrap items-center gap-2 text-[13px] font-extrabold text-xt-mute">
                           <span>{day.day}</span>{day.route && <span>· {day.route}</span>}
                         </div>
-                        <h4 className="m-0 mt-1 text-[18px] font-extrabold">{day.title}</h4>
+                        <h4 className="m-0 mt-1 text-[18px] font-extrabold">{tm(day.title)}</h4>
                         <ul className="m-0 mt-2 flex list-disc flex-col gap-1 pl-5 text-[15px] text-xt-mute">
                           {day.activities.map((act, j) => <li key={j}>{act}</li>)}
                         </ul>
+                        {dayPhotos[i] && (
+                          <figure className="m-0 mt-4 flex max-w-[460px] flex-col gap-1">
+                            <Photo src={dayPhotos[i]!.photo.src} alt={dayPhotos[i]!.caption} tone="pine" className="aspect-[16/9] rounded-[14px]" sizes="(max-width: 640px) 70vw, 460px" />
+                            <figcaption className="flex flex-col gap-0.5"><span className="text-[14px] font-bold">{dayPhotos[i]!.caption}</span><PhotoCaption src={dayPhotos[i]!.photo.src} /></figcaption>
+                          </figure>
+                        )}
                         {day.overnight && <p className="m-0 mt-2 text-[14px] font-bold text-xt-crimson">Overnight: {day.overnight}</p>}
                       </li>
                     ))}
@@ -241,7 +267,7 @@ export default function TourDetailV2() {
                   <div className="flex flex-col gap-3">
                     {faqs.map((f) => (
                       <div key={f.q} className="rounded-2xl bg-white px-6 py-4">
-                        <h3 className="m-0 text-[16px] font-extrabold">{f.q}</h3>
+                        <h3 className="m-0 text-[16px] font-extrabold">{tm(f.q)}</h3>
                         <p className="m-0 mt-2 text-[15px] leading-relaxed text-xt-mute">{f.a}</p>
                       </div>
                     ))}
@@ -250,7 +276,7 @@ export default function TourDetailV2() {
               </div>
             </div>
 
-            <p className="m-0 text-[13px] text-xt-mute">XTSY’s own stay is in New Shillong Township. Hotels, vehicles and guides elsewhere on this tour are included, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
+            <p className="m-0 text-[13px] text-xt-mute">XTSY Travellers Hostel is in New Shillong Township. What this tour covers is listed under Inclusions, with XTSY as your single point of contact. <Link to="/tours" className="font-bold text-xt-crimson">All tours</Link></p>
           </div>
 
           <aside className="lg:col-span-4">
@@ -265,6 +291,7 @@ export default function TourDetailV2() {
                 <>
                   <span className="text-[13px] font-bold text-xt-fog">Starting from</span>
                   <span className="font-display text-[52px] leading-none">{displayPrice}<span className="ml-1 font-sans text-[14px] font-semibold text-xt-fog">/person</span></span>
+                  {alt && <span className="text-[14px] text-xt-fog">{alt.base}. {alt.label}: <strong className="text-xt-paper">{alt.price}</strong>. {tour.mealsNote ? `${tour.mealsNote}.` : 'Meals on request.'}</span>}
                 </>
               )}
               <div className="flex flex-col gap-1.5 text-[14px] text-xt-fog">
@@ -322,14 +349,14 @@ function Departures({ pkg, onBook }: { pkg: SignaturePackage; onBook: () => void
   );
 }
 
-/** Where guests sleep on a fixed-departure trip: XTSY's own hostel, then hotels included in the tour. */
+/** Where guests sleep on a fixed-departure trip: the hostel, then hotels included in the tour. */
 function WhereYouStay({ slug }: { slug: string }) {
   const partners = partnerStaysFor(slug);
   return (
     <section aria-labelledby="where-you-stay" className="xt-reveal rounded-3xl bg-white p-6">
       <h2 id="where-you-stay" className="xt-display m-0 text-[32px] leading-none">Where you stay</h2>
       <p className="m-0 mt-3 text-[15px] leading-relaxed text-xt-mute">
-        Nights in Shillong are at XTSY Travellers Hostel, our own place in New Shillong Township.
+        Nights in Shillong are at XTSY Travellers Hostel in New Shillong Township.
         Away from Shillong we book homestays and guest houses run by local families, so your money
         stays in the village you are visiting.
       </p>
@@ -344,7 +371,7 @@ function WhereYouStay({ slug }: { slug: string }) {
         </ul>
       ) : (
         <p className="m-0 mt-3 text-[15px] leading-relaxed text-xt-mute">
-          Stays near Sohra and on the Umngot River are confirmed with our local partners closer to
+          Stays near Sohra and on the Umngot River are confirmed with our trusted accommodation partners closer to
           your departure, and we tell you exactly where you are sleeping before the trip starts.
         </p>
       )}
@@ -372,9 +399,13 @@ function RelatedTours({ current, currentSlug }: { current: TourPackage; currentS
       <ul className="m-0 mt-5 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
         {picks.map((t) => (
           <li key={t.id}>
-            <Link to={`/tours/${toSlug(t.title)}`} className="flex min-h-12 flex-col gap-1 rounded-2xl border border-xt-line bg-white p-5 text-xt-ink no-underline hover:border-xt-crimson">
-              <span className="text-[16px] font-extrabold">{t.title}</span>
-              <span className="text-[14px] text-xt-mute">{t.location} · {t.duration}</span>
+            <Link to={`/tours/${toSlug(t.title)}`} className="xt-lift flex h-full min-h-12 flex-col overflow-hidden rounded-2xl bg-white text-xt-ink no-underline hover:text-xt-crimson">
+              <CardPhoto photo={tourCoverKey(t, toSlug(t.title))} peek={`/tours/${toSlug(t.title)}`} className="aspect-[4/3]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw" />
+              <PhotoRow peek={`/tours/${toSlug(t.title)}`} className="px-5" />
+              <span className="flex flex-col gap-1 p-5">
+                <span className="text-[16px] font-extrabold">{t.title}</span>
+                <span className="text-[14px] text-xt-mute">{t.location} · {t.duration}</span>
+              </span>
             </Link>
           </li>
         ))}

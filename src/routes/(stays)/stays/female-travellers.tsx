@@ -7,10 +7,10 @@ export const Route = createFileRoute("/(stays)/stays/female-travellers")({
   head: () =>
     buildRouteHead({
       path: "/stays/female-travellers",
-      jsonLd: [articleSchema({ path: "/stays/female-travellers", headline: "Solo Female Travellers in Shillong: Safe Stay | XTSY", description: "Safety guidance for solo female travellers in Meghalaya, plus female-only dorms, 24x7 staffed reception and CCTV-covered common areas at XTSY Shillong." })],
+      jsonLd: [articleSchema({ path: "/stays/female-travellers", headline: "Solo Female Travellers in Shillong: Safe Stay | XTSY", description: "Safety guidance for solo female travellers in Meghalaya, plus female staff on call, a gate locked at night and CCTV-covered common areas at XTSY Shillong." })],
       title: "Solo Female Travellers in Shillong: Safe Stay | XTSY",
       description:
-        "Safety guidance for solo female travellers in Meghalaya, plus female-only dorms, 24x7 staffed reception and CCTV-covered common areas at XTSY Shillong.",
+        "Safety guidance for solo female travellers in Meghalaya, plus female staff on call, a gate locked at night and CCTV-covered common areas at XTSY Shillong.",
     }),
   component: WomenSafeV2,
 });

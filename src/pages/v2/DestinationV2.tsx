@@ -3,6 +3,9 @@
  * Meghalaya attraction guide (redesign). Same data, 404/410 handling,
  * schema, FAQs, booking CTAs and analytics as before.
  */
+import { tm } from '@/lib/tm';
+import { CoverPhoto } from '@/components/v2/CoverPhoto';
+import { coverKey } from '@/data/photoLibrary';
 import type { ReactNode } from 'react';
 import { DESTINATION_NEWS_FAQS } from '@/data/timelyUpdates';
 import { Helmet } from '@/lib/seo/helmet';
@@ -19,13 +22,14 @@ import { getDestinationBySlug, getDestinationImages, meghalayaDestinations, type
 import { destinationPath, getCitySlugForDestination, getCityBySlug } from '@/data/neTaxonomy';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { Photo, PhotoCaption } from '@/components/v2/primitives';
+import { COVER_SIZES } from '@/components/v2/RouteHeroCard';
 import { DestinationCardPhoto } from '@/components/v2/TravelCardPhoto';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
 import { quickFactsFor, DESTINATION_GUIDE_UPDATED } from '@/data/destinationQuickFacts';
 import { schemaImage } from '@/lib/seo/metadataText';
 import { BOOKING_URL } from '@/data/booking';
+import { SEO_YEAR } from '@/utils/seoDate';
 
 const SHILLONG_HOSTEL_LINK_SLUGS = new Set(['dawki-umngot-river', 'nohkalikai-falls', 'umiam-lake']);
 /** Older copy hard-codes the 2025 dorm rate; show the live one from the booking engine. */
@@ -43,7 +47,7 @@ function BookingCTA({ destination, placement }: { destination: MeghalayaDestinat
   return (
     <section aria-label={`Book your stay near ${destination.name}`} className="xt-reveal flex flex-col gap-4 rounded-[24px] bg-xt-slate p-7 text-xt-paper md:flex-row md:items-center md:justify-between">
       <div className="flex flex-col gap-2">
-        <h2 className="m-0 text-[20px] font-extrabold">Stay nearby: XTSY Travellers Hostel, New Shillong</h2>
+        <h2 className="m-0 text-[20px] font-extrabold">Stay nearby: XTSY™ Travellers Hostel, New Shillong</h2>
         <p className="m-0 max-w-2xl text-[15px] leading-relaxed text-xt-fog">{anchor}. Dorm beds, private rooms and Experience by XTSY — a well-rated base for exploring {destination.name} and the rest of {destination.region}. For nights away, XTSY tours include hotels and transport.</p>
       </div>
       <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row">
@@ -63,10 +67,11 @@ export default function DestinationV2() {
   if ((slug && GONE_SLUGS.has(slug)) || runtimeStatus === 410) return <NotFound statusCode={410} />;
   if (!destination) return <NotFound />;
   const quick = quickFactsFor(destination);
-
+  
   const images = getDestinationImages(destination.slug, 6);
   // Regional stand-ins ("not a photograph of the named attraction") are not shown (owner, 4 Dec 2026).
   const realImages = images.filter((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt));
+  const cover = coverKey(destinationPath(destination.slug), realImages[0]?.src);
   const nearby = destination.nearbyAttractions.map((name) => meghalayaDestinations.find((d) => d.name === name)).filter(Boolean) as MeghalayaDestination[];
   const showShillongHostelLink = SHILLONG_HOSTEL_LINK_SLUGS.has(destination.slug);
 
@@ -152,7 +157,7 @@ export default function DestinationV2() {
   //
   // So: lead with what a searcher for this kind of place actually wants, and
   // derive freshness from the clock instead of a string that goes stale.
-  const lastUpdated = String(new Date().getFullYear());
+  const lastUpdated = String(SEO_YEAR);
 
   /** What someone searching for this category is trying to find out. */
   const TITLE_HOOK: Record<typeof destination.category, string> = {
@@ -195,7 +200,7 @@ export default function DestinationV2() {
     { k: 'BASE', v: 'New Shillong', s: 'Stay at XTSY' },
   ];
 
-  const H2 = ({ children }: { children: ReactNode }) => <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">{children}</h2>;
+  const H2 = ({ children }: { children: ReactNode }) => <h2 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">{tm(children)}</h2>;
 
   return (
     <>
@@ -220,15 +225,14 @@ export default function DestinationV2() {
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Things to do', to: '/guides/things-to-do-in-meghalaya' }, { label: destination.name }]} />
         <section className="relative mt-4 overflow-hidden bg-xt-pine text-[#EAF0EA]">
           <div className={`${PAD} relative grid items-end gap-8 py-14 lg:grid-cols-12 lg:py-20`}>
-            <div className={`relative flex flex-col gap-4 ${realImages[0] ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
+            <div className={`relative flex flex-col gap-4 ${cover ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
               <Link to={categoryLink.to} className="xt-in text-[15px] font-bold text-[#EAF0EA] hover:text-white">← {categoryLink.label}</Link>
-              <h1 className="xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:text-[104px] lg:text-[124px]">{destination.name}</h1>
+              <h1 className="xt-in xt-d1 xt-display m-0 text-[60px] leading-[0.88] sm:text-[104px] lg:text-[124px]">{tm(destination.name)}</h1>
               <p className="xt-in xt-d2 m-0 max-w-[640px] font-serif text-[19px] leading-relaxed text-[#C8D6CC] sm:text-[22px]">{destination.heroTagline ?? destination.shortDescription}</p>
             </div>
-            {realImages[0] && (
+            {cover && (
               <div className="lg:col-span-5">
-                <Photo src={realImages[0].src} alt={realImages[0].alt} eager tone="pine" className="xt-in xt-d2 aspect-[520/420] rounded-[28px]" />
-                <PhotoCaption src={realImages[0].src} className="mt-1.5" color="text-[#C8D6CC]" />
+                <CoverPhoto photo={cover} sizes={COVER_SIZES} className="aspect-[520/420] rounded-[28px]" figureClassName="xt-in xt-d2" captionColor="text-[#C8D6CC]" />
               </div>
             )}
           </div>
@@ -269,21 +273,21 @@ export default function DestinationV2() {
               <H2>Overview</H2>
               <p className="m-0 whitespace-pre-line font-serif text-[18px] leading-[1.7] sm:text-[20px]">{destination.description}</p>
             </section>
-            <BookingCTA destination={destination} placement="top" />
-            {quick && <StayAndTourCTA place={destination.name} />}
-            {showShillongHostelLink && <ShillongHostelLinkBlock nearName={destination.name} source={`destination_${destination.slug}`} />}
-            {destination.deepDive?.map((b) => (
-              <section key={b.heading} className="xt-reveal flex flex-col gap-3">
-                <H2>{b.heading}</H2>
-                <p className="m-0 whitespace-pre-line font-serif text-[18px] leading-[1.7] sm:text-[20px]">{livePrice(b.body)}</p>
-              </section>
-            ))}
             {realImages.length > 0 && (
               <section className="flex flex-col gap-4">
                 <H2>Photo gallery</H2>
                 <DestinationGallery images={realImages} destinationName={destination.name} />
               </section>
             )}
+            <BookingCTA destination={destination} placement="top" />
+            {quick && <StayAndTourCTA place={destination.name} />}
+            {showShillongHostelLink && <ShillongHostelLinkBlock nearName={destination.name} source={`destination_${destination.slug}`} />}
+            {destination.deepDive?.map((b) => (
+              <section key={b.heading} className="xt-reveal flex flex-col gap-3">
+                <H2>{tm(b.heading)}</H2>
+                <p className="m-0 whitespace-pre-line font-serif text-[18px] leading-[1.7] sm:text-[20px]">{livePrice(b.body)}</p>
+              </section>
+            ))}
             <section className="xt-reveal flex flex-col gap-3">
               <H2>Best time to visit</H2>
               <p className="m-0 font-serif text-[18px] leading-[1.7]">{destination.bestTimeToVisit}</p>
@@ -357,7 +361,7 @@ export default function DestinationV2() {
           <div className="flex flex-col gap-3 lg:col-span-8">
             {faqs.map(({ q, a }) => (
               <div key={q} className="xt-reveal rounded-[18px] bg-white p-6">
-                <h3 className="m-0 text-[17px] font-extrabold">{q}</h3>
+                <h3 className="m-0 text-[17px] font-extrabold">{tm(q)}</h3>
                 <p className="m-0 mt-2 text-[15px] leading-relaxed text-xt-mute">{a}</p>
               </div>
             ))}

@@ -20,8 +20,8 @@ const rows: Row[] = [
   { feature: 'Prepayment', direct: 'Most dorms pay on arrival', ota: 'Card hold or full prepayment', directWins: true },
   { feature: 'Confirmation', direct: 'Instant WhatsApp invoice', ota: 'Email voucher only', directWins: true },
   { feature: 'Room / bed preference', direct: 'Request bunk, dorm or floor directly', ota: 'Assigned at check-in', directWins: true },
-  { feature: 'Long-stay & group discounts', direct: '3+ nights, 6+ guests, monthly nomad rate', ota: 'Rarely available', directWins: true },
-  { feature: 'Extras', direct: 'TAB Bistro breakfast discount, luggage storage, late checkout on request', ota: 'Not included', directWins: true },
+  { feature: 'Long-stay & group rates', direct: '5% off 7+ nights (not the 8-bed dorm)', ota: 'Rarely available', directWins: true },
+  { feature: 'Extras', direct: 'TAB Bistro breakfast discount', ota: 'Not included', directWins: true },
   { feature: 'Who to contact for a change', direct: 'Us, on WhatsApp, instantly', ota: 'OTA support queue', directWins: true },
 ];
 

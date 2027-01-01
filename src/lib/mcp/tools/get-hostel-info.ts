@@ -11,18 +11,18 @@ const HOSTEL_INFO = {
       name: "XTSY Travellers Hostel",
       tagline: "Northeast India's Best Budget Accommodation",
       about:
-        "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe, 24/7 check-in.",
+        "NEITA 2025-nominated backpacker hostel in New Shillong Township — female-safe. Check-in is from 12 PM until 11:30 PM; the gate opens at 9 AM.",
     },
     {
-      name: "Experience by XTSY (XTSY 270°)",
-      tagline: "India's Most Romantic Couple En-suite",
+      name: "Experience by XTSY",
+      tagline: "A panoramic glass suite for couples",
       about:
-        "A first-of-its-kind panoramic glass suite designed for stargazing, anniversaries and slow luxury — built and operated in Shillong.",
+        "A panoramic glass suite for couples, anniversaries and slow stays at XTSY Travellers Hostel, New Shillong Township. Sky views depend on the weather and are not guaranteed.",
     },
   ],
   awards: [
     "Nominated: Best Budget-Friendly Accommodation, Northeast India Tourism Awards (NEITA 2025)",
-    "Rated 4.7★ on Google from 261 reviews",
+    "Rated 4.7★ on Google from 267 reviews",
     "India's Most Romantic Couple En-suite (Experience by XTSY)",
   ],
 };

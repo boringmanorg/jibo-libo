@@ -1,3 +1,5 @@
+import { tm } from '@/lib/tm';
+import { DestinationCardPhoto } from '@/components/v2/TravelCardPhoto';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link, useLocation, useNavigate } from "@/lib/router-compat";
 import { useEffect, useMemo, useState } from "react";
@@ -8,7 +10,7 @@ import SiteFooter from "@/components/v2/SiteFooter";
 import { SpinningMark } from "@/components/v2/primitives";
 import { GONE_SLUGS } from "@/data/seoGoneSlugs";
 import { useGoneStatus } from "@/hooks/useGoneStatus";
-import { meghalayaDestinations, getDestinationImages } from "@/data/meghalayaDestinations";
+import { meghalayaDestinations } from "@/data/meghalayaDestinations";
 import { BOOKING_URL } from '@/data/booking';
 
 interface NotFoundProps {
@@ -75,7 +77,6 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
           name: d.name,
           slug: d.slug,
           region: d.region,
-          img: getDestinationImages(d.slug, 1)[0]?.src,
         })),
     []
   );
@@ -128,7 +129,7 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
           <div className="relative mx-auto flex max-w-3xl flex-col items-center gap-5 text-center">
             <div className="xt-in xt-eyebrow text-[15px] text-[#F7C9D1]! sm:text-[18px]">{finalStatus} · {isGone ? "removed" : "lost in the clouds"}</div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[56px] leading-[0.9] sm:text-[96px]">
-              {isGone ? "This page has been removed." : "This trail doesn’t go anywhere."}
+              {tm(isGone ? "This page has been removed." : "This trail doesn’t go anywhere.")}
             </h1>
             <p className="xt-in xt-d2 m-0 text-[17px] leading-relaxed text-xt-fog">
               <code className="rounded bg-white/10 px-1.5 py-0.5 text-[14px]">{location.pathname}</code>{" "}
@@ -182,7 +183,7 @@ const NotFound = ({ statusCode }: NotFoundProps) => {
                   className="xt-lift group relative aspect-[4/3] overflow-hidden rounded-3xl bg-xt-pine"
                   aria-label={`Visit ${d.name} guide`}
                 >
-                  {d.img && <img src={d.img} alt={`${d.name}, ${d.region}`} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />}
+                  <DestinationCardPhoto slug={d.slug} name="" className="absolute! inset-0 h-full w-full" sizes="(max-width: 767px) 46vw, 31vw" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 p-4 text-left">
                     <p className="m-0 text-[16px] font-extrabold text-white">{d.name}</p>

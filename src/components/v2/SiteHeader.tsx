@@ -1,6 +1,7 @@
+import { tm } from '@/lib/tm';
 import { WaAnchor } from '@/components/WaAnchor';
 /**
- * SiteHeader (v2) — sand header with announcement strip, main nav, search,
+ * SiteHeader (v2) — white header with announcement strip, main nav, search,
  * sign-in / account, "Book now" and a full-screen mobile menu.
  */
 import { lazy, Suspense, useEffect, useState } from 'react';
@@ -8,8 +9,9 @@ import { Link, useLocation } from '@/lib/router-compat';
 import xtsyLogo from '@/assets/xtsy-color-logo.webp';
 import { cn } from '@/lib/utils';
 import { XtsyMark, WHATSAPP_DISPLAY, waLink } from './primitives';
-import { inr, lowestDormPrice } from './pricing';
 import { BOOKING_URL } from '@/data/booking';
+import { GreetingStrip, useGreeting } from './Celebration';
+import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
 
 const IntelligentSearchOverlay = lazy(() => import('@/components/IntelligentSearchOverlay'));
 
@@ -27,6 +29,8 @@ const MENU_GROUPS = [
   {
     title: 'Stay',
     links: [
+      { to: '/stays', label: 'All stays' },
+      { to: '/gallery', label: 'Real photo gallery' },
       { to: BOOKING_URL, label: 'Book a room' },
       { to: '/stays/experience-by-xtsy', label: 'Experience by XTSY' },
       { to: '/stays/campsite-dawki', label: 'Shnonpedeng camping (partner)' },
@@ -58,7 +62,7 @@ const MENU_GROUPS = [
     links: [
       { to: '/tab-bistro', label: 'TAB Bistro' },
       { to: '/tab-bistro/catering', label: 'Catering' },
-      { to: '/tours/destination-wedding-shillong', label: 'Destination weddings' },
+      { to: '/tours/destination-wedding-meghalaya', label: 'Meghalaya weddings' },
       { to: '/about/merch', label: 'XTSY merch' },
       { to: '/about', label: 'About us' },
       { to: '/about/faq', label: 'FAQs' },
@@ -68,6 +72,7 @@ const MENU_GROUPS = [
 ];
 
 export default function SiteHeader() {
+  const greeting = useGreeting();
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const location = useLocation();
@@ -90,14 +95,20 @@ export default function SiteHeader() {
   return (
     <>
     <div className="xt sticky top-0 z-50">
-      <div className="flex h-9 items-center justify-center gap-3 overflow-hidden bg-xt-slate px-4 text-[12px] font-semibold text-xt-paper sm:h-10 sm:text-[14px]">
-        <span className="hidden whitespace-nowrap sm:inline">Book direct with the XTSY desk</span>
-        <span aria-hidden="true" className="hidden opacity-50 sm:inline">·</span>
-        <Link to={BOOKING_URL} className="flex h-full items-center whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">Dorm beds from {inr(lowestDormPrice())}/night</Link>
+      {greeting && <GreetingStrip text={greeting.strip} />}
+      <div className={greeting ? 'hidden' : 'flex h-9 items-center justify-center gap-3 overflow-hidden bg-xt-slate px-4 text-[12px] font-semibold text-xt-paper sm:h-10 sm:text-[14px]'}>
+        {/* Owner, 12 Dec 2026: the strip features the two other XTSY brands instead of the dorm price. */}
+        <Link to="/tours" className="flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">
+          <span className="font-extrabold">Voyage by XTSY™</span><span className="hidden opacity-80 sm:inline">tours &amp; rentals across the Northeast</span>
+        </Link>
+        <span aria-hidden="true" className="opacity-50">·</span>
+        <Link to="/tab-bistro" className="flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offset-2 hover:underline">
+          <span className="font-extrabold">TAB Bistro by XTSY™</span><span className="hidden opacity-80 sm:inline">{DINE_IN_DISCOUNT}% off dine-in</span>
+        </Link>
         <span aria-hidden="true" className="hidden opacity-50 lg:inline">·</span>
         <span className="hidden whitespace-nowrap lg:inline">New Shillong Township, near IIM &amp; NIFT Shillong</span>
       </div>
-      <header className="flex h-[68px] items-center justify-between gap-2 border-b border-xt-line bg-xt-sand/95 px-4 backdrop-blur sm:h-[84px] sm:gap-4 sm:px-8 lg:px-14">
+      <header className="flex h-[68px] items-center justify-between gap-2 bg-white/95 px-4 backdrop-blur sm:h-[84px] sm:gap-4 sm:px-8 lg:px-14">
         <Link to="/" aria-label="XTSY home" className="flex min-h-[48px] shrink-0 items-center">
           {/* Low priority: a 5 KB mark must not be requested ahead of the page's main photo. */}
           <img src={xtsyLogo} alt="XTSY" width={264} height={96} fetchPriority="low" decoding="async" className="h-9 w-auto sm:h-12" />
@@ -116,7 +127,7 @@ export default function SiteHeader() {
                   active ? 'border-xt-crimson text-xt-crimson' : 'border-transparent text-xt-ink',
                 )}
               >
-                {l.label}
+                {tm(l.label)}
               </Link>
             );
           })}
@@ -164,10 +175,10 @@ export default function SiteHeader() {
           <div className="grid gap-10 px-4 pb-16 pt-6 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:px-14">
             {MENU_GROUPS.map((g) => (
               <div key={g.title} className="flex flex-col gap-3">
-                <div className="font-display text-[18px] tracking-[0.2em] text-xt-rose">{g.title}</div>
+                <div className="text-[16px] font-extrabold text-xt-rose">{g.title}</div>
                 {g.links.map((l) => (
-                  <Link key={l.to} to={l.to} className="font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
-                    {l.label}
+                  <Link key={l.to} to={l.to} onClick={() => setMenuOpen(false)} className="flex min-h-12 items-center font-display text-[34px] leading-none text-xt-paper hover:text-xt-rose sm:text-[40px]">
+                    {tm(l.label)}
                   </Link>
                 ))}
               </div>

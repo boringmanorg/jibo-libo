@@ -1,6 +1,8 @@
 // SEO Pages Expansion — 230+ new keyword-targeted pages
 // Competitor capture, transport, travel agency, experience, accommodation, long-tail tourism
 
+import { longStayAnswer, stayTotal } from './publicRates';
+import { priceLine } from './meghalayaRates';
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
 import { MEGHALAYA_MONTHS } from '@/data/meghalayaMonths';
@@ -16,7 +18,7 @@ export type ExtendedCategory = SEOPageCategory | 'transport' | 'competitor-captu
 const mkPage = (
   slug: string, category: SEOPageCategory, schemaType: SchemaType,
   title: string, metaDesc: string, h1: string, intro: string,
-  sections: { heading: string; content: string; listItems?: string[] }[],
+  sections: SEOPageData['sections'],
   faqs: { question: string; answer: string }[],
   related: string[], keywords: string[],
   ctaText = 'Book Now', ctaLink = BOOKING_URL
@@ -63,7 +65,7 @@ const transportPages: SEOPageData[] = [
       { heading: 'Popular Routes from Guwahati', content: 'Our cars are perfect for:', listItems: ['Guwahati → Shillong (98 km, 2.5 hrs)', 'Guwahati → Kaziranga (193 km, 4 hrs)', 'Guwahati → Tawang (via Tezpur, 12 hrs)', 'Guwahati → Meghalaya Circuit (5-7 days)'] },
     ],
     [
-      { question: 'What documents do I need?', answer: 'Valid driving license, Aadhaar/passport for ID, and a security deposit of ₹5,000 (refundable). Credit card preferred for deposit.' },
+      { question: 'What documents do I need?', answer: 'Valid driving license, Aadhaar/passport for ID and, if the front desk asks, a refundable security deposit of ₹5,000. The deposit depends on group size; small groups of 6 to 8 usually do not pay one.' },
       { question: 'Is fuel included in the rental?', answer: 'No, fuel is at your own cost. Cars are provided with a full tank and should be returned with a full tank.' },
     ],
     ['self-drive-car-guwahati', 'car-rental-shillong', 'self-drive-car-shillong'],
@@ -122,7 +124,7 @@ const transportPages: SEOPageData[] = [
     'Guwahati to Shillong — Transport Guide 2026 | XTSY', 'Complete guide: Guwahati to Shillong by taxi, bus, self-drive. Compare prices, timings & best options. Book transfers via XTSY.',
     'Guwahati to Shillong Transport Guide', 'Planning your journey from Guwahati to Shillong? Here\'s your complete transport guide with all options — shared taxis, private cabs, buses, and self-drive cars.',
     [
-      { heading: 'Transport Options Compared', content: 'Choose the best way to travel:', listItems: ['Shared Taxi (Sumo/Xylo) — ₹500/person, 2.5 hrs', 'Private Taxi — ₹2,500-3,500, 2.5 hrs', 'ASTC Bus — ₹200, 3.5 hrs', `XTSY self-drive car — ${CAR_RANGE}, free pickup at Guwahati Railway Station or Airport`, 'Helicopter (seasonal) — ₹3,500, 30 min'] },
+      { heading: 'Transport Options Compared', content: 'Choose the best way to travel:', listItems: ['Shared Taxi (Sumo) — about ₹400–700 per seat, 3–3.5 hrs', 'Private Taxi — about ₹2,400–4,500, about 3 hrs', 'ASTC / MTC Bus — about ₹150–350, 3.5–4 hrs', `XTSY self-drive car — ${CAR_RANGE}, free pickup at Guwahati Railway Station or Airport`, 'MTC helicopter (select days) — ₹2,200 per person, about 25 min'] },
       { heading: 'Route & Stops', content: 'The Guwahati-Shillong highway (NH6) passes through Nongpoh. Key stops:', listItems: ['Umiam Lake viewpoint — km 78', 'Nongpoh town — food & fuel stop', 'Barapani — Umiam Lake boating', 'Total distance: 98 km, mostly uphill'] },
       { heading: 'From Other Cities', content: 'Reaching Shillong from other Northeast cities:', listItems: ['Siliguri: 430 km, 10-12 hrs by road', 'Dimapur: 340 km, 8-9 hrs', 'Kohima: 370 km, 9-10 hrs', 'Tawang: 680 km, 16-18 hrs (via Guwahati)'] },
     ],
@@ -173,8 +175,8 @@ const travelAgencyPages: SEOPageData[] = [
     'Best Travel Agency in Shillong', 'XTSY is Shillong\'s most trusted travel agency, offering end-to-end trip planning — from accommodation and transport to guided tours and curated experiences across Meghalaya.',
     [
       { heading: 'Our Services', content: 'Complete travel solutions:', listItems: ['Customized Meghalaya tour packages', 'Hotel & hostel bookings', 'Car & bike rentals', 'Airport/station transfers', 'Guided treks & adventure activities', 'Group & corporate travel planning'] },
-      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 261 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with our own hostel, restaurant, and transport fleet. Local expertise you can trust.' },
-      { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: ['3-Day Shillong Explorer — ₹8,999/person', '5-Day Meghalaya Circuit — ₹14,999/person', '7-Day Complete Meghalaya — ₹19,999/person', 'Custom packages available on request'] },
+      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 267 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with XTSY Travellers Hostel, TAB Bistro by XTSY and rentals through partner agencies. Local expertise you can trust.' },
+      { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: [`3-day Shillong weekend: ${priceLine('3d')}`, `5-day Shillong and Meghalaya: ${priceLine('5d')}`, `7-day circuit with the root bridge trek: ${priceLine('7d')}`] },
     ],
     [
       { question: 'Can you customize a tour package?', answer: 'Yes! We specialize in customized packages. Tell us your dates, budget, and interests, and we\'ll create the perfect Meghalaya itinerary.' },
@@ -194,7 +196,7 @@ const travelAgencyPages: SEOPageData[] = [
     ],
     [
       { question: 'How do I book a tour with XTSY?', answer: 'Simply WhatsApp us with your travel dates and preferences. We\'ll create a customized package and send you a detailed itinerary within 24 hours.' },
-      { question: 'What\'s included in tour packages?', answer: 'Our packages typically include accommodation, transport, guide fees, entry tickets, and breakfast. Customizable based on your preferences.' },
+      { question: 'What\'s included in tour packages?', answer: "Your stays, a private car with driver, and pickup and drop in Guwahati. Meals, entry tickets, boating and trek guide fees are extra; meal plans can be added on request." },
     ],
     ['travel-agency-shillong', 'meghalaya-tour-package', 'shillong-tour-package'],
     ['tour operators in meghalaya', 'tour operators meghalaya', 'meghalaya tour operator', 'best tour company meghalaya'],
@@ -205,7 +207,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Tour Operators in Shillong 2026 — Best Rated | XTSY', 'Find the best tour operators in Shillong. Customized packages, local expertise, 4.7★ rated. Book your Meghalaya tour with XTSY.',
     'Tour Operators in Shillong', 'XTSY is among Shillong\'s highest-rated tour operators, offering customized Meghalaya experiences. From budget backpacker tours to luxury getaways, we plan it all.',
     [
-      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['4.7★ Google rating with 261 Google reviews', 'Own hostel & restaurant in Shillong', 'Fleet of well-maintained vehicles', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
+      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['4.7★ Google rating with 267 Google reviews', 'Hostel & restaurant in New Shillong Township', 'Vehicles through partner rental agencies', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
       { heading: 'Day Trips from Shillong', content: 'Popular day tours we organize:', listItems: ['Cherrapunji Day Trip — ₹2,500/person', 'Dawki & Mawlynnong — ₹2,800/person', 'Laitlum Canyon Trek — ₹1,500/person', 'Shillong City Tour — ₹1,200/person', 'Nongjrong Sunrise Trip — ₹3,000/person'] },
     ],
     [
@@ -226,7 +228,7 @@ const experiencePages: SEOPageData[] = [
     'Solo Trip to Meghalaya — Complete Guide', 'Meghalaya is one of India\'s safest and most rewarding solo travel destinations. This guide covers everything you need to plan an unforgettable solo trip — from safety tips to budget breakdowns.',
     [
       { heading: 'Why Meghalaya for Solo Travel', content: 'Meghalaya ranks among India\'s safest states for solo travelers:', listItems: ['Extremely low crime rate', 'Friendly, welcoming locals', 'Well-connected public transport', 'Thriving backpacker community', 'English widely spoken'] },
-      { heading: 'Solo Travel Budget', content: 'Budget breakdown for solo travelers:', listItems: ['Accommodation: ₹450-1,499/night at XTSY', 'Food: ₹300-500/day', 'Transport: ₹500-1,500/day (shared)', 'Activities: ₹200-500/day', 'Total: ₹1,500-4,000/day'] },
+      { heading: 'Solo Travel Budget', content: 'Budget breakdown for solo travelers:', listItems: ['Accommodation: dorm beds from ₹450/night at XTSY', 'Food: ₹300-500/day', 'Transport: ₹500-1,500/day (shared)', 'Activities: ₹200-500/day', 'Total: ₹1,500-4,000/day'] },
       { heading: 'Solo-Friendly Itinerary', content: 'Recommended 5-day solo itinerary:', listItems: ['Day 1: Arrive Shillong, explore Police Bazaar', 'Day 2: Cherrapunji waterfalls & caves', 'Day 3: Dawki river & Mawlynnong village', 'Day 4: Laitlum Canyon trek', 'Day 5: Shillong Peak & departure'] },
     ],
     [
@@ -290,8 +292,8 @@ const experiencePages: SEOPageData[] = [
     'Group Booking Shillong — Dorms & Rooms | XTSY', 'Book group accommodation in Shillong. Dorms & rooms for 4-50+ guests. Special group rates, common areas, event spaces. Book at XTSY.',
     'Group Booking in Shillong', 'Planning a group trip to Shillong? XTSY offers special group rates for colleges, corporates, friend groups, and travel clubs. Accommodation for 4 to 50+ guests.',
     [
-      { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹449/bed/night', 'Travel Clubs: Special monthly rates', 'Includes common area & event space access'] },
-      { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Guided group tours available', 'Private rooms + dorms combo for mixed groups'] },
+      { heading: 'Group Packages', content: 'Tailored group accommodation:', listItems: ['College Groups: ₹450/bed/night (10+ guests)', 'Corporate Retreats: Custom packages', 'Friend Groups (4-8): ₹450/bed/night', 'Includes common area & event space access'] },
+      { heading: 'Group Facilities', content: 'Perfect for groups:', listItems: ['Large common lounge for meetings', 'Bonfire area for group events', 'TAB Bistro for group dining', 'Private guided trips for your group', 'Private rooms + dorms combo for mixed groups'] },
     ],
     [
       { question: 'Do you offer discounts for large groups?', answer: 'Yes! Groups of 10+ get special rates starting at ₹450/bed/night. Contact us on WhatsApp for a custom quote.' },
@@ -321,8 +323,8 @@ const experiencePages: SEOPageData[] = [
     'Unique Luxury Stays in India — Experience by XTSY', 'Experience India\'s most unique luxury stay — Experience by XTSY in Shillong. 270° panoramic glass room in pine forest. Book now.',
     'Unique Luxury Stay in India — Experience by XTSY', 'Looking for a truly unique luxury stay in India? Experience by XTSY in Shillong offers a one-of-a-kind experience — sleep in a glass room surrounded by pine forests.',
     [
-      { heading: 'Why It\'s Unique', content: 'What makes XTSY 270° special:', listItems: ['India\'s only 270° panoramic glass room', 'Located in Meghalaya\'s pine forests', 'Unobstructed views of hills & sky', 'Night views through the glass, weather permitting (never guaranteed)', 'Instagram-worthy design'] },
-      { heading: 'The Experience', content: 'A stay at XTSY 270° includes:', listItems: ['Premium queen-size bed', 'Private bathroom with hot shower', 'Breakfast not included — TAB Bistro opens at 8:45 AM', 'Access to all XTSY amenities', 'Guided nature walk on request'] },
+      { heading: 'Why It\'s Unique', content: 'What makes Experience by XTSY special:', listItems: ['270° panoramic glass room', 'Located in Meghalaya\'s pine forests', 'Unobstructed views of hills & sky', 'Night views through the glass, weather permitting (never guaranteed)', 'Instagram-worthy design'] },
+      { heading: 'The Experience', content: 'A stay at Experience by XTSY includes:', listItems: ['Premium queen-size bed', 'Private bathroom with hot shower', 'Breakfast not included — TAB Bistro opens at 8:45 AM', 'Access to all XTSY amenities', 'Guided nature walk on request'] },
     ],
     [
       { question: 'Where is Experience by XTSY?', answer: 'On Mawdiangdiang Road, New Shillong Township, Meghalaya (793018), surrounded by pine forests — at the same address as XTSY Travellers Hostel.' },
@@ -333,14 +335,14 @@ const experiencePages: SEOPageData[] = [
   ),
 
   mkPage('luxury-stays-in-india', 'glamping', 'LodgingBusiness',
-    'Luxury Stays in India — Unique Experiences | XTSY', 'Discover luxury stays in India beyond ordinary hotels. Glasshouse stays, forest glamping, panoramic rooms. Book XTSY 270° in Meghalaya.',
+    'Luxury Stays in India — Unique Experiences | XTSY', 'Discover luxury stays in India beyond ordinary hotels. Glasshouse stays, forest glamping, panoramic rooms. Book Experience by XTSY in Meghalaya.',
     'Luxury Stays in India', 'India offers incredible luxury experiences beyond 5-star hotels. From glasshouse stays in Meghalaya to desert camps in Rajasthan — discover unique luxury accommodation.',
     [
-      { heading: 'XTSY 270° — Meghalaya', content: 'Our flagship luxury offering:', listItems: ['270° panoramic glass room', 'Pine forest setting in Shillong', 'From ₹5,400/night', 'Perfect for couples & special occasions', '4.7★ rated on Google'] },
+      { heading: 'Experience by XTSY — Meghalaya', content: 'Our flagship luxury offering:', listItems: ['270° panoramic glass room', 'Pine forest setting in Shillong', 'From ₹5,400/night', 'Perfect for couples & special occasions', '4.7★ rated on Google'] },
       { heading: 'Why Choose Unique Stays', content: 'Move beyond cookie-cutter hotels:', listItems: ['Immersive nature experiences', 'Instagram-worthy locations', 'Memorable once-in-a-lifetime stays', 'Support local communities', 'Stories worth sharing'] },
     ],
     [
-      { question: 'How do I book a luxury stay at XTSY?', answer: 'Book directly through our website or WhatsApp for the best rates. We recommend booking 2-3 weeks in advance for the glasshouse.' },
+      { question: 'How do I book a luxury stay at XTSY?', answer: "Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. There is only one Experience by XTSY suite, so book 2 to 3 weeks ahead in peak season." },
     ],
     ['unique-luxury-stay-india', 'luxury-glamping-shillong', 'luxury-resorts-for-couples-shillong'],
     ['luxury stays in india', 'luxury stays india', 'unique luxury stays', 'best luxury stays india']
@@ -353,13 +355,13 @@ const experiencePages: SEOPageData[] = [
 const accommodationExpansionPages: SEOPageData[] = [
   mkPage('stays-in-shillong', 'accommodation', 'LodgingBusiness',
     'Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY', 'Find the best stays in Shillong. Hostels from ₹450, private rooms from ₹2,600, luxury glasshouse ₹5,400. All at XTSY Travellers Hostel.',
-    'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 261 Google reviews, in New Shillong Township with in-house dining.',
+    'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 267 Google reviews, in New Shillong Township with in-house dining.',
     [
       { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹450/night', '6-Bed Mixed Dorm — ₹550/night', '4-Bed Female-Only Dorm — ₹650/night', 'King Room with Mountain View — ₹2,600/night', 'Experience by XTSY — ₹5,400/night'] },
-      { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, common kitchen, lounge access, luggage storage, and 24/7 reception. In-house TAB Bistro restaurant for meals.' },
+      { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, an attached bathroom in every room, and lounge access. Reception is open from 9 AM to 11:30 PM. In-house TAB Bistro restaurant for meals.' },
     ],
     [
-      { question: 'Which is the best area to stay in Shillong?', answer: 'New Shillong Township (where XTSY is located) offers a peaceful environment with easy 10-minute access to Police Bazaar. It\'s ideal for travelers who want convenience without city noise.' },
+      { question: 'Which is the best area to stay in Shillong?', answer: 'New Shillong Township (where XTSY is located) offers a peaceful environment about 12 km, or 30 minutes by road, from Police Bazaar. It\'s ideal for travelers who want convenience without city noise.' },
     ],
     ['budget-stay-shillong', 'backpacker-hostel-shillong', 'luxury-glamping-shillong'],
     ['stays in shillong', 'where to stay in shillong', 'best stays shillong', 'shillong accommodation']
@@ -373,7 +375,7 @@ const accommodationExpansionPages: SEOPageData[] = [
       { heading: 'Dorm Amenities', content: 'Every bed includes:', listItems: ['Comfortable mattress & clean linen', 'Privacy curtain', 'Personal locker (bring your own lock)', 'Reading light & USB charging', 'Hot shower in attached bathroom'] },
     ],
     [
-      { question: 'Are dorms safe?', answer: 'Yes! XTSY dorms have personal lockers, CCTV in common areas, and 24/7 reception. Our female-only dorm provides an extra layer of security.' },
+      { question: 'Are dorms safe?', answer: 'Yes! XTSY dorms have personal lockers, CCTV in common areas, in-house night security, and a gate that is locked at 11:30 PM. Our female-only dorm provides an extra layer of security.' },
     ],
     ['shillong-dormitory', 'budget-hostels-shillong', 'budget-stay-shillong'],
     ['dorms in shillong', 'dormitory room shillong', 'dorm stay shillong', 'shared room shillong']
@@ -383,7 +385,7 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Places to Stay in Shillong 2026 — Top Options | XTSY', 'Best places to stay in Shillong. Hostels, hotels, homestays compared. XTSY rated 4.7★. New Shillong Township, dorms from ₹450.',
     'Best Places to Stay in Shillong', 'Looking for the best place to stay in Shillong? Compare hostels, hotels, and homestays. XTSY Travellers Hostel offers the best value with multiple room types and top-rated hospitality.',
     [
-      { heading: 'Accommodation Types', content: 'Shillong offers various stay options:', listItems: ['Hostels (XTSY) — ₹450-1,999/night, social atmosphere', 'Budget Hotels — ₹1,500-3,000/night', 'Homestays — ₹1,000-2,500/night', 'Luxury Hotels — ₹5,000-15,000/night', 'Unique Stays (XTSY 270°) — ₹5,400/night'] },
+      { heading: 'Accommodation Types', content: 'Shillong offers various stay options:', listItems: ['Hostels (XTSY) — dorm beds from ₹450, private rooms from ₹2,600, social atmosphere', 'Budget Hotels — ₹1,500-3,000/night', 'Homestays — ₹1,000-2,500/night', 'Luxury Hotels — ₹5,000-15,000/night', 'Unique Stays (Experience by XTSY) — ₹5,400/night'] },
       { heading: 'Best Areas to Stay', content: 'Top neighborhoods:', listItems: ['New Shillong Township — peaceful, XTSY location', 'Police Bazaar — city center, shopping', 'Laitumkhrah — cafés, restaurants', 'Upper Shillong — quiet, scenic'] },
     ],
     [
@@ -395,14 +397,14 @@ const accommodationExpansionPages: SEOPageData[] = [
 
   mkPage('homestay-in-mawlynnong', 'homestays', 'LodgingBusiness',
     'Homestay in Mawlynnong — Asia\'s Cleanest Village', 'Book homestays in Mawlynnong, Asia\'s cleanest village. Experience Khasi village life. Day trips from Shillong. Plan with XTSY.',
-    'Homestay in Mawlynnong', 'Experience authentic Khasi village life at a homestay in Mawlynnong — Asia\'s cleanest village. Located 90km from Shillong, Mawlynnong offers a unique cultural immersion.',
+    'Homestay in Mawlynnong', 'Experience authentic Khasi village life at a homestay in Mawlynnong — Asia\'s cleanest village. Located about 76 km from Shillong, Mawlynnong offers a unique cultural immersion.',
     [
       { heading: 'Mawlynnong Homestay Experience', content: 'What to expect:', listItems: ['Traditional Khasi bamboo houses', 'Home-cooked Khasi meals', 'Clean, eco-friendly village', 'Living root bridge nearby', 'Stunning Bangladesh viewpoint', 'Community-managed tourism'] },
       { heading: 'How to Visit', content: 'Best ways to experience Mawlynnong:', listItems: ['Day trip from Shillong (2.5 hrs each way)', 'Combine with Dawki trip (30 km away)', 'Stay overnight for full experience', 'XTSY arranges guided trips', 'Best season: October-April'] },
     ],
     [
       { question: 'Can I stay overnight in Mawlynnong?', answer: 'Yes! Several community-run homestays offer overnight stays. Alternatively, stay at XTSY in Shillong and visit Mawlynnong on a day trip.' },
-      { question: 'How do I reach Mawlynnong from Shillong?', answer: 'Mawlynnong is 90km from Shillong, about 2.5 hours by car. XTSY offers day trips or you can rent a car from our rental desk.' },
+      { question: 'How do I reach Mawlynnong from Shillong?', answer: 'Mawlynnong is about 76 km from Shillong, about 2.5 hours by car. XTSY offers day trips or you can rent a car from our rental desk.' },
     ],
     ['dawki-travel-guide', 'meghalaya-tour-package', 'backpacker-hostel-shillong'],
     ['homestay in mawlynnong', 'mawlynnong accommodation', 'cleanest village homestay', 'mawlynnong stay']
@@ -426,8 +428,6 @@ const accommodationExpansionPages: SEOPageData[] = [
     'Guest House in Shillong — Rooms & Dorms | XTSY', 'Budget guest house stays in Shillong from ₹450. Clean rooms, free WiFi, hot water. Better than traditional guest houses. Book XTSY.',
     'Guest House in Shillong', 'Looking for a guest house in Shillong? XTSY Travellers Hostel offers guest house-style comfort at hostel prices — private rooms from ₹2,600 with all modern amenities.',
     [
-      { heading: 'Better Than a Guest House', content: 'XTSY offers more than a traditional guest house:', listItems: ['Private rooms from ₹2,600/night', 'All rooms with attached bathroom', 'Free WiFi & hot water', 'In-house restaurant (TAB Bistro)', 'Common lounge & kitchen', 'Tour desk & car rental'] },
-      { heading: 'Guest House vs XTSY', content: 'Typical Shillong guest houses offer basic rooms at ₹800-1,500 without extras. XTSY provides hotel-level amenities at guest house prices, plus a social atmosphere and travel services.' },
     ],
     [
       { question: 'Is XTSY a guest house or hostel?', answer: 'XTSY is a modern travellers hostel with both dormitories and private rooms. Our private rooms offer guest house-level privacy with hostel-level pricing and social atmosphere.' },
@@ -499,8 +499,8 @@ const destinationComboPages: SEOPageData[] = [
     'Shillong to Cherrapunji Road Trip Guide 2026 | XTSY', 'Complete Shillong to Cherrapunji road trip guide. Route, stops, waterfalls, caves, tips. 54 km scenic drive through Meghalaya.',
     'Shillong to Cherrapunji Road Trip', 'The Shillong to Cherrapunji road trip is one of India\'s most scenic drives — 54 km through cloud forests, past stunning viewpoints, to the wettest place on earth.',
     [
-      { heading: 'Route & Distance', content: '54 km from Shillong to Cherrapunji via NH6:', listItems: ['Duration: 1.5-2 hours', 'Road condition: Good, mostly paved', 'Elevation: 1,496m (Shillong) to 1,484m (Cherrapunji)', 'Multiple viewpoints along the way', 'Fuel up before leaving Shillong'] },
-      { heading: 'Must-Stop Points', content: 'Don\'t miss these stops:', listItems: ['Mawkdok Dympep Valley View', 'Nohkalikai Falls (tallest in India)', 'Seven Sisters Falls viewpoint', 'Mawsmai Cave', 'Nohsngithiang Falls', 'Double Decker Root Bridge'] },
+      { heading: 'Route & Distance', content: 'About 54 km from Shillong to Cherrapunji (Sohra) by road:', listItems: ['Duration: 1.5-2 hours', 'Road condition: Good, mostly paved', 'Multiple viewpoints along the way', 'Fuel up before leaving Shillong'] },
+      { heading: 'Must-Stop Points', content: 'Don\'t miss these stops:', listItems: ['Mawkdok Dympep Valley View', 'Nohkalikai Falls (India\'s tallest plunge waterfall)', 'Nohsngithiang (Seven Sisters) Falls', 'Mawsmai Cave', 'Arwah Cave', 'Double Decker Root Bridge'] },
     ],
     [
       { question: 'Can I do Cherrapunji as a day trip from Shillong?', answer: 'Yes! A day trip covers the major viewpoints and waterfalls. Start early (7 AM) and return by 6 PM. Rent a car from XTSY for flexibility.' },
@@ -513,7 +513,7 @@ const destinationComboPages: SEOPageData[] = [
     'Dawki to Mawlynnong Day Trip Guide 2026 | XTSY', 'Combine Dawki and Mawlynnong in one day trip from Shillong. Crystal river, cleanest village, root bridge. Complete guide by XTSY.',
     'Dawki to Mawlynnong Day Trip Guide', 'Combine two of Meghalaya\'s top attractions in one epic day trip — Dawki\'s crystal-clear river and Mawlynnong, Asia\'s cleanest village.',
     [
-      { heading: 'Route Plan', content: 'Optimal day trip route from Shillong:', listItems: ['Shillong → Dawki: 82 km, 2.5-3 hrs', 'Dawki → Mawlynnong: 30 km, 45 min', 'Mawlynnong → Shillong: 90 km, 2.5 hrs', 'Total driving: ~6 hrs', 'Sightseeing time: 4-5 hrs'] },
+      { heading: 'Route Plan', content: 'Optimal day trip route from Shillong:', listItems: ['Shillong → Dawki: about 80 km, 2.5-3 hrs', 'Dawki → Mawlynnong: 30 km, 45 min', 'Mawlynnong → Shillong: about 76 km, 2.5 hrs', 'Total driving: ~6 hrs', 'Sightseeing time: 4-5 hrs'] },
       { heading: 'What to See', content: 'Highlights of both destinations:', listItems: ['Dawki: Umngot River boating (₹800/boat)', 'Dawki: India-Bangladesh border viewpoint', 'Mawlynnong: Asia\'s cleanest village walk', 'Mawlynnong: Living root bridge', 'Mawlynnong: Bangladesh viewpoint from tree house'] },
     ],
     [
@@ -552,14 +552,17 @@ const destinationComboPages: SEOPageData[] = [
   ),
 
   mkPage('shillong-to-nongjrong', 'travel-guides', 'TravelGuide',
-    'Shillong to Nongjrong Trip Guide 2026 | XTSY', 'Shillong to Nongjrong travel guide. Distance, route, trek, sunrise viewpoint, root bridge. Offbeat Meghalaya gem. Book with XTSY.',
-    'Shillong to Nongjrong Guide', 'Nongjrong is Meghalaya\'s best-kept secret — a remote village with a stunning sunrise viewpoint and living root bridge, just 65 km from Shillong.',
+    'Shillong to Nongjrong Trip Guide 2026 | XTSY', 'Shillong to Nongjrong: about 60 km, 2 hours by road. Route, when to leave for the sunrise, road condition and entry.',
+    'Shillong to Nongjrong Guide', 'Nongjrong is about 60 km from Shillong, roughly 2 hours by road. In winter, leave by about 3:30 AM to be there for first light. The village, in the Mawkynrew area of the East Khasi Hills, is known for its sunrise viewpoint over a sea of clouds.',
     [
-      { heading: 'Getting There', content: 'Route from Shillong:', listItems: ['Distance: 65 km, 2-2.5 hours', 'Last stretch requires 4x4 vehicle', 'Trek of 30-45 minutes to village', 'Guide recommended for the trail', 'Book with XTSY for hassle-free trip'] },
-      { heading: 'What to Expect', content: 'Nongjrong highlights:', listItems: ['Spectacular sunrise viewpoint', 'Living root bridge', 'Authentic Khasi village experience', 'Waterfalls and swimming spots', 'Zero tourists on weekdays'] },
+      { heading: 'Getting There', content: 'Route from Shillong:', listItems: ['Distance: about 60 km from Shillong city (sources give 47–65 km, depending on the starting point and road)', 'Drive time: about 2 hours before dawn; allow more in fog', 'Road: narrow hill road, driveable to the parking area near the viewpoint', 'On foot: a short uphill walk from the parking area to the viewpoint', 'Entry: no ticket reported; carry small cash, as a vehicle fee may be charged'] },
+      { heading: 'When to Leave', content: 'Sunrise at Nongjrong, mid-month (first light is about 25 minutes earlier):', listItems: ['November: 5:39 AM', 'December: 6:00 AM', 'January: 6:09 AM', 'February: 5:58 AM', 'March: 5:33 AM', 'The sea of clouds is most likely on clear, cold mornings from November to February, and is never certain'] },
     ],
     [
-      { question: 'Is Nongjrong trek difficult?', answer: 'The trek is moderate — about 30-45 minutes downhill to the village. The return uphill is more challenging. Basic fitness is sufficient.' },
+      { question: 'What is the distance from Shillong to Nongjrong?', answer: 'About 60 km from Shillong city, roughly 2 hours by road. From XTSY Travellers Hostel in New Shillong it is about 48 km, around 1 hour 45 minutes.' },
+      { question: 'What time should I leave Shillong for the Nongjrong sunrise?', answer: 'In December and January, leave by about 3:30 AM. Sunrise is around 6:00 to 6:10 AM, and the sky starts to lighten about 25 minutes before that.' },
+      { question: 'Do I need a 4x4 for Nongjrong?', answer: 'No. The road is narrow and hilly but driveable to the parking area near the viewpoint. A driver who knows the road helps, because you will be driving in the dark.' },
+      { question: 'Is there an entry fee at the Nongjrong viewpoint?', answer: 'No entry ticket is reported, but a small vehicle or parking fee may be charged. Carry small cash.' },
     ],
     ['nongjrong-tour-package', 'offbeat-meghalaya', 'meghalaya-tour-package'],
     ['shillong to nongjrong', 'nongjrong from shillong', 'nongjrong trek', 'nongjrong village meghalaya']
@@ -569,7 +572,7 @@ const destinationComboPages: SEOPageData[] = [
     'How to Reach Shillong 2026 — By Air, Road, Rail', 'Complete guide on how to reach Shillong. By flight, train, bus, taxi from Delhi, Kolkata, Guwahati. Transport options & costs by XTSY.',
     'How to Reach Shillong', 'Planning your journey to Shillong? Here\'s a comprehensive guide covering all transport options from major Indian cities — by air, rail, and road.',
     [
-      { heading: 'By Air', content: 'Nearest airports:', listItems: ['Shillong Airport (SHL): 30 km, limited flights', 'Guwahati Airport (GAU): 126 km, well-connected', 'Flights from Delhi, Kolkata, Mumbai to Guwahati', 'Then taxi/bus to Shillong (2.5-3 hrs)'] },
+      { heading: 'By Air', content: 'Nearest airports:', listItems: ['Shillong Airport (SHL): about 35 km, limited flights', 'Guwahati Airport (GAU): about 128 km, well-connected', 'Flights from Delhi, Kolkata, Mumbai to Guwahati', 'Then taxi/bus to Shillong (2.5-3 hrs)'] },
       { heading: 'By Train', content: 'Nearest railway station:', listItems: ['Guwahati Railway Station — well-connected', 'Trains from Delhi (28 hrs), Kolkata (18 hrs)', 'Then shared taxi to Shillong (₹500, 2.5 hrs)'] },
       { heading: 'By Road', content: 'Driving to Shillong:', listItems: ['From Guwahati: 98 km via NH6 (2.5 hrs)', 'From Siliguri: 430 km (10-12 hrs)', 'From Kolkata: 1,100 km (22-24 hrs)', 'Self-drive cars available from XTSY'] },
     ],
@@ -707,7 +710,7 @@ const foodPages: SEOPageData[] = [
       { heading: 'Khasi Cuisine Must-Try', content: 'Traditional dishes to try:', listItems: ['Jadoh — Khasi rice & pork', 'Tungrymbai — fermented soybean curry', 'Doh Khlieh — spiced pork salad', 'Ki Kpu — Khasi blood sausage', 'Kwai — betel nut (local custom)'] },
     ],
     [
-      { question: 'Where to eat near XTSY?', answer: 'TAB Bistro, our in-house restaurant, serves breakfast 8:45 AM–12 PM and dinner 5–11 PM; it is closed for walk-in lunch, though lunch preorders are accepted. For variety, Police Bazaar is a cab ride away and has dozens of restaurants.' },
+      { question: 'Where to eat near XTSY?', answer: 'TAB Bistro, our in-house restaurant, serves breakfast 8:45–11:30 AM and dinner 4:30–11 PM; it is closed for walk-in lunch, though lunch preorders are accepted. For variety, Police Bazaar is a cab ride away and has dozens of restaurants.' },
     ],
     ['shillong-vacation-planner', 'budget-stay-shillong'],
     ['best restaurants shillong', 'restaurants in shillong', 'where to eat shillong', 'shillong food guide'],
@@ -746,15 +749,15 @@ const foodPages: SEOPageData[] = [
     '12 Best Cafés in Shillong (2026): Prices & Picks', 'Our 2026 shortlist of 12 Shillong cafés — ML 05, Dylan\'s, Café Shillong, TAB Bistro. Coffee ₹100–220, timings, WiFi and the best spots for live music.',
     'Best Cafés in Shillong', 'Twelve cafés worth your morning in Shillong, checked for 2026 — what a flat white actually costs, which ones have plug points and WiFi that holds, and where live music happens on weekends. Most sit in Laitumkhrah, Police Bazar or Laban; TAB Bistro by XTSY is the forest-side option in New Shillong Township.',
     [
-      { heading: '12 Best Cafés in Shillong (2026)', content: 'Names, neighbourhood and what to order:', listItems: ['ML 05 Café, Laitumkhrah — specialty pour-over & espresso, ₹150–220', 'Dylan\'s Café, Laitumkhrah — Dylan memorabilia, live music Fri–Sun, ₹120–200', 'Café Shillong, Laitumkhrah — the original live-music room, book a table after 7 PM', 'Café Shillong Heritage, Laban — colonial bungalow setting, all-day breakfast', 'Cloud 9, Upper Shillong — valley views, best in clear October weather', 'TAB Bistro by XTSY, New Shillong Township — forest-side café, coffee ₹60–180, breakfast 8:45 AM–12 PM & dinner 5–11 PM', 'Kavya Café, Police Bazar — budget-friendly filter coffee and quick breakfasts under ₹150', 'Dejavu Café, Police Bazar — late-evening desserts and shakes', 'Lamplight Café, Laitumkhrah — quiet, plug points, good for laptop work', 'The Evening Club, Laban — sundowner coffee and Khasi snacks', 'Trattoria-adjacent bakeries, Police Bazar — jadoh-and-coffee style local breakfasts', 'Cafés along Ward\'s Lake Road — walk-in stops between sightseeing'] },
+      { heading: '12 Best Cafés in Shillong (2026)', content: 'Names, neighbourhood and what to order:', listItems: ['ML 05 Café, Laitumkhrah — specialty pour-over & espresso, ₹150–220', 'Dylan\'s Café, Laitumkhrah — Dylan memorabilia, live music Fri–Sun, ₹120–200', 'Café Shillong, Laitumkhrah — the original live-music room, book a table after 7 PM', 'Café Shillong Heritage, Laban — colonial bungalow setting, all-day breakfast', 'Cloud 9, Upper Shillong — valley views, best in clear October weather', 'TAB Bistro by XTSY, New Shillong Township — forest-side café, coffee ₹70–200, breakfast 8:45–11:30 AM & dinner 4:30–11 PM', 'Kavya Café, Police Bazar — budget-friendly filter coffee and quick breakfasts under ₹150', 'Dejavu Café, Police Bazar — late-evening desserts and shakes', 'Lamplight Café, Laitumkhrah — quiet, plug points, good for laptop work', 'The Evening Club, Laban — sundowner coffee and Khasi snacks', 'Trattoria-adjacent bakeries, Police Bazar — jadoh-and-coffee style local breakfasts', 'Cafés along Ward\'s Lake Road — walk-in stops between sightseeing'] },
       { heading: 'What It Costs & When to Go (2026)', content: 'Practical numbers before you set out:', listItems: ['Cappuccino/latte: ₹120–180; specialty pour-over: ₹180–220', 'Breakfast plate with coffee: ₹250–400 for two', 'Most cafés open 9–10 AM and close 8–9 PM; TAB Bistro serves dinner to 11 PM, last order 10:30 PM', 'Live music: Friday to Sunday evenings, mainly in Laitumkhrah', 'WiFi is reliable in Laitumkhrah cafés; carry a hotspot for Upper Shillong', 'Sunday mornings are slow — many Police Bazar spots open after 11 AM'] },
       { heading: 'Café-Hopping From Your Stay', content: 'Backpackers usually base themselves near the café belt. XTSY Travellers Hostel puts dorm beds from ₹450 per night within an easy ride of Laitumkhrah and Police Bazar, with TAB Bistro on site for late coffee — use the booking link above to check tonight\'s availability.', listItems: ['Laitumkhrah: 4–5 cafés walkable in one evening', 'Police Bazar: best budget-friendly breakfasts, busiest after 11 AM', 'Upper Shillong: pair Cloud 9 with Elephant Falls', 'New Shillong Township: TAB Bistro, quietest and latest-closing'] },
     ],
     [
       { question: 'Which is the best café in Shillong for coffee?', answer: 'For specialty coffee, ML 05 Café in Laitumkhrah is the strongest pick (pour-over and espresso, ₹150–220). For a café with live music, Café Shillong and Dylan\'s Café — both in Laitumkhrah — are the long-running favourites.' },
       { question: 'How much does coffee cost in Shillong cafés?', answer: 'Expect ₹120–180 for a cappuccino or latte and ₹180–220 for specialty pour-over. A breakfast plate with coffee for two runs about ₹250–400.' },
-      { question: 'Which Shillong cafés are good for working on a laptop?', answer: 'Laitumkhrah cafés such as ML 05 and Lamplight have the most reliable WiFi and plug points. TAB Bistro by XTSY in New Shillong Township is quieter and stays open until 10:30 PM.' },
-      { question: 'Does XTSY have a café?', answer: 'Yes — TAB Bistro by XTSY is our in-house café and restaurant. Espresso from ₹60 and cappuccino from ₹100, with breakfast 8:45 AM–12 PM and dinner 5–11 PM, open to guests and locals alike. The kitchen is closed for walk-in lunch.' },
+      { question: 'Which Shillong cafés are good for working on a laptop?', answer: "Laitumkhrah cafés such as ML 05 and Lamplight are popular for working. TAB Bistro by XTSY in New Shillong Township is quieter, and is open 8:45 to 11:30 AM and 4:30 to 11 PM." },
+      { question: 'Does XTSY have a café?', answer: 'Yes — TAB Bistro by XTSY is our in-house café and restaurant. Espresso is ₹70 and cappuccino ₹120, with breakfast 8:45–11:30 AM and dinner 4:30–11 PM, open to guests and locals alike. The kitchen is closed for walk-in lunch.' },
     ],
     ['best-restaurants-shillong', 'restaurant-in-shillong', 'best-hostel-in-shillong'],
     ['cafes in shillong', 'best cafe shillong', 'coffee shillong', 'shillong cafe culture']
@@ -782,7 +785,7 @@ const weddingExpansionPages: SEOPageData[] = [
     'Pre-Wedding Shoot in Meghalaya — Best Locations 2026', 'Best pre-wedding photoshoot locations in Meghalaya. Dawki river, waterfalls, root bridges. Photography packages by XTSY.',
     'Pre-Wedding Shoot in Meghalaya', 'Meghalaya offers India\'s most stunning pre-wedding shoot locations — from crystal-clear rivers to misty waterfalls and living root bridges.',
     [
-      { heading: 'Top Shoot Locations', content: 'Instagram-worthy locations:', listItems: ['Dawki — crystal clear river backdrop', 'Laitlum Canyon — dramatic cliffs', 'Living Root Bridges — unique natural arch', 'Nohkalikai Falls — tallest waterfall', 'Experience by XTSY — panoramic room', 'Cherry blossom avenues (March)'] },
+      { heading: 'Top Shoot Locations', content: 'Instagram-worthy locations:', listItems: ['Dawki — crystal clear river backdrop', 'Laitlum Canyon — dramatic cliffs', 'Living Root Bridges — unique natural arch', 'Nohkalikai Falls — India\'s tallest plunge waterfall', 'Experience by XTSY — panoramic room', 'Cherry blossom avenues (March)'] },
       { heading: 'XTSY Photography Packages', content: 'We connect you with local photographers and arrange:', listItems: ['Location permits & access', 'Transport to shoot locations', 'Accommodation during shoot days', 'Styling consultation', 'Customized shoot itinerary'] },
     ],
     [
@@ -813,27 +816,29 @@ const weddingExpansionPages: SEOPageData[] = [
 // ============================================================================
 const hospitalExpansionPages: SEOPageData[] = [
   mkPage('hospital-accommodation-shillong', 'hospitals', 'LodgingBusiness',
-    'Hospital Accommodation Shillong — Near NEIGRIHMS', 'Affordable accommodation near hospitals in Shillong. Patient attendants & families. From ₹450/night near NEIGRIHMS. Book XTSY.',
-    'Hospital Accommodation in Shillong', 'Need accommodation near hospitals in Shillong? XTSY offers comfortable stays for patient attendants and families near NEIGRIHMS and other major hospitals.',
+    'Hospital Accommodation Shillong — Near NEIGRIHMS', 'Hospital accommodation in Shillong, 2.2 km from NEIGRIHMS: dorm beds from ₹450 and private rooms from ₹2,600 for patients, attendants and families.',
+    'Hospital Accommodation in Shillong', 'Need a place to stay while someone is being treated in Shillong? XTSY Travellers Hostel is 2.2 km by road from NEIGRIHMS in New Shillong Township, with private rooms for a patient and family member and dorm beds for attendants.',
     [
-      { heading: 'Near NEIGRIHMS', content: 'Accommodation options:', listItems: ['XTSY is 15 min from NEIGRIHMS', 'Dorm beds from ₹450/night', 'Private rooms from ₹2,600/night', 'Weekly/monthly rates available', 'Kitchen access for home cooking', 'Quiet, restful environment'] },
-      { heading: 'What We Provide', content: 'Support for hospital visitors:', listItems: ['Flexible check-in/check-out', 'Luggage storage during hospital visits', 'WiFi for staying connected', 'In-house meals at TAB Bistro', 'Local transport assistance'] },
+      { heading: 'Near NEIGRIHMS', content: 'The hostel is on Mawdiangdiang Road, in the same township as the hospital.', listItems: ['2.2 km by road from NEIGRIHMS', 'Dorm beds from ₹450/night', 'Private rooms from ₹2,600/night', 'TAB Bistro on site: breakfast and dinner, lunch on pre-order'] },
+      { heading: 'Which room suits whom', content: 'A private room is the better choice for a patient: it is quieter and has space for a family member. Dorm beds suit attendants on their own; dorms are for guests aged 18 and over, and children can stay in private rooms only. Check-in is from 12 PM and check-out by 11 AM. If the patient cannot manage stairs or needs medical equipment in the room, tell the desk before booking.' },
+      { heading: 'Help with the hospital visit', content: 'For ₹2,500 per patient, for the whole visit, the XTSY desk helps with NEIGRIHMS appointments and registration, your stay and cabs, with no commission. A person with you at the hospital in the daytime is ₹1,000 a day extra.', listItems: [], links: [{ to: '/guides/neigrihms-medical-travel-assistance', label: 'Medical travel assistance' }, { to: '/guides/neigrihms-opd-timings-and-departments', label: 'NEIGRIHMS OPD timings' }] },
     ],
     [
-      { question: 'Is XTSY close to NEIGRIHMS hospital?', answer: 'XTSY is approximately 6 km (15 minutes) from NEIGRIHMS. Auto-rickshaws are easily available between the two locations.' },
+      { question: 'Is XTSY close to NEIGRIHMS hospital?', answer: 'Yes. It is 2.2 km by road, in the same New Shillong Township.' },
+      { question: 'Can a patient stay at XTSY during treatment?', answer: 'Yes, if the patient does not need nursing care or medical equipment in the room. XTSY is a hostel, not a care facility. Tell the desk about any mobility needs before you book.' },
     ],
-    ['hotel-near-neigrihms-shillong', 'guest-house-neigrihms-shillong', 'budget-stay-shillong'],
+    ['neigrihms-medical-travel-assistance', 'neigrihms-opd-timings-and-departments', 'rooms-near-neigrihms'],
     ['hospital accommodation shillong', 'stay near neigrihms', 'accommodation for patients shillong', 'hospital nearby stay shillong']
   ),
 
   mkPage('patient-attendant-stay-neigrihms', 'hospitals', 'LodgingBusiness',
-    'Patient Attendant Stay Near NEIGRIHMS — From ₹450', 'Affordable stays for patient attendants near NEIGRIHMS Shillong. Clean rooms, kitchen, WiFi. Long-stay discounts. Book XTSY.',
-    'Patient Attendant Stay Near NEIGRIHMS', 'Looking for affordable accommodation while attending a patient at NEIGRIHMS? XTSY offers clean, comfortable stays with kitchen access and long-stay discounts.',
+    'Patient Attendant Stay Near NEIGRIHMS — From ₹450', 'Affordable stays for patient attendants near NEIGRIHMS Shillong. Clean rooms, attached bathrooms, WiFi, TAB Bistro on site. Book XTSY.',
+    'Patient Attendant Stay Near NEIGRIHMS', 'Looking for affordable accommodation while attending a patient at NEIGRIHMS? XTSY offers clean, comfortable stays with attached bathrooms and TAB Bistro on site.',
     [
-      { heading: 'Why XTSY for Attendants', content: 'We understand your needs:', listItems: ['Budget beds from ₹450/night', 'Kitchen access for home cooking', 'Quiet environment for rest', 'Flexible booking — extend easily', 'Weekly rates: ₹2,999/week (dorm)', 'Monthly rates available on request'] },
+      { heading: 'Why XTSY for Attendants', content: 'We understand your needs:', listItems: ['Budget beds from ₹450/night', 'TAB Bistro on site for breakfast and dinner', 'Quiet environment for rest', 'Flexible booking — extend easily', `8-bed dorm: ₹${stayTotal('8-bed-mixed-dorm', 7).toLocaleString('en-IN')} for 7 nights, ₹${stayTotal('8-bed-mixed-dorm', 30).toLocaleString('en-IN')} for 30, stay only`] },
     ],
     [
-      { question: 'Do you offer long-stay discounts?', answer: 'Yes! We offer weekly rates starting at ₹2,999 for dorm beds. Monthly rates are available on request — contact us on WhatsApp.' },
+      { question: 'Do you offer long-stay discounts?', answer: longStayAnswer() },
     ],
     ['hospital-accommodation-shillong', 'hotel-near-neigrihms-shillong', 'budget-stay-shillong'],
     ['patient attendant stay neigrihms', 'neigrihms patient accommodation', 'stay near neigrihms hospital', 'attendant room neigrihms']

@@ -1,3 +1,5 @@
+import { coverKey, coverPreload } from "@/data/photoLibrary";
+import { reviewedPhoto } from "@/data/tourPhotos";
 import { createFileRoute } from "@tanstack/react-router";
 import { ExpeditionRouteV2 as ExpeditionRoutePage } from "@/pages/v2/ExpeditionsV2";
 import { buildRouteHead } from "@/lib/seo-head";
@@ -18,11 +20,13 @@ export const Route = createFileRoute("/(tours)/expeditions/$type/$route")({
       });
     }
 
+    const cover = coverKey(path, reviewedPhoto(`exp-${expedition.slug}`));
     const detail = expedition.byType[params.type as ExpeditionType];
     const url = `https://xtsy.one${path}`;
 
     return buildRouteHead({
       path,
+      ...(cover ? coverPreload(cover, "(max-width: 768px) 100vw, 50vw") : {}),
       title: expedition.slug === "meghalaya-loop" && params.type === "4x4"
         ? "4x4 Expedition Meghalaya: Loop, Season & Cost | XTSY"
         : `${((expedition.slug === "meghalaya-loop" ? "Meghalaya Loop" : expedition.name) + " " + label + " Route").slice(0, 54).trimEnd()} | XTSY`,

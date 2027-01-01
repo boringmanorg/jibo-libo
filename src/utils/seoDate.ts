@@ -1,7 +1,9 @@
 const MIN_VALID_SEO_YEAR = 2026;
 const MAX_VALID_SEO_YEAR = 2100;
 
-const runtimeYear = new Date().getUTCFullYear();
+declare const __XTSY_BUILD_YEAR__: number | undefined;
+/** Set at publish (vite.config.ts), so pre-built pages and browsers always show the same year. */
+const runtimeYear = typeof __XTSY_BUILD_YEAR__ === 'number' ? __XTSY_BUILD_YEAR__ : new Date().getUTCFullYear();
 
 /**
  * Stable year for public SEO copy. Some publish workers can expose an epoch

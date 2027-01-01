@@ -216,7 +216,7 @@ export default function IntelligentSearchOverlay({ isOpen, onClose }: Intelligen
               <div className="mt-8 flex items-center gap-2">
                 <Sparkles className="w-4 h-4 text-primary/60" />
                 <span className="text-xs text-muted-foreground">
-                  Try: "glass stay", "hostel shillong", "stargazing india", "adventure tours"
+                  Try: "glass stay", "hostel shillong", "adventure tours"
                 </span>
               </div>
             </div>

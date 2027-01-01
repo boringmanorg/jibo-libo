@@ -14,6 +14,10 @@
  * To re-enable a category later, add it to `HIGH_QUALITY_CATEGORIES` and the
  * filter automatically picks it up across the SPA, prerender, and sitemap.
  */
+import { INDIA_DISCOVERY_SLUGS } from './indiaDiscovery';
+import { GLOBAL_DISCOVERY_SLUGS } from './globalDiscovery';
+import { MEDICAL_TRAVEL_SLUGS } from './medicalTravel';
+import { NORTHEAST_PLANNING_SLUGS } from './northeastPlanning';
 import type { SEOPageData, SEOPageCategory } from './seoPages';
 import { RECOVERY_FILTERED_OUT, RECOVERY_LIVE_PAGES } from './seoAffectedSlugs';
 import { DINING_SPOKE_SLUGS } from './seoPagesDiningSpokes';
@@ -72,6 +76,16 @@ export const PER_CATEGORY_CAP: Record<string, number> = {
 // Slugs we ALWAYS keep regardless of category caps (pillar + brand pages
 // + GSC-flagged "Discovered – currently not indexed" recovery list).
 export const ALWAYS_KEEP_SLUGS: ReadonlySet<string> = new Set([
+  // All-India discovery pages and the Shillong hostel comparison (owner, 12 Dec 2026). They are
+  // appended after the filter, so listing them here changes nothing else; it keeps them out of the
+  // travel-guides and hostels cap counts.
+  ...INDIA_DISCOVERY_SLUGS,
+  // Global discovery pages (owner, 22 Dec 2026), appended after the filter in the same way.
+  ...GLOBAL_DISCOVERY_SLUGS,
+  // NEIGRIHMS patient pages and the Northeast permit and route guides (owner, 23 Dec 2026), also appended.
+  ...MEDICAL_TRAVEL_SLUGS,
+  ...NORTHEAST_PLANNING_SLUGS,
+  'hostels-in-shillong-compared',
   // Institution cluster — the only coverage of the campuses and hospital that
   // drive weekday footfall in New Shillong Township.
   'restaurant-near-neigrims-shillong',

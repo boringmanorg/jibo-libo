@@ -1,11 +1,12 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { tm } from '@/lib/tm';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { priceRange, publicRate } from '@/data/publicRates';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Hotel, Star, Check, ArrowRight, MapPin, Shield, Wifi, Car } from 'lucide-react';
+import { Hotel, Star, Check, MapPin, Shield, Wifi, Car } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
@@ -84,7 +85,7 @@ const HotelsInShillong = memo(() => {
         name: 'Can XTSY help me find a hotel outside Shillong?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. XTSY has its own stay only in New Shillong Township, but the desk helps guests find hotels through its accommodation network across Northeast India, and XTSY multi-day tours include hotels.',
+          text: 'Yes. XTSY has trusted accommodation partners in Sohra and Shnonpedeng. Elsewhere, the desk helps guests find hotels through its accommodation network across Northeast India, and XTSY multi-day tours include hotels.',
         },
       },
     ],
@@ -152,7 +153,7 @@ const HotelsInShillong = memo(() => {
                   <CardContent className="p-6">
                     <div className="flex items-center gap-3 mb-3">
                       <Hotel className="h-6 w-6 text-primary" />
-                      <h3 className="text-lg font-bold text-foreground">{cat.type}</h3>
+                      <h3 className="text-lg font-bold text-foreground">{tm(cat.type)}</h3>
                     </div>
                     <p className="text-sm font-medium text-primary mb-3">{cat.price}</p>
                     <p className="text-xs text-muted-foreground mb-3">Best for: {cat.best}</p>
@@ -169,7 +170,9 @@ const HotelsInShillong = memo(() => {
             </div>
           </section>
 
-          <section aria-labelledby="areas">
+          <RoutePhoto className="" />
+
+        <section aria-labelledby="areas">
             <h2 id="areas" className="text-2xl md:text-3xl font-bold text-foreground">Where to stay in Shillong: area by area</h2>
             <dl className="mt-6 divide-y divide-border border-y border-border">
               {AREAS.map((a) => (
@@ -183,7 +186,7 @@ const HotelsInShillong = memo(() => {
           </section>
 
           <section className="bg-muted/30 rounded-2xl p-6 md:p-8">
-            <h2 className="text-2xl font-bold text-foreground">Why XTSY Beats Traditional Hotels</h2>
+            <h2 className="text-2xl font-bold text-foreground">Why XTSY™ Beats Traditional Hotels</h2>
             <p className="mt-2 text-muted-foreground">Get hotel-quality rooms with hostel-community vibes — at better prices.</p>
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
@@ -197,7 +200,7 @@ const HotelsInShillong = memo(() => {
                 <div key={item.title} className="flex items-start gap-3">
                   <item.icon className="h-5 w-5 text-primary flex-shrink-0 mt-0.5" />
                   <div>
-                    <h3 className="font-medium text-foreground text-sm">{item.title}</h3>
+                    <h3 className="font-medium text-foreground text-sm">{tm(item.title)}</h3>
                     <p className="text-xs text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
@@ -220,7 +223,7 @@ const HotelsInShillong = memo(() => {
             <div className="mt-6 space-y-6">
               {(faqData.mainEntity as any[]).map((faq, i) => (
                 <div key={i}>
-                  <h3 className="font-semibold text-foreground">{faq.name}</h3>
+                  <h3 className="font-semibold text-foreground">{tm(faq.name)}</h3>
                   <p className="mt-1 text-muted-foreground text-sm">{faq.acceptedAnswer.text}</p>
                 </div>
               ))}

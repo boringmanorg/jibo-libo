@@ -1,6 +1,8 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { tm } from '@/lib/tm';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { NextReads } from '@/components/v2/NextReads';
 import { Link } from "@/lib/router-compat";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -32,12 +34,14 @@ export default function HowToReachMeghalaya() {
         <section className="mb-10 rounded-xl border border-primary/20 bg-primary/5 p-5">
           <h2 className="text-xl font-bold mb-2">Quick answer</h2>
           <p className="text-foreground/90 leading-relaxed">
-            Fly into <strong>Guwahati Airport (GAU)</strong> in Assam, then travel <strong>100 km / 3–3.5 hours</strong> by
-            road on NH6 to Shillong. Shared taxi Rs 400–600 per seat, private cab Rs 2,800–4,200, bus Rs 250–550.
+            Fly into <strong>Guwahati Airport (GAU)</strong> in Assam, then travel <strong>about 128 km / 3–3.5 hours</strong> by
+            road on NH6 to Shillong. Shared taxi about Rs 400–700 per seat, private cab about Rs 2,400–4,500, state bus about Rs 150–350.
             Shillong&apos;s own airport (SHL, Umroi) has very few flights, and Meghalaya has no passenger railway —
             the nearest railheads are Guwahati (GHY) and Kamakhya (KYQ).
           </p>
         </section>
+
+        <RoutePhoto className="mb-10" />
 
         <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 mb-12">
           <Card className="p-5">
@@ -48,7 +52,7 @@ export default function HowToReachMeghalaya() {
           <Card className="p-5">
             <Plane className="w-6 h-6 text-primary mb-2" />
             <h3 className="font-semibold mb-1">Shillong (SHL)</h3>
-            <p className="text-sm text-muted-foreground">Umroi • 30 km • limited ATR services</p>
+            <p className="text-sm text-muted-foreground">Umroi • 35 km • limited ATR services</p>
           </Card>
           <Card className="p-5">
             <Train className="w-6 h-6 text-primary mb-2" />
@@ -70,8 +74,8 @@ export default function HowToReachMeghalaya() {
             Bengaluru, Kolkata, Chennai and Hyderabad, plus regional connections across the Northeast.
           </p>
           <ul className="list-disc pl-6 space-y-2 text-foreground/90">
-            <li><strong>Distance to Shillong:</strong> 100 km via NH6, about 3–3.5 hours.</li>
-            <li><strong>Airport transfer options:</strong> pre-paid shared taxi counter outside arrivals (Rs 500–600 per seat), private cab (Rs 2,800–4,200), or a pre-booked XTSY transfer at a fixed rate.</li>
+            <li><strong>Distance to Shillong:</strong> about 128 km via NH6, about 3–3.5 hours.</li>
+            <li><strong>Airport transfer options:</strong> app-based shared cabs booked ahead, a private cab (about Rs 2,400–4,500), or a pre-booked XTSY transfer at a fixed rate.</li>
             <li><strong>Last practical departure:</strong> shared taxis thin out after 5 PM; private cabs run later but the drive is unlit.</li>
           </ul>
           <p className="mt-3 text-foreground/90">
@@ -85,7 +89,7 @@ export default function HowToReachMeghalaya() {
         <section className="mb-10">
           <h2 className="text-2xl font-bold mb-4">2. Shillong Airport (SHL, Umroi) — useful but limited</h2>
           <p className="text-foreground/90">
-            Shillong has its own airport at Umroi, 30 km from the city (about 45 minutes by road). It handles small
+            Shillong has its own airport at Umroi, about 35 km from the city (about 45 minutes by road). It handles small
             ATR aircraft on a thin schedule, mainly from Kolkata and Guwahati, and services are frequently rescheduled
             in monsoon. Book it only if the timing genuinely fits — otherwise treat Guwahati as your gateway and keep
             SHL as a bonus option on the return leg.
@@ -117,11 +121,11 @@ export default function HowToReachMeghalaya() {
                 </tr>
               </thead>
               <tbody className="[&>tr]:border-t [&>tr]:border-border">
-                <tr><td className="p-3">Shared Sumo / Innova</td><td className="p-3">Rs 400–600 / seat</td><td className="p-3">3–3.5 hr</td><td className="p-3">Solo budget travellers</td></tr>
-                <tr><td className="p-3">Private cab (sedan)</td><td className="p-3">Rs 2,800–3,200</td><td className="p-3">3 hr</td><td className="p-3">Couples, late arrivals</td></tr>
-                <tr><td className="p-3">Private cab (SUV)</td><td className="p-3">Rs 3,600–4,200</td><td className="p-3">3 hr</td><td className="p-3">Groups of 3–5 with luggage</td></tr>
-                <tr><td className="p-3">Bus (MTC / private)</td><td className="p-3">Rs 250–550</td><td className="p-3">4–5 hr</td><td className="p-3">Best budget-friendly, daytime only</td></tr>
-                <tr><td className="p-3">Helicopter (MTC service)</td><td className="p-3">Rs 1,500–2,000</td><td className="p-3">~25 min</td><td className="p-3">Weather-dependent, limited seats</td></tr>
+                <tr><td className="p-3">Shared Sumo / Innova</td><td className="p-3">About Rs 400–700 / seat</td><td className="p-3">3–3.5 hr</td><td className="p-3">Solo budget travellers</td></tr>
+                <tr><td className="p-3">Private cab (sedan)</td><td className="p-3">From about Rs 2,400</td><td className="p-3">3 hr</td><td className="p-3">Couples, late arrivals</td></tr>
+                <tr><td className="p-3">Private cab (SUV)</td><td className="p-3">Up to about Rs 4,500</td><td className="p-3">3 hr</td><td className="p-3">Groups of 3–5 with luggage</td></tr>
+                <tr><td className="p-3">Bus (MTC / ASTC / private)</td><td className="p-3">About Rs 150–350</td><td className="p-3">3.5–4 hr</td><td className="p-3">Best budget-friendly, daytime only</td></tr>
+                <tr><td className="p-3">Helicopter (MTC service)</td><td className="p-3">Rs 2,200 per person</td><td className="p-3">~25 min</td><td className="p-3">Weather-dependent, limited seats</td></tr>
               </tbody>
             </table>
           </div>
@@ -137,9 +141,9 @@ export default function HowToReachMeghalaya() {
             heading out:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-foreground/90">
-            <li><Link className="text-primary underline" to="/destinations/meghalaya/dawki/dawki-umngot-river">Dawki &amp; Umngot River</Link> — 82 km, ~2.5 hr</li>
+            <li><Link className="text-primary underline" to="/destinations/meghalaya/dawki/dawki-umngot-river">Dawki &amp; Umngot River</Link> — about 80 km, ~2.5 hr</li>
             <li><Link className="text-primary underline" to="/destinations/meghalaya/cherrapunji">Cherrapunji (Sohra)</Link> — 54 km, ~1.5 hr</li>
-            <li><Link className="text-primary underline" to="/guides/meghalaya-villages">Mawlynnong &amp; Kongthong</Link> — 78–90 km, 2.5–3 hr</li>
+            <li><Link className="text-primary underline" to="/guides/meghalaya-villages">Mawlynnong &amp; Kongthong</Link> — about 60–76 km, 2.5–3 hr</li>
             <li><Link className="text-primary underline" to="/destinations/meghalaya/shillong/umiam-lake">Umiam Lake</Link> — 15 km, on the drive in from Guwahati</li>
           </ul>
         </section>
@@ -182,7 +186,7 @@ export default function HowToReachMeghalaya() {
           <div className="space-y-4">
             {howToReachFaqs.map((f) => (
               <div key={f.q} className="border-l-4 border-primary/40 pl-4">
-                <h3 className="font-semibold mb-1">{f.q}</h3>
+                <h3 className="font-semibold mb-1">{tm(f.q)}</h3>
                 <p className="text-foreground/80 text-sm leading-relaxed">{f.a}</p>
               </div>
             ))}
@@ -198,6 +202,7 @@ export default function HowToReachMeghalaya() {
             <li><Link className="underline" to="/tours/budget-trip-to-meghalaya">Budget trip to Meghalaya</Link></li>
           </ul>
         </section>
+        <NextReads />
       </main>
       <Footer />
     </div>

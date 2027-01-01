@@ -5,7 +5,7 @@ import Footer from '@/components/Footer';
 import { Helmet } from '@/lib/seo/helmet';
 import { CreditCard, XCircle, Calendar, Shield, AlertTriangle, FileText, IndianRupee, Clock, CheckCircle, Info } from 'lucide-react';
 import PageFaq from '@/components/seo/PageFaq';
-import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
+import { STAY_TIMES_TEXT, BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, FULL_PAYMENT_LIMIT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 
 /**
  * Pricing and Cancellation Policies page for XTSY
@@ -80,7 +80,8 @@ export const PricingCancellationPolicy: React.FC = () => {
               <h3 className="text-xl font-medium mb-3 mt-6 text-foreground">2.3 Additional Charges</h3>
               <ul className="list-disc pl-6 space-y-2">
                 <li><strong>Extra Guest:</strong> Charges apply for guests beyond room capacity</li>
-                <li><strong>Early Check-in / Late Check-out:</strong> Subject to availability and charges</li>
+                <li><strong>Early Check-in:</strong> Not guaranteed; ask the desk before you arrive</li>
+                <li><strong>Extending past Check-out:</strong> {STAY_TIMES_TEXT.extension} {STAY_TIMES_TEXT.nightly}</li>
                 <li><strong>Damage/Loss:</strong> Guests are liable for damages to property</li>
                 <li><strong>Cleaning Fee:</strong> May apply for excessive cleaning requirements</li>
               </ul>
@@ -167,7 +168,7 @@ export const PricingCancellationPolicy: React.FC = () => {
             <section>
               <h2 className="text-2xl font-semibold mb-4 text-foreground flex items-center gap-2">
                 <Shield className="h-6 w-6 text-blue-500" />
-                6. Property-Initiated Changes (XTSY)
+                6. Property-Initiated Changes (XTSY™)
               </h2>
               
               <div className="bg-blue-500/10 border border-blue-500/30 rounded-lg p-5">
@@ -251,6 +252,7 @@ export const PricingCancellationPolicy: React.FC = () => {
                 <li><strong>Net Banking:</strong> All major Indian banks</li>
                 <li><strong>Wallets:</strong> Paytm Wallet, PhonePe Wallet</li>
                 <li><strong>EMI:</strong> Available on select cards (subject to bank terms)</li>
+                <li><strong>Pluxee (formerly Sodexo):</strong> accepted for room and TAB Bistro bills on direct bookings only, not on bookings or orders made through online travel agents, Zomato or Swiggy</li>
               </ul>
               <p className="mt-4 text-foreground/80">
                 All payments are processed through RBI-compliant, PCI-DSS certified payment gateways.

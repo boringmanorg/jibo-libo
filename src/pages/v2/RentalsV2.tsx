@@ -1,10 +1,11 @@
 /**
  * /tours/xtsy-rentals — car & bike rentals from Shillong. Fleet and rates: src/data/rentalFleet.ts.
  */
+import { tm } from '@/lib/tm';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { useState } from 'react';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
-import { IMG } from '@/data/v2Images';
 import { inr } from '@/components/v2/pricing';
 import { PageShell, PageHero, Btn, Section, H2, FeatureCards, FaqList } from '@/components/v2/blocks';
 import { Photo, PhotoCaption, waLink } from '@/components/v2/primitives';
@@ -20,14 +21,15 @@ import { BIKES, CARS, CAR_FROM, BIKE_FROM, SCOOTY_RATE, type Vehicle } from '@/d
 import { RENTAL_TERMS, RENTAL_PICKUP_POINTS } from '@/data/rentalTerms';
 
 const FAQS = [
-  { q: 'What documents are required for renting?', a: 'Valid driving license, government ID proof (Aadhaar/Passport), and a security deposit. For bikes, a motorcycle endorsement on your license is required.' },
+  { q: 'What documents are required for renting?', a: 'Valid driving license, government ID proof (Aadhaar/Passport) and, if the front desk asks, a refundable ₹5,000 security deposit. It depends on your group size; small groups of 6 to 8 usually do not pay one. For bikes, a motorcycle endorsement on your license is required.' },
   { q: 'What is the fuel policy?', a: "Vehicles are provided with a full tank. Please return with a full tank or we'll charge ₹150/litre above market price." },
   { q: 'Is a driver available?', a: 'Yes! We provide experienced local drivers at ₹800-1200/day extra depending on the vehicle. They know all the scenic routes and hidden spots.' },
   { q: 'Where can I use the rental?', a: 'Rental coverage is Assam and Meghalaya, including Guwahati and Shillong. Confirm your pickup point, route and interstate permissions with the desk before booking.' },
-  { q: 'What is the cancellation policy?', a: 'The booking amount is non-refundable — there is no free cancellation. You can change the pickup date once, subject to availability. No refund for no-shows. The security deposit is refunded when the vehicle is returned.' },
+  { q: 'What is the cancellation policy?', a: 'The booking amount is non-refundable — there is no free cancellation. You can change the pickup date once, subject to availability. No refund for no-shows. If you paid a security deposit, it is refunded when the vehicle is returned.' },
   { q: 'Where do I pick up and drop the vehicle?', a: `${RENTAL_TERMS.pickup} ${RENTAL_TERMS.otherAreas}` },
   { q: 'Is there a kilometre limit?', a: `No. There is no kilometre limit on any vehicle; fuel is extra.` },
   { q: 'Who owns the vehicles?', a: RENTAL_TERMS.supplier },
+  { q: 'Who can rent a vehicle?', a: RENTAL_TERMS.driverAge },
   { q: 'Who pays for damage?', a: `${RENTAL_TERMS.damage} Check the vehicle with the desk at pickup and note any existing marks.` },
   { q: 'Is there a minimum rental period?', a: 'Minimum rental is 1 day (24 hours). Weekly and monthly discounts available - contact us for special rates.' },
 ];
@@ -87,7 +89,7 @@ export default function RentalsV2() {
           title="XTSY Rentals — Assam & Meghalaya."
           text={`Self-drive cars from ${inr(CAR_FROM)} a day with no kilometre limit (petrol; Innova Crysta diesel), Royal Enfields from ${inr(BIKE_FROM)}, a TVS NTorq scooty in Shillong at ${inr(SCOOTY_RATE.day)} a day (${inr(SCOOTY_RATE.twoDays)} for 2 days), a 17-seat Force Urbania and 12-, 17- and 25-seat non-AC travellers on enquiry, and a caravan from ${inr(18000)}. Free pickup and drop at ${RENTAL_PICKUP_POINTS}; Shillong, Silchar and other areas are charged. 24/7 roadside support, driver on request. Damage during the rental is borne by the guest.`}
           actions={<><Btn to="#fleet">See the fleet</Btn><Btn to={waLink('Hi XTSY! I want to rent a vehicle. Dates: …', 'xtsy-rentals')} kind="outline-light">Ask on WhatsApp</Btn></>}
-          media={<figure className="m-0 flex flex-col gap-1.5"><Photo src={IMG.royalEnfield} alt="Royal Enfield Himalayan (India)" eager tone="night" className="aspect-[628/520] rounded-[32px]" /><PhotoCaption src={IMG.royalEnfield} /></figure>}
+          media={<PageCover captionColor="text-white/80" />}
         />
 
         <Section id="fleet">
@@ -110,7 +112,7 @@ export default function RentalsV2() {
                 )}
                 {v.badge && <span className="absolute right-5 top-5 z-10 rounded-full bg-xt-blush px-3 py-1 text-[12px] font-extrabold text-xt-crimson-dark">{v.badge}</span>}
                 <span className="text-[13px] font-extrabold uppercase tracking-wider text-xt-mute">{v.tag}</span>
-                <h3 className="m-0 text-[24px] font-extrabold leading-tight">{v.name}</h3>
+                <h3 className="m-0 text-[24px] font-extrabold leading-tight">{tm(v.name)}</h3>
                 <div className="flex flex-wrap gap-1.5">{v.specs.map((s) => <span key={s} className="rounded-full bg-xt-sand px-3 py-1 text-[13px] font-bold">{s}</span>)}</div>
                 <div className="mt-auto flex flex-wrap items-center justify-between gap-3 pt-3">
                   {v.price ? (

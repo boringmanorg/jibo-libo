@@ -9,6 +9,7 @@
  *   - <NotFound> page already uses Header/Footer directly; this is the
  *     emergency net for cases where even NotFound fails to mount.
  */
+import { tm } from '@/lib/tm';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -66,7 +67,7 @@ const SafeShell = ({ variant = 'error', title, message, onRetry, compact = false
               <span className="text-3xl font-bold text-primary">{copy.badge}</span>
             )}
           </div>
-          <h1 className="text-3xl md:text-4xl font-semibold text-foreground mb-3">{heading}</h1>
+          <h1 className="text-3xl md:text-4xl font-semibold text-foreground mb-3">{tm(heading)}</h1>
           <p className="text-muted-foreground mb-8 leading-relaxed">{body}</p>
 
           {!compact && (

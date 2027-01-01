@@ -1,5 +1,8 @@
+import { tm } from '@/lib/tm';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { NextReads } from '@/components/v2/NextReads';
 import { Link } from '@/lib/router-compat';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Bus, Car, Users, ShieldCheck, ExternalLink } from 'lucide-react';
@@ -38,10 +41,7 @@ export default function GuwahatiToShillongTransport() {
           <h1 className="max-w-4xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">Guwahati to Shillong by taxi, bus or car: road planning guide</h1>
           <p className="mt-5 max-w-3xl text-lg leading-8 text-muted-foreground">Choose an arrival transfer, build a realistic onward route and know what to check before you travel. Practical planning, with official sources—not a live road report.</p>
           <p className="mt-4 text-sm text-muted-foreground">Prepared by {BRAND.brand} · Sources reviewed <time dateTime={TRANSPORT_REFERENCE.reviewedIso}>{TRANSPORT_REFERENCE.reviewed}</time></p>
-          <figure className="my-7">
-            <img src={image?.src ?? IMG.umiam} srcSet={image?.srcSet} sizes="(max-width: 1024px) 100vw, 960px" alt="Umiam Lake in Meghalaya" width={image?.w ?? 1280} height={image?.h ?? 853} decoding="async" fetchPriority="high" className="aspect-[16/9] w-full rounded-lg object-cover sm:aspect-[21/9]" />
-            <figcaption className="mt-2 text-sm text-muted-foreground">Umiam Lake · An optional stop when your arrival time and onward plans allow.<PhotoCaption src={image?.src ?? IMG.umiam} className="mt-1" /></figcaption>
-          </figure>
+          <PageCover figureClassName="my-7" className="aspect-[16/9] sm:aspect-[21/9]" />
         </header>
 
         <section className="border-y border-border py-7" aria-labelledby="quick-answer">
@@ -49,6 +49,10 @@ export default function GuwahatiToShillongTransport() {
           <p className={paragraphClass}>Meghalaya Tourism identifies Guwahati Airport and Guwahati Railway Station as gateways for Shillong, with onward travel by taxi, shared cab or bus. Its airport-to-Shillong estimate is about three hours, but the pickup and final address matter: a city-centre stop is not the same as reaching New Shillong Township. Confirm the full journey, not just the intercity leg. The XTSY desk can arrange a car with a driver, or a self-drive car with free pickup at Guwahati Airport or Railway Station; <Link to="/tours/xtsy-rentals" className={textLinkClass}>see the vehicles</Link> and ask for a quote on WhatsApp.</p>
           <SourceLink id="arrival" />
         </section>
+          <figure className="my-7">
+            <img src={image?.src ?? IMG.umiam} srcSet={image?.srcSet} sizes="(max-width: 1024px) 100vw, 960px" alt="Umiam Lake in Meghalaya" width={image?.w ?? 1280} height={image?.h ?? 853} decoding="async" loading="lazy" className="aspect-[16/9] w-full rounded-lg object-cover sm:aspect-[21/9]" />
+            <figcaption className="mt-2 text-sm text-muted-foreground">Umiam Lake · An optional stop when your arrival time and onward plans allow.<PhotoCaption src={image?.src ?? IMG.umiam} className="mt-1" /></figcaption>
+          </figure>
         <nav aria-label="On this page" className="flex flex-wrap gap-x-6 gap-y-1 border-b border-border py-4">
           {[['arrival', 'Arrival options'], ['routes', 'Onward routes'], ['weather', 'Rain & safety'], ['checklist', 'Transfer checklist'], ['sources', 'Sources & scope']].map(([id, label]) => <a key={id} href={`#${id}`} className="inline-flex min-h-12 items-center text-sm font-semibold text-primary underline underline-offset-4">{label}</a>)}
         </nav>
@@ -59,7 +63,7 @@ export default function GuwahatiToShillongTransport() {
           <p className={`mt-4 ${paragraphClass}`}>Shillong Airport at Umroi is another gateway, but Meghalaya Tourism describes its flights as limited. Check your airline's current schedule and plan the airport-to-accommodation leg separately. Do not assume an intercity road transfer, airport transfer and sightseeing vehicle are interchangeable bookings. For a broader arrival overview, see <Link to="/travel-guide/how-to-reach-meghalaya" className={textLinkClass}>how to reach Meghalaya</Link>.</p>
           <SourceLink id="arrival" />
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
-            {choices.map(({ title, icon: Icon, fit, check }) => <article key={title} className="rounded-lg border border-border p-5"><Icon className="mb-3 h-6 w-6 text-primary" aria-hidden /><h3 className="text-xl font-semibold">{title}</h3><p className="mt-2 text-sm font-medium text-primary">{fit}</p><p className="mt-3 text-sm leading-7 text-muted-foreground">{check}</p></article>)}
+            {choices.map(({ title, icon: Icon, fit, check }) => <article key={title} className="rounded-lg border border-border p-5"><Icon className="mb-3 h-6 w-6 text-primary" aria-hidden /><h3 className="text-xl font-semibold">{tm(title)}</h3><p className="mt-2 text-sm font-medium text-primary">{fit}</p><p className="mt-3 text-sm leading-7 text-muted-foreground">{check}</p></article>)}
           </div>
           <p className={`mt-5 ${paragraphClass}`}>This reference does not publish a current fare table or fixed departure schedule: those were not established by the official sources checked. Request a dated quote from the operator. Compare the total, including terminal transfers and the final accommodation drop-off, before choosing.</p>
         </section>
@@ -126,6 +130,7 @@ export default function GuwahatiToShillongTransport() {
           <p className="my-4 max-w-3xl text-base leading-8 text-muted-foreground">If New Shillong and the available room types fit your needs, share your dates with the desk. An enquiry does not confirm availability or a transfer; confirm those details before travelling.</p>
           <Button asChild className="min-h-12 h-auto whitespace-normal px-6 py-3"><Link to={BOOKING_URL}>Enquire about a New Shillong stay<ArrowRight aria-hidden /></Link></Button>
         </section>
+        <NextReads />
       </main>
       <Footer />
     </div>

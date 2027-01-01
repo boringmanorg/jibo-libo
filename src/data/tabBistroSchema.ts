@@ -1,6 +1,8 @@
-import { menuSections } from "./tabBistroMenu";
+import { menuSections, type Serving } from "./tabBistroMenu";
+import { TAB_BISTRO_GOOGLE, TAB_BISTRO_INSTAGRAM } from "./tabBistroLinks";
 import { BISTRO_COVER } from "./bistroCover";
 import { BISTRO_BREAKFAST, BISTRO_EVENING } from "./tabBistroHours";
+import { PAYMENT_ACCEPTED } from './pluxee';
 
 /**
  * Structured-data helpers for TAB Bistro by XTSY.
@@ -14,14 +16,13 @@ export const TAB_BISTRO_IMAGE = new URL(BISTRO_COVER, TAB_BISTRO_URL).href;
 export const TAB_BISTRO_PHONE = "+918837317070";
 export const TAB_BISTRO_OPENS = BISTRO_BREAKFAST.opens;
 export const TAB_BISTRO_CLOSES = BISTRO_EVENING.closes;
-export const TAB_BISTRO_INSTAGRAM = "https://www.instagram.com/xtsy.one";
-export const TAB_BISTRO_GOOGLE = "https://g.page/tabbistrobyxtsy";
+export { TAB_BISTRO_GOOGLE, TAB_BISTRO_INSTAGRAM };
 export const TAB_BISTRO_SAME_AS = [TAB_BISTRO_INSTAGRAM, TAB_BISTRO_GOOGLE];
 
 // Only cuisines the kitchen actually serves. Checked against tabBistroMenu.ts:
 // there is no Thai, no Khasi/Northeast cooking (a deliberate decision, so as not
-// to compete with local eateries) and no fish, so "Seafood" overstated four prawn
-// dishes. Google publishes this list, so an aspirational entry is a false claim.
+// to compete with local eateries), no fish and no prawns. Google publishes this
+// list, so an aspirational entry is a false claim.
 export const TAB_BISTRO_CUISINES = [
   "North Indian",
   "Tandoor",
@@ -29,29 +30,38 @@ export const TAB_BISTRO_CUISINES = [
   "Biryani",
   "South Indian",
   "Pasta",
+  "Sandwiches",
   "Cafe",
   "Breakfast",
 ];
 
-// "₹39" -> 39 ; "₹249/299/369" -> 249 ; "₹29/39" -> 29
+// "₹340" -> 340
 function parsePrice(raw: string): number | null {
-  const cleaned = raw.replace(/[^0-9/]/g, "");
-  const first = cleaned.split("/")[0];
-  const n = parseInt(first, 10);
+  const n = parseInt(raw.replace(/[^0-9]/g, ""), 10);
   return Number.isFinite(n) && n > 0 ? n : null;
 }
+
+/** Google's Menu markup reads suitableForDiet; only the items the menu marks veg carry it. */
+const VEG_DIET = "https://schema.org/VegetarianDiet";
+const SERVED: Record<Serving, string> = {
+  morning: `Served at breakfast, ${BISTRO_BREAKFAST.label}.`,
+  "all-day": `Served ${BISTRO_BREAKFAST.label} and ${BISTRO_EVENING.label}.`,
+  evening: `Served in the evening, ${BISTRO_EVENING.label}.`,
+};
 
 /** schema.org Menu built from the live menu data. */
 export function buildMenuSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Menu",
+    "@id": `${TAB_BISTRO_URL}#menu`,
     name: `${TAB_BISTRO_NAME} Menu`,
-    url: TAB_BISTRO_URL,
+    url: `${TAB_BISTRO_URL}#menu`,
     inLanguage: "en-IN",
     hasMenuSection: menuSections.map((section) => ({
       "@type": "MenuSection",
       name: section.label,
+      description: [SERVED[section.serving], section.note].filter(Boolean).join(" "),
       hasMenuSection: section.categories.map((cat) => ({
         "@type": "MenuSection",
         name: cat.title,
@@ -60,6 +70,7 @@ export function buildMenuSchema() {
           return {
             "@type": "MenuItem",
             name: item.name,
+            ...(item.diet === "veg" ? { suitableForDiet: VEG_DIET } : {}),
             ...(price
               ? {
                   offers: {
@@ -91,13 +102,14 @@ export function buildRestaurantSchema(opts: {
     name: TAB_BISTRO_NAME,
     image: TAB_BISTRO_IMAGE,
     description:
-      "Multi-cuisine forest dining restaurant in Shillong serving North Indian, tandoor, Indo-Chinese, biryani, South Indian and pasta. Breakfast, café, wedding catering, bulk & corporate orders.",
+      "Multi-cuisine forest dining restaurant in Shillong serving breakfast, sandwiches, South Indian, North Indian, biryani, Indo-Chinese, tandoori and pasta. Café, wedding catering, bulk & corporate orders.",
     url: TAB_BISTRO_URL,
     telephone: TAB_BISTRO_PHONE,
     sameAs: TAB_BISTRO_SAME_AS,
     servesCuisine: TAB_BISTRO_CUISINES,
     priceRange: "₹₹",
     acceptsReservations: "True",
+    paymentAccepted: PAYMENT_ACCEPTED,
     address: {
       "@type": "PostalAddress",
       streetAddress: "Mawdiangdiang Road, New Shillong Township",

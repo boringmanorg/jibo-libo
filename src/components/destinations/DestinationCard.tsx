@@ -1,3 +1,6 @@
+import { PhotoRow } from '@/components/v2/PhotoRow';
+import { hasRealPhotos } from '@/data/realPhotoPaths';
+import { tm } from '@/lib/tm';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
 import { MapPin, ArrowRight } from 'lucide-react';
@@ -10,10 +13,10 @@ interface DestinationCardProps {
 }
 
 const DestinationCard = ({ destination, className = '' }: DestinationCardProps) => {
-
+  const path = destinationPath(destination.slug);
   return (
     <Link
-      to={destinationPath(destination.slug)}
+      to={path}
       className={`group block rounded-xl overflow-hidden bg-card border border-border hover:border-primary/30 transition-all duration-300 hover:shadow-lg ${className}`}
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-muted">
@@ -29,9 +32,10 @@ const DestinationCard = ({ destination, className = '' }: DestinationCardProps) 
         </span>
       </div>
 
+      {hasRealPhotos(path) && <PhotoRow peek={path} className="px-4" />}
       <div className="p-4">
         <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors line-clamp-1">
-          {destination.name}
+          {tm(destination.name)}
         </h3>
         <div className="flex items-center gap-1.5 mt-1 text-sm text-muted-foreground">
           <MapPin className="h-3.5 w-3.5" />

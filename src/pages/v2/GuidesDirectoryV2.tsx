@@ -2,6 +2,7 @@
  * /guides — every live Shillong, Meghalaya and Northeast guide on one crawlable page,
  * grouped by topic. Linked from the footer so no guide is more than two clicks from home.
  */
+import { tm } from '@/lib/tm';
 import { guidePath } from '@/lib/guidePath';
 import { Link } from '@/lib/router-compat';
 import { getRouteApi } from '@tanstack/react-router';
@@ -13,8 +14,8 @@ import { Button } from '@/components/ui/button';
 // The directory arrives from the route loader (server function); no guide data is bundled.
 const route = getRouteApi('/(guides)/guides/');
 import { PageShell, PageHero, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { guideTopicPhoto, guideTopicBackup } from '@/data/guideTopicPhotos';
-import { TravelCardPhoto } from '@/components/v2/TravelCardPhoto';
+import { TOPIC_PHOTOS, TOPIC_SIZES } from '@/data/topicPhotos';
+import { CardPhoto } from '@/components/v2/CoverPhoto';
 
 const idOf = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -37,26 +38,20 @@ export default function GuidesDirectoryV2() {
       />
       <section aria-label="Guide topics" className={`${PAD} bg-xt-paper py-8`}>
         <ul className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
-          {groups.map((g, i) => {
-            const photo = guideTopicPhoto(g.label);
-            const fallback = guideTopicBackup(photo);
-            return (
+          {groups.map((g, i) => (
             <li key={g.label}>
-              <a href={`#${idOf(g.label)}`} onClick={() => setTopic('')} className="group relative block aspect-[4/3] overflow-hidden rounded-3xl bg-xt-sand">
-                <TravelCardPhoto src={photo.src} alt={photo.alt} caption={photo.caption}
-                  fallbackSrc={fallback.src} fallbackAlt={fallback.alt} fallbackCaption={fallback.caption}
-                  className="h-full w-full transition-transform duration-500 group-hover:scale-105"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+              <a href={`#${idOf(g.label)}`} onClick={() => setTopic('')} className="xt-lift group flex h-full flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-crimson">
+                <CardPhoto photo={TOPIC_PHOTOS[g.label] ?? null} className="aspect-[4/3]"
+                  sizes={TOPIC_SIZES}
                   // The first card is the largest thing on a phone's first screen: fetch it at once.
                   eager={i === 0} />
-                <span className="absolute inset-x-0 top-0 flex items-start justify-between gap-2 bg-gradient-to-b from-xt-ink/85 to-transparent p-5 text-xt-paper">
-                  <span className="text-[20px] font-extrabold leading-tight">{g.label}</span>
-                  <span className="rounded-full bg-xt-paper/90 px-3 py-1 text-[13px] font-extrabold text-xt-ink">{g.pages.length}</span>
+                <span className="flex items-center justify-between gap-2 px-5 py-4">
+                  <span className="text-[18px] font-extrabold leading-tight">{g.label}</span>
+                  <span className="rounded-full bg-xt-sand px-3 py-1 text-[13px] font-extrabold text-xt-ink">{g.pages.length}</span>
                 </span>
               </a>
             </li>
-            );
-          })}
+          ))}
         </ul>
       </section>
       <div className={`${PAD} grid gap-4 border-y border-xt-line bg-xt-paper py-6 md:grid-cols-[1fr_240px]`}>
@@ -87,7 +82,7 @@ export default function GuidesDirectoryV2() {
         {shown.map((g) => (
           <section key={g.label} id={idOf(g.label)} aria-labelledby={`h-${idOf(g.label)}`} className="scroll-mt-24">
             <div className="mb-5 flex flex-wrap items-baseline justify-between gap-3 border-b border-xt-line pb-3">
-              <h2 id={`h-${idOf(g.label)}`} className="m-0 text-[26px] font-extrabold text-xt-ink sm:text-[32px]">{g.label}</h2>
+              <h2 id={`h-${idOf(g.label)}`} className="m-0 text-[26px] font-extrabold text-xt-ink sm:text-[32px]">{tm(g.label)}</h2>
               {g.hub && <Link to={g.hub} className="text-[15px] font-extrabold text-xt-crimson hover:underline">Start here →</Link>}
             </div>
             <ul className="m-0 grid list-none gap-x-8 gap-y-0 p-0 md:grid-cols-2">

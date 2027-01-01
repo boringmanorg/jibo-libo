@@ -2,6 +2,7 @@
  * Shared lead form for groups, weddings, rentals and expeditions.
  * Saves to tour_enquiries (admin is notified); falls back to WhatsApp.
  */
+import { tm } from '@/lib/tm';
 import { useState, type FormEvent, type ReactNode } from 'react';
 import { toast } from 'sonner';
 import { createTourEnquiry } from '@/services/tourBookingService';
@@ -69,7 +70,7 @@ export function EnquiryForm({
 
   return (
     <form id={id} onSubmit={submit} className="xt-reveal grid scroll-mt-28 gap-4 rounded-[28px] bg-white p-7 text-xt-ink sm:grid-cols-2 sm:p-10">
-      <h2 className="xt-display m-0 text-[40px] leading-none sm:col-span-2 sm:text-[48px]">{title}</h2>
+      <h2 className="xt-display m-0 text-[40px] leading-none sm:col-span-2 sm:text-[48px]">{tm(title)}</h2>
       {done ? (
         <p className="m-0 text-[16px] font-bold sm:col-span-2">Thanks, {f.name.split(' ')[0] || 'friend'}! Your enquiry is in. We’ll reply on WhatsApp with a quote.</p>
       ) : (

@@ -61,12 +61,18 @@ export function newAnalyticsSessionId(): string {
   );
 }
 
-/** Adds the token for realtime pings; other endpoints are sent unchanged. */
+/** Endpoints whose writes need proof of session ownership, and which may return that proof. */
+export const SESSION_PROOF_ENDPOINTS: ReadonlySet<string> = new Set([
+  "realtime",
+  "pageview",
+]);
+
+/** Adds the token for realtime pings and page views; other endpoints are sent unchanged. */
 export function withSessionToken(
   endpoint: string,
   data: Record<string, unknown>,
 ): Record<string, unknown> {
-  if (endpoint !== "realtime") return data;
+  if (!SESSION_PROOF_ENDPOINTS.has(endpoint)) return data;
   const proof = readSessionToken(data.sessionId);
   return proof ? { ...data, sessionToken: proof } : data;
 }

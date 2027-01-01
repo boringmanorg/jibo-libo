@@ -30,13 +30,13 @@ const HostelNearMe = memo(() => {
     name: 'XTSY Travellers Hostel — New Shillong Township',
     alternateName: ['XTSY Hostel Shillong', 'XTSY New Shillong Township'],
     description:
-      'Backpacker hostel on Mawdiangdiang Road, New Shillong Township, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University — dorm beds from ₹450, 4.7★ from 261 Google reviews.',
+      'Backpacker hostel on Mawdiangdiang Road, New Shillong Township, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University — dorm beds from ₹450, 4.7★ from 267 Google reviews.',
     url: 'https://xtsy.one/hostel-near-me',
     telephone: '+918837317070',
     email: 'booking@xtsy.one',
     priceRange: priceRange(),
     currenciesAccepted: 'INR',
-    paymentAccepted: 'Cash, UPI, Credit Card, Debit Card, Net Banking',
+    paymentAccepted: 'Cash, UPI, Credit Card, Debit Card, Net Banking, Pluxee (formerly Sodexo) cards on direct bills',
     image: [
       'https://storage.googleapis.com/gpt-engineer-file-uploads/1WJsBBRRZpg9MH8fICqqeJ2sC6q1/social-images/social-1765259372136-with_padding.png',
     ],
@@ -59,8 +59,8 @@ const HostelNearMe = memo(() => {
       {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59',
+        opens: '09:00',
+        closes: '23:30',
       },
     ],
     checkinTime: '12:00',
@@ -68,13 +68,12 @@ const HostelNearMe = memo(() => {
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.7',
-      reviewCount: '261',
+      reviewCount: '267',
       bestRating: '5',
     },
     amenityFeature: [
       { '@type': 'LocationFeatureSpecification', name: 'Free WiFi', value: true },
-      { '@type': 'LocationFeatureSpecification', name: '24/7 Reception', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Luggage Storage', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Reception, 9 AM to 11:30 PM', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Female-only Dorm', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Locker Storage', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'CCTV Security', value: true },
@@ -112,7 +111,7 @@ const HostelNearMe = memo(() => {
     },
     {
       q: 'Which is the closest hostel to Guwahati airport (GAU)?',
-      a: 'From GAU, XTSY Shillong is the closest verified backpacker hostel with a direct pickup service — 124 km, ~3 hours via NH6. Pre-book a shared cab (₹700/seat) or private sedan (₹3,500) at the time of booking.',
+      a: 'From GAU, XTSY Travellers Hostel in New Shillong offers a pickup service; the drive is about 3–3.5 hours via NH6. Pre-book a shared cab (₹700/seat) or private sedan (₹3,500) at the time of booking.',
     },
     {
       q: 'Is XTSY near Police Bazar?',
@@ -124,7 +123,7 @@ const HostelNearMe = memo(() => {
     },
     {
       q: 'Are there other hostels near me in Shillong worth comparing?',
-      a: 'Shillong has ~6 verified hostels. XTSY is NEITA 2025-nominated, rated 4.7★ from 261 Google reviews and sits in quiet New Shillong Township. See all XTSY stays on /stays or the guide at /stays/best-hostel-in-shillong.',
+      a: 'Shillong has ~6 verified hostels. XTSY is NEITA 2025-nominated, rated 4.7★ from 267 Google reviews and sits in quiet New Shillong Township. See all XTSY stays on /stays or the guide at /stays/best-hostel-in-shillong.',
     },
     {
       q: 'Can I walk-in without booking online?',
@@ -148,7 +147,7 @@ const HostelNearMe = memo(() => {
       <Helmet>
         <meta
           name="description"
-          content="Looking for a hostel near you in Shillong? XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM Shillong — dorm beds from ₹450, rated 4.7★ from 261 Google reviews."
+          content="Looking for a hostel near you in Shillong? XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM Shillong — dorm beds from ₹450, rated 4.7★ from 267 Google reviews."
         />
         <meta
           name="keywords"
@@ -175,7 +174,7 @@ const HostelNearMe = memo(() => {
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-6 md:mx-0">
               XTSY Travellers Hostel is on <strong>Mawdiangdiang Road, New Shillong Township</strong>, near
               NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University —
-              a quiet, green base with TAB Bistro on site. Dorm beds from <strong>₹450</strong>, 4.7★ from 261 Google reviews.
+              a quiet, green base with TAB Bistro on site. Dorm beds from <strong>₹450</strong>, 4.7★ from 267 Google reviews.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:justify-start">
               <Button size="lg" asChild>
@@ -198,7 +197,7 @@ const HostelNearMe = memo(() => {
             </div>
             <div className="mt-6 flex items-center justify-center gap-2 text-sm md:justify-start text-muted-foreground">
               <Star className="h-4 w-4 fill-yellow-500 text-yellow-500" />
-              <span>4.7 / 5 · 261 Google reviews</span>
+              <span>4.7 / 5 · 267 Google reviews</span>
             </div>
             </HeroSplit>
           </div>
@@ -207,7 +206,7 @@ const HostelNearMe = memo(() => {
         {/* Nearby distances */}
         <section className="py-14 px-4">
           <div className="container mx-auto max-w-5xl">
-            <h2 className="text-3xl font-bold mb-2">What's near XTSY</h2>
+            <h2 className="text-3xl font-bold mb-2">What's near XTSY™</h2>
             <p className="text-muted-foreground mb-8">
               XTSY is in New Shillong Township, not central Shillong. These are the landmarks around us,
               and how to reach the places most travellers ask about.
@@ -236,17 +235,18 @@ const HostelNearMe = memo(() => {
         <section className="py-14 px-4 bg-muted/30">
           <div className="container mx-auto max-w-5xl">
             <h2 className="text-3xl font-bold mb-6">
-              Why travellers choose XTSY in New Shillong Township
+              Why travellers choose XTSY™ in New Shillong Township
             </h2>
             <div className="grid gap-6 md:grid-cols-2 text-muted-foreground">
               <div>
                 <h3 className="text-lg font-semibold text-foreground mb-2">
-                  <Clock className="inline h-5 w-5 mr-1 text-primary" /> Late arrivals from Guwahati
+                  <Clock className="inline h-5 w-5 mr-1 text-primary" /> Evening arrivals from Guwahati
                 </h3>
                 <p>
                   Most travellers land at GAU by evening and reach Shillong after dark. Share your
                   arrival time with the XTSY desk and we can arrange the transfer straight to
-                  Mawdiangdiang Road, so you are not hunting for a cab at night.
+                  Mawdiangdiang Road, so you are not hunting for a cab at night. The gate closes at
+                  11:30 PM, so plan to reach us before then.
                 </p>
               </div>
               <div>
@@ -272,7 +272,7 @@ const HostelNearMe = memo(() => {
                   <Shield className="inline h-5 w-5 mr-1 text-primary" /> Solo & female safety
                 </h3>
                 <p>
-                  Female-only dorm, CCTV in common areas and a staffed desk at XTSY. The desk can book
+                  Female-only dorm (currently sold out), CCTV in common areas and a staffed desk at XTSY. The desk can book
                   trusted cabs whenever you head into town.
                 </p>
               </div>
@@ -299,7 +299,7 @@ const HostelNearMe = memo(() => {
               </Link>
               <Link to="/stays/female-travellers" className="rounded-xl border p-5 hover:border-primary transition">
                 <div className="font-semibold mb-1">Female Travellers</div>
-                <div className="text-sm text-muted-foreground">Female-only dorm + safety guide.</div>
+                <div className="text-sm text-muted-foreground">Female-only dorm (currently sold out) + safety guide.</div>
               </Link>
               <Link to="/stays/experience-by-xtsy" className="rounded-xl border p-5 hover:border-primary transition">
                 <div className="font-semibold mb-1">Experience by XTSY</div>

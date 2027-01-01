@@ -1,4 +1,5 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { tm } from '@/lib/tm';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -17,11 +18,11 @@ const CATEGORY_GROUPS: {
   blurb: string;
   icon: typeof Waves;
 }[] = [
-  { category: 'waterfall', title: 'Waterfalls', blurb: 'From Nohkalikai to Krang Suri — the tallest and bluest falls in India.', icon: Waves },
+  { category: 'waterfall', title: 'Waterfalls', blurb: 'From Nohkalikai to Krang Suri — plunge falls, river pools and turquoise water.', icon: Waves },
   { category: 'village', title: 'Villages & Root Bridges', blurb: "Asia's cleanest village and the living-root bridges of Nongriat.", icon: Home },
   { category: 'lake', title: 'Lakes', blurb: 'Umiam (Barapani) and serene reservoirs framed by pine forest.', icon: Droplets },
   { category: 'cave', title: 'Caves', blurb: 'Mawsmai, Arwah and the longest cave systems in the subcontinent.', icon: Mountain },
-  { category: 'viewpoint', title: 'Viewpoints & Peaks', blurb: 'Laitlum canyons, Shillong Peak and sunrise over the clouds.', icon: Eye },
+  { category: 'viewpoint', title: 'Viewpoints & Peaks', blurb: 'Laitlum canyons, Shillong Peak for the view over the city.', icon: Eye },
   { category: 'river', title: 'Rivers', blurb: "Boat over the glass-clear Umngot at Dawki and Shnongpdeng.", icon: Trees },
 ];
 
@@ -94,7 +95,7 @@ const PlacesToVisitMeghalaya = () => {
           </h1>
           <p className="mt-4 max-w-3xl text-muted-foreground leading-relaxed">
             Meghalaya packs more natural wonders per kilometre than almost anywhere in India —
-            the world&apos;s tallest plunge waterfalls, living root bridges grown over centuries,
+            India&apos;s tallest plunge waterfall, living root bridges grown over centuries,
             glass-clear rivers and cloud-wrapped viewpoints. Here are the best places to visit,
             grouped by type, with a link to a full guide for each. Base yourself in Shillong and
             most are a comfortable day trip away.
@@ -145,12 +146,14 @@ const PlacesToVisitMeghalaya = () => {
             slugs={['dawki-umngot-river', 'double-decker-living-root-bridge', 'nohkalikai-falls', 'mawlynnong-village']}
           />
 
-          <section className="mt-12">
+          <RoutePhoto className="mt-12" />
+
+        <section className="mt-12">
             <h2 className="text-2xl font-bold text-foreground">Frequently Asked Questions</h2>
             <div className="mt-4 space-y-4">
               {FAQS.map((f) => (
                 <div key={f.q} className="rounded-xl border border-border p-5">
-                  <h3 className="font-semibold text-foreground">{f.q}</h3>
+                  <h3 className="font-semibold text-foreground">{tm(f.q)}</h3>
                   <p className="mt-2 text-muted-foreground">{f.a}</p>
                 </div>
               ))}

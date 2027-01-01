@@ -1,6 +1,8 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { tm } from '@/lib/tm';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { NextReads } from '@/components/v2/NextReads';
 import { Link } from "@/lib/router-compat";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -33,11 +35,13 @@ export default function MeghalayaForInternationalTourists() {
           <h2 className="text-xl font-bold mb-2">Quick answer</h2>
           <p className="text-foreground/90 leading-relaxed">
             International tourists need only a valid <strong>Indian e-Visa</strong> to visit Meghalaya — there is
-            <strong> no Inner Line Permit</strong>. Fly into <strong>Guwahati (GAU)</strong>, transfer 100 km by road
+            <strong> no Inner Line Permit</strong>. Fly into <strong>Guwahati (GAU)</strong>, transfer about 128 km by road
             (3–3.5 hours) to Shillong, and have your accommodation file the routine Form C registration. English is
             widely spoken and Meghalaya is one of India's safest states for solo travellers.
           </p>
         </section>
+
+        <RoutePhoto className="mb-10" />
 
         <section className="mb-10">
           <h2 className="text-2xl font-bold mb-4">1. Indian e-Visa basics</h2>
@@ -132,12 +136,12 @@ export default function MeghalayaForInternationalTourists() {
             <Card className="p-5">
               <Car className="w-5 h-5 text-primary mb-2" />
               <h3 className="font-semibold mb-1">Shared Sumo</h3>
-              <p className="text-sm text-muted-foreground">Rs 400–600 per seat from Paltan Bazaar · departs until roughly 5 PM.</p>
+              <p className="text-sm text-muted-foreground">About Rs 400–700 per seat from Paltan Bazaar · departs until roughly 5 PM.</p>
             </Card>
             <Card className="p-5">
               <Car className="w-5 h-5 text-primary mb-2" />
               <h3 className="font-semibold mb-1">Bus</h3>
-              <p className="text-sm text-muted-foreground">Rs 250–550 from Guwahati ISBT · 4–5 hrs · best budget-friendly option.</p>
+              <p className="text-sm text-muted-foreground">About Rs 150–350 from Guwahati · 3.5–4 hrs · best budget-friendly option.</p>
             </Card>
           </div>
           <p className="text-sm text-muted-foreground mt-3">
@@ -163,7 +167,7 @@ export default function MeghalayaForInternationalTourists() {
           <div className="space-y-4">
             {internationalFaqs.map((f) => (
               <div key={f.q} className="border-l-4 border-primary/40 pl-4">
-                <h3 className="font-semibold mb-1">{f.q}</h3>
+                <h3 className="font-semibold mb-1">{tm(f.q)}</h3>
                 <p className="text-foreground/80 text-sm leading-relaxed">{f.a}</p>
               </div>
             ))}
@@ -179,6 +183,7 @@ export default function MeghalayaForInternationalTourists() {
             <li><Link className="underline" to="/tours/meghalaya-tour-packages">Meghalaya tour packages</Link></li>
           </ul>
         </section>
+        <NextReads />
       </main>
       <Footer />
     </div>

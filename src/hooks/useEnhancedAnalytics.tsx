@@ -9,7 +9,7 @@ import {
   cleanAnalyticsUrl 
 } from '@/utils/analyticsFilters';
 import { deferUntilIdle } from '@/utils/deferUntilIdle';
-import { newAnalyticsSessionId, rememberSessionToken, withSessionToken } from '@/lib/analyticsSessionToken';
+import { newAnalyticsSessionId, rememberSessionToken, withSessionToken, SESSION_PROOF_ENDPOINTS } from '@/lib/analyticsSessionToken';
 
 // Check if this is a Lovable admin session - skip all tracking if so
 let isAdminSession: boolean | null = null;
@@ -125,7 +125,7 @@ const sendAnalytics = async (endpoint: string, data: Record<string, unknown>) =>
     const { data: res } = await (await getSupabase()).functions.invoke('track-analytics', {
       body: { endpoint, data: withSessionToken(endpoint, data) },
     });
-    if (endpoint === 'realtime') rememberSessionToken(data.sessionId, res);
+    if (SESSION_PROOF_ENDPOINTS.has(endpoint)) rememberSessionToken(data.sessionId, res);
   } catch (error) {
     console.error('[Analytics] Failed to send:', error);
   }

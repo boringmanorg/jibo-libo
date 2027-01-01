@@ -617,32 +617,40 @@ serve(async (req) => {
       // SECURITY: Re-validate financial values server-side. Never trust client-supplied
       // ratePerNight/subtotal/gstAmount/totalAmount. We:
       //   1. Look up the booked room in the `room_types` table by name.
-      //   2. If a matching row exists, require the client `ratePerNight` to match `base_price` exactly.
+      //   2. Require a matching row, and require the client `ratePerNight` to match its `base_price`.
       //   3. Recompute subtotal, gstAmount, and totalAmount from validated rate × quantity × nights
       //      and the canonical GST rate for the room kind (5% for private rooms, 0% for dorm beds).
-      try {
-        // Extract a primary room name from the joined string e.g. "1× King Double Room, 2× 4-bed Dorm"
-        const primaryRoomName = String(data.roomName || '').split(',')[0].replace(/^\s*\d+\s*[×x]\s*/i, '').trim();
-        if (primaryRoomName) {
-          const { data: rt } = await supabase
-            .from('room_types')
-            .select('name, base_price')
-            .ilike('name', primaryRoomName)
-            .maybeSingle();
-          if (rt && typeof rt.base_price === 'number' && rt.base_price > 0) {
-            // Allow off-by-one rounding only.
-            if (Math.abs(rt.base_price - data.ratePerNight) > 1) {
-              console.warn('[generate-invoice] price mismatch — code: PV002');
-              return new Response(
-                JSON.stringify({ success: false, error: 'Pricing has been updated. Please refresh and try again.' }),
-                { status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' } },
-              );
-            }
-          }
-        }
-      } catch (e) {
-        console.warn('[generate-invoice] room_types lookup failed (non-fatal):', e);
+      // Fails closed: an unknown room, a room without a stored rate or a failed lookup is rejected,
+      // so a made-up room name can never carry a self-chosen price into a booking or invoice.
+      const rejectPricing = (message: string) => new Response(
+        JSON.stringify({ success: false, error: message }),
+        { status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' } },
+      );
+      // Extract a primary room name from the joined string e.g. "1× King Double Room, 2× 4-bed Dorm"
+      const primaryRoomName = String(data.roomName || '').split(',')[0].replace(/^\s*\d+\s*[×x]\s*/i, '').trim();
+      if (!primaryRoomName) return rejectPricing('Room not recognised. Please refresh and try again.');
+      const { data: rt, error: rtError } = await supabase
+        .from('room_types')
+        .select('name, base_price')
+        // Exact, case-insensitive name match: wildcard characters are escaped.
+        .ilike('name', primaryRoomName.replace(/[\\%_]/g, '\\$&'))
+        .maybeSingle();
+      if (rtError) {
+        console.warn('[generate-invoice] room lookup failed — code: PV001');
+        return rejectPricing('Pricing could not be confirmed. Please try again.');
       }
+      const storedRate = Number(rt?.base_price);
+      if (!rt || !Number.isFinite(storedRate) || storedRate <= 0) {
+        console.warn('[generate-invoice] unknown room — code: PV003');
+        return rejectPricing('Room not recognised. Please refresh and try again.');
+      }
+      // Allow off-by-one rounding only.
+      if (Math.abs(storedRate - data.ratePerNight) > 1) {
+        console.warn('[generate-invoice] price mismatch — code: PV002');
+        return rejectPricing('Pricing has been updated. Please refresh and try again.');
+      }
+      // The stored rate, never the caller's figure, is what gets billed.
+      data.ratePerNight = storedRate;
 
       // Canonical GST rate by room kind (matches client logic).
       const canonicalGstRate = String(data.roomType || '').toLowerCase() === 'dorm' ? 0 : 0.05;
@@ -783,47 +791,37 @@ serve(async (req) => {
       const callerUserId = claimsData.claims.sub as string | undefined;
       const callerEmail = (claimsData.claims.email as string | undefined)?.toLowerCase();
 
-      // Get existing invoice (service-role read so we can check ownership)
+      // Ownership is decided BEFORE the invoice is looked up, and a caller who is not allowed gets the
+      // same answer as for an invoice that does not exist, so booking IDs cannot be probed.
+      // Email-based ownership is intentionally NOT accepted (recycled emails / stale JWT claims
+      // would otherwise grant cross-account access to PII).
+      void callerEmail;
+      const notFound = () => new Response(JSON.stringify({ success: false, error: 'Invoice not found' }), {
+        status: 404,
+        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      });
+      if (!callerUserId || typeof bookingId !== 'string' || !bookingId) return notFound();
+
+      const { data: isAdmin } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'admin' });
+      const { data: isStaff } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'staff' });
+      let authorized = Boolean(isAdmin || isStaff);
+      if (!authorized) {
+        const { data: bookingRow } = await supabase
+          .from('bookings')
+          .select('user_id')
+          .eq('booking_id', bookingId)
+          .maybeSingle();
+        authorized = Boolean(bookingRow?.user_id && bookingRow.user_id === callerUserId);
+      }
+      if (!authorized) return notFound();
+
       const { data: invoice, error } = await supabase
         .from('booking_invoices')
         .select('*')
         .eq('booking_id', bookingId)
         .single();
 
-      if (error || !invoice) {
-        return new Response(JSON.stringify({ success: false, error: 'Invoice not found' }), {
-          status: 404,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-        });
-      }
-
-      // Ownership check: caller must be the booking's user or an admin/staff role.
-      // Email-based ownership is intentionally NOT accepted (recycled emails / stale JWT claims
-      // would otherwise grant cross-account access to PII).
-      void callerEmail;
-      let authorized = false;
-      if (!authorized && callerUserId) {
-        const { data: bookingRow } = await supabase
-          .from('bookings')
-          .select('user_id')
-          .eq('booking_id', bookingId)
-          .maybeSingle();
-        if (bookingRow?.user_id && bookingRow.user_id === callerUserId) {
-          authorized = true;
-        }
-      }
-      if (!authorized && callerUserId) {
-        const { data: isAdmin } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'admin' });
-        const { data: isStaff } = await supabase.rpc('has_role', { _user_id: callerUserId, _role: 'staff' });
-        if (isAdmin || isStaff) authorized = true;
-      }
-
-      if (!authorized) {
-        return new Response(JSON.stringify({ success: false, error: 'Forbidden' }), {
-          status: 403,
-          headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-        });
-      }
+      if (error || !invoice) return notFound();
 
       // Regenerate HTML if not stored
       if (!invoice.html_content) {

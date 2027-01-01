@@ -327,11 +327,22 @@ Deno.serve(async (req) => {
     let issuedProof: string | null = null;
     switch (endpoint) {
       case 'pageview': {
+        // Security: a page view is recorded only for a session the caller can prove it owns.
+        // Whoever first creates a session gets a signed token back; later page views for that
+        // session need the token, so a guessed or leaked session id cannot receive false visits.
+        const pageviewSid = data.sessionId;
+        if (!isValidSessionId(pageviewSid)) break;
+        const pageviewSecret = Deno.env.get('ANALYTICS_SESSION_SECRET') || supabaseServiceKey;
+
         const { data: existingSession } = await supabase
           .from('analytics_sessions')
           .select('id, page_views')
-          .eq('session_id', data.sessionId)
-          .single();
+          .eq('session_id', pageviewSid)
+          .maybeSingle();
+
+        if (existingSession && !(await verifySessionToken(pageviewSecret, pageviewSid, data.sessionToken))) {
+          break;
+        }
 
         if (!existingSession) {
           await supabase.from('analytics_sessions').insert({
@@ -381,6 +392,7 @@ Deno.serve(async (req) => {
               console.warn('[Analytics] Geo heatmap update failed - code: GH001');
             }
           }
+          issuedProof = await signSessionToken(pageviewSecret, pageviewSid);
         } // Existing sessions are never modified from caller-supplied session ids.
 
         await supabase.from('analytics_pageviews').insert({
@@ -500,20 +512,8 @@ Deno.serve(async (req) => {
           }
         }
 
-        const { error: cleanupError } = await supabase.rpc('cleanup_stale_realtime_visitors');
-        if (cleanupError) {
-          // Fallback cleanup - no internal details exposed
-          console.warn('[Analytics] Realtime cleanup fallback triggered - code: RC001');
-
-          const { error: fallbackError } = await supabase
-            .from('analytics_realtime')
-            .delete()
-            .lt('last_seen_at', new Date(Date.now() - 5 * 60 * 1000).toISOString());
-
-          if (fallbackError) {
-            console.warn('[Analytics] Fallback cleanup failed - code: RC002');
-          }
-        }
+        // Stale rows are not removed from this public endpoint: readers already ignore rows
+        // older than five minutes, and the signed-in admin dashboard clears them.
 
         break;
       }

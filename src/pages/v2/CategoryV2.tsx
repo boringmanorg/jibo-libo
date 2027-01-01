@@ -1,3 +1,5 @@
+import { tm } from '@/lib/tm';
+import { PageCover } from '@/components/v2/RouteHeroCard';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link, useLocation } from '@/lib/router-compat';
 import NotFound from '@/pages/NotFound';
@@ -49,7 +51,7 @@ const CategoryV2 = () => {
     },
     {
       q: `Can I cover Meghalaya's top ${lcName} on a tour package?`,
-      a: `Yes. XTSY's curated Meghalaya tour packages bundle transport, a local guide and the best ${lcName}, waterfalls, living root bridges and viewpoints into a single trip — booking direct saves up to 30% versus marketplace prices.`,
+      a: `Yes. XTSY plans private Meghalaya tours that cover the best ${lcName}, waterfalls, living root bridges and viewpoints, with your stays and a car with driver included. Tell the desk your dates for a quote.`,
     },
     ...(category.extraFaqs ?? []),
   ];
@@ -127,7 +129,7 @@ const CategoryV2 = () => {
           title={<>Best {category.name} in Meghalaya</>}
           text={category.description}
           actions={<><Btn to="#list">See all {destinations.length}</Btn><Btn to="/tours/meghalaya-tour-packages" kind="outline-light">Tour packages</Btn></>}
-          media={<Photo src={hero} alt={destinations[0]?.name ?? category.name} eager tone="pine" className="aspect-[628/480] rounded-[32px]" />}
+          media={<PageCover captionColor="text-white/80" />}
         />
 
         <section className={`${PAD} py-10`}>
@@ -156,7 +158,7 @@ const CategoryV2 = () => {
           <section className={`${PAD} grid gap-8 pb-16 lg:grid-cols-2`}>
             {category.seoContent.map(({ heading, body }) => (
               <article key={heading} className="xt-reveal flex flex-col gap-3 rounded-3xl bg-white p-8">
-                <h2 className="xt-display m-0 text-[34px] leading-none">{heading}</h2>
+                <h2 className="xt-display m-0 text-[34px] leading-none">{tm(heading)}</h2>
                 <p className="m-0 text-[16px] leading-relaxed text-xt-mute">{body}</p>
               </article>
             ))}
@@ -168,7 +170,7 @@ const CategoryV2 = () => {
           <div className="flex flex-col gap-3 lg:col-span-8">
             {faqs.map(({ q, a }) => (
               <div key={q} className="xt-reveal rounded-[18px] bg-white p-6">
-                <h3 className="m-0 text-[17px] font-extrabold">{q}</h3>
+                <h3 className="m-0 text-[17px] font-extrabold">{tm(q)}</h3>
                 <p className="m-0 mt-2 text-[15px] leading-relaxed text-xt-mute">{a}</p>
               </div>
             ))}

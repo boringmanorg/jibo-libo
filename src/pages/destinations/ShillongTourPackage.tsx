@@ -1,4 +1,7 @@
+import { tm } from '@/lib/tm';
+import { PACKAGE_TERMS, priceLine } from '@/data/meghalayaRates';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -16,8 +19,8 @@ const ShillongTourPackage = () => {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Shillong Tour Package 2026 — 3 Days from ₹7,999 | XTSY</title>
-        <meta name="description" content="Explore Shillong with a 3-day curated tour package. Umiam Lake, Shillong Peak, Elephant Falls, Laitlum Canyons. Stay at XTSY Hostel. Starting ₹7,999." />
+        <title>Shillong Tour Package 2026 — 3 Days with Stay and Cab | XTSY</title>
+        <meta name="description" content="Explore Shillong with a 3-day curated tour package. Umiam Lake, Shillong Peak, Elephant Falls, Laitlum Canyons. Stay at XTSY Hostel." />
         <meta name="keywords" content="Shillong tour package, Shillong trip, things to do in Shillong, Shillong hostel, weekend trip Shillong" />
         <link rel="canonical" href="https://xtsy.one/shillong-tour-package" />
       </Helmet>
@@ -43,13 +46,13 @@ const ShillongTourPackage = () => {
             <div className="mt-4 space-y-4">
               {[
                 { day: 'Day 1', title: 'Arrival & Shillong Sightseeing', desc: 'Check in at XTSY → Umiam Lake viewpoint → Ward\'s Lake → Police Bazaar → Dinner at TAB Bistro' },
-                { day: 'Day 2', title: 'Waterfalls & Canyons', desc: 'Elephant Falls → Shillong Peak (sunrise) → Laitlum Canyons → Mawphlang Sacred Forest → Bonfire at XTSY' },
+                { day: 'Day 2', title: 'Waterfalls & Canyons', desc: 'Elephant Falls → Shillong Peak (from 9 AM) → Laitlum Canyons → Mawphlang Sacred Forest → Bonfire at XTSY' },
                 { day: 'Day 3', title: 'Hidden Gems & Departure', desc: 'Sweet Falls → Spread Eagle Falls → Local Khasi market → Departure' },
               ].map(item => (
                 <div key={item.day} className="flex gap-4">
                   <div className="flex-shrink-0 w-16 font-bold text-primary text-sm">{item.day}</div>
                   <div>
-                    <h3 className="font-semibold text-foreground">{item.title}</h3>
+                    <h3 className="font-semibold text-foreground">{tm(item.title)}</h3>
                     <p className="text-sm text-muted-foreground">{item.desc}</p>
                   </div>
                 </div>
@@ -62,9 +65,11 @@ const ShillongTourPackage = () => {
             {nearShillong.map(d => <DestinationCard key={d.slug} destination={d} />)}
           </div>
 
-          <section className="mt-12 bg-primary/10 rounded-2xl p-8 text-center">
-            <h2 className="text-2xl font-bold text-foreground">Book Shillong Tour — Starting ₹7,999</h2>
-            <p className="mt-2 text-muted-foreground">Includes stay at XTSY, breakfast, guided tours, and transfers.</p>
+          <RealPhotos className="mt-10" max={3} places={['Umiam', 'Elephant Falls', 'Laitlum']} />
+
+        <section className="mt-12 bg-primary/10 rounded-2xl p-8 text-center">
+            <h2 className="text-2xl font-bold text-foreground">Book the 3-day Shillong tour</h2>
+            <p className="mt-2 text-muted-foreground">{priceLine('3d')}. Includes your stay, a private 5-seater car with driver, and pickup and drop in Guwahati. {PACKAGE_TERMS}</p>
             <button
               type="button"
               onClick={() => openWhatsApp("Hi, I'm interested in the Shillong tour package.")}

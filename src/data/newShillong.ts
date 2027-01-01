@@ -124,7 +124,7 @@ export const NS_PLACES: NSPlace[] = [
   {
     id: 'airport', name: 'Shillong Airport (Umroi)', short: 'Shillong Airport', kind: 'transport', locality: 'Umroi, Ri Bhoi',
     status: 'open', roadKm: 42,
-    facts: ['Shillong Airport is at Umroi, about 30 km from Shillong city centre, with a 1,829 m runway.', 'Flights include Alliance Air, IndiGo and SpiceJet; Guwahati (GAU) has far more flights.'],
+    facts: ['Shillong Airport is at Umroi, about 35 km from Shillong city centre, with a 1,829 m runway.', 'Flights include Alliance Air, IndiGo and SpiceJet; Guwahati (GAU) has far more flights.'],
     sources: [{ label: 'Shillong Airport (Wikipedia)', url: 'https://en.wikipedia.org/wiki/Shillong_Airport' }],
   },
 ];
@@ -165,7 +165,7 @@ function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: s
     quickAnswer: `XTSY Travellers Hostel is ${away(p)}. Dorm beds from ${dorm()} and the King Room at ${king()} a night, with TAB Bistro on site and pay-at-hotel booking.`,
     sections: [
       { heading: `About ${p.name}`, content: p.facts.length ? p.facts.join(' ') : `${p.name} is ${fmtKm(p.roadKm!)} by road from XTSY Travellers Hostel.`, listItems: [] },
-      { heading: 'Staying at XTSY', content: `XTSY Travellers Hostel is XTSY's own stay, on Mawdiangdiang Road in New Shillong Township.`, listItems: [
+      { heading: 'Staying at XTSY', content: `XTSY Travellers Hostel, a direct XTSY franchise, is on Mawdiangdiang Road in New Shillong Township.`, listItems: [
         `Distance: ${away(p)}`,
         `Dorm beds from ${dorm()} a night, including a women-only dorm`,
         `King Room with Mountain View: ${king()} a night`,
@@ -181,7 +181,7 @@ function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: s
       ...extraFaq,
     ],
     keywords: [`hostel near ${p.short.toLowerCase()}`, `stay near ${p.short.toLowerCase()}`, `rooms near ${p.short.toLowerCase()}`, 'new shillong township stay'],
-    relatedSlugs: related(slug),
+    relatedSlugs: related(slug, p.id === 'neigrihms' ? ['neigrihms-medical-travel-assistance', 'neigrihms-opd-timings-and-departments'] : []),
     ctaText: 'Check rooms and book', ctaLink: BOOKING_URL,
   };
 }
@@ -193,7 +193,7 @@ function restaurantPage(slug: string, p: NSPlace): Page {
     metaDescription: `TAB Bistro by XTSY is ${away(p)}. Breakfast and dinner daily, lunch by pre-order; tandoor, biryani and Indo-Chinese.`,
     h1: `Restaurant near ${p.name}: TAB Bistro by XTSY`,
     intro: `TAB Bistro by XTSY is at XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, ${away(p)} (${p.locality}). ${BISTRO_HOURS_SENTENCE}`,
-    quickAnswer: `TAB Bistro by XTSY is ${away(p)}. ${BISTRO_HOURS_SENTENCE} It serves tandoor, dum biryani and Indo-Chinese, and leaves local dishes to local kitchens.`,
+    quickAnswer: `TAB Bistro by XTSY is ${away(p)}. ${BISTRO_HOURS_SENTENCE} It serves tandoor, biryani and Indo-Chinese, and leaves local dishes to local kitchens.`,
     sections: [
       { heading: 'Hours', content: BISTRO_HOURS_SENTENCE, listItems: [] },
       { heading: `About ${p.name}`, content: p.facts.join(' '), listItems: [] },
@@ -246,7 +246,7 @@ function roomsPage(p: NSPlace): Page {
       { question: 'Can I stay for a week or a month?', answer: 'Yes. The workation plans at XTSY include breakfast from the TAB Bistro menu, stable business internet and daily housekeeping.' },
     ],
     keywords: [`private room near ${p.short.toLowerCase()}`, `rooms near ${p.short.toLowerCase()}`, `family room near ${p.short.toLowerCase()}`, `stay near ${p.short.toLowerCase()}`, `accommodation near ${p.short.toLowerCase()}`],
-    relatedSlugs: related(slug, [p.id === 'airport' ? 'hostel-near-shillong-airport' : '']).filter(Boolean),
+    relatedSlugs: related(slug, p.id === 'neigrihms' ? ['neigrihms-medical-travel-assistance', 'neigrihms-opd-timings-and-departments', 'neigrihms-international-patients'] : [p.id === 'airport' ? 'hostel-near-shillong-airport' : '']).filter(Boolean),
     ctaText: 'Check rooms and book', ctaLink: BOOKING_URL,
   };
 }
@@ -271,7 +271,7 @@ export const NEW_SHILLONG_PAGES: Page[] = [
       { heading: 'Distances from XTSY by road', content: 'Road distances from XTSY Travellers Hostel on Mawdiangdiang Road; allow extra time in traffic and rain.', listItems: [
         ...NS_PLACES.filter((p) => p.roadKm).sort((a, b) => a.roadKm! - b.roadKm!).map((p) => `${p.name}: ${fmtKm(p.roadKm!)}`),
       ] },
-      { heading: 'Where to stay and eat', content: `XTSY Travellers Hostel is XTSY's own stay here: dorm beds from ${dorm()}, the King Room at ${king()} and the Experience by XTSY glass suite. TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE} For stays elsewhere, the XTSY desk can help find a hotel through its accommodation network.`, listItems: [] },
+      { heading: 'Where to stay and eat', content: `XTSY Travellers Hostel has dorm beds from ${dorm()}, the King Room at ${king()} and the Experience by XTSY glass suite. TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE} For stays elsewhere, the XTSY desk can help find a hotel through its accommodation network.`, listItems: [] },
       { heading: 'Sources', content: `New Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS and NEIAH official sites. Road distances confirmed by XTSY. Checked ${NS_CHECKED}.`, listItems: [] },
     ],
     faqs: [

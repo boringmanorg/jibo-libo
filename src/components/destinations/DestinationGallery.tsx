@@ -1,6 +1,6 @@
 import { useState, useEffect, useMemo } from 'react';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react';
-import { useValidatedImages } from '@/hooks/useValidatedImages';
+import { ResponsiveImg } from '@/components/ResponsiveImg';
 
 interface GalleryImage {
   src: string;
@@ -11,11 +11,14 @@ interface DestinationGalleryProps {
   images: GalleryImage[];
   destinationName: string;
   className?: string;
+  /** The gallery opens the page: load its first photo straight away. */
+  eagerFirst?: boolean;
 }
 
-const DestinationGallery = ({ images, destinationName, className = '' }: DestinationGalleryProps) => {
-  const { validImages, loading } = useValidatedImages(images);
-  const displayImages = loading ? images : validImages;
+const DestinationGallery = ({ images, destinationName, className = '', eagerFirst = false }: DestinationGalleryProps) => {
+  // A photo that fails to load is dropped when it fails; nothing is downloaded just to check it.
+  const [failed, setFailed] = useState<ReadonlySet<string>>(new Set());
+  const displayImages = images.filter((i) => !failed.has(i.src));
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const openLightbox = (index: number) => setLightboxIndex(index);
@@ -30,7 +33,7 @@ const DestinationGallery = ({ images, destinationName, className = '' }: Destina
     }
   };
 
-  // Emit the supplied images in server HTML immediately; remove broken URLs after hydration.
+  // Emit the supplied images in server HTML immediately; a broken URL is removed if it fails to load.
   // This keeps destination/gallery imagery discoverable to crawlers without trusting bad CDN links forever.
   // Determine grid columns based on image count
   const gridClass = useMemo(() => {
@@ -52,10 +55,14 @@ const DestinationGallery = ({ images, destinationName, className = '' }: Destina
             className="relative aspect-[4/3] rounded-lg overflow-hidden cursor-pointer group"
             onClick={() => openLightbox(index)}
           >
-            <img
+            <ResponsiveImg
               src={image.src}
               alt={image.alt}
-              loading="lazy"
+              // Rows after the first wait until they are near the screen.
+              loading={eagerFirst && index === 0 ? 'eager' : 'lazy'}
+              fetchPriority={eagerFirst && index === 0 ? 'high' : undefined}
+              sizes={displayImages.length === 1 ? '(max-width: 1024px) 100vw, 60vw' : displayImages.length === 2 ? '(max-width: 1024px) 50vw, 30vw' : '(max-width: 768px) 50vw, 33vw'}
+              onError={() => setFailed((f) => new Set(f).add(image.src))}
               className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
             />
             <figcaption className="sr-only">{image.alt}</figcaption>

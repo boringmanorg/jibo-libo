@@ -49,7 +49,7 @@ const NE_PAGES: Page[] = [
       ] },
       { heading: 'Christmas at XTSY, New Shillong Township', content: 'XTSY Travellers Hostel marks its second anniversary this Christmas. The property is about 12 km from Police Bazar, so it is quiet at night while the city centre is a cab ride away.', listItems: [
         'Bonfire every night for in-house guests, open till late',
-        'TAB Bistro on site: dinner 5–11 PM (last order 10:30 PM)',
+        'TAB Bistro on site: dinner 4:30–11 PM (last order 10:30 PM)',
         'Private parties on the property can be arranged and can run late into the night',
         'Dorms, private rooms and Experience by XTSY; book direct or on WhatsApp',
       ] },

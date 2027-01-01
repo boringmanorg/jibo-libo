@@ -442,6 +442,55 @@
       "when": 1796203851798,
       "tag": "0062_freeze_saved_console_availability",
       "breakpoints": true
+    },
+    {
+      "idx": 63,
+      "version": "7",
+      "when": 1797927688886,
+      "tag": "0063_lock_visitor_housekeeping_and_booking_lookup",
+      "breakpoints": true
+    },
+    {
+      "idx": 64,
+      "version": "7",
+      "when": 1798137246850,
+      "tag": "0064_remove_automatic_front_desk_role_on_signup",
+      "breakpoints": true
+    },
+    {
+      "idx": 65,
+      "version": "7",
+      "when": 1798139735637,
+      "tag": "0065_tighten_inventory_reads_and_booking_transitions",
+      "breakpoints": true
+    },
+    {
+      "idx": 66,
+      "version": "7",
+      "when": 1798143477777,
+      "tag": "0066_tighten_public_availability_and_tour_pricing_reads",
+      "breakpoints": true
+    },
+    {
+      "idx": 67,
+      "version": "7",
+      "when": 1798220693170,
+      "tag": "0067_close_selected_role_cleanup_and_attribution_gaps",
+      "breakpoints": true
+    },
+    {
+      "idx": 68,
+      "version": "7",
+      "when": 1798445441943,
+      "tag": "0068_stamp_public_timestamps_and_lock_invoice_pricing",
+      "breakpoints": true
+    },
+    {
+      "idx": 69,
+      "version": "7",
+      "when": 1798534101106,
+      "tag": "0069_block_cancelled_settlement_cap_invoice_total_and_check_inviter",
+      "breakpoints": true
     }
   ]
 }

@@ -7,6 +7,8 @@
  * dynamically: on the first (server-rendered) load they run on the server only and the result is
  * embedded in the HTML; on in-app navigation the browser fetches this chunk on demand.
  */
+import { coverKey, coverPreload } from '@/data/photoLibrary';
+import { GUIDE_COVER_SIZES } from '@/components/v2/CoverPhoto';
 import type { RouteHeadInput } from '@/lib/seo-head';
 import { programmaticModel, schemaFor, isThinSEOPage, guideDirectory, CATEGORY_LABELS, townOf, goesBeyondShillong, SEO_CONTENT_UPDATED } from './programmaticSeo';
 import { getRelatedPages, getPagesByCategory } from '@/data/seoPages';
@@ -23,6 +25,9 @@ import { travel, pointOfHub, pointOfPlace, type Point } from '@/lib/travel/routi
 import { heroPhotoFits } from '@/data/heroPhotoFit';
 import { placePhotoFor } from '@/data/placePhotos';
 import { GUWAHATI_TEZPUR } from '@/data/guwahatiTezpurReference';
+import { HUB_SLUG, hubForNow, isDiscoverySlug } from '@/data/indiaDiscovery';
+import { isGlobalDiscoverySlug } from '@/data/globalDiscovery';
+import { isMedicalTravelSlug } from '@/data/medicalTravel';
 
 export interface GuideTransit {
   placeId: string;
@@ -61,6 +66,10 @@ export type ProgrammaticPayload =
       model: NonNullable<ReturnType<typeof programmaticModel>>;
       /** False when the page's fallback photo shows another place or subject: no photo is shown. */
       showHero: boolean;
+      /** The real photo on the cover (src/data/photoLibrary.ts), or null when the subject has none. */
+      coverPhoto: string | null;
+      /** An all-India discovery page (src/data/indiaDiscovery.ts). */
+      discovery: boolean;
       label: string;
       town: string | null;
       beyond: boolean;
@@ -99,10 +108,22 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
       showHero = true;
     }
   }
+  // Patient pages show no scenery or hostel stand-in for the hospital (23 Dec 2026).
+  if (isMedicalTravelSlug(page.slug)) showHero = false;
+  // All-India discovery pages (12 Dec 2026): no Meghalaya stand-in photo, the "right now" hub as the
+  // breadcrumb parent, and the hub's current month first (IST, at request time).
+  // Global discovery pages (22 Dec 2026) get the same treatment: India-wide, so no Meghalaya stand-in photo.
+  const discovery = isDiscoverySlug(page.slug) || isGlobalDiscoverySlug(page.slug);
+  if (discovery) {
+    if (page.slug !== 'weekend-getaways-from-guwahati') showHero = false;
+    model.hub = page.slug === HUB_SLUG ? '/guides' : `/guides/${HUB_SLUG}`;
+    model.page = hubForNow(model.page, new Date());
+  }
   const questions = rankedQuestionsFor(`/guides/${slug}`);
   if (questions) model.page = { ...page, faqs: questions.map(({ q, a }) => ({ question: q, answer: a })) };
   // Deeper sections/FAQs for the top guides, merged before the JSON-LD so both stay identical.
   model.page = withGuideDepth(model.page);
+  const coverPhoto = coverKey(`/guides/${page.slug}`, showHero ? hero.src : null);
   const head: RouteHeadInput = {
     path: `/guides/${CANONICAL_TWIN[page.slug] ?? page.slug}`,
     title: page.title,
@@ -113,18 +134,18 @@ export function programmaticPayload(slug: string): ProgrammaticPayload {
     noIndexFollow: model.noindex,
     image: showHero ? (hero.src.startsWith('https://') ? hero.src : `https://xtsy.one${hero.src}`) : undefined,
     ogType: page.schemaType === 'Article' || page.schemaType === 'TravelGuide' ? 'article' : 'website',
-    preloadImage: showHero ? hero.src : undefined,
-    preloadImageSrcSet: showHero ? hero.srcSet : undefined,
-    preloadImageSizes: showHero && hero.srcSet ? '(max-width: 1024px) 100vw, 40vw' : undefined,
+    ...(coverPhoto ? coverPreload(coverPhoto, GUIDE_COVER_SIZES) : {}),
     // All structured data is server-rendered so AI crawlers that don't run JS still see it.
     jsonLd: schemaFor(model.page),
   };
   return {
     status: 'ok',
     head,
+    coverPhoto,
     model,
     showHero,
-    label: CATEGORY_LABELS[page.category] ?? 'Guides',
+    discovery,
+    label: discovery ? (page.slug === HUB_SLUG ? 'Guides' : 'Where to travel in India') : CATEGORY_LABELS[page.category] ?? 'Guides',
     town: townOf(page),
     beyond: goesBeyondShillong(page),
     updated: SEO_CONTENT_UPDATED,

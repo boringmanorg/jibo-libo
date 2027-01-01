@@ -12,7 +12,7 @@
  */
 import fs from 'fs';
 import { getRoomById } from '../../src/data/roomInventory';
-import { GOOGLE_RATING, BISTRO_GOOGLE_RATING, HAPPY_GUESTS } from '../../src/data/brandFacts';
+import { GOOGLE_RATING, BISTRO_GOOGLE_RATING } from '../../src/data/brandFacts';
 
 const SITE = process.env.SITE_URL || 'http://localhost:4174';
 const OUT = process.env.OUT_DIR || 'shots/content';
@@ -96,7 +96,8 @@ function factChecks(url: string, text: string, f: Finding[]) {
   }
   for (const m of text.matchAll(/([\d,]{3,7})\+?\s*(?:happy\s+|global\s+|satisfied\s+)?(?:guests|travell?ers|backpackers|visitors)\b/gi)) {
     const v = num(m[1]);
-    if (v >= 500 && v !== HAPPY_GUESTS.count) f.push({ rule: 'guests:count', detail: `${m[1]} — "${ctx(text, m.index!)}"` });
+    // Owner, 1 Jan 2027: no guest-count claims anywhere.
+    if (v >= 500) f.push({ rule: 'guests:count', detail: `${m[1]} — "${ctx(text, m.index!)}"` });
   }
   // Location: only flag a wrong-area claim when the same sentence explicitly places
   // XTSY/our property there. General descriptions of Shillong neighbourhoods are valid.
@@ -288,7 +289,7 @@ async function main() {
   // Site-level AEO files
   const site: Record<string, unknown> = {};
   for (const p of ['/robots.txt', '/llms.txt', '/llms-full.txt']) {
-    try { const r = await fetch(SITE + p); const t = await r.text(); site[p] = { status: r.status, bytes: t.length, blocksAIBots: p === '/robots.txt' ? /User-agent:\s*(GPTBot|ClaudeBot|PerplexityBot|Google-Extended)[\s\S]*?Disallow:\s*\/\s*$/im.test(t) : undefined }; } catch (e) { site[p] = String(e); }
+    try { const r = await fetch(SITE + p); const t = await r.text(); site[p] = { status: r.status, bytes: t.length, blocksAIBots: p === '/robots.txt' ? /User-agent:\s*(OAI-SearchBot|ChatGPT-User|Claude-User|PerplexityBot|Google-Extended)\s*\nDisallow:\s*\/\s*$/im.test(t) : undefined }; } catch (e) { site[p] = String(e); }
   }
 
   const byRule: Record<string, { pages: number; examples: string[] }> = {};

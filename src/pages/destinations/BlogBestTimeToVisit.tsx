@@ -1,10 +1,12 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { tm } from '@/lib/tm';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { NextReads } from '@/components/v2/NextReads';
 import Breadcrumbs from '@/components/Breadcrumbs';
-import { Calendar, Sun, CloudRain, Leaf, Snowflake } from 'lucide-react';
+import { Sun, CloudRain, Leaf, Snowflake } from 'lucide-react';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import PageFaq from '@/components/seo/PageFaq';
 import { MEGHALAYA_MONTHS, MONTH_ORDER, BEST_TIME_FOR } from '@/data/meghalayaMonths';
@@ -42,6 +44,8 @@ const BlogBestTimeToVisit = () => (
           </dl>
         </section>
 
+        <RoutePhoto className="mt-10" />
+
         <section className="mt-10" aria-labelledby="by-month">
           <h2 id="by-month" className="text-2xl font-bold text-foreground">Meghalaya month by month</h2>
           <div className="mt-4 overflow-x-auto">
@@ -73,7 +77,7 @@ const BlogBestTimeToVisit = () => (
               <div className="flex items-center gap-3">
                 <item.icon className="h-6 w-6 text-primary" />
                 <div>
-                  <h3 className="text-lg font-bold text-foreground">{item.season}</h3>
+                  <h3 className="text-lg font-bold text-foreground">{tm(item.season)}</h3>
                   <p className="text-sm text-muted-foreground">{item.title} · {item.temp}</p>
                 </div>
               </div>
@@ -109,7 +113,8 @@ const BlogBestTimeToVisit = () => (
           </div>
         </nav>
       </div>
-    </main>
+      <NextReads />
+      </main>
     <PageFaq path="/guides/best-time-to-visit-meghalaya" />
     <Footer />
   </div>

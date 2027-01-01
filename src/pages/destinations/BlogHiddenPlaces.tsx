@@ -1,4 +1,4 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
 import Header from '@/components/Header';
@@ -32,6 +32,8 @@ const BlogHiddenPlaces = () => (
         <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {hidden.map(d => <DestinationCard key={d.slug} destination={d} />)}
         </div>
+        <RoutePhoto className="mt-12" />
+
         <section className="mt-12 bg-primary/10 rounded-2xl p-8 text-center">
           <h2 className="text-2xl font-bold text-foreground">Explore Off-the-Beaten-Path Meghalaya</h2>
           <Link to="/tours/meghalaya-tour-packages" className="mt-4 inline-block px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium">View Tour Packages</Link>

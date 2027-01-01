@@ -1,4 +1,6 @@
-import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { tm } from '@/lib/tm';
+import { XTSY_STAYS_TEXT } from '@/data/hostelPolicies';
+import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -23,7 +25,7 @@ function cityFaqs(stateSlug: string, stateName: string, cityName: string) {
     : `No Inner Line Permit is needed for ${stateName}. Carry a government photo ID; foreign nationals should carry their passport and visa.`;
   return [
     { q: `Do I need a permit to visit ${short}?`, a: permit },
-    { q: `Can XTSY plan a trip to ${short}?`, a: `Yes. XTSY's own stay is XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township. XTSY has no stay in ${short}; XTSY tours there include hotels, vehicles and guides, with one point of contact on WhatsApp (+91 88373 17070).` },
+    { q: `Can XTSY plan a trip to ${short}?`, a: `Yes. The XTSY desk plans private trips to ${short}, with your stays and a car with driver included, and one point of contact on WhatsApp (+91 88373 17070). ${XTSY_STAYS_TEXT.list}` },
     { q: `How do I plan the route to ${short} from Shillong?`, a: `Most Northeast trips start from Guwahati (the region's main airport and railhead) or Shillong. Share your dates with the XTSY desk and we'll suggest a route, travel time and where to break the journey, or compare ready-made Northeast tours.` },
   ];
 }
@@ -69,7 +71,7 @@ const CityHub = () => {
                 {nearby.map(item => (
                   <li key={item.label}>
                     <Link to={item.href} className="block h-full border border-border bg-card p-5 hover:bg-muted transition-colors">
-                      <h3 className="font-semibold mb-2">{item.label}</h3>
+                      <h3 className="font-semibold mb-2">{tm(item.label)}</h3>
                       <p className="text-sm text-muted-foreground">{item.detail}</p>
                     </Link>
                   </li>
@@ -96,7 +98,9 @@ const CityHub = () => {
             </p>
           )}
 
-          {guide && (
+          <RoutePhoto className="mt-14 max-w-3xl" />
+
+        {guide && (
             <section className="mt-14 max-w-3xl" aria-labelledby="city-guide">
               <h2 id="city-guide" className="text-2xl font-semibold mb-5">Getting there, when to go and where to stay</h2>
               <div className="flex flex-col gap-5">
@@ -108,7 +112,7 @@ const CityHub = () => {
                   ...(guide.note ? [{ h: `Good to know about ${short}`, t: guide.note }] : []),
                 ].map((x) => (
                   <div key={x.h}>
-                    <h3 className="font-semibold mb-1.5">{x.h}</h3>
+                    <h3 className="font-semibold mb-1.5">{tm(x.h)}</h3>
                     <p className="text-muted-foreground">{x.t}</p>
                   </div>
                 ))}
@@ -121,7 +125,7 @@ const CityHub = () => {
               <h2 id="city-see" className="text-2xl font-semibold mb-5">Things to see and do in {short}</h2>
               <ul className="flex flex-col gap-4 list-none p-0">
                 {guide.seeAndDo.map((x) => (
-                  <li key={x.name}><h3 className="font-semibold mb-1">{x.name}</h3><p className="text-muted-foreground m-0">{x.detail}</p></li>
+                  <li key={x.name}><h3 className="font-semibold mb-1">{tm(x.name)}</h3><p className="text-muted-foreground m-0">{x.detail}</p></li>
                 ))}
               </ul>
             </section>
@@ -132,7 +136,7 @@ const CityHub = () => {
             <div className="flex flex-col gap-5">
               {[...(guide?.faqs ?? []), ...cityFaqs(state.slug, state.name, city.name)].map((f) => (
                 <div key={f.q}>
-                  <h3 className="font-semibold mb-1.5">{f.q}</h3>
+                  <h3 className="font-semibold mb-1.5">{tm(f.q)}</h3>
                   <p className="text-muted-foreground">{f.a}</p>
                 </div>
               ))}

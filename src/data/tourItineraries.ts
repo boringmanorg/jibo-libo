@@ -12,6 +12,80 @@ export interface ItineraryDay {
 }
 
 export const tourItineraries: Record<number, ItineraryDay[]> = {
+  // ── ID 500: Tri-Nation Himalayan Motorbike Expedition (owner route, 22 Dec 2026; order may change with passes and permits) ──
+  500: [
+    { day: "Day 1", title: "Arrive in Guwahati", route: "Guwahati", activities: ["Arrive by air or rail", "Bike handover, fit check and riding briefing", "Permit documents checked by the road captain"], overnight: "Guwahati" },
+    { day: "Day 2", title: "Guwahati → Bhutan border → Tezpur", route: "Guwahati → Darranga (Samdrup Jongkhar gate) → Tezpur", activities: ["Ride to the Assam–Bhutan border at Darranga", "Border sightseeing at the Samdrup Jongkhar gate (entry into Bhutan is not part of the ride)", "Continue east to Tezpur on the Brahmaputra"], overnight: "Tezpur" },
+    { day: "Day 3", title: "Tezpur → Dirang", route: "Tezpur → Bhalukpong → Bomdila → Dirang", activities: ["Arunachal Inner Line Permit check at Bhalukpong", "Climb through Bomdila to the Dirang valley"], overnight: "Dirang" },
+    { day: "Day 4", title: "Dirang → Sela Pass → Tawang", route: "Dirang → Sela Pass (about 13,700 ft) → Jaswantgarh → Tawang", activities: ["Sela Pass and Sela Lake", "Jaswantgarh war memorial", "Arrive in Tawang; apply for the Bumla clearance"], overnight: "Tawang" },
+    { day: "Day 5", title: "Tawang", route: "Tawang", activities: ["Tawang Monastery", "Tawang War Memorial", "Rest day for the altitude"], overnight: "Tawang" },
+    { day: "Day 6", title: "Bumla Pass: India–China border", route: "Tawang → Bumla Pass (about 15,000 ft, 37 km) → Tawang", activities: ["Border sightseeing at Bumla Pass with the Army clearance", "Sangestar (Madhuri) Lake if the clearance covers it", "Back to Tawang; if Bumla is closed, sights around Tawang instead"], overnight: "Tawang" },
+    { day: "Day 7", title: "Tawang → Dirang", route: "Tawang → Sela Pass → Dirang", activities: ["Ride back over Sela", "Evening in the Dirang valley"], overnight: "Dirang" },
+    { day: "Day 8", title: "Dirang → Tezpur", route: "Dirang → Bomdila → Bhalukpong → Tezpur", activities: ["Descend to the plains of Assam"], overnight: "Tezpur" },
+    { day: "Day 9", title: "Tezpur → Jorhat", route: "Tezpur → Kaziranga → Jorhat", activities: ["Ride east along the Kaziranga highway"], overnight: "Jorhat" },
+    { day: "Day 10", title: "Jorhat → Mokokchung", route: "Jorhat → Mokokchung", activities: ["Nagaland Inner Line Permit check on entry", "Ao Naga hill town of Mokokchung"], overnight: "Mokokchung" },
+    { day: "Day 11", title: "Mokokchung → Kohima", route: "Mokokchung → Kohima", activities: ["Long hill ride to Kohima"], overnight: "Kohima" },
+    { day: "Day 12", title: "Kohima and Khonoma", route: "Kohima → Khonoma → Kohima", activities: ["Kohima War Cemetery", "Khonoma village", "Option: walk to the Dzukou Valley viewpoint if time and weather allow"], overnight: "Kohima" },
+    { day: "Day 13", title: "Kohima → Dimapur", route: "Kohima → Dimapur", activities: ["Short ride down to Dimapur", "Spare day for weather or closed passes"], overnight: "Dimapur" },
+    { day: "Day 14", title: "Dimapur → Guwahati", route: "Dimapur → Guwahati", activities: ["Ride back to Guwahati", "Bike return and goodbye"] },
+  ],
+  // ── ID 701: XTSY Solo Traveller Pass — Meghalaya (sample plan; the desk sets the final route) ──
+  701: [
+    {
+      day: "Day 1",
+      title: "Guwahati → New Shillong",
+      route: "About 3 hours by road from Guwahati airport",
+      activities: [
+        "Sample plan: your dates, pace and stops are set with the XTSY desk on WhatsApp",
+        "Pickup from Guwahati on request; stop at Umiam Lake on the way up",
+        "Check in at XTSY Travellers Hostel, New Shillong Township (dorm, female-only dorm or private room)",
+        "Meet other travellers at the evening bonfire for in-house guests"
+      ],
+      overnight: "XTSY Travellers Hostel, New Shillong"
+    },
+    {
+      day: "Day 2",
+      title: "Shillong with your local buddy",
+      route: "Shillong",
+      activities: [
+        "Ward's Lake and Police Bazar in central Shillong",
+        "Laitlum Canyons for the valley views (best on a clear afternoon)",
+        "Evening back at the hostel; TAB Bistro on site for dinner (paid separately)"
+      ],
+      overnight: "XTSY Travellers Hostel, New Shillong"
+    },
+    {
+      day: "Day 3",
+      title: "Shillong → Sohra (Cherrapunji)",
+      route: "About 54 km by road",
+      activities: [
+        "Nohkalikai Falls, India's tallest plunge waterfall",
+        "Mawsmai Cave and the Seven Sisters (Nohsngithiang) Falls viewpoint",
+        "Night in a stay from XTSY's accommodation network near Sohra"
+      ],
+      overnight: "Network stay near Sohra"
+    },
+    {
+      day: "Day 4",
+      title: "Sohra → Dawki side",
+      route: "Sohra → Mawlynnong → Dawki / Shnongpdeng",
+      activities: [
+        "Mawlynnong village on the way",
+        "The Umngot river at Dawki and Shnongpdeng, clearest from October to March",
+        "Night in a stay from XTSY's accommodation network near Dawki"
+      ],
+      overnight: "Network stay near Dawki"
+    },
+    {
+      day: "Day 5",
+      title: "Dawki → Shillong → Guwahati",
+      route: "Long road day",
+      activities: [
+        "Drive back via Shillong to Guwahati for your onward journey",
+        "Allow a full day; hill roads are slower after dark"
+      ],
+    },
+  ],
   // ── ID 202: Wilderness Survival Winter Camp (FROM PDF) ──
   202: [
     {
@@ -204,12 +278,12 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Early morning arrival, drive: 8-9 hrs via Dudhnoi–Garo Hills",
       activities: [
         "Early morning arrival at Guwahati Airport/Station (5-6 AM preferred)",
-        "XTSY pickup — packed breakfast on the road",
+        "XTSY pickup",
         "Direct drive through Dudhnoi & Garo Hills (bypassing Tura)",
         "Lunch stop near Williamnagar",
         "Scenic drive through remote Garo villages",
         "Reach Baghmara by evening",
-        "Check-in, dinner & early night — big day tomorrow"
+        "Check-in & early night — big day tomorrow"
       ],
       overnight: "Baghmara"
     },
@@ -222,10 +296,9 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Jungle trek to Wari Chora canyon",
         "Traditional wooden boat ride through the emerald canyon",
         "Explore pristine turquoise waters & photograph the gorge",
-        "Packed lunch in the wilderness",
+        "Lunch stop",
         "Return trek by early afternoon",
         "Afternoon: Quick visit to Siju Cave & Simsang River viewpoint",
-        "Farewell dinner with local Garo cuisine",
         "Rest & pack up"
       ],
       overnight: "Baghmara"
@@ -235,7 +308,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Baghmara → Guwahati / Shillong (Departure)",
       route: "Drive: 8-9 hrs to Guwahati or 7 hrs to Shillong",
       activities: [
-        "Early breakfast & checkout",
+        "Early checkout",
         "Scenic return drive through Garo Hills",
         "Lunch stop en route",
         "Drop-off at Guwahati Airport/Station OR Shillong (your choice)",
@@ -340,8 +413,9 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Shillong → Krem Chympe Cave",
       route: "Drive to Krem Chympe",
       activities: [
-        "After breakfast — drive to Krem Chympe",
-        "Cave exploration with local guide (whole day)",
+        "Very early start for Khaddum village (4-5 hrs)",
+        "Safari from Khaddum village to the halfway point, then about 30 minutes on foot",
+        "Cave visit with a local guide; life jacket included",
         "Boating inside the cave",
         "Stalactites & limestone chambers photography",
         "Torch / headlamp compulsory — moderate walking inside cave"
@@ -351,9 +425,9 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
     {
       day: "Day 3",
       title: "Jowai → Moopun Falls → Shillong",
-      route: "Drive: 1 hr to Moopun Falls",
+      route: "Drive to Moopun Falls",
       activities: [
-        "After breakfast — drive to Moopun Falls",
+        "Morning drive to Moopun Falls",
         "Short hike to viewpoints",
         "Exploring natural stone bridge",
         "Picnic & photography",
@@ -365,8 +439,8 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       day: "Day 4",
       title: "Shillong → Guwahati (Departure)",
       activities: [
-        "After breakfast — drive to Guwahati",
-        "Lunch near Nongpoh",
+        "Morning drive to Guwahati",
+        "Lunch stop near Nongpoh",
         "Optional Umiam Lake stop",
         "Drop-off at Guwahati Airport/Railway Station",
         "Trip concludes"
@@ -386,7 +460,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Nongpoh tea/snack break",
         "Shillong evening: Ward's Lake",
         "Cathedral of Mary Help of Christians",
-        "Police Bazaar (shopping & dinner)"
+        "Police Bazaar"
       ],
       overnight: "Shillong"
     },
@@ -410,22 +484,22 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Cherrapunji → Nongriat (Living Root Bridge Trek)",
       route: "Drive: Cherrapunji → Tyrna | Trek: ~3,000 steps",
       activities: [
-        "Early morning start — drive to Tyrna village",
+        "Early morning start — drive to Tyrna village and meet your guide",
         "Trek down to Nongriat (1.5-2 hrs, approx 3,000 steps)",
         "Double Decker Living Root Bridge",
         "Rainbow Falls — 800 steps ahead of Double Decker",
-        "Village walk & local Khasi home-cooked dinner",
+        "Village walk & dinner at your stay (included)",
         "No network = full digital detox",
         "Peaceful night (no network zone)"
       ],
-      overnight: "Nongriat Homestay"
+      overnight: "Nongriat"
     },
     {
       day: "Day 4",
       title: "Nongriat → Dawki → Shillong",
       activities: [
         "Sunrise at Double Decker Root Bridge",
-        "Trek back up to Tyrna",
+        "Breakfast (included), then trek back up to Tyrna with your guide",
         "Drive towards Dawki",
         "Umngot River boating (crystal-clear water)",
         "Indo-Bangladesh border view",
@@ -541,28 +615,25 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   6: [
     {
       day: "Day 1",
-      title: "Guwahati to Krang Suri",
-      route: "Drive: 5-6 hrs via Jowai",
+      title: "Shillong to Krang Suri and Jowai",
+      route: "About 3 hours to Krang Suri via Jowai",
       activities: [
-        "Pickup from Guwahati Airport/Station",
-        "Drive through Jaintia Hills",
-        "Arrival & trek to Krang Suri Waterfall",
-        "Swim in turquoise natural pools",
-        "Photography at the stunning cascade",
-        "Evening at local Jaintia homestay"
+        "Pickup in Shillong",
+        "Drive through the Jaintia Hills",
+        "Walk down to Krang Suri Falls",
+        "Swim in the turquoise pools when the water level allows",
+        "Drive back to Jowai for the night"
       ],
-      overnight: "Jaintia Hills Homestay"
+      overnight: "Jowai"
     },
     {
       day: "Day 2",
-      title: "Exploration & Departure",
+      title: "Krang Suri again, then Shillong",
       activities: [
-        "Morning revisit to Krang Suri — fewer crowds",
-        "Explore nearby caves & viewpoints",
-        "Jaintia tribal market visit",
-        "Local lunch — smoked pork & rice beer",
-        "Drive back to Guwahati",
-        "Drop-off at Airport/Railway Station"
+        "Early return to Krang Suri, before the crowds",
+        "Jowai market",
+        "Drive back to Shillong",
+        "Drop in Shillong"
       ]
     }
   ],
@@ -571,15 +642,13 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   7: [
     {
       day: "Day 1",
-      title: "Guwahati → Shillong",
-      route: "Drive: 3-4 hrs",
+      title: "Shillong",
       activities: [
-        "Pickup from Guwahati Airport/Station",
-        "En route: Umiam Lake – quick photo stop",
-        "Nongpoh – snacks / coffee break & lunch enroute",
-        "Shillong evening: Ward's Lake",
+        "Pickup in Shillong",
+        "Ward's Lake",
         "Cathedral of Mary Help of Christians",
-        "Police Bazaar (dinner + stroll)"
+        "Umiam Lake viewpoint",
+        "Evening at Police Bazaar"
       ],
       overnight: "Shillong"
     },
@@ -589,27 +658,21 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Full waterfall day — early start",
       activities: [
         "Drive to Moopun Falls (2.5-3 hrs via Khliehriat → Mutong village)",
-        "Moopun Falls — easy 5-10 min walk from parking",
-        "Exploring natural stone bridge",
-        "Picnic, photography & short hike to viewpoints",
-        "Swimming & relax time at Moopun",
+        "Moopun Falls: 5-10 min walk from the parking",
+        "Natural stone bridge and viewpoints",
         "Drive to Phe Phe Falls (1.5-2 hrs)",
         "Short trek to Phe Phe Falls (15-30 mins one way)",
-        "Swimming, boating, kayaking & photography",
-        "Nature walks around the falls",
         "Drive to Jowai (30-40 mins)"
       ],
       overnight: "Jowai"
     },
     {
       day: "Day 3",
-      title: "Jowai → Guwahati",
+      title: "Jowai → Shillong",
       activities: [
-        "Drive to Guwahati",
-        "Lunch enroute",
-        "Fancy Bazaar visit (optional)",
-        "Drop-off at Airport/Railway Station",
-        "Trip concludes"
+        "Jowai market and viewpoints",
+        "Drive back to Shillong",
+        "Drop in Shillong"
       ]
     }
   ],
@@ -618,40 +681,36 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   8: [
     {
       day: "Day 1",
-      title: "Guwahati to Krang Suri Falls",
-      route: "Drive: 5-6 hrs via Jowai",
+      title: "Shillong to Krang Suri Falls and Jowai",
+      route: "About 3 hours to Krang Suri via Jowai",
       activities: [
-        "Pickup from Guwahati Airport/Station",
-        "Drive to Jaintia Hills",
-        "Trek to Krang Suri Waterfall",
-        "Swimming in turquoise natural pools",
-        "Photography session at sunset light"
+        "Pickup in Shillong",
+        "Drive to the Jaintia Hills",
+        "Walk down to Krang Suri Falls",
+        "Swim in the turquoise pools when the water level allows",
+        "Drive back to Jowai"
       ],
-      overnight: "Jaintia Hills Homestay"
+      overnight: "Jowai"
     },
     {
       day: "Day 2",
-      title: "Moopun Falls & Hidden Cascades",
-      route: "Drive: 2-3 hrs",
+      title: "Moopun Falls",
       activities: [
-        "Trek to Moopun Falls through subtropical forest",
-        "Multi-tier waterfall swimming & rock slides",
-        "Explore hidden cascades above main falls",
-        "Packed jungle lunch",
-        "Photography at lesser-known waterfalls",
-        "Return to base"
+        "Drive to Moopun Falls via Khliehriat",
+        "Natural stone bridge and viewpoints",
+        "Time at the pools",
+        "Return to Jowai"
       ],
-      overnight: "East Khasi Hills Homestay"
+      overnight: "Jowai"
     },
     {
       day: "Day 3",
-      title: "Departure",
+      title: "Phe Phe Falls, then Shillong",
       activities: [
-        "Morning visit to a local waterfall",
-        "Village walk & Khasi breakfast",
-        "Drive back to Guwahati",
-        "Drop-off at Airport/Railway Station",
-        "Trip concludes"
+        "Drive to Phe Phe Falls (30-40 mins)",
+        "Short trek to the falls (15-30 mins one way)",
+        "Drive back to Shillong",
+        "Drop in Shillong"
       ]
     }
   ],
@@ -744,9 +803,8 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Arrival in Guwahati",
       activities: [
         "Arrive at Guwahati Airport/Station",
-        "Transfer to hotel & rest",
-        "Evening orientation & research briefing",
-        "Meet fellow expedition members & naturalist guides"
+        "Check in & rest",
+        "Evening free in the city"
       ],
       overnight: "Guwahati"
     },
@@ -756,10 +814,10 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Drive: 3-4 hrs",
       activities: [
         "Drive to Shillong via Umiam Lake",
-        "Afternoon field session at Upper Shillong sacred forests",
+        "Afternoon at Upper Shillong sacred forests",
         "Orchid & fern species identification",
         "Introduction to Meghalaya's unique Khasi biodiversity",
-        "Evening lecture: Meghalaya — a biodiversity hotspot"
+        "Evening at leisure"
       ],
       overnight: "Shillong"
     },
@@ -769,11 +827,11 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Drive: 1 hr from Shillong",
       activities: [
         "Full-day at Mawphlang Sacred Grove — 800+ year old forest",
-        "Guided walk with Khasi elder — traditional forest laws",
+        "Walk with a local forest guide and hear the traditional forest rules",
         "Moss, lichen & epiphyte documentation",
-        "Medicinal plant identification with tribal healer",
-        "Bird census — Asian Barred Owlet, Sultan Tit, Maroon Oriole",
-        "Soil sampling & ecosystem health assessment"
+        "Medicinal plants of the grove",
+        "Birdwatching along the forest edge",
+        "Time to photograph and take notes"
       ],
       overnight: "Shillong"
     },
@@ -786,8 +844,8 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Mawsmai Cave exploration — limestone ecology",
         "Nohkalikai Falls — plunge pool ecosystem study",
         "Cliff-edge flora documentation",
-        "Rainfall impact on karst landscape research",
-        "Evening data compilation"
+        "See how heavy rain has shaped the limestone",
+        "Evening at leisure"
       ],
       overnight: "Cherrapunji"
     },
@@ -797,11 +855,11 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Trek: 3,500 steps descent",
       activities: [
         "Trek to Nongriat — Double Decker Root Bridge",
-        "Root bridge bio-engineering documentation",
-        "Stream biodiversity sampling — freshwater crabs, fish",
-        "Riparian forest ecology study",
-        "Rainbow Falls microhabitat analysis",
-        "Ascent & evening species list compilation"
+        "See how the living root bridges are grown",
+        "Look for freshwater crabs and fish in the streams",
+        "Walk through the riverside forest",
+        "Rainbow Falls, if time and fitness allow",
+        "Climb back up to Tyrna"
       ],
       overnight: "Cherrapunji"
     },
@@ -811,35 +869,33 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Drive: 2.5 hrs",
       activities: [
         "Drive to Mawlynnong — Asia's cleanest village",
-        "Community-managed forest conservation model study",
-        "Butterfly transect walk — species diversity count",
-        "Visit Dawki/Umngot River — aquatic ecology observation",
-        "Water clarity analysis & fish species documentation",
-        "Indo-Bangladesh border ecosystem transition zone"
+        "How the village looks after its forest",
+        "Butterfly walk",
+        "Dawki and the Umngot River",
+        "See the riverbed and fish through clear water in season",
+        "India–Bangladesh border viewpoint"
       ],
-      overnight: "Dawki"
+      overnight: "Shnonpedeng riverside tent"
     },
     {
       day: "Day 6",
-      title: "Jaintia Hills — Cave & Wetland Ecology",
-      route: "Drive: 3 hrs from Dawki",
+      title: "Dawki to the Jaintia Hills",
+      route: "Dawki → Krang Suri → Jowai",
       activities: [
-        "Krem Mawmluh — cave fauna documentation",
-        "Underground stream sampling for cave-adapted species",
-        "Syntung wetlands — migratory bird observation",
-        "Amphibian diversity survey",
-        "Evening research synthesis session"
+        "Morning by the Umngot",
+        "Drive into the Jaintia Hills",
+        "Krang Suri Falls and its forest",
+        "Look for frogs and dragonflies near the water",
+        "Evening in Jowai"
       ],
       overnight: "Jowai"
     },
     {
       day: "Day 7",
-      title: "Research Presentation & Departure Prep",
+      title: "Jowai to Guwahati",
       activities: [
         "Morning bird watching at Jowai hills",
-        "Group research presentation & findings discussion",
-        "Conservation action plan drafting",
-        "Certificate ceremony & expedition debrief",
+        "Jowai viewpoints and market",
         "Drive to Guwahati"
       ],
       overnight: "Guwahati"
@@ -848,8 +904,8 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       day: "Day 8",
       title: "Departure",
       activities: [
-        "Transfer to Guwahati Airport/Railway Station",
-        "Expedition concludes — take your field notes & research data home"
+        "Check out and head to the airport or railway station",
+        "Trip concludes"
       ]
     }
   ],
@@ -2256,7 +2312,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Drive to Alleppey — Venice of the East",
         "Board traditional Kerala houseboat (kettuvallam)",
         "Cruise through palm-fringed canals",
-        "Fresh Kerala lunch onboard — fish curry & appam",
+        "Kerala lunch on board, on request",
         "Village stops along the canals",
         "Sunset over Vembanad Lake"
       ],
@@ -3207,43 +3263,42 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   601: [
     {
       day: "Day 1",
-      title: "Arrival & a Night at Experience by XTSY",
+      title: "Arrival in Shillong",
       route: "Guwahati → Shillong",
       activities: [
         "Arrival at Lokpriya Gopinath Bordoloi International Airport or Guwahati Railway Station",
         "Scenic drive towards the hills of Shillong",
         "En route stop at the breathtaking Umiam Lake — tranquil waters stretching across surrounding hills and pine forests",
         "Continue toward your romantic retreat near New Shillong",
-        "Check in to the Experience by XTSY",
+        "Check in to your private room, or Experience by XTSY if you chose it",
         "Evening surrounded by peaceful forest landscapes and fresh mountain air",
-        "Experience by XTSY — panoramic glasshouse architecture, peaceful forest surroundings",
-        "Glass walls and roof with pine-forest views from the bed (sky visibility depends on the weather)"
+        "In Experience by XTSY: glass walls and roof with pine-forest views (sky visibility depends on the weather)"
       ],
-      overnight: "Experience by XTSY"
+      overnight: "Shillong: private room or Experience by XTSY"
     },
     {
       day: "Day 2",
-      title: "Shillong Exploration & Romantic Candlelight Evening",
+      title: "Shillong and Laitlum",
       route: "Shillong sightseeing",
       activities: [
-        "Wake up to beautiful forest views and enjoy breakfast surrounded by nature",
+        "Slow morning with pine-forest views",
         "Explore the scenic charm of Shillong — the 'Scotland of the East'",
         "Ward's Lake — a serene colonial-era lake surrounded by gardens and wooden walkways",
         "Elephant Falls — one of Meghalaya's most famous multi-tier waterfalls",
         "Shillong Peak — the highest point in Shillong offering panoramic views of the city and surrounding hills",
         "Laitlum Canyons — witness one of the most breathtaking sunsets in Meghalaya, dramatic cliffs and endless valleys glow in golden light",
-        "Romantic Candlelight Night — private candlelight dinner",
-        "Cozy bonfire setup under the open sky",
+        "Candlelight dinner on request (quoted separately)",
+        "Evening bonfire at the hostel",
         "Quiet romantic evening surrounded by forest and nature"
       ],
-      overnight: "Experience by XTSY"
+      overnight: "Shillong: private room or Experience by XTSY"
     },
     {
       day: "Day 3",
       title: "Journey to the Land of Waterfalls (Cherrapunji)",
       route: "Shillong → Cherrapunji",
       activities: [
-        "After breakfast, scenic drive to Cherrapunji — one of the wettest places on Earth",
+        "Scenic drive to Cherrapunji — one of the wettest places on Earth",
         "Check in to your stay in Cherrapunji",
         "Nohkalikai Falls — the tallest plunge waterfall in India with breathtaking valley views",
         "Garden of Caves — hidden natural attraction with natural ponds, waterfalls, caves, and large rocks, each with its own peaceful charm",
@@ -3258,17 +3313,16 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Mawlynnong Village & Journey to Dawki",
       route: "Cherrapunji → Mawlynnong → Dawki",
       activities: [
-        "Sunrise at Double Decker Living Root Bridge",
-        "After breakfast, journey toward the Dawki Indo-Bangladesh border region",
+        "Journey toward the Dawki Indo-Bangladesh border region",
         "Mawlynnong Village — Asia's Cleanest Village with flower-lined pathways and bamboo houses",
         "Slow romantic walk through peaceful village surroundings",
         "Short hike to Riwai Living Root Bridge — bio-engineering wonder over 100 years old",
         "Mawlynnong Balancing Rock — natural geological marvel where a massive boulder appears delicately balanced",
         "Scenic drive toward Dawki and check in to riverside camping site near the stunning Umngot River",
         "Peaceful riverside walks, sunset views over the crystal-clear river",
-        "Cozy bonfire under the stars and quiet romantic time away from the crowds"
+        "A quiet evening by the river away from the crowds"
       ],
-      overnight: "Dawki Riverside Camp"
+      overnight: "Shnonpedeng riverside tent"
     },
     {
       day: "Day 5",
@@ -3276,8 +3330,8 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       route: "Dawki → Guwahati",
       activities: [
         "Early wake up for sunrise on the Umngot River",
-        "Private sunrise kayaking experience for couples — boats and kayaks appear to float in mid-air on the crystal-clear water",
-        "Famous Dawki boating experience — gliding across emerald-clear river surrounded by lush hills and stunning reflections",
+        "Kayaking for two on the clear water (ticket separate)",
+        "Dawki boat ride (ticket separate) — gliding across emerald-clear river surrounded by lush hills and stunning reflections",
         "Kayaking and paddle boating",
         "Riverside photography and quiet nature walks along the riverbanks",
         "Relaxing by the crystal-clear waters",
@@ -3290,10 +3344,10 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Kamakhya Temple & Brahmaputra Sunset Cruise",
       route: "Guwahati → Departure",
       activities: [
-        "After breakfast, visit the revered Kamakhya Temple — one of the most important Shakti Peethas in India",
+        "Visit the revered Kamakhya Temple — one of the most important Shakti Peethas in India",
         "Panoramic views of the city and the mighty Brahmaputra River from Nilachal Hills",
         "Couples seek blessings for a happy and prosperous life together",
-        "Brahmaputra Sunset Cruise — relaxing cruise on one of the widest rivers in the world",
+        "Brahmaputra sunset cruise (optional, ticket separate)",
         "Scenic sunset views, relaxing open-deck seating, and soothing river breeze",
         "Calm and romantic evening atmosphere over the vast Brahmaputra waters",
         "Drop-off at Lokpriya Gopinath Bordoloi International Airport or Guwahati Railway Station",
@@ -3306,45 +3360,43 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
   603: [
     {
       day: "Day 1",
-      title: "Arrival & a Night at Experience by XTSY",
+      title: "Arrival in Shillong",
       route: "Guwahati → Shillong (Drive: 3-4 hrs)",
       activities: [
         "Arrival at Lokpriya Gopinath Bordoloi International Airport or Guwahati Railway Station",
         "Scenic drive towards the hills of Shillong",
         "En route stop at breathtaking Umiam Lake — tranquil waters surrounded by hills and pine forests",
         "Continue journey toward romantic retreat near New Shillong",
-        "Check in to Experience by XTSY",
-        "Experience by XTSY Experience — evening surrounded by peaceful forest landscapes and fresh mountain air",
-        "Panoramic glasshouse with pine-forest views (sky visibility depends on the weather)",
+        "Check in to your private room, or Experience by XTSY if you chose it",
+        "In Experience by XTSY: glass walls and roof with pine-forest views (sky visibility depends on the weather)",
         "Peaceful forest surroundings designed to immerse couples in nature with comfort and privacy",
         "Unforgettable stay setting the perfect romantic tone for the Meghalaya journey"
       ],
-      overnight: "Experience by XTSY"
+      overnight: "Shillong: private room or Experience by XTSY"
     },
     {
       day: "Day 2",
-      title: "Shillong Exploration & Romantic Candlelight Evening",
+      title: "Shillong and Laitlum",
       route: "Shillong sightseeing + Laitlum Canyons",
       activities: [
-        "Wake up to beautiful forest views and enjoy breakfast surrounded by nature",
+        "Slow morning with pine-forest views",
         "Explore the scenic charm of Shillong — 'Scotland of the East'",
         "Ward's Lake — serene colonial-era lake surrounded by gardens and wooden walkways",
         "Elephant Falls — one of Meghalaya's most famous multi-tier waterfalls",
         "Shillong Peak — the highest point offering panoramic views of the city and surrounding hills",
         "Laitlum Canyons — witness one of the most breathtaking sunsets in Meghalaya",
         "Dramatic cliffs and endless valleys glowing in golden light",
-        "Romantic Candlelight Night — intimate experience designed for couples",
-        "Private candlelight dinner under the open sky",
-        "Cozy bonfire setup surrounded by forest and nature"
+        "Candlelight dinner on request (quoted separately)",
+        "Evening bonfire at the hostel"
       ],
-      overnight: "Experience by XTSY"
+      overnight: "Shillong: private room or Experience by XTSY"
     },
     {
       day: "Day 3",
       title: "Journey to the Land of Waterfalls (Cherrapunji)",
       route: "Shillong → Cherrapunji (Drive: 2-3 hrs)",
       activities: [
-        "After breakfast, scenic drive to Cherrapunji — one of the wettest places on Earth",
+        "Scenic drive to Cherrapunji — one of the wettest places on Earth",
         "Paradise of waterfalls and dramatic landscapes",
         "Check in to your stay and relax before exploring natural wonders",
         "Nohkalikai Falls — the tallest plunge waterfall in India with breathtaking valley views",
@@ -3359,7 +3411,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Double Decker Living Root Bridge Trek (Nongriat Adventure)",
       route: "Cherrapunji → Tyrna Village → Nongriat → Cherrapunji",
       activities: [
-        "Early breakfast and drive to trekking starting point at Tyrna Village",
+        "Early drive to trekking starting point at Tyrna Village",
         "Picturesque village perched on the edge of deep green valleys",
         "Begin descent toward hidden village of Nongriat through lush rainforest trails",
         "Thousands of stone steps, hanging bridges, and spectacular valley viewpoints",
@@ -3370,14 +3422,14 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Rainbow Falls — crystal-clear pool with rainbow reflections when sunlight hits the mist",
         "Return trek to Tyrna Village and drive back to Cherrapunji"
       ],
-      overnight: "Double Decker, Cherrapunji"
+      overnight: "Cherrapunji"
     },
     {
       day: "Day 5",
-      title: "Dawki Riverside Camping, Camping & Boating",
+      title: "Dawki, Mawlynnong and a Riverside Tent",
       route: "Cherrapunji → Mawlynnong → Dawki",
       activities: [
-        "Sunrise in Double Decker area, breakfast and journey toward Dawki",
+        "Journey toward Dawki",
         "Mawlynnong Village — Asia's Cleanest Village with flower-lined pathways and bamboo houses",
         "Beautiful glimpse into the sustainable lifestyle of the Khasi community",
         "Slow romantic walk through the peaceful village surroundings",
@@ -3386,10 +3438,10 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Scenic drive toward Dawki — beautiful border town famous for its crystal-clear river",
         "Check in to riverside camping site near the stunning Umngot River",
         "Peaceful riverside walks and sunset views over crystal-clear river",
-        "Cozy bonfire under the stars and quiet romantic time",
+        "A quiet evening by the river",
         "Extras: Visiting Indo-Bangladesh Border"
       ],
-      overnight: "Dawki Riverside Camp"
+      overnight: "Shnonpedeng riverside tent"
     },
     {
       day: "Day 6",
@@ -3413,7 +3465,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
         "Visit the revered Kamakhya Temple — one of the most important Shakti Peethas in India",
         "Located atop Nilachal Hills with panoramic views of the city and the Brahmaputra River",
         "Couples seek blessings for a happy and prosperous life together",
-        "Brahmaputra Sunset Cruise — relaxing cruise on one of the widest rivers in the world",
+        "Brahmaputra sunset cruise (optional, ticket separate)",
         "Scenic sunset views, relaxing open-deck seating, and soothing river breeze",
         "Calm and romantic evening atmosphere over the vast Brahmaputra waters",
         "Drop-off at Lokpriya Gopinath Bordoloi International Airport or Guwahati Railway Station",

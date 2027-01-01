@@ -15,12 +15,15 @@ const PUBLIC = path.resolve('public');
 const NOINDEX_STATIC_ROUTES = new Set(['book', 'book/select', 'book/campsite', 'gallery', 'install']);
 const STATIC_ROUTE_SET = new Set(STATIC_ROUTES.map((route) => route.startsWith('/') ? route.slice(1) : route));
 const ACTIVE_GUIDE_SET = new Set(ALL_SEO_PAGES.map((page) => page.slug));
+// The guide rule keeps honeymoon pages to Meghalaya; this Kerala tour is allowed (owner, 25 Dec 2026) and indexable.
+const KEEP = new Set(['tours/kerala-honeymoon-munnar-thekkady-houseboat']);
 let removed = 0;
 for (const f of fs.readdirSync(PUBLIC).filter((x) => /^sitemap.*\.xml$/.test(x))) {
   const file = path.join(PUBLIC, f);
   const xml = fs.readFileSync(file, 'utf8');
   const out = xml.replace(/\s*<url>\s*<loc>https:\/\/xtsy\.one\/([^<]*)<\/loc>[\s\S]*?<\/url>/g, (m, slug: string) => {
     const rawSlug = slug.endsWith('/') ? slug.slice(0, -1) : slug;
+    if (KEEP.has(rawSlug)) return m;
     // Guide pages live under /guides; indexing rules are keyed by the bare guide slug.
     const cleanSlug = rawSlug.startsWith('guides/') && !STATIC_ROUTE_SET.has(rawSlug) ? rawSlug.slice(7) : rawSlug;
     const isKnownStaticRoute = STATIC_ROUTE_SET.has(cleanSlug);

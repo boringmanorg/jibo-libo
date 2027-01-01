@@ -17,6 +17,7 @@
  * Idempotent: the enrichment section is deduped by heading, and padding only
  * fires when a field is actually under its threshold.
  */
+import { markSoldOut } from './publicRates';
 import type { SEOPageData, SEOPageCategory, SEOSection, SEOFaq } from './seoPages';
 import { BRAND, BRAND_OPENER } from './brandFacts';
 import { withGuwahatiTezpurReference } from './guwahatiTezpurReference';
@@ -65,11 +66,11 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
     return {
       heading: (t) => `Booking Your ${t}`,
       content: (t) =>
-        `Securing the right ${t.toLowerCase()} is easiest direct with XTSY. Skip OTA mark-ups and get a verified rate, instant WhatsApp confirmation and flexible check-in. Our Shillong reception runs 24/7, so late arrivals and same-day requests are never a problem.`,
+        `Securing the right ${t.toLowerCase()} is easiest direct with XTSY. Skip OTA mark-ups and get a verified rate, instant WhatsApp confirmation and same-day check-in from 12 PM until 11:30 PM, when the gate closes for the night.`,
       items: (t) => [
         `Direct rates with no OTA commission added`,
         `Instant confirmation on WhatsApp ${WA}`,
-        `24/7 check-in for red-eye and late arrivals`,
+        `Same-day check-in from 12 PM until 11:30 PM`,
         `Female-safe dorms, secure lockers and hot showers`,
         `Weekly and monthly long-stay rates on request`,
         `Honest guidance on the best room for your ${t.toLowerCase()}`,
@@ -80,7 +81,7 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
     return {
       heading: (t) => `Where to Eat: ${t} & TAB Bistro`,
       content: (t) =>
-        `Beyond ${t.toLowerCase()}, XTSY guests enjoy TAB Bistro — our in-house kitchen serving North Indian gravies and live tandoor, Indo-Chinese, XTSY dum biriyani, South Indian and hand-crafted pasta. It's a reliable, hygienic option for travellers who want great food without hunting across the city.`,
+        `Beyond ${t.toLowerCase()}, XTSY guests enjoy TAB Bistro — our in-house kitchen serving North Indian gravies and live tandoor, Indo-Chinese, XTSY biryani, South Indian and hand-crafted pasta. It's a reliable, hygienic option for travellers who want great food without hunting across the city.`,
       items: () => [
         `TAB Bistro: multi-cuisine menu with full vegetarian sections`,
         `Everything cooked to order, not held in a counter`,
@@ -95,7 +96,7 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
     return {
       heading: (t) => `Customising Your ${t}`,
       content: (t) =>
-        // Owner, 5 Dec 2026: XTSY's own stay is only in New Shillong; the desk finds hotels elsewhere through its accommodation network.
+        // Owner, 5 Dec 2026: the desk finds hotels where XTSY has no stay or accommodation partner through its accommodation network.
         `The XTSY desk in New Shillong Township can adjust this ${t.toLowerCase()} to your dates, pace and group size, and help find hotels along the way through XTSY's accommodation network across Northeast India.`,
       items: () => [
         `Day-by-day plan adjusted to your pace`,
@@ -146,7 +147,7 @@ const enrichmentFor = (cat: SEOPageCategory): Enrichment => {
       `New Shillong Township base with a travel desk for day trips`,
       `Transport and local Khasi guides arranged on request`,
       `Best-time and route advice from people on the ground`,
-      `Verified, budget-friendly stays with 24/7 check-in`,
+      `Verified, budget-friendly stays with check-in until 11:30 PM`,
       `Combine ${t.toLowerCase()} with nearby attractions`,
       `Plan the whole trip on WhatsApp ${WA}`,
     ],
@@ -157,19 +158,19 @@ const extraFaqsFor = (cat: SEOPageCategory, topic: string): SEOFaq[] => {
   const low = topic.toLowerCase();
   if (STAY_CATS.includes(cat)) {
     return [
-      { question: `How do I get the best rate for ${low}?`, answer: `Book direct with XTSY on WhatsApp ${WA} — you skip OTA commission, get a verified rate and instant confirmation, with no listing-site markup.` },
-      { question: `Is 24/7 check-in available?`, answer: `Yes. Reception is staffed round the clock, so late-night and early-morning arrivals for ${low} are always covered.` },
+      { question: `How do I get the best rate for ${low}?`, answer: "Book direct. Tap Book now on xtsy.one to see live availability and the direct rate for your dates, with no travel-site commission added. For groups and long stays, message the XTSY desk on WhatsApp at +91 88373 17070." },
+      { question: `How late can I check in?`, answer: `Check-in is from 12 PM until 11:30 PM, when the gate closes. It opens again at 9 AM, so please plan to arrive before 11:30 PM.` },
     ];
   }
   if (cat === 'restaurants' || cat === 'food-dining') {
     return [
-      { question: `Does XTSY have an in-house restaurant?`, answer: `Yes — TAB Bistro serves North Indian gravies and live tandoor, Indo-Chinese, XTSY dum biriyani, South Indian and hand-crafted pasta, with full vegetarian sections, plus group and event catering.` },
+      { question: `Does XTSY have an in-house restaurant?`, answer: `Yes — TAB Bistro serves North Indian gravies and live tandoor, Indo-Chinese, XTSY biryani, South Indian and hand-crafted pasta, with full vegetarian sections, plus group and event catering.` },
       { question: `Can I order food on WhatsApp?`, answer: `Yes, you can reserve a table or place a bulk/catering order with TAB Bistro on WhatsApp ${WA}.` },
     ];
   }
   return [
     // Owner, 5 Dec 2026: XTSY helps with all travel assistance and the tours it lists, except group tours.
-    { question: `Can XTSY help me plan ${low}?`, answer: `Yes. The XTSY desk helps with all travel arrangements, from transport and permits to hotels through its accommodation network across Northeast India, and runs the tours listed on the site (no group tours). Share your dates on WhatsApp ${WA}.` },
+    { question: `Can XTSY help me plan ${low}?`, answer: `Yes. The XTSY desk helps with all travel arrangements, from transport and permits to hotels through its accommodation network across Northeast India, and runs the private tours listed on the site (no group tours). Share your dates on WhatsApp ${WA}.` },
   ];
 };
 
@@ -194,12 +195,12 @@ const TITLE_SUFFIX: Partial<Record<SEOPageCategory, string>> = {
   'destinations': 'Travel Guide & Stays',
   'attractions': 'Visit Guide & Stays',
   'activities': 'Guide, Gear & Stays',
-  'accommodation': 'Rooms & Dorms, 24/7 Check-in',
-  'hostels': 'Dorms, Privates & 24/7 Check-in',
+  'accommodation': 'Rooms, Dorms & Direct Rates',
+  'hostels': 'Dorms, Privates & Direct Rates',
   'hotels': 'Verified Rooms & Best Rates',
   'homestays': 'Verified Stays & Best Rates',
   'glamping': 'Stays & Best Rates',
-  'hospitals': 'Stay Near, 24/7 Check-in',
+  'hospitals': 'Stay Near, Direct Rates',
   'tours': 'Custom Itineraries by XTSY',
   'group-tours': 'Custom Group Itineraries',
   'corporate': 'Offsites & Retreats by XTSY',
@@ -368,5 +369,16 @@ export function normalizeSEOPage(p: SEOPageData): SEOPageData {
   out = ensureDescRelevance(out);
   out = ensurePrimaryKeyword(out);
   out = ensureKeywordInDesc(out);
-  return withGuwahatiTezpurReference(out);
+  return withGuwahatiTezpurReference(soldOutDorm(out));
+}
+
+/** The women-only dorm is sold out (src/data/publicRates.ts): say so wherever a page offers it. */
+function soldOutDorm(p: SEOPageData): SEOPageData {
+  return {
+    ...p,
+    intro: markSoldOut(p.intro),
+    quickAnswer: p.quickAnswer && markSoldOut(p.quickAnswer),
+    sections: p.sections.map((s) => ({ ...s, content: markSoldOut(s.content), listItems: s.listItems?.map(markSoldOut) })),
+    faqs: p.faqs.map((f) => ({ ...f, answer: markSoldOut(f.answer) })),
+  };
 }

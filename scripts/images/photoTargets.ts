@@ -75,7 +75,6 @@ export const PHOTO_TARGETS: PhotoTarget[] = [
   t('tour-500', 'Tri-Nation Himalayan Motorbike Expedition', ['motorcycle himalaya', 'royal enfield ladakh', 'motorbike mountain pass'], /motor|bike|enfield/i),
   // ── Signature packages (key = slug) ────────────────────────────────────
   t('sig-4n-5d-shillong-meghalaya-tour', '4N/5D Shillong Meghalaya Tour', ['shillong meghalaya', 'meghalaya hills', 'umiam lake'], /shillong|meghalaya|umiam/i),
-  t('sig-6n-7d-meghalaya-tour', '6N/7D Meghalaya Tour', ['meghalaya', 'cherrapunji', 'meghalaya landscape'], /meghalaya|cherrapunji|sohra/i),
   t('sig-6d-shillong-meghalaya-tour', '6 Days Shillong Meghalaya Tour', ['nohkalikai falls', 'meghalaya waterfall', 'cherrapunji valley'], /nohkalikai|meghalaya|cherrapunji/i),
   t('sig-5d-meghalaya-trip-package', '5 Days Meghalaya Trip Package', ['living root bridge', 'meghalaya forest bridge', 'meghalaya river'], /root|meghalaya/i),
   t('sig-5n-6d-meghalaya-holiday-package', '5N/6D Meghalaya Holiday', ['mawlynnong', 'meghalaya village', 'dawki river boats'], /mawlynnong|meghalaya|dawki/i),

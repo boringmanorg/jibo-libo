@@ -19,7 +19,7 @@ export function tourFaqs(tour: TourPackage, pickupDrop?: string): { q: string; a
   const faqs: { q: string; a: string }[] = [];
   const perPerson = /\d/.test(tour.price) ? `${tour.price} per person` : 'quoted on request';
   faqs.push({ q: `How much does the ${name} cost?`, a: `${perPerson[0].toUpperCase()}${perPerson.slice(1)}${tour.groupSize ? ` (${tour.groupSize})` : ''}, for ${tour.duration.toLowerCase()}. The desk confirms the final quote for your dates on WhatsApp before you pay.` });
-  faqs.push({ q: `What is included in the ${name}?`, a: tour.inclusions?.length ? `${tour.inclusions.slice(0, 4).join('; ')}.` : 'Hotel nights on twin sharing (XTSY Travellers Hostel for nights in New Shillong), daily breakfast, a vehicle with driver for the itinerary, and support from the XTSY desk. Lunch, dinner, entry tickets and permits are extra unless listed.' });
+  faqs.push({ q: `What is included in the ${name}?`, a: tour.inclusions?.length ? `${tour.inclusions.join('; ')}.` : 'Hotel nights on twin sharing (XTSY Travellers Hostel for nights in New Shillong), daily breakfast, a vehicle with driver for the itinerary, and support from the XTSY desk. Lunch, dinner, entry tickets and permits are extra unless listed.' });
   faqs.push({ q: `Where does the ${name} start?`, a: pickupDrop ? `Pickup and drop are at ${pickupDrop}.` : 'Most XTSY tours start and end in Guwahati (airport or railway station) or at XTSY Travellers Hostel in New Shillong; the desk sets the pickup point with you.' });
   faqs.push({ q: `When is the best time for the ${name}?`, a: `${tour.bestSeason}. Weather in the Northeast changes fast, so the desk checks road and weather conditions before you travel.` });
   const permit = PERMITS[tour.location];

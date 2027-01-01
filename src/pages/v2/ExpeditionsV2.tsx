@@ -1,32 +1,31 @@
 /**
  * /expeditions and /expeditions/$type/$route — motorbike & 4x4 route guides (redesign).
  */
+import { PhotoRow } from '@/components/v2/PhotoRow';
+import { tm } from '@/lib/tm';
+import { coverKey } from '@/data/photoLibrary';
+import { reviewedPhoto } from '@/data/tourPhotos';
 import { Link, useParams } from '@/lib/router-compat';
 import NotFound from '@/pages/NotFound';
 import { EXPEDITION_ROUTES, EXPEDITION_TYPES, getExpeditionRoute, type ExpeditionType, type ExpeditionRouteStub } from '@/data/neTaxonomy';
-import { photoFor } from '@/data/v2TourImages';
-import { reviewedPhoto, reviewedAlt } from '@/data/tourPhotos';
-import { IMG } from '@/data/v2Images';
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { PageShell, PageHero, Btn, Section, H2, Breadcrumbs, PAD } from '@/components/v2/blocks';
-import { Photo, waLink } from '@/components/v2/primitives';
-import { TravelCardPhoto } from '@/components/v2/TravelCardPhoto';
+import { waLink } from '@/components/v2/primitives';
+import { CardPhoto, CoverPhoto } from '@/components/v2/CoverPhoto';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { BOOKING_URL } from '@/data/booking';
 
 const typeLabel = (t: string) => (t === '4x4' ? '4x4' : 'Motorbike');
-const PARTNER_NOTE = 'XTSY’s own stay is in New Shillong Township. Vehicles, hotels and support further along each route are included, with the XTSY desk as your single point of contact.';
+const PARTNER_NOTE = 'XTSY Travellers Hostel is in New Shillong Township. Vehicles, hotels and support further along each route are included, with the XTSY desk as your single point of contact.';
+
+const routePhoto = (type: string, slug: string) => coverKey(`/expeditions/${type}/${slug}`, reviewedPhoto(`exp-${slug}`));
 
 function RouteCard({ r, type }: { r: ExpeditionRouteStub; type: ExpeditionType }) {
   const d = r.byType[type];
-  const region = r.slug.includes('tawang') ? 'Arunachal Pradesh' : r.slug.includes('kohima') ? 'Nagaland' : 'Meghalaya';
-  const fallback = region === 'Arunachal Pradesh' ? IMG.arunachal : region === 'Nagaland' ? IMG.nagaland : IMG.dawki;
   return (
     <Link to={`/expeditions/${type}/${r.slug}`} className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
-      <TravelCardPhoto src={reviewedPhoto(`exp-${r.slug}`) || photoFor(r.name, r.highlights.join(' '))}
-        alt={reviewedAlt(`exp-${r.slug}`) ?? `${region} travel scene`}
-        caption="Route illustration" fallbackSrc={fallback}
-        fallbackAlt={region === 'Meghalaya' ? 'Dawki river in Meghalaya, a regional route illustration' : `${region} landscape, a regional route illustration`}
-        fallbackCaption={`${region} · regional route photo`} className="aspect-[421/220]" />
+      <CardPhoto photo={routePhoto(type, r.slug)} peek={`/expeditions/${type}/${r.slug}`} className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 23vw" />
+      <PhotoRow peek={`/expeditions/${type}/${r.slug}`} className="px-6" />
       <div className="flex flex-col gap-2 p-6">
         <span className="text-[20px] font-extrabold leading-tight">{r.name}</span>
         <span className="text-[14px] text-xt-mute">{r.distanceKm} km · {r.difficulty} · {d?.duration}</span>
@@ -48,7 +47,7 @@ export function ExpeditionsIndexV2() {
         title="Roads worth the ride."
         text="Start in Shillong or Guwahati and compare four real road circuits: the Meghalaya loop, Guwahati–Shillong, Tawang via Assam and Kohima via Dimapur. Each guide covers distance, road conditions, best season, permits and a motorbike or 4x4 option. Check current access and weather before setting off."
         actions={<><Btn to="#routes">See the routes</Btn><Btn to={waLink('Hi XTSY! I want to plan an expedition. Route: … Dates: … Riders: …')} kind="outline-light">Ask on WhatsApp</Btn></>}
-        media={<Photo src={IMG.bumla} alt="Bumla Pass bike expedition" eager tone="night" className="aspect-[628/520] rounded-[32px]" />}
+        media={<CoverPhoto photo={coverKey("/expeditions")} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[628/520] rounded-[28px]" captionColor="text-white/80" />}
       />
       <section className={`${PAD} pt-14`}>
         <nav aria-label="Adventure planning guides" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -64,7 +63,7 @@ export function ExpeditionsIndexV2() {
       </section>
       {EXPEDITION_TYPES.map((type, i) => (
         <Section key={type} id={i === 0 ? 'routes' : undefined} className={i % 2 ? 'bg-xt-cream' : undefined}>
-          <H2 eyebrow={`${typeLabel(type)} routes`}>{type === '4x4' ? '4x4 expeditions' : 'Motorbike expeditions'}</H2>
+          <H2 eyebrow={`${typeLabel(type)} routes`}>{tm(type === '4x4' ? '4x4 expeditions' : 'Motorbike expeditions')}</H2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {EXPEDITION_ROUTES.filter((r) => r.types.includes(type)).map((r) => <RouteCard key={r.slug} r={r} type={type} />)}
           </div>
@@ -110,7 +109,7 @@ export function ExpeditionRouteV2() {
         title={`${expedition.name.split(' — ')[0]} by ${label.toLowerCase()}`}
         text={intro}
         actions={<><Btn to={wa}>Ask on WhatsApp</Btn><Btn to={BOOKING_URL} kind="outline">Check availability</Btn></>}
-        media={<Photo src={reviewedPhoto(`exp-${expedition.slug}`) || photoFor(expedition.name, expedition.highlights.join(' '))} alt={expedition.name} eager tone="slate" className="aspect-[628/480] rounded-[32px]" />}
+        media={<CoverPhoto photo={routePhoto(type, expedition.slug)} sizes="(max-width: 768px) 100vw, 50vw" className="aspect-[4/3] rounded-[28px]" />}
       />
 
       {highAltitude && (
@@ -153,6 +152,7 @@ export function ExpeditionRouteV2() {
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {expedition.highlights.map((h) => <div key={h} className="xt-reveal rounded-2xl bg-white p-5 text-[15px] font-bold">{h}</div>)}
         </div>
+        <RealPhotos places={expedition.highlights} />
         <div className="xt-reveal flex flex-col gap-3 text-[16px] leading-relaxed text-xt-mute">
           <h3 className="m-0 text-[20px] font-extrabold text-xt-ink">Road and riding conditions</h3>
           <p className="m-0">{expedition.roadNotes}</p>
@@ -162,7 +162,7 @@ export function ExpeditionRouteV2() {
 
       <section className={`${PAD} pb-14`}>
         <div className="xt-reveal flex flex-col gap-4 rounded-[28px] bg-xt-crimson p-8 text-white sm:p-10">
-          <h2 className="xt-display m-0 text-[44px] leading-none">Ride it with XTSY</h2>
+          <h2 className="xt-display m-0 text-[44px] leading-none">Ride it with XTSY™</h2>
           <p className="m-0 max-w-[760px] text-[16px] leading-relaxed">XTSY arranges the vehicle, permits, fuel planning, backup contacts and your stay in New Shillong for this route. Beds at XTSY Travellers Hostel start at {inr(lowestDormPrice())} per person per night between legs. {PARTNER_NOTE}</p>
           <div className="flex flex-wrap gap-3">
             <Btn to={BOOKING_URL} kind="light">Check availability</Btn>

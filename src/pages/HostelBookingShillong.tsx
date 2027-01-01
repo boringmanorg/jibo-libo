@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { memo } from 'react';
 import { priceRange } from '@/data/publicRates';
 import { Link } from '@/lib/router-compat';
@@ -43,18 +44,18 @@ const HostelBookingShillong = memo(() => {
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.7',
-      reviewCount: '261',
+      reviewCount: '267',
       bestRating: '5',
     },
     makesOffer: [
       { '@type': 'Offer', name: '8-Bed Mixed Dorm Bed', price: '400', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
       { '@type': 'Offer', name: '6-Bed Mixed Dorm Bed', price: '499', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
-      { '@type': 'Offer', name: 'Female-only Dorm Bed', price: '550', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
+      { '@type': 'Offer', name: 'Female-only Dorm Bed', price: '650', priceCurrency: 'INR', availability: 'https://schema.org/SoldOut', url: 'https://xtsy.one/book' },
       { '@type': 'Offer', name: 'Private Double Room', price: '2500', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
     ],
     amenityFeature: [
       { '@type': 'LocationFeatureSpecification', name: 'Free WiFi', value: true },
-      { '@type': 'LocationFeatureSpecification', name: '24/7 Reception', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Reception, 9 AM to 11:30 PM', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Hot Shower', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Female-only Dorm', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Locker Storage', value: true },
@@ -76,7 +77,7 @@ const HostelBookingShillong = memo(() => {
   const faqs = [
     {
       q: 'How do I book a hostel in Shillong online?',
-      a: 'At xtsy.one/book, pick dates, choose a dorm bed or private room and enter your guest details. Send your enquiry to save it and open WhatsApp with the details and quote. The desk confirms availability and any payment arrangements; the site does not take payments.',
+      a: "Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. For groups or questions, message the XTSY desk on WhatsApp.",
     },
     {
       q: 'How far in advance should I book?',
@@ -84,15 +85,15 @@ const HostelBookingShillong = memo(() => {
     },
     {
       q: 'What is the best budget-friendly hostel booking in Shillong?',
-      a: 'XTSY 8-bed mixed dorm beds start at ₹450/night — one of the best budget-friendly, verified hostel booking rates in Shillong with 4.7★ reviews, WiFi, hot shower and 24/7 security included.',
+      a: "A bed in the XTSY 8-bed mixed dorm starts at ₹450 a night, with Wi-Fi, hot showers and lockers. XTSY is rated 4.7★ from 267 Google reviews.",
     },
     {
       q: 'Is same-day hostel booking possible?',
-      a: 'Yes. Outside peak season, same-day online hostel booking usually goes through. Send your dates at xtsy.one/book or WhatsApp +91 88373 17070 for confirmation.',
+      a: "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM.",
     },
     {
       q: 'What payment methods are accepted?',
-      a: 'There is no payment integration on this site and no payment is taken when you send an enquiry. The XTSY desk confirms availability and tells you the applicable payment arrangements on WhatsApp.',
+      a: `${BOOKING_POLICY_TEXT.payment} The booking page shows how to pay before you confirm. Pluxee cards (formerly Sodexo) are accepted on direct bookings, not on bookings made through travel sites.`,
     },
     {
       q: 'Can I cancel or modify my booking?',
@@ -114,7 +115,7 @@ const HostelBookingShillong = memo(() => {
   const rooms = [
     { name: '8-Bed Mixed Dorm', price: '₹450', per: 'per bed / night', tag: 'Best budget-friendly' },
     { name: '6-Bed Mixed Dorm', price: '₹550', per: 'per bed / night', tag: 'Popular' },
-    { name: 'Female-only Dorm', price: '₹650', per: 'per bed / night', tag: 'Solo-safe' },
+    { name: 'Female-only Dorm', price: '₹650', per: 'per bed / night', tag: 'Sold out' },
     { name: 'Private Double Room', price: '₹2,600', per: 'per room / night', tag: 'Couples' },
     { name: 'Experience by XTSY', price: '₹5,400', per: 'stay only / night', tag: 'Signature' },
   ];
@@ -148,11 +149,11 @@ const HostelBookingShillong = memo(() => {
             </h1>
             <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto mb-6">
               Enquire with XTSY Travellers Hostel direct. The desk confirms availability on WhatsApp;
-              one date change up to {HOSTEL_POLICIES.modificationCutoffDays} days before check-in, 4.7★ from 261 Google reviews.
+              one date change up to {HOSTEL_POLICIES.modificationCutoffDays} days before check-in, 4.7★ from 267 Google reviews.
             </p>
             <div className="flex items-center justify-center gap-1 mb-6">
               {[1,2,3,4,5].map(i => <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />)}
-              <span className="ml-2 text-sm text-muted-foreground">4.7 / 5 · 261 Google reviews</span>
+              <span className="ml-2 text-sm text-muted-foreground">4.7 / 5 · 267 Google reviews</span>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
@@ -172,7 +173,7 @@ const HostelBookingShillong = memo(() => {
         <section className="py-14 px-4">
           <div className="container mx-auto max-w-5xl">
             <h2 className="text-2xl sm:text-3xl font-bold text-center mb-8 font-playfair">
-              Why Book Your Hostel Direct with XTSY
+              Why Book Your Hostel Direct with XTSY™
             </h2>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
@@ -184,7 +185,7 @@ const HostelBookingShillong = memo(() => {
                 <Card key={f.title} className="border-border/50">
                   <CardContent className="p-5">
                     <f.icon className="w-6 h-6 text-primary mb-3" />
-                    <h3 className="font-semibold mb-1.5 text-sm">{f.title}</h3>
+                    <h3 className="font-semibold mb-1.5 text-sm">{tm(f.title)}</h3>
                     <p className="text-xs text-muted-foreground leading-relaxed">{f.desc}</p>
                   </CardContent>
                 </Card>
@@ -212,12 +213,12 @@ const HostelBookingShillong = memo(() => {
                         {r.tag}
                       </span>
                     </div>
-                    <h3 className="font-semibold text-foreground mb-1">{r.name}</h3>
+                    <h3 className="font-semibold text-foreground mb-1">{tm(r.name)}</h3>
                     <p className="text-2xl font-bold text-primary">{r.price}</p>
                     <p className="text-xs text-muted-foreground mb-4">{r.per}</p>
-                    <Button asChild size="sm" className="w-full">
-                      <Link to={BOOKING_URL}>Book Now</Link>
-                    </Button>
+                    {r.tag === 'Sold out'
+                      ? <Button size="sm" className="w-full" disabled>Sold out</Button>
+                      : <Button asChild size="sm" className="w-full"><Link to={BOOKING_URL}>Book Now</Link></Button>}
                   </CardContent>
                 </Card>
               ))}

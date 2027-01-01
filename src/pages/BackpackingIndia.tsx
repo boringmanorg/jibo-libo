@@ -1,4 +1,6 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
@@ -60,7 +62,7 @@ const tips = [
   { icon: Train, title: 'Book trains early', text: 'IRCTC opens 60 days out. Sleeper class is the backpacker default; 3AC if you want to sleep properly on long hauls.' },
   { icon: Shield, title: 'Solo & female safety', text: 'Stick to verified hostels with lockers, CCTV and female-only dorms. Meghalaya is matrilineal and among the safest states in India for solo women.' },
   { icon: Compass, title: 'Go east, not just north', text: 'Everyone does Goa–Rajasthan–Rishikesh. The Northeast is more affordable, emptier and the single best value region left in India.' },
-  { icon: MapPin, title: 'Base and day-trip', text: 'Instead of a new bed every night, base in one hostel for 4–6 days and day-trip out. More affordable, less exhausting, and unlocks long-stay discounts.' },
+  { icon: MapPin, title: 'Base and day-trip', text: 'Instead of a new bed every night, base in one hostel for 4–6 days and day-trip out. More affordable and less exhausting.' },
 ];
 
 const backpackingFaqs = [
@@ -216,7 +218,7 @@ const BackpackingIndia = memo(() => {
                     {i + 1}
                   </span>
                   <div>
-                    <h3 className="font-semibold text-foreground">{s.label}</h3>
+                    <h3 className="font-semibold text-foreground">{tm(s.label)}</h3>
                     <p className="text-sm text-muted-foreground mt-1 leading-relaxed">{s.detail}</p>
                   </div>
                 </li>
@@ -277,7 +279,7 @@ const BackpackingIndia = memo(() => {
                 <Card key={t.title} className="border-border/50">
                   <CardContent className="p-5">
                     <t.icon className="w-5 h-5 text-primary mb-2" aria-hidden="true" />
-                    <h3 className="font-semibold text-sm text-foreground mb-1.5">{t.title}</h3>
+                    <h3 className="font-semibold text-sm text-foreground mb-1.5">{tm(t.title)}</h3>
                     <p className="text-sm text-muted-foreground leading-relaxed">{t.text}</p>
                   </CardContent>
                 </Card>
@@ -320,8 +322,8 @@ const BackpackingIndia = memo(() => {
               {[
                 { name: '8-Bed Mixed Dorm', price: '₹450', note: 'Best budget-friendly bed, best for long stays' },
                 { name: '6-Bed Mixed Dorm', price: '₹469', note: 'More space, most popular with backpackers' },
-                { name: 'Female-only Dorm', price: '₹550', note: 'Privacy curtains, keycard access' },
-                { name: 'Private Double Room', price: '₹2,500', note: 'For couples and rest days' },
+                { name: 'Female-only Dorm', price: 'Sold out', note: 'Women only; no beds free at the moment' },
+                { name: 'Private Double Room', price: '₹2,600', note: 'For couples and rest days' },
               ].map((r) => (
                 <Card key={r.name} className="border-border/50 bg-background">
                   <CardContent className="p-5 flex items-start justify-between gap-4">
@@ -337,7 +339,7 @@ const BackpackingIndia = memo(() => {
               ))}
             </div>
             <ul className="mt-6 grid sm:grid-cols-2 gap-2 text-sm text-muted-foreground max-w-2xl mx-auto">
-              {['Free WiFi & work desks', 'Lockers at every bed', '24/7 reception & CCTV', 'TAB Bistro café on site', 'Tours and shared cabs booked in-house', 'Long-stay & group discounts'].map((f) => (
+              {['Free WiFi & work desks', 'Lockers at every bed', 'Locked gate at night & CCTV', 'TAB Bistro café on site', 'Tours and shared cabs booked in-house', 'Group rates'].map((f) => (
                 <li key={f} className="flex gap-2">
                   <Check className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" aria-hidden="true" /> {f}
                 </li>
@@ -361,6 +363,7 @@ const BackpackingIndia = memo(() => {
         {/* Internal links */}
         <section className="py-14 px-4">
           <div className="container mx-auto max-w-3xl text-center">
+            <RealPhotos className="mb-10" title="The Meghalaya leg in photos" places={['Dawki', 'Nohkalikai', 'Mawlynnong']} />
             <h2 className="text-2xl font-bold font-playfair text-foreground mb-3">Plan the Meghalaya Leg</h2>
             <p className="text-sm text-muted-foreground">
               <Link to="/stays/best-hostel-in-shillong" className="underline hover:text-primary">Best hostel in Shillong</Link>

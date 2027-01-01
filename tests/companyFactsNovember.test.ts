@@ -15,11 +15,12 @@ describe('Owner company corrections, 14 November 2026', () => {
   it('removes the inactive registration from shared company data', () => {
     expect(Object.keys(BRAND)).not.toContain('gstin');
   });
-  it('includes both core domains and franchise/SaaS business scope', () => {
-    expect(BRAND.coreDomains).toEqual(['https://xtsy.one', 'https://posbyxtsy.club']);
+  it('names only xtsy.one (owner, 28 Dec 2026) and keeps the franchise/SaaS business scope', () => {
+    expect(BRAND.coreDomains).toEqual(['https://xtsy.one']);
     const section = aboutXTSYGroupSection();
     expect(section.content).toContain('franchise');
     expect(section.content).toContain('SaaS');
+    expect(section.content).not.toContain('posbyxtsy');
   });
 });
 

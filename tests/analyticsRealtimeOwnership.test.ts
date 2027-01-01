@@ -62,8 +62,26 @@ describe("track-analytics realtime handler", () => {
   );
   const block = src.slice(
     src.indexOf("case 'realtime':"),
-    src.indexOf("cleanup_stale_realtime_visitors"),
+    src.indexOf("case 'error':"),
   );
+  const pageview = src.slice(
+    src.indexOf("case 'pageview':"),
+    src.indexOf("case 'pageview-end':"),
+  );
+
+  it("records a page view for an existing session only after the session token verifies", () => {
+    const guard = pageview.indexOf(
+      "if (existingSession && !(await verifySessionToken(",
+    );
+    expect(guard).toBeGreaterThan(-1);
+    expect(pageview.slice(guard, guard + 200)).toMatch(/\)\)\) \{\s*break;/);
+    expect(pageview.indexOf("from('analytics_pageviews').insert(")).toBeGreaterThan(guard);
+    expect(pageview).toMatch(/issuedProof = await signSessionToken\(/);
+  });
+  it("the public tracker never deletes visitor activity", () => {
+    expect(src).not.toMatch(/cleanup_stale_realtime_visitors/);
+    expect(src).not.toMatch(/\.delete\(\)/);
+  });
 
   it("overwrites a row only after the session token verifies", () => {
     expect(block).toMatch(/verifySessionToken\(/);
@@ -95,7 +113,7 @@ describe("client token storage", () => {
       removeItem: (k: string) => void store.delete(k),
     };
   });
-  it("remembers the token per session and adds it to realtime pings only", async () => {
+  it("remembers the token per session and adds it to realtime pings and page views only", async () => {
     const m = await import("../src/lib/analyticsSessionToken");
     const tok = "a".repeat(64);
     m.rememberSessionToken("s_one_session", {
@@ -110,6 +128,9 @@ describe("client token storage", () => {
     ).toEqual({ sessionId: "s_new_session" });
     expect(
       m.withSessionToken("pageview", { sessionId: "s_one_session" }),
+    ).toEqual({ sessionId: "s_one_session", sessionToken: tok });
+    expect(
+      m.withSessionToken("event", { sessionId: "s_one_session" }),
     ).toEqual({ sessionId: "s_one_session" });
     m.rememberSessionToken("s_one_session", { sessionToken: "not-hex" });
     expect(m.readSessionToken("s_one_session")).toBe(tok);
@@ -126,5 +147,19 @@ describe("client token storage", () => {
     expect(readFileSync("src/lib/consent.ts", "utf8")).toMatch(
       /'xtsy_session_token'/,
     );
+  });
+});
+
+describe("generate-invoice pricing", () => {
+  const inv = readFileSync("supabase/functions/generate-invoice/index.ts", "utf8");
+  it("rejects an unknown room instead of trusting the caller's price", () => {
+    const lookup = inv.indexOf(".from('room_types')");
+    const create = inv.indexOf("rpc('create_booking_with_invoice'");
+    const between = inv.slice(lookup, create);
+    expect(lookup).toBeGreaterThan(-1);
+    expect(between).toMatch(/if \(!rt \|\| !Number\.isFinite\(storedRate\) \|\| storedRate <= 0\) \{[^}]*return rejectPricing\(/);
+    expect(between).toMatch(/if \(rtError\) \{[^}]*return rejectPricing\(/);
+    expect(between).toMatch(/data\.ratePerNight = storedRate;/);
+    expect(between).not.toMatch(/non-fatal/);
   });
 });

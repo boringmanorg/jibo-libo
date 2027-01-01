@@ -1,12 +1,13 @@
+import { tm } from '@/lib/tm';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { IMG } from '@/data/v2Images';
-import { PhotoCaption } from '@/components/v2/primitives';
+import { RouteHeroCard } from '@/components/v2/RouteHeroCard';
+import { RealPhotos } from '@/components/v2/RealPhotos';
 
 export const adventureGuides = {
   'adventure-tours-northeast-india': {
-    title: 'Adventure tours in Northeast India', image: IMG.laitlum, imageAlt: 'Laitlum canyons, Meghalaya',
+    title: 'Adventure tours in Northeast India',
     lead: 'Start from Guwahati for road journeys into Meghalaya, Arunachal Pradesh and Nagaland. The right route depends on your time, the season and permit eligibility — not just the distance on a map.',
     sections: [
       ['Choose a circuit', 'For a first trip, base in Shillong and allow 3–4 days for Dawki, Mawlynnong and Cherrapunji. Tawang is a separate high-altitude journey from Guwahati via Bhalukpong, Bomdila and Dirang; allow at least 5–6 days round trip. Kohima via Dimapur takes 3–4 days round trip, with a possible Dzukou Valley trekking day.'],
@@ -22,7 +23,7 @@ export const adventureGuides = {
     links: [['Meghalaya adventure tour', '/tours/meghalaya-adventure-tour'], ['Motorbike expedition guide', '/tours/motorbike-expedition-northeast-india'], ['4x4 Meghalaya circuit', '/tours/4x4-expedition-meghalaya']],
   },
   'meghalaya-adventure-tour': {
-    title: 'Meghalaya adventure tour', image: IMG.rootBridge, imageAlt: 'Double-decker living root bridge, Nongriat',
+    title: 'Meghalaya adventure tour',
     lead: 'Build a Shillong-based trip around the Nongriat root-bridge trek, Sohra waterfalls and the Umngot river at Dawki. These are different kinds of days: plan the walking and driving separately.',
     sections: [
       ['A practical 4-day outline', 'Day 1: arrive in Shillong via Guwahati and visit Umiam Lake. Day 2: drive to Sohra for Nohkalikai Falls and Mawsmai Cave. Day 3: reserve a full day for the steep Nongriat descent and climb back; do not combine it with Dawki. Day 4: visit Mawlynnong and the Umngot river near Dawki before returning to Shillong or staying at the Dawki campsite.'],
@@ -38,7 +39,7 @@ export const adventureGuides = {
     links: [['Meghalaya packages', '/tours/meghalaya-tour-packages'], ['Adventure activities', '/guides/things-to-do-in-meghalaya'], ['Dawki campsite', '/stays/campsite-dawki']],
   },
   'motorbike-expedition-northeast-india': {
-    title: 'Motorbike expedition in Northeast India', image: IMG.bumla, imageAlt: 'Bum La pass road, Arunachal Pradesh',
+    title: 'Motorbike expedition in Northeast India',
     lead: 'Compare a gentle Meghalaya loop with longer rides to Tawang and Kohima. Daily distances are only one part of the plan: permits, altitude, fuel and daylight matter as much as the map.',
     sections: [
       ['Start with Meghalaya', 'The roughly 350 km Shillong–Dawki–Mawlynnong–Sohra loop works over 3–4 days. Roads are generally surfaced, with narrow village sections and blind bends on the Dawki descent. No ILP is required within Meghalaya.'],
@@ -54,7 +55,7 @@ export const adventureGuides = {
     links: [['Meghalaya motorbike route', '/expeditions/motorbike/meghalaya-loop'], ['Tawang motorbike route', '/expeditions/motorbike/guwahati-to-tawang'], ['Kohima motorbike route', '/expeditions/motorbike/guwahati-to-kohima']],
   },
   '4x4-expedition-meghalaya': {
-    title: '4x4 expedition in Meghalaya', image: IMG.dawki, imageAlt: 'The Umngot river at Dawki',
+    title: '4x4 expedition in Meghalaya',
     lead: 'A 3–4 day driving circuit from Shillong connects Dawki, Mawlynnong and Sohra. A high-clearance vehicle is useful for rougher approaches, but most main roads do not require four-wheel drive.',
     sections: [
       ['The loop', 'Leave Shillong for Dawki and the Umngot river, continue through Mawlynnong and the Riwai root bridge, then travel toward Sohra for Nohkalikai and Seven Sisters Falls. Return via Shillong. The circuit is roughly 350 km before local detours.'],
@@ -82,23 +83,21 @@ export default function AdventureLanding({ guide }: { guide: AdventureGuideKey }
       <div className="container mx-auto grid max-w-5xl items-center gap-8 px-4 pt-10 md:grid-cols-[minmax(0,1fr)_minmax(0,42%)] md:gap-10">
         <div className="min-w-0">
           <Link to="/expeditions" className="text-sm text-primary underline">All expeditions</Link>
-          <h1 className="mt-4 text-3xl font-bold sm:text-5xl">{content.title}</h1>
+          <h1 className="mt-4 text-3xl font-bold sm:text-5xl">{tm(content.title)}</h1>
           <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{content.lead}</p>
         </div>
-        <figure className="m-0 flex flex-col gap-1.5">
-          <img src={content.image} alt={content.imageAlt} className="aspect-[628/520] w-full rounded-[28px] object-cover" fetchPriority="high" />
-          <figcaption><PhotoCaption src={content.image} /></figcaption>
-        </figure>
+        <RouteHeroCard />
       </div>
       <div className="container mx-auto max-w-4xl px-4">
         <div className="mt-12 space-y-10">{content.sections.map(([heading, body]) => <section key={heading}>
-          <h2 className="text-2xl font-semibold">{heading}</h2>
+          <h2 className="text-2xl font-semibold">{tm(heading)}</h2>
           <p className="mt-3 leading-relaxed text-muted-foreground">{body}</p>
         </section>)}</div>
+        <RealPhotos className="mt-12" places={content.sections.map(([, body]) => body)} />
         <section className="mt-12 border-t border-border pt-8">
           <h2 className="text-2xl font-semibold">Before you travel</h2>
           <div className="mt-5 space-y-6">{content.faqs.map(([question, answer]) => <div key={question}>
-            <h3 className="text-lg font-semibold">{question}</h3>
+            <h3 className="text-lg font-semibold">{tm(question)}</h3>
             <p className="mt-2 leading-relaxed text-muted-foreground">{answer}</p>
           </div>)}</div>
         </section>

@@ -73,7 +73,7 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
   },
   'female-travellers': {
     title: "Safe Stays for Women — Female Dorms | XTSY Shillong",
-    description: "Female-only dorms with 24/7 security, CCTV, personal lockers. India's safest hostel for solo women travellers in Shillong.",
+    description: "In-house night security, CCTV, personal lockers and female staff on call. A hostel base for solo women travellers in Shillong.",
     keywords: "female hostel Shillong, women solo travel India, safe hostel women, girls dorm Meghalaya",
   },
   'work-from-home': {
@@ -84,7 +84,7 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
   'xtsy-270': {
     title: "Experience by XTSY — Glass Suite in New Shillong | XTSY",
     description: "India's first 270° panoramic glass suite in Shillong. Mountain views, luxury glamping. Perfect for couples & anniversaries.",
-    keywords: "glass suite Shillong, stargazing room India, luxury glamping Meghalaya, romantic stay Shillong",
+    keywords: "glass suite Shillong, luxury glamping Meghalaya, romantic stay Shillong",
   },
   'xtsy-rentals': {
     title: "Bike & Car Rentals in Shillong | XTSY Rentals",
@@ -117,8 +117,8 @@ const SEO_CONFIG: Record<string, { title: string; description: string; keywords?
     keywords: "places to visit Meghalaya, Meghalaya tourist places, Meghalaya tourism, best time visit Meghalaya",
   },
   tours: {
-    title: "Northeast India Tours from ₹7,999 | XTSY",
-    description: "30+ curated tours across Meghalaya, Nagaland, Assam, Arunachal Pradesh & Sikkim. Living root bridges, safaris, tribal festivals. From ₹7,999.",
+    title: "Northeast India Tours | XTSY",
+    description: "30+ curated tours across Meghalaya, Nagaland, Assam, and Arunachal Pradesh. Living root bridges, safaris, tribal festivals.",
     keywords: "Northeast India tours, Meghalaya tour packages, Nagaland tours, Assam safari, Arunachal Pradesh trips, Sikkim tours",
   },
 };

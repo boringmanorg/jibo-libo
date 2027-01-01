@@ -1,5 +1,6 @@
 import { avifSrcSet, avifUrl } from "@/data/cdnImages";
 import { SEO_CONTENT_UPDATED } from "@/lib/seo/contentUpdated";
+import { ctrHeadlineFor } from "@/data/ctrHeadlines";
 /**
  * TanStack-native head() builder.
  *
@@ -36,7 +37,7 @@ export interface RouteHeadInput {
   preloadImageSrcSet?: string;
   preloadImageSizes?: string;
   /** Optional phone-specific hero (e.g. a portrait crop): preloaded below 768px, the main one above. */
-  preloadMobile?: { href: string; srcSet: string; sizes?: string; type?: string };
+  preloadMobile?: { href: string; srcSet: string; sizes?: string; type?: string; /** Widest screen that uses it, in px (default 767). */ maxWidth?: number };
   /** JSON-LD objects rendered as <script type="application/ld+json"> */
   jsonLd?: Array<Record<string, unknown>>;
 }
@@ -55,13 +56,18 @@ function avifPreload(href?: string, srcSet?: string) {
   return set && url ? { href: url, srcSet: set } : null;
 }
 
-export function buildRouteHead(input: RouteHeadInput) {
-  const av = input.preloadImage ? avifPreload(input.preloadImage, input.preloadImageSrcSet) : null;
+export function buildRouteHead(routeInput: RouteHeadInput) {
+  // Click-focused search headlines (src/data/ctrHeadlines.ts) win over the page's own title and description.
+  const headline = routeInput.noIndex ? undefined : ctrHeadlineFor(routeInput.path);
+  const input: RouteHeadInput = headline ? { ...routeInput, title: headline.title, description: headline.description } : routeInput;
+  const av = !input.preloadImage ? null
+    : input.preloadImage.endsWith(".avif") && input.preloadImageSrcSet ? { href: input.preloadImage, srcSet: input.preloadImageSrcSet }
+    : avifPreload(input.preloadImage, input.preloadImageSrcSet);
   const url = canonicalFor(input.path);
   // Every page gets a social preview image (SEO audit, 4 Dec 2026): its own image, else its hero,
-  // else the hostel. Relative paths become absolute, as og:image needs.
+  // else the hostel. Relative paths become absolute, as og:image needs. Never an AVIF: link previews can't show it.
   const abs = (src?: string) => (!src ? undefined : src.startsWith('https://') ? src : src.startsWith('/') ? `${SITE_URL}${src}` : undefined);
-  const image = abs(input.image) ?? abs(input.preloadImage) ?? FALLBACK_OG_IMAGE;
+  const image = abs(input.image) ?? (input.preloadImage?.endsWith('.avif') ? undefined : abs(input.preloadImage)) ?? FALLBACK_OG_IMAGE;
 
   // Freshness and authorship for answer engines (SEO/AEO audit, 11 Dec 2026): a page whose own
   // schema carries no dateModified gets one WebPage node with dates, author and publisher.
@@ -120,7 +126,7 @@ export function buildRouteHead(input: RouteHeadInput) {
                   }
                 : {}),
               fetchPriority: "high" as const,
-              ...(input.preloadMobile ? { media: "(min-width: 768px)" } : {}),
+              ...(input.preloadMobile ? { media: `(min-width: ${(input.preloadMobile.maxWidth ?? 767) + 1}px)` } : {}),
             },
             ...(input.preloadMobile
               ? [
@@ -132,7 +138,7 @@ export function buildRouteHead(input: RouteHeadInput) {
                     imageSizes: input.preloadMobile.sizes || "100vw",
                     ...(input.preloadMobile.type ? { type: input.preloadMobile.type } : {}),
                     fetchPriority: "high" as const,
-                    media: "(max-width: 767px)",
+                    media: `(max-width: ${input.preloadMobile.maxWidth ?? 767}px)`,
                   },
                 ]
               : []),

@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import React, { Component, ErrorInfo, ReactNode } from 'react';
 
 interface Props {
@@ -148,7 +149,7 @@ class ErrorBoundary extends Component<Props, State> {
             </div>
             
             <h1 style={{ fontSize: '20px', fontWeight: 'bold', color: '#f9fafb', marginBottom: '8px' }}>
-              {!navigator.onLine ? 'You\'re offline' : 'Page couldn\'t load'}
+              {tm(!navigator.onLine ? 'You\'re offline' : 'Page couldn\'t load')}
             </h1>
             <p style={{ color: '#9ca3af', fontSize: '14px', marginBottom: '24px', lineHeight: '1.5' }}>
               {!navigator.onLine 

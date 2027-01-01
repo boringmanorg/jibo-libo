@@ -13,7 +13,7 @@ import { z } from "npm:zod@^3.23.8";
 var MCP_ROOMS = [
   {
     id: "xtsy-270",
-    name: "XTSY 270\xB0 Panorama Glass Ensuite",
+    name: "Experience by XTSY",
     category: "luxury",
     kind: "private",
     capacity: 2,
@@ -46,11 +46,11 @@ var MCP_ROOMS = [
     kind: "dorm",
     capacity: 4,
     property: "XTSY Travellers Hostel",
-    description: "Female-only dormitory with modern amenities and comfortable beds.",
+    description: "Currently sold out. Female-only dormitory with modern amenities and comfortable beds.",
     fromPriceInr: 419,
     originalPriceInr: 679,
     perUnit: "per bed / night",
-    bookable: true,
+    bookable: false,
     tag: "preferred_by_female"
   },
   {
@@ -179,7 +179,6 @@ var CDN_IMAGE_MAP = {
   "xtsy/Property Images 17.jpg": "/__l5e/assets-v1/61c31467-695a-4138-b269-399130c89aac/xtsy-property-images-17.jpg",
   "xtsy/Property Images 18.jpg": "/__l5e/assets-v1/cd81dabb-eda7-422c-8a47-bb2aa6492e70/xtsy-property-images-18.jpg",
   "xtsy/Property Images 19.jpg": "/__l5e/assets-v1/68b4762e-f1cd-42ba-a5dc-4d605440d5ce/xtsy-property-images-19.jpg",
-  "xtsy/Property Images 2.jpg": "/__l5e/assets-v1/1870fb93-0d3f-4009-b832-d54ed87926fd/xtsy-property-images-2.jpg",
   "xtsy/Property Images 20.jpg": "/__l5e/assets-v1/8d914b9e-d4d8-4dbf-887b-476cff745c8c/xtsy-property-images-20.jpg",
   "xtsy/Property Images 21.jpg": "/__l5e/assets-v1/0f7d2459-f9d1-4ad4-b5b9-00a91f69f670/xtsy-property-images-21.jpg",
   "xtsy/Property Images 22.jpg": "/__l5e/assets-v1/127581d4-9f99-482f-90a8-1cea49264177/xtsy-property-images-22.jpg",
@@ -189,7 +188,6 @@ var CDN_IMAGE_MAP = {
   "xtsy/Property Images 27.JPG": "/__l5e/assets-v1/f416f03c-a844-4fff-a21f-bf94128dc95d/xtsy-property-images-27.jpg",
   "xtsy/Property Images 28.JPG": "/__l5e/assets-v1/549f1bd8-d8e1-4d23-9ed9-105e88ac1e13/xtsy-property-images-28.jpg",
   "xtsy/Property Images 29.JPG": "/__l5e/assets-v1/114b297f-160f-4a42-a9d2-52b59c1db371/xtsy-property-images-29.jpg",
-  "xtsy/Property Images 3.jpg": "/__l5e/assets-v1/eeb8a73d-e32c-4453-9f77-ab0d81807612/xtsy-property-images-3.jpg",
   "xtsy/Property Images 4.jpg": "/__l5e/assets-v1/4f791d50-7db2-4fd2-84b3-3ea9c432b081/xtsy-property-images-4.jpg",
   "xtsy/Property Images 5.jpg": "/__l5e/assets-v1/2ea15529-3f9d-472d-8397-366f0eff6d69/xtsy-property-images-5.jpg",
   "xtsy/Property Images 6.jpg": "/__l5e/assets-v1/3cc41ef4-70bb-4a2c-adaa-82fcea2b8aba/xtsy-property-images-6.jpg",
@@ -197,7 +195,6 @@ var CDN_IMAGE_MAP = {
   "xtsy/Property Images 8.jpg": "/img/o/xtsy-hostel-front-1280.webp",
   "xtsy/Property Images 9.jpg": "/__l5e/assets-v1/f69c75e2-f1a0-4c50-abfc-e4c31028ed92/xtsy-property-images-9.jpg",
   "xtsy/TAB Bistro by XTSY 1.jpeg": "/__l5e/assets-v1/400db637-bd9f-43ca-b639-5c2e626497e5/xtsy-tab-bistro-by-xtsy-1.jpeg",
-  "xtsy/TAB Bistro by XTSY.jpeg": "/__l5e/assets-v1/25f05fa4-5f52-4eda-ab5a-216c4b4b5772/xtsy-tab-bistro-by-xtsy.jpeg",
   "xtsy/XTSY Travellers Hostel Header Color logo - no background.png": "/__l5e/assets-v1/9abe42de-cc4b-4109-80f9-a255c7e251db/xtsy-xtsy-travellers-hostel-header-color-logo-no-background.png",
   "xtsyvoyage/Arunachal Pradesh Cover Image.jpeg": "/__l5e/assets-v1/7c3e89c9-cddc-4c6a-894d-fdc3baf45b1a/xtsyvoyage-arunachal-pradesh-cover-image.jpeg",
   "xtsyvoyage/Arunachal Winter Cultural Festival.jpeg": "/__l5e/assets-v1/b9108ec6-9694-454d-a8b0-1a63e16f8520/xtsyvoyage-arunachal-winter-cultural-festival.jpeg",
@@ -2108,313 +2105,144 @@ import { defineTool as defineTool6 } from "npm:@lovable.dev/mcp-js@0.20.1";
 import { z as z6 } from "npm:zod@^3.23.8";
 
 // src/data/tabBistroMenu.ts
+var menuItem = (diet) => (name, rupees, label) => ({ name, price: `\u20B9${rupees}`, diet, ...label ? { label } : {} });
+var veg = menuItem("veg");
+var egg = menuItem("egg");
+var non = menuItem("non-veg");
 var menuSections = [
-  {
-    id: "beverages",
-    label: "Beverages",
-    icon: "\u2615",
-    categories: [
-      {
-        title: "Assam Tea & Coffee",
-        items: [
-          { name: "Black Tea", price: "\u20B939" },
-          { name: "Red Tea", price: "\u20B939" },
-          { name: "Lemon Honey Tea", price: "\u20B939" },
-          { name: "Milk Chai", price: "\u20B959" },
-          { name: "Espresso", price: "\u20B969" },
-          { name: "Cappuccino", price: "\u20B999" }
-        ]
-      },
-      {
-        title: "Lemonades",
-        items: [
-          { name: "Fresh Lime (Sweet/Salt)", price: "\u20B9129" },
-          { name: "Fresh Lemon Soda (Sweet/Salt)", price: "\u20B9149" },
-          { name: "Fresh Lemon Mint", price: "\u20B9169" },
-          { name: "Drinking Water 500 ml", price: "\u20B912" },
-          { name: "Drinking Water 1L", price: "\u20B924" }
-        ]
-      },
-      {
-        title: "Mocktails & Mojitos",
-        items: [
-          { name: "Virgin Mojito", price: "\u20B9149" },
-          { name: "Lychee Fruit Mojito", price: "\u20B9169" },
-          { name: "Passion Fruit Mojito", price: "\u20B9189" },
-          { name: "Green Apple Mojito", price: "\u20B9189" },
-          { name: "Oh Kiwi Rita", price: "\u20B9199" },
-          { name: "Pi\xF1a Colada", price: "\u20B9199" },
-          { name: "XTSY Blue Lagoon", price: "\u20B9199" },
-          { name: "Awesome Shillong", price: "\u20B9229" }
-        ]
-      },
-      {
-        title: "Signature Beverages",
-        items: [
-          { name: "Chocolate Shake", price: "\u20B9189" },
-          { name: "Oreo Shake", price: "\u20B9199" },
-          { name: "Strawberry Shake", price: "\u20B9199" },
-          { name: "Caramel KitKat Shake", price: "\u20B9229" },
-          { name: "Cold Coffee", price: "\u20B9229" },
-          { name: "Arabian Fruit & Nut Shake", price: "\u20B9289" }
-        ]
-      }
-    ]
-  },
   {
     id: "breakfast",
     label: "Breakfast",
-    icon: "\u{1F373}",
+    serving: "morning",
     categories: [
-      {
-        title: "Breakfast & Bites (8:45 am \u2013 10:45 am)",
-        items: [
-          { name: "North Indian Poha", price: "\u20B9139" },
-          { name: "Aloo Paratha", price: "\u20B9129" },
-          { name: "Onion Paratha", price: "\u20B9139" },
-          { name: "Masala Omelette", price: "\u20B9139" },
-          { name: "Italian Cheese Omelette", price: "\u20B9149" },
-          { name: "Mushroom Cheese Omelette", price: "\u20B9169" },
-          { name: "Bread Omelette", price: "\u20B9169" },
-          { name: "Paneer Paratha", price: "\u20B9169" },
-          { name: "Pancake with Maple Syrup", price: "\u20B9179" },
-          { name: "Chicken Cheese Omelette", price: "\u20B9189" },
-          { name: "Masala Bread Omelette", price: "\u20B9189" },
-          { name: "Pancake Sundae with Ice Cream", price: "\u20B9269" },
-          { name: "English Breakfast", price: "\u20B9329" },
-          { name: "American Breakfast", price: "\u20B9389" }
-        ]
-      },
-      {
-        title: "Signature South Indian",
-        items: [
-          { name: "Kerala Parotta (2 Pcs) with Chicken Gravy", price: "\u20B9199" },
-          { name: "Tomato Rasam with Steamed Rice", price: "\u20B9229" },
-          { name: "Chicken Rasam with Steamed Rice", price: "\u20B9259" },
-          { name: "XTSY Spl. Curd Rice with Chicken 65", price: "\u20B9269" },
-          { name: "XTSY Spl. Chicken Ghee Roasted", price: "\u20B9329" }
-        ]
-      }
+      { title: "Indian", items: [veg("North Indian Poha", 140), veg("Aloo Stuffed Paratha", 150), veg("Puri Sabji (3 pcs)", 160), veg("Paneer Stuffed Paratha", 180), veg("Cheese Aloo Stuffed Paratha", 190)] },
+      { title: "Toast (2 pcs)", items: [veg("Butter Toast", 90), veg("Chilli Cheese Toast", 150)] },
+      { title: "Eggs", items: [egg("Plain Omelette", 120), egg("Masala Omelette", 150), egg("Bread Omelette", 160), egg("Cheese Omelette", 170)] },
+      { title: "Dosa", items: [veg("Masala Dosa", 180), egg("Egg Dosa", 180), veg("Ghee Dosa", 200)] }
     ]
   },
   {
-    id: "soups",
-    label: "Soups",
-    icon: "\u{1F372}",
+    id: "sandwiches",
+    label: "Sandwiches",
+    serving: "morning",
+    note: "Breakfast only.",
     categories: [
-      {
-        title: "XTSY Signature Soups",
-        items: [
-          { name: "Lemon Coriander (Veg)", price: "\u20B9149" },
-          { name: "Lemon Coriander (Non Veg)", price: "\u20B9159" },
-          { name: "Sweet Corn Soup (Veg)", price: "\u20B9159" },
-          { name: "Clear Soup (Non Veg)", price: "\u20B9159" },
-          { name: "Sweet Corn Soup (Non Veg)", price: "\u20B9169" },
-          { name: "Hot & Sour Soup (Veg)", price: "\u20B9169" },
-          { name: "Manchow Soup (Veg)", price: "\u20B9169" },
-          { name: "Hot & Sour Soup (Non Veg)", price: "\u20B9179" },
-          { name: "Manchow Soup (Non Veg)", price: "\u20B9179" },
-          { name: "Cream of Tomato", price: "\u20B9199" }
-        ]
-      }
+      { title: "Sandwiches", items: [veg("Veg & Cheese Sandwich", 150, "Veg & Cheese"), egg("Egg & Cheese Sandwich", 170, "Egg & Cheese"), veg("Masala Paneer Sandwich", 180, "Masala Paneer"), non("Chicken & Cheese Sandwich", 200, "Chicken & Cheese")] }
     ]
   },
   {
-    id: "appetizers",
-    label: "Appetizers",
-    icon: "\u{1F357}",
+    id: "maggi",
+    label: "Maggi",
+    serving: "morning",
+    note: "Breakfast only.",
+    categories: [{ title: "Maggi", items: [egg("Egg Maggi", 120), veg("Cheese Maggi", 130), non("Chicken Maggi", 160)] }]
+  },
+  {
+    id: "coffee-and-shakes",
+    label: "Coffee & Shakes",
+    serving: "all-day",
     categories: [
-      {
-        title: "Non Veg Appetizers",
-        items: [
-          { name: "Crispy Chicken 65", price: "\u20B9299" },
-          { name: "Wings of Heaven (6PC/12PC)", price: "\u20B9349/699" },
-          { name: "Drums of Heaven (6PC/12PC)", price: "\u20B9369/739" },
-          { name: "Hot Chilli Prawns", price: "\u20B9389" },
-          { name: "Prawns Kung Pao", price: "\u20B9389" },
-          { name: "Prawns Hot Schezwan", price: "\u20B9389" }
-        ]
-      },
-      {
-        title: "Veg Appetizers",
-        items: [
-          { name: "Paneer Manchurian Dry", price: "\u20B9279" },
-          { name: "Paneer Hot Schezwan Dry", price: "\u20B9279" },
-          { name: "Paneer Fusion Kung Pao", price: "\u20B9279" },
-          { name: "Mushroom Manchurian Dry", price: "\u20B9289" },
-          { name: "Mushroom Hot Schezwan Dry", price: "\u20B9289" },
-          { name: "Mushroom Kung Pao", price: "\u20B9289" }
-        ]
-      },
-      {
-        title: "Tandoori Appetizers",
-        items: [
-          { name: "Tandoori Malai Broccoli", price: "\u20B9299" },
-          { name: "Tandoori Paneer Tikka", price: "\u20B9329" },
-          { name: "Tandoori Mushroom Tikka", price: "\u20B9329" },
-          { name: "Tandoori Chicken Tikka", price: "\u20B9329" },
-          { name: "Tandoori Prawns", price: "\u20B9389" },
-          { name: "Tandoori Chicken (Half/Full)", price: "\u20B9399/789" }
-        ]
-      }
+      { title: "Coffee & shakes", items: [veg("Espresso", 70), veg("Milk Coffee", 100), veg("Cappuccino", 120), veg("Vanilla Milkshake", 180), veg("Chocolate Milkshake", 180), veg("Cold Coffee", 200)] },
+      { title: "Tea & hot chocolate", items: [veg("Black / Red Tea", 40), veg("Milk Chai", 60), veg("Lemon Honey Tea", 80), veg("Hot Chocolate", 200)] },
+      { title: "Lime & water", items: [veg("Drinking Water, 500 ml", 12), veg("Drinking Water, 1 litre", 24), veg("Fresh Lime: sweet, salt or both", 100)] }
     ]
   },
   {
-    id: "mains",
-    label: "Mains",
-    icon: "\u{1F35B}",
+    id: "south-indian",
+    label: "South Indian",
+    serving: "evening",
     categories: [
-      {
-        title: "Indian Gravies \u2014 Veg",
-        items: [
-          { name: "Mixed Vegetable Gravy", price: "\u20B9299" },
-          { name: "Matar Mushroom Masala", price: "\u20B9329" },
-          { name: "Paneer Butter Masala", price: "\u20B9329" },
-          { name: "Paneer Lababdar", price: "\u20B9329" },
-          { name: "Kadhai Paneer", price: "\u20B9329" }
-        ]
-      },
-      {
-        title: "Indian Gravies \u2014 Non Veg",
-        items: [
-          { name: "Chicken Curry", price: "\u20B9299" },
-          { name: "Chicken Butter Masala", price: "\u20B9329" },
-          { name: "Chicken Tikka Masala", price: "\u20B9329" },
-          { name: "Kadhai Chicken", price: "\u20B9329" },
-          { name: "XTSY Chicken Kosha", price: "\u20B9329" }
-        ]
-      },
-      {
-        title: "Dal Specials",
-        items: [
-          { name: "Yellow Dal Tadka", price: "\u20B9269" },
-          { name: "XTSY Spl. Dal Makhani", price: "\u20B9299" }
-        ]
-      },
-      {
-        title: "Chinese Gravy \u2014 Veg",
-        items: [
-          { name: "Veg Manchurian Gravy", price: "\u20B9279" },
-          { name: "Veg Schezwan Gravy", price: "\u20B9279" },
-          { name: "Paneer Chilli Gravy", price: "\u20B9299" },
-          { name: "Paneer Manchurian Gravy", price: "\u20B9329" },
-          { name: "Mushroom Chilli Gravy", price: "\u20B9329" },
-          { name: "Mushroom Manchurian Gravy", price: "\u20B9349" }
-        ]
-      },
-      {
-        title: "Chinese Gravy \u2014 Non Veg",
-        items: [
-          { name: "Chilli Chicken Gravy", price: "\u20B9329" },
-          { name: "Chicken Schezwan Gravy", price: "\u20B9329" },
-          { name: "Chicken Manchurian Gravy", price: "\u20B9349" },
-          { name: "Chicken Cheese Manchurian Gravy", price: "\u20B9369" },
-          { name: "Honey Chilli Chicken Gravy", price: "\u20B9389" },
-          { name: "Chef's Special Chicken Gravy", price: "\u20B9389" }
-        ]
-      }
+      { title: "Starters", items: [non("Crispy Chicken 65", 280), non("Chicken Hot Pepper", 320)] },
+      { title: "Parotta with gravy", items: [veg("2 Parotta + Plain Gravy", 150), egg("2 Parotta + Egg Gravy", 180), non("2 Parotta + Chicken Gravy", 240)] }
     ]
   },
   {
-    id: "rice-breads",
-    label: "Rice & Breads",
-    icon: "\u{1F35A}",
+    id: "italian-continental",
+    label: "Italian & Continental",
+    serving: "evening",
     categories: [
-      {
-        title: "Pulao & Rice",
-        items: [
-          { name: "Steamed Rice", price: "\u20B999" },
-          { name: "Jeera Rice", price: "\u20B9139" },
-          { name: "Ghee Rice", price: "\u20B9169" },
-          { name: "Veg Pulao", price: "\u20B9199" },
-          { name: "XTSY Spl. Dal Khichdi", price: "\u20B9259" }
-        ]
-      },
-      {
-        title: "XTSY Dum Biriyani",
-        items: [
-          { name: "XTSY Egg Biriyani", price: "\u20B9299" },
-          { name: "XTSY Chicken Biriyani", price: "\u20B9329" },
-          { name: "XTSY Chicken Mandi Biriyani (Half \u2014 Serves 2)", price: "\u20B9639" },
-          { name: "XTSY Chicken Mandi Biriyani (Full \u2014 Serves 4)", price: "\u20B91229" }
-        ]
-      },
-      {
-        title: "Chinese Fried Rice & Noodles (Veg/Chicken/Seafood)",
-        items: [
-          { name: "Burned Garlic Fried Rice", price: "\u20B9249/289/339" },
-          { name: "Hot Schezwan Fried Rice", price: "\u20B9249/289/339" },
-          { name: "Burned Garlic Hakka Noodles", price: "\u20B9259/299/349" },
-          { name: "Hot Schezwan Hakka Noodles", price: "\u20B9259/299/349" }
-        ]
-      },
-      {
-        title: "Hot Tandoori Breads",
-        items: [
-          { name: "Tandoori Roti (Plain/Butter)", price: "\u20B939/49" },
-          { name: "Laccha Paratha (Plain/Butter)", price: "\u20B949/59" },
-          { name: "Naan (Plain/Butter)", price: "\u20B959/69" },
-          { name: "Garlic Naan", price: "\u20B969" },
-          { name: "Kulcha (Plain)", price: "\u20B989" },
-          { name: "Onion Kulcha", price: "\u20B999" },
-          { name: "Masala Kulcha", price: "\u20B9129" },
-          { name: "Cheese Kulcha", price: "\u20B9139" }
-        ]
-      }
+      { title: "Pasta", items: [veg("Alfredo White Pasta, Veg", 320, "Alfredo White, Veg"), veg("Arrabbiata Red Pasta, Veg", 320, "Arrabbiata Red, Veg"), non("Alfredo White Pasta, Chicken", 340, "Alfredo White, Chicken"), non("Arrabbiata Red Pasta, Chicken", 340, "Arrabbiata Red, Chicken")] },
+      { title: "French fries", items: [veg("Salted French Fries", 160, "Salted"), veg("Peri Peri French Fries", 190, "Peri Peri")] }
     ]
   },
   {
-    id: "specials",
-    label: "Specials & Desserts",
-    icon: "\u2B50",
+    id: "indian",
+    label: "Indian",
+    serving: "evening",
     categories: [
-      {
-        title: "XTSY Hand-Crafted Pastas (Veg/Chicken/Seafood)",
-        items: [
-          { name: "Alfredo White", price: "\u20B9329/349/389" },
-          { name: "Al Arrabiata Red", price: "\u20B9329/349/389" }
-        ]
-      },
-      {
-        title: "Chopsuey with Love! (Veg/Chicken/Seafood)",
-        items: [
-          { name: "American Chopsuey", price: "\u20B9289/329/379" },
-          { name: "Chinese Garlic Chopsuey", price: "\u20B9299/349/399" }
-        ]
-      },
-      {
-        title: "Snack Corner",
-        items: [
-          { name: "French Fries", price: "\u20B9149" },
-          { name: "Papad Masala", price: "\u20B9159" },
-          { name: "Peanut Masala", price: "\u20B9169" },
-          { name: "Peri Peri Fries", price: "\u20B9179" }
-        ]
-      },
-      {
-        title: "Desserts",
-        items: [
-          { name: "Ice Cream (Chocolate/Vanilla/Strawberry)", price: "\u20B9149" },
-          { name: "Fruit Bowl", price: "\u20B9159" },
-          { name: "Fruit Bowl with Cream", price: "\u20B9189" },
-          { name: "Fruit Salad", price: "\u20B9189" },
-          { name: "Hot Brownie", price: "\u20B9229" },
-          { name: "Hot Brownie with Ice Cream", price: "\u20B9259" },
-          { name: "XTSY Spl. Classic Kunafa", price: "\u20B9349" },
-          { name: "XTSY Spl. Classic Cream Kunafa", price: "\u20B9389" }
-        ]
-      }
+      { title: "Veg curries & dal", items: [veg("Yellow Dal Tadka", 240), veg("Mixed Vegetable Gravy", 280), veg("XTSY Spl. Dal Makhani", 280), veg("Matar Paneer Masala", 300), veg("Kadhai Paneer", 320), veg("Paneer Butter Masala", 320)] },
+      { title: "Rice, papad & khichdi", items: [veg("Roasted Papad (2 pcs)", 50), veg("Steamed Rice", 100), veg("Jeera Rice", 140), veg("XTSY Spl. Dal Khichdi", 260)] },
+      { title: "Chicken & egg curries", items: [egg("Egg Curry", 200), egg("Egg Masala", 220), non("Chicken Curry", 280), non("Chicken Pepper Masala", 320), non("Chicken Butter Masala", 340), non("Kadhai Chicken", 340), non("XTSY Chicken Kosha", 340)] },
+      { title: "Breads", items: [veg("Tawa Roti (1 pc)", 40), veg("Butter Tawa Roti (1 pc)", 60), veg("Laccha Paratha", 60)] }
+    ]
+  },
+  {
+    id: "biryani",
+    label: "Biryani",
+    serving: "evening",
+    note: "Each serves one.",
+    categories: [{ title: "Biryani", items: [veg("XTSY Veg Biryani", 260), egg("XTSY Egg Biryani", 290), non("XTSY Chicken Biryani", 340), non("XTSY Chicken 65 Biryani", 380)] }]
+  },
+  {
+    id: "chinese",
+    label: "Chinese",
+    serving: "evening",
+    categories: [
+      { title: "Starters", note: "All starters are dry.", items: [veg("Paneer Chilli, dry", 300, "Paneer Chilli"), veg("Hot Schezwan Paneer, dry", 300, "Hot Schezwan Paneer"), veg("Burned Garlic Paneer, dry", 300, "Burned Garlic Paneer"), non("Chicken Chilli, dry", 320, "Chicken Chilli"), non("Wings of Heaven, 6 pcs", 320), non("Drums of Heaven, 6 pcs", 340), non("Wings of Heaven, 12 pcs", 640), non("Drums of Heaven, 12 pcs", 680)] },
+      { title: "Fried rice", items: [veg("Burned Garlic Veg Fried Rice", 250, "Burned Garlic Veg"), veg("Hot Schezwan Veg Fried Rice", 250, "Hot Schezwan Veg"), non("Burned Garlic Chicken Fried Rice", 290, "Burned Garlic Chicken"), non("Hot Schezwan Chicken Fried Rice", 290, "Hot Schezwan Chicken")] },
+      { title: "Soups", items: [veg("Manchow Soup, Veg", 160, "Manchow, Veg"), veg("Hot & Sour Soup, Veg", 160, "Hot & Sour, Veg"), veg("Clear Soup, Veg", 160), non("Clear Soup, Non-veg", 160), non("Manchow Soup, Chicken", 190, "Manchow, Chicken"), non("Hot & Sour Soup, Chicken", 190, "Hot & Sour, Chicken")] },
+      { title: "Hakka noodles", items: [veg("Burned Garlic Veg Hakka Noodles", 260, "Burned Garlic Veg"), veg("Hot Schezwan Veg Hakka Noodles", 260, "Hot Schezwan Veg"), non("Burned Garlic Chicken Hakka Noodles", 300, "Burned Garlic Chicken"), non("Hot Schezwan Chicken Hakka Noodles", 300, "Hot Schezwan Chicken")] }
+    ]
+  },
+  {
+    id: "tandoori",
+    label: "Tandoori",
+    serving: "evening",
+    note: "Only when the tandoor is open.",
+    categories: [
+      { title: "Starters", items: [veg("Tandoori Paneer Tikka", 320), non("Tandoori Chicken Tikka", 340)] },
+      { title: "Roti & naan", items: [veg("Tandoori Roti (1 pc)", 40), veg("Butter Tandoori Roti (1 pc)", 50), veg("Plain Naan", 50), veg("Butter Naan", 60), veg("Garlic Naan", 80)] },
+      { title: "Tandoori gravies", items: [veg("Paneer Tikka Masala", 340), non("Chicken Tikka Masala", 360)] },
+      { title: "Kulcha", items: [veg("Plain Kulcha", 60), veg("Onion Kulcha", 80), veg("Masala Kulcha", 100), veg("Cheese Kulcha", 140)] }
+    ]
+  },
+  {
+    id: "desserts",
+    label: "Desserts",
+    serving: "evening",
+    categories: [
+      { title: "Ice cream", items: [veg("Ice Cream of Choice, 1 scoop", 100)], note: "Vanilla or chocolate." },
+      { title: "Add-ons for desserts", items: [veg("Chocolate Syrup", 25), veg("Cashew / Nuts", 35)] }
     ]
   }
 ];
+var DIET_LABEL = { veg: "Veg", egg: "Contains egg", "non-veg": "Non-veg" };
+var SERVING_LABEL = { morning: "Morning", "all-day": "All day", evening: "Evening" };
+
+// src/data/tabBistroHours.ts
+var BISTRO_BREAKFAST = { opens: "08:45", closes: "11:30", label: "8:45 \u2013 11:30 AM" };
+var BISTRO_EVENING = { opens: "16:30", closes: "23:00", label: "4:30 \u2013 11 PM" };
+var BISTRO_BREAKFAST_LAST_ORDER = { time: "11:15", label: "11:15 AM" };
+var BISTRO_LAST_ORDER = { time: "22:30", label: "10:30 PM" };
+var BISTRO_LUNCH_DETAILS = "Closed for lunch service; lunch preorders are accepted subject to confirmation.";
+var BISTRO_HOURS_SHORT = `Breakfast ${BISTRO_BREAKFAST.label} \xB7 Dinner ${BISTRO_EVENING.label}`;
+var BISTRO_HOURS_SENTENCE = `Open daily for breakfast ${BISTRO_BREAKFAST.label} (last order ${BISTRO_BREAKFAST_LAST_ORDER.label}) and dinner ${BISTRO_EVENING.label} (last order ${BISTRO_LAST_ORDER.label}). ${BISTRO_LUNCH_DETAILS}`;
+var BISTRO_HOURS_META = "Breakfast 8:45\u201311:30 AM & dinner 4:30\u201311 PM daily (last order 10:30 PM); lunch by preorder.";
+var BISTRO_SLOT_RANGES = [
+  { from: 8 * 60 + 45, to: 11 * 60 + 15 },
+  { from: 16 * 60 + 30, to: 22 * 60 + 30 }
+];
+function isValidBistroRequestTime(kind, time, offeredTableTimes) {
+  return kind === "lunch-preorder" ? /^([01]\d|2[0-3]):[0-5]\d$/.test(time) : offeredTableTimes.includes(time);
+}
 
 // src/lib/mcp/tools/get-bistro-menu.ts
 var get_bistro_menu_default = defineTool6({
   name: "get_bistro_menu",
   title: "Get TAB Bistro menu",
-  description: "Get the TAB Bistro by XTSY menu (Shillong) \u2014 beverages, food, fusion dishes and more, with INR prices. Optionally filter to one menu section.",
+  description: "Get the TAB Bistro by XTSY menu (Shillong) \u2014 breakfast, sandwiches, coffee, South Indian, Indian, biryani, Chinese, tandoori, pasta and desserts, with INR prices, veg / egg / non-veg markers and serving times. Optionally filter to one menu section.",
   inputSchema: {
-    section: z6.string().optional().describe("Optional section id or label to filter, e.g. 'beverages'.")
+    section: z6.string().optional().describe("Optional section id or label to filter, e.g. 'breakfast' or 'tandoori'.")
   },
   annotations: { readOnlyHint: true, idempotentHint: true, openWorldHint: false },
   handler: ({ section }) => {
@@ -2431,16 +2259,16 @@ var get_bistro_menu_default = defineTool6({
     const text = sections.map((s) => {
       const cats = s.categories.map(
         (c) => `  ${c.title}:
-` + c.items.map((it) => `    - ${it.name} \u2014 ${it.price}`).join("\n")
+` + c.items.map((it) => `    - ${it.name} \u2014 ${it.price} (${DIET_LABEL[it.diet]})`).join("\n")
       ).join("\n");
-      return `${s.label}
+      return `${s.label} (${SERVING_LABEL[s.serving]}${s.note ? `; ${s.note}` : ""})
 ${cats}`;
     }).join("\n\n");
     return {
-      content: [{ type: "text", text: `TAB Bistro by XTSY menu:
+      content: [{ type: "text", text: `TAB Bistro by XTSY menu. ${BISTRO_HOURS_SENTENCE}
 
 ${text}` }],
-      structuredContent: { sections }
+      structuredContent: JSON.parse(JSON.stringify({ sections }))
     };
   }
 });
@@ -2457,10 +2285,10 @@ var HOSTEL_INFO = {
     {
       name: "XTSY Travellers Hostel",
       tagline: "Northeast India's Best Budget Accommodation",
-      about: "NEITA 2025-nominated backpacker hostel in New Shillong Township \u2014 female-safe, 24/7 check-in."
+      about: "NEITA 2025-nominated backpacker hostel in New Shillong Township \u2014 female-safe. Check-in is from 12 PM until 11:30 PM; the gate opens at 9 AM."
     },
     {
-      name: "Experience by XTSY (XTSY 270\xB0)",
+      name: "Experience by XTSY",
       tagline: "India's First 270\xB0 Stargaze Glamping Ensuite",
       about: "A first-of-its-kind panoramic glass suite designed for stargazing, anniversaries and slow luxury \u2014 built and operated in Shillong."
     }

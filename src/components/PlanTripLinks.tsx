@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { destinationPath } from '@/data/neTaxonomy';
 import { Link } from '@/lib/router-compat';
 import { MapPin, BedDouble, CalendarCheck } from 'lucide-react';
@@ -52,7 +53,7 @@ const PlanTripLinks = ({ slugs, bookingAnchor, heading, source }: PlanTripLinksP
       className="mt-12 rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/10 to-accent/10 p-6 md:p-8"
     >
       <h2 className="text-xl md:text-2xl font-bold text-foreground">
-        {heading ?? 'Plan Your Trip — Destinations & Where to Stay'}
+        {tm(heading ?? 'Plan Your Trip — Destinations & Where to Stay')}
       </h2>
 
       {destinations.length > 0 && (
@@ -80,7 +81,7 @@ const PlanTripLinks = ({ slugs, bookingAnchor, heading, source }: PlanTripLinksP
       <div className="mt-6 flex flex-col gap-4 rounded-xl bg-background/60 p-5 md:flex-row md:items-center md:justify-between">
         <div>
           <h3 className="flex items-center gap-2 text-base md:text-lg font-bold text-foreground">
-            <BedDouble className="h-5 w-5 text-primary" /> Stay with XTSY in Shillong
+            <BedDouble className="h-5 w-5 text-primary" /> Stay with XTSY™ in Shillong
           </h3>
           <p className="mt-1 max-w-xl text-sm text-muted-foreground">{anchor}.</p>
         </div>

@@ -2,10 +2,12 @@
  * SiteFooter (v2) — crimson word marquee + ink footer with the real address,
  * the partner-facilitation note and every key link.
  */
+import { tm } from '@/lib/tm';
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
 import { LISTING_LOGOS, SOCIAL_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
 import { Marquee, XtsyMark, WHATSAPP_DISPLAY } from './primitives';
+import { Skyline } from './Spot';
 import { BOOKING_URL } from '@/data/booking';
 
 const COLS = [
@@ -46,8 +48,9 @@ const COLS = [
       { to: '/tab-bistro', label: 'TAB Bistro' },
       { to: '/tab-bistro/catering', label: 'Catering' },
       { to: '/about/merch', label: 'Merch' },
-      { to: '/tours/destination-wedding-shillong', label: 'Destination weddings' },
+      { to: '/tours/destination-wedding-meghalaya', label: 'Meghalaya weddings' },
       { to: '/stays', label: 'All XTSY stays' },
+      { to: '/gallery', label: 'Real photo gallery' },
       { to: '/guides/meghalaya-festivals', label: 'Meghalaya festivals' },
       { to: '/about', label: 'About us' },
     ],
@@ -70,6 +73,7 @@ const MAPS_URL = 'https://maps.google.com/maps?cid=8608608996389917352';
 export default function SiteFooter() {
   return (
     <div className="xt">
+      <Skyline />
       <Marquee
         className="bg-xt-crimson text-xt-paper"
         markFill="#F4EFE8"
@@ -83,14 +87,14 @@ export default function SiteFooter() {
               <span className="font-display text-[40px] tracking-[0.15em] text-xt-paper">XTSY<sup className="text-[14px] tracking-normal">™</sup></span>
             </div>
             <address className="text-[14px] not-italic leading-relaxed">
-              <strong className="text-xt-paper">XTSY Travellers Hostel</strong>
+              <strong className="text-xt-paper">XTSY™ Travellers Hostel</strong>
               <br />
               Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya – 793018
               <br />
               Near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University
             </address>
             <p className="m-0 text-[13px] leading-relaxed text-[#9EA6B8]">
-              XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.
+              This hostel is a direct franchise. Shnonpedeng Riverside Camping by XTSY™ and House of XTSY™, Sohra are trusted accommodation partners of Voyage by XTSY™. Across the rest of Northeast India, XTSY plans tours, transport and rentals.
             </p>
             <p className="m-0 text-[14px] leading-loose">
               <a href="tel:+918837317070" className="inline-block py-1.5 text-xt-paper hover:text-xt-rose">{WHATSAPP_DISPLAY}</a>
@@ -104,17 +108,17 @@ export default function SiteFooter() {
           </div>
           {COLS.map((col) => (
             <nav key={col.title} aria-label={col.title} className="flex flex-col gap-2.5">
-              <div className="font-display text-[17px] tracking-[0.18em] text-xt-rose">{col.title}</div>
+              <div className="text-[16px] font-extrabold text-white">{tm(col.title)}</div>
               {col.links.map((l) => (
-                <Link key={l.to + l.label} to={l.to} className="inline-block py-1.5 text-[14px] text-[#E4D9C8] hover:text-white">
-                  {l.label}
+                <Link key={l.to + l.label} to={l.to} className="inline-block py-1.5 text-[14px] text-[#DFE5EE] hover:text-white">
+                  {tm(l.label)}
                 </Link>
               ))}
             </nav>
           ))}
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-[#383D52] pt-5 text-[13px] text-[#A3ABC2] md:flex-row md:items-center md:justify-between">
-          <span>© {new Date().getFullYear()} XTSY™ is a trademark of XTSY Ventures Private Limited, the brand owner and franchisor.</span>
+          <span suppressHydrationWarning>© {new Date().getFullYear()} XTSY™ is a trademark of XTSY Ventures Private Limited, the brand owner and franchisor.</span>
           <span className="font-display text-[20px] tracking-[0.25em] text-xt-rose">Travel.Sleep.Binge</span>
         </div>
       </footer>

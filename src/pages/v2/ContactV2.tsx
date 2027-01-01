@@ -21,7 +21,7 @@ const TOPICS = ['A room or dorm bed', 'Experience by XTSY', 'A tour package', 'B
 
 const CONTACT_FAQS = [
   { q: 'What is the fastest way to reach XTSY?', a: 'WhatsApp the XTSY desk on +91 88373 17070 — it is answered day and night. You can also email booking@xtsy.one for bookings and enquiries, or admin@xtsy.one for billing, invoices and policies.' },
-  { q: 'What are the check-in and check-out times?', a: 'Check-in is from 12 PM and check-out is at 11 AM. Arriving late? Message the desk on WhatsApp so we can plan your arrival.' },
+  { q: 'What are the check-in and check-out times?', a: 'Check-in is from 12 PM and check-out is at 11 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM.' },
   { q: 'Can I cancel my booking?', a: BOOKING_POLICY_ANSWER },
   { q: 'Can I bring my pet?', a: 'Cats and birds are most welcome. Dogs are accepted depending on breed and size. Contact the XTSY desk before booking for any additional charges.' },
 ];
@@ -37,7 +37,7 @@ export default function ContactV2() {
     { k: 'WhatsApp', v: WHATSAPP_DISPLAY, cta: 'Chat now', href: waLink("Hi XTSY! I'd like to get in touch.", 'contact'), cls: 'bg-xt-crimson text-white' },
     { k: 'Call', v: PHONE, cta: 'Call us', href: `tel:${PHONE_TEL}`, cls: 'bg-white text-xt-ink' },
     { k: 'Email', v: EMAIL, cta: 'Write to us', href: `mailto:${EMAIL}`, cls: 'bg-white text-xt-ink' },
-    { k: 'Instagram', v: '@xtsy.one', cta: 'Follow', href: 'https://www.instagram.com/xtsy.one?utm_source=xtsy.one&utm_medium=referral&utm_campaign=contact', cls: 'bg-xt-slate text-xt-paper' },
+    { k: 'Instagram', v: '@xtsy.shillong', cta: 'Follow', href: 'https://www.instagram.com/xtsy.shillong?utm_source=xtsy.one&utm_medium=referral&utm_campaign=contact', cls: 'bg-xt-slate text-xt-paper' },
   ];
   const input = 'h-12 w-full rounded-xl border-[1.5px] border-xt-line bg-white px-3.5 text-[15px] text-xt-ink focus:border-xt-crimson focus:outline-none';
   return (

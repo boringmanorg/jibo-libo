@@ -1,337 +1,128 @@
+/**
+ * TAB Bistro by XTSY — official menu (Flavour. Food. Fusion.).
+ *
+ * Source of truth: the current printed menu. Item order follows the printed card so the two can
+ * be checked line by line. `name` is the full dish name used on its own by Google, AI assistants
+ * and the helpline; `label` is the shorter wording printed under the category heading.
+ *
+ * These prices are served to Google as schema.org Offer data via tabBistroSchema.ts, so a stale
+ * figure here becomes a wrong price in search results. Update this file whenever the printed menu
+ * changes, and nowhere else. No GST is added to any price.
+ */
+export type Diet = 'veg' | 'egg' | 'non-veg';
+/** When the kitchen serves a section: breakfast window, both windows, or the evening window. */
+export type Serving = 'morning' | 'all-day' | 'evening';
+
 export interface MenuItem {
   name: string;
   price: string;
+  diet: Diet;
+  /** Wording on the printed menu when it is shorter than the full name. */
+  label?: string;
 }
 
 export interface MenuCategory {
   title: string;
   items: MenuItem[];
-  /** Add-ons and serving notes printed under this category on the physical menu. */
+  /** Serving notes printed under this category. */
   note?: string;
 }
 
 export interface MenuSection {
   id: string;
   label: string;
-  icon: string;
+  serving: Serving;
   categories: MenuCategory[];
+  /** Printed beside the section's serving time. */
+  note?: string;
 }
 
-/**
- * TAB Bistro by XTSY — official menu (Flavour. Food. Fusion.)
- *
- * Source of truth: the current printed menu. Item order follows the printed
- * card so the two can be checked against each other line by line.
- *
- * These prices are served to Google as schema.org Offer data via
- * tabBistroSchema.ts, so a stale figure here becomes a wrong price in search
- * results. Update this file whenever the printed menu changes, and nowhere
- * else.
- *
- * Prices are in INR; the menu price is the price charged.
- */
+const item = (diet: Diet) => (name: string, rupees: number, label?: string): MenuItem => ({ name, price: `₹${rupees}`, diet, ...(label ? { label } : {}) });
+const veg = item('veg');
+const egg = item('egg');
+const non = item('non-veg');
 
 export const menuSections: MenuSection[] = [
   {
-    id: "beverages",
-    label: "Beverages",
-    icon: "☕",
+    id: 'breakfast', label: 'Breakfast', serving: 'morning',
     categories: [
-      {
-        title: "Assam Tea & Coffee",
-        items: [
-          { name: "Black Tea", price: "₹40" },
-          { name: "Red Tea", price: "₹40" },
-          { name: "Lemon Honey Tea", price: "₹60" },
-          { name: "Milk Chai", price: "₹60" },
-          { name: "Espresso", price: "₹60" },
-          { name: "Cappuccino", price: "₹100" },
-        ],
-        note: "Sugar / no sugar to your preference. Extra sugar ₹10.",
-      },
-      {
-        title: "Lemonades",
-        items: [
-          { name: "Fresh Lime (Sweet/Salt)", price: "₹120" },
-          { name: "Fresh Lemon Soda (Sweet/Salt)", price: "₹140" },
-          { name: "Fresh Lemon Mint", price: "₹160" },
-          { name: "Drinking Water 500 ml", price: "₹12" },
-          { name: "Drinking Water 1L", price: "₹24" },
-        ],
-        note: "Drinking water is charged at MRP.",
-      },
-      {
-        title: "Mocktails & Mojitos",
-        items: [
-          { name: "Virgin Mojito", price: "₹160" },
-          { name: "Lychee Fruit Mojito", price: "₹180" },
-          { name: "Passion Fruit Mojito", price: "₹180" },
-          { name: "Green Apple Mojito", price: "₹180" },
-          { name: "Oh Kiwi Rita", price: "₹200" },
-          { name: "Piña Colada", price: "₹200" },
-          { name: "XTSY Blue Lagoon", price: "₹200" },
-          { name: "Awesome Shillong", price: "₹200" },
-        ],
-      },
-      {
-        title: "Signature Beverages",
-        items: [
-          { name: "Chocolate Shake", price: "₹180" },
-          { name: "Oreo Shake", price: "₹200" },
-          { name: "Cold Coffee", price: "₹200" },
-          { name: "Caramel KitKat Shake", price: "₹240" },
-          { name: "Strawberry Shake", price: "₹240" },
-          { name: "Fruit & Nut Shake", price: "₹280" },
-        ],
-        note: "Add-ons: choco syrup ₹20, ice cream ₹50, Oreo crunches ₹25.",
-      },
+      { title: 'Indian', items: [veg('North Indian Poha', 140), veg('Aloo Stuffed Paratha', 150), veg('Puri Sabji (3 pcs)', 160), veg('Paneer Stuffed Paratha', 180), veg('Cheese Aloo Stuffed Paratha', 190)] },
+      { title: 'Toast (2 pcs)', items: [veg('Butter Toast', 90), veg('Chilli Cheese Toast', 150)] },
+      { title: 'Eggs', items: [egg('Plain Omelette', 120), egg('Masala Omelette', 150), egg('Bread Omelette', 160), egg('Cheese Omelette', 170)] },
+      { title: 'Dosa', items: [veg('Masala Dosa', 180), egg('Egg Dosa', 180), veg('Ghee Dosa', 200)] },
     ],
   },
   {
-    id: "breakfast",
-    label: "Breakfast",
-    icon: "🍳",
+    id: 'sandwiches', label: 'Sandwiches', serving: 'morning', note: 'Breakfast only.',
     categories: [
-      {
-        title: "Breakfast & Bites",
-        items: [
-          { name: "North Indian Poha", price: "₹140" },
-          { name: "Masala Omelette", price: "₹140" },
-          { name: "Aloo Paratha", price: "₹140" },
-          { name: "Italian Cheese Omelette", price: "₹160" },
-          { name: "Bread Omelette", price: "₹160" },
-          { name: "Puri Sabji", price: "₹160" },
-          { name: "Egg Dosa", price: "₹160" },
-          { name: "Paneer Paratha", price: "₹160" },
-          { name: "Mushroom Cheese Omelette", price: "₹180" },
-          { name: "Masala Bread Omelette", price: "₹180" },
-          { name: "Masala Dosa", price: "₹180" },
-          { name: "Chicken Cheese Omelette", price: "₹200" },
-          { name: "Pancake with Maple Syrup", price: "₹280" },
-          { name: "Pancake with Ice Cream", price: "₹360" },
-        ],
-      },
-      {
-        title: "Signature South Indian",
-        items: [
-          { name: "Kerala Parotta (2 Pcs)", price: "₹100" },
-          { name: "Kerala Parotta (2 Pcs) with Chicken Gravy", price: "₹180" },
-          { name: "Steamed Rice with Tomato Rasam", price: "₹180" },
-          { name: "Steamed Rice with Chicken Kosha", price: "₹280" },
-          { name: "Curd Rice with Chicken 65", price: "₹280" },
-        ],
-      },
+      { title: 'Sandwiches', items: [veg('Veg & Cheese Sandwich', 150, 'Veg & Cheese'), egg('Egg & Cheese Sandwich', 170, 'Egg & Cheese'), veg('Masala Paneer Sandwich', 180, 'Masala Paneer'), non('Chicken & Cheese Sandwich', 200, 'Chicken & Cheese')] },
     ],
   },
   {
-    id: "soups",
-    label: "Soups",
-    icon: "🍲",
+    id: 'maggi', label: 'Maggi', serving: 'morning', note: 'Breakfast only.',
+    categories: [{ title: 'Maggi', items: [egg('Egg Maggi', 120), veg('Cheese Maggi', 130), non('Chicken Maggi', 160)] }],
+  },
+  {
+    id: 'coffee-and-shakes', label: 'Coffee & Shakes', serving: 'all-day',
     categories: [
-      {
-        title: "XTSY Signature Soups",
-        items: [
-          { name: "Clear Soup (Veg/Non Veg)", price: "₹140" },
-          { name: "Lemon Coriander (Veg)", price: "₹160" },
-          { name: "Sweet Corn Soup (Veg)", price: "₹160" },
-          { name: "Hot & Sour Soup (Veg)", price: "₹160" },
-          { name: "Lemon Coriander (Non Veg)", price: "₹180" },
-          { name: "Sweet Corn Soup (Non Veg)", price: "₹180" },
-          { name: "Hot & Sour Soup (Non Veg)", price: "₹180" },
-          { name: "Manchow Soup (Veg)", price: "₹180" },
-          { name: "Manchow Soup (Non Veg)", price: "₹200" },
-          { name: "Cream of Tomato", price: "₹200" },
-        ],
-      },
+      { title: 'Coffee & shakes', items: [veg('Espresso', 70), veg('Milk Coffee', 100), veg('Cappuccino', 120), veg('Vanilla Milkshake', 180), veg('Chocolate Milkshake', 180), veg('Cold Coffee', 200)] },
+      { title: 'Tea & hot chocolate', items: [veg('Black / Red Tea', 40), veg('Milk Chai', 60), veg('Lemon Honey Tea', 80), veg('Hot Chocolate', 200)] },
+      { title: 'Lime & water', items: [veg('Drinking Water, 500 ml', 12), veg('Drinking Water, 1 litre', 24), veg('Fresh Lime: sweet, salt or both', 100)] },
     ],
   },
   {
-    id: "appetizers",
-    label: "Appetizers",
-    icon: "🍗",
+    id: 'south-indian', label: 'South Indian', serving: 'evening',
     categories: [
-      {
-        title: "Non Veg Appetizers",
-        items: [
-          { name: "Crispy Chicken 65", price: "₹260" },
-          { name: "Wings of Heaven (6PC/12PC)", price: "₹320/₹640" },
-          { name: "Drums of Heaven (6PC/12PC)", price: "₹340/₹680" },
-          { name: "Hot Chilli Prawns", price: "₹380" },
-          { name: "Prawns Kung Pao", price: "₹380" },
-          { name: "Prawns Hot Schezwan", price: "₹380" },
-        ],
-      },
-      {
-        title: "Veg Appetizers",
-        items: [
-          { name: "Paneer Manchurian Dry", price: "₹280" },
-          { name: "Paneer Hot Schezwan Dry", price: "₹280" },
-          { name: "Paneer Fusion Kung Pao", price: "₹280" },
-          { name: "Mushroom Manchurian Dry", price: "₹300" },
-          { name: "Mushroom Hot Schezwan Dry", price: "₹300" },
-          { name: "Mushroom Kung Pao", price: "₹300" },
-        ],
-      },
-      {
-        title: "Tandoori Appetizers",
-        items: [
-          { name: "Tandoori Paneer Tikka", price: "₹300" },
-          { name: "Tandoori Mushroom Tikka", price: "₹300" },
-          { name: "Tandoori Malai Broccoli", price: "₹300" },
-          { name: "Tandoori Chicken Tikka", price: "₹340" },
-          { name: "Tandoori Prawns", price: "₹380" },
-          { name: "Tandoori Chicken (Half/Full)", price: "₹380/₹740" },
-        ],
-      },
+      { title: 'Starters', items: [non('Crispy Chicken 65', 280), non('Chicken Hot Pepper', 320)] },
+      { title: 'Parotta with gravy', items: [veg('2 Parotta + Plain Gravy', 150), egg('2 Parotta + Egg Gravy', 180), non('2 Parotta + Chicken Gravy', 240)] },
     ],
   },
   {
-    id: "mains",
-    label: "Mains",
-    icon: "🍛",
+    id: 'italian-continental', label: 'Italian & Continental', serving: 'evening',
     categories: [
-      {
-        title: "Indian Gravies — Veg",
-        items: [
-          { name: "Mixed Vegetable Gravy", price: "₹280" },
-          { name: "Matar Mushroom Masala", price: "₹300" },
-          { name: "Paneer Butter Masala", price: "₹300" },
-          { name: "Kadhai Paneer", price: "₹300" },
-          { name: "Paneer Lababdar", price: "₹340" },
-        ],
-      },
-      {
-        title: "Indian Gravies — Non Veg",
-        items: [
-          { name: "Chicken Curry", price: "₹260" },
-          { name: "Chicken Butter Masala", price: "₹340" },
-          { name: "Kadhai Chicken", price: "₹340" },
-          { name: "XTSY Chicken Kosha", price: "₹340" },
-          { name: "Chicken Tikka Masala", price: "₹360" },
-        ],
-      },
-      {
-        title: "Dal Specials",
-        items: [
-          { name: "Yellow Dal Tadka", price: "₹240" },
-          { name: "XTSY Spl. Dal Makhani", price: "₹280" },
-        ],
-      },
-      {
-        title: "Chinese Gravy — Veg",
-        items: [
-          { name: "Veg Manchurian Gravy", price: "₹280" },
-          { name: "Veg Schezwan Gravy", price: "₹280" },
-          { name: "Paneer Chilli Gravy", price: "₹280" },
-          { name: "Paneer Manchurian Gravy", price: "₹300" },
-          { name: "Mushroom Chilli Gravy", price: "₹300" },
-          { name: "Mushroom Manchurian Gravy", price: "₹320" },
-        ],
-      },
-      {
-        title: "Chinese Gravy — Non Veg",
-        items: [
-          { name: "Chilli Chicken Gravy", price: "₹320" },
-          { name: "Chicken Schezwan Gravy", price: "₹340" },
-          { name: "Chicken Manchurian Gravy", price: "₹340" },
-          { name: "Chicken Cheese Manchurian Gravy", price: "₹360" },
-          { name: "Honey Chilli Chicken Gravy", price: "₹380" },
-          { name: "Chef's Special Chicken Gravy", price: "₹380" },
-        ],
-      },
+      { title: 'Pasta', items: [veg('Alfredo White Pasta, Veg', 320, 'Alfredo White, Veg'), veg('Arrabbiata Red Pasta, Veg', 320, 'Arrabbiata Red, Veg'), non('Alfredo White Pasta, Chicken', 340, 'Alfredo White, Chicken'), non('Arrabbiata Red Pasta, Chicken', 340, 'Arrabbiata Red, Chicken')] },
+      { title: 'French fries', items: [veg('Salted French Fries', 160, 'Salted'), veg('Peri Peri French Fries', 190, 'Peri Peri')] },
     ],
   },
   {
-    id: "rice-breads",
-    label: "Rice & Breads",
-    icon: "🍚",
+    id: 'indian', label: 'Indian', serving: 'evening',
     categories: [
-      {
-        title: "Pulao & Rice",
-        items: [
-          { name: "Steamed Rice", price: "₹100" },
-          { name: "Jeera Rice", price: "₹140" },
-          { name: "Ghee Rice", price: "₹160" },
-          { name: "Curd Rice", price: "₹180" },
-          { name: "XTSY Spl. Dal Khichdi", price: "₹260" },
-        ],
-      },
-      {
-        title: "XTSY Dum Biriyani",
-        items: [
-          { name: "XTSY Veg/Egg Biriyani (Serves 1)", price: "₹260" },
-          { name: "XTSY Chicken Biriyani (Serves 1)", price: "₹280" },
-          { name: "XTSY Chicken Mandi Biriyani (Half — Serves 2)", price: "₹640" },
-          { name: "XTSY Chicken Mandi Biriyani (Full — Serves 4)", price: "₹1280" },
-        ],
-      },
-      {
-        title: "Chinese Fried Rice & Noodles (Veg/Chicken/Seafood)",
-        items: [
-          { name: "Burned Garlic Fried Rice", price: "₹240/₹260/₹320" },
-          { name: "Hot Schezwan Fried Rice", price: "₹240/₹260/₹320" },
-          { name: "Burned Garlic Hakka Noodles", price: "₹260/₹280/₹340" },
-          { name: "Hot Schezwan Hakka Noodles", price: "₹260/₹280/₹340" },
-        ],
-      },
-      {
-        title: "Hot Tandoori Breads",
-        items: [
-          { name: "Tandoori Roti (Plain/Butter)", price: "₹40/₹60" },
-          { name: "Laccha Paratha (Plain/Butter)", price: "₹50/₹70" },
-          { name: "Naan (Plain/Butter)", price: "₹60/₹80" },
-          { name: "Garlic Naan", price: "₹80" },
-          { name: "Kulcha (Plain)", price: "₹80" },
-          { name: "Onion Kulcha", price: "₹100" },
-          { name: "Masala Kulcha", price: "₹120" },
-          { name: "Cheese Kulcha", price: "₹140" },
-        ],
-        note: "Add-ons: extra butter ₹20, extra cheese ₹25.",
-      },
+      { title: 'Veg curries & dal', items: [veg('Yellow Dal Tadka', 240), veg('Mixed Vegetable Gravy', 280), veg('XTSY Spl. Dal Makhani', 280), veg('Matar Paneer Masala', 300), veg('Kadhai Paneer', 320), veg('Paneer Butter Masala', 320)] },
+      { title: 'Rice, papad & khichdi', items: [veg('Roasted Papad (2 pcs)', 50), veg('Steamed Rice', 100), veg('Jeera Rice', 140), veg('XTSY Spl. Dal Khichdi', 260)] },
+      { title: 'Chicken & egg curries', items: [egg('Egg Curry', 200), egg('Egg Masala', 220), non('Chicken Curry', 280), non('Chicken Pepper Masala', 320), non('Chicken Butter Masala', 340), non('Kadhai Chicken', 340), non('XTSY Chicken Kosha', 340)] },
+      { title: 'Breads', items: [veg('Tawa Roti (1 pc)', 40), veg('Butter Tawa Roti (1 pc)', 60), veg('Laccha Paratha', 60)] },
     ],
   },
   {
-    id: "specials",
-    label: "Specials & Desserts",
-    icon: "⭐",
+    id: 'biryani', label: 'Biryani', serving: 'evening', note: 'Each serves one.',
+    categories: [{ title: 'Biryani', items: [veg('XTSY Veg Biryani', 260), egg('XTSY Egg Biryani', 290), non('XTSY Chicken Biryani', 340), non('XTSY Chicken 65 Biryani', 380)] }],
+  },
+  {
+    id: 'chinese', label: 'Chinese', serving: 'evening',
     categories: [
-      {
-        title: "XTSY Hand-Crafted Pastas (Veg/Chicken/Seafood)",
-        items: [
-          { name: "Alfredo White", price: "₹320/₹340/₹380" },
-          { name: "Al Arrabiata Red", price: "₹320/₹340/₹380" },
-        ],
-      },
-      {
-        title: "Chopsuey with Love! (Veg/Chicken/Seafood)",
-        items: [
-          { name: "American Chopsuey", price: "₹280/₹320/₹380" },
-          { name: "Chinese Garlic Chopsuey", price: "₹300/₹340/₹400" },
-        ],
-      },
-      {
-        title: "Snack Corner",
-        items: [
-          { name: "French Fries", price: "₹150" },
-          { name: "Papad (or) Papad Masala", price: "₹150" },
-          { name: "Boiled Eggs (3 Eggs)", price: "₹150" },
-          { name: "Butter Bread Toast (3 Pcs)", price: "₹150" },
-          { name: "Peri Peri Fries", price: "₹200" },
-          { name: "Veg/Chicken/Paneer Pakoda", price: "₹200" },
-          { name: "Peri Peri Cheesy Fries", price: "₹250" },
-        ],
-        note: "Add-ons: peri peri ₹15, onions ₹30, extra peanuts ₹40.",
-      },
-      {
-        title: "Desserts",
-        items: [
-          { name: "Choice of Ice Cream (Chocolate/Vanilla/Strawberry)", price: "₹160" },
-          { name: "Fruit Bowl", price: "₹180" },
-          { name: "Fruit Salad", price: "₹180" },
-          { name: "Fruit Bowl with Cream", price: "₹240" },
-        ],
-        note: "Add-ons: choco chips ₹25, choco syrup ₹20, Oreo crunches ₹25, ice cream ₹50.",
-      },
+      { title: 'Starters', note: 'All starters are dry.', items: [veg('Paneer Chilli, dry', 300, 'Paneer Chilli'), veg('Hot Schezwan Paneer, dry', 300, 'Hot Schezwan Paneer'), veg('Burned Garlic Paneer, dry', 300, 'Burned Garlic Paneer'), non('Chicken Chilli, dry', 320, 'Chicken Chilli'), non('Wings of Heaven, 6 pcs', 320), non('Drums of Heaven, 6 pcs', 340), non('Wings of Heaven, 12 pcs', 640), non('Drums of Heaven, 12 pcs', 680)] },
+      { title: 'Fried rice', items: [veg('Burned Garlic Veg Fried Rice', 250, 'Burned Garlic Veg'), veg('Hot Schezwan Veg Fried Rice', 250, 'Hot Schezwan Veg'), non('Burned Garlic Chicken Fried Rice', 290, 'Burned Garlic Chicken'), non('Hot Schezwan Chicken Fried Rice', 290, 'Hot Schezwan Chicken')] },
+      { title: 'Soups', items: [veg('Manchow Soup, Veg', 160, 'Manchow, Veg'), veg('Hot & Sour Soup, Veg', 160, 'Hot & Sour, Veg'), veg('Clear Soup, Veg', 160), non('Clear Soup, Non-veg', 160), non('Manchow Soup, Chicken', 190, 'Manchow, Chicken'), non('Hot & Sour Soup, Chicken', 190, 'Hot & Sour, Chicken')] },
+      { title: 'Hakka noodles', items: [veg('Burned Garlic Veg Hakka Noodles', 260, 'Burned Garlic Veg'), veg('Hot Schezwan Veg Hakka Noodles', 260, 'Hot Schezwan Veg'), non('Burned Garlic Chicken Hakka Noodles', 300, 'Burned Garlic Chicken'), non('Hot Schezwan Chicken Hakka Noodles', 300, 'Hot Schezwan Chicken')] },
+    ],
+  },
+  {
+    id: 'tandoori', label: 'Tandoori', serving: 'evening', note: 'Only when the tandoor is open.',
+    categories: [
+      { title: 'Starters', items: [veg('Tandoori Paneer Tikka', 320), non('Tandoori Chicken Tikka', 340)] },
+      { title: 'Roti & naan', items: [veg('Tandoori Roti (1 pc)', 40), veg('Butter Tandoori Roti (1 pc)', 50), veg('Plain Naan', 50), veg('Butter Naan', 60), veg('Garlic Naan', 80)] },
+      { title: 'Tandoori gravies', items: [veg('Paneer Tikka Masala', 340), non('Chicken Tikka Masala', 360)] },
+      { title: 'Kulcha', items: [veg('Plain Kulcha', 60), veg('Onion Kulcha', 80), veg('Masala Kulcha', 100), veg('Cheese Kulcha', 140)] },
+    ],
+  },
+  {
+    id: 'desserts', label: 'Desserts', serving: 'evening',
+    categories: [
+      { title: 'Ice cream', items: [veg('Ice Cream of Choice, 1 scoop', 100)], note: 'Vanilla or chocolate.' },
+      { title: 'Add-ons for desserts', items: [veg('Chocolate Syrup', 25), veg('Cashew / Nuts', 35)] },
     ],
   },
 ];
+
+export const DIET_LABEL: Record<Diet, string> = { veg: 'Veg', egg: 'Contains egg', 'non-veg': 'Non-veg' };
+export const SERVING_LABEL: Record<Serving, string> = { morning: 'Morning', 'all-day': 'All day', evening: 'Evening' };

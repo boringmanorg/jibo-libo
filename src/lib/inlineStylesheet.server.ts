@@ -10,23 +10,30 @@
  *
  * Server only (imported from src/server.ts): the CSS text never enters the browser's scripts.
  */
+import { coverKey, photoFile } from '@/data/photoLibrary';
+import { getDestinationImages } from '@/data/meghalayaDestinations';
 import appCssText from '../styles.css?inline';
 import { routeHero } from '@/data/routeHeroes';
-import { guideTopicPhoto } from '@/data/guideTopicPhotos';
+import { TOPIC_PHOTOS, TOPIC_SIZES } from '@/data/topicPhotos';
 import { guidesPayload } from '@/lib/seo/guidePageData';
 import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
+import { IMG, first } from '@/data/v2Images';
+import { SOHRA_COVER } from '@/data/cherrapunjiHomestay';
 import { pruneCss } from './cssPrune';
+import { heroFirst } from './pageCache';
 // Source text of the parts that appear only after the page starts up (never in the server HTML):
 // their class names are kept in the first-paint styles so they never show unstyled.
 import consentSrc from '../components/consent/ConsentModal.tsx?raw';
 import whatsappSrc from '../components/FloatingWhatsApp.tsx?raw';
+import celebrationSrc from '../components/v2/Celebration.tsx?raw';
+import helplineSrc from '../components/helpline/HelplineLauncher.tsx?raw';
 import waAnchorSrc from '../components/WaAnchor.tsx?raw';
 import buttonSrc from '../components/ui/button.tsx?raw';
 import switchSrc from '../components/ui/switch.tsx?raw';
 
 /** Classes kept in every page's first-paint styles: start-up UI plus classes scripts put on the page. */
 export const ALWAYS_KEEP: ReadonlySet<string> = new Set(
-  [consentSrc, whatsappSrc, waAnchorSrc, buttonSrc, switchSrc, 'hydrated dark public-design initial-load']
+  [consentSrc, whatsappSrc, celebrationSrc, helplineSrc, waAnchorSrc, buttonSrc, switchSrc, 'hydrated dark public-design initial-load']
     .flatMap((text) => text.split(/[\s"'`{}()]+/))
     .filter((t) => t.length > 1 && t.length < 80),
 );
@@ -55,6 +62,12 @@ export function inlineStyle(css = appCssText): string {
 
 const attr = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
+/** Same as COVER_SIZES in RouteHeroCard.tsx. */
+const COVER_SIZES = '(max-width: 768px) 100vw, 45vw';
+const BISTRO_SIZES = '(min-width: 1024px) 45vw, 100vw';
+/** Tour and guide addresses with a page of their own, whose cover is <PageCover>. */
+const FIXED_COVERS = /^\/tours\/(backpacking-india|3-day-meghalaya-itinerary|5-day-meghalaya-itinerary|budget-trip-to-meghalaya|meghalaya-adventure-tour|motorbike-expedition-northeast-india|4x4-expedition-meghalaya|meghalaya-couple-tour-package|meghalaya-tour-packages|plan-trip-with-ai|shillong-tour-package|xtsy-rentals|destination-wedding-shillong)$|^\/guides\/(best-time-to-visit-meghalaya|hidden-places-in-meghalaya|meghalaya-festivals|places-to-visit-in-meghalaya|meghalaya-waterfalls|meghalaya-caves|meghalaya-villages|meghalaya-viewpoints)$/;
+
 function imagePreload(src: string, sizes: string): string {
   const opt = responsiveImage(src);
   const avif = opt?.avifSrcSet ?? avifSrcSet(opt?.srcSet);
@@ -72,11 +85,19 @@ function imagePreload(src: string, sizes: string): string {
 export function routeHeroPreload(pathname: string): string {
   const path = pathname.replace(/\/+$/, '') || '/';
   if (path === '/guides') {
-    const first = guidesPayload().groups[0];
-    return first ? imagePreload(guideTopicPhoto(first.label).src, '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw') : '';
+    const first = TOPIC_PHOTOS[guidesPayload().groups[0]?.label ?? ''];
+    return first ? imagePreload(photoFile(first), TOPIC_SIZES) : '';
   }
+  if (path === '/guides/things-to-do-in-meghalaya') return imagePreload(photoFile('vx-laitlum'), '100vw');
+  if (path === '/stays/cherrapunji-homestay') return imagePreload(SOHRA_COVER.src, COVER_SIZES);
+  if (/^\/tab-bistro(\/catering)?$/.test(path)) return imagePreload(first(IMG.bistro), BISTRO_SIZES);
+  const attraction = /^\/destinations\/meghalaya\/[^/]+\/([^/]+)$/.exec(path)?.[1];
+  const own = attraction ? getDestinationImages(attraction, 6).find((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt))?.src : routeHero(path)?.src;
+  // Single tours, expeditions, weddings and most guides put their cover's preload in their own head.
+  const cover = /^\/(tours\/|expeditions|guides\/)/.test(path) && !FIXED_COVERS.test(path) ? null : coverKey(path, own);
+  if (cover) return imagePreload(photoFile(cover), COVER_SIZES);
   const hero = routeHero(path);
-  return hero ? imagePreload(hero.src, '(max-width: 768px) 100vw, 45vw') : '';
+  return hero ? imagePreload(hero.src, COVER_SIZES) : '';
 }
 
 /**
@@ -101,7 +122,16 @@ export function withInlineStylesheet(response: Response, css = appCssText, extra
     const m = LINK.exec(head);
     if (!m) return html;
     const sheet = prune ? pruneCss(css, html, ALWAYS_KEEP) : css;
-    return head.slice(0, m.index) + extraHead + deferredLink(m[1] ?? '', m[2] ?? '') + head.slice(m.index + m[0].length) + inlineStyle(sheet) + ENABLE_AFTER_LOAD + html.slice(end);
+    const before = head.slice(0, m.index);
+    const after = head.slice(m.index + m[0].length);
+    const tail = inlineStyle(sheet) + ENABLE_AFTER_LOAD + html.slice(end);
+    // Streamed pages: the body is not here yet, so only the order the page came with.
+    if (!prune) return before + extraHead + deferredLink(m[1] ?? '', m[2] ?? '') + after + tail;
+    const first = heroFirst(before + deferredLink(m[1] ?? '', m[2] ?? '') + after, html, extraHead !== '');
+    // After the viewport tag: the photo's size is chosen from the viewport.
+    const at = /<meta name="viewport"[^>]*>/i.exec(first.head);
+    const cut = at ? at.index + at[0].length : m.index;
+    return first.head.slice(0, cut) + extraHead + first.tags + first.head.slice(cut) + tail;
   };
   const body = response.body.pipeThrough(new TransformStream<Uint8Array, Uint8Array>({
     transform(chunk, controller) {

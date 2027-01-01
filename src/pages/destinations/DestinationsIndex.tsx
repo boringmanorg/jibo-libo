@@ -1,3 +1,7 @@
+import { CardPhoto } from '@/components/v2/CoverPhoto';
+import { PhotoRow } from '@/components/v2/PhotoRow';
+import { coverKey } from '@/data/photoLibrary';
+import { routeHero } from '@/data/routeHeroes';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
 import Header from '@/components/Header';
@@ -25,7 +29,10 @@ const DestinationsIndex = () => (
 
         <div className="grid gap-5 md:grid-cols-2">
           {NE_STATES.map(state => (
-            <article key={state.slug} className="rounded-2xl border border-border p-6 bg-card">
+            <article key={state.slug} className="overflow-hidden rounded-2xl border border-border bg-card">
+              <CardPhoto photo={coverKey(`/destinations/${state.slug}`, routeHero(`/destinations/${state.slug}`)?.src)} peek={`/destinations/${state.slug}`} className="aspect-[16/8]" sizes="(max-width: 767px) 92vw, 480px" />
+              <PhotoRow peek={`/destinations/${state.slug}`} to={`/destinations/${state.slug}`} className="px-6" />
+              <div className="p-6">
               <h2 className="text-xl font-semibold mb-2">
                 <Link to={`/destinations/${state.slug}`} className="hover:underline">
                   {state.name}
@@ -44,6 +51,7 @@ const DestinationsIndex = () => (
                   </li>
                 ))}
               </ul>
+              </div>
             </article>
           ))}
         </div>
@@ -56,7 +64,7 @@ const DestinationsIndex = () => (
             { h: 'Where trips start', p: 'Guwahati has the region\'s busiest airport and railway station and is about 3 hours from Shillong, so most Meghalaya, Assam and Arunachal trips begin there. Nagaland trips usually start at Dimapur, and Imphal, Aizawl and Agartala have their own airports.' },
             { h: 'Permits', p: 'Indian travellers need an Inner Line Permit for Arunachal Pradesh, Nagaland, Mizoram and Manipur. Meghalaya, Assam and Tripura need no permit. Foreign nationals should check the current rules for each state before travelling.' },
             { h: 'When to go', p: 'October to April is the dry season and the easiest time for most routes. June to September brings heavy monsoon rain: the waterfalls are at their best, but hill roads can be slow and some parks close.' },
-            { h: 'Where you stay', p: 'XTSY\'s own stay is XTSY Travellers Hostel in New Shillong Township, the base for day trips across Meghalaya. Elsewhere, XTSY tours include hotels, and XTSY stays your single point of contact on WhatsApp.' },
+            { h: 'Where you stay', p: 'XTSY Travellers Hostel in New Shillong Township is the base for day trips across Meghalaya, with trusted accommodation partners in Sohra and Shnonpedeng. Elsewhere, XTSY tours include hotels, and XTSY stays your single point of contact on WhatsApp.' },
           ]}
         />
       </div>

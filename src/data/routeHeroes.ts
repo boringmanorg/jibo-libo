@@ -63,7 +63,8 @@ const RULES: [RegExp, () => string, string][] = [
   [/\/destinations\/meghalaya\/nongstoin/, () => sp('hero-nongstoin'), 'West Khasi Hills, Meghalaya'],
   [/\/destinations\/meghalaya\/shillong/, () => pick(sp('hero-shillong'), IMG.umiam), 'Shillong, Meghalaya'],
   [/\/destinations\/meghalaya\/tura/, () => pick(sp('hero-tura'), pl('dest-tura-peak')), 'Tura, Garo Hills'],
-  [/\/destinations(\/meghalaya)?$/, () => pick(px('sig-6n-7d-meghalaya-tour'), IMG.meghalaya), 'Meghalaya hills'],
+  [/\/destinations$/, () => pick(px('tour-1'), IMG.meghalaya), 'Living root bridge at Riwai, Meghalaya'],
+  [/\/destinations\/meghalaya$/, () => IMG.sevenSisters, 'Seven Sisters Falls, Meghalaya'],
   // Guides, tours and travel help
   [/best-time-to-visit|meghalaya-festivals/, () => pick(px('tour-8'), IMG.sevenSisters), 'Waterfalls of Meghalaya'],
   [/hidden-places/, () => pick(px('exp-meghalaya-loop'), IMG.laitlum), 'Hills and valleys of Meghalaya'],

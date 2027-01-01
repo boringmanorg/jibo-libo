@@ -7,10 +7,10 @@ export const Route = createFileRoute("/(tours)/tours/meghalaya-tour-packages")({
   head: () =>
     buildRouteHead({
       path: "/tours/meghalaya-tour-packages",
-      jsonLd: [collectionSchema({ path: "/tours/meghalaya-tour-packages", name: "Meghalaya Tour Package: Saturday Group 4D/3N ₹9,000 | XTSY", description: "Meghalaya group tour, 4D/3N for ₹9,000 per person, 1st and 3rd Saturday: Guwahati pickup, Shillong hostel stay, Cherrapunji and Jowai, transport and breakfast." })],
-      title: "Meghalaya Tour Package: Saturday Group 4D/3N ₹9,000 | XTSY",
+      jsonLd: [collectionSchema({ path: "/tours/meghalaya-tour-packages", name: "Meghalaya Tour Packages from Guwahati: Private Trips | XTSY", description: "Private Meghalaya tour packages from Guwahati, 3 to 7 days on your own dates: Shillong, Cherrapunji, Dawki and Mawlynnong with car, driver and stays." })],
+      title: "Meghalaya Tour Packages from Guwahati: Private Trips | XTSY",
       description:
-        "Meghalaya group tour, 4D/3N for ₹9,000 per person, 1st and 3rd Saturday: Guwahati pickup, Shillong hostel stay, Cherrapunji and Jowai, transport and breakfast.",
+        "Private Meghalaya tour packages from Guwahati, 3 to 7 days on your own dates: Shillong, Cherrapunji, Dawki and Mawlynnong with car, driver and stays.",
       keywords:
         "Meghalaya tour package, Meghalaya adventure tour, adventure tours in Northeast India, Shillong tour, Cherrapunji tour, Jowai tour, Guwahati to Shillong tour",
     }),

@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { memo } from 'react';
 import { Link } from '@/lib/router-compat';
@@ -84,7 +85,7 @@ const LuxuryGlampingShillong = memo(() => {
       <Helmet>
         <title>Luxury Glamping in Shillong — Experience by XTSY | XTSY Meghalaya</title>
         <meta name="description" content={`India's first 270° panoramic glass suite in Shillong. Luxury glamping with mountain views and sunrise from bed. Perfect for couples, anniversaries, proposals. From ${GLAMP_NIGHT}/night.`} />
-        <meta name="keywords" content="glamping in Shillong, luxury glamping Meghalaya, glass suite Shillong, stargazing room India, romantic stay Shillong, luxury stay Meghalaya, couple friendly hotel Shillong, honeymoon Shillong, unique stays India" />
+        <meta name="keywords" content="glamping in Shillong, luxury glamping Meghalaya, glass suite Shillong, romantic stay Shillong, luxury stay Meghalaya, couple friendly hotel Shillong, honeymoon Shillong, unique stays India" />
         <link rel="canonical" href="https://xtsy.one/luxury-glamping-shillong" />
         <meta property="og:title" content="Experience by XTSY — Luxury Glamping in Shillong" />
         <meta property="og:description" content="India's first panoramic glass suite. Mountain views and sunrise from bed. Perfect for couples." />
@@ -103,7 +104,7 @@ const LuxuryGlampingShillong = memo(() => {
             <HeroSplit>
             <div className="flex items-center gap-2 text-primary text-sm font-medium mb-4">
               <Sparkles className="h-4 w-4" />
-              <span>Experience by XTSY — India's Most Romantic Couple En-suite</span>
+              <span>Experience by XTSY™ — India's Most Romantic Couple En-suite</span>
             </div>
             <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight">
               Luxury Glamping in Shillong, Meghalaya
@@ -127,7 +128,7 @@ const LuxuryGlampingShillong = memo(() => {
 
           {/* Experience */}
           <section>
-            <h2 className="text-2xl md:text-3xl font-bold text-foreground">Experience by XTSY Experience</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-foreground">Experience by XTSY™ Experience</h2>
             <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
                 { icon: Sun, title: 'Sunrise from Bed', desc: 'Three glass walls face east — watch the Khasi Hills glow golden without leaving your bed.' },
@@ -136,7 +137,7 @@ const LuxuryGlampingShillong = memo(() => {
               ].map((exp) => (
                 <div key={exp.title} className="text-center p-6 rounded-xl bg-muted/30">
                   <exp.icon className="h-8 w-8 text-primary mx-auto" />
-                  <h3 className="mt-3 font-bold text-foreground">{exp.title}</h3>
+                  <h3 className="mt-3 font-bold text-foreground">{tm(exp.title)}</h3>
                   <p className="mt-2 text-sm text-muted-foreground">{exp.desc}</p>
                 </div>
               ))}
@@ -188,7 +189,7 @@ const LuxuryGlampingShillong = memo(() => {
 
           {/* CTA */}
           <section className="bg-primary/10 rounded-2xl p-8 text-center">
-            <h2 className="text-2xl font-bold text-foreground">Book Experience by XTSY</h2>
+            <h2 className="text-2xl font-bold text-foreground">Book Experience by XTSY™</h2>
             <p className="mt-2 text-muted-foreground">Limited to 1 suite — book early to secure your dates.</p>
             <div className="mt-6 flex flex-wrap gap-4 justify-center">
               <Button onClick={handleWhatsApp} className="gap-2"><MessageCircle className="h-4 w-4" /> WhatsApp Booking</Button>

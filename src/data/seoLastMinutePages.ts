@@ -48,7 +48,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
     ],
     faqs: [
-      { question: 'Can I book a hostel in Shillong for tonight?', answer: 'Yes! XTSY accepts same-day bookings. Send your dates and we confirm availability on WhatsApp within minutes.' },
+      { question: 'Can I book a hostel in Shillong for tonight?', answer: "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM." },
       { question: 'What is the best budget-friendly hostel bed in Shillong today?', answer: `The most affordable option is our 8-Bed Mixed Dormitory at ${inr('8-bed-mixed-dorm')}/night. It includes Wi-Fi, hot water, locker storage, and access to all common areas.` },
       { question: 'Is walk-in available at XTSY?', answer: 'Walk-ins are welcome subject to availability. However, we recommend booking online to guarantee your spot, especially during peak season.' },
     ],
@@ -157,7 +157,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
     ],
     faqs: [
-      { question: 'Are there hotels available in Shillong right now?', answer: 'Yes, XTSY has rooms available for immediate booking. We confirm availability on WhatsApp before any payment — what you are quoted is what\'s actually available.' },
+      { question: 'Are there hotels available in Shillong right now?', answer: "Check live availability at XTSY Travellers Hostel: tap Book now on xtsy.one and pick today. Arrive before the gate closes at 11:30 PM." },
       { question: 'What\'s the best budget-friendly private room in Shillong tonight?', answer: `Our King Room with Mountain View starts at ${inr('king-double-room')}/night for two guests. This includes Wi-Fi, hot water, and housekeeping; breakfast is available à la carte.` },
     ],
     schemaType: 'Hotel',
@@ -187,15 +187,15 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
       {
         heading: 'Check-In Process',
-        content: `Standard check-in is at 12:00 PM and check-out is strictly at 11:00 AM. Late arrivals are welcome — just inform us via WhatsApp.`,
+        content: `Standard check-in is at 12:00 PM and check-out is strictly at 11:00 AM. The gate closes at 11:30 PM and opens at 9 AM, so please arrive before 11:30 PM and tell us your arrival time on WhatsApp.`,
       },
       {
         heading: 'Guest Reviews',
-        content: `Rated 4.7/5 from 261 Google reviews. Guests love our rooftop views, clean facilities, and friendly staff.`,
+        content: `Rated 4.7/5 from 267 Google reviews. Guests love our rooftop views, clean facilities, and friendly staff.`,
       },
     ],
     faqs: [
-      { question: 'Can I check in tonight?', answer: 'Yes, subject to availability. Standard check-in is 12 PM; late arrivals can contact us on WhatsApp after booking. Check-out is strictly 11 AM.' },
+      { question: 'Can I check in tonight?', answer: 'Yes, subject to availability. Standard check-in is 12 PM; the gate closes at 11:30 PM, so please arrive before then. Check-out is strictly 11 AM.' },
       { question: 'Is there a minimum stay requirement?', answer: 'No minimum stay — you can book for just one night. Many guests book for tonight and extend their stay if they love it (most do!).' },
     ],
     schemaType: 'LodgingBusiness',

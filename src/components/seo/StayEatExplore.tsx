@@ -1,3 +1,4 @@
+import { tm } from '@/lib/tm';
 import { Link } from '@/lib/router-compat';
 import { BedDouble, UtensilsCrossed, PartyPopper, Map } from 'lucide-react';
 
@@ -63,7 +64,7 @@ const StayEatExplore = ({
       className="border-t border-border pt-10"
     >
       <h2 className="text-2xl font-bold text-foreground">
-        Plan Your Trip{context ? ` to ${context}` : ''} with XTSY
+        Plan Your Trip{context ? ` to ${context}` : ''} with XTSY™
       </h2>
       <p className="mt-2 text-muted-foreground">
         Everything you need in one place — stay, eat, celebrate, and explore with Shillong's
@@ -81,7 +82,7 @@ const StayEatExplore = ({
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
                 <Icon className="h-5 w-5" />
               </span>
-              <h3 className="mt-3 font-semibold text-foreground">{c.title}</h3>
+              <h3 className="mt-3 font-semibold text-foreground">{tm(c.title)}</h3>
               <p className="mt-1 flex-1 text-sm text-muted-foreground leading-relaxed">{c.desc}</p>
               <span className="mt-3 text-sm font-medium text-primary group-hover:underline">
                 {c.cta} →

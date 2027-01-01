@@ -2,19 +2,24 @@
  * /tab-bistro/catering and /tab-bistro/catering — TAB Bistro catering (redesign).
  * Enquiries are saved to catering_enquiries (admin is notified).
  */
+import { PhotoRow } from '@/components/v2/PhotoRow';
+import { tm } from '@/lib/tm';
+import { RealPhotosButton } from '@/components/v2/RealPhotosButton';
 import { useState, type FormEvent } from 'react';
 import { toast } from 'sonner';
 import SEOHead from '@/components/SEOHead';
-import { IMG, first } from '@/data/v2Images';
 import { PageShell, PageHero, Btn, PAD } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
+import { IMG } from '@/data/v2Images';
 import PageNotes from '@/components/PageNotes';
+import { BistroArt, type BistroArtName } from '@/components/v2/bistro/BistroArt';
+import { DineInOffer } from '@/components/v2/DineInOffer';
 
-const KINDS = [
-  { t: 'Wedding catering', d: 'Custom menus and live stations for your big day.', cls: 'bg-xt-crimson text-white' },
-  { t: 'Corporate events', d: 'Offsites, launches and conferences.', cls: 'bg-white text-xt-ink' },
-  { t: 'Buffets & set menus', d: 'Multi-cuisine buffets for groups at XTSY or anywhere in Shillong.', cls: 'bg-xt-slate text-xt-paper' },
-  { t: 'Bulk orders', d: 'Meal boxes for teams, colleges and events.', cls: 'bg-xt-cream text-xt-ink' },
+const KINDS: { t: string; d: string; cls: string; art: BistroArtName }[] = [
+  { t: 'Wedding catering', d: 'Custom menus and live stations for your big day.', cls: 'bg-[#B3262E] text-white', art: 'biryani' },
+  { t: 'Corporate events', d: 'Offsites, launches and conferences.', cls: 'bg-[#FFC21A] text-[#2B1608]', art: 'sandwiches' },
+  { t: 'Buffets & set menus', d: 'Multi-cuisine buffets for groups at XTSY or anywhere in Shillong.', cls: 'bg-[#0B5A34] text-[#FFFDF6]', art: 'paneer-curry' },
+  { t: 'Bulk orders', d: 'Meal boxes for teams, colleges and events.', cls: 'bg-[#F28A12] text-[#2B1608]', art: 'fried-rice' },
 ];
 
 export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/catering' }: { canonical?: string }) {
@@ -46,13 +51,20 @@ export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/ca
           title="Feeding the whole party."
           text="Weddings, corporate events and bulk orders. Multi-cuisine buffets, custom menus and live stations from the TAB kitchen, with veg, non-veg and Jain options. Barbecue and grill options can be arranged for catering orders on request; they are not part of the regular TAB Bistro restaurant menu."
           actions={<><Btn to="#quote">Get a catering quote</Btn><Btn to="/tab-bistro" kind="outline">See the bistro menu</Btn></>}
-          media={<Photo src={first(IMG.bistro)} alt="TAB Bistro by XTSY" eager tone="crimson" className="aspect-[628/520] rounded-[32px]" />}
+          bg="#F7E2B5"
+          fg="#2B1608"
+          muted="#4A3322"
+          eyebrowColor="#A31F28"
+          media={<figure className="m-0 flex flex-col"><Photo src={IMG.bistro[0]} alt="A table under the lit TAB Bistro sign" eager tone="sand" sizes="(min-width: 1024px) 45vw, 100vw" className="aspect-[4/3] rounded-[32px]" /><span className="flex flex-wrap items-center justify-between gap-2 pt-3"><PhotoRow className="p-0" /><RealPhotosButton /></span></figure>}
         />
+        {/* The offer is for eating in at the bistro, not catering orders; the banner says so. */}
+        <div className={`${PAD} pt-4`}><DineInOffer compact /></div>
         <section className={`${PAD} grid gap-5 py-16 sm:grid-cols-2 lg:grid-cols-4`}>
           {KINDS.map((k) => (
             <div key={k.t} className={`xt-reveal xt-lift flex min-h-[180px] flex-col gap-2.5 rounded-3xl p-7 ${k.cls}`}>
-              <h2 className="xt-display m-0 text-[32px] leading-none">{k.t}</h2>
-              <p className="m-0 text-[15px] leading-normal opacity-90">{k.d}</p>
+              <h2 className="xt-display m-0 text-[32px] leading-none">{tm(k.t)}</h2>
+              <p className="m-0 text-[16px] font-semibold leading-normal">{k.d}</p>
+              <BistroArt name={k.art} decorative sizes="150px" className="mt-auto h-[120px] w-auto self-end object-contain" />
             </div>
           ))}
         </section>
@@ -60,7 +72,7 @@ export default function CateringV2({ canonical = 'https://xtsy.one/tab-bistro/ca
           <div className="xt-reveal flex flex-col gap-4 lg:col-span-5">
             <h2 className="xt-display m-0 text-[44px] leading-none sm:text-[56px]">Cuisines on the menu</h2>
             <div className="flex flex-wrap gap-2">
-              {['North Indian', 'Indo-Chinese', 'Thai', 'Continental', 'Italian', 'Northeast Indian', 'Veg & Jain', 'Live stations'].map((c) => (
+              {['North Indian', 'South Indian', 'Biryani', 'Indo-Chinese', 'Tandoori', 'Italian & Continental', 'Veg & Jain', 'Live stations'].map((c) => (
                 <span key={c} className="rounded-full border-[1.5px] border-xt-stone px-4 py-2 text-[14px] font-bold">{c}</span>
               ))}
             </div>

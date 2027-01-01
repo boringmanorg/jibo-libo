@@ -40,8 +40,6 @@ export interface Property {
 // Property gallery image keys (uploaded to storage, rehosted on the Lovable CDN)
 const PROPERTY_IMAGE_KEYS = [
   'xtsy/Property Image 1.jpg',
-  'xtsy/Property Images 2.jpg',
-  'xtsy/Property Images 3.jpg',
   'xtsy/Property Images 4.jpg',
   'xtsy/Property Images 5.jpg',
   'xtsy/Property Images 6.jpg',
@@ -117,7 +115,7 @@ export const PROPERTIES: Record<string, Property> = {
     amenities: ['Free WiFi', 'Common Area', 'Games Room', 'Hot Water', 'Lockers'],
     priceRange: { min: 450, max: 3250 },
     rating: 4.7,
-    reviewCount: 261,
+    reviewCount: 267,
     category: 'hostel',
     roomTypeIds: [
       'king-double-room',
@@ -133,14 +131,14 @@ export const PROPERTIES: Record<string, Property> = {
     name: 'Shnonpedeng Riverside Camping by XTSY',
     shortName: 'Riverside camp',
     locationId: 'dawki',
-    description: 'Riverside tents on the Umngot at Shnonpedeng, an XTSY franchise accommodation partner. Full tent for two or a single bed space; breakfast and dinner on request.',
+    description: 'Riverside tents on the Umngot at Shnonpedeng, a trusted accommodation partner of Voyage by XTSY. A tent for two or a tent for one; breakfast and dinner on request.',
     // Hero = suspension-bridge photo (Dawki Campsite 4) per brand reference.
     heroImage: '/img/o/shnonpedeng-camp-1-1280.webp',
     images: ['/img/o/shnonpedeng-camp-1-1280.webp', '/img/o/shnonpedeng-camp-3-1280.webp', '/img/o/shnonpedeng-camp-2-1280.webp', '/img/o/shnonpedeng-camp-6-1280.webp', '/img/o/shnonpedeng-camp-4-1280.webp', '/img/o/shnonpedeng-camp-5-1280.webp'],
     amenities: ['Riverside tents', 'Bonfire', 'Breakfast on request', 'Dinner on request'],
     priceRange: { min: 750, max: 1400 },
     rating: 4.7,
-    reviewCount: 261, // XTSY Google reviews (the partner camp is booked via XTSY)
+    reviewCount: 267, // XTSY Google reviews (the partner camp is booked via XTSY)
     category: 'budget',
     roomTypeIds: [], // experience-based; no room cards
     isActive: true,

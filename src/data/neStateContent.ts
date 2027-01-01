@@ -36,7 +36,7 @@ const XTSY_STAYS: StayLink[] = [
     note: 'Mixed dorms from ₹450 per bed/night plus private rooms, in New Shillong Township.',
   },
   {
-    label: 'XTSY 270 — glamping & private stays',
+    label: 'Experience by XTSY — glass suite & private stays',
     href: '/stays/experience-by-xtsy',
     note: 'Valley-view glamping and premium rooms for couples and small groups.',
   },
@@ -73,7 +73,7 @@ const REGIONAL_STAYS: StayLink[] = [
 export const STATE_CONTENT: Record<string, StateContent> = {
   meghalaya: {
     quickAnswer:
-      'Meghalaya is best visited between September and April, entered via Guwahati airport (GAU, ~100 km from Shillong), and is known for Nohkalikai Falls, the Umngot river at Dawki, living root bridges and Mawlynnong village. No permit is required for Indian travellers.',
+      'Meghalaya is best visited between September and April, entered via Guwahati airport (GAU, about 3 hours by road from Shillong), and is known for Nohkalikai Falls, the Umngot river at Dawki, living root bridges and Mawlynnong village. No permit is required for Indian travellers.',
     overview: [
       'Meghalaya — "the abode of clouds" — sits on a plateau above the Assam plains and holds the two rainiest inhabited places on earth, Mawsynram and Cherrapunji. The state splits into the Khasi, Jaintia and Garo hills, each with its own language, cuisine and matrilineal traditions.',
       'Most trips are built around Shillong as a base, with day runs to Cherrapunji for waterfalls and caves, Dawki and Shnongpdeng for the glass-clear Umngot river, and Mawlynnong and Nongriat for villages and living root bridges. A comfortable first trip is 4–6 days.',
@@ -102,7 +102,7 @@ export const STATE_CONTENT: Record<string, StateContent> = {
       { q: 'Do I need a permit to visit Meghalaya?', a: 'No Inner Line Permit is required for Indian citizens. Foreign nationals do not need an ILP either, but must register with the Foreigners Registration Office where required by their accommodation.' },
       { q: 'How many days are enough for Meghalaya?', a: '4 to 6 days covers Shillong, Cherrapunji, Dawki and Mawlynnong at a relaxed pace. 3 days is possible but rushed; 7+ days lets you add Jaintia Hills or the Garo Hills.' },
       { q: 'What is the best month to see the Umngot river clear?', a: 'November to March. The water runs clear once the monsoon silt settles, which is when boats appear to float on glass.' },
-      { q: 'Where should I stay in Meghalaya?', a: 'Shillong is the most practical base for a first trip. XTSY Travellers Hostel offers mixed dorms and private rooms in the city, with XTSY 270 for glamping and premium stays.' },
+      { q: 'Where should I stay in Meghalaya?', a: "Shillong is the most practical base for a first trip. XTSY Travellers Hostel in New Shillong Township has mixed dorms, private rooms and Experience by XTSY, a glass suite for two. For nights near the Cherrapunji waterfalls there is House of XTSY, Sohra, and by the Umngot river there is Shnonpedeng Riverside Camping." },
       { q: 'Is Meghalaya safe for solo and female travellers?', a: 'Yes. Meghalaya is among the safer states in India for solo travel, with a matrilineal Khasi society and busy town centres. Standard precautions apply on remote night drives.' },
     ],
   },

@@ -1,15 +1,17 @@
 /**
- * Homepage hero (v2): photographic headline with one booking button (ZimmerStack, owner 3 Dec
- * 2026: no date search on the homepage) and the pet-friendly promo.
+ * Homepage hero (v2): the original photo of the hostel's front with one booking button (ZimmerStack, owner 3 Dec 
+ * 2026: no date search on the homepage).
  */
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
 import { LISTING_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
 import { useComponentTracking } from '@/hooks/useComponentTracking';
-import { HERO_IMAGE } from '@/data/v2Images';
 import { BOOKING_URL } from '@/data/booking';
-import { responsive } from '../primitives';
-import { avifSrcSet } from '@/data/cdnImages';
+import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
+import { HERO_IMAGE, HERO_SIZES } from '@/data/v2Images';
+
+const photo = responsiveImage(HERO_IMAGE.src);
+const avif = photo?.avifSrcSet ?? avifSrcSet(photo?.srcSet);
 
 function PeekingCat() {
   return (
@@ -33,40 +35,42 @@ function PeekingCat() {
 
 export default function HomeHero() {
   const { trackCTA } = useComponentTracking({ section: 'hero_v2' });
-  const hero = responsive(HERO_IMAGE.src);
   return (
     <>
-      {/* Phones: the photo sits above the text so the lit XTSY sign is never hidden behind the headline (owner, 5 Dec 2026). */}
-      <section className="relative isolate flex flex-col justify-end overflow-hidden bg-xt-ink px-5 pb-12 text-xt-paper sm:h-[max(600px,68vh)] sm:px-8 sm:py-12 lg:px-14">
-        <picture className="-mx-5 mb-8 block aspect-[16/9] overflow-hidden sm:contents">
-          {/* Phones get a portrait crop of the same framing — lighter and sharper than a cropped landscape. */}
-          <source media="(max-width: 767px)" type="image/avif" srcSet={HERO_IMAGE.mobile.avifSrcSet} sizes="100vw" />
-          <source media="(max-width: 767px)" srcSet={HERO_IMAGE.mobile.srcSet} sizes="100vw" />
-          {avifSrcSet(hero?.srcSet) && <source type="image/avif" srcSet={avifSrcSet(hero?.srcSet)!} sizes="100vw" />}
-          <img src={hero?.src ?? HERO_IMAGE.src} srcSet={hero?.srcSet} sizes="100vw" width={hero?.w} height={hero?.h} alt={HERO_IMAGE.alt} className="h-full w-full object-cover sm:absolute sm:inset-0 sm:-z-20" style={{ objectPosition: HERO_IMAGE.position }} fetchPriority="high" decoding="async" />
-        </picture>
-        <div className="absolute inset-0 -z-10 hidden bg-gradient-to-t from-xt-ink via-xt-ink/60 to-xt-ink/20 sm:block" />
-        <div className="max-w-5xl">
-          <p className="xt-eyebrow mb-4 text-sm uppercase text-[#F2B8C2]!">Best hostel in Shillong · New Shillong Township</p>
-          {/* Fixed two-line box: the headline never changes the hero's height while the font loads (no layout shift). */}
-          <h1 className="xt-display m-0 h-[2em] text-6xl leading-none sm:text-8xl lg:text-9xl">XTSY Travellers Hostel</h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed">Dorms from ₹450 · King Room ₹2,600 · Experience by XTSY ₹5,400 per night.</p>
-          <div className="mt-7 flex flex-wrap gap-3">
-            <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
-            <Link to="/tours" className="xt-btn flex h-14 items-center rounded-full border-[1.5px] border-xt-paper px-7 text-[16px] font-extrabold text-xt-paper hover:text-xt-paper">Explore Northeast India</Link>
+      {/* The original photo of the hostel's front, untouched and uncovered, with the words beside it (owner, 1 Jan 2027). */}
+      <section className="grid bg-[#D5DEDF] text-xt-ink lg:grid-cols-[minmax(0,40fr)_minmax(0,60fr)]">
+        <div className="flex flex-col justify-center px-5 py-10 sm:px-8 sm:py-14 lg:py-10 lg:pl-14 lg:pr-8">
+          <p className="m-0 mb-3 text-[15px] font-bold sm:text-[16px]">Best hostel in Shillong, New Shillong Township</p>
+          <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] lg:text-[clamp(56px,5.4vw,104px)]">XTSY™ Travellers Hostel</h1>
+          <p className="m-0 mt-4 max-w-[540px] text-[17px] font-semibold leading-normal sm:text-[19px]">Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Experience by XTSY ₹5,400 a night.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
+            <Link to="/gallery" className="xt-btn flex h-14 items-center bg-white px-7 text-[16px] font-extrabold text-xt-ink hover:text-xt-ink">See real photos</Link>
           </div>
-          <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Reviewed on" className="mt-5 gap-x-3 text-xt-paper" />
         </div>
+        <picture className="block">
+          {avif && <source type="image/avif" srcSet={avif} sizes={HERO_SIZES} />}
+          <img src={photo?.src ?? HERO_IMAGE.src} srcSet={photo?.srcSet} sizes={HERO_SIZES} width={1280} height={720} alt={HERO_IMAGE.alt} fetchPriority="high" className="block aspect-[16/9] h-full w-full object-cover lg:min-h-[480px]" />
+        </picture>
       </section>
-      <section className="bg-xt-sand px-5 py-12 sm:px-8 lg:px-14">
-        <Link to="/stays/pet-friendly" className="xt-lift relative mx-auto flex max-w-3xl flex-col gap-2 overflow-hidden rounded-[22px] bg-xt-cream py-5 pl-[22px] pr-[140px] text-xt-ink hover:text-xt-ink">
-          <span className="xt-eyebrow text-[13px]">India’s first pet-friendly travellers hostel</span>
+      <div className="flex justify-center bg-white px-5 py-4 sm:px-8 lg:px-14">
+        <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Find us on" className="gap-x-3 text-xt-ink" />
+      </div>
+    </>
+  );
+}
+
+/** Further down the homepage, after the other ways to stay (owner, 1 Jan 2027). */
+export function PetBand() {
+  return (
+    <section className="bg-xt-sand px-5 py-12 sm:px-8 lg:px-14">
+        <Link to="/stays/pet-friendly" className="xt-lift relative mx-auto flex max-w-3xl flex-col gap-2 overflow-hidden rounded-[20px] bg-white py-5 pl-[22px] pr-[140px] text-xt-ink hover:text-xt-ink">
+          <span className="text-[14px] font-bold text-xt-crimson">India’s first pet-friendly travellers hostel</span>
           <span className="xt-display text-[28px] leading-none">Cats &amp; birds most welcome</span>
           <span className="text-[14px] leading-normal text-xt-mute">Dogs too, depending on breed and size. Please contact the XTSY desk about any additional charges.</span>
           <span className="text-[14px] font-extrabold">Plan a stay with your pet →</span>
           <PeekingCat />
         </Link>
       </section>
-    </>
   );
 }

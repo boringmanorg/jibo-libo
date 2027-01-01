@@ -1,6 +1,7 @@
-import { useState, useEffect, forwardRef, Ref, useCallback } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, useMotionValue, AnimatePresence } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { ResponsiveImg } from '@/components/ResponsiveImg';
 
 type Direction = 'left' | 'right';
 
@@ -26,27 +27,20 @@ function getRandomNumberInRange(min: number, max: number): number {
   return Math.random() * (max - min) + min;
 }
 
-const MotionImg = motion.create(
-  forwardRef(function MotionImg(
-    props: React.ImgHTMLAttributes<HTMLImageElement>,
-    ref: Ref<HTMLImageElement>
-  ) {
-    return <img ref={ref} {...props} />;
-  })
-);
-
 const FlippingPhoto = ({
   images,
   currentImageIndex,
   alt,
   className,
   direction = 'right',
+  onBroken,
 }: {
   images: string[];
   currentImageIndex: number;
   alt: string;
   className?: string;
   direction?: Direction;
+  onBroken?: (src: string) => void;
 }) => {
   const [rotation, setRotation] = useState(0);
   const x = useMotionValue(200);
@@ -68,6 +62,7 @@ const FlippingPhoto = ({
   };
 
   const currentSrc = images[currentImageIndex % images.length];
+  if (!currentSrc) return null;
 
   return (
     <motion.div
@@ -82,18 +77,25 @@ const FlippingPhoto = ({
         style={{ perspective: '600px' }}
       >
         <AnimatePresence mode="wait">
-          <motion.img
+          <motion.div
             key={currentSrc}
-            src={currentSrc}
-            alt={alt}
-            loading="lazy"
-            className="w-full h-full object-cover absolute inset-0"
-            style={{ width: '100%', height: '100%', backfaceVisibility: 'hidden' }}
+            className="absolute inset-0"
+            style={{ backfaceVisibility: 'hidden' }}
             initial={{ rotateY: 90, opacity: 0 }}
             animate={{ rotateY: 0, opacity: 1 }}
             exit={{ rotateY: -90, opacity: 0 }}
             transition={{ duration: 0.5, ease: 'easeInOut' }}
-          />
+          >
+            {/* Cards are 100–180 px wide, so a small size is plenty. */}
+            <ResponsiveImg
+              src={currentSrc}
+              alt={alt}
+              sizes="180px"
+              loading="lazy"
+              onError={() => onBroken?.(currentSrc)}
+              className="h-full w-full object-cover"
+            />
+          </motion.div>
         </AnimatePresence>
       </div>
     </motion.div>
@@ -112,32 +114,12 @@ export const PhotoGallery = ({
 }: PhotoGalleryProps) => {
   const [isVisible, setIsVisible] = useState(false);
   const [isLoaded, setIsLoaded] = useState(false);
-  const [validatedImages, setValidatedImages] = useState<PhotoItem[]>([]);
+  // A photo that fails to load is dropped then; nothing is downloaded just to check it.
+  const [broken, setBroken] = useState<ReadonlySet<string>>(new Set());
+  const validatedImages = images.filter((i) => i.src && !broken.has(i.src));
   // Track which slot is currently flipping and what image index it shows
   const [slotImageIndices, setSlotImageIndices] = useState<number[]>([0, 1, 2, 3, 4]);
   const [currentFlipSlot, setCurrentFlipSlot] = useState(0);
-
-  // Validate images on mount
-  useEffect(() => {
-    let cancelled = false;
-    const validate = async () => {
-      const results = await Promise.allSettled(
-        images.map(img => new Promise<PhotoItem>((resolve, reject) => {
-          const el = new Image();
-          el.onload = () => resolve(img);
-          el.onerror = () => reject();
-          el.src = img.src;
-        }))
-      );
-      if (cancelled) return;
-      const valid = results
-        .filter((r): r is PromiseFulfilledResult<PhotoItem> => r.status === 'fulfilled')
-        .map(r => r.value);
-      setValidatedImages(valid.length > 0 ? valid : images.slice(0, 5));
-    };
-    validate();
-    return () => { cancelled = true; };
-  }, [images]);
 
   const allSrcs = validatedImages.map(img => img.src);
   const totalImages = allSrcs.length;
@@ -269,8 +251,9 @@ export const PhotoGallery = ({
                 <FlippingPhoto
                   images={allSrcs}
                   currentImageIndex={slot.imageIndex}
-                  alt={validatedImages[slot.imageIndex]?.alt ?? ''}
+                  alt={validatedImages[slot.imageIndex % Math.max(1, totalImages)]?.alt ?? ''}
                   direction={slot.direction}
+                  onBroken={(src) => setBroken((b) => new Set(b).add(src))}
                   className="w-full h-full"
                 />
               </motion.div>

@@ -15,10 +15,10 @@ export const IMG = {
   femaleDorm: ROOM_IMAGES['4-bed-female-only-dorm'] ?? [],
   mixedDorm: ROOM_IMAGES['6-bed-mixed-dorm'] ?? [],
   // Chosen in the Sept 2026 cover audit: exterior in the pines, terraces, common spaces.
-  // (Property Image 1 and Images 4 are curtain close-ups; Images 2 is the gate — not used as covers.)
+  // (Property Image 1 and Images 4 are curtain close-ups. Images 2 and 3, the gate and driveway, were removed at the owner's request on 25 Dec 2026.)
   property: cdnMany(['xtsy/Property Images 8.jpg', 'xtsy/Property Images 6.jpg', 'xtsy/Property Images 15.jpg', 'xtsy/Property Images 9.jpg', 'xtsy/Property Images 13.jpg', 'xtsy/Property Images 22.jpg', 'xtsy/Property Images 25.JPG', 'xtsy/Property Images 21.jpg']),
   king: ROOM_IMAGES['king-double-room'] ?? [],
-  bistro: [BISTRO_COVER, ...cdnMany(['xtsy/TAB Bistro by XTSY.jpeg'])],
+  bistro: [BISTRO_COVER],
   campsite: cdnMany([
     'xtsy-adventure-campsite/Dawki Campsite 4.jpeg',
     'xtsy-adventure-campsite/Dawki Campsite 1.jpeg',
@@ -57,8 +57,9 @@ export const COVERS = {
   petGallery: cdnMany(['xtsy/Property Images 13.jpg', 'xtsy/Property Images 25.JPG', 'xtsy/Property Images 22.jpg']),
   groups: cdn('xtsy/Property Images 12.jpg'),
   commonRoom: cdn('xtsy/Property Images 16.jpg'),
-  workation: cdn('xtsy/Property Images 27.JPG'),
-  women: cdn('xtsy/4 Bed Female Dormitory.jpg'),
+  /** Owner, 25 Dec 2026: the hostel cover, not the terrace seating. */
+  workation: cdn('xtsy/Property Images 8.jpg'),
+  women: cdn('xtsy/4 Bed Female Dormitory 2.jpg'),
   wedding: cdn('xtsy-270/XTSY270 6.JPG'),
   terrace: cdn('xtsy/Property Images 21.jpg'),
 };
@@ -77,3 +78,6 @@ export const HERO_IMAGE = {
     srcSet: '/img/o/xtsy-hostel-front-480.webp 480w, /img/o/xtsy-hostel-front-640.webp 640w, /img/o/xtsy-hostel-front-828.webp 828w',
   },
 };
+
+/** Rendered width of the homepage photo; the head preload uses the same value. */
+export const HERO_SIZES = '(max-width: 1023px) 100vw, 60vw';

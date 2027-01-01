@@ -18,7 +18,6 @@ export const NB_CHECKED = '10 Dec 2026';
 const WA = 'https://wa.me/918837317070?text=Hi%2C%20I%27d%20like%20help%20planning%20a%20Nepal%20or%20Bhutan%20trip';
 const NEPAL_TOUR = '/tours/nepal-himalayan-culture-trek-lite';
 const BHUTAN_TOUR = '/tours/bhutan-mindful-kingdom-journey';
-const TRI = '/tours/tri-nation-himalayan-motorbike-expedition';
 
 const NEPAL_DOCS = 'Indian citizens need no visa for Nepal. Carry an original Indian passport or Voter ID card; children carry a passport or birth certificate. Rules change, so confirm with the airline or the border post before you travel.';
 const BHUTAN_DOCS = 'Indian citizens need no visa for Bhutan. Carry an original Indian passport (valid at least six months) or Voter ID, and two passport photos; children under 18 carry a birth certificate in English or a passport and travel with a guardian. You get an entry permit on arrival, pay the Sustainable Development Fee of ₹1,200 per person per night (under-6s free, 6–12 half), and stay in hotels certified by Bhutan\'s Department of Tourism.';
@@ -50,7 +49,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
         'Pokhara: Phewa Lake, Sarangkot sunrise and the Annapurna views',
         'Annapurna Base Camp and the Annapurna Circuit treks',
       ] },
-      tours([NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite (7 days)'], [TRI, 'Tri-Nation Himalayan motorbike expedition (India, Nepal, Bhutan)']),
+      tours([NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite (7 days)']),
       { heading: 'Sources', content: `Embassy of India, Kathmandu; Wikipedia (Lumbini); route distances from OSRM. Checked ${NB_CHECKED}.`, listItems: [] },
     ],
     faqs: [
@@ -60,7 +59,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
       { question: 'Can XTSY plan a Nepal trip?', answer: 'Yes. XTSY plans Nepal trips with hotels from its accommodation network, a vehicle with driver and permit help. Message the desk on WhatsApp with your dates.' },
     ],
     keywords: ['nepal trip from india', 'nepal tour package from india', 'nepal tour from guwahati', 'documents for nepal for indians', 'nepal by road from india'],
-    relatedSlugs: ['kathmandu-travel-guide', 'pokhara-travel-guide', 'everest-base-camp-trek', 'muktinath-yatra', 'lumbini-travel-guide', 'bhutan-trip-from-india'],
+    relatedSlugs: ['india-to-nepal-by-road', 'kathmandu-travel-guide', 'pokhara-travel-guide', 'everest-base-camp-trek', 'muktinath-yatra', 'lumbini-travel-guide', 'bhutan-trip-from-india'],
     ctaText: 'Plan Nepal on WhatsApp', ctaLink: WA,
   },
   {
@@ -109,7 +108,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
       { heading: 'Fitness and altitude', content: 'No climbing skills are needed, but you walk 5–7 hours a day for nearly two weeks at high altitude. Altitude sickness is the main risk: follow the rest days, climb slowly, drink water and turn back if symptoms worsen.', listItems: [] },
       { heading: 'Permits and documents', content: `${NEPAL_DOCS} The trek needs a Sagarmatha National Park entry permit and the local Khumbu area permit; a registered trekking agency or guide arranges them.`, listItems: [] },
       { heading: 'When to go', content: 'March–May and October–November. Lukla flights are often delayed by weather, so keep a spare day or two at the end.', listItems: [] },
-      tours([TRI, 'Tri-Nation Himalayan motorbike expedition'], [NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite, for a gentler first trip']),
+      tours([NEPAL_TOUR, 'Nepal Himalayan Culture & Trek Lite, for a gentler first trip']),
       { heading: 'Sources', content: `Wikipedia (Everest base camps). Checked ${NB_CHECKED}.`, listItems: [] },
     ],
     faqs: [
@@ -242,6 +241,8 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
         'Day visitors to Phuentsholing only need no entry permit, just a one-time online registration',
         'Up to 24 hours in Samtse, Phuentsholing, Gelephu or Samdrup Jongkhar is free of the SDF',
         'Indian-registered vehicles going beyond Rinchending check post pay a Green Tax of Nu 4,500 a day and register on the check-post system',
+        'Road entry permits are issued at the immigration offices in Phuentsholing, Gelephu, Samdrup Jongkhar and Samtse; by air, at Paro',
+        'Indian rupees: notes up to ₹500, ₹25,000 in total; RuPay cards and UPI apps work in many places (turn on international UPI first)',
       ] },
       { heading: 'Ways in', content: 'Pick the crossing nearest your start.', listItems: [
         'From Guwahati: Samdrup Jongkhar, about 94 km (2.5–3 hours), on the road to eastern Bhutan',
@@ -254,8 +255,8 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
         'Paro and Tiger\'s Nest (Paro Taktsang) monastery',
         'Punakha: Punakha Dzong and the Dochula pass on the way',
       ] },
-      tours([BHUTAN_TOUR, 'Bhutan Mindful Kingdom Journey (Paro, Thimphu and Punakha, 6 days)'], [TRI, 'Tri-Nation Himalayan motorbike expedition']),
-      { heading: 'Sources', content: `Consulate General of India, Phuentsholing: Guidelines for Indians visiting Bhutan; Wikipedia (Visa policy of Bhutan); road distances from OSRM. Checked ${NB_CHECKED}.`, listItems: [] },
+      tours([BHUTAN_TOUR, 'Bhutan Mindful Kingdom Journey (Paro, Thimphu and Punakha, 6 days)']),
+      { heading: 'Sources', content: `Consulate General of India, Phuentsholing: Guidelines for Indians visiting Bhutan; Embassy of India, Thimphu: travel information for Indians (checked 22 Dec 2026); Wikipedia (Visa policy of Bhutan); road distances from OSRM. Checked ${NB_CHECKED}.`, listItems: [] },
     ],
     faqs: [
       { question: 'Do Indians need a visa for Bhutan?', answer: 'No. Indians get an entry permit on arrival with an original passport or Voter ID, and pay the Sustainable Development Fee of ₹1,200 per person per night beyond the border towns.' },
@@ -263,7 +264,7 @@ export const NEPAL_BHUTAN_PAGES: Page[] = [
       { question: 'How do I go to Bhutan from Guwahati?', answer: 'By road to Samdrup Jongkhar (about 94 km, 2.5–3 hours) or to Phuentsholing (about 340 km, 7–8 hours), or fly Guwahati–Paro.' },
       { question: 'Can I take my own car into Bhutan?', answer: 'Yes, with your licence, RC (vehicle no more than 10 years old), insurance and emission certificate. Beyond Rinchending check post, a Green Tax of Nu 4,500 a day applies.' },
     ],
-    keywords: ['bhutan trip from india', 'bhutan permit for indians', 'bhutan sdf for indians', 'bhutan from guwahati', 'bhutan tour package from india'],
+    keywords: ['bhutan trip from india', 'bhutan from india', 'bhutan permit for indians', 'bhutan sdf for indians', 'bhutan from guwahati', 'bhutan tour package from india'],
     relatedSlugs: ['thimphu-travel-guide', 'paro-tigers-nest-trek', 'punakha-travel-guide', 'nepal-trip-from-india'],
     ctaText: 'Plan Bhutan on WhatsApp', ctaLink: WA,
   },

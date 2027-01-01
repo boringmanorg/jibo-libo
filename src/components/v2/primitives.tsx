@@ -1,6 +1,7 @@
 /**
  * Shared building blocks for the 2026 redesign (v2).
  */
+import { tm } from '@/lib/tm';
 import { useEffect, useState, type ReactNode } from 'react';
 import { cn } from '@/lib/utils';
 import { responsiveImage, avifSrcSet } from '@/data/cdnImages';
@@ -47,7 +48,7 @@ export function SpinningMark({ className, fill = '#A12444' }: { className?: stri
 
 export function Eyebrow({ children, className, light }: { children: ReactNode; className?: string; light?: boolean }) {
   return (
-    <div className={cn('xt-eyebrow text-[15px] sm:text-[17px]', light && 'text-[#F7C9D1]!', className)}>{children}</div>
+    <div className={cn('xt-eyebrow text-[15px] sm:text-[17px]', light && 'text-[#F7C9D1]!', className)}>{tm(children)}</div>
   );
 }
 
@@ -72,7 +73,7 @@ export function SectionHead({
     <div className={cn('xt-reveal flex flex-col gap-4 md:flex-row md:items-end md:justify-between', className)}>
       <div className="flex flex-col gap-2.5">
         {eyebrow && <Eyebrow light={light}>{eyebrow}</Eyebrow>}
-        <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[56px] lg:text-[68px]">{title}</h2>
+        <h2 className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[56px] lg:text-[68px]">{tm(title)}</h2>
       </div>
       {aside}
     </div>
@@ -99,6 +100,8 @@ export function Photo({
   fallbackSrc,
   fallbackAlt,
   onFallback,
+  peek,
+  peekTo,
 }: {
   src?: string;
   alt: string;
@@ -118,6 +121,10 @@ export function Photo({
   fallbackSrc?: string;
   fallbackAlt?: string;
   onFallback?: () => void;
+  /** Real photos to open on a tap: a page address or "album:<id>" (RealPhotoHost.tsx). */
+  peek?: string;
+  /** Where "View details" goes when the photo is not inside a link. */
+  peekTo?: string;
 }) {
   const [failed, setFailed] = useState(false);
   const [original, setOriginal] = useState(false);
@@ -133,9 +140,9 @@ export function Photo({
   const activeSrc = substituted ? fallbackSrc : src;
   const opt = original ? undefined : responsive(activeSrc);
   const avif = opt?.avifSrcSet ?? avifSrcSet(opt?.srcSet);
-  const bg = { sand: '#E6DACA', slate: '#45506A', crimson: '#8A1D3A', pine: '#2F4A3F', night: '#1F2438' }[tone];
+  const bg = { sand: '#D6DFD9', slate: '#45506A', crimson: '#8A1D3A', pine: '#17332F', night: '#1F2438' }[tone];
   return (
-    <div className={cn('relative overflow-hidden', className)} style={{ background: bg }}>
+    <div className={cn('relative overflow-hidden', peek && 'cursor-pointer', className)} style={{ background: bg }} data-peek={peek} data-peek-to={peekTo}>
       <XtsyMark className="absolute -right-[12%] -top-[14%] h-[70%] w-[70%] opacity-[0.12]" fill="#F4EFE8" />
       {activeSrc && !failed && ready && (
         <picture>
@@ -188,7 +195,7 @@ export function Marquee({ words, className, markFill = '#BD2E30' }: { words: str
 }
 
 /** "Photo: name on Pexels" / "Photo: name, CC BY-SA 4.0, via Wikimedia Commons" / "Photo: Voyage by XTSY". */
-export function PhotoCaption({ src, className, color = 'text-xt-mute' }: { src?: string; className?: string; /** Text colour class. */ color?: string }) {
+export function PhotoCaption({ src, className, color = 'text-xt-mute', prefix = 'Photo:' }: { src?: string; /** Words before the name. */ prefix?: string; className?: string; /** Text colour class. */ color?: string }) {
   const c = creditFor(src);
   if (!c) return null;
   const a = (href: string | undefined, text: string) => href
@@ -196,7 +203,7 @@ export function PhotoCaption({ src, className, color = 'text-xt-mute' }: { src?:
     : <>{text}</>;
   return (
     <p className={cn('m-0 text-[12px] leading-snug', color, className)}>
-      Photo: {a(c.byUrl, c.by)}
+      {prefix} {a(c.byUrl, c.by)}
       {c.license && <>, {a(c.licenseUrl, c.license)}</>}
       {c.source && <>{c.source === 'Pexels' ? ' on ' : ', via '}{a(c.sourceUrl, c.source)}</>}
     </p>
