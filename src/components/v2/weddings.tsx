@@ -132,10 +132,10 @@ export function WeddingPrices() {
 export function WeddingBand({ className }: { className?: string }) {
   return (
     <section className={cn(PAD, 'py-10', className)}>
-      <div className="relative isolate overflow-hidden rounded-[28px] bg-[#FBE7CF] text-xt-ink lg:min-h-[640px]">
-        <SceneArt name="wedding" position="78% 100%" sizes="(max-width: 1023px) 92vw, 94vw" className="aspect-[4/3] lg:absolute! lg:inset-0 lg:-z-10 lg:aspect-auto" />
-        <div className="flex flex-col gap-4 p-7 sm:p-12 lg:max-w-[52%]">
-          <h2 className="xt-display m-0 text-[48px] leading-[0.92] sm:text-[80px]">Get married in Meghalaya</h2>
+      <div className="grid overflow-hidden rounded-[28px] bg-[#FBE7CF] text-xt-ink lg:grid-cols-[1fr_1.1fr]">
+        <SceneArt name="wedding" position="78% 100%" sizes="(max-width: 1023px) 92vw, 50vw" className="aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[520px]" />
+        <div className="flex flex-col justify-center gap-4 p-7 sm:p-12">
+          <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">Get married in Meghalaya</h2>
           <p className="m-0 max-w-[520px] text-[17px] font-semibold leading-relaxed sm:text-[19px]">Vows above the clouds at Nongjrong, or by the clear river at Dawki, with a glass suite for the two of you.</p>
           <div className="flex flex-wrap gap-3">
             <Btn to={WEDDING_HUB}>Plan a Meghalaya wedding</Btn>

@@ -321,7 +321,7 @@ export function TonightDeals() {
             <div className="flex min-w-0 flex-grow flex-col gap-1">
               <span className="text-[17px] font-extrabold">{tm(d.n)}</span>
               <span className="text-[20px] font-extrabold text-xt-crimson">{d.price} <span className="text-[13px] font-semibold text-xt-mute">{d.was}</span></span>
-              <PhotoRow kind="original" className="p-0" />
+              <PhotoRow kind="original" peek={d.peek} to={BOOKING_URL} className="justify-start p-0" />
             </div>
             <Link to={BOOKING_URL} className="xt-btn flex h-[44px] shrink-0 items-center rounded-full bg-xt-crimson px-4 text-[14px] font-extrabold text-white hover:text-white">Book</Link>
           </div>

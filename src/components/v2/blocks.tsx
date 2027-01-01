@@ -18,7 +18,7 @@ import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import { useLocation } from '@tanstack/react-router';
 
-export const PAD = 'px-4 sm:px-8 lg:px-16';
+export const PAD = 'px-4 sm:px-8 lg:px-14';
 
 /** The main action for the sticky phone bar. Wording is kept to a small set across the site:
  *  "Book a stay", "Get a quote", "Book this tour", "Reserve a table". */

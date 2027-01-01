@@ -122,7 +122,7 @@ export default function AboutV2() {
                 <br />Near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University
                 <br />+91 88373 17070 · booking@xtsy.one · Reception 9 AM – 11:30 PM
               </address>
-              <p className="m-0 text-[14px] text-[#9EA6B8]">XTSY currently holds this hostel and Shnonpedeng Riverside Camping by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
+              <p className="m-0 text-[14px] text-[#9EA6B8]">XTSY Travellers Hostel is a direct franchise. Shnonpedeng Riverside Camping by XTSY and House of XTSY, Sohra are trusted accommodation partners of Voyage by XTSY. Across the rest of Northeast India, XTSY plans tours, transport and rentals.</p>
             </div>
             <ul className="m-0 flex list-none flex-col gap-3 p-0 text-[15px] leading-relaxed text-xt-fog">
               <li><strong className="text-xt-paper">By air:</strong> Fly to Guwahati (GAU), about 128 km / 3 hours by road. Shillong Airport (Umroi) also has limited flights. We arrange airport transfers.</li>
