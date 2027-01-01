@@ -19,7 +19,7 @@ const UA = 'xtsy.one site photos (https://xtsy.one; ci@xtsy.one)';
 const CANDS = 'scripts/images/place-candidates.json';
 const PICKS = 'scripts/images/place-picks.json';
 const DATA = 'src/data/placePhotos.data.ts';
-const PER = 20;
+const PER = 10;
 const FREE = /^(cc0|cc[ -]by(-sa)?[ -]?\d|public domain|pd\b|pd-|attribution)/i;
 
 type Cand = { n: number; source: 'commons' | 'pexels'; title: string; page: string; by: string; byUrl?: string; license: string; licenseUrl?: string; full: string; thumb: string; w: number; h: number };
@@ -31,10 +31,7 @@ async function commons(q: string): Promise<Cand[]> {
   const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=${encodeURIComponent(`${q} filetype:bitmap`)}&prop=imageinfo&iiprop=url|size|mime|extmetadata&iiurlwidth=1600`;
   const r = await fetch(url, { headers: { 'user-agent': UA } });
   if (!r.ok) { console.log(`::warning::Commons ${r.status} for "${q}"`); return []; }
-  const body = (await r.json()) as any;
-  if (body.error) console.log(`::warning::Commons "${q}": ${body.error.code}`);
-  const pages = Object.values(body.query?.pages ?? {}) as any[];
-  console.log(`  ${q}: ${pages.length}`);
+  const pages = Object.values(((await r.json()) as any).query?.pages ?? {}) as any[];
   return pages.sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).flatMap((p) => {
     const ii = p.imageinfo?.[0];
     const m = ii?.extmetadata ?? {};
@@ -47,7 +44,7 @@ async function commons(q: string): Promise<Cand[]> {
 
 async function pexels(q: string): Promise<Cand[]> {
   const key = process.env.PEXELS_API_KEY;
-  if (!key) { console.log('  no Pexels key'); return []; }
+  if (!key) return [];
   const r = await fetch(`https://api.pexels.com/v1/search?query=${encodeURIComponent(q)}&orientation=landscape&per_page=15`, { headers: { Authorization: key } });
   if (!r.ok) { console.log(`::warning::Pexels ${r.status} for "${q}"`); return []; }
   return (((await r.json()) as any).photos ?? []).filter((p: any) => p.width >= 1200).map((p: any) => ({
@@ -66,7 +63,7 @@ async function candidates() {
     const list: Cand[] = [];
     const seen = new Set<string>();
     const add = (c: Cand) => { if (list.length < PER && !seen.has(c.page) && (!tg.match || tg.match.test(c.title))) { seen.add(c.page); list.push({ ...c, n: list.length + 1 }); } };
-    for (const q of tg.commons) { if (list.length >= 18) break; await new Promise((r) => setTimeout(r, 2500)); (await commons(q)).forEach(add); }
+    for (const q of tg.commons) { if (list.length >= 8) break; (await commons(q)).forEach(add); }
     for (const q of tg.pexels ?? []) { if (list.length >= PER) break; (await pexels(q)).forEach(add); }
     all[tg.key] = list;
     console.log(`${tg.key}: ${list.length} (${list.map((c) => c.source[0]).join('')})`);
