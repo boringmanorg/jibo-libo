@@ -3998,11 +3998,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
    ]
   ],
   "alt": "Pamban Bridge, Rameswaram",
-<<<<<<< HEAD
-  "by": "Praveen.ece120@gmail.com",
-=======
   "by": "Praveen.ece120",
->>>>>>> origin/main
   "source": "commons",
   "page": "https://commons.wikimedia.org/wiki/File:Pamban_Bridge_4.jpg",
   "license": "CC BY-SA 4.0",
@@ -4048,11 +4044,7 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
    ]
   ],
   "alt": "Rockfort temple above Tiruchirappalli",
-<<<<<<< HEAD
-  "by": "Adam Jones Adam63",
-=======
   "by": "Adam Jones (Adam63)",
->>>>>>> origin/main
   "source": "commons",
   "page": "https://commons.wikimedia.org/wiki/File:Rock_Fortress_-_Tiruchirappalli_-_India.JPG",
   "license": "CC BY-SA 3.0",

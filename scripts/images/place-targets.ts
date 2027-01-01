@@ -110,10 +110,12 @@ export const PLACE_TARGETS: PlaceTarget[] = [
   t('couple-meghalaya-2', 'A couple at a Meghalaya viewpoint', ['Couple Cherrapunji', 'Couple Dawki', 'Couple Laitlum', 'Couple Meghalaya travel'], /couple|honeymoon|husband|wife/i, ['couple hills india travel']),
   t('couple-meghalaya-3', 'A couple on the Umngot river', ['Couple boat Dawki', 'Couple boat Umngot', 'Couple boating India river', 'Honeymoon India hills'], /couple|honeymoon|husband|wife/i, ['couple boat river india']),
   // Weddings (owner, 1 Jan 2027: a couple at an iconic place in Meghalaya, Nongjrong first).
-  t('wedding-nongjrong', 'Nongjrong, Meghalaya', ['Nongjrong', 'Nongjrong sunrise', 'Nongjrong viewpoint people', 'Mawkynrew Nongjrong'], /nongjrong/i, ['nongjrong']),
-  t('wedding-couple', 'A couple in Meghalaya', ['Meghalaya couple', 'Khasi couple', 'Shillong pre wedding', 'Meghalaya lovers', 'Meghalaya bride groom', 'Laitlum couple'], /couple|bride|groom|lovers|pre.?wedding|honeymoon|romance|romantic/i, ['meghalaya couple', 'shillong couple', 'cherrapunji couple', 'laitlum couple']),
-  t('wedding-khasi', 'A wedding in Meghalaya', ['Khasi wedding', 'Meghalaya wedding', 'Garo wedding', 'Jaintia wedding', 'Shillong wedding'], /wedding|marriage|bride|groom/i, ['khasi wedding', 'meghalaya wedding', 'shillong wedding']),
-  t('wedding-people', 'Two people at a Meghalaya viewpoint', ['Laitlum people', 'Laitlum trekkers', 'Meghalaya two people', 'Meghalaya tourists viewpoint', 'Dawki boat people', 'Umngot boat tourists'], undefined, ['meghalaya people hills', 'laitlum', 'dawki boat', 'cherrapunji people']),
+  t('wedding-nongjrong', 'Nongjrong, Meghalaya', ['Nongjrong', 'Nongjrong Meghalaya', 'Wann Majaw Nongjrong', 'Mawkynrew'], /./i, ['nongjrong']),
+  t('wedding-couple', 'A couple in Meghalaya', ['couple Meghalaya', 'Khasi couple', 'Wann Majaw couple', 'Wann Majaw wedding', 'Wann Majaw love'], /./i, ['meghalaya couple', 'shillong couple']),
+  t('wedding-khasi', 'A wedding in Meghalaya', ['Khasi wedding', 'Khasi bride', 'Meghalaya wedding', 'Garo wedding', 'Shillong wedding', 'Meghalaya bride'], /./i, ['meghalaya wedding']),
+  t('wedding-people', 'Two people at Laitlum', ['Laitlum', 'Laitlum Canyon'], /./i, ['laitlum']),
+  t('wedding-people2', 'People on the Umngot', ['Umngot boat', 'Dawki boat', 'Shnongpdeng'], /./i, ['dawki']),
+  t('wedding-people3', 'Two people in Meghalaya', ['Meghalaya hikers', 'Meghalaya tourists', 'Meghalaya trekkers', 'Meghalaya travellers', 'Cherrapunji tourists'], /./i, ['meghalaya people']),
   t('act-backpacking-india', 'Riverside ghats, India', ['Backpacker India', 'Backpackers India travel'], /backpack/i, ['backpacker india travel', 'backpacking india']),
   // ── New Kerala and Tamil Nadu tours (owner, 25 Dec 2026) ───────────────
   t('tour-94', 'Tea gardens of Munnar, Kerala', ['Munnar tea plantation', 'Munnar tea estate', 'Munnar hills'], /munnar/i, ['munnar tea plantation']),
