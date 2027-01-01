@@ -8,7 +8,7 @@ import type { CSSProperties } from 'react';
 /** Width and height of the large file, and the alt text. */
 const ART = {
   'aloo-paratha': [553, 560, 'Aloo stuffed paratha with butter'],
-  'biryani': [553, 560, 'Chicken biryani in a copper pot'],
+  'biryani': [640, 510, 'Chicken and egg biryani in a copper pot'],
   'black-coffee': [359, 367, 'Cup of black tea'],
   'catering-spread': [1000, 476, 'Catering spread of biryani, curries and kulcha on a banana leaf'],
   'chicken-65': [340, 348, 'Crispy Chicken 65 with lemon'],
@@ -33,6 +33,7 @@ const ART = {
   'menu-cover': [1100, 1145, 'TAB Bistro by XTSY menu cover with noodles, biryani, coffee, eggs, paneer curry and a sandwich'],
   'milkshake': [375, 357, 'Vanilla milkshake'],
   'paneer-curry': [560, 469, 'Paneer butter masala'],
+  'papad-rice': [560, 398, 'Roasted papad and steamed rice'],
   'parotta': [560, 430, 'Flaky parotta'],
   'pasta': [547, 560, 'Arrabbiata pasta with fries'],
   'poha': [526, 560, 'Bowl of North Indian poha'],

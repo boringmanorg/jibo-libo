@@ -7,7 +7,7 @@ import { DIET_LABEL, menuSections, SERVING_LABEL, type Diet, type MenuCategory, 
 import { BISTRO_BREAKFAST, BISTRO_BREAKFAST_LAST_ORDER, BISTRO_EVENING, BISTRO_LAST_ORDER } from '@/data/tabBistroHours';
 import { BistroArt, type BistroArtName } from './BistroArt';
 
-interface Look { bg: string; fg: string; pill: string; pillFg: string; bar: string; barFg: string; price: string; art: BistroArtName[]; ground?: string }
+interface Look { bg: string; fg: string; pill: string; pillFg: string; bar: string; barFg: string; price: string; art: BistroArtName[]; ground?: string; /** A full page of its own on the printed card: taller band, larger dishes. */ big?: boolean }
 
 /** Colours sampled from the printed menu, one look per section. */
 const LOOK: Record<string, Look> = {
@@ -17,8 +17,8 @@ const LOOK: Record<string, Look> = {
   'coffee-and-shakes': { bg: '#2E150C', fg: '#FFF1D6', pill: '#F7B25A', pillFg: '#2B1608', bar: '#4A2413', barFg: '#FFF1D6', price: '#6B3A17', art: ['latte', 'cold-coffee', 'milkshake'] },
   'south-indian': { bg: '#0B5A34', fg: '#FFFDF6', pill: '#FFC21A', pillFg: '#2B1608', bar: '#0B5A34', barFg: '#FFFDF6', price: '#0B5A34', art: ['south-indian', 'parotta', 'chicken-65'] },
   'italian-continental': { bg: '#C62A18', fg: '#FFFDF6', pill: '#FFC21A', pillFg: '#2B1608', bar: '#C62A18', barFg: '#FFFDF6', price: '#B12413', art: ['pasta', 'fries'] },
-  indian: { bg: '#7A2814', fg: '#FFFDF6', pill: '#F7B25A', pillFg: '#2B1608', bar: '#7A2814', barFg: '#FFFDF6', price: '#7A2814', art: ['paneer-curry', 'chicken-curry', 'dal'] },
-  biryani: { bg: '#F28A12', fg: '#2B1608', pill: '#2B1608', pillFg: '#FFF6DF', bar: '#F28A12', barFg: '#2B1608', price: '#8F4600', art: ['biryani', 'chicken-65'] },
+  indian: { bg: '#7A2814', fg: '#FFFDF6', pill: '#F7B25A', pillFg: '#2B1608', bar: '#7A2814', barFg: '#FFFDF6', price: '#7A2814', art: ['paneer-curry', 'chicken-curry', 'dal', 'papad-rice'] },
+  biryani: { bg: '#F28A12', fg: '#2B1608', pill: '#2B1608', pillFg: '#FFF6DF', bar: '#F28A12', barFg: '#2B1608', price: '#8F4600', art: ['biryani', 'chicken-65'], ground: 'repeating-conic-gradient(from 0deg at 78% 50%, rgba(255,255,255,.18) 0deg 7deg, transparent 7deg 14deg)', big: true },
   chinese: { bg: '#C41212', fg: '#FFFDF6', pill: '#FFC21A', pillFg: '#2B1608', bar: '#C41212', barFg: '#FFFDF6', price: '#B40F0F', art: ['hakka-noodles', 'drums', 'soup', 'fried-rice'], ground: 'repeating-radial-gradient(circle at 50% 100%, transparent 0 9px, rgba(255,255,255,.09) 9px 11px) 0 0/64px 32px' },
   tandoori: { bg: '#24120D', fg: '#FFFDF6', pill: '#F7B25A', pillFg: '#2B1608', bar: '#B0440F', barFg: '#FFFDF6', price: '#A13D0C', art: ['tandoor', 'tikka-plate', 'kulcha'], ground: 'radial-gradient(120% 90% at 80% 115%, rgba(226,72,27,.75), transparent 62%)' },
   desserts: { bg: '#4A2413', fg: '#FFE3B0', pill: '#F7B25A', pillFg: '#2B1608', bar: '#4A2413', barFg: '#FFE3B0', price: '#6B3A17', art: ['ice-cream-chocolate', 'ice-cream-cashew'] },
@@ -49,7 +49,7 @@ function Category({ c, look, hideTitle }: { c: MenuCategory; look: Look; hideTit
       {!hideTitle && <h4 className="m-0 mb-1 px-3 py-1.5 font-display text-[21px] font-normal leading-none tracking-[0.03em]" style={{ background: look.bar, color: look.barFg }}>{c.title}</h4>}
       <ul className="m-0 list-none p-0">
         {c.items.map((it) => (
-          <li key={it.name} className="flex break-inside-avoid items-start gap-2.5 border-b border-[#E7DCC8] py-2 text-[16px] leading-snug text-[#2B1608] last:border-0">
+          <li key={it.name} className={`flex break-inside-avoid items-start gap-2.5 border-b border-[#E7DCC8] text-[#2B1608] last:border-0 ${look.big ? 'py-3 text-[18px] leading-snug sm:text-[22px]' : 'py-2 text-[16px] leading-snug'}`}>
             <DietMark diet={it.diet} />
             <span className="grow font-semibold">{it.label ?? it.name}</span>
             <span className="shrink-0 font-extrabold tabular-nums" style={{ color: look.price }}>{it.price}</span>
@@ -71,7 +71,7 @@ function Band({ s }: { s: MenuSection }) {
   const rest = look.art.slice(1);
   return (
     <article id={`menu-${s.id}`} aria-labelledby={`menu-${s.id}-title`} className={`scroll-mt-[186px] sm:scroll-mt-[204px] overflow-hidden rounded-[28px] bg-[#FFFDF8] ${single ? '' : 'lg:col-span-2'}`}>
-      <header className="relative flex min-h-[230px] items-center overflow-hidden px-6 py-7 sm:min-h-[260px] sm:px-9" style={{ backgroundColor: look.bg, color: look.fg }}>
+      <header className={`relative flex items-center overflow-hidden px-6 py-7 sm:px-9 ${look.big ? 'min-h-[280px] sm:min-h-[420px]' : 'min-h-[230px] sm:min-h-[260px]'}`} style={{ backgroundColor: look.bg, color: look.fg }}>
         {look.ground && <span aria-hidden="true" className="absolute inset-0" style={{ background: look.ground }} />}
         <div className="relative z-10 flex max-w-[58%] flex-col items-start gap-3 sm:max-w-[46%]">
           <span className="border-[1.5px] border-current px-2 py-0.5 font-display text-[15px] leading-tight tracking-[0.08em]">{SERVING_LABEL[s.serving]}</span>
@@ -84,10 +84,10 @@ function Band({ s }: { s: MenuSection }) {
         </div>
         <div className={`pointer-events-none absolute inset-y-0 right-0 flex w-[46%] items-center justify-end ${single ? 'sm:w-[50%]' : 'sm:w-[54%]'}`}>
           {rest.map((n, i) => <BistroArt key={n} name={n} sizes="200px" className={`absolute h-auto w-[32%] ${['hidden sm:block sm:left-0 sm:bottom-3', 'hidden lg:block lg:left-[25%] lg:top-3', 'hidden lg:block lg:-left-[27%] lg:top-5'][i]}`} />)}
-          {lead.map((n) => <BistroArt key={n} name={n} sizes="(min-width: 640px) 320px, 200px" className={`relative h-auto ${n === 'dosa' ? '-mr-6 w-[112%] sm:w-[72%]' : n === 'tandoor' ? '-mr-1 max-h-[215px] w-auto sm:mr-6 sm:max-h-[245px]' : '-mr-8 max-h-[250px] w-auto max-w-[118%] object-contain sm:-mr-2 sm:max-h-[290px]'}`} />)}
+          {lead.map((n) => <BistroArt key={n} name={n} sizes={look.big ? '(min-width: 640px) 520px, 220px' : '(min-width: 640px) 320px, 200px'} className={`relative h-auto ${n === 'dosa' ? '-mr-6 w-[112%] sm:w-[72%]' : n === 'tandoor' ? '-mr-1 max-h-[215px] w-auto sm:mr-6 sm:max-h-[245px]' : look.big ? '-mr-10 w-[128%] max-w-none sm:mr-0 sm:w-[86%] lg:w-[74%]' : '-mr-8 max-h-[250px] w-auto max-w-[118%] object-contain sm:-mr-2 sm:max-h-[290px]'}`} />)}
         </div>
       </header>
-      <div className={`px-5 pb-1 pt-6 sm:px-9 ${single ? '' : 'gap-x-10 sm:columns-2'}`}>
+      <div className={`px-5 pb-1 pt-6 sm:px-9 ${single || look.big ? '' : 'gap-x-10 sm:columns-2'}`}>
         {s.categories.map((c) => <Category key={c.title} c={c} look={look} hideTitle={bare} />)}
       </div>
     </article>
