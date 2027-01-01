@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-DND-15QX.js",
-      "totalBytes": 428411,
-      "mappedBytes": 410211,
-      "unmappedBytes": 18110,
+      "bundleName": ".output/public/assets/index-AiwLknv1.js",
+      "totalBytes": 428403,
+      "mappedBytes": 410109,
+      "unmappedBytes": 18204,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 14014
+          "size": 14026
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -378,13 +378,13 @@
           "size": 20
         },
         "../../../src/data/ctrHeadlines.ts": {
-          "size": 17915
+          "size": 17905
         },
         "../../../src/lib/seo-head.ts": {
           "size": 2530
         },
         "../../../src/data/siteSchemas.ts": {
-          "size": 3229
+          "size": 3125
         },
         "../../../src/data/coverPhotos.ts": {
           "size": 6744
@@ -717,7 +717,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 18110
+          "size": 18204
         },
         "[EOLs]": {
           "size": 90

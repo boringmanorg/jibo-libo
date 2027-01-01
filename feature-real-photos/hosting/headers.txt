@@ -46,23 +46,23 @@
 /assets/*
   cache-control: public, max-age=31536000, immutable
 == server config files
-_attraction-CXAsv8nD.mjs
+_attraction-CNfXbLmK.mjs
 _chunks
-_city-CTuYdVF-.mjs
+_city-D-JPZO8Z.mjs
 _libs
-_route-BsYc4AFG.mjs
+_route-jdngFBUF.mjs
 _runtime.mjs
-_slug-DDMEdZ4m.mjs
-_slug-DIwZ-x-x.mjs
-_slug-VsoSc74F.mjs
+_slug-Csz2w3ML.mjs
+_slug-D8-ilG50.mjs
+_slug-DRf-Co7O.mjs
 _ssr
-_state-BJ0CdNGf.mjs
-_tanstack-start-manifest_v-bvsIjx7g.mjs
+_state-CwbUagCi.mjs
+_tanstack-start-manifest_v-DZqp6UAb.mjs
 index.mjs
 wrangler.json
 == .output/server/wrangler.json
 {
-  "compatibility_date": "2026-12-31",
+  "compatibility_date": "2027-01-01",
   "main": "index.mjs",
   "assets": {
     "binding": "ASSETS",
@@ -85,7 +85,7 @@ wrangler.json
 }
 == .output/nitro.json
 {
-  "date": "2026-12-31T19:50:17.994Z",
+  "date": "2027-01-01T05:09:03.401Z",
   "preset": "cloudflare-module",
   "framework": {
     "name": "nitro",
