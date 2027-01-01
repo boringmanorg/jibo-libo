@@ -39,7 +39,7 @@ const faqs = (best: string, extra: { q: string; a: string }[] = []) => [
   },
   {
     q: 'Who runs the trip on the ground?',
-    a: "XTSY's own property is in New Shillong Township, Meghalaya. On this tour, hotels, vehicles and local guides are included, with XTSY as your single point of contact.",
+    a: "Your stays, vehicle and driver are arranged by XTSY, and the XTSY desk is your single point of contact from planning to the last day.",
   },
   { q: 'When is the best time to go?', a: best },
   { q: 'Can the itinerary be changed?', a: 'Yes. Every trip is private, so days, stays and pace can be adjusted to suit you.' },

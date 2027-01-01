@@ -1,3 +1,4 @@
+import { XTSY_STAYS_TEXT } from '@/data/hostelPolicies';
 import { HeroSplit, RoutePhoto } from '@/components/v2/RouteHeroCard';
 import { Link, useParams } from '@/lib/router-compat';
 import Header from '@/components/Header';
@@ -23,7 +24,7 @@ function cityFaqs(stateSlug: string, stateName: string, cityName: string) {
     : `No Inner Line Permit is needed for ${stateName}. Carry a government photo ID; foreign nationals should carry their passport and visa.`;
   return [
     { q: `Do I need a permit to visit ${short}?`, a: permit },
-    { q: `Can XTSY plan a trip to ${short}?`, a: `Yes. XTSY's own stay is XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township. XTSY has no stay in ${short}; XTSY tours there include hotels, vehicles and guides, with one point of contact on WhatsApp (+91 88373 17070).` },
+    { q: `Can XTSY plan a trip to ${short}?`, a: `Yes. The XTSY desk plans private trips to ${short}, with your stays and a car with driver included, and one point of contact on WhatsApp (+91 88373 17070). ${XTSY_STAYS_TEXT.list}` },
     { q: `How do I plan the route to ${short} from Shillong?`, a: `Most Northeast trips start from Guwahati (the region's main airport and railhead) or Shillong. Share your dates with the XTSY desk and we'll suggest a route, travel time and where to break the journey, or compare ready-made Northeast tours.` },
   ];
 }

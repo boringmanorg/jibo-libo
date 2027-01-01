@@ -195,7 +195,7 @@ const travelAgencyPages: SEOPageData[] = [
     ],
     [
       { question: 'How do I book a tour with XTSY?', answer: 'Simply WhatsApp us with your travel dates and preferences. We\'ll create a customized package and send you a detailed itinerary within 24 hours.' },
-      { question: 'What\'s included in tour packages?', answer: 'Our packages typically include accommodation, transport, guide fees, entry tickets, and breakfast. Customizable based on your preferences.' },
+      { question: 'What\'s included in tour packages?', answer: "Your stays, a private car with driver, and pickup and drop in Guwahati. Meals, entry tickets, boating and trek guide fees are extra; meal plans can be added on request." },
     ],
     ['travel-agency-shillong', 'meghalaya-tour-package', 'shillong-tour-package'],
     ['tour operators in meghalaya', 'tour operators meghalaya', 'meghalaya tour operator', 'best tour company meghalaya'],
@@ -341,7 +341,7 @@ const experiencePages: SEOPageData[] = [
       { heading: 'Why Choose Unique Stays', content: 'Move beyond cookie-cutter hotels:', listItems: ['Immersive nature experiences', 'Instagram-worthy locations', 'Memorable once-in-a-lifetime stays', 'Support local communities', 'Stories worth sharing'] },
     ],
     [
-      { question: 'How do I book a luxury stay at XTSY?', answer: 'Book directly through our website or WhatsApp for the best rates. We recommend booking 2-3 weeks in advance for the glasshouse.' },
+      { question: 'How do I book a luxury stay at XTSY?', answer: "Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. There is only one Experience by XTSY suite, so book 2 to 3 weeks ahead in peak season." },
     ],
     ['unique-luxury-stay-india', 'luxury-glamping-shillong', 'luxury-resorts-for-couples-shillong'],
     ['luxury stays in india', 'luxury stays india', 'unique luxury stays', 'best luxury stays india']
@@ -755,7 +755,7 @@ const foodPages: SEOPageData[] = [
     [
       { question: 'Which is the best café in Shillong for coffee?', answer: 'For specialty coffee, ML 05 Café in Laitumkhrah is the strongest pick (pour-over and espresso, ₹150–220). For a café with live music, Café Shillong and Dylan\'s Café — both in Laitumkhrah — are the long-running favourites.' },
       { question: 'How much does coffee cost in Shillong cafés?', answer: 'Expect ₹120–180 for a cappuccino or latte and ₹180–220 for specialty pour-over. A breakfast plate with coffee for two runs about ₹250–400.' },
-      { question: 'Which Shillong cafés are good for working on a laptop?', answer: 'Laitumkhrah cafés such as ML 05 and Lamplight have the most reliable WiFi and plug points. TAB Bistro by XTSY in New Shillong Township is quieter and stays open until 10:30 PM.' },
+      { question: 'Which Shillong cafés are good for working on a laptop?', answer: "Laitumkhrah cafés such as ML 05 and Lamplight are popular for working. TAB Bistro by XTSY in New Shillong Township is quieter, and is open 8:45 to 11:30 AM and 4:30 to 11 PM." },
       { question: 'Does XTSY have a café?', answer: 'Yes — TAB Bistro by XTSY is our in-house café and restaurant. Espresso is ₹70 and cappuccino ₹120, with breakfast 8:45–11:30 AM and dinner 4:30–11 PM, open to guests and locals alike. The kitchen is closed for walk-in lunch.' },
     ],
     ['best-restaurants-shillong', 'restaurant-in-shillong', 'best-hostel-in-shillong'],
@@ -837,7 +837,7 @@ const hospitalExpansionPages: SEOPageData[] = [
       { heading: 'Why XTSY for Attendants', content: 'We understand your needs:', listItems: ['Budget beds from ₹450/night', 'Kitchen access for home cooking', 'Quiet environment for rest', 'Flexible booking — extend easily', 'Weekly rates: ₹2,999/week (dorm)', 'Monthly rates available on request'] },
     ],
     [
-      { question: 'Do you offer long-stay discounts?', answer: 'Yes! We offer weekly rates starting at ₹2,999 for dorm beds. Monthly rates are available on request — contact us on WhatsApp.' },
+      { question: 'Do you offer long-stay discounts?', answer: "Yes, longer stays can get a weekly or monthly rate. Share your dates and the bed or room you want with the XTSY desk on WhatsApp for a quote." },
     ],
     ['hospital-accommodation-shillong', 'hotel-near-neigrihms-shillong', 'budget-stay-shillong'],
     ['patient attendant stay neigrihms', 'neigrihms patient accommodation', 'stay near neigrihms hospital', 'attendant room neigrihms']

@@ -146,9 +146,9 @@ const hostelPages: SEOPageData[] = [
       { heading: 'How to Reach XTSY Hostel', content: 'From Guwahati Airport (SHL/GAU): Take a shared taxi to Shillong (₹500, 2.5 hours) or book a private cab. From Shillong city: take a cab from Police Bazaar, or ask the XTSY desk to arrange a pickup.' },
     ],
     [
-      { question: 'Is XTSY a party hostel?', answer: 'XTSY is a social hostel with a vibrant atmosphere. We have a common lounge, bonfire area, and organize social events. However, we maintain quiet hours after 11 PM for guests who want to rest.' },
+      { question: 'Is XTSY a party hostel?', answer: "No. XTSY is a social hostel: there is a bonfire every night for in-house guests and it is easy to meet people. Quiet hours are 10 PM to 7 AM so everyone can rest." },
       { question: 'Can I book a bed in a dormitory?', answer: 'Yes! Individual bed bookings are available in all our dormitories. You can book online or walk in.' },
-      { question: 'Is there a female-only dorm?', answer: 'Yes, we have a dedicated 4-bed female-only dormitory with secure lockers and private bathroom.' },
+      { question: 'Is there a female-only dorm?', answer: "Yes, a 4-bed women-only dorm with secure access and personal lockers." },
       { question: 'Do you provide meals?', answer: 'TAB Bistro, our in-house restaurant, serves breakfast and dinner, with lunch by preorder. We also have a common kitchen for self-cooking.' },
     ],
     ['budget-hostels-shillong', 'shillong-dormitory', 'budget-stay-shillong', 'hostel-near-police-bazar-shillong'],
@@ -227,7 +227,7 @@ const hostelPages: SEOPageData[] = [
       { heading: 'Hostel Tips for Meghalaya', content: 'Book in advance during peak season (October-April). Carry warm clothes as Shillong gets cold. Most hostels provide lockers — bring a padlock. Split a cab with other guests to save on transport costs.' },
     ],
     [
-      { question: 'Are there hostels in Cherrapunji?', answer: 'Currently, Shillong has the best hostel infrastructure. XTSY in Shillong serves as the ideal base for Cherrapunji day trips (2 hours away).' },
+      { question: 'Are there hostels in Cherrapunji?', answer: "For a private room in Cherrapunji, House of XTSY, Sohra has three bedrooms, each with its own bathroom, at ₹2,600 a night for two (₹2,900 with breakfast). For a dorm bed, stay at XTSY Travellers Hostel in New Shillong, about 2 hours away by road." },
       { question: 'What is the best hostel in Meghalaya?', answer: 'XTSY Travellers Hostel in New Shillong Township is one of the highest-rated hostels in Meghalaya, with 4.7 stars from 267 Google reviews.' },
     ],
     ['backpacker-hostel-shillong', 'budget-hostels-shillong', 'budget-stay-shillong'],
@@ -240,8 +240,8 @@ const hostelPages: SEOPageData[] = [
       { heading: 'Romantic Experiences', content: 'Make your Shillong trip special with candlelight dinner at TAB Bistro, sunset views from Laitlum Canyons, private Dawki boating, and stargazing from Experience by XTSY.' },
     ],
     [
-      { question: 'Is XTSY couple-friendly?', answer: 'Yes! XTSY has private rooms specifically designed for couples with king-size beds, attached bathrooms, and a peaceful environment.' },
-      { question: 'What is the best room for couples?', answer: 'Experience by XTSY is our most romantic option — a glass-walled suite with panoramic forest views, stargazing ceiling, and sunrise breakfast service.' },
+      { question: 'Is XTSY couple-friendly?', answer: "Yes. Couples, married or not, are welcome with valid photo ID for both guests. The King Room with Mountain View is a private room for two, and Experience by XTSY is a glass suite for two with its own en-suite bathroom." },
+      { question: 'What is the best room for couples?', answer: "Experience by XTSY: a glass suite for two with a queen bed, a private en-suite bathroom and forest views, at ₹5,400 a night, stay only. Breakfast is ordered separately from TAB Bistro. We do not promise stargazing, as it depends on the sky and the glass reduces visibility." },
     ],
     ['backpacker-hostel-shillong', 'luxury-glamping-shillong'],
     ['couple friendly hostel shillong', 'couple hotel shillong', 'romantic stay shillong', 'couple room shillong']
@@ -279,7 +279,7 @@ const hostelPages: SEOPageData[] = [
       { heading: 'Why Stay Long in Shillong', content: 'Shillong\'s pleasant climate, affordable living costs, and stunning surroundings make it ideal for remote work. XTSY provides stable business internet, quiet workspaces, and a community of like-minded travelers.' },
     ],
     [
-      { question: 'What is the monthly rate at XTSY?', answer: 'Monthly rates start from ₹12,000 for dorm beds and ₹30,000 for private rooms. Contact us for exact pricing based on room type and season.' },
+      { question: 'What is the monthly rate at XTSY?', answer: "Monthly rates depend on the bed or room and the season. Share your dates with the XTSY desk on WhatsApp for a quote." },
       { question: 'Is the WiFi good enough for remote work?', answer: 'Yes. XTSY has stable business internet across the property, good for video calls and everyday work.' },
     ],
     ['backpacker-hostel-shillong', 'budget-stay-shillong'],
@@ -298,7 +298,7 @@ const hotelPages: SEOPageData[] = [
       { heading: 'Compare Hotel Prices in Shillong', content: 'Average hotel room in Shillong costs ₹2,500-5,000/night. XTSY private rooms start at ₹2,600 with the same amenities and a better location.' },
     ],
     [
-      { question: 'How do XTSY rooms compare to budget hotels?', answer: 'Our private rooms offer hotel-quality beds, attached bathrooms, and modern amenities at 40-50% lower prices than comparable hotels in Shillong.' },
+      { question: 'How do XTSY rooms compare to budget hotels?', answer: "Private rooms at XTSY start at ₹2,600 a night, with free Wi-Fi, free parking, TAB Bistro on site and a nightly bonfire. They have the privacy of a hotel room with the company of a hostel when you want it." },
     ],
     ['backpacker-hostel-shillong', 'budget-stay-shillong'],
     ['budget hotel shillong', 'budget-friendly hotel shillong', 'affordable hotel shillong', 'hotel under 1000 shillong']
@@ -344,7 +344,7 @@ const hotelPages: SEOPageData[] = [
       { heading: 'Homestay Experience at XTSY', content: 'Experience the warmth of a homestay:', listItems: ['Home-cooked meals at TAB Bistro', 'Warm, family-like atmosphere', 'Personal attention from staff', 'Quiet environment for rest', 'Kitchen access for dietary needs'] },
     ],
     [
-      { question: 'Does XTSY feel like a homestay?', answer: 'Our private rooms offer a cozy, homestay-like atmosphere with the added benefits of professional service, in-house dining, and 24/7 staff availability.' },
+      { question: 'Does XTSY feel like a homestay?', answer: "The private rooms are quiet and homely, with TAB Bistro on site and a team at reception from 9 AM to 11:30 PM. In-house security is on site at night." },
     ],
     ['hotel-near-neigrihms-shillong', 'guest-house-neigrihms-shillong'],
     ['homestay near neigrihms shillong', 'homestay neigrihms', 'home stay near neigrihms hospital']
@@ -376,7 +376,7 @@ const homestayPages: SEOPageData[] = [
       { heading: 'What to See in Cherrapunji', content: 'Cherrapunji (Sohra) is home to stunning attractions:', listItems: ['Nohkalikai Falls — India\'s tallest plunge waterfall', 'Seven Sisters Falls viewpoint', 'Mawsmai Cave — illuminated limestone cave', 'Double Decker Root Bridge — UNESCO tentative site', 'Eco Park — panoramic views of Bangladesh plains'] },
     ],
     [
-      { question: 'Should I stay in Cherrapunji or Shillong?', answer: 'We recommend staying at XTSY in Shillong and doing a day trip to Cherrapunji. Shillong has better accommodation, restaurants, and connectivity.' },
+      { question: 'Should I stay in Cherrapunji or Shillong?', answer: "Shillong suits most trips, because it has more places to eat and you can reach Cherrapunji, Dawki and Laitlum on day trips. Spend a night in Cherrapunji if you want early waterfalls or the root bridge trek: House of XTSY, Sohra is about 3 km from Mawsmai Cave." },
     ],
     ['homestay-in-dawki', 'homestay-in-mawlynnong', 'cherrapunji-travel-guide'],
     ['homestay in cherrapunji', 'homestay cherrapunjee', 'stay in cherrapunji', 'accommodation cherrapunji']
@@ -387,7 +387,7 @@ const homestayPages: SEOPageData[] = [
       { heading: 'Dawki Experience from XTSY', content: 'We organize the perfect Dawki trip:', listItems: ['Full-day Dawki excursion from Shillong', 'Crystal-clear Umngot River boating', 'Visit to India-Bangladesh border', 'Shnongpdeng camping option', 'Zip-lining & cliff jumping activities'] },
     ],
     [
-      { question: 'Can I stay overnight in Dawki?', answer: 'While Dawki has limited accommodation, you can camp at Shnongpdeng. We recommend XTSY Shillong as your base with organized day trips to Dawki.' },
+      { question: 'Can I stay overnight in Dawki?', answer: "Yes, by the river at Shnonpedeng, close to Dawki. Shnonpedeng Riverside Camping by XTSY has tents for one or two, run by our franchise partner. Book with the XTSY desk on WhatsApp." },
     ],
     ['homestay-in-cherrapunji', 'shnongpdeng-camping-guide', 'dawki-river-travel-guide'],
     ['homestay in dawki', 'stay near dawki', 'accommodation dawki meghalaya', 'homestay near umngot river']
@@ -409,7 +409,7 @@ const homestayPages: SEOPageData[] = [
       { heading: 'What Makes Our Stay Special', content: 'XTSY combines modern comfort with local warmth:', listItems: ['Home-cooked Khasi & multi-cuisine meals', 'Local staff sharing cultural insights', 'Traditional music & cultural evenings', 'Nature-surrounded property', 'Personalized trip planning'] },
     ],
     [
-      { question: 'Does XTSY offer local food?', answer: 'Yes! TAB Bistro serves authentic Khasi cuisine alongside Indian and continental options. Try jadoh (Khasi rice dish), tungrymbai, and local specialties.' },
+      { question: 'Does XTSY offer local food?', answer: "TAB Bistro does not serve Khasi dishes. Its menu is South Indian, Indian, Chinese, Italian, Continental, biryani and tandoori. For jadoh, doh khlieh and tungrymbai, go to a local Khasi eatery; the desk can point you to one." },
     ],
     ['places-to-stay-shillong', 'budget-stay-shillong'],
     ['homestay in shillong', 'shillong homestay', 'local homestay shillong', 'authentic stay shillong']

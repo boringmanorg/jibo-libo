@@ -59,7 +59,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "metaDescription": "Searching for a hostel near Police Bazar? XTSY Travellers Hostel is in New Shillong Township, near NIFT and IIM Shillong. Dorms from ₹450, female-only dorm, private rooms. WhatsApp +91 88373 17070.",
@@ -647,7 +647,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "question": "How far in advance should groups book accommodation?"
       },
       {
-        "answer": "XTSY offers stable business internet across the property, dedicated communal lounge areas for briefings, and 24-hour security, making it a practical base for corporate retreats.",
+        "answer": "Yes, for teams that want a quiet base in the pines. There is stable business internet, TAB Bistro on site, a nightly bonfire, and dorms and private rooms. Share your dates and headcount with the desk for a quote.",
         "question": "Is XTSY suitable for corporate group retreats?"
       },
       {
@@ -655,7 +655,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "question": "Do you provide sightseeing transport for large groups?"
       },
       {
-        "answer": "Yes, we can organize group meals including authentic Khasi cuisine or standard North Indian fare. Please notify our kitchen team 48 hours in advance for large orders.",
+        "answer": "Yes. TAB Bistro cooks set menus for groups, veg and non-veg. Tell the team your numbers and dates at least 48 hours ahead. It does not serve Khasi dishes, but the desk can suggest local eateries.",
         "question": "Can you arrange bulk meal plans for our group?"
       },
       {
@@ -756,7 +756,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can I book a bed for today?",
-        "answer": "Yes, subject to availability. Send your dates at xtsy.one/book or message +91 88373 17070 — we confirm availability on WhatsApp."
+        "answer": "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "What are the check-in and check-out times?",
@@ -764,7 +764,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "h1": "Hostel in Shillong Today",
@@ -852,7 +852,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can I book a bed for today?",
-        "answer": "Yes, subject to availability. Send your dates at xtsy.one/book or message +91 88373 17070 — we confirm availability on WhatsApp."
+        "answer": "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "What are the check-in and check-out times?",
@@ -860,7 +860,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "keywords": [
@@ -888,7 +888,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can I book a bed for tonight?",
-        "answer": "Yes, subject to availability. Send your dates at xtsy.one/book or message +91 88373 17070 — we confirm availability on WhatsApp."
+        "answer": "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "What are the check-in and check-out times?",
@@ -896,7 +896,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "intro": "Need a bed in Shillong tonight? XTSY Travellers Hostel is on Mawdiangdiang Road in New Shillong Township, Shillong, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. You can book a mixed or female-only dorm bed, a King Room with Mountain View or Experience by XTSY, with TAB Bistro on site. For a bed for tonight, book at xtsy.one/book or message the XTSY desk on WhatsApp +91 88373 17070 — we confirm availability there.",
@@ -992,7 +992,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can I book a bed for this weekend?",
-        "answer": "Yes, subject to availability. Send your dates at xtsy.one/book or message +91 88373 17070 — we confirm availability on WhatsApp."
+        "answer": "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "What are the check-in and check-out times?",
@@ -1000,7 +1000,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ]
   },
@@ -1055,7 +1055,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can I book a bed at short notice?",
-        "answer": "Yes, subject to availability. Send your dates at xtsy.one/book or message +91 88373 17070 — we confirm availability on WhatsApp."
+        "answer": "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "What are the check-in and check-out times?",
@@ -1063,7 +1063,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "title": "Hostel in Shillong Last Minute — XTSY, New Shillong Township"
@@ -1081,7 +1081,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can I book a bed for tomorrow?",
-        "answer": "Yes, subject to availability. Send your dates at xtsy.one/book or message +91 88373 17070 — we confirm availability on WhatsApp."
+        "answer": "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "What are the check-in and check-out times?",
@@ -1089,7 +1089,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "title": "Hostel in Shillong Tomorrow — XTSY, New Shillong Township",
@@ -1157,7 +1157,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can I book a bed for right now?",
-        "answer": "Yes, subject to availability. Send your dates at xtsy.one/book or message +91 88373 17070 — we confirm availability on WhatsApp."
+        "answer": "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "What are the check-in and check-out times?",
@@ -1165,7 +1165,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "quickAnswer": "XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township (793018), near NIFT Shillong and IIM Shillong. Book a bed for right now at xtsy.one/book or on WhatsApp +91 88373 17070; dorm beds start at ₹450.",
@@ -1230,7 +1230,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Does XTSY have hostels in other towns?",
-        "answer": "No. XTSY's own property is only in New Shillong Township. XTSY has no other stays of its own; the desk helps guests find hotels through its accommodation network across Northeast India, and plans tours, transport and rentals."
+        "answer": "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels."
       }
     ],
     "sections": [
@@ -1404,7 +1404,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Where should I stay if I want a hostel near Cherrapunji tonight?",
-        "answer": "Base yourself at XTSY Travellers Hostel in Shillong. It offers same-day check-in until 11:30 PM, dorms from ₹450 and private rooms, instant WhatsApp confirmation, and a travel desk that runs daily Cherrapunji sightseeing trips. You get a safe, social, verified stay tonight and still see all of Sohra's waterfalls and caves."
+        "answer": "In Cherrapunji itself, ask the XTSY desk on WhatsApp about House of XTSY, Sohra, which has private rooms at ₹2,600 a night for two. For a dorm bed from ₹450, stay at XTSY Travellers Hostel in New Shillong, about 2 hours away, and arrive before the gate closes at 11:30 PM."
       },
       {
         "question": "Can I book a same-day stay in Cherrapunji itself?",
@@ -1424,7 +1424,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "How do I book a stay tonight quickly?",
-        "answer": "Send a WhatsApp message to XTSY at +91 8837317070 with your arrival time and group size. We confirm real-time availability and send a digital booking voucher for instant check-in at our Shillong hostel — no walk-in uncertainty."
+        "answer": "Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Then message the desk on +91 88373 17070 with your arrival time. The gate closes at 11:30 PM and there is no check-in overnight."
       }
     ],
     "sections": [
@@ -1562,11 +1562,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Are there budget-friendly homestays in Cherrapunji?",
-        "answer": "There are a few basic, family-run homestays in Cherrapunji (Sohra), but inventory is small, quality varies, and same-day availability is unreliable. There are no vetted budget travellers' hostels in Cherrapunji itself. For dependable budget value, XTSY Travellers Hostel in Shillong offers dorms from ₹450, 1.5–2 hours from Sohra."
+        "answer": "Yes, several family-run homestays, and House of XTSY, Sohra, which has three bedrooms with private bathrooms at ₹2,600 a night for two (₹2,900 with breakfast). Rooms are few in Sohra, so confirm before you travel. For dorm beds from ₹450, stay in New Shillong, about 2 hours away."
       },
       {
         "question": "What is the best budget-friendly, reliable stay near Cherrapunji?",
-        "answer": "XTSY Travellers Hostel in Shillong, with dorms from ₹450 and check-in until 11:30 PM. It is more consistent than most Sohra homestays — clean dorms, hot showers, Wi-Fi and a travel desk — and lets you day-trip to Cherrapunji's waterfalls and root bridges."
+        "answer": "For the lowest price, a dorm bed from ₹450 at XTSY Travellers Hostel in New Shillong, about 2 hours away. To wake up in Cherrapunji, House of XTSY, Sohra is ₹2,600 a night for two, about 3 km from Mawsmai Cave."
       },
       {
         "question": "Why not just stay budget-friendly in Cherrapunji itself?",
@@ -1924,11 +1924,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati for tonight?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2060,11 +2060,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati for today?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2165,11 +2165,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati for this weekend?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2229,11 +2229,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati for tomorrow?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2292,11 +2292,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati at short notice?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2355,11 +2355,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati for right now?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2418,11 +2418,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati on a budget?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2486,11 +2486,11 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "Can XTSY book a stay in Guwahati that suits your trip?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",
@@ -2517,7 +2517,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
     "faqs": [
       {
         "question": "Does XTSY have its own hostel in Guwahati?",
-        "answer": "No. XTSY's current properties are XTSY Travellers Hostel on Mawdiangdiang Road, New Shillong Township, and Shnonpedeng Riverside Camping by XTSY; neither is at this destination. In Guwahati, XTSY facilitates stays, transport and travel help through trusted travel partners."
+        "answer": "No. XTSY has no stay in Guwahati. XTSY Travellers Hostel is in New Shillong Township, about 3 hours away by road, and the desk can arrange a cab from Guwahati airport or railway station."
       },
       {
         "question": "What is the nearest airport for Guwahati?",
@@ -2525,7 +2525,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
       },
       {
         "question": "Can XTSY book a stay in Guwahati near your arrival point?",
-        "answer": "Usually, yes, depending on partner availability. Message +91 88373 17070 with your dates, number of guests and budget, and the XTSY desk will confirm options before you pay."
+        "answer": "XTSY does not offer stays in Guwahati. If you are heading to Shillong, the desk can arrange a cab from Guwahati, about 3 hours by road. Plan to reach XTSY Travellers Hostel before the gate closes at 11:30 PM."
       },
       {
         "question": "Are partner prices the same as XTSY Shillong prices?",

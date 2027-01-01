@@ -82,3 +82,14 @@ export const BOOKING_POLICY_TEXT = {
 
 /** The full answer to "can I cancel or change my booking?". */
 export const BOOKING_POLICY_ANSWER = `${BOOKING_POLICY_TEXT.cancellation} ${BOOKING_POLICY_TEXT.dateChange} ${BOOKING_POLICY_TEXT.payment}`;
+
+/** Where guests can stay with XTSY (owner, 1 Jan 2027: House of XTSY, Sohra counts), worded once for every FAQ. */
+export const XTSY_STAYS_TEXT = {
+  list: 'You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs.',
+  elsewhere: 'Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels.',
+  booking: 'The hostel has online booking; for Sohra and the camp, message the XTSY desk on WhatsApp.',
+} as const;
+export const XTSY_STAYS_ANSWER = `${XTSY_STAYS_TEXT.list} ${XTSY_STAYS_TEXT.elsewhere}`;
+
+/** How a hostel bed or room is booked today: on the ZimmerStack booking page, opened from every "Book now". */
+export const HOW_TO_BOOK_TEXT = 'Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. For questions, groups or long stays, message the XTSY desk on WhatsApp at +91 88373 17070. A WhatsApp chat alone is not a confirmed booking.';

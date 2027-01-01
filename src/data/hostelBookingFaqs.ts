@@ -12,7 +12,7 @@ export interface HostelFaq {
 export const hostelDealFaqs: HostelFaq[] = [
   {
     q: 'Do you need to book a hostel in advance in Shillong?',
-    a: 'For dorm beds, 3–7 days ahead is enough outside peak. You do need to book in advance — ideally 2–4 weeks — for October to May, Christmas–New Year, Cherry Blossom Festival, Durga Puja and long weekends, and always for private rooms or Experience by XTSY. Booking in advance direct at xtsy.one/book also locks the lowest rate, since last-minute inventory is the most expensive.',
+    a: "For dorm beds, 3 to 7 days ahead is usually enough outside peak season. Book 2 to 4 weeks ahead for October to May, Christmas and New Year, the Cherry Blossom Festival, Durga Puja and long weekends, and always for private rooms or Experience by XTSY. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there.",
   },
   {
     q: 'How do I get the best hostel deals?',
@@ -20,7 +20,7 @@ export const hostelDealFaqs: HostelFaq[] = [
   },
   {
     q: 'Is it more affordable to book a hostel direct or on Hostelworld / Booking.com?',
-    a: 'Direct is more affordable. OTAs charge the property a 15–18% commission that is built into the displayed rate, plus a booking deposit. Booking direct at xtsy.one gives you the same bed at the base rate, direct support from the XTSY desk, and a TAB Bistro breakfast discount that OTA bookings do not include.',
+    a: "Usually direct. Travel sites charge the property a commission, which is often built into the price you see. Booking direct from xtsy.one shows the direct rate, and the XTSY desk can help if you have a question.",
   },
   {
     q: 'Are there group, long-stay or student discounts?',
@@ -32,7 +32,7 @@ export const hostelDealFaqs: HostelFaq[] = [
   },
   {
     q: 'Do I pay upfront when I book?',
-    a: 'Sending a booking enquiry does not take any payment on this site. Choose your dates and room, enter your details, then send the saved enquiry to WhatsApp. The XTSY desk confirms availability and any applicable payment arrangements; an enquiry is not a confirmed booking.',
+    a: `${BOOKING_POLICY_TEXT.payment} The booking page shows the total and the payment terms before you confirm.`,
   },
 ];
 

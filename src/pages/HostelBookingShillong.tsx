@@ -76,7 +76,7 @@ const HostelBookingShillong = memo(() => {
   const faqs = [
     {
       q: 'How do I book a hostel in Shillong online?',
-      a: 'At xtsy.one/book, pick dates, choose a dorm bed or private room and enter your guest details. Send your enquiry to save it and open WhatsApp with the details and quote. The desk confirms availability and any payment arrangements; the site does not take payments.',
+      a: "Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. For groups or questions, message the XTSY desk on WhatsApp.",
     },
     {
       q: 'How far in advance should I book?',
@@ -84,15 +84,15 @@ const HostelBookingShillong = memo(() => {
     },
     {
       q: 'What is the best budget-friendly hostel booking in Shillong?',
-      a: 'XTSY 8-bed mixed dorm beds start at ₹450/night — one of the best budget-friendly, verified hostel booking rates in Shillong with 4.7★ reviews, WiFi, hot shower and 24/7 security included.',
+      a: "A bed in the XTSY 8-bed mixed dorm starts at ₹450 a night, with Wi-Fi, hot showers and lockers. XTSY is rated 4.7★ from 267 Google reviews.",
     },
     {
       q: 'Is same-day hostel booking possible?',
-      a: 'Yes. Outside peak season, same-day online hostel booking usually goes through. Send your dates at xtsy.one/book or WhatsApp +91 88373 17070 for confirmation.',
+      a: "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM.",
     },
     {
       q: 'What payment methods are accepted?',
-      a: 'There is no payment integration on this site and no payment is taken when you send an enquiry. The XTSY desk confirms availability and tells you the applicable payment arrangements on WhatsApp. Pluxee cards (formerly Sodexo) are accepted on direct bookings, not on bookings made through online travel agents.',
+      a: `${BOOKING_POLICY_TEXT.payment} The booking page shows how to pay before you confirm. Pluxee cards (formerly Sodexo) are accepted on direct bookings, not on bookings made through travel sites.`,
     },
     {
       q: 'Can I cancel or modify my booking?',
