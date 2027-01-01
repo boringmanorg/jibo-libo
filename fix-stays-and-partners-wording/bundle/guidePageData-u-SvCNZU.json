@@ -1,0 +1,152 @@
+{
+  "results": [
+    {
+      "bundleName": ".output/public/assets/guidePageData-u-SvCNZU.js",
+      "totalBytes": 1192993,
+      "mappedBytes": 1192993,
+      "unmappedBytes": 0,
+      "eolBytes": 0,
+      "sourceMapCommentBytes": 0,
+      "files": {
+        "[no source]": {
+          "size": 1787
+        },
+        "../../../src/data/guideScenes.ts": {
+          "size": 4212
+        },
+        "../../../src/data/medicalTravel.ts": {
+          "size": 20332
+        },
+        "../../../src/data/trendingPages.ts": {
+          "size": 31165
+        },
+        "../../../src/data/indiaDiscoveryCatalogue.ts": {
+          "size": 19669
+        },
+        "../../../src/data/indiaDiscovery.ts": {
+          "size": 29333
+        },
+        "../../../src/data/hostelComparison.ts": {
+          "size": 5087
+        },
+        "../../../src/data/globalDiscovery.ts": {
+          "size": 45438
+        },
+        "../../../src/data/northeastPlanning.ts": {
+          "size": 12144
+        },
+        "../../../src/data/neItineraries.ts": {
+          "size": 26763
+        },
+        "../../../src/data/newShillong.ts": {
+          "size": 26357
+        },
+        "../../../src/data/nepalBhutan.ts": {
+          "size": 30351
+        },
+        "../../../src/data/seoPagesExpansion.ts": {
+          "size": 82753
+        },
+        "../../../src/data/seoPillarPages.ts": {
+          "size": 55921
+        },
+        "../../../src/data/seoDestinationPages.ts": {
+          "size": 39969
+        },
+        "../../../src/data/seoLastMinutePages.ts": {
+          "size": 11955
+        },
+        "../../../src/data/destinationGeography.ts": {
+          "size": 6151
+        },
+        "../../../src/data/seoPageFactory.ts": {
+          "size": 36968
+        },
+        "../../../scripts/generate-seo-slugs.ts": {
+          "size": 6325
+        },
+        "../../../src/data/seoPagesRoutes.ts": {
+          "size": 20
+        },
+        "../../../src/data/seoPagesIntent.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesInstitutions.ts": {
+          "size": 144
+        },
+        "../../../src/data/seoPagesActivities.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesDurations.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesGlobalNE.ts": {
+          "size": 16
+        },
+        "../../../src/data/seoPagesNortheastExpansion.ts": {
+          "size": 253
+        },
+        "../../../src/data/seoPagesDining.ts": {
+          "size": 22030
+        },
+        "../../../src/data/seoPagesDiningExpansion.ts": {
+          "size": 72092
+        },
+        "../../../src/data/seoPagesDiningSpokes.ts": {
+          "size": 29093
+        },
+        "../../../src/data/seoPagesDiningInstitutions.ts": {
+          "size": 6932
+        },
+        "../../../src/data/seoAffectedSlugs.ts": {
+          "size": 10037
+        },
+        "../../../src/data/seoQualityFilter.ts": {
+          "size": 1511
+        },
+        "../../../src/data/seoPagesFestivals.ts": {
+          "size": 4906
+        },
+        "../../../src/data/seoPagesOverridesBottom50.ts": {
+          "size": 196196
+        },
+        "../../../src/data/guideUpgrades.ts": {
+          "size": 17731
+        },
+        "../../../src/data/seoPagesOverrides.ts": {
+          "size": 152512
+        },
+        "../../../src/data/seoNormalize.ts": {
+          "size": 10583
+        },
+        "../../../src/data/seoIndexPolicy.ts": {
+          "size": 597
+        },
+        "../../../src/data/seoPages.ts": {
+          "size": 129553
+        },
+        "../../../src/data/staticPageDirectory.ts": {
+          "size": 14968
+        },
+        "../../../src/lib/seo/programmaticSeo.ts": {
+          "size": 11514
+        },
+        "../../../src/data/seoLinkingWheel.ts": {
+          "size": 4781
+        },
+        "../../../src/data/guideDepth.ts": {
+          "size": 12358
+        },
+        "../../../src/lib/seo/guidePageData.ts": {
+          "size": 2438
+        },
+        "[sourceMappingURL]": {
+          "size": 0
+        },
+        "[unmapped]": {
+          "size": 0
+        }
+      }
+    }
+  ]
+}
