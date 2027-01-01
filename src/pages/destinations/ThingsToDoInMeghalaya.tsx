@@ -6,6 +6,7 @@ import { useState } from 'react';
 
 import { Link, useNavigate } from '@/lib/router-compat';
 import { Helmet } from '@/lib/seo/helmet';
+import { RealPhotosButton } from '@/components/v2/RealPhotosButton';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -106,6 +107,7 @@ const ThingsToDoInMeghalaya = () => {
             <WideCredit name="laitlum-wide" className="absolute bottom-2 right-4 z-10" />
             <div className="absolute inset-0 bg-[#1F2230]/70 md:bg-transparent md:bg-gradient-to-r md:from-[#1F2230]/95 md:via-[#1F2230]/75 md:to-[#1F2230]/10" />
           </div>
+          <RealPhotosButton className="bottom-9 right-4" />
           <div className="relative container mx-auto px-4 max-w-5xl">
             <div className="[&_a]:text-white/85 [&_li]:text-white/85 [&_span]:text-white"><Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Things to Do in Meghalaya' }]} /></div>
             <h1 className="mt-6 text-3xl md:text-5xl font-bold text-white leading-tight">

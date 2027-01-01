@@ -19,11 +19,8 @@ import { tours } from './catalogue.server';
 export type Passage = { path: string; page: string; heading: string; text: string; list: string[]; faq: boolean };
 type Indexed = Passage & { count: Map<string, number>; length: number; head: Set<string>; ask: Set<string> };
 
-/** FAQ answers on /about/faq that disagree with the current facts, or describe the retired /book enquiry form. */
-export const OUTDATED_FAQS = new Set([
-  'How much is it?', 'Can I book through WhatsApp?', 'Can I book it on OTAs?', 'Why book direct?', 'Does XTSY have properties in other places?',
-  'Are hotels included on tours outside New Shillong?', 'How do I reach XTSY from Guwahati?', 'Do groups get discounts?',
-]);
+/** FAQ questions the helpline must skip because their answer is out of date. Empty since the FAQ was corrected on 1 Jan 2027. */
+export const OUTDATED_FAQS = new Set<string>([]);
 /** Sections that repeat on many pages and answer nothing by themselves. */
 const BOILERPLATE = /^(why (travellers|xtsy|choose|book)|about xtsy|sources?$|quick facts|related|group facilities|group packages)/i;
 

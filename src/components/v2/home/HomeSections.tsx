@@ -14,7 +14,6 @@ import { SIGNATURE_PACKAGES, formatPackagePrice } from '@/data/signaturePackages
 import { IMG, COVERS, first } from '@/data/v2Images';
 import { LiveDot, Marquee, Photo, SectionHead } from '../primitives';
 import { inr, lowestDormPrice, roomPrice } from '../pricing';
-import { HAPPY_GUESTS } from '@/data/brandFacts';
 import { TOUR_CATALOGUE_TOTAL } from '@/data/tourCatalogueCount';
 import { BOOKING_URL } from '@/data/booking';
 import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_HOURS_SHORT } from '@/data/tabBistroHours';
@@ -34,16 +33,15 @@ export function LastMinuteBar() {
 
 export function StatsStrip() {
   const stats = [
-    { value: HAPPY_GUESTS.display, label: 'Happy guests' },
     { value: '4.7', label: 'Google rating' },
     { value: String(TOUR_CATALOGUE_TOTAL), label: 'Tour packages' },
     { value: '24/7', label: 'Travel support' },
   ];
   return (
-    <section className="xt-reveal mx-4 mt-14 grid grid-cols-2 overflow-hidden rounded-[20px] bg-white sm:mx-8 lg:mx-14 lg:grid-cols-4">
+    <section className="xt-reveal mx-4 mt-14 grid grid-cols-3 overflow-hidden rounded-[20px] bg-white sm:mx-8 lg:mx-14">
       {stats.map((s) => (
-        <div key={s.label} className="flex flex-col gap-1.5 px-5 py-6 sm:px-8 sm:py-8">
-          <span className="font-display text-[44px] leading-none text-xt-crimson sm:text-[60px]">{s.value}</span>
+        <div key={s.label} className="flex flex-col gap-1.5 px-4 py-6 sm:px-8 sm:py-8">
+          <span className="font-display text-[40px] leading-none text-xt-crimson sm:text-[60px]">{s.value}</span>
           <span className="text-[14px] font-bold text-xt-mute sm:text-[15px]">{s.label}</span>
         </div>
       ))}
@@ -76,7 +74,7 @@ export function Trending() {
       <div className="-mx-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 lg:grid-cols-3">
         {TRENDING.map((t) => (
           <Link key={t.n} to={t.to} className="xt-reveal xt-lift flex w-[76vw] shrink-0 snap-start flex-col gap-1 rounded-[20px] text-xt-paper hover:text-xt-paper sm:w-auto">
-            <SceneArt afterLoad name={t.art} className="mb-2 aspect-[4/3] rounded-[20px]" sizes="(max-width: 639px) 76vw, (max-width: 1023px) 46vw, 31vw" />
+            <SceneArt afterLoad peek={t.to} name={t.art} className="mb-2 aspect-[4/3] rounded-[20px]" sizes="(max-width: 639px) 76vw, (max-width: 1023px) 46vw, 31vw" />
             <span className="px-1 text-[19px] font-extrabold">{t.n}</span>
             <span className="px-1 text-[15px] text-xt-fog">{t.r}</span>
           </Link>
@@ -89,10 +87,10 @@ export function Trending() {
 export function Stays() {
   const suite = roomPrice('xtsy-270');
   const stays = [
-    { title: 'Dorm beds', price: `from ${inr(lowestDormPrice())}`, text: '6 and 8-bed mixed dorms and a 6-bed standard dorm, with curtains and charging points.', img: first(IMG.mixedDorm), to: BOOKING_URL, tone: 'sand' as const },
-    { title: 'Female Dorm', price: inr(roomPrice('4-bed-female-only-dorm').now), text: '4-bed women-only dorm with female staff on call.', img: first(IMG.femaleDorm), to: '/stays/female-travellers', tone: 'crimson' as const },
-    { title: 'Mountain View rooms', price: `from ${inr(roomPrice('king-double-room').now)}`, text: `King Room for two, or Triple Room for three at ${inr(roomPrice('triple-room').now)}, with a view of the pines.`, img: first(IMG.king), to: BOOKING_URL, tone: 'pine' as const },
-    { title: 'Experience by XTSY', price: `from ${inr(suite.now)}`, text: '₹5,400 a night (stay only). Decoration +₹2,500 per stay.', img: first(IMG.suite), to: '/stays/experience-by-xtsy', tone: 'night' as const },
+    { title: 'Dorm beds', price: `from ${inr(lowestDormPrice())}`, text: '6 and 8-bed mixed dorms and a 6-bed standard dorm, with curtains and charging points.', img: first(IMG.mixedDorm), peek: 'album:mixed-dorm', to: BOOKING_URL, tone: 'sand' as const },
+    { title: 'Female Dorm', price: inr(roomPrice('4-bed-female-only-dorm').now), text: '4-bed women-only dorm with female staff on call.', img: first(IMG.femaleDorm), peek: 'album:female-dorm', to: '/stays/female-travellers', tone: 'crimson' as const },
+    { title: 'Mountain View rooms', price: `from ${inr(roomPrice('king-double-room').now)}`, text: `King Room for two, or Triple Room for three at ${inr(roomPrice('triple-room').now)}, with a view of the pines.`, img: first(IMG.king), peek: 'album:king-room', to: BOOKING_URL, tone: 'pine' as const },
+    { title: 'Experience by XTSY', price: `from ${inr(suite.now)}`, text: '₹5,400 a night (stay only). Decoration +₹2,500 per stay.', img: first(IMG.suite), peek: 'album:experience', to: '/stays/experience-by-xtsy', tone: 'night' as const },
   ];
   return (
     <section className={`${PAD} flex flex-col gap-8 pb-14 pt-20`}>
@@ -103,7 +101,7 @@ export function Stays() {
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {stays.map((s) => (
           <Link key={s.title} to={s.to} className="xt-reveal xt-lift flex flex-col gap-3 rounded-[20px] pb-2 text-xt-ink hover:text-xt-ink">
-            <Photo afterLoad src={s.img} alt={s.title} tone={s.tone} className="aspect-[314/236] rounded-[20px]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw">
+            <Photo afterLoad peek={s.peek} src={s.img} alt={s.title} tone={s.tone} className="aspect-[314/236] rounded-[20px]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw">
               <span className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1.5 text-[12px] font-extrabold text-xt-ink">
                 <span className="h-[7px] w-[7px] rounded-full bg-xt-leaf" />Check live availability online
               </span>
@@ -156,7 +154,7 @@ export function StateExplorer() {
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-6 lg:gap-6">
         {STATES.map((s, i) => (
           <Link key={s.n} to={s.to} className={`xt-reveal xt-lift flex min-w-0 flex-col overflow-hidden rounded-[20px] bg-white text-xt-ink hover:text-xt-ink ${i === 0 ? 'col-span-2 lg:col-span-3' : i === 1 ? 'lg:col-span-3' : 'lg:col-span-2'}`}>
-            <SceneArt afterLoad name={s.art} className={i < 2 ? 'aspect-[16/9]' : 'aspect-[4/3]'} position="50% 62%" sizes={i < 2 ? '(max-width: 1023px) 92vw, 46vw' : '(max-width: 1023px) 46vw, 31vw'} />
+            <SceneArt afterLoad peek={s.to} name={s.art} className={i < 2 ? 'aspect-[16/9]' : 'aspect-[4/3]'} position="50% 62%" sizes={i < 2 ? '(max-width: 1023px) 92vw, 46vw' : '(max-width: 1023px) 46vw, 31vw'} />
             <span className="flex flex-col gap-0.5 p-4 sm:p-6">
               <span className="text-[19px] font-extrabold leading-tight sm:text-[22px]">{s.n}</span>
               <span className="text-[14px] text-xt-mute sm:text-[15px]">{s.blurb}</span>
@@ -191,8 +189,8 @@ export function PrimeRail() {
         {prime.map((p) => (
           <Link key={p.t} to={p.to} className="xt-lift xt-reveal flex flex-col overflow-hidden rounded-3xl bg-[#2B3250] text-xt-paper hover:text-xt-paper">
             {'art' in p && p.art
-              ? <SceneArt afterLoad name={p.art} className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw" />
-              : <Photo afterLoad src={'img' in p ? p.img : undefined} alt={p.t} tone={p.tone} className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw" />}
+              ? <SceneArt afterLoad peek={p.to} name={p.art} className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw" />
+              : <Photo afterLoad peek={p.to} src={'img' in p ? p.img : undefined} alt={p.t} tone={p.tone} className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 31vw, (min-width: 640px) 46vw, 92vw" />}
             <div className="flex flex-col gap-2 p-[22px]">
               <span className="text-[21px] font-extrabold">{p.t}</span>
               <span className="text-[14px] leading-normal text-xt-fog">{p.d}</span>
@@ -209,7 +207,7 @@ export function GlampFeature() {
   const suite = roomPrice('xtsy-270');
   return (
     <section className={`relative grid items-center gap-12 overflow-hidden bg-xt-night py-16 text-xt-paper lg:py-20 lg:grid-cols-2 lg:gap-16 ${PAD}`}>
-      <Photo afterLoad src={IMG.suite[2] ?? first(IMG.suite)} alt="Experience by XTSY, the 270° panoramic glass suite" tone="slate" className="xt-reveal aspect-[632/520] rounded-[28px]" />
+      <Photo afterLoad peek="album:experience" peekTo="/stays/experience-by-xtsy" src={IMG.suite[2] ?? first(IMG.suite)} alt="Experience by XTSY, the 270° panoramic glass suite" tone="slate" className="xt-reveal aspect-[632/520] rounded-[28px]" />
       <div className="xt-reveal flex flex-col gap-5">
         <h2 className="xt-display m-0 text-[60px] leading-[0.92] sm:text-[84px]">Experience by XTSY™</h2>
         <p className="m-0 text-[17px] leading-relaxed text-xt-fog sm:text-[18px]">India’s most romantic couple en-suite: a 270° panoramic glass suite in the pines of New Shillong. One suite, one couple a night.</p>
@@ -267,7 +265,7 @@ export function ToursRow() {
       <div className="grid gap-6 md:grid-cols-3">
         {picks.map((p) => (
           <Link key={p.slug} to={`/tours/${p.slug}`} className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
-            <SceneArt afterLoad name={art[p.slug] ?? 'journey'} className="aspect-[4/3]" sizes="(max-width: 767px) 92vw, 31vw" />
+            <SceneArt afterLoad peek={`/tours/${p.slug}`} name={art[p.slug] ?? 'journey'} className="aspect-[4/3]" sizes="(max-width: 767px) 92vw, 31vw" />
             <div className="flex flex-col gap-2.5 p-6">
               <span className="self-start rounded-full bg-xt-sand px-3 py-1.5 text-[13px] font-extrabold">{p.duration}</span>
               <h3 className="m-0 text-[21px] font-extrabold leading-tight">{tm(p.title)}</h3>
@@ -287,9 +285,9 @@ export function ToursRow() {
 export function TonightDeals() {
   const suite = roomPrice('xtsy-270');
   const deals = [
-    { n: 'Dorm bed tonight', price: `from ${inr(lowestDormPrice())}`, was: '', img: first(IMG.mixedDorm), tone: 'sand' as const },
-    { n: 'Female dorm tonight', price: inr(roomPrice('4-bed-female-only-dorm').now), was: '', img: first(IMG.femaleDorm), tone: 'crimson' as const },
-    { n: 'Experience by XTSY', price: inr(suite.now), was: suite.was > suite.now ? `was ${inr(suite.was)}` : '', img: first(IMG.suite), tone: 'night' as const },
+    { n: 'Dorm bed tonight', price: `from ${inr(lowestDormPrice())}`, was: '', peek: 'album:mixed-dorm', img: first(IMG.mixedDorm), tone: 'sand' as const },
+    { n: 'Female dorm tonight', price: inr(roomPrice('4-bed-female-only-dorm').now), was: '', peek: 'album:female-dorm', img: first(IMG.femaleDorm), tone: 'crimson' as const },
+    { n: 'Experience by XTSY', price: inr(suite.now), was: suite.was > suite.now ? `was ${inr(suite.was)}` : '', peek: 'album:experience', img: first(IMG.suite), tone: 'night' as const },
   ];
   return (
     <section className={`${PAD} flex flex-col gap-7 pb-10 pt-20`}>
@@ -300,7 +298,7 @@ export function TonightDeals() {
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {deals.map((d) => (
           <div key={d.n} className="xt-reveal xt-lift flex items-center gap-4 rounded-[22px] bg-white p-5">
-            <Photo afterLoad src={d.img} alt={d.n} tone={d.tone} className="h-24 w-24 shrink-0 rounded-2xl" sizes="96px" />
+            <Photo afterLoad peek={d.peek} peekTo={BOOKING_URL} src={d.img} alt={d.n} tone={d.tone} className="h-24 w-24 shrink-0 rounded-2xl" sizes="96px" />
             <div className="flex min-w-0 flex-grow flex-col gap-1">
               <span className="text-[17px] font-extrabold">{d.n}</span>
               <span className="text-[20px] font-extrabold text-xt-crimson">{d.price} <span className="text-[13px] font-semibold text-xt-mute">{d.was}</span></span>
@@ -322,7 +320,7 @@ export function ExpeditionsBanner() {
           <span className="text-[16px] leading-relaxed sm:text-[17px]">Motorbike and 4x4 expeditions: Guwahati to Shillong, Tawang via Assam, Kohima via Assam, and the Meghalaya loop through Dawki, Mawlynnong and Cherrapunji. Hotels on the road are included in the tour.</span>
           <span className="xt-btn mt-1 inline-flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white">See the routes</span>
         </div>
-        <SceneArt afterLoad name="road" className="order-1 aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[460px]" position="50% 90%" sizes="(max-width: 1023px) 92vw, 52vw" />
+        <SceneArt afterLoad peek="/expeditions/4x4/meghalaya-loop" name="road" className="order-1 aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[460px]" position="50% 90%" sizes="(max-width: 1023px) 92vw, 52vw" />
       </Link>
     </section>
   );

@@ -38,9 +38,6 @@ export const BRAND = {
 /** Google Business Profile, checked 21 Dec 2026 (Google hotel results: 4.7, 267 reviews). */
 export const GOOGLE_RATING = { value: '4.7', count: 267, label: '4.7★ · 267 Google reviews' } as const;
 
-/** Owner-confirmed hosted guests; never calculated from website activity. */
-export const HAPPY_GUESTS = { count: 11116, display: '11,116', updateMode: 'owner-confirmed' } as const;
-
 /** TAB Bistro's own Google listing, read 17 November 2026; never use the hostel count. */
 export const BISTRO_GOOGLE_RATING = { value: '4.7', count: 34, label: '4.7★ · 34 Google reviews' } as const;
 
@@ -125,7 +122,7 @@ export const PARTNER_NETWORK_NOTE =
 export const whyXTSYSection = (): SEOSection => ({
   heading: 'Why Travellers Pick XTSY',
   content:
-    `XTSY is a Northeast Indian independent hospitality brand — Shillong-born, traveller-built, and having hosted ${HAPPY_GUESTS.display} guests through owned properties, curated tours, weddings, catering and rentals. It was nominated for NEITA 2025 and runs XTSY Travellers Hostel and the glass suite Experience by XTSY, both in New Shillong Township.`,
+    `XTSY is a Northeast Indian independent hospitality brand — Shillong-born and traveller-built, with its own stays, curated tours, weddings, catering and rentals. It was nominated for NEITA 2025 and runs XTSY Travellers Hostel and the glass suite Experience by XTSY, both in New Shillong Township.`,
   listItems: [
     "Experience by XTSY — India's Most Romantic Couple En-suite",
     'Rated 4.7★ on Google from 267 reviews',

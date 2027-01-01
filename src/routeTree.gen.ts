@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as companyGalleryRouteImport } from './routes/(company)/gallery'
 import { Route as companyAboutIndexRouteImport } from './routes/(company)/about.index'
 import { Route as companyAboutContactRouteImport } from './routes/(company)/about/contact'
 import { Route as companyAboutContactUsRouteImport } from './routes/(company)/about/contact-us'
@@ -91,6 +92,11 @@ import { Route as guidesDestinationsStateCityAttractionRouteImport } from './rou
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const companyGalleryRoute = companyGalleryRouteImport.update({
+  id: '/(company)/gallery',
+  path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
 const companyAboutIndexRoute = companyAboutIndexRouteImport.update({
@@ -529,6 +535,7 @@ const guidesDestinationsStateCityAttractionRoute =
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/gallery': typeof companyGalleryRoute
   '/about/contact': typeof companyAboutContactRoute
   '/about/contact-us': typeof companyAboutContactUsRoute
   '/about/faq': typeof companyAboutFaqRoute
@@ -609,6 +616,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/gallery': typeof companyGalleryRoute
   '/about/contact': typeof companyAboutContactRoute
   '/about/contact-us': typeof companyAboutContactUsRoute
   '/about/faq': typeof companyAboutFaqRoute
@@ -690,6 +698,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/(company)/gallery': typeof companyGalleryRoute
   '/(company)/about/contact': typeof companyAboutContactRoute
   '/(company)/about/contact-us': typeof companyAboutContactUsRoute
   '/(company)/about/faq': typeof companyAboutFaqRoute
@@ -772,6 +781,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/gallery'
     | '/about/contact'
     | '/about/contact-us'
     | '/about/faq'
@@ -852,6 +862,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/gallery'
     | '/about/contact'
     | '/about/contact-us'
     | '/about/faq'
@@ -932,6 +943,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/(company)/gallery'
     | '/(company)/about/contact'
     | '/(company)/about/contact-us'
     | '/(company)/about/faq'
@@ -1013,6 +1025,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  companyGalleryRoute: typeof companyGalleryRoute
   companyAboutContactRoute: typeof companyAboutContactRoute
   companyAboutContactUsRoute: typeof companyAboutContactUsRoute
   companyAboutFaqRoute: typeof companyAboutFaqRoute
@@ -1099,6 +1112,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/(company)/gallery': {
+      id: '/(company)/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof companyGalleryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(company)/about/': {
@@ -1645,6 +1665,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  companyGalleryRoute: companyGalleryRoute,
   companyAboutContactRoute: companyAboutContactRoute,
   companyAboutContactUsRoute: companyAboutContactUsRoute,
   companyAboutFaqRoute: companyAboutFaqRoute,

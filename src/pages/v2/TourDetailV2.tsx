@@ -401,7 +401,7 @@ function RelatedTours({ current, currentSlug }: { current: TourPackage; currentS
         {picks.map((t) => (
           <li key={t.id}>
             <Link to={`/tours/${toSlug(t.title)}`} className="xt-lift flex h-full min-h-12 flex-col overflow-hidden rounded-2xl bg-white text-xt-ink no-underline hover:text-xt-crimson">
-              <SceneArt name={tourScene(t)} decorative className="aspect-[4/3]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw" />
+              <SceneArt name={tourScene(t)} peek={`/tours/${toSlug(t.title)}`} decorative className="aspect-[4/3]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw" />
               <span className="flex flex-col gap-1 p-5">
                 <span className="text-[16px] font-extrabold">{t.title}</span>
                 <span className="text-[14px] text-xt-mute">{t.location} · {t.duration}</span>

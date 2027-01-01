@@ -7,10 +7,10 @@ export const Route = createFileRoute("/(stays)/stays/workation")({
   head: () =>
     buildRouteHead({
       path: "/stays/workation",
-      jsonLd: [articleSchema({ path: "/stays/workation", headline: "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY", description: "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and discounted weekly and monthly long-stay rates." })],
+      jsonLd: [articleSchema({ path: "/stays/workation", headline: "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY", description: "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and weekly and monthly plans." })],
       title: "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY",
       description:
-        "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and discounted weekly and monthly long-stay rates.",
+        "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and weekly and monthly plans.",
     }),
   component: WorkationV2,
 });

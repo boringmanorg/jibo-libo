@@ -45,6 +45,7 @@ const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = 
   { path: '/tours/meghalaya-adventure-tour', priority: '0.8', changefreq: 'monthly' },
   { path: '/tours/motorbike-expedition-northeast-india', priority: '0.8', changefreq: 'monthly' },
   { path: '/tours/4x4-expedition-meghalaya', priority: '0.8', changefreq: 'monthly' },
+  { path: '/gallery', priority: '0.7', changefreq: 'monthly' },
   { path: '/about/merch', priority: '0.6', changefreq: 'monthly' },
   { path: '/tours/plan-trip-with-ai', priority: '0.8', changefreq: 'weekly' },
   { path: '/stays/experience-by-xtsy', priority: '0.8', changefreq: 'weekly' },

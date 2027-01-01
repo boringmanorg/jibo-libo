@@ -185,6 +185,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "The major Meghalaya waterfalls ranked by height and access: Nohkalikai, Seven Sisters, Elephant Falls and Krang Suri, with best season and entry details."
   },
   {
+    "path": "/gallery",
+    "title": "XTSY Photo Gallery: Real Rooms, Stays & Places",
+    "description": "Real photos of XTSY: hostel dorms and rooms in New Shillong, the glass suite, House of XTSY in Sohra, Shnonpedeng riverside camping, TAB Bistro and Meghalaya."
+  },
+  {
     "path": "/about/merch",
     "title": "XTSY Merch — Travel Gear & Work-from-Anywhere Kit",
     "description": "Travel gear and work-from-anywhere kit designed at XTSY Travellers Hostel, New Shillong Township. Tap Notify me to hear the day each piece drops."
@@ -277,7 +282,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/workation",
     "title": "Work From Meghalaya: Wifi, Desks & Long Stays | XTSY",
-    "description": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and discounted weekly and monthly long-stay rates."
+    "description": "Remote work from Shillong at XTSY: wifi speeds, dedicated desks, quiet hours and weekly and monthly plans."
   },
   {
     "path": "/stays/experience-by-xtsy",

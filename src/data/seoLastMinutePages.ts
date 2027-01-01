@@ -48,7 +48,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
     ],
     faqs: [
-      { question: 'Can I book a hostel in Shillong for tonight?', answer: 'Yes! XTSY accepts same-day bookings. Send your dates and we confirm availability on WhatsApp within minutes.' },
+      { question: 'Can I book a hostel in Shillong for tonight?', answer: "Yes, if a bed is free. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM." },
       { question: 'What is the best budget-friendly hostel bed in Shillong today?', answer: `The most affordable option is our 8-Bed Mixed Dormitory at ${inr('8-bed-mixed-dorm')}/night. It includes Wi-Fi, hot water, locker storage, and access to all common areas.` },
       { question: 'Is walk-in available at XTSY?', answer: 'Walk-ins are welcome subject to availability. However, we recommend booking online to guarantee your spot, especially during peak season.' },
     ],
@@ -157,7 +157,7 @@ export const LAST_MINUTE_SEO_PAGES: SEOPageData[] = [
       },
     ],
     faqs: [
-      { question: 'Are there hotels available in Shillong right now?', answer: 'Yes, XTSY has rooms available for immediate booking. We confirm availability on WhatsApp before any payment — what you are quoted is what\'s actually available.' },
+      { question: 'Are there hotels available in Shillong right now?', answer: "Check live availability at XTSY Travellers Hostel: tap Book now on xtsy.one and pick today. Arrive before the gate closes at 11:30 PM." },
       { question: 'What\'s the best budget-friendly private room in Shillong tonight?', answer: `Our King Room with Mountain View starts at ${inr('king-double-room')}/night for two guests. This includes Wi-Fi, hot water, and housekeeping; breakfast is available à la carte.` },
     ],
     schemaType: 'Hotel',

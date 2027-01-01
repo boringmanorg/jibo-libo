@@ -17,13 +17,13 @@ const suiteQuestions: RankedQuestion[] = [
   { q: 'What does an Experience by XTSY stay include?', a: `The ${suitePrice} nightly rate is for the stay only. The suite has a queen bed for two, a private en-suite bathroom, air conditioning and stable business internet. Breakfast is not included.` },
   { q: 'Is stargazing guaranteed from the glass suite?', a: 'No, and we do not promote it. The suite glass is UV-treated, which reduces visibility by around 30%, and what you can see depends strictly on day-to-day sky conditions — clouds, rain and mist. Please do not book or enquire specifically for stargazing. Bookings are not cancelled or refunded for weather or poor sky visibility.' },
 ];
-const partnerQuestion = { q: 'Does XTSY own accommodation here?', a: 'XTSY’s own property is only in New Shillong Township. For nights outside Shillong, XTSY tours include hotels; confirm the hotel and facilities before booking.' };
+const partnerQuestion = { q: 'Does XTSY own accommodation here?', a: "You can stay with XTSY in three places in Meghalaya: XTSY Travellers Hostel (with Experience by XTSY) in New Shillong Township, House of XTSY, Sohra in Cherrapunji, and Shnonpedeng Riverside Camping by the Umngot, which our franchise partner runs. Everywhere else, the XTSY desk helps you find hotels through its accommodation network across Northeast India, and multi-day XTSY tours include hotels." };
 const enquiryQuestion = { q: 'How can I request a tailored itinerary?', a: 'Share your dates, group size, preferred stops and budget with the XTSY desk on WhatsApp. Ask the desk to confirm the itinerary, transport, stays, inclusions and quote before booking.' };
 
 export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
   '/': [
     { q: 'Where is XTSY Travellers Hostel?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018, near NIFT Shillong and IIM Shillong.' },
-    { q: 'Which stays can I enquire about at XTSY?', a: 'Choose an 8-bed or 6-bed mixed dorm, a 4-bed women-only dorm, the King Room private room or Experience by XTSY. Use the booking page to share your dates and send a WhatsApp enquiry; the desk confirms availability.' },
+    { q: 'Which stays can I enquire about at XTSY?', a: "In New Shillong: an 8-bed or 6-bed mixed dorm, a 6-bed standard dorm, a 4-bed women-only dorm, the King Room, the Triple Room and Experience by XTSY. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. You can also ask the desk about House of XTSY, Sohra and Shnonpedeng Riverside Camping." },
     { q: 'Are XTSY stays in other towns owned by XTSY?', a: partnerQuestion.a },
     { q: 'Can I eat at XTSY?', a: `TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE}` },
   ],

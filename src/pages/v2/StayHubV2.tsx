@@ -182,7 +182,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
           <ol className="m-0 flex list-decimal flex-col gap-2 pl-5 text-[15px] leading-relaxed text-xt-mute">
             <li><strong className="text-xt-ink">Location for your trip:</strong> central Shillong for nightlife on foot; New Shillong for quiet, space and quicker waterfall starts.</li>
             <li><strong className="text-xt-ink">Safety:</strong> look for a women-only dorm, lockers and a gate that is locked at night.{variant === 'hostels' && <> Read <Link to="/about/safety-house-rules" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">XTSY hostel safety and house rules</Link> before your stay.</>}</li>
-            <li><strong className="text-xt-ink">Food:</strong> an on-site kitchen or restaurant saves money and late-night hunting.</li>
+            <li><strong className="text-xt-ink">Food:</strong> an on-site restaurant saves money and late-night hunting.</li>
             <li><strong className="text-xt-ink">Groups, pets and extras:</strong> some hostels cap groups at 6, refuse pets or charge extra for the bonfire; check before you book.{variant === 'hostels' && <> See <Link to="/guides/hostels-in-shillong-compared" className="inline-flex min-h-12 items-center font-bold text-xt-crimson underline underline-offset-4">Shillong hostels compared side by side</Link>.</>}</li>
             <li><strong className="text-xt-ink">Price you actually pay:</strong> compare the direct rate — OTAs add their commission.</li>
             <li><strong className="text-xt-ink">Trip help:</strong> a travel desk that knows real drive times saves whole days.</li>

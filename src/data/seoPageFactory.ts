@@ -1,3 +1,4 @@
+import { XTSY_STAYS_TEXT, XTSY_STAYS_ANSWER } from '@/data/hostelPolicies';
 /**
  * Dynamic SEO page factory — generates SEOPageData objects from slugs at module-load time.
  * Uses templates + slug parsing to keep TypeScript bundle minimal (no per-page hand-written content).
@@ -183,7 +184,7 @@ const faqsForDestination = (destination: string): SEOFaq[] => {
     { question: `Is ${label} safe for solo and female travellers?`, answer: `${label} is generally welcoming to solo and female travellers; take normal precautions and check local advisories before travel. In Shillong, XTSY has a women-only dorm and a gate that is locked at night.` },
     { question: `How do I book a stay near ${label}?`, answer: regionFor(destination) ? `XTSY's own hostel is in New Shillong Township, Meghalaya. For ${label}, XTSY has no stay there; ask the XTSY desk on WhatsApp at +91 88373 17070 about a tour with hotels included.` : `Message us on WhatsApp at +91 88373 17070 for availability and the direct rate. XTSY Travellers Hostel in New Shillong Township has check-in from 12 PM until 11:30 PM.` },
     ...(regionFor(destination) ? [] : [{ question: `What do guests say about staying with XTSY near ${label}?`, answer: `XTSY Travellers Hostel is rated highly across Google, MakeMyTrip, Goibibo and Agoda. Guests repeatedly praise the spotless dorms, friendly staff, great food at TAB Bistro and a genuine international backpacker vibe — "one of the best dormitories near Shillong".` },
-    { question: `Where will I sleep — what rooms does XTSY have near ${label}?`, answer: `Choose 4, 6 and 8-bed mixed dorms, female-only dorms, private rooms, or Experience by XTSY, India's Most Romantic Couple En-suite. Every bed has a locker, reading light and charging point. Dorms from ₹450, glass suite for couples and content creators.` }]),
+    { question: `Where will I sleep — what rooms does XTSY have near ${label}?`, answer: "In New Shillong, choose an 8-bed or 6-bed mixed dorm, a 6-bed standard dorm, a 4-bed women-only dorm, a King or Triple Room, or Experience by XTSY, a glass suite for two. Dorm beds start at ₹450 a night. Every dorm has lockers except the 6-bed standard dorm." }]),
   ];
 };
 
@@ -196,7 +197,7 @@ const faqsForRoute = (from: string, to: string): SEOFaq[] => regionFor(to) ? [
   { question: `What is the best budget-friendly way from ${slugToLabel(from)} to ${slugToLabel(to)}?`, answer: `The most cost-effective combo is a flight to Guwahati followed by a shared sumo (₹400–₹600/seat) from Paltan Bazaar to ${slugToLabel(to)}.` },
   { question: `How long does the journey from ${slugToLabel(from)} to ${slugToLabel(to)} take?`, answer: `Total travel time is typically 5–8 hours: a 2–3 hour flight to Guwahati, then 3–4 hours by road to ${slugToLabel(to)}.` },
   { question: `Are there direct flights from ${slugToLabel(from)} to ${slugToLabel(to)}?`, answer: `Most travellers route via Guwahati (GAU). Direct flights are rare; we recommend booking your stay at XTSY first and we'll coordinate ground transport.` },
-  { question: `Where should I stay on arrival in ${slugToLabel(to)}?`, answer: `XTSY Travellers Hostel offers same-day check-in until 11:30 PM, with dorms from ₹450 and private rooms from ₹2,600. Book on WhatsApp.` },
+  { question: `Where should I stay on arrival in ${slugToLabel(to)}?`, answer: "XTSY Travellers Hostel in New Shillong Township has dorm beds from ₹450 and private rooms from ₹2,600. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. Arrive before the gate closes at 11:30 PM." },
 ];
 
 const faqsForInstitution = (instSlug: string, instName: string, type: 'medical' | 'education'): SEOFaq[] => {
@@ -210,10 +211,10 @@ const faqsForInstitution = (instSlug: string, instName: string, type: 'medical' 
 };
 
 const faqsForLastMinute = (city: string): SEOFaq[] => city === 'shnonpedeng' ? [
-  { question: 'Does XTSY have its own stay in Shnonpedeng?', answer: 'Yes. Shnonpedeng Riverside Camping by XTSY is a currently held XTSY property. Contact the desk on WhatsApp +91 88373 17070 to confirm availability.' },
+  { question: 'Does XTSY have its own stay in Shnonpedeng?', answer: "Yes. Shnonpedeng Riverside Camping by XTSY is run by our franchise partner. Book it with the XTSY desk on WhatsApp at +91 88373 17070." },
   { question: 'Can I book a same-day stay in Shnonpedeng through XTSY?', answer: 'Message the desk with your arrival time. Availability and rates are confirmed on WhatsApp before you travel.' },
 ] : city !== 'shillong' ? [
-  { question: `Does XTSY have its own stay in ${slugToLabel(city)}?`, answer: `XTSY currently holds XTSY Travellers Hostel in New Shillong Township and Shnonpedeng Riverside Camping by XTSY. For other destinations, including ${slugToLabel(city)}, XTSY has no stay; ask the desk on WhatsApp +91 88373 17070 about a tour with hotels included.` },
+  { question: `Does XTSY have its own stay in ${slugToLabel(city)}?`, answer: /sohra|cherrapun/i.test(city) ? `Yes. ${XTSY_STAYS_TEXT.list} Message the desk on WhatsApp at +91 88373 17070 to book in Sohra.` : `Not in ${slugToLabel(city)}. ${XTSY_STAYS_ANSWER} Message the desk on WhatsApp at +91 88373 17070.` },
   { question: `Can I book a same-day stay in ${slugToLabel(city)} through XTSY?`, answer: `Message the desk with your arrival time. Partner availability and rates are confirmed on WhatsApp before you travel.` },
 ] : [
   { question: `Can I book a stay in ${slugToLabel(city)} for tonight?`, answer: `Yes — XTSY accepts same-day bookings via WhatsApp at +91 88373 17070. Subject to availability.` },

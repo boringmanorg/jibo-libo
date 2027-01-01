@@ -12,7 +12,7 @@
  */
 import fs from 'fs';
 import { getRoomById } from '../../src/data/roomInventory';
-import { GOOGLE_RATING, BISTRO_GOOGLE_RATING, HAPPY_GUESTS } from '../../src/data/brandFacts';
+import { GOOGLE_RATING, BISTRO_GOOGLE_RATING } from '../../src/data/brandFacts';
 
 const SITE = process.env.SITE_URL || 'http://localhost:4174';
 const OUT = process.env.OUT_DIR || 'shots/content';
@@ -96,7 +96,8 @@ function factChecks(url: string, text: string, f: Finding[]) {
   }
   for (const m of text.matchAll(/([\d,]{3,7})\+?\s*(?:happy\s+|global\s+|satisfied\s+)?(?:guests|travell?ers|backpackers|visitors)\b/gi)) {
     const v = num(m[1]);
-    if (v >= 500 && v !== HAPPY_GUESTS.count) f.push({ rule: 'guests:count', detail: `${m[1]} — "${ctx(text, m.index!)}"` });
+    // Owner, 1 Jan 2027: no guest-count claims anywhere.
+    if (v >= 500) f.push({ rule: 'guests:count', detail: `${m[1]} — "${ctx(text, m.index!)}"` });
   }
   // Location: only flag a wrong-area claim when the same sentence explicitly places
   // XTSY/our property there. General descriptions of Shillong neighbourhoods are valid.

@@ -1,3 +1,4 @@
+import { XTSY_STAYS_ANSWER } from '@/data/hostelPolicies';
 /** Plan-a-trip FAQs and JSON-LD — separate from the page so the route head doesn't pull the page (and chat) into the main chunk. */
 import { inr, lowestDormPrice, roomPrice } from '@/components/v2/pricing';
 import { PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
@@ -10,7 +11,7 @@ export function planTripFaqs() {
     { q: 'How many days do I need for Meghalaya?', a: 'Five days covers Shillong, Cherrapunji and Dawki–Mawlynnong as day trips from a Shillong base, plus arrival and departure via Guwahati. Add a day for the Nongriat double decker root bridge trek and 3–4 days for the Garo Hills (Wari Chora, Siju).' },
     { q: 'Can I visit Wari Chora as a day trip from Shillong?', a: `No. Wari Chora is near Baghmara in the South Garo Hills, about ${fmtH(fromXtsy('wari-chora').hours)} by road from Shillong. Plan at least three extra days with nights at a hotel in Baghmara, included on an XTSY tour.` },
     { q: 'Is Dawki a day trip from Shillong?', a: `Yes. Dawki is about ${fmtH(fromXtsy('dawki').hours)} from XTSY in New Shillong, so you can combine it with Mawlynnong and be back for dinner. For a slower trip, add a night at Shnonpedeng Riverside Camping by XTSY.` },
-    { q: 'Does XTSY arrange stays outside Shillong?', a: 'XTSY’s own property is only in New Shillong Township. Everywhere else in Northeast India (Garo Hills, Kaziranga, Tawang, Kohima, Sikkim and more), XTSY tours include hotels, cabs and guides, and XTSY stays your single point of contact.' },
+    { q: 'Does XTSY arrange stays outside Shillong?', a: XTSY_STAYS_ANSWER },
     { q: 'Is trip planning free?', a: 'Yes. Message the XTSY desk on WhatsApp with your dates and interests; we plan the days with you and confirm stays, transport and prices before you pay anything.' },
   ];
 }
