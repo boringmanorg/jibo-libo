@@ -38,3 +38,15 @@ export function priceRange(): string {
 /** One phrase for how rates are quoted, wherever a price appears. */
 export const RATE_BASIS = '';
 export const RATE_BASIS_LONG = 'Rates exclude breakfast and payment gateway charges.';
+
+/** A week or a month at the nightly rate, stay only (owner, 1 Jan 2027: long stays are at actuals, without meals). */
+export const stayTotal = (siteRoomId: string, nights: number) => publicRate(siteRoomId) * nights;
+const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
+const LONG_STAY_ROOMS: [string, string][] = [
+  ['8-bed-mixed-dorm', '8-bed mixed dorm bed'], ['6-bed-standard-dorm', '6-bed standard dorm bed'], ['6-bed-mixed-dorm', '6-bed mixed dorm bed'],
+  ['4-bed-female-only-dorm', 'women-only dorm bed'], ['king-double-room', 'King Room'], ['triple-room', 'Triple Room'],
+];
+export const longStayList = (nights: number) => LONG_STAY_ROOMS.map(([id, name]) => `${name} ${rupees(stayTotal(id, nights))}`);
+/** One answer for weekly and monthly rates, worked out from the nightly rates wherever it appears. */
+export const longStayAnswer = () =>
+  `Long stays are charged at the nightly rate for every night, stay only, without meals. For 7 nights: ${longStayList(7).join(', ')}. For 30 nights: ${longStayList(30).join(', ')}. Nightly rates can change with the season, so check your dates on the booking page.`;

@@ -157,7 +157,7 @@ const extraFaqsFor = (cat: SEOPageCategory, topic: string): SEOFaq[] => {
   const low = topic.toLowerCase();
   if (STAY_CATS.includes(cat)) {
     return [
-      { question: `How do I get the best rate for ${low}?`, answer: `Book direct with XTSY on WhatsApp ${WA} — you skip OTA commission, get a verified rate and instant confirmation, with no listing-site markup.` },
+      { question: `How do I get the best rate for ${low}?`, answer: "Book direct. Tap Book now on xtsy.one to see live availability and the direct rate for your dates, with no travel-site commission added. For groups and long stays, message the XTSY desk on WhatsApp at +91 88373 17070." },
       { question: `How late can I check in?`, answer: `Check-in is from 12 PM until 11:30 PM, when the gate closes. It opens again at 9 AM, so please plan to arrive before 11:30 PM.` },
     ];
   }

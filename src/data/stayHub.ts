@@ -74,7 +74,7 @@ export function stayHubFaqs(v: StayHubVariant): { q: string; a: string }[] {
   ];
   if (v === 'budget') {
     base.unshift({ q: 'What is the entry-level hostel bed at XTSY?', a: `At XTSY the entry-level bed is the 8-bed mixed dorm at ${dorm} a night, with a privacy curtain, locker and charging point at every bunk.` });
-    base.push({ q: 'How can I save money on a Shillong hostel?', a: 'Book direct, travel Sunday to Thursday, stay 3 or more nights, and share a group dorm. Ask on WhatsApp about long-stay and group rates.' });
+    base.push({ q: 'How can I save money on a Shillong hostel?', a: 'Book direct, travel Sunday to Thursday, and share a group dorm. Ask on WhatsApp about group rates.' });
   } else {
     base.push({ q: 'Central Shillong or New Shillong Township — where should I stay?', a: 'Stay central (Police Bazaar, Laitumkhrah) if you want nightlife on foot. Stay at XTSY in New Shillong Township for quieter pines, more space, a restaurant downstairs, easy parking and quicker starts for Cherrapunji and Dawki day trips.' });
   }

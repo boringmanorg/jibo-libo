@@ -50,7 +50,7 @@ const CategoryV2 = () => {
     },
     {
       q: `Can I cover Meghalaya's top ${lcName} on a tour package?`,
-      a: `Yes. XTSY's curated Meghalaya tour packages bundle transport, a local guide and the best ${lcName}, waterfalls, living root bridges and viewpoints into a single trip — booking direct saves up to 30% versus marketplace prices.`,
+      a: `Yes. XTSY plans private Meghalaya tours that cover the best ${lcName}, waterfalls, living root bridges and viewpoints, with your stays and a car with driver included. Tell the desk your dates for a quote.`,
     },
     ...(category.extraFaqs ?? []),
   ];

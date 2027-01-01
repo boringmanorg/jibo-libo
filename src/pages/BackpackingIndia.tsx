@@ -61,7 +61,7 @@ const tips = [
   { icon: Train, title: 'Book trains early', text: 'IRCTC opens 60 days out. Sleeper class is the backpacker default; 3AC if you want to sleep properly on long hauls.' },
   { icon: Shield, title: 'Solo & female safety', text: 'Stick to verified hostels with lockers, CCTV and female-only dorms. Meghalaya is matrilineal and among the safest states in India for solo women.' },
   { icon: Compass, title: 'Go east, not just north', text: 'Everyone does Goa–Rajasthan–Rishikesh. The Northeast is more affordable, emptier and the single best value region left in India.' },
-  { icon: MapPin, title: 'Base and day-trip', text: 'Instead of a new bed every night, base in one hostel for 4–6 days and day-trip out. More affordable, less exhausting, and unlocks long-stay discounts.' },
+  { icon: MapPin, title: 'Base and day-trip', text: 'Instead of a new bed every night, base in one hostel for 4–6 days and day-trip out. More affordable and less exhausting.' },
 ];
 
 const backpackingFaqs = [
@@ -338,7 +338,7 @@ const BackpackingIndia = memo(() => {
               ))}
             </div>
             <ul className="mt-6 grid sm:grid-cols-2 gap-2 text-sm text-muted-foreground max-w-2xl mx-auto">
-              {['Free WiFi & work desks', 'Lockers at every bed', 'Locked gate at night & CCTV', 'TAB Bistro café on site', 'Tours and shared cabs booked in-house', 'Long-stay & group discounts'].map((f) => (
+              {['Free WiFi & work desks', 'Lockers at every bed', 'Locked gate at night & CCTV', 'TAB Bistro café on site', 'Tours and shared cabs booked in-house', 'Group rates'].map((f) => (
                 <li key={f} className="flex gap-2">
                   <Check className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" aria-hidden="true" /> {f}
                 </li>

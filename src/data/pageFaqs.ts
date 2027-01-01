@@ -42,9 +42,9 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'How do I reach offbeat places in Meghalaya?', a: 'Most hidden spots have little or no public transport. Hire a cab or a scooter for the day, start early, and ask locally about road and trail conditions.' },
     { q: 'Do I need a guide?', a: 'For village treks, caves and sacred forests a local guide is strongly recommended. They know the trails and the customs, and many places expect visitors to come with one.' },
     { q: 'Is there mobile network at remote spots?', a: 'Often not. Download offline maps, carry cash, and tell your stay where you are heading.' },
-    { q: 'Can XTSY plan an offbeat trip?', a: 'Yes. The XTSY desk builds custom itineraries from New Shillong, with hotels outside Shillong included in the package.' },
+    { q: 'Can XTSY plan an offbeat trip?', a: "Yes. The XTSY desk plans private trips from New Shillong on your dates, with hotels outside Shillong included in the package." },
     { q: 'Which offbeat places in Meghalaya are worth the detour?', a: 'Laitlum Canyons for the cliff views, Wei Sawdong for its three-tier falls down a steep bamboo ladder, Mawphlang Sacred Forest for Khasi monoliths and old-growth trees, Phe Phe Falls in the Jaintia Hills, and Krang Suri for its turquoise pool. All are day trips from Shillong.' },
-    { q: 'Are these places reachable without a car?', a: 'Most are not reachable by regular public transport. Shared taxis serve the main towns, but the last stretch to viewpoints and falls usually needs a hired vehicle. The XTSY desk arranges cabs and can group travellers heading the same way.' },
+    { q: 'Are these places reachable without a car?', a: "Most are not reachable by regular public transport. Shared taxis serve the main towns, but the last stretch to viewpoints and falls usually needs a hired vehicle. The XTSY desk can arrange a private cab for your dates." },
     { q: 'Do offbeat spots in Meghalaya charge entry fees?', a: 'Many are run by the village community and charge a small entry or parking fee, typically ₹20-100 per person, often collected in cash. Carry small notes, as mobile networks and UPI are unreliable away from the main roads.' },
     { q: 'Is it safe to visit remote spots in Meghalaya?', a: 'Generally yes, but go early, tell someone your plan, and come back before dark; the roads have no lighting and mist falls quickly. Several trails, including Wei Sawdong, involve steep ladders and slippery rock in the monsoon. Hire a local guide where the village offers one.' },
     { q: 'What should I carry for a day of offbeat exploring?', a: 'Shoes with grip, a rain layer in any season, cash in small notes, water and snacks, and a power bank. Network coverage drops outside the towns, so download offline maps before you leave Shillong.' },
@@ -85,7 +85,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
   ],
   '/destinations': [
     { q: 'Which places should I visit first in Meghalaya?', a: 'Start with Shillong, Sohra (Cherrapunjee) and Dawki. Together they cover waterfalls, caves, living root bridges and the clear Umngot River.' },
-    { q: 'Does XTSY arrange trips outside Meghalaya?', a: 'Yes. XTSY\'s own stay is in New Shillong Township; elsewhere in the Northeast, XTSY tours include hotels, transport and guides, with XTSY as your single contact.' },
+    { q: 'Does XTSY arrange trips outside Meghalaya?', a: "Yes. XTSY plans private tours across Northeast India, with your stays and a private car with driver included, and XTSY as your single contact. In Meghalaya you can also stay with XTSY in New Shillong, Sohra and Shnonpedeng." },
     { q: 'Do I need permits?', a: 'Indian citizens need an Inner Line Permit for Arunachal Pradesh, Nagaland, Mizoram and Manipur. Meghalaya, Assam and Sikkim\'s main areas do not need one, though some border areas in Sikkim do.' },
   ],
   '/guides/meghalaya-festivals': [
