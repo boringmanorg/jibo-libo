@@ -1,6 +1,6 @@
 /** Works out each page's real photos from the same data the pages use, so a photo never stands in for another place. */
 import fs from 'node:fs';
-import { coverKey, PAINTED, paintedOriginal } from '@/data/paintedCovers';
+import { coverKey, LIBRARY, photoFile } from '@/data/photoLibrary';
 import { getDestinationImages, meghalayaDestinations } from '@/data/meghalayaDestinations';
 import { destinationPath } from '@/data/neTaxonomy';
 import { albumFor, hasRealPhotos } from '@/data/realPhotoPaths';
@@ -24,7 +24,7 @@ type Shot = { src: string; alt: string };
 const MAX = 8;
 const slugOf = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const keyOf = (src: string) => src.replace(/^.*\//, '').replace(/-\d+\.\w+$/, '');
-const painted = (key: string | null): Shot[] => (key ? [{ src: paintedOriginal(key), alt: PAINTED[key][1] }] : []);
+const cover = (key: string | null): Shot[] => (key ? [{ src: photoFile(key), alt: LIBRARY[key][1] }] : []);
 const named = (texts: string[], max = MAX): Shot[] => realPhotosIn(texts, max).map((r) => ({ src: r.photo.src, alt: r.caption }));
 const attraction = (slug: string): Shot[] => getDestinationImages(slug, 6).filter((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt)).map((i) => ({ src: i.src, alt: i.alt }));
 const HIGHLIGHTS = ['Dawki', 'Double-decker', 'Nohkalikai', 'Laitlum', 'Umiam', 'Mawlynnong', 'Krang Suri'];
@@ -35,23 +35,23 @@ function shotsFor(path: string): Shot[] {
   const slug = path.split('/').pop()!;
   if (path.startsWith('/tours/') && tours.has(slug)) {
     const t = tours.get(slug);
-    return [...painted(tourCoverKey(t, slug)), ...named([...(t.highlights ?? []), ...(t.itinerary ?? []).flatMap((d: any) => [d.title, ...d.activities])])];
+    return [...cover(tourCoverKey(t, slug)), ...named([...(t.highlights ?? []), ...(t.itinerary ?? []).flatMap((d: any) => [d.title, ...d.activities])])];
   }
   if (path.startsWith('/destinations')) {
     const one = meghalayaDestinations.find((d) => destinationPath(d.slug) === path);
     if (one) return attraction(one.slug);
     const inside = meghalayaDestinations.filter((d) => destinationPath(d.slug).startsWith(`${path}/`)).flatMap((d) => attraction(d.slug).slice(0, 1));
-    return [...painted(coverKey(path, routeHero(path)?.src)), ...inside, ...state(path)];
+    return [...cover(coverKey(path, routeHero(path)?.src)), ...inside, ...state(path)];
   }
   if (path.startsWith('/guides/')) {
     const data = programmaticPayload(slug);
-    const cover = data.status === 'ok' ? data.painted : coverKey(path, routeHero(path)?.src);
+    const main = data.status === 'ok' ? data.coverPhoto : coverKey(path, routeHero(path)?.src);
     const kind = /^\/guides\/meghalaya-(waterfall|cave|viewpoint|village|lake)/.exec(path)?.[1];
     const list = kind ? meghalayaDestinations.filter((d) => d.category.startsWith(kind)).flatMap((d) => attraction(d.slug).slice(0, 1)) : [];
-    return [...painted(cover), ...list, ...(/in-meghalaya|meghalaya-itinerary|meghalaya-photo|visit-meghalaya/.test(path) ? named(HIGHLIGHTS) : []), ...state(path)];
+    return [...cover(main), ...list, ...(/in-meghalaya|meghalaya-itinerary|meghalaya-photo|visit-meghalaya/.test(path) ? named(HIGHLIGHTS) : []), ...state(path)];
   }
   const own = path.startsWith('/expeditions/') ? reviewedPhoto(`exp-${slug}`) : routeHero(path)?.src;
-  return [...painted(coverKey(path, own)), ...(/^\/tours$|(3|5)-day-meghalaya|meghalaya-tour|budget-trip|backpacking|how-to-reach|international-tourists/.test(path) ? named(HIGHLIGHTS) : [])];
+  return [...cover(coverKey(path, own)), ...(/^\/tours$|(3|5)-day-meghalaya|meghalaya-tour|budget-trip|backpacking|how-to-reach|international-tourists/.test(path) ? named(HIGHLIGHTS) : [])];
 }
 
 export function sitemapPaths(): string[] {

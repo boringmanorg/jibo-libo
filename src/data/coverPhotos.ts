@@ -1,6 +1,6 @@
 /**
- * Which photo each page's painted cover is made from (owner, 31 Dec 2026: covers look like the real
- * place, softly painted; cards keep the flat drawings). A page normally uses its own reviewed photo;
+ * Which real photo each page's cover shows (owner, 1 Jan 2027: original photos on every cover
+ * and card). A page normally uses its own reviewed photo;
  * this list covers pages without one, or where that photo is a general view or shows a close-up face.
  * Every place named here is one the page talks about.
  */
@@ -47,7 +47,7 @@ export const COVER_PHOTO: Record<string, string> = {
   }),
   ...g('/stays', {
     '': 'xtsy-property-images-27', '/best-hostel-in-shillong': 'xtsy-hostel-front', '/budget-hostels-shillong': 'xtsy-property-images-21', '/hostel-near-me': 'xtsy-property-images-9', '/experience-by-xtsy': 'xtsy-270-xtsy270-6', '/campsite-dawki': 'shnonpedeng-camp-3',
-    '/cherrapunji-homestay': 'vx-nohkalikai', '/female-travellers': 'xtsy-property-images-22', '/group-bookings-meghalaya': 'xtsy-property-images-12', '/pet-friendly': 'xtsy-property-images-15', '/workation': 'xtsy-property-images-27',
+    '/cherrapunji-homestay': 'vx-nohkalikai', '/female-travellers': 'xtsy-property-images-22', '/group-bookings-meghalaya': 'xtsy-property-images-12', '/pet-friendly': 'xtsy-property-images-15', '/workation': 'xtsy-hostel-front',
   }),
   ...g('/about', { '': 'xtsy-hostel-front', '/faq': 'xtsy-hostel-front', '/safety-house-rules': 'xtsy-property-images-21' }),
   '/destinations/assam/guwahati': 'exp-guwahati-to-shillong',

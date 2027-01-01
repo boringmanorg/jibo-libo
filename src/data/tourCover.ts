@@ -1,5 +1,5 @@
-/** The painting on a tour page's cover: the tour's own reviewed photo unless coverPhotos.ts names another. */
-import { coverKey } from './paintedCovers';
+/** The photo on a tour's card and page cover: the tour's own reviewed photo unless coverPhotos.ts names another. */
+import { coverKey } from './photoLibrary';
 import { getSignaturePackageBySlug } from './signaturePackages';
 import { reviewedPhoto } from './tourPhotos';
 import { photoFor } from './v2TourImages';

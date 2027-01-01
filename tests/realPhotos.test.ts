@@ -11,7 +11,7 @@ import { destinationPath } from '@/data/neTaxonomy';
 import { peekPhotos } from '@/components/v2/RealPhotoPopup';
 import { pagePhotos, sitemapPaths } from '../scripts/lib/pagePhotos';
 
-// Owner, 1 Jan 2027: covers and activity cards are illustrated, and the real photos are one tap away.
+// Owner, 1 Jan 2027: covers and cards are real photos, with more one tap away.
 describe('real photos', () => {
   it('pagePhotos.json is up to date (npx vite-node scripts/buildPagePhotos.ts)', () => {
     expect(saved).toEqual(JSON.parse(JSON.stringify(pagePhotos())));
@@ -28,7 +28,7 @@ describe('real photos', () => {
   it('homepage cards all have photos behind them', () => {
     const src = readFileSync('src/components/v2/home/HomeSections.tsx', 'utf8');
     const peeks = [...src.matchAll(/peek(?:=|: )['"]([^'"]+)['"]/g)].map((m) => m[1]);
-    const cards = [...src.matchAll(/art: '[a-z]+'(?: as SceneName)?, to: '([^']+)'|to: '(\/destinations\/[^']+)', art/g)].map((m) => m[1] ?? m[2]);
+    const cards = [...src.matchAll(/alt: '[^']+', to: '([^']+)'|to: '(\/destinations\/[^']+)', img/g)].map((m) => m[1] ?? m[2]);
     expect(peeks.length).toBeGreaterThan(5);
     expect(cards.length).toBeGreaterThan(8);
     for (const p of [...peeks, ...cards]) expect(peekPhotos(p).photos.length, p).toBeGreaterThan(0);

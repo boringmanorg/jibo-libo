@@ -10,15 +10,14 @@
  *
  * Server only (imported from src/server.ts): the CSS text never enters the browser's scripts.
  */
-import { coverKey, paintedAvifSet, paintedOriginal, showsOriginal, WIDE_PAINTED } from '@/data/paintedCovers';
+import { coverKey, photoFile } from '@/data/photoLibrary';
 import { getDestinationImages } from '@/data/meghalayaDestinations';
 import appCssText from '../styles.css?inline';
 import { routeHero } from '@/data/routeHeroes';
-import { pageScene } from '@/data/tourScenes';
-import { sceneAvifSet, type SceneName } from '@/components/v2/SceneArt';
-import { TOPIC_SCENES, TOPIC_SIZES } from '@/data/topicScenes';
+import { TOPIC_PHOTOS, TOPIC_SIZES } from '@/data/topicPhotos';
 import { guidesPayload } from '@/lib/seo/guidePageData';
 import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
+import { IMG, first } from '@/data/v2Images';
 import { SOHRA_COVER } from '@/data/cherrapunjiHomestay';
 import { pruneCss } from './cssPrune';
 import { heroFirst } from './pageCache';
@@ -63,9 +62,11 @@ export function inlineStyle(css = appCssText): string {
 
 const attr = (v: string) => v.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 
-const avifPreloadTag = (srcset: string, sizes: string) =>
-  `<link rel="preload" as="image" type="image/avif" imagesrcset="${attr(srcset)}" imagesizes="${attr(sizes)}" fetchpriority="high"/>`;
-const scenePreloadTag = (name: SceneName, sizes: string) => avifPreloadTag(sceneAvifSet(name), sizes);
+/** Same as COVER_SIZES in RouteHeroCard.tsx. */
+const COVER_SIZES = '(max-width: 768px) 100vw, 45vw';
+const BISTRO_SIZES = '(min-width: 1024px) 45vw, 100vw';
+/** Tour and guide addresses with a page of their own, whose cover is <PageCover>. */
+const FIXED_COVERS = /^\/tours\/(backpacking-india|3-day-meghalaya-itinerary|5-day-meghalaya-itinerary|budget-trip-to-meghalaya|meghalaya-adventure-tour|motorbike-expedition-northeast-india|4x4-expedition-meghalaya|meghalaya-couple-tour-package|meghalaya-tour-packages|plan-trip-with-ai|shillong-tour-package|xtsy-rentals|destination-wedding-shillong)$|^\/guides\/(best-time-to-visit-meghalaya|hidden-places-in-meghalaya|meghalaya-festivals|places-to-visit-in-meghalaya|meghalaya-waterfalls|meghalaya-caves|meghalaya-villages|meghalaya-viewpoints)$/;
 
 function imagePreload(src: string, sizes: string): string {
   const opt = responsiveImage(src);
@@ -84,21 +85,20 @@ function imagePreload(src: string, sizes: string): string {
 export function routeHeroPreload(pathname: string): string {
   const path = pathname.replace(/\/+$/, '') || '/';
   if (path === '/guides') {
-    const first = guidesPayload().groups[0];
-    return first ? scenePreloadTag(TOPIC_SCENES[first.label] ?? 'journey', TOPIC_SIZES) : '';
+    const first = TOPIC_PHOTOS[guidesPayload().groups[0]?.label ?? ''];
+    return first ? imagePreload(photoFile(first), TOPIC_SIZES) : '';
   }
-  if (path === '/guides/things-to-do-in-meghalaya') return avifPreloadTag(paintedAvifSet('laitlum-wide', WIDE_PAINTED['laitlum-wide'][1]), '100vw');
-  const scene = pageScene(path);
-  if (path === '/stays/cherrapunji-homestay') return imagePreload(SOHRA_COVER.src, '(max-width: 768px) 100vw, 45vw');
-  if (scene) {
-    const attraction = /^\/destinations\/meghalaya\/[^/]+\/([^/]+)$/.exec(path)?.[1];
-    const own = attraction ? getDestinationImages(attraction, 6).find((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt))?.src : routeHero(path)?.src;
-    const painted = coverKey(path, own);
-    if (painted && showsOriginal(painted)) return imagePreload(paintedOriginal(painted), '(max-width: 768px) 100vw, 45vw');
-    return painted ? avifPreloadTag(paintedAvifSet(painted), '(max-width: 768px) 100vw, 45vw') : scenePreloadTag(scene, '(max-width: 768px) 100vw, 45vw');
-  }
+  if (path === '/guides/things-to-do-in-meghalaya') return imagePreload(photoFile('vx-laitlum'), '100vw');
+  if (path === '/stays/cherrapunji-homestay') return imagePreload(SOHRA_COVER.src, COVER_SIZES);
+  if (path === '/tab-bistro') return imagePreload(first(IMG.bistro), BISTRO_SIZES);
+  if (path === '/tab-bistro/catering') return imagePreload(IMG.bistro[1] ?? '', BISTRO_SIZES);
+  const attraction = /^\/destinations\/meghalaya\/[^/]+\/([^/]+)$/.exec(path)?.[1];
+  const own = attraction ? getDestinationImages(attraction, 6).find((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt))?.src : routeHero(path)?.src;
+  // Single tours, expeditions, weddings and most guides put their cover's preload in their own head.
+  const cover = /^\/(tours\/|expeditions|guides\/)/.test(path) && !FIXED_COVERS.test(path) ? null : coverKey(path, own);
+  if (cover) return imagePreload(photoFile(cover), COVER_SIZES);
   const hero = routeHero(path);
-  return hero ? imagePreload(hero.src, '(max-width: 768px) 100vw, 45vw') : '';
+  return hero ? imagePreload(hero.src, COVER_SIZES) : '';
 }
 
 /**

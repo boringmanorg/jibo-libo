@@ -1,6 +1,6 @@
 /**
  * The real photo gallery (owner, 1 Jan 2027): XTSY's own photos of every stay and room, grouped the way
- * guests choose them. Covers and activity cards are illustrated; these photos are always one tap away.
+ * guests choose them. One tap away from every cover and card.
  */
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { BOOKING_URL } from './booking';

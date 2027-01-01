@@ -9,7 +9,7 @@ export function ShnonpedengStayCard({ dark = false }: { dark?: boolean }) {
   return (
     <article aria-label={CAMP.name} className={`flex min-w-0 flex-col overflow-hidden rounded-[24px] ${dark ? 'bg-xt-pine text-xt-paper' : 'bg-white'}`}>
       <Photo peek="album:shnonpedeng" peekTo="/stays/campsite-dawki" src={CAMP_PHOTOS[0]?.src} alt={CAMP_PHOTOS[0]?.alt ?? CAMP.name} className="h-44 shrink-0 sm:h-48" sizes="(max-width: 768px) 100vw, 50vw" />
-      <PhotoRow kind="original" peek="album:shnonpedeng" to="/stays/campsite-dawki" light={dark} className="px-5" />
+      <PhotoRow peek="album:shnonpedeng" to="/stays/campsite-dawki" light={dark} className="px-5" />
       <div className="flex flex-1 flex-col gap-3 p-5">
         <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Trusted accommodation partner</span>
         <h3 className="m-0 text-[22px] font-extrabold leading-tight">{tm(CAMP.name)}</h3>

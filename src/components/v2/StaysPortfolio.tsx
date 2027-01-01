@@ -21,7 +21,7 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
           Stay in New Shillong, beside the river at Shnonpedeng, or in Sohra (Cherrapunji). The hostel is a direct XTSY franchise; the camp and House of XTSY, Sohra are trusted accommodation partners of Voyage by XTSY. Only XTSY Travellers Hostel has online booking and live availability; check the other two on WhatsApp.
         </p>
       </div>
-      {/* /stays opens with an illustrated cover; every stay card below keeps its real photo. */}
+      {/* /stays opens with its own cover photo; every stay card below has its real photo. */}
       {Heading === 'h1' && <PageCover className="aspect-[4/3]" />}
       </div>
 

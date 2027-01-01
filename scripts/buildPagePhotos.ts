@@ -1,5 +1,5 @@
 /**
- * Writes src/data/pagePhotos.json: the real, credited photos behind each page's illustrated cover and card.
+ * Writes src/data/pagePhotos.json: the real, credited photos behind each page's cover and card.
  * Run after adding a page or photo: npx -y vite-node@6.0.0 scripts/buildPagePhotos.ts
  * tests/realPhotos.test.ts fails while the file is out of date.
  */

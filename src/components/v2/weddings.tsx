@@ -1,10 +1,8 @@
 /** Shared sections for the destination wedding pages. */
 import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
-import { SceneArt } from './SceneArt';
 import { RealPhotosButton } from './RealPhotosButton';
-import { PaintedWide, WideCredit } from './PaintedCover';
-import type { WideName } from '@/data/paintedCovers';
+import { LIBRARY, photoFile } from '@/data/photoLibrary';
 import type { ReactNode } from 'react';
 import { Link } from '@/lib/router-compat';
 import { cn } from '@/lib/utils';
@@ -12,21 +10,21 @@ import { COVERS } from '@/data/v2Images';
 import { RATES, rupees } from '@/data/meghalayaRates';
 import { WEDDING_HUB, WEDDING_INCLUDED, WEDDING_PLACES, WEDDING_PRICES, type WeddingPlace } from '@/data/weddings';
 import { Btn, H2, PAD, PriceCards, Section } from './blocks';
-import { Photo, waLink } from './primitives';
+import { Photo, PhotoCaption, waLink } from './primitives';
 
 export const weddingWa = (place = 'Meghalaya') => waLink(`Hi XTSY! We are planning a wedding in ${place}. Dates: … Guests: …`, 'weddings');
 
-/** Full-width painting with the page's promise on it. */
-export function WeddingHero({ painting, concept, title, text, children }: { painting: WideName; concept: string; title: string; text: string; children: ReactNode }) {
+/** Full-width photo with the page's promise on it. */
+export function WeddingHero({ photo, concept, title, text, children }: { photo: string; concept: string; title: string; text: string; children: ReactNode }) {
   return (
     <section className="bg-xt-ink text-xt-paper">
-      <div className="relative"><PaintedWide name={painting} position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><div className="flex items-center justify-between gap-3 px-4 pt-3 sm:px-8 lg:px-14"><PhotoRow kind="animated" className="p-0" /><RealPhotosButton /></div></div>
+      <div className="relative"><Photo src={photoFile(photo)} alt={LIBRARY[photo][1]} eager tone="night" sizes="100vw" position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><div className="flex items-center justify-between gap-3 px-4 pt-3 sm:px-8 lg:px-14"><PhotoRow className="p-0" /><RealPhotosButton /></div></div>
       <div className={cn(PAD, 'flex flex-col gap-5 py-10 sm:py-14')}>
         <p className="xt-in m-0 text-[18px] font-bold sm:text-[22px]">{concept}</p>
         <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{tm(title)}</h1>
         <p data-quick-answer className="xt-in xt-d2 m-0 max-w-[640px] text-[17px] leading-relaxed sm:text-[20px]">{text}</p>
         <div className="xt-in xt-d3 flex flex-wrap gap-3">{children}</div>
-        <WideCredit name={painting} />
+        <PhotoCaption src={photoFile(photo)} color="text-white/80" className="[&_a]:text-inherit" />
       </div>
     </section>
   );
@@ -39,7 +37,7 @@ export function WeddingPlaceCards({ except }: { except?: WeddingPlace['slug'] })
     <div className={cn('grid gap-6', list.length > 1 && 'lg:grid-cols-2')}>
       {list.map((p) => (
         <Link key={p.slug} to={p.path} className="xt-reveal xt-lift group relative isolate flex min-h-[440px] flex-col justify-end overflow-hidden rounded-[32px] text-xt-paper hover:text-xt-paper sm:min-h-[540px]">
-          <SceneArt name={p.scene} sizes="(max-width: 1023px) 92vw, 46vw" className="absolute! inset-0 -z-10" />
+          <Photo src={p.hero.src} alt={p.hero.alt} position={p.hero.position} tone="night" sizes="(max-width: 1023px) 92vw, 46vw" className="absolute! inset-0 -z-10" />
           <span aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-[#1F2230]/95 via-[#1F2230]/55 to-transparent" />
           <span className="flex flex-col gap-3 p-7 sm:p-10">
             <span className="text-[17px] font-bold">{p.place}, Meghalaya</span>
@@ -133,7 +131,7 @@ export function WeddingBand({ className }: { className?: string }) {
   return (
     <section className={cn(PAD, 'py-10', className)}>
       <div className="grid overflow-hidden rounded-[28px] bg-[#FBE7CF] text-xt-ink lg:grid-cols-[1fr_1.1fr]">
-        <SceneArt name="wedding" position="78% 100%" sizes="(max-width: 1023px) 92vw, 50vw" className="aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[520px]" />
+        <Photo afterLoad src={photoFile('dest-nongjrong-sunrise-viewpoint')} alt="A walker above the clouds at Nongjrong, Meghalaya" peek="/tours/destination-wedding-meghalaya" peekTo="/tours/destination-wedding-meghalaya" tone="night" position="50% 60%" sizes="(max-width: 1023px) 92vw, 50vw" className="aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[520px]" />
         <div className="flex flex-col justify-center gap-4 p-7 sm:p-12">
           <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">Get married in Meghalaya</h2>
           <p className="m-0 max-w-[520px] text-[17px] font-semibold leading-relaxed sm:text-[19px]">Vows above the clouds at Nongjrong, or by the clear river at Dawki, with a glass suite for the two of you.</p>
@@ -141,7 +139,7 @@ export function WeddingBand({ className }: { className?: string }) {
             <Btn to={WEDDING_HUB}>Plan a Meghalaya wedding</Btn>
             {WEDDING_PLACES.map((x) => <Btn key={x.slug} to={x.path} kind="white">{x.concept}</Btn>)}
           </div>
-          <PhotoRow kind="animated" peek="/tours/destination-wedding-meghalaya" to="/tours/destination-wedding-meghalaya" className="justify-start gap-x-4 p-0" />
+          <PhotoRow peek="/tours/destination-wedding-meghalaya" to="/tours/destination-wedding-meghalaya" className="justify-start gap-x-4 p-0" />
         </div>
       </div>
     </section>

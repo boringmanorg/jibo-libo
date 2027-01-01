@@ -9,7 +9,7 @@ export function CherrapunjiStayCard() {
   return (
     <article aria-label={STAY.name} className="flex min-w-0 flex-col overflow-hidden rounded-[24px] bg-white">
       <Photo peek="album:sohra" peekTo="/stays/cherrapunji-homestay" src={STAY.photos[1].src} alt={STAY.photos[1].alt} className="h-44 shrink-0 sm:h-48" sizes="(max-width: 768px) 100vw, 50vw" />
-      <PhotoRow kind="original" peek="album:sohra" to="/stays/cherrapunji-homestay" className="px-5" />
+      <PhotoRow peek="album:sohra" to="/stays/cherrapunji-homestay" className="px-5" />
       <div className="flex flex-1 flex-col gap-3 p-5">
         <span className="self-start rounded-full bg-xt-cream px-3 py-1 text-[13px] font-extrabold text-xt-ink">Trusted accommodation partner</span>
         <h3 className="m-0 text-[22px] font-extrabold leading-tight">{tm(STAY.name)}</h3>

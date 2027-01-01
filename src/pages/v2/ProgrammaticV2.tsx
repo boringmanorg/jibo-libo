@@ -1,6 +1,5 @@
 import { tm } from '@/lib/tm';
-import { PaintedCover } from '@/components/v2/PaintedCover';
-import { GUIDE_COVER_SIZES } from '@/components/v2/SceneArt';
+import { CoverPhoto, GUIDE_COVER_SIZES } from '@/components/v2/CoverPhoto';
 import { guidePath } from '@/lib/guidePath';
 import { WaAnchor } from '@/components/WaAnchor';
 /**
@@ -69,7 +68,7 @@ export default function ProgrammaticV2() {
   const data = route.useLoaderData();
   // The loader already 404s/redirects missing and thin pages; this only guards odd states.
   if (!data || data.status !== 'ok') return <NotFound />;
-  const { model, label, town, related, sameCat, wheel, beyond, transit, showHero, cover, painted, discovery } = data;
+  const { model, label, town, related, sameCat, wheel, beyond, transit, showHero, coverPhoto, discovery } = data;
   const { page, hero, hub, quickAnswer, facts } = model;
   const answer = firstWords(quickAnswer, 70);
   const isTezpurRoute = page.slug === GUWAHATI_TEZPUR.slug;
@@ -83,7 +82,7 @@ export default function ProgrammaticV2() {
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label, to: hub }, { label: page.h1 }]} />
       <article>
         <header className={`${PAD} grid items-end gap-8 py-8 lg:grid-cols-12 lg:py-12`}>
-          <div className={`flex flex-col gap-4 lg:col-span-7`}>
+          <div className={`flex flex-col gap-4 ${coverPhoto ? 'lg:col-span-7' : 'lg:col-span-12'}`}>
             <div className="xt-eyebrow text-[14px]">{label} · Updated {updated}</div>
             <h1 className="xt-display m-0 text-[44px] leading-[0.92] sm:text-[68px]">{tm(page.h1)}</h1>
             {/* Answer first: a short paragraph right under the H1 that answer engines can quote. */}
@@ -93,7 +92,7 @@ export default function ProgrammaticV2() {
               <WaAnchor href={waLink(`Hi XTSY! I'm looking at: ${page.h1}`)} className="xt-btn flex h-11 items-center rounded-full border-[1.5px] border-xt-ink px-5 text-[14px] font-extrabold text-xt-ink hover:text-xt-ink">Ask on WhatsApp</WaAnchor>
             </div>
           </div>
-          <PaintedCover photo={painted} scene={cover} sizes={GUIDE_COVER_SIZES} className="aspect-[4/3] rounded-[28px]" figureClassName="lg:col-span-5" />
+          <CoverPhoto photo={coverPhoto} sizes={GUIDE_COVER_SIZES} className="aspect-[4/3] rounded-[28px]" figureClassName="lg:col-span-5" />
         </header>
 
         {transit && <div className={`${PAD} pb-6`}><QuickFactsBar t={transit} /></div>}
@@ -140,8 +139,8 @@ export default function ProgrammaticV2() {
               </section>
             ))}
 
-            {/* The real, credited photo of what the page is about: the cover above is a painting. */}
-            {showHero && (
+            {/* The page's own photo, when its cover shows a different one. */}
+            {showHero && !(coverPhoto && hero.src.includes(`/${coverPhoto}-`)) && (
               <figure className="m-0 flex flex-col gap-1.5">
                 <div className="overflow-hidden rounded-[20px] bg-xt-slate">
                   <picture>

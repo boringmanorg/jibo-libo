@@ -4,8 +4,8 @@
  * schema, FAQs, booking CTAs and analytics as before.
  */
 import { tm } from '@/lib/tm';
-import { PaintedCover } from '@/components/v2/PaintedCover';
-import { coverKey } from '@/data/paintedCovers';
+import { CoverPhoto } from '@/components/v2/CoverPhoto';
+import { coverKey } from '@/data/photoLibrary';
 import type { ReactNode } from 'react';
 import { DESTINATION_NEWS_FAQS } from '@/data/timelyUpdates';
 import { Helmet } from '@/lib/seo/helmet';
@@ -23,7 +23,6 @@ import { destinationPath, getCitySlugForDestination, getCityBySlug } from '@/dat
 import { inr, lowestDormPrice } from '@/components/v2/pricing';
 import { PageShell, Breadcrumbs, PAD } from '@/components/v2/blocks';
 import { COVER_SIZES } from '@/components/v2/RouteHeroCard';
-import { placeScene, sceneIsStandIn } from '@/data/placeScenes';
 import { DestinationCardPhoto } from '@/components/v2/TravelCardPhoto';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
@@ -68,11 +67,11 @@ export default function DestinationV2() {
   if ((slug && GONE_SLUGS.has(slug)) || runtimeStatus === 410) return <NotFound statusCode={410} />;
   if (!destination) return <NotFound />;
   const quick = quickFactsFor(destination);
-  const cover = placeScene(destination.slug);
-
+  
   const images = getDestinationImages(destination.slug, 6);
   // Regional stand-ins ("not a photograph of the named attraction") are not shown (owner, 4 Dec 2026).
   const realImages = images.filter((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt));
+  const cover = coverKey(destinationPath(destination.slug), realImages[0]?.src);
   const nearby = destination.nearbyAttractions.map((name) => meghalayaDestinations.find((d) => d.name === name)).filter(Boolean) as MeghalayaDestination[];
   const showShillongHostelLink = SHILLONG_HOSTEL_LINK_SLUGS.has(destination.slug);
 
@@ -233,7 +232,7 @@ export default function DestinationV2() {
             </div>
             {cover && (
               <div className="lg:col-span-5">
-                <PaintedCover photo={coverKey(destinationPath(destination.slug), realImages[0]?.src)} scene={cover} sceneDecorative={sceneIsStandIn(destination.slug)} sizes={COVER_SIZES} className="aspect-[520/420] rounded-[28px]" figureClassName="xt-in xt-d2" captionColor="text-[#C8D6CC]" />
+                <CoverPhoto photo={cover} sizes={COVER_SIZES} className="aspect-[520/420] rounded-[28px]" figureClassName="xt-in xt-d2" captionColor="text-[#C8D6CC]" />
               </div>
             )}
           </div>

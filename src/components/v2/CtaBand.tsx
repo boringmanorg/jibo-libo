@@ -2,7 +2,6 @@ import { tm } from '@/lib/tm';
 import { WaAnchor } from '@/components/WaAnchor';
 import { Link } from '@/lib/router-compat';
 import { WHATSAPP_DISPLAY, waLink } from './primitives';
-import { SceneArt } from './SceneArt';
 import { BOOKING_URL } from '@/data/booking';
 
 export default function CtaBand({
@@ -34,7 +33,7 @@ export default function CtaBand({
           </Link>
         </div>
         </div>
-        <SceneArt afterLoad decorative name="groups" position="42% 80%" className="aspect-[16/10] max-lg:order-first lg:aspect-auto lg:min-h-[400px]" sizes="(max-width: 1023px) 92vw, 44vw" />
+        <img src="/img/spot/night.svg" alt="" aria-hidden="true" width={640} height={380} loading="lazy" decoding="async" className="h-auto w-full self-end max-lg:order-first max-lg:pt-6" />
       </div>
     </section>
   );

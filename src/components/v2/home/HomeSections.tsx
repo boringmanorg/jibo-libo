@@ -1,7 +1,7 @@
 /**
  * Homepage sections below the hero (v2). All prices come from the booking
  * engine / package catalogue. Stays, rooms and TAB Bistro show original photos;
- * the other cards are animated, in their own part of the page (owner, 1 Jan 2027).
+ * places and tours show real photos too, in their own part of the page (owner, 1 Jan 2027).
  */
 import { tm } from '@/lib/tm';
 import { ShnonpedengStayCard } from '../ShnonpedengStayCard';
@@ -12,7 +12,7 @@ import { Link } from '@/lib/router-compat';
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { SIGNATURE_PACKAGES, formatPackagePrice } from '@/data/signaturePackages';
-import { IMG, first } from '@/data/v2Images';
+import { COVERS, IMG, first } from '@/data/v2Images';
 import { LiveDot, Marquee, Photo, SectionHead } from '../primitives';
 import { inr, lowestDormPrice, roomPrice } from '../pricing';
 import { isSoldOut } from '@/data/publicRates';
@@ -20,8 +20,8 @@ import { SoldOutTag } from '../SoldOutTag';
 import { TOUR_CATALOGUE_TOTAL } from '@/data/tourCatalogueCount';
 import { BOOKING_URL } from '@/data/booking';
 import { BISTRO_BREAKFAST, BISTRO_EVENING, BISTRO_HOURS_SHORT } from '@/data/tabBistroHours';
-import { PhotoRow, type PhotoKind } from '../PhotoRow';
-import { SceneArt, type SceneName } from '../SceneArt';
+import { PhotoRow } from '../PhotoRow';
+import { Spot, type SpotName } from '../Spot';
 
 const PAD = 'px-4 sm:px-8 lg:px-14';
 
@@ -52,17 +52,21 @@ export function StatsStrip() {
   );
 }
 
-/** Opens each half of the homepage: original photos first, animated pictures after (owner, 1 Jan 2027: never side by side). */
-export function PartHeading({ kind }: { kind: PhotoKind }) {
-  const original = kind === 'original';
+/** Opens each half of the homepage: where to stay and eat, then places and trips. */
+export function PartHeading({ kind }: { kind: 'stay' | 'explore' }) {
+  const stay = kind === 'stay';
+  const spots: SpotName[] = stay ? ['bed', 'bonfire', 'dish'] : ['hills', 'map', 'backpack'];
   return (
-    <section aria-labelledby={`part-${kind}`} className={`${PAD} flex flex-col gap-3 pb-10 pt-16 lg:pt-20`}>
-      <h2 id={`part-${kind}`} className="xt-display m-0 text-[52px] leading-[0.92] sm:text-[84px]">{original ? 'Stay and eat with us' : 'Explore the Northeast'}</h2>
-      <p className="m-0 max-w-[640px] text-[16px] leading-relaxed text-xt-mute sm:text-[18px]">
-        {original
-          ? <>Every picture in this part is an original photo of our rooms, stays and restaurant. <Link to="/gallery" className="font-extrabold text-xt-crimson underline underline-offset-4">Open the photo gallery</Link></>
-          : 'Every picture in this part is animated. Under each one, a tap opens the real photos.'}
-      </p>
+    <section aria-labelledby={`part-${kind}`} className={`${PAD} flex flex-col gap-6 pb-10 pt-16 lg:flex-row lg:items-end lg:justify-between lg:pt-20`}>
+      <div className="flex flex-col gap-3">
+        <h2 id={`part-${kind}`} className="xt-display m-0 text-[52px] leading-[0.92] sm:text-[84px]">{stay ? 'Stay and eat with us' : 'Explore the Northeast'}</h2>
+        <p className="m-0 max-w-[640px] text-[16px] leading-relaxed text-xt-mute sm:text-[18px]">
+          {stay
+            ? <>Real photos of our rooms, stays and restaurant. <Link to="/gallery" className="font-extrabold text-xt-crimson underline underline-offset-4">Open the photo gallery</Link></>
+            : 'Real photos of the places on our trips. Tap one to see more of it.'}
+        </p>
+      </div>
+      <div className="flex gap-3 sm:gap-5">{spots.map((n) => <Spot key={n} name={n} size={104} className="h-[72px] w-[72px] sm:h-[104px] sm:w-[104px]" />)}</div>
     </section>
   );
 }
@@ -77,12 +81,12 @@ export function PromiseMarquee() {
 }
 
 const TRENDING = [
-  { n: 'Nohkalikai Falls', r: 'Cherrapunji', art: 'falls' as SceneName, to: '/destinations/meghalaya/cherrapunji/nohkalikai-falls' },
-  { n: 'Dawki, Umngot River', r: 'East Khasi Hills', art: 'dawki' as SceneName, to: '/destinations/meghalaya/dawki/dawki-umngot-river' },
-  { n: 'Double Decker Root Bridge', r: 'Nongriat', art: 'bridge' as SceneName, to: '/destinations/meghalaya/cherrapunji/double-decker-living-root-bridge' },
-  { n: 'Laitlum Canyons', r: 'Near Shillong', art: 'laitlum' as SceneName, to: '/destinations/meghalaya/shillong/laitlum-canyons' },
-  { n: 'Umiam Lake', r: 'Near Shillong', art: 'umiam' as SceneName, to: '/destinations/meghalaya/shillong/umiam-lake' },
-  { n: 'Krang Suri Falls', r: 'Jaintia Hills', art: 'krang' as SceneName, to: '/destinations/meghalaya/jowai/krang-suri-falls' },
+  { n: 'Nohkalikai Falls', r: 'Cherrapunji', img: '/img/pl/vx-nohkalikai-1280.webp', alt: 'Nohkalikai Falls, Cherrapunji', to: '/destinations/meghalaya/cherrapunji/nohkalikai-falls' },
+  { n: 'Dawki, Umngot River', r: 'East Khasi Hills', img: '/img/pl/vx-dawki-1280.webp', alt: 'Umngot River at Dawki', to: '/destinations/meghalaya/dawki/dawki-umngot-river' },
+  { n: 'Double Decker Root Bridge', r: 'Nongriat', img: '/img/pl/vx-root-bridge-1280.webp', alt: 'Double-decker root bridge, Nongriat', to: '/destinations/meghalaya/cherrapunji/double-decker-living-root-bridge' },
+  { n: 'Laitlum Canyons', r: 'Near Shillong', img: '/img/pl/vx-laitlum-1280.webp', alt: 'Laitlum Canyons', to: '/destinations/meghalaya/shillong/laitlum-canyons' },
+  { n: 'Umiam Lake', r: 'Near Shillong', img: '/img/pl/vx-umiam-1280.webp', alt: 'Umiam Lake', to: '/destinations/meghalaya/shillong/umiam-lake' },
+  { n: 'Krang Suri Falls', r: 'Jaintia Hills', img: '/img/pl/vx-krang-suri-1280.webp', alt: 'Krang Suri Falls', to: '/destinations/meghalaya/jowai/krang-suri-falls' },
 ];
 
 export function Trending() {
@@ -92,8 +96,8 @@ export function Trending() {
       <div className="-mx-4 flex snap-x gap-4 overflow-x-auto px-4 pb-2 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 lg:grid-cols-3">
         {TRENDING.map((t) => (
           <Link key={t.n} to={t.to} className="xt-reveal xt-lift flex w-[76vw] shrink-0 snap-start flex-col gap-1 rounded-[20px] text-xt-paper hover:text-xt-paper sm:w-auto">
-            <SceneArt afterLoad peek={t.to} name={t.art} className="aspect-[4/3] rounded-[20px]" sizes="(max-width: 639px) 76vw, (max-width: 1023px) 46vw, 31vw" />
-            <PhotoRow kind="animated" peek={t.to} light className="mb-1" />
+            <Photo afterLoad peek={t.to} src={t.img} alt={t.alt} tone="pine" className="aspect-[4/3] rounded-[20px]" sizes="(max-width: 639px) 76vw, (max-width: 1023px) 46vw, 31vw" />
+            <PhotoRow peek={t.to} light className="mb-1" />
             <span className="px-1 text-[19px] font-extrabold">{t.n}</span>
             <span className="px-1 text-[15px] text-xt-fog">{t.r}</span>
           </Link>
@@ -121,7 +125,7 @@ export function Stays() {
         {stays.map((s) => (
           <Link key={s.title} to={s.to} className="xt-reveal xt-lift flex flex-col gap-3 rounded-[20px] pb-2 text-xt-ink hover:text-xt-ink">
             <Photo afterLoad peek={s.peek} src={s.img} alt={s.title} tone={s.tone} className="aspect-[314/236] rounded-[20px]" sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 23vw" />
-            <PhotoRow kind="original" peek={s.peek} className="-mt-3" />
+            <PhotoRow peek={s.peek} className="-mt-3" />
             <div className="flex items-baseline justify-between gap-2 px-1">
               <h3 className="m-0 text-[19px] font-extrabold">{tm(s.title)}</h3>
               {s.soldOut ? <SoldOutTag /> : <span className="whitespace-nowrap text-[15px] font-extrabold text-xt-crimson">{s.price}</span>}
@@ -155,12 +159,12 @@ export function CampsiteBanner() {
   );
 }
 
-const STATES: { n: string; blurb: string; to: string; art: SceneName }[] = [
-  { n: 'Meghalaya', blurb: 'XTSY’s home state', to: '/destinations/meghalaya', art: 'wards' },
-  { n: 'Assam', blurb: 'Tours & road trips', to: '/destinations/assam', art: 'assam' },
-  { n: 'Arunachal', blurb: 'Tours & road trips', to: '/destinations/arunachal-pradesh', art: 'tawang' },
-  { n: 'Nagaland', blurb: 'Tours & road trips', to: '/destinations/nagaland', art: 'nagaland' },
-  { n: 'Manipur', blurb: 'Tours & road trips', to: '/destinations/manipur', art: 'manipur' },
+const STATES: { n: string; blurb: string; to: string; img: string; alt: string }[] = [
+  { n: 'Meghalaya', blurb: 'XTSY’s home state', to: '/destinations/meghalaya', img: '/img/pl/vx-seven-sisters-1280.webp', alt: 'Seven Sisters Falls, Meghalaya' },
+  { n: 'Assam', blurb: 'Tours & road trips', to: '/destinations/assam', img: '/img/px/sig-7n-guwahati-shillong-kaziranga-tour-1280.webp', alt: 'One-horned rhino in Kaziranga, Assam' },
+  { n: 'Arunachal', blurb: 'Tours & road trips', to: '/destinations/arunachal-pradesh', img: '/img/pl/vx-tawang-monastery-1280.webp', alt: 'Tawang Monastery, Arunachal Pradesh' },
+  { n: 'Nagaland', blurb: 'Tours & road trips', to: '/destinations/nagaland', img: '/img/px/exp-guwahati-to-kohima-1280.webp', alt: 'Dzukou valley, Nagaland' },
+  { n: 'Manipur', blurb: 'Tours & road trips', to: '/destinations/manipur', img: '/img/pl/town-loktak-1280.webp', alt: 'Loktak Lake, Manipur' },
 ];
 
 export function StateExplorer() {
@@ -170,8 +174,8 @@ export function StateExplorer() {
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-6 lg:gap-6">
         {STATES.map((s, i) => (
           <Link key={s.n} to={s.to} className={`xt-reveal xt-lift flex min-w-0 flex-col overflow-hidden rounded-[20px] bg-white text-xt-ink hover:text-xt-ink ${i === 0 ? 'col-span-2 lg:col-span-3' : i === 1 ? 'lg:col-span-3' : 'lg:col-span-2'}`}>
-            <SceneArt afterLoad peek={s.to} name={s.art} className={i < 2 ? 'aspect-[16/9]' : 'aspect-[4/3]'} position="50% 62%" sizes={i < 2 ? '(max-width: 1023px) 92vw, 46vw' : '(max-width: 1023px) 46vw, 31vw'} />
-            <PhotoRow kind="animated" peek={s.to} className="px-4 sm:px-6" />
+            <Photo afterLoad peek={s.to} src={s.img} alt={s.alt} tone="pine" className={i === 0 ? 'aspect-[16/9]' : i === 1 ? 'aspect-[4/3] lg:aspect-[16/9]' : 'aspect-[4/3]'} position="50% 62%" sizes={i < 2 ? '(max-width: 1023px) 92vw, 46vw' : '(max-width: 1023px) 46vw, 31vw'} />
+            <PhotoRow peek={s.to} className="px-4 sm:px-6" />
             <span className="flex flex-col gap-0.5 p-4 sm:p-6">
               <span className="text-[19px] font-extrabold leading-tight sm:text-[22px]">{s.n}</span>
               <span className="text-[14px] text-xt-mute sm:text-[15px]">{s.blurb}</span>
@@ -184,13 +188,13 @@ export function StateExplorer() {
   );
 }
 
-/** Ways to travel with XTSY, all animated: workation first, pets last (owner, 1 Jan 2027). Rooms are in <Stays>, with original photos. */
+/** Ways to travel with XTSY, workation first, pets last (owner, 1 Jan 2027). Rooms are in <Stays>. */
 export function PrimeRail() {
   const prime = [
-    { t: 'Workation', d: 'Stable business internet, a desk with a view and TAB Bistro downstairs.', price: 'Weekly plans', note: 'ask the desk', art: 'work' as SceneName, to: '/stays/workation' },
-    { t: 'Group Trips', d: 'Whole-dorm stays, colleges, families and company offsites, with transport and TAB Bistro meals.', price: 'Per-person rates', note: 'quote in ~1 hour', art: 'groups' as SceneName, to: '/stays/group-bookings-meghalaya' },
-    { t: 'XTSY Rentals', d: 'Cars and Royal Enfields, booked through trusted rental partners.', price: '₹1,300', note: 'per day onwards', art: 'road' as SceneName, to: '/tours/xtsy-rentals' },
-    { t: 'Pet Friendly Stays', d: 'Cats and birds most welcome; dogs depending on breed and size.', price: 'Ask the desk', note: 'about any extra charges', art: 'pets' as SceneName, to: '/stays/pet-friendly' },
+    { t: 'Workation', d: 'Stable business internet, a desk with a view and TAB Bistro downstairs.', price: 'Weekly plans', note: 'ask the desk', img: COVERS.workation, alt: 'XTSY Travellers Hostel, the base for a workation', to: '/stays/workation' },
+    { t: 'Group Trips', d: 'Whole-dorm stays, colleges, families and company offsites, with transport and TAB Bistro meals.', price: 'Per-person rates', note: 'quote in ~1 hour', img: COVERS.groups, alt: 'The games room at XTSY Travellers Hostel', to: '/stays/group-bookings-meghalaya' },
+    { t: 'XTSY Rentals', d: 'Cars and Royal Enfields, booked through trusted rental partners.', price: '₹1,300', note: 'per day onwards', img: IMG.royalEnfield, alt: 'A Royal Enfield Himalayan', to: '/tours/xtsy-rentals' },
+    { t: 'Pet Friendly Stays', d: 'Cats and birds most welcome; dogs depending on breed and size.', price: 'Ask the desk', note: 'about any extra charges', img: COVERS.pet, alt: 'The terrace at XTSY Travellers Hostel', to: '/stays/pet-friendly' },
   ];
   return (
     <section className="flex flex-col gap-9 overflow-hidden bg-xt-ink py-20 text-xt-paper lg:py-[88px]">
@@ -203,8 +207,8 @@ export function PrimeRail() {
       <div className={`${PAD} grid gap-5 sm:grid-cols-2 lg:grid-cols-4`}>
         {prime.map((p) => (
           <Link key={p.t} to={p.to} className="xt-lift xt-reveal flex flex-col overflow-hidden rounded-3xl bg-[#2B3250] text-xt-paper hover:text-xt-paper">
-            <SceneArt afterLoad peek={p.to} name={p.art} className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 23vw, (min-width: 640px) 46vw, 92vw" />
-            <PhotoRow kind="animated" peek={p.to} light className="px-[22px]" />
+            <Photo afterLoad peek={p.to} src={p.img} alt={p.alt} tone="slate" className="aspect-[16/10] sm:aspect-[4/3]" sizes="(min-width: 1024px) 23vw, (min-width: 640px) 46vw, 92vw" />
+            <PhotoRow peek={p.to} light className="px-[22px]" />
             <div className="flex flex-col gap-2 p-[22px]">
               <span className="text-[21px] font-extrabold">{tm(p.t)}</span>
               <span className="text-[14px] leading-normal text-xt-fog">{p.d}</span>
@@ -223,7 +227,7 @@ export function GlampFeature() {
     <section className={`relative grid items-center gap-12 overflow-hidden bg-xt-night py-16 text-xt-paper lg:py-20 lg:grid-cols-2 lg:gap-16 ${PAD}`}>
       <div className="xt-reveal">
         <Photo afterLoad peek="album:experience" peekTo="/stays/experience-by-xtsy" src={IMG.suite[4] ?? first(IMG.suite)} alt="Experience by XTSY from the terrace, lit in the evening" tone="slate" className="aspect-[632/520] rounded-[28px]" />
-        <PhotoRow kind="original" peek="album:experience" to="/stays/experience-by-xtsy" light />
+        <PhotoRow peek="album:experience" to="/stays/experience-by-xtsy" light />
       </div>
       <div className="xt-reveal flex flex-col gap-5">
         <h2 className="xt-display m-0 text-[60px] leading-[0.92] sm:text-[84px]">Experience by XTSY™</h2>
@@ -261,7 +265,7 @@ export function BistroFeature() {
       </div>
       <div className="xt-reveal">
         <Photo afterLoad peek="album:tab-bistro" peekTo="/tab-bistro" src={first(IMG.bistro)} alt="A table under the lit TAB Bistro sign" sizes="(min-width: 1024px) 45vw, 95vw" className="aspect-[4/3] rounded-[28px]" />
-        <PhotoRow kind="original" peek="album:tab-bistro" to="/tab-bistro" />
+        <PhotoRow peek="album:tab-bistro" to="/tab-bistro" />
         <p className="m-0 mt-4 rounded-2xl bg-[#B3262E] px-5 py-3 text-center text-[15px] font-extrabold text-white">{BISTRO_HOURS_SHORT}</p>
       </div>
     </section>
@@ -272,10 +276,10 @@ export function ToursRow() {
   const picks = ['6n-7d-meghalaya-tour', '4n-5d-shillong-meghalaya-tour', '5n-6d-tawang-tour']
     .map((s) => SIGNATURE_PACKAGES.find((p) => p.slug === s))
     .filter((p): p is (typeof SIGNATURE_PACKAGES)[number] => Boolean(p));
-  const art: Record<string, SceneName> = {
-    '6n-7d-meghalaya-tour': 'laitlum',
-    '4n-5d-shillong-meghalaya-tour': 'dawki',
-    '5n-6d-tawang-tour': 'tawang',
+  const photos: Record<string, { src: string; alt: string }> = {
+    '6n-7d-meghalaya-tour': { src: '/img/px/sig-6n-7d-meghalaya-tour-1280.webp', alt: 'The hills of Mawphanlur, Meghalaya' },
+    '4n-5d-shillong-meghalaya-tour': { src: '/img/px/sig-4n-5d-shillong-meghalaya-tour-1280.webp', alt: 'Boats on a lake in Meghalaya' },
+    '5n-6d-tawang-tour': { src: '/img/px/sig-5n-6d-tawang-tour-1280.webp', alt: 'Snowy mountains in Tawang' },
   };
   return (
     <section className={`${PAD} flex flex-col gap-10 bg-xt-cream py-20 lg:py-24`}>
@@ -283,8 +287,8 @@ export function ToursRow() {
       <div className="grid gap-6 md:grid-cols-3">
         {picks.map((p) => (
           <Link key={p.slug} to={`/tours/${p.slug}`} className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
-            <SceneArt afterLoad peek={`/tours/${p.slug}`} name={art[p.slug] ?? 'journey'} className="aspect-[4/3]" sizes="(max-width: 767px) 92vw, 31vw" />
-            <PhotoRow kind="animated" peek={`/tours/${p.slug}`} className="px-6" />
+            <Photo afterLoad peek={`/tours/${p.slug}`} src={photos[p.slug]?.src} alt={photos[p.slug]?.alt ?? p.title} tone="pine" className="aspect-[4/3]" sizes="(max-width: 767px) 92vw, 31vw" />
+            <PhotoRow peek={`/tours/${p.slug}`} className="px-6" />
             <div className="flex flex-col gap-2.5 p-6">
               <span className="self-start rounded-full bg-xt-sand px-3 py-1.5 text-[13px] font-extrabold">{p.duration}</span>
               <h3 className="m-0 text-[21px] font-extrabold leading-tight">{tm(p.title)}</h3>
@@ -321,7 +325,7 @@ export function TonightDeals() {
             <div className="flex min-w-0 flex-grow flex-col gap-1">
               <span className="text-[17px] font-extrabold">{tm(d.n)}</span>
               <span className="text-[20px] font-extrabold text-xt-crimson">{d.price} <span className="text-[13px] font-semibold text-xt-mute">{d.was}</span></span>
-              <PhotoRow kind="original" peek={d.peek} to={BOOKING_URL} className="justify-start p-0" />
+              <PhotoRow peek={d.peek} to={BOOKING_URL} className="justify-start p-0" />
             </div>
             <Link to={BOOKING_URL} className="xt-btn flex h-[44px] shrink-0 items-center rounded-full bg-xt-crimson px-4 text-[14px] font-extrabold text-white hover:text-white">Book</Link>
           </div>
@@ -338,10 +342,10 @@ export function ExpeditionsBanner() {
         <div className="order-2 flex flex-col items-start justify-center gap-4 p-7 sm:p-12 lg:order-1">
           <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">Ride the Northeast.</h2>
           <span className="text-[16px] leading-relaxed sm:text-[17px]">Motorbike and 4x4 expeditions: Guwahati to Shillong, Tawang via Assam, Kohima via Assam, and the Meghalaya loop through Dawki, Mawlynnong and Cherrapunji. Hotels on the road are included in the tour.</span>
-          <PhotoRow kind="animated" peek="/expeditions/4x4/meghalaya-loop" className="gap-x-4 p-0" />
+          <PhotoRow peek="/expeditions/motorbike/guwahati-to-tawang" className="gap-x-4 p-0" />
           <span className="xt-btn mt-1 inline-flex h-14 items-center rounded-full bg-xt-crimson px-7 text-[16px] font-extrabold text-white">See the routes</span>
         </div>
-        <SceneArt afterLoad peek="/expeditions/4x4/meghalaya-loop" name="road" className="order-1 aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[460px]" position="50% 90%" sizes="(max-width: 1023px) 92vw, 52vw" />
+        <Photo afterLoad peek="/expeditions/motorbike/guwahati-to-tawang" src="/img/px/exp-guwahati-to-tawang-1280.webp" alt="A snowy mountain road in Tawang, Arunachal Pradesh" tone="night" className="order-1 aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[460px]" position="50% 90%" sizes="(max-width: 1023px) 92vw, 52vw" />
       </Link>
     </section>
   );
