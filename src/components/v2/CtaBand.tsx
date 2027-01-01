@@ -17,7 +17,7 @@ export default function CtaBand({
   bookLabel?: string;
 }) {
   return (
-    <section className="xt px-4 pb-16 pt-10 sm:px-8 lg:px-16">
+    <section className="xt px-4 pb-16 pt-10 sm:px-8 lg:px-14">
       <div className="xt-reveal grid overflow-hidden rounded-[28px] bg-xt-crimson text-white lg:grid-cols-[1.15fr_1fr]">
         <div className="flex flex-col justify-center gap-7 px-6 py-10 sm:px-12 lg:py-14">
         <div className="flex max-w-[620px] flex-col gap-3.5">

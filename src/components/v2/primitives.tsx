@@ -173,7 +173,6 @@ export function Photo({
         />
         </picture>
       )}
-      {peek && <span aria-hidden="true" className="xt-real" />}
       {children}
     </div>
   );

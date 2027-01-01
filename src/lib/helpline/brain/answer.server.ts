@@ -5,6 +5,7 @@
  * pages (memory.server.ts). It only ever says what the site says; if the site has no answer, the guest gets the
  * Help desk. Never type a price or policy here that already has a module.
  */
+import { isSoldOut } from '@/data/publicRates';
 import { BRAND, GOOGLE_RATING, PROPERTY_ADDRESS } from '@/data/brandFacts';
 import { BOOKING_URL } from '@/data/booking';
 import { STAY_TIMES_TEXT, BOOKING_POLICY_TEXT, HOSTEL_POLICIES, HOUSE_RULES_TEXT, XTSY_STAYS_TEXT } from '@/data/hostelPolicies';
@@ -87,7 +88,7 @@ const BOOK = { label: 'See dates and book', to: BOOKING_URL };
 const giveUp = (): HelplineReply => say(DESK_MESSAGE, { desk: true, next: ['What are the room prices?', 'Show me Meghalaya tours', 'How do I reach XTSY?'] });
 
 const roomCard = (r: Room): HelplineCard => ({
-  title: r.name, note: r.about, price: inr(roomRate(r)), unit: r.beds ? 'a bed a night' : 'a night', to: r.id === 'xtsy-270' ? SUITE : HOSTEL,
+  title: r.name, note: isSoldOut(r.id) ? `Currently sold out. ${r.about}` : r.about, price: inr(roomRate(r)), unit: r.beds ? 'a bed a night' : 'a night', to: r.id === 'xtsy-270' ? SUITE : HOSTEL,
 });
 const room = (id: string) => ROOMS.find((r) => r.id === id)!;
 
@@ -139,7 +140,7 @@ function stay(f: Frame): HelplineReply {
   const cards = (within.length ? within : pick).map(roomCard);
   if (/\bcheap|\blowest\b/.test(f.text) && cards.length) return say(`The lowest price at the hostel is ${cards[0].price} ${cards[0].unit}, for the ${cards[0].title}.${cards[1] ? ` The lowest private room is the ${cards[1].title} at ${cards[1].price}.` : ''} ${RATE_BASIS_LONG}`, { cards, link: BOOK, next: ['Cost for 2 people for 3 nights?', 'What is the cancellation policy?'] });
   const women = f.rooms.length === 1 && f.rooms[0].id === '4-bed-female-only-dorm';
-  return say(`${women ? 'Yes, there is a dorm for women only, with female staff on call.' : f.rooms.length === 1 ? `Here is the ${f.rooms[0].name}.` : 'These are the prices at XTSY Travellers Hostel, New Shillong Township.'} ${RATE_BASIS_LONG}`, {
+  return say(`${women && isSoldOut('4-bed-female-only-dorm') ? 'There is a dorm for women only, with female staff on call, but it is currently sold out.' : women ? 'Yes, there is a dorm for women only, with female staff on call.' : f.rooms.length === 1 ? `Here is the ${f.rooms[0].name}.` : 'These are the prices at XTSY Travellers Hostel, New Shillong Township.'} ${RATE_BASIS_LONG}`, {
     cards, link: BOOK, next: ['Cost for 2 people for 3 nights?', 'What is the cancellation policy?', 'Where is the hostel?'],
   });
 }

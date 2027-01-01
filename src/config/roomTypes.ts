@@ -62,8 +62,8 @@ export interface RoomTypeConfig {
 
 export const ROOM_IMAGES: Record<string, string[]> = {
   'xtsy-270': cdnMany([
-    'xtsy-270/XTSY270.JPG',
     'xtsy-270/XTSY270 6.JPG',
+    'xtsy-270/XTSY270.JPG',
     'xtsy-270/XTSY270 2.JPG',
     'xtsy-270/XTSY270 3.JPG',
     'xtsy-270/XTSY270 4.JPG',
@@ -71,8 +71,8 @@ export const ROOM_IMAGES: Record<string, string[]> = {
     'xtsy-270/XTSY270 7.JPG',
   ]),
   '4-bed-female-only-dorm': cdnMany([
-    'xtsy/4 Bed Female Dormitory.jpg',
     'xtsy/4 Bed Female Dormitory 2.jpg',
+    'xtsy/4 Bed Female Dormitory.jpg',
     'xtsy/4 Bed Female Dormitory 3.jpg',
     'xtsy/4 Bed Female Dormitory 7.JPG',
     'xtsy/4 Bed Female Dormitory 6.JPG',
@@ -89,9 +89,9 @@ export const ROOM_IMAGES: Record<string, string[]> = {
     'xtsy/4 Bed Mixed Dormitory 7.jpg',
   ]),
   '6-bed-mixed-dorm': cdnMany([
+    'xtsy/6 Bed Mixed Dormitory 2.JPG',
     'xtsy/6 Bed Mixed Dormitory 1.JPG',
     'xtsy/6 Bed Mixed Dormitory 3.jpg',
-    'xtsy/6 Bed Mixed Dormitory 2.JPG',
     'xtsy/6 Bed Mixed Dormitory 4.jpg',
     'xtsy/6 Bed Mixed Dormitory 7.jpg',
     'xtsy/6 Bed Mixed Dormitory 6.JPG',
@@ -110,9 +110,9 @@ export const ROOM_IMAGES: Record<string, string[]> = {
   get 'triple-room'() { return ROOM_IMAGES['king-double-room']; },
   get '6-bed-standard-dorm'() { return ROOM_IMAGES['6-bed-mixed-dorm']; },
   '8-bed-mixed-dorm': cdnMany([
+    'xtsy/6 Bed Mixed Dormitory 1.JPG',
     'xtsy/6 Bed Mixed Dormitory 2.JPG',
     'xtsy/6 Bed Mixed Dormitory 3.jpg',
-    'xtsy/6 Bed Mixed Dormitory 1.JPG',
     'xtsy/6 Bed Mixed Dormitory 7.jpg',
     'xtsy/6 Bed Mixed Dormitory 5.JPG',
     'xtsy/6 Bed Mixed Dormitory 8.jpg',
@@ -220,7 +220,7 @@ export const ROOM_TYPES: Record<string, RoomTypeConfig> = {
     isBookable: true,
     basePrice: publicRate('4-bed-female-only-dorm'),
     displayOrder: 20,
-    tags: ['preferred_by_female'],
+    tags: ['preferred_by_female', 'sold_out'],
     image: ROOM_IMAGES['4-bed-female-only-dorm'][0],
     images: ROOM_IMAGES['4-bed-female-only-dorm'],
   },

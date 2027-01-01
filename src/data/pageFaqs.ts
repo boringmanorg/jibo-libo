@@ -29,11 +29,11 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'Is it worth visiting Meghalaya during the monsoon?', a: 'Yes, if waterfalls are your reason for coming. June to September is when Nohkalikai, Seven Sisters and Wei Sawdong are at their most powerful, and the hills are greenest. Expect rain most days, leeches on forest trails, and mist that can hide viewpoints by midday. Roads to Sohra and Dawki stay open, but plan loose days.' },
     { q: 'When is the Umngot River at Dawki clearest?', a: 'November to April. After the monsoon silt settles, the water turns glass-clear and boats appear to float. During and just after heavy rain the river runs brown and boating can be suspended.' },
     { q: 'What is the weather like in Shillong through the year?', a: 'Shillong sits at about 1,500 m, so it is mild year-round: roughly 15-24\\u00b0C in summer and 4-15\\u00b0C in winter, with cold nights from December to February. Carry a jacket in every season and a rain layer from May to September.' },
-    { q: 'Which months are cheapest to travel in Meghalaya?', a: 'June to September, the monsoon, is the low season, and stays and cabs are at their cheapest. At XTSY, dorm beds start at ₹450 a night all year, with a women-only dorm at ₹650 and the King Room at ₹2,600.' },
+    { q: 'Which months are cheapest to travel in Meghalaya?', a: 'June to September, the monsoon, is the low season, and stays and cabs are at their cheapest. At XTSY, dorm beds start at ₹450 a night all year, with a women-only dorm (currently sold out) at ₹650 and the King Room at ₹2,600.' },
     { q: 'How many days do you need for Meghalaya?', a: 'Five days covers Shillong, Sohra and Dawki comfortably. Seven days adds the Double Decker root-bridge trek and the Jaintia Hills without rushing.' },
   ],
   '/tours/budget-trip-to-meghalaya': [
-    { q: 'What is the best-value place to stay in Shillong?', a: 'At XTSY Travellers Hostel, an 8-bed dorm bed costs ₹450 a night and a 6-bed dorm ₹550. A 4-bed women-only dorm is ₹650.' },
+    { q: 'What is the best-value place to stay in Shillong?', a: 'At XTSY Travellers Hostel, an 8-bed dorm bed costs ₹450 a night and a 6-bed dorm ₹550. A 4-bed women-only dorm (currently sold out) is ₹650.' },
     { q: 'How can I save on transport?', a: 'Use shared taxis between Guwahati and Shillong and for the main routes, travel in a group to split a cab for day trips, and plan Sohra and Dawki on separate days to avoid long return drives.' },
     { q: 'Is it cheaper to book the hostel direct?', a: 'Yes. Booking sites add their commission to the price you see; booking on xtsy.one gives you the base rate.' },
     { q: 'Do you run group trips?', a: TOUR_OPTIONS },

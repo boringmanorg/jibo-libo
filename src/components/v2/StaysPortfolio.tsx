@@ -33,7 +33,7 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
           <h3 className="xt-display m-0 text-[40px] leading-none sm:text-[52px]">XTSY™ Travellers Hostel</h3>
           <p className="m-0 text-[16px] leading-relaxed text-xt-fog">Mawdiangdiang Road, New Shillong Township, in the pines near IIM and NIFT Shillong. Rated 4.7★ from 267 Google reviews.</p>
           <ul className="m-0 flex list-none flex-col gap-2 p-0 text-[15px]">
-            <li>Dorm beds from {inr(lowestDormPrice())}, including a 4-bed female deluxe dorm</li>
+            <li>Dorm beds from {inr(lowestDormPrice())}, including a 4-bed female deluxe dorm (currently sold out)</li>
             <li>King and Triple Rooms with Mountain View from {inr(roomPrice('king-double-room').now)}</li>
             <li>Experience by XTSY, the glass suite, {inr(suite.now)} a night</li>
             <li>TAB Bistro on site, a bonfire every night, pets welcome</li>

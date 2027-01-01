@@ -11,6 +11,10 @@ import { cn } from '@/lib/utils';
 import { pageScene } from '@/data/tourScenes';
 import { Photo, PhotoCaption } from './primitives';
 import { PaintedCover } from './PaintedCover';
+import { PhotoRow } from './PhotoRow';
+import { RealPhotosButton } from './RealPhotosButton';
+import { albumFor } from '@/data/realPhotoPaths';
+import { SOHRA_COVER } from '@/data/cherrapunjiHomestay';
 import { coverKey } from '@/data/paintedCovers';
 
 export const COVER_SIZES = '(max-width: 768px) 100vw, 45vw';
@@ -39,6 +43,16 @@ export function PageCover({ className, figureClassName, captionColor }: { classN
   const pathname = useLocation({ select: (l) => l.pathname });
   const scene = pageScene(pathname);
   if (!scene) return null;
+  // House of XTSY, Sohra opens with its own room, not a waterfall (owner, 1 Jan 2027: original photos for every stay).
+  if (albumFor(pathname) === 'sohra') {
+    const room = SOHRA_COVER;
+    return (
+      <figure className={cn('m-0 flex flex-col gap-1.5', figureClassName)}>
+        <Photo src={room.src} alt={room.alt} eager sizes={COVER_SIZES} className={cn('aspect-[628/520] w-full rounded-[28px]', className)} />
+        <span className="flex flex-wrap items-center justify-between gap-2 pt-1.5"><PhotoRow kind="original" className="p-0" /><RealPhotosButton /></span>
+      </figure>
+    );
+  }
   return <PaintedCover photo={coverKey(pathname, routeHero(pathname)?.src)} scene={scene} sizes={COVER_SIZES} className={cn('aspect-[628/520] w-full rounded-[28px]', className)} figureClassName={figureClassName} captionColor={captionColor} />;
 }
 

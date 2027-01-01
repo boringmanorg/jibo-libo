@@ -1,3 +1,4 @@
+import { PhotoRow } from '@/components/v2/PhotoRow';
 import { WaAnchor } from '@/components/WaAnchor';
 import { RouteHeroCard } from '@/components/v2/RouteHeroCard';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
@@ -41,6 +42,7 @@ function TourCard({ to, title, duration, badge, text, price, scene, enquire }: {
       <Link to={to} aria-label={title}>
         <SceneArt name={scene} peek={to} decorative className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw" />
       </Link>
+      <PhotoRow kind="animated" peek={to} to={to} className="px-6" />
       <div className="flex flex-grow flex-col gap-2.5 p-6">
         <div className="flex flex-wrap gap-1.5">
           <span className="rounded-full bg-xt-sand px-3 py-1.5 text-[13px] font-extrabold">{duration}</span>

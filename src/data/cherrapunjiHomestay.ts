@@ -95,3 +95,6 @@ export const SOHRA_FAQS = [
   { q: 'Is smoking allowed?', a: 'Yes, smoking is allowed at the house.' },
   { q: 'What is the cancellation policy?', a: 'A 50% advance confirms the booking, and the advance is non-refundable.' },
 ];
+
+/** The house's cover and card photo. */
+export const SOHRA_COVER = CHERRAPUNJI_HOMESTAY.photos[1];

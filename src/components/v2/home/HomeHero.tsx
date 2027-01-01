@@ -1,15 +1,17 @@
 /**
- * Homepage hero (v2): the hostel's painted front with one booking button (ZimmerStack, owner 3 Dec
- * 2026: no date search on the homepage) and the pet-friendly promo.
+ * Homepage hero (v2): the original photo of the hostel's front with one booking button (ZimmerStack, owner 3 Dec 
+ * 2026: no date search on the homepage).
  */
-import { Camera } from 'lucide-react';
-import { REAL_PHOTOS_STYLE } from '@/components/v2/RealPhotosButton';
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
 import { LISTING_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
 import { useComponentTracking } from '@/hooks/useComponentTracking';
 import { BOOKING_URL } from '@/data/booking';
-import { WIDE_PAINTED, paintedAvifSet } from '@/data/paintedCovers';
+import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
+import { HERO_IMAGE, HERO_SIZES } from '@/data/v2Images';
+
+const photo = responsiveImage(HERO_IMAGE.src);
+const avif = photo?.avifSrcSet ?? avifSrcSet(photo?.srcSet);
 
 function PeekingCat() {
   return (
@@ -35,33 +37,33 @@ export default function HomeHero() {
   const { trackCTA } = useComponentTracking({ section: 'hero_v2' });
   return (
     <>
-      {/* The hostel's real front, painted from our own photo: bamboo tunnel on the left, hut with the lit XTSY sign on the
-          right (owner, 31 Dec 2026). Wide screens put the text in the mist beside it, so nothing covers the entrance. */}
-      <section className="relative isolate overflow-hidden bg-[#D5DEDF] text-xt-ink xl:aspect-[1600/716] xl:max-h-[900px] xl:w-full">
-        <div className="px-5 pb-9 pt-10 sm:px-8 sm:pt-14 lg:px-14">
-          <div className="xl:max-w-[calc(39vw-56px)]">
-            <p className="m-0 mb-3 text-[15px] font-bold sm:text-[16px]">Best hostel in Shillong, New Shillong Township</p>
-            <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] xl:text-[min(5.4vw,104px)]">XTSY™ Travellers Hostel</h1>
-            <p className="m-0 mt-4 max-w-[540px] text-[17px] xl:max-w-[calc(32vw-56px)] font-semibold leading-normal sm:text-[19px]">Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Experience by XTSY ₹5,400 a night.</p>
-            <div className="mt-5 flex flex-wrap gap-3">
-              <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
-              <Link to="/tours" className="xt-btn flex h-14 items-center bg-white px-7 text-[16px] font-extrabold text-xt-ink hover:text-xt-ink">Explore Northeast India</Link>
-            </div>
+      {/* The original photo of the hostel's front, untouched and uncovered, with the words beside it (owner, 1 Jan 2027). */}
+      <section className="grid bg-[#D5DEDF] text-xt-ink lg:grid-cols-[minmax(0,40fr)_minmax(0,60fr)]">
+        <div className="flex flex-col justify-center px-5 py-10 sm:px-8 sm:py-14 lg:py-10 lg:pl-14 lg:pr-8">
+          <p className="m-0 mb-3 text-[15px] font-bold sm:text-[16px]">Best hostel in Shillong, New Shillong Township</p>
+          <h1 className="xt-display m-0 text-[64px] leading-[0.9] sm:text-[96px] lg:text-[clamp(56px,5.4vw,104px)]">XTSY™ Travellers Hostel</h1>
+          <p className="m-0 mt-4 max-w-[540px] text-[17px] font-semibold leading-normal sm:text-[19px]">Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Experience by XTSY ₹5,400 a night.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <a href={BOOKING_URL} onClick={() => trackCTA('book_now', { to: 'zimmerstack' })} className="xt-btn flex h-14 items-center bg-xt-crimson px-7 text-[16px] font-extrabold text-white hover:text-white">Book now</a>
+            <Link to="/gallery" className="xt-btn flex h-14 items-center bg-white px-7 text-[16px] font-extrabold text-xt-ink hover:text-xt-ink">See real photos</Link>
           </div>
         </div>
-        {/* The picture stays sharp from edge to edge: the words sit on its own fog, with no fade or tint. */}
-        <picture className="block xl:absolute xl:inset-0 xl:-z-10">
-          <source media="(min-width: 768px)" type="image/avif" srcSet={paintedAvifSet('hostel-pano', WIDE_PAINTED['hostel-pano'][1])} sizes="100vw" />
-          <source media="(min-width: 768px)" srcSet="/img/cover/hostel-pano-1600.webp" />
-          <source type="image/avif" srcSet={paintedAvifSet('hostel-wide', WIDE_PAINTED['hostel-wide'][1])} sizes="100vw" />
-          <img src="/img/cover/hostel-wide-1280.webp" width={1280} height={975} alt={WIDE_PAINTED['hostel-wide'][4]} fetchPriority="high" className="block aspect-[4/3] h-auto w-full object-cover object-bottom md:aspect-[1600/716] xl:aspect-auto xl:h-full" />
+        <picture className="block">
+          {avif && <source type="image/avif" srcSet={avif} sizes={HERO_SIZES} />}
+          <img src={photo?.src ?? HERO_IMAGE.src} srcSet={photo?.srcSet} sizes={HERO_SIZES} width={1280} height={720} alt={HERO_IMAGE.alt} fetchPriority="high" className="block aspect-[16/9] h-full w-full object-cover lg:min-h-[480px]" />
         </picture>
-        <Link to="/gallery" className={`absolute bottom-3 right-3 z-10 xl:bottom-5 xl:right-[250px] ${REAL_PHOTOS_STYLE}`}><Camera aria-hidden="true" className="h-4 w-4" />See real photos</Link>
       </section>
       <div className="flex justify-center bg-white px-5 py-4 sm:px-8 lg:px-14">
         <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Find us on" className="gap-x-3 text-xt-ink" />
       </div>
-      <section className="bg-xt-sand px-5 py-12 sm:px-8 lg:px-14">
+    </>
+  );
+}
+
+/** Further down the homepage, after the other ways to stay (owner, 1 Jan 2027). */
+export function PetBand() {
+  return (
+    <section className="bg-xt-sand px-5 py-12 sm:px-8 lg:px-14">
         <Link to="/stays/pet-friendly" className="xt-lift relative mx-auto flex max-w-3xl flex-col gap-2 overflow-hidden rounded-[20px] bg-white py-5 pl-[22px] pr-[140px] text-xt-ink hover:text-xt-ink">
           <span className="text-[14px] font-bold text-xt-crimson">India’s first pet-friendly travellers hostel</span>
           <span className="xt-display text-[28px] leading-none">Cats &amp; birds most welcome</span>
@@ -70,6 +72,5 @@ export default function HomeHero() {
           <PeekingCat />
         </Link>
       </section>
-    </>
   );
 }

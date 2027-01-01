@@ -29,7 +29,7 @@ export default function HelplineLauncher() {
           type="button"
           aria-haspopup="dialog"
           onClick={() => setOpen(true)}
-          className="fixed max-md:bottom-[max(148px,calc(var(--consent-height,0px)+16px))] right-4 z-40 flex h-12 items-center gap-2 rounded-full bg-xt-crimson px-4 text-[14px] font-bold text-white shadow-lg transition-colors duration-200 hover:bg-xt-crimson-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-xt-crimson md:bottom-[max(92px,calc(var(--consent-height,0px)+16px))] xl:bottom-[max(28px,calc(var(--consent-height,0px)+16px))] xl:right-[84px]"
+          className="fixed max-md:bottom-[max(148px,calc(var(--consent-height,0px)+16px))] right-4 z-40 flex h-12 items-center gap-2 rounded-full bg-xt-crimson px-4 text-[14px] font-bold text-white shadow-lg transition-colors duration-200 hover:bg-xt-crimson-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-xt-crimson md:bottom-[max(28px,calc(var(--consent-height,0px)+16px))] md:right-[84px]"
         >
           <Sparkles className="h-4 w-4" aria-hidden="true" />
           <span aria-hidden="true">Ask XTSY™ AI</span>

@@ -179,6 +179,8 @@ export function paintedOriginal(key: string): string {
   const [dir, width] = PAINTED[key][0].split('/');
   return `/img/${dir}/${key}-${width}.webp`;
 }
+/** Covers made from XTSY's own stays, rooms and restaurant show the original photo, not the painting (owner, 1 Jan 2027). */
+export const showsOriginal = (key: string): boolean => /^(xtsy-(270|hostel|property|tab)|shnonpedeng-camp)/.test(key);
 export const paintedAvifSet = (key: string, widths: readonly number[] = [480, 736, 960]) => widths.map((w) => `/img/cover/${key}-${w}.avif ${w}w`).join(', ');
 
 /** Full-width paintings: [photo they were made from, AVIF widths, WebP width, height at that width, alt text]. */

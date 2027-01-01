@@ -1,6 +1,7 @@
 /**
  * /expeditions and /expeditions/$type/$route — motorbike & 4x4 route guides (redesign).
  */
+import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
 import { PaintedCover } from '@/components/v2/PaintedCover';
 import { coverKey } from '@/data/paintedCovers';
@@ -24,6 +25,7 @@ function RouteCard({ r, type }: { r: ExpeditionRouteStub; type: ExpeditionType }
   return (
     <Link to={`/expeditions/${type}/${r.slug}`} className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
       <SceneArt name={routeScene(r.slug)} peek={`/expeditions/${type}/${r.slug}`} decorative className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 23vw" />
+      <PhotoRow kind="animated" peek={`/expeditions/${type}/${r.slug}`} className="px-6" />
       <div className="flex flex-col gap-2 p-6">
         <span className="text-[20px] font-extrabold leading-tight">{r.name}</span>
         <span className="text-[14px] text-xt-mute">{r.distanceKm} km · {r.difficulty} · {d?.duration}</span>

@@ -19,7 +19,7 @@ const t12 = (hhmm: string) => { const h = Number(hhmm.slice(0, 2)); return `${h 
 
 const ROWS: [string, string, string][] = [
   ['Location', 'New Shillong Township, in pine forest near NEIGRIHMS, NEIAH and IIM Shillong; 12 km from Police Bazar', 'Pine Villa, Golf Club Lumshyiap, near Golf Links; about 2–3 km from the city centre'],
-  ['Dorms', `6- and 8-bed mixed dorms and a 4-bed women-only dorm; 8-bed dorm from ${inr(publicRate('8-bed-mixed-dorm'))} a night`, '2- to 8-bed dorms, including a women-only dorm'],
+  ['Dorms', `6- and 8-bed mixed dorms and a 4-bed women-only dorm (currently sold out); 8-bed dorm from ${inr(publicRate('8-bed-mixed-dorm'))} a night`, '2- to 8-bed dorms, including a women-only dorm'],
   ['Private rooms', `King and triple rooms with mountain views (king from ${inr(publicRate('king-double-room'))}), and Experience by XTSY, a glass suite`, 'Private rooms'],
   ['Groups', 'Group stays for 4 to 20 or more; whole dorms can be booked', 'Up to 6 per group, per its house rules'],
   ['Pets', 'Cats and birds welcome; dogs depending on breed and size', 'No pets'],

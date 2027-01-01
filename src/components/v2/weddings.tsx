@@ -1,4 +1,5 @@
 /** Shared sections for the destination wedding pages. */
+import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
 import { SceneArt } from './SceneArt';
 import { RealPhotosButton } from './RealPhotosButton';
@@ -19,7 +20,7 @@ export const weddingWa = (place = 'Meghalaya') => waLink(`Hi XTSY! We are planni
 export function WeddingHero({ painting, concept, title, text, children }: { painting: WideName; concept: string; title: string; text: string; children: ReactNode }) {
   return (
     <section className="bg-xt-ink text-xt-paper">
-      <div className="relative"><PaintedWide name={painting} position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><RealPhotosButton className="sm:bottom-5 sm:right-8" /></div>
+      <div className="relative"><PaintedWide name={painting} position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><div className="flex items-center justify-between gap-3 px-4 pt-3 sm:px-8 lg:px-14"><PhotoRow kind="animated" className="p-0" /><RealPhotosButton /></div></div>
       <div className={cn(PAD, 'flex flex-col gap-5 py-10 sm:py-14')}>
         <p className="xt-in m-0 text-[18px] font-bold sm:text-[22px]">{concept}</p>
         <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{tm(title)}</h1>
@@ -131,15 +132,16 @@ export function WeddingPrices() {
 export function WeddingBand({ className }: { className?: string }) {
   return (
     <section className={cn(PAD, 'py-10', className)}>
-      <div className="relative isolate overflow-hidden rounded-[28px] bg-[#FBE7CF] text-xt-ink lg:min-h-[640px]">
-        <SceneArt name="wedding" position="78% 100%" sizes="(max-width: 1023px) 92vw, 94vw" className="aspect-[4/3] lg:absolute! lg:inset-0 lg:-z-10 lg:aspect-auto" />
-        <div className="flex flex-col gap-4 p-7 sm:p-12 lg:max-w-[52%]">
-          <h2 className="xt-display m-0 text-[48px] leading-[0.92] sm:text-[80px]">Get married in Meghalaya</h2>
+      <div className="grid overflow-hidden rounded-[28px] bg-[#FBE7CF] text-xt-ink lg:grid-cols-[1fr_1.1fr]">
+        <SceneArt name="wedding" position="78% 100%" sizes="(max-width: 1023px) 92vw, 50vw" className="aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[520px]" />
+        <div className="flex flex-col justify-center gap-4 p-7 sm:p-12">
+          <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">Get married in Meghalaya</h2>
           <p className="m-0 max-w-[520px] text-[17px] font-semibold leading-relaxed sm:text-[19px]">Vows above the clouds at Nongjrong, or by the clear river at Dawki, with a glass suite for the two of you.</p>
           <div className="flex flex-wrap gap-3">
             <Btn to={WEDDING_HUB}>Plan a Meghalaya wedding</Btn>
             {WEDDING_PLACES.map((x) => <Btn key={x.slug} to={x.path} kind="white">{x.concept}</Btn>)}
           </div>
+          <PhotoRow kind="animated" peek="/tours/destination-wedding-meghalaya" to="/tours/destination-wedding-meghalaya" className="justify-start gap-x-4 p-0" />
         </div>
       </div>
     </section>

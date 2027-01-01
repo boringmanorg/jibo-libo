@@ -11,7 +11,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/",
     "title": "Best Hostel in Shillong | XTSY Travellers Hostel, from ₹450",
-    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, women-only dorm, King Room ₹2,600, glass suite ₹5,400 and TAB Bistro on site."
+    "description": "XTSY Travellers Hostel, New Shillong Township: dorms from ₹450, King Room ₹2,600, glass suite ₹5,400 and TAB Bistro on site."
   },
   {
     "path": "/tours/3-day-meghalaya-itinerary",
@@ -46,7 +46,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/best-hostel-in-shillong",
     "title": "Best Hostel in Shillong: XTSY, 4.7★ from 267 Google Reviews",
-    "description": "A pine-forest hostel in New Shillong: mixed and women-only dorms, groups of 20 or more, pets welcome, a bonfire every night and TAB Bistro on site."
+    "description": "A pine-forest hostel in New Shillong: mixed dorms, groups of 20 or more, pets welcome, a bonfire every night and TAB Bistro on site."
   },
   {
     "path": "/guides/best-time-to-visit-meghalaya",
@@ -56,7 +56,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/budget-hostels-shillong",
     "title": "Hostel Beds in Shillong from ₹450 | XTSY",
-    "description": "XTSY dorm beds from ₹450, women-only dorm, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up."
+    "description": "XTSY dorm beds from ₹450, lockers, Wi-Fi and TAB Bistro on site in New Shillong Township. Book direct, no OTA mark-up."
   },
   {
     "path": "/tours/budget-trip-to-meghalaya",
@@ -111,7 +111,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/female-travellers",
     "title": "Solo Female Travellers in Shillong: Safe Stay | XTSY",
-    "description": "Safety guidance for solo female travellers in Meghalaya, plus female-only dorms, a gate locked at night and CCTV-covered common areas at XTSY Shillong."
+    "description": "Safety guidance for solo female travellers in Meghalaya, plus a gate locked at night and CCTV-covered common areas at XTSY Shillong."
   },
   {
     "path": "/stays/group-bookings-meghalaya",
