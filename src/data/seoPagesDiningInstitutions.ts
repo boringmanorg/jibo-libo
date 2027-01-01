@@ -165,11 +165,11 @@ const institutionPage = (i: Institution): SEOPageData => ({
       content:
         `Everything listed here is on the current menu.`,
       listItems: [
-        'Tandoor — chicken tikka, paneer tikka, malai broccoli, naan and kulcha, when the tandoor is open',
-        'Indian — paneer butter masala, kadhai paneer, lababdar, chicken kosha, dal makhani, laccha paratha and jeera rice',
-        'Chinese — paneer, mushroom and chicken chilli, Wings and Drums of Heaven, hakka noodles, fried rice and soups',
-        'XTSY biryani — egg ₹260 or chicken ₹300, each serves one',
-        'South Indian — dosa at breakfast; parotta rolls, parotta with gravy and Chicken 65 in the evening',
+        'Tandoor — chicken tikka, paneer tikka, naan and kulcha, when the tandoor is open',
+        'Indian — paneer butter masala, kadhai paneer, matar paneer, chicken butter masala, chicken kosha, dal makhani, laccha paratha and jeera rice',
+        'Chinese — paneer chilli, hot schezwan paneer, burned garlic paneer, chicken chilli, Wings and Drums of Heaven, hakka noodles, fried rice and soups',
+        'XTSY biryani — veg ₹260, egg ₹290, chicken ₹340 or Chicken 65 ₹380, each serves one',
+        'South Indian — dosa at breakfast; two parottas with plain, egg or chicken gravy and Chicken 65 in the evening',
         'Breakfast — poha, omelettes, stuffed parathas, puri sabji, sandwiches and Maggi',
         'Pasta, fries, coffee, milkshakes and fresh lime',
       ],

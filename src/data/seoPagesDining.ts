@@ -73,7 +73,7 @@ export const DINING_SEO_PAGES: SEOPageData[] = [
     'Shillong\'s food scene blends Khasi tradition with global influence. Jadoh stalls, momo counters and cafés all have their place here — this is what the city does well, and where TAB Bistro by XTSY, with its tandoor, Indo-Chinese and biryani, fits into your food map.',
     [
       { heading: 'Must-Try Food in Shillong', content: 'Dishes you should not miss:', listItems: ['Jadoh — Khasi rice with pork or chicken', 'Doh Khlieh — spiced pork salad', 'Momos & thukpa — Tibetan favourites', 'Tandoori platters at TAB Bistro', 'Hand-crafted Alfredo & arrabbiata pasta'] },
-      { heading: 'Best Food at TAB Bistro', content: 'Signature multi-cuisine plates loved by travellers:', listItems: ['Clay-oven tandoor — chicken tikka, paneer tikka, malai broccoli', 'North Indian gravies & dal makhani', 'Indo-Chinese noodles, fried rice & soups', 'Hand-crafted Alfredo & arrabbiata pasta', 'Breakfast 8:45–11:30 AM'] },
+      { heading: 'Best Food at TAB Bistro', content: 'Signature multi-cuisine plates loved by travellers:', listItems: ['Clay-oven tandoor — chicken tikka, paneer tikka, naan and kulcha', 'North Indian gravies & dal makhani', 'Indo-Chinese noodles, fried rice & soups', 'Hand-crafted Alfredo & arrabbiata pasta', 'Breakfast 8:45–11:30 AM'] },
     ],
     [tabFaq],
     ['best-place-to-eat-in-shillong', 'best-restaurants-shillong', 'khasi-food-guide', 'restaurant-in-shillong'],
@@ -117,7 +117,7 @@ export const DINING_SEO_PAGES: SEOPageData[] = [
     'Best Chinese Restaurant in Shillong',
     'Craving hakka noodles, fried rice or fiery chilli chicken? Shillong has a strong Indo-Chinese tradition, and TAB Bistro by XTSY plates up Indo-Chinese favourites alongside its multi-cuisine menu.',
     [
-      { heading: 'Best Chinese & Asian Dishes', content: 'What to order:', listItems: ['Hakka & Schezwan noodles', 'Wings & Drums of Heaven', 'Chilli chicken & paneer', 'Hot Schezwan mushroom', 'Burned garlic & Schezwan fried rice'] },
+      { heading: 'Best Chinese & Asian Dishes', content: 'What to order:', listItems: ['Hakka & Schezwan noodles', 'Wings & Drums of Heaven', 'Chilli chicken & paneer', 'Hot Schezwan paneer', 'Burned garlic & Schezwan fried rice'] },
       { heading: 'Why TAB Bistro for Chinese Food', content: 'A reliable Indo-Chinese stop in Shillong:', listItems: ['Authentic wok-tossed flavours', 'Veg and chicken versions', 'Dry starters & full gravies', 'Generous portions', 'Dine-in, catering & bulk orders'] },
     ],
     [{ question: 'Where is the best Chinese restaurant in Shillong?', answer: 'TAB Bistro by XTSY serves popular Indo-Chinese dishes — hakka noodles, chilli chicken, chilli paneer and fried rice — as part of its multi-cuisine menu, open for breakfast 8:45–11:30 AM & dinner 4:30–11 PM.' }, tabFaq],
@@ -129,9 +129,9 @@ export const DINING_SEO_PAGES: SEOPageData[] = [
     'Tandoor Restaurant in Shillong — Clay-Oven Specialities | TAB Bistro',
     'Best tandoor restaurant in Shillong for tandoori dishes and clay-oven tandoor. Smoky tandoor in a pine forest at TAB Bistro by XTSY. Breakfast 8:45–11:30 AM, dinner 4:30–11 PM.',
     'Tandoor Restaurant in Shillong',
-    'TAB Bistro by XTSY serves clay-oven tandoori dishes in Shillong, including chicken tikka, paneer tikka and malai broccoli, in a pine-forest setting.',
+    'TAB Bistro by XTSY serves clay-oven tandoori dishes in Shillong, including chicken tikka and paneer tikka, in a pine-forest setting.',
     [
-      { heading: 'Tandoori Highlights', content: 'Fire-kissed favourites:', listItems: ['Tandoori chicken tikka & paneer tikka', 'Chicken butter masala', 'Tandoori malai broccoli', 'Chicken tikka masala & paneer tikka masala', 'Garlic naan, onion kulcha & cheese kulcha'] },
+      { heading: 'Tandoori Highlights', content: 'Fire-kissed favourites:', listItems: ['Tandoori chicken tikka & paneer tikka', 'Chicken tikka masala & paneer tikka masala', 'Chicken butter masala', 'Garlic naan, onion kulcha & cheese kulcha'] },
       { heading: 'Group Meals & Catering', content: 'Perfect for groups and celebrations:', listItems: ['Group tandoor bookings', 'Catering for parties & events', 'Bulk & corporate orders', 'Forest-side ambiance', 'In-house guest discount of 15%'] },
     ],
     [{ question: 'Is there a tandoor restaurant in Shillong?', answer: 'Yes — TAB Bistro by XTSY runs a clay-oven tandoor in a pine-forest setting, with group bookings and catering available.' }, tabFaq],
@@ -145,7 +145,7 @@ export const DINING_SEO_PAGES: SEOPageData[] = [
     'Pure Veg Restaurant in Shillong',
     'Vegetarian travellers are well looked after in Shillong. From tandoori paneer to veg Indo-Chinese and pasta, TAB Bistro by XTSY offers an extensive vegetarian menu alongside its multi-cuisine spread.',
     [
-      { heading: 'Vegetarian Dishes to Try', content: 'Veg favourites on the menu:', listItems: ['Tandoori paneer tikka & malai broccoli', 'Paneer butter masala, kadhai paneer & dal makhani', 'Veg hakka noodles & paneer chilli', 'Alfredo & arrabbiata pasta (veg)', 'Masala dosa & aloo paratha (breakfast)'] },
+      { heading: 'Vegetarian Dishes to Try', content: 'Veg favourites on the menu:', listItems: ['Tandoori paneer tikka & paneer tikka masala', 'Paneer butter masala, kadhai paneer & dal makhani', 'Veg hakka noodles & paneer chilli', 'Alfredo & arrabbiata pasta (veg)', 'Masala dosa & aloo paratha (breakfast)'] },
       { heading: 'Veg-Friendly Dining', content: 'Why veg diners choose TAB Bistro:', listItems: ['Dedicated vegetarian section', 'Jain-friendly options on request', 'No cross-contamination care', 'Veg catering & bulk orders', 'Veg breakfast all morning'] },
     ],
     [{ question: 'Are there pure veg restaurants in Shillong?', answer: 'Yes. Shillong has several vegetarian-friendly restaurants, and TAB Bistro by XTSY offers an extensive pure-veg menu with Jain-friendly options on request.' }, tabFaq],
@@ -160,7 +160,7 @@ export const DINING_SEO_PAGES: SEOPageData[] = [
     'Shillong\'s best vegetarian dining combines variety with value. TAB Bistro by XTSY leads with a broad veg menu spanning Indian, Chinese, hand-crafted pasta and continental favourites.',
     [
       { heading: 'Top Veg Restaurants', content: 'Where vegetarians eat well:', listItems: ['TAB Bistro by XTSY — multi-cuisine veg menu', 'Pure-veg thali houses', 'South Indian veg eateries', 'Veg-friendly cafés', 'Pizza & pasta spots'] },
-      { heading: 'Veg Menu Highlights', content: 'Crowd-pleasing vegetarian plates:', listItems: ['Veg tandoor & paneer specials', 'Veg Indo-Chinese', 'Tandoori malai broccoli', 'Veg Alfredo & arrabbiata pasta', 'Veg soups & hakka noodles'] },
+      { heading: 'Veg Menu Highlights', content: 'Crowd-pleasing vegetarian plates:', listItems: ['Veg tandoor & paneer specials', 'Veg Indo-Chinese', 'Tandoori paneer tikka', 'Veg Alfredo & arrabbiata pasta', 'Veg soups & hakka noodles'] },
     ],
     [tabFaq],
     ['pure-veg-restaurant-shillong', 'best-restaurants-shillong', 'restaurant-in-shillong'],

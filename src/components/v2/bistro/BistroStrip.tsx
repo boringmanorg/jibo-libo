@@ -14,7 +14,7 @@ const PICKS: { match: RegExp; bg: string; fg: string; dishes: readonly Pick[] }[
   { match: /chinese|noodle/, bg: '#C41212', fg: '#FFFDF6', dishes: [['Burned Garlic Chicken Hakka Noodles', 'hakka-noodles'], ['Drums of Heaven, 6 pcs', 'drums'], ['Burned Garlic Veg Fried Rice', 'fried-rice'], ['Hot & Sour Soup, Veg', 'soup']] },
   { match: /biryani/, bg: '#F28A12', fg: '#2B1608', dishes: [['XTSY Chicken Biryani', 'biryani'], ['Tandoori Chicken Tikka', 'tikka-plate'], ['Chicken Curry', 'chicken-curry'], ['Yellow Dal Tadka', 'dal']] },
   { match: /tandoor/, bg: '#24120D', fg: '#FFFDF6', dishes: [['Tandoori Chicken Tikka', 'tikka-plate'], ['Tandoori Paneer Tikka', 'skewers'], ['Plain Kulcha', 'kulcha'], ['Yellow Dal Tadka', 'dal']] },
-  { match: /veg-|vegetarian/, bg: '#2F6B14', fg: '#FFFDF6', dishes: [['Paneer Butter Masala', 'paneer-curry'], ['Yellow Dal Tadka', 'dal'], ['Veg Pakoda', 'veg-pakoda'], ['Masala Dosa', 'dosa']] },
+  { match: /veg-|vegetarian/, bg: '#2F6B14', fg: '#FFFDF6', dishes: [['Paneer Butter Masala', 'paneer-curry'], ['Yellow Dal Tadka', 'dal'], ['Plain Kulcha', 'kulcha'], ['Masala Dosa', 'dosa']] },
   { match: /caf|coffee|dessert|shake/, bg: '#2E150C', fg: '#FFF1D6', dishes: [['Cappuccino', 'latte'], ['Cold Coffee', 'cold-coffee'], ['Chicken & Cheese Sandwich', 'sandwiches'], ['Ice Cream of Choice, 1 scoop', 'ice-cream-chocolate']] },
   { match: /./, bg: '#7A2814', fg: '#FFFDF6', dishes: [['XTSY Chicken Biryani', 'biryani'], ['Paneer Butter Masala', 'paneer-curry'], ['Burned Garlic Chicken Hakka Noodles', 'hakka-noodles'], ['Tandoori Chicken Tikka', 'tikka-plate']] },
 ];
