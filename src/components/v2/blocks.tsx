@@ -215,7 +215,7 @@ export function PhotoRow({ photos }: { photos: { src?: string; alt: string; tone
 
 export function StatRow({ stats }: { stats: { v: string; l: string }[] }) {
   return (
-    <div className="xt-reveal grid grid-cols-2 border-y-[1.5px] border-xt-ink lg:grid-cols-4">
+    <div className={cn('xt-reveal grid border-y-[1.5px] border-xt-ink', stats.length === 3 ? 'grid-cols-3' : 'grid-cols-2 lg:grid-cols-4')}>
       {stats.map((s) => (
         <div key={s.l} className="flex flex-col gap-1.5 border-r border-xt-line px-5 py-7 last:border-r-0 sm:px-7 sm:py-8">
           <span className="font-display text-[40px] leading-none text-xt-crimson sm:text-[56px]">{s.v}</span>

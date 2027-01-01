@@ -123,7 +123,7 @@ export const scenePreload = (name: SceneName, sizes = '(max-width: 768px) 100vw,
   preloadImageSizes: sizes,
 });
 
-export function SceneArt({ name, className, sizes = '(max-width: 768px) 100vw, 50vw', position, decorative, afterLoad, eager, style }: {
+export function SceneArt({ name, className, sizes = '(max-width: 768px) 100vw, 50vw', position, decorative, afterLoad, eager, style, peek }: {
   name: SceneName;
   /** Size and shape of the frame; the picture fills it. */
   className?: string;
@@ -137,6 +137,8 @@ export function SceneArt({ name, className, sizes = '(max-width: 768px) 100vw, 5
   /** The page's cover: load it first. */
   eager?: boolean;
   style?: CSSProperties;
+  /** Real photos to open on a tap: a page address or "album:<id>" (RealPhotoHost.tsx). */
+  peek?: string;
 }) {
   const [, w, h, bg, alt] = SCENES[name];
   const [ready, setReady] = useState(!afterLoad);
@@ -148,13 +150,14 @@ export function SceneArt({ name, className, sizes = '(max-width: 768px) 100vw, 5
     return () => window.removeEventListener('load', go);
   }, [afterLoad]);
   return (
-    <span className={cn('relative block overflow-hidden', className)} style={{ background: bg, ...style }}>
+    <span className={cn('relative block overflow-hidden', className)} style={{ background: bg, ...style }} data-peek={peek}>
       {ready && (
         <picture>
           <source type="image/avif" srcSet={sceneAvifSet(name)} sizes={sizes} />
           <img src={sceneSrc(name)} alt={decorative ? '' : alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async" className="absolute inset-0 h-full w-full object-cover" style={position ? { objectPosition: position } : undefined} />
         </picture>
       )}
+      {peek && <span aria-hidden="true" className="xt-real" />}
     </span>
   );
 }

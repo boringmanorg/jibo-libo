@@ -2,6 +2,8 @@
  * Homepage hero (v2): the hostel's painted front with one booking button (ZimmerStack, owner 3 Dec
  * 2026: no date search on the homepage) and the pet-friendly promo.
  */
+import { Camera } from 'lucide-react';
+import { REAL_PHOTOS_STYLE } from '@/components/v2/RealPhotosButton';
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
 import { LISTING_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
@@ -54,6 +56,7 @@ export default function HomeHero() {
           <source type="image/avif" srcSet={paintedAvifSet('hostel-wide', WIDE_PAINTED['hostel-wide'][1])} sizes="100vw" />
           <img src="/img/cover/hostel-wide-1280.webp" width={1280} height={975} alt={WIDE_PAINTED['hostel-wide'][4]} fetchPriority="high" className="block aspect-[4/3] h-auto w-full object-cover object-bottom md:aspect-[1600/716] xl:aspect-auto xl:h-full" />
         </picture>
+        <Link to="/gallery" className={`absolute bottom-3 right-3 z-10 xl:bottom-5 xl:right-[250px] ${REAL_PHOTOS_STYLE}`}><Camera aria-hidden="true" className="h-4 w-4" />See real photos</Link>
       </section>
       <div className="flex justify-center bg-white px-5 py-4 sm:px-8 lg:px-14">
         <PlatformLogoStrip logos={LISTING_LOGOS} size={26} compact label="Find us on" className="gap-x-3 text-xt-ink" />

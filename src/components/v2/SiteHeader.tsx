@@ -29,6 +29,7 @@ const MENU_GROUPS = [
     title: 'Stay',
     links: [
       { to: '/stays', label: 'All stays' },
+      { to: '/gallery', label: 'Real photo gallery' },
       { to: BOOKING_URL, label: 'Book a room' },
       { to: '/stays/experience-by-xtsy', label: 'Experience by XTSY' },
       { to: '/stays/campsite-dawki', label: 'Shnonpedeng camping (partner)' },
