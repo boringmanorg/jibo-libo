@@ -4,7 +4,8 @@ import { currentGreeting, type Greeting } from '@/data/celebration';
 import { BOOKING_URL } from '@/data/booking';
 import { Link } from '@/lib/router-compat';
 import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
-import { SceneArt } from './SceneArt';
+import { HERO_IMAGE } from '@/data/v2Images';
+import { Photo } from './primitives';
 
 /** Checked in the browser, not on the server: some pages are built once and would keep an old greeting. */
 export function useGreeting(): Greeting | null {
@@ -43,7 +44,7 @@ export function CelebrationBand() {
             Celebrate with a stay
           </Link>
         </div>
-        <SceneArt afterLoad name="hostel-front-phone" className="min-h-[260px] md:min-h-[400px]" position="85% 60%" />
+        <Photo afterLoad src={HERO_IMAGE.src} alt={HERO_IMAGE.alt} className="min-h-[260px] md:min-h-[400px]" position="62% 50%" />
       </div>
     </section>
   );

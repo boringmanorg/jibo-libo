@@ -272,7 +272,7 @@ const HostelNearMe = memo(() => {
                   <Shield className="inline h-5 w-5 mr-1 text-primary" /> Solo & female safety
                 </h3>
                 <p>
-                  Female-only dorm, CCTV in common areas and a staffed desk at XTSY. The desk can book
+                  Female-only dorm (currently sold out), CCTV in common areas and a staffed desk at XTSY. The desk can book
                   trusted cabs whenever you head into town.
                 </p>
               </div>
@@ -299,7 +299,7 @@ const HostelNearMe = memo(() => {
               </Link>
               <Link to="/stays/female-travellers" className="rounded-xl border p-5 hover:border-primary transition">
                 <div className="font-semibold mb-1">Female Travellers</div>
-                <div className="text-sm text-muted-foreground">Female-only dorm + safety guide.</div>
+                <div className="text-sm text-muted-foreground">Female-only dorm (currently sold out) + safety guide.</div>
               </Link>
               <Link to="/stays/experience-by-xtsy" className="rounded-xl border p-5 hover:border-primary transition">
                 <div className="font-semibold mb-1">Experience by XTSY</div>

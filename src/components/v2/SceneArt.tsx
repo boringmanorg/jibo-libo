@@ -157,7 +157,6 @@ export function SceneArt({ name, className, sizes = '(max-width: 768px) 100vw, 5
           <img src={sceneSrc(name)} alt={decorative ? '' : alt} width={w} height={h} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async" className="absolute inset-0 h-full w-full object-cover" style={position ? { objectPosition: position } : undefined} />
         </picture>
       )}
-      {peek && <span aria-hidden="true" className="xt-real" />}
     </span>
   );
 }

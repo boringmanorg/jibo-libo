@@ -7,11 +7,11 @@ import SiteHeader from "@/components/v2/SiteHeader";
 import SiteFooter from "@/components/v2/SiteFooter";
 import { CelebrationBand } from "@/components/v2/Celebration";
 import CtaBand from "@/components/v2/CtaBand";
-import HomeHero from "@/components/v2/home/HomeHero";
+import HomeHero, { PetBand } from "@/components/v2/home/HomeHero";
 import RankedPageQuestions from '@/components/seo/RankedPageQuestions';
 import { rankedQuestionsFor } from '@/data/rankedPageQuestions';
 import {
-  LastMinuteBar, StatsStrip, PromiseMarquee, Trending, Stays, CampsiteBanner, StateExplorer,
+  LastMinuteBar, PartHeading, StatsStrip, PromiseMarquee, Trending, Stays, CampsiteBanner, StateExplorer,
   PrimeRail, GlampFeature, BistroFeature, ToursRow, TonightDeals, ExpeditionsBanner, Reviews,
   SeoLinks,
 } from "@/components/v2/home/HomeSections";
@@ -53,19 +53,26 @@ const Index = memo(() => {
           <StatsStrip />
           <CelebrationBand />
           <PromiseMarquee />
+
+          {/* Original photos: stays, rooms and the restaurant */}
+          <PartHeading kind="original" />
           <BrandStory />
-          <Trending />
-          <PrimeRail />
           <Stays />
-          <Reviews />
-          <CampsiteBanner />
-          <StateExplorer />
-          <GlampFeature />
-          <WeddingBand />
-          <BistroFeature />
-          <ToursRow />
           <TonightDeals />
+          <GlampFeature />
+          <BistroFeature />
+          <CampsiteBanner />
+          <Reviews />
+
+          {/* Animated pictures: ways to travel, places, tours */}
+          <PartHeading kind="animated" />
+          <PrimeRail />
+          <StateExplorer />
+          <Trending />
+          <ToursRow />
           <ExpeditionsBanner />
+          <WeddingBand />
+          <PetBand />
           <RankedPageQuestions path="/" />
           <SeoLinks />
           <CtaBand />

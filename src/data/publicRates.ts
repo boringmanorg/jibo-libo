@@ -16,6 +16,22 @@ export const ENGINE_ROOM_ID: Record<string, string> = {
   '8-bed-mixed-dorm': 'bed-in-8-bed-mixed-dormitory',
 };
 
+/**
+ * Rooms with no beds left for now (owner, 1 Jan 2027: the women-only dorm is sold out everywhere). Empty the list to
+ * sell them again; the wording on the pages follows.
+ */
+export const SOLD_OUT_ROOMS: readonly string[] = ['4-bed-female-only-dorm'];
+export const isSoldOut = (siteRoomId: string): boolean => SOLD_OUT_ROOMS.includes(siteRoomId);
+const WOMEN_DORM = /\b((?:4|four)[- ]bed )?(women-only|female-only|female deluxe|female) (dormitory|dorms?)\b(?! \((?:currently )?sold out)/i;
+/**
+ * Adds "(currently sold out)" after the first mention of our women-only dorm, while it is sold out. General advice about
+ * "women-only dorms" in other places is left alone unless the text is about XTSY.
+ */
+export const markSoldOut = (text: string): string =>
+  isSoldOut('4-bed-female-only-dorm') && !/sold out/i.test(text)
+    ? text.replace(WOMEN_DORM, (m) => (/dorms$/i.test(m) && !/XTSY/.test(text) ? m : `${m} (currently sold out)`))
+    : text;
+
 /** Nightly rate in whole rupees,. */
 export function publicRate(siteRoomId: string): number {
   const room = findRoomType(ENGINE_ROOM_ID[siteRoomId] ?? siteRoomId);
@@ -48,7 +64,7 @@ export const stayTotal = (siteRoomId: string, nights: number) => {
 const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 const LONG_STAY_ROOMS: [string, string][] = [
   ['8-bed-mixed-dorm', '8-bed mixed dorm bed'], ['6-bed-standard-dorm', '6-bed standard dorm bed'], ['6-bed-mixed-dorm', '6-bed mixed dorm bed'],
-  ['4-bed-female-only-dorm', 'women-only dorm bed'], ['king-double-room', 'King Room'], ['triple-room', 'Triple Room'], ['xtsy-270', 'Experience by XTSY'],
+['king-double-room', 'King Room'], ['triple-room', 'Triple Room'], ['xtsy-270', 'Experience by XTSY'],
 ];
 export const longStayList = (nights: number) => LONG_STAY_ROOMS.map(([id, name]) => `${name} ${rupees(stayTotal(id, nights))}`);
 /** The offer in one line, for every page that mentions long stays. */

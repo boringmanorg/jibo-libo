@@ -36,7 +36,7 @@ describe('January 2027 look', () => {
   it('place, state and tour cards are illustrated', () => {
     for (const b of ['Trending', 'StateExplorer', 'ToursRow']) {
       expect(block(b), b).toContain('<SceneArt');
-      expect(block(b), b).not.toContain('<Photo');
+      expect(block(b), b).not.toContain('<Photo ');
     }
   });
   it('room cards show real photos', () => {
@@ -99,10 +99,17 @@ describe('January 2027 look', () => {
     }
     for (const [path, key] of Object.entries(COVER_PHOTO)) if (key) expect(PAINTED[key], path).toBeTruthy();
   });
-  it('the homepage cover is sharp behind the words: no fade, blur or tint', () => {
+  it('the homepage cover is the original hostel photo, sharp and uncovered', () => {
     const src = readFileSync(`${ROOT}src/components/v2/home/HomeHero.tsx`, 'utf8');
-    expect(src).toContain('hostel-pano');
-    expect(src).not.toMatch(/mask-image|blur|gradient|opacity-/);
+    expect(src).toContain('HERO_IMAGE');
+    expect(src).not.toMatch(/img\/cover|mask-image|blur|gradient|opacity-/);
+  });
+  it('the homepage keeps original photos and animated pictures in separate parts', () => {
+    const page = readFileSync(`${ROOT}src/pages/Index.tsx`, 'utf8');
+    const [original, animated] = page.slice(page.indexOf('<PartHeading kind="original" />')).split('<PartHeading kind="animated" />');
+    for (const [half, other] of [[original, '<SceneArt '], [animated, '<Photo ']]) {
+      for (const [, name] of half.matchAll(/<([A-Z]\w+) \/>/g)) if (home.includes(`export function ${name}(`)) expect(block(name), name).not.toContain(other);
+    }
   });
   it('an attraction without a photo of its own keeps its drawing', () => {
     expect(coverKey('/destinations/meghalaya/shillong/sweet-falls', null)).toBeNull();

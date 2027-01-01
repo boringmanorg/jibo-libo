@@ -178,7 +178,7 @@ export default function ProgrammaticV2() {
               <div className="flex flex-col gap-3 rounded-[24px] bg-xt-ink p-6 text-xt-paper">
                 <span className="xt-eyebrow text-[13px] text-[#F7C9D1]!">Where to stay</span>
                 <span className="text-[20px] font-extrabold">XTSY™ Travellers Hostel</span>
-                <span className="text-[14px] leading-relaxed text-xt-fog">New Shillong Township, near IIM & NIFT Shillong. Dorms from {inr(lowestDormPrice())}, women-only dorm, King Room {inr(roomPrice('king-double-room').now)}, Experience by XTSY glass suite. TAB Bistro on site.</span>
+                <span className="text-[14px] leading-relaxed text-xt-fog">New Shillong Township, near IIM & NIFT Shillong. Dorms from {inr(lowestDormPrice())}, women-only dorm (currently sold out), King Room {inr(roomPrice('king-double-room').now)}, Experience by XTSY glass suite. TAB Bistro on site.</span>
                 <Link to={BOOKING_URL} className="xt-btn flex h-12 items-center justify-center rounded-full bg-xt-crimson text-[15px] font-extrabold text-white hover:text-white">Check availability</Link>
                 <Link to="/stays/best-hostel-in-shillong" className="text-center text-[13px] font-bold text-xt-fog underline">Why guests pick XTSY</Link>
               </div>

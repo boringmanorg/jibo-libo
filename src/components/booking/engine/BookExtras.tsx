@@ -3,13 +3,14 @@
  * XTSY brand story and cross-promotions (tours and rentals; different on each step).
  * Copy uses only owner-stated facts and the site's existing tour and rental prices.
  */
+import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
-import { SceneArt, type SceneName } from '@/components/v2/SceneArt';
+import { Photo } from '@/components/v2/primitives';
 import { useState } from 'react';
 import { Link } from '@tanstack/react-router';
 import { ArrowRight, Images, MapPin, X } from 'lucide-react';
 import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
-import { COVERS, IMG } from '@/data/v2Images';
+import { COVERS, IMG, first } from '@/data/v2Images';
 import { ROOM_IMAGES } from '@/config/roomTypes';
 import { cn } from '@/lib/utils';
 import { BIKE_FROM, CAR_FROM } from '@/data/rentalFleet';
@@ -125,17 +126,16 @@ export function PhotoStrip({ photos }: { photos: { src: string; alt: string }[] 
 }
 
 const FAMILY = [
-  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', art: 'hostel-front-phone' as SceneName },
-  { name: 'Experience by XTSY', line: 'A glass suite for two on the same property. Sky visibility depends on the weather.', to: '/stays/experience-by-xtsy', img: IMG.suite[0] },
-  { name: CAMP.name, line: 'Riverside camping beside the Umngot at Shnonpedeng. Check availability with the XTSY desk on WhatsApp.', to: '/stays/campsite-dawki', img: CAMP_PHOTOS[0]?.src },
-  { name: SOHRA.name, line: 'A wood-panelled room for two in Sohra (Cherrapunji). See the rooms and check availability on WhatsApp.', to: '/stays/cherrapunji-homestay', img: SOHRA.photos[1].src },
-  { name: 'TAB Bistro by XTSY', line: 'Breakfast from 8:45 AM and dinner from 4:30 PM, on the property and on Zomato and Swiggy.', to: '/tab-bistro', img: '/img/bistro/menu-cover-s.webp' },
-  { name: 'Voyage by XTSY', line: 'Tours across Meghalaya and the Northeast, plus self-drive cars and Royal Enfield rentals.', to: '/tours/meghalaya-tour-packages', art: 'journey' as SceneName },
+  { name: 'XTSY Travellers Hostel', line: 'Dorms and private rooms in the pines of New Shillong Township, with a bonfire every night for in-house guests.', to: '/stays/hostel-booking', img: COVERS.home, peek: 'album:hostel' },
+  { name: 'Experience by XTSY', line: 'A glass suite for two on the same property. Sky visibility depends on the weather.', to: '/stays/experience-by-xtsy', img: IMG.suite[1], peek: 'album:experience' },
+  { name: CAMP.name, line: 'Riverside camping beside the Umngot at Shnonpedeng. Check availability with the XTSY desk on WhatsApp.', to: '/stays/campsite-dawki', img: CAMP_PHOTOS[0]?.src, peek: 'album:shnonpedeng' },
+  { name: SOHRA.name, line: 'A wood-panelled room for two in Sohra (Cherrapunji). See the rooms and check availability on WhatsApp.', to: '/stays/cherrapunji-homestay', img: SOHRA.photos[1].src, peek: 'album:sohra' },
+  { name: 'TAB Bistro by XTSY', line: 'Breakfast from 8:45 AM and dinner from 4:30 PM, on the property and on Zomato and Swiggy.', to: '/tab-bistro', img: first(IMG.bistro), peek: 'album:tab-bistro' },
 ];
 
 export function BrandStory() {
   return (
-    <section className="mx-auto mt-20 max-w-6xl px-4" aria-labelledby="brand-story">
+    <section className="px-4 pt-4 sm:px-8 lg:px-14" aria-labelledby="brand-story">
       <div className="grid gap-6 lg:grid-cols-[1fr_1.4fr] lg:items-end">
         <h2 id="brand-story" className="xt-display text-[clamp(2.5rem,6vw,4.5rem)] leading-[0.9] text-xt-ink">Made in Meghalaya, many ways in</h2>
         <p className="text-[15px] leading-relaxed text-xt-mute">
@@ -146,15 +146,19 @@ export function BrandStory() {
       </div>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {FAMILY.map((f) => (
-          <Link key={f.name} to={f.to} className="group overflow-hidden rounded-[20px] bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
-            {'art' in f && f.art && <SceneArt decorative name={f.art} position="80% 60%" className="aspect-[4/3] w-full" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />}
-            {'img' in f && f.img && <SizedImg src={f.img} alt="" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" className="aspect-[4/3] w-full object-cover" />}
+          <Link key={f.name} to={f.to} className="group flex flex-col overflow-hidden rounded-[20px] bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
+            <Photo afterLoad src={f.img} alt={f.name} peek={f.peek} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="aspect-[4/3] w-full" />
+            <PhotoRow kind="original" peek={f.peek} className="px-4" />
             <div className="space-y-1.5 p-4">
-              <p className="m-0 text-[19px] font-extrabold leading-tight text-xt-ink">{f.name}</p>
+              <p className="m-0 text-[19px] font-extrabold leading-tight text-xt-ink">{tm(f.name)}</p>
               <p className="text-sm text-xt-mute">{f.line}</p>
             </div>
           </Link>
         ))}
+        <Link to="/gallery" className="flex min-h-[240px] flex-col justify-between gap-6 rounded-[20px] bg-xt-pine p-6 text-xt-paper hover:text-xt-paper focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-xt-ink">
+          <span className="xt-display text-[40px] leading-[0.95]">See every real photo</span>
+          <span className="flex flex-col gap-4 text-[15px] leading-relaxed">Rooms, balconies, bathrooms, the terrace, the camp, House of XTSY, Sohra and TAB Bistro, all in one gallery.<span className="flex h-12 items-center self-start rounded-full bg-white px-6 text-[15px] font-extrabold text-xt-ink">Open the gallery</span></span>
+        </Link>
       </div>
     </section>
   );

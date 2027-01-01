@@ -1,4 +1,5 @@
 /** Shared sections for the destination wedding pages. */
+import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
 import { SceneArt } from './SceneArt';
 import { RealPhotosButton } from './RealPhotosButton';
@@ -19,7 +20,7 @@ export const weddingWa = (place = 'Meghalaya') => waLink(`Hi XTSY! We are planni
 export function WeddingHero({ painting, concept, title, text, children }: { painting: WideName; concept: string; title: string; text: string; children: ReactNode }) {
   return (
     <section className="bg-xt-ink text-xt-paper">
-      <div className="relative"><PaintedWide name={painting} position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><RealPhotosButton className="sm:bottom-5 sm:right-8" /></div>
+      <div className="relative"><PaintedWide name={painting} position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><div className="flex items-center justify-between gap-3 px-4 pt-3 sm:px-8 lg:px-14"><PhotoRow kind="animated" className="p-0" /><RealPhotosButton /></div></div>
       <div className={cn(PAD, 'flex flex-col gap-5 py-10 sm:py-14')}>
         <p className="xt-in m-0 text-[18px] font-bold sm:text-[22px]">{concept}</p>
         <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{tm(title)}</h1>
@@ -140,6 +141,7 @@ export function WeddingBand({ className }: { className?: string }) {
             <Btn to={WEDDING_HUB}>Plan a Meghalaya wedding</Btn>
             {WEDDING_PLACES.map((x) => <Btn key={x.slug} to={x.path} kind="white">{x.concept}</Btn>)}
           </div>
+          <PhotoRow kind="animated" peek="/tours/destination-wedding-meghalaya" to="/tours/destination-wedding-meghalaya" className="justify-start gap-x-4 p-0" />
         </div>
       </div>
     </section>

@@ -30,7 +30,7 @@ const ShillongHostelLinkBlock = ({
           </h2>
           <p className="mt-2 max-w-2xl text-muted-foreground">
             XTSY Travellers Hostel is one of the best-rated backpacker bases for exploring {nearName}
-            {' '}— dorm beds from {inr(lowestDormPrice())}, female-only dorms and private rooms in New Shillong Township.
+            {' '}— dorm beds from {inr(lowestDormPrice())}, female-only dorms (currently sold out) and private rooms in New Shillong Township.
           </p>
         </div>
         <Link

@@ -59,7 +59,7 @@ export const COVERS = {
   commonRoom: cdn('xtsy/Property Images 16.jpg'),
   /** Owner, 25 Dec 2026: the hostel cover, not the terrace seating. */
   workation: cdn('xtsy/Property Images 8.jpg'),
-  women: cdn('xtsy/4 Bed Female Dormitory.jpg'),
+  women: cdn('xtsy/4 Bed Female Dormitory 2.jpg'),
   wedding: cdn('xtsy-270/XTSY270 6.JPG'),
   terrace: cdn('xtsy/Property Images 21.jpg'),
 };
@@ -78,3 +78,6 @@ export const HERO_IMAGE = {
     srcSet: '/img/o/xtsy-hostel-front-480.webp 480w, /img/o/xtsy-hostel-front-640.webp 640w, /img/o/xtsy-hostel-front-828.webp 828w',
   },
 };
+
+/** Rendered width of the homepage photo; the head preload uses the same value. */
+export const HERO_SIZES = '(max-width: 1023px) 100vw, 60vw';

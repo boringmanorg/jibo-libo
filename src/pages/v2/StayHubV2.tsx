@@ -3,6 +3,7 @@
  * JSON-LD is rendered by the route head (server-side); this page shows the same
  * facts, prices (static owner-approved catalogue) and FAQs.
  */
+import { SoldOutTag } from '@/components/v2/SoldOutTag';
 import { tm } from '@/lib/tm';
 import { PageCover } from '@/components/v2/RouteHeroCard';
 import { Link } from '@/lib/router-compat';
@@ -126,10 +127,11 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Rooms and nightly rates</h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {list.map((r) => (
-            <Link key={r.id} to={r.id === 'xtsy-270' ? '/stays/experience-by-xtsy' : BOOKING_URL} className="xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
+            <Link key={r.id} to={r.soldOut ? '/stays/female-travellers' : r.id === 'xtsy-270' ? '/stays/experience-by-xtsy' : BOOKING_URL} className="xt-lift flex flex-col overflow-hidden rounded-3xl bg-white text-xt-ink hover:text-xt-ink">
               <Photo src={ROOM_IMG[r.id]} alt={r.id === '8-bed-mixed-dorm' ? 'Bunks with curtains in an XTSY mixed dorm' : r.name} tone="sand" sizes="(max-width: 640px) 100vw, 20vw" className="aspect-[4/3]" />
               <div className="flex flex-col gap-1.5 p-5">
                 <span className="text-[16px] font-extrabold">{r.name}</span>
+                {r.soldOut && <SoldOutTag />}
                 <span className="text-[20px] font-extrabold text-xt-crimson">{inr(r.price)}<span className="text-[12px] font-semibold text-xt-mute"> / night</span></span>
                 <span className="text-[13px] leading-snug text-xt-mute">{r.note}</span>
               </div>
@@ -150,7 +152,7 @@ export default function StayHubV2({ variant }: { variant: StayHubVariant }) {
         <div className="flex flex-col gap-4">
           <h2 className="xt-display m-0 text-[36px] leading-none sm:text-[48px]">Why guests pick XTSY™</h2>
           <ul className="m-0 grid list-none gap-2.5 p-0 sm:grid-cols-2">
-            {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm with female staff on call', 'Lockers in mixed and women-only dorms; the 6-bed standard dorm has no lockers', `TAB Bistro restaurant downstairs. ${BISTRO_HOURS_SENTENCE}`, 'Pet-friendly: cats & birds; dogs by breed and size', 'A bonfire every night for in-house guests', 'Groups of 20 or more: book whole dorms', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
+            {[`${GOOGLE_RATING.value}★ on Google (${GOOGLE_RATING.count} reviews)`, 'NEITA 2025 nominee — Best Budget-Friendly Accommodation', 'Women-only dorm (currently sold out) with female staff on call', 'Lockers in mixed and women-only dorms; the 6-bed standard dorm has no lockers', `TAB Bistro restaurant downstairs. ${BISTRO_HOURS_SENTENCE}`, 'Pet-friendly: cats & birds; dogs by breed and size', 'A bonfire every night for in-house guests', 'Groups of 20 or more: book whole dorms', 'Stable business internet and desks for remote work', 'Travel desk for Cherrapunji, Dawki and all of Northeast India'].map((x) => (
               <li key={x} className="rounded-2xl bg-white px-4 py-3 text-[15px] font-semibold">✓ {x}</li>
             ))}
           </ul>

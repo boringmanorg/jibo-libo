@@ -50,7 +50,7 @@ const HostelBookingShillong = memo(() => {
     makesOffer: [
       { '@type': 'Offer', name: '8-Bed Mixed Dorm Bed', price: '400', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
       { '@type': 'Offer', name: '6-Bed Mixed Dorm Bed', price: '499', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
-      { '@type': 'Offer', name: 'Female-only Dorm Bed', price: '550', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
+      { '@type': 'Offer', name: 'Female-only Dorm Bed', price: '650', priceCurrency: 'INR', availability: 'https://schema.org/SoldOut', url: 'https://xtsy.one/book' },
       { '@type': 'Offer', name: 'Private Double Room', price: '2500', priceCurrency: 'INR', availability: 'https://schema.org/InStock', url: 'https://xtsy.one/book' },
     ],
     amenityFeature: [
@@ -115,7 +115,7 @@ const HostelBookingShillong = memo(() => {
   const rooms = [
     { name: '8-Bed Mixed Dorm', price: '₹450', per: 'per bed / night', tag: 'Best budget-friendly' },
     { name: '6-Bed Mixed Dorm', price: '₹550', per: 'per bed / night', tag: 'Popular' },
-    { name: 'Female-only Dorm', price: '₹650', per: 'per bed / night', tag: 'Solo-safe' },
+    { name: 'Female-only Dorm', price: '₹650', per: 'per bed / night', tag: 'Sold out' },
     { name: 'Private Double Room', price: '₹2,600', per: 'per room / night', tag: 'Couples' },
     { name: 'Experience by XTSY', price: '₹5,400', per: 'stay only / night', tag: 'Signature' },
   ];
@@ -216,9 +216,9 @@ const HostelBookingShillong = memo(() => {
                     <h3 className="font-semibold text-foreground mb-1">{tm(r.name)}</h3>
                     <p className="text-2xl font-bold text-primary">{r.price}</p>
                     <p className="text-xs text-muted-foreground mb-4">{r.per}</p>
-                    <Button asChild size="sm" className="w-full">
-                      <Link to={BOOKING_URL}>Book Now</Link>
-                    </Button>
+                    {r.tag === 'Sold out'
+                      ? <Button size="sm" className="w-full" disabled>Sold out</Button>
+                      : <Button asChild size="sm" className="w-full"><Link to={BOOKING_URL}>Book Now</Link></Button>}
                   </CardContent>
                 </Card>
               ))}

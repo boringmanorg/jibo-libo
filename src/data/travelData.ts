@@ -940,7 +940,7 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 701,
     title: "XTSY Solo Traveller Pass — Meghalaya",
-    description: "A 5-day Meghalaya trip planned for one traveller: nights at XTSY Travellers Hostel in New Shillong (female-only dorm available) and vetted stays from XTSY's accommodation network further out, a local buddy on the road, and the XTSY desk on WhatsApp 24/7.",
+    description: "A 5-day Meghalaya trip planned for one traveller: nights at XTSY Travellers Hostel in New Shillong (a mixed dorm bed or a private room) and vetted stays from XTSY's accommodation network further out, a local buddy on the road, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹17,999",
@@ -964,7 +964,7 @@ const _soloAndBikeTours: TourPackage[] = [
     ],
     faqs: [
       { q: "Is the Solo Traveller Pass a group tour?", a: "No. It is planned for one traveller and runs on your dates. You can meet other travellers at the hostel and around the nightly bonfire, but you are not tied to a group." },
-      { q: "Where do I stay?", a: "In New Shillong at XTSY Travellers Hostel, in a dorm bed or a private room (there is a female-only dorm). Nights further out, for example near Cherrapunji or Dawki, are in stays from XTSY's accommodation network, arranged by the desk." },
+      { q: "Where do I stay?", a: "In New Shillong at XTSY Travellers Hostel, in a dorm bed or a private room. Nights further out, for example near Cherrapunji or Dawki, are in stays from XTSY's accommodation network, arranged by the desk." },
       { q: "Is Meghalaya safe for solo and women travellers?", a: "Meghalaya is one of the easier Northeast states to travel alone, and the XTSY desk stays on WhatsApp through the trip. Use registered cabs, carry cash for villages, and avoid the root-bridge and canyon trails after dark." },
       { q: "Do I need a permit?", a: "No Inner Line Permit is needed for Meghalaya. Foreign nationals should carry passport copies for the Dawki border area." },
       { q: "When is the best time to go?", a: "October to March for clear skies and clear water at Dawki. The monsoon (June to September) fills the waterfalls but makes trails slippery." },
@@ -1003,7 +1003,7 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 704,
     title: "Solo Female Traveller — NE Cultural Trail",
-    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (women-only dorm or a private room) and vetted stays from XTSY's accommodation network further out, a woman guide wherever one can be arranged, and the XTSY desk on WhatsApp 24/7.",
+    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (mixed dorm or a private room) and vetted stays from XTSY's accommodation network further out, a woman guide wherever one can be arranged, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹22,899",

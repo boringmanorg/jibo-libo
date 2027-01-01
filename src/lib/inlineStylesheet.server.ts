@@ -10,7 +10,7 @@
  *
  * Server only (imported from src/server.ts): the CSS text never enters the browser's scripts.
  */
-import { coverKey, paintedAvifSet, WIDE_PAINTED } from '@/data/paintedCovers';
+import { coverKey, paintedAvifSet, paintedOriginal, showsOriginal, WIDE_PAINTED } from '@/data/paintedCovers';
 import { getDestinationImages } from '@/data/meghalayaDestinations';
 import appCssText from '../styles.css?inline';
 import { routeHero } from '@/data/routeHeroes';
@@ -19,6 +19,7 @@ import { sceneAvifSet, type SceneName } from '@/components/v2/SceneArt';
 import { TOPIC_SCENES, TOPIC_SIZES } from '@/data/topicScenes';
 import { guidesPayload } from '@/lib/seo/guidePageData';
 import { avifSrcSet, responsiveImage } from '@/data/cdnImages';
+import { SOHRA_COVER } from '@/data/cherrapunjiHomestay';
 import { pruneCss } from './cssPrune';
 import { heroFirst } from './pageCache';
 // Source text of the parts that appear only after the page starts up (never in the server HTML):
@@ -88,10 +89,12 @@ export function routeHeroPreload(pathname: string): string {
   }
   if (path === '/guides/things-to-do-in-meghalaya') return avifPreloadTag(paintedAvifSet('laitlum-wide', WIDE_PAINTED['laitlum-wide'][1]), '100vw');
   const scene = pageScene(path);
+  if (path === '/stays/cherrapunji-homestay') return imagePreload(SOHRA_COVER.src, '(max-width: 768px) 100vw, 45vw');
   if (scene) {
     const attraction = /^\/destinations\/meghalaya\/[^/]+\/([^/]+)$/.exec(path)?.[1];
     const own = attraction ? getDestinationImages(attraction, 6).find((i) => !i.src.endsWith('placeholder.svg') && !/regional scene/.test(i.alt))?.src : routeHero(path)?.src;
     const painted = coverKey(path, own);
+    if (painted && showsOriginal(painted)) return imagePreload(paintedOriginal(painted), '(max-width: 768px) 100vw, 45vw');
     return painted ? avifPreloadTag(paintedAvifSet(painted), '(max-width: 768px) 100vw, 45vw') : scenePreloadTag(scene, '(max-width: 768px) 100vw, 45vw');
   }
   const hero = routeHero(path);

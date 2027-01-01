@@ -17,6 +17,7 @@
  * Idempotent: the enrichment section is deduped by heading, and padding only
  * fires when a field is actually under its threshold.
  */
+import { markSoldOut } from './publicRates';
 import type { SEOPageData, SEOPageCategory, SEOSection, SEOFaq } from './seoPages';
 import { BRAND, BRAND_OPENER } from './brandFacts';
 import { withGuwahatiTezpurReference } from './guwahatiTezpurReference';
@@ -368,5 +369,16 @@ export function normalizeSEOPage(p: SEOPageData): SEOPageData {
   out = ensureDescRelevance(out);
   out = ensurePrimaryKeyword(out);
   out = ensureKeywordInDesc(out);
-  return withGuwahatiTezpurReference(out);
+  return withGuwahatiTezpurReference(soldOutDorm(out));
+}
+
+/** The women-only dorm is sold out (src/data/publicRates.ts): say so wherever a page offers it. */
+function soldOutDorm(p: SEOPageData): SEOPageData {
+  return {
+    ...p,
+    intro: markSoldOut(p.intro),
+    quickAnswer: p.quickAnswer && markSoldOut(p.quickAnswer),
+    sections: p.sections.map((s) => ({ ...s, content: markSoldOut(s.content), listItems: s.listItems?.map(markSoldOut) })),
+    faqs: p.faqs.map((f) => ({ ...f, answer: markSoldOut(f.answer) })),
+  };
 }

@@ -102,7 +102,7 @@ export const STATE_CONTENT: Record<string, StateContent> = {
       { q: 'Do I need a permit to visit Meghalaya?', a: 'No Inner Line Permit is required for Indian citizens. Foreign nationals do not need an ILP either, but must register with the Foreigners Registration Office where required by their accommodation.' },
       { q: 'How many days are enough for Meghalaya?', a: '4 to 6 days covers Shillong, Cherrapunji, Dawki and Mawlynnong at a relaxed pace. 3 days is possible but rushed; 7+ days lets you add Jaintia Hills or the Garo Hills.' },
       { q: 'What is the best month to see the Umngot river clear?', a: 'November to March. The water runs clear once the monsoon silt settles, which is when boats appear to float on glass.' },
-      { q: 'Where should I stay in Meghalaya?', a: "Shillong is the most practical base for a first trip. XTSY Travellers Hostel in New Shillong Township has mixed and women-only dorms, private rooms and Experience by XTSY, a glass suite for two. For nights near the Cherrapunji waterfalls there is House of XTSY, Sohra, and by the Umngot river there is Shnonpedeng Riverside Camping." },
+      { q: 'Where should I stay in Meghalaya?', a: "Shillong is the most practical base for a first trip. XTSY Travellers Hostel in New Shillong Township has mixed dorms, private rooms and Experience by XTSY, a glass suite for two. For nights near the Cherrapunji waterfalls there is House of XTSY, Sohra, and by the Umngot river there is Shnonpedeng Riverside Camping." },
       { q: 'Is Meghalaya safe for solo and female travellers?', a: 'Yes. Meghalaya is among the safer states in India for solo travel, with a matrilineal Khasi society and busy town centres. Standard precautions apply on remote night drives.' },
     ],
   },

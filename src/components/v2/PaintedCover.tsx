@@ -2,9 +2,10 @@
  * A page cover painted from a real photo of the place, with the photographer's credit underneath
  * (owner, 31 Dec 2026). Falls back to the drawn scene when the place has no photo of its own.
  */
-import { PAINTED, paintedAvifSet, paintedOriginal, WIDE_PAINTED, type WideName } from '@/data/paintedCovers';
+import { PAINTED, paintedAvifSet, paintedOriginal, showsOriginal, WIDE_PAINTED, type WideName } from '@/data/paintedCovers';
 import { cn } from '@/lib/utils';
-import { PhotoCaption } from './primitives';
+import { PhotoRow, type PhotoKind } from './PhotoRow';
+import { Photo, PhotoCaption } from './primitives';
 import { RealPhotosButton } from './RealPhotosButton';
 import { SceneArt, type SceneName } from './SceneArt';
 
@@ -20,8 +21,19 @@ export function PaintedCover({ photo, scene, sceneDecorative, sizes, className, 
   figureClassName?: string;
   captionColor?: string;
 }) {
-  if (!photo) return <div className={figureClassName}><SceneArt name={scene} eager decorative={sceneDecorative} sizes={sizes} className={className} /></div>;
+  const row = (kind: PhotoKind, button = true) => (
+    <span className="flex flex-wrap items-center justify-between gap-2 pt-1.5"><PhotoRow kind={kind} className="p-0" />{button && <RealPhotosButton />}</span>
+  );
+  if (!photo) return <div className={figureClassName}><SceneArt name={scene} eager decorative={sceneDecorative} sizes={sizes} className={className} />{row('animated', false)}</div>;
   const original = paintedOriginal(photo);
+  if (showsOriginal(photo)) {
+    return (
+      <figure className={cn('m-0 flex flex-col gap-1.5', figureClassName)}>
+        <Photo src={original} alt={PAINTED[photo][1]} eager sizes={sizes} className={className} />
+        {row('original')}
+      </figure>
+    );
+  }
   return (
     <figure className={cn('m-0 flex flex-col gap-1.5', figureClassName)}>
       <span className={cn('relative block overflow-hidden bg-xt-sand', className)}>
@@ -29,8 +41,8 @@ export function PaintedCover({ photo, scene, sceneDecorative, sizes, className, 
           <source type="image/avif" srcSet={paintedAvifSet(photo)} sizes={sizes} />
           <img src={`/img/cover/${photo}-640.webp`} alt={`Painting: ${PAINTED[photo][1]}`} width={640} height={480} fetchPriority="high" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
         </picture>
-        <RealPhotosButton />
       </span>
+      {row('animated')}
       {/* XTSY's own photos need no credit; everyone else's keep theirs, as their licences ask. */}
       {!original.startsWith('/img/o/') && <figcaption><PhotoCaption src={original} prefix="Painted from a photo by" color={captionColor} className={captionColor ? '[&_a]:text-inherit' : undefined} /></figcaption>}
     </figure>

@@ -48,7 +48,7 @@ export const ASKS: Ask[] = [
   { when: /\bwhen\b.*\bxtsy\b.*\b(start|open|begin|found)\w*|\bhow old is xtsy\b/, say: `XTSY celebrates its second anniversary at Christmas 2026. The company, ${BRAND.legalName}, was incorporated on ${BRAND.incorporationLabel}.`, link: { label: 'About XTSY', to: '/about' } },
 
   { when: /\b(upper|lower|top|bottom)\b.*\b(bunk|berth|bed)\b|\b(bunk|berth)\b/, say: 'I cannot choose or promise an upper or lower bunk. Please ask the Help desk when you book, and the team will tell you what is free.', desk: true },
-  { when: /\b(mixed|coed)\b.*\b(mean|women|men|boys|together)\b/, not: /\bstandard\b|\bprice\b/, say: 'Yes, a mixed dorm is shared by men and women. If you prefer, there is a 4-bed dorm for women only.', next: ['Women-only dorm price', 'What are the room prices?'] },
+  { when: /\b(mixed|coed)\b.*\b(mean|women|men|boys|together)\b/, not: /\bstandard\b|\bprice\b/, say: 'Yes, a mixed dorm is shared by men and women. There is also a 4-bed dorm for women only, currently sold out.', next: ['Women-only dorm price', 'What are the room prices?'] },
   { when: /\bprint\w*\b.*\bbooking\b|\bbooking\b.*\bprint\w*/, say: 'The site does not ask for a printed booking. Keep it on your phone and carry an original government photo ID.' },
   { when: /\bdriver\b.*\b(stay|sleep|room|accommodation)\b/, say: notYet('a rule on rooms for drivers'), desk: true },
   { when: /\bpassword\b/, say: 'The team at the hostel will give you the Wi-Fi password when you check in. I cannot share it here.' },
@@ -155,7 +155,7 @@ export const ASKS: Ask[] = [
   { when: /\b(school|college|student|corporate|office|team)\b.*\b(trips?|tours?|outing|retreat|picnic)\b/, say: 'XTSY plans private trips for schools, colleges and company teams. Send the Help desk your dates, number of people and the places you want, and the team will send a price.', desk: true, link: { label: 'Group bookings', to: '/stays/group-bookings-meghalaya' } },
   { when: /\b(senior citizen|elderly|old (people|parents|age)|grandparents)\b/, not: /\broot bridge|\btrek|\bnongriat/, say: 'Yes, trips are private, so the pace, walks and stays can be planned around older travellers. In Meghalaya, the root bridge at Riwai is an easy 10 to 15 minute walk, while the Nongriat bridge has about 3,500 steps each way.', desk: true },
   { when: /\btours?\b.*\b(tomorrow|today)\b|\btour starting\b/, say: 'XTSY tours are private and start on the date you choose, if a car and rooms are free. For a start this soon, please message the Help desk now.', desk: true },
-  { when: /\b(girls|women)\b.*\btrip\b|\ball women\b/, say: 'XTSY plans private trips for groups of women, with a women-only dorm at the hostel in Shillong. Most tour prices are for at least 4 guests.', desk: true, link: { label: 'For women travellers', to: '/stays/female-travellers' }, next: ['Women-only dorm price', 'Meghalaya tours for 4 people'] },
+  { when: /\b(girls|women)\b.*\btrip\b|\ball women\b/, say: 'XTSY plans private trips for groups of women, staying at the hostel in Shillong. The women-only dorm is currently sold out. Most tour prices are for at least 4 guests.', desk: true, link: { label: 'For women travellers', to: '/stays/female-travellers' }, next: ['Women-only dorm price', 'Meghalaya tours for 4 people'] },
 
   // ---- Reaching Shillong
   { when: /\b(train|railway)\b.*\bshillong\b|\bshillong\b.*\b(train|railway)\b|\bnearest (railway|train)\b/, at: [REACH, /nearest railway station/] },

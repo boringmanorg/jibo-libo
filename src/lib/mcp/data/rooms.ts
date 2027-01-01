@@ -55,11 +55,11 @@ export const MCP_ROOMS: McpRoom[] = [
     kind: "dorm",
     capacity: 4,
     property: "XTSY Travellers Hostel",
-    description: "Female-only dormitory with modern amenities and comfortable beds.",
+    description: "Currently sold out. Female-only dormitory with modern amenities and comfortable beds.",
     fromPriceInr: 650,
     originalPriceInr: 679,
     perUnit: "per bed / night",
-    bookable: true,
+    bookable: false,
     tag: "preferred_by_female",
   },
   {

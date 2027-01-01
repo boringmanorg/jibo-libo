@@ -23,7 +23,7 @@ const enquiryQuestion = { q: 'How can I request a tailored itinerary?', a: 'Shar
 export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
   '/': [
     { q: 'Where is XTSY Travellers Hostel?', a: 'XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018, near NIFT Shillong and IIM Shillong.' },
-    { q: 'Which stays can I enquire about at XTSY?', a: "In New Shillong: an 8-bed or 6-bed mixed dorm, a 6-bed standard dorm, a 4-bed women-only dorm, the King Room, the Triple Room and Experience by XTSY. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. You can also ask the desk about House of XTSY, Sohra and Shnonpedeng Riverside Camping." },
+    { q: 'Which stays can I enquire about at XTSY?', a: "In New Shillong: an 8-bed or 6-bed mixed dorm, a 6-bed standard dorm, a 4-bed women-only dorm (currently sold out), the King Room, the Triple Room and Experience by XTSY. Tap Book now on xtsy.one to see live availability and the full price for your dates, and book there. You can also ask the desk about House of XTSY, Sohra and Shnonpedeng Riverside Camping." },
     { q: 'Are XTSY stays in other towns owned by XTSY?', a: partnerQuestion.a },
     { q: 'Can I eat at XTSY?', a: `TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE}` },
   ],
@@ -61,7 +61,7 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     enquiryQuestion,
   ],
   '/stays/best-hostel-in-shillong': [
-    { q: 'Which dorm options does XTSY offer in Shillong?', a: 'XTSY offers four dorm choices: 8-bed mixed, 6-bed standard without lockers, 6-bed mixed and 4-bed women-only. Private options include King and Triple Rooms with Mountain View and Experience by XTSY. Check live availability for your dates on ZimmerStack.' },
+    { q: 'Which dorm options does XTSY offer in Shillong?', a: 'XTSY offers four dorm choices: 8-bed mixed, 6-bed standard without lockers, 6-bed mixed and 4-bed women-only (currently sold out). Private options include King and Triple Rooms with Mountain View and Experience by XTSY. Check live availability for your dates on ZimmerStack.' },
     { q: 'Is XTSY in Police Bazaar?', a: 'No. XTSY is on Mawdiangdiang Road in New Shillong Township, near NIFT Shillong and IIM Shillong. Plan a cab journey if you want to visit Police Bazaar.' },
     { q: 'How do I enquire about a hostel bed?', a: 'Open the hostel’s ZimmerStack booking page to choose dates, check live availability and review the final total. Follow the booking confirmation and payment instructions there. Contact the desk on WhatsApp for room questions; a WhatsApp conversation alone is not a confirmed booking.' },
   ],
@@ -104,8 +104,8 @@ export const RANKED_PAGE_QUESTIONS: Record<string, RankedQuestion[]> = {
     { q: 'Where is merchandise pickup planned?', a: 'The page lists pickup at XTSY Travellers Hostel or TAB Bistro by XTSY on Mawdiangdiang Road, New Shillong Township. Confirm ordering and pickup availability when the item launches.' },
   ],
   '/guides/shillong-dormitory': [
-    { q: 'How much is a dormitory bed in Shillong?', a: `At XTSY Travellers Hostel in New Shillong: ${dormRate('8-bed-mixed-dorm')} in the 8-bed mixed dorm, ${dormRate('6-bed-standard-dorm')} in the 6-bed standard dorm (no lockers), ${dormRate('6-bed-mixed-dorm')} in the 6-bed mixed dorm and ${dormRate('4-bed-female-only-dorm')} in the 4-bed women-only dorm, per person per night. Listed rates exclude breakfast and payment gateway charges; check the final total and live availability on ZimmerStack.` },
-    { q: 'Is there a women-only dormitory in Shillong?', a: `Yes. XTSY has a 4-bed women-only dorm at ${dormRate('4-bed-female-only-dorm')} a night, with lockers, reading lights and charging points.` },
+    { q: 'How much is a dormitory bed in Shillong?', a: `At XTSY Travellers Hostel in New Shillong: ${dormRate('8-bed-mixed-dorm')} in the 8-bed mixed dorm, ${dormRate('6-bed-standard-dorm')} in the 6-bed standard dorm (no lockers) and ${dormRate('6-bed-mixed-dorm')} in the 6-bed mixed dorm, per person per night. The 4-bed women-only dorm is currently sold out. Listed rates exclude breakfast and payment gateway charges; check the final total and live availability on ZimmerStack.` },
+    { q: 'Is there a women-only dormitory in Shillong?', a: `XTSY has a 4-bed women-only dorm, but it is currently sold out. When beds open again it is ${dormRate('4-bed-female-only-dorm')} a night, with lockers, reading lights and charging points.` },
     { q: 'Is the dormitory near Police Bazaar?', a: 'No. XTSY is in New Shillong Township, about 12 km from Police Bazaar, near IIM Shillong and NIFT. The desk can arrange a cab into the city.' },
     { q: 'Does XTSY have a four-bed mixed dorm?', a: 'No. The four-bed bookable dorm is women-only. Mixed dorm options are the six-bed and eight-bed dorms.' },
     { q: 'What facilities are described for XTSY dorm beds?', a: 'The 8-bed mixed, 6-bed mixed and 4-bed women-only dorms have lockers, reading lights and charging points. The 6-bed standard dorm has no lockers. Check the chosen room on ZimmerStack and ask the desk about any specific requirements.' },
