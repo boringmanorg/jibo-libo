@@ -39,7 +39,7 @@ function TourCard({ to, title, duration, badge, text, price, scene, enquire }: {
   return (
     <article className="xt-reveal xt-lift flex flex-col overflow-hidden rounded-3xl bg-white">
       <Link to={to} aria-label={title}>
-        <SceneArt name={scene} decorative className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw" />
+        <SceneArt name={scene} peek={to} decorative className="aspect-[16/10]" sizes="(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw" />
       </Link>
       <div className="flex flex-grow flex-col gap-2.5 p-6">
         <div className="flex flex-wrap gap-1.5">

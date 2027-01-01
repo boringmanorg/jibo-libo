@@ -31,6 +31,7 @@ import PerformanceMonitor from "@/components/PerformanceMonitor";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import RouteErrorBoundary from "@/components/RouteErrorBoundary";
 import ConsentModal from "@/components/consent/ConsentModal";
+import RealPhotoHost from "@/components/v2/RealPhotoHost";
 import DeferredFloatingWhatsApp from "@/components/DeferredFloatingWhatsApp";
 import BookingPolicyGate from "@/components/BookingPolicyGate";
 import NotFound from "@/pages/NotFound";
@@ -396,6 +397,7 @@ function RootComponent() {
                              </div>
                           </RouteBoundary>
                         </RouteErrorBoundary>
+                        {isGuestPage && <RealPhotoHost />}
                         <DeferredFloatingWhatsApp />
                         <BookingPolicyGate />
                       </TooltipProvider>

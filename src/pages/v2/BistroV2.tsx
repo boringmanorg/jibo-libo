@@ -2,6 +2,7 @@
  * /tab-bistro — TAB Bistro by XTSY, in the look of the printed menu (January 2027): its cover, its
  * illustrations and the full menu with veg, egg and non-veg marks.
  */
+import { RealPhotosButton } from '@/components/v2/RealPhotosButton';
 import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
@@ -84,7 +85,7 @@ export default function BistroV2() {
             </>
           }
           actions={<><Btn to="#book-a-table">Book a table</Btn><Btn to="#menu" kind="outline">View the menu</Btn><Btn to={reserve} kind="outline">WhatsApp us</Btn></>}
-          media={<BistroArt name="menu-cover" eager sizes="(min-width: 1024px) 45vw, 100vw" className="mx-auto h-auto w-full max-w-[620px] rounded-[32px]" />}
+          media={<div className="relative mx-auto w-full max-w-[620px]"><BistroArt name="menu-cover" eager sizes="(min-width: 1024px) 45vw, 100vw" className="mx-auto h-auto w-full max-w-[620px] rounded-[32px]" /><RealPhotosButton /></div>}
         />
         <Marquee className="bg-[#B3262E] text-[#FFFDF6]" markFill="#FFC21A" words={['Breakfast', 'Sandwiches', 'Coffee & shakes', 'South Indian', 'Indian', 'Biryani', 'Chinese', 'Tandoori', 'Pasta']} />
         <div className={`${PAD} pt-10`}><DineInOffer /></div>
