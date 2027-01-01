@@ -1,8 +1,14 @@
+import { execSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { remember } from '@/lib/helpline/brain/memory.server';
 import { buildTopics } from '@/pages/v2/faqData';
 import { WORKATION_PLANS } from '@/data/workationPlans';
 import { publicRate } from '@/data/publicRates';
+import { ALL_SEO_PAGES } from '@/data/seoPages';
+import { quickAnswerFor } from '@/lib/seo/programmaticSeo';
+import { XTSY_STAYS_ANSWER } from '@/data/hostelPolicies';
+import { OPERATING_MODEL } from '@/data/brandFacts';
 import { PANORAMA_DECORATION, PANORAMA_STAY_ONLY } from '@/data/panoramaPricing';
 
 /** Every question and answer on the public pages must agree with the owner's current facts (1 Jan 2027). */
@@ -47,5 +53,29 @@ describe('FAQ answers sitewide', () => {
   it('names all three places to stay', () => {
     const a = main.get('Does XTSY have properties in other places?')!;
     for (const name of ['XTSY Travellers Hostel', 'House of XTSY, Sohra', 'Shnonpedeng Riverside Camping']) expect(a).toContain(name);
+  });
+});
+
+/** Direct franchises: the hostel (with Experience by XTSY) and TAB Bistro. Accommodation partners: Sohra and Shnonpedeng (owner, 1 Jan 2027). */
+describe('where guests can stay, on every public page', () => {
+  const faqAndText = remember().passages.map((p) => `${p.path} | ${p.heading} | ${p.text}`);
+  const seo = ALL_SEO_PAGES.map((p) => `/guides/${p.slug} | ${JSON.stringify(p)} ${quickAnswerFor(p)}`);
+  const source = execSync("git ls-files 'src/**/*.ts' 'src/**/*.tsx' 'public/llms*.txt'", { encoding: 'utf8' }).trim().split('\n')
+    // Retired city pages: every address in this file that still says so redirects to /stays.
+    .filter((f) => f !== 'src/data/seoPagesOverridesBottom50.ts')
+    .map((f) => `${f} | ${readFileSync(f, 'utf8')}`);
+
+  it.each([
+    ['a single place to stay', /only stay is|own (stay|property|accommodation) (is )?only|own accommodation in New Shillong Township only|no other stays of its own|currently held? propert/i],
+    ['the camp or Sohra as a franchise or as our own', /franchise[- ](camp|partner|accommodation|held)|our own (Shnonpedeng|campsite|camp\b)|another franchise/i],
+    ['the old partner wording', /trusted travel partners?/i],
+  ])('never says %s', (_, wrong) => {
+    const hits = [...faqAndText, ...seo, ...source].filter((t) => wrong.test(t)).map((t) => `${t.split(' | ')[0]}: ${wrong.exec(t)![0]}`);
+    expect(hits).toEqual([]);
+  });
+
+  it('names the franchises and the accommodation partners', () => {
+    expect(XTSY_STAYS_ANSWER).toMatch(/Experience by XTSY\).*direct XTSY franchise.*trusted accommodation partners of Voyage by XTSY: House of XTSY, Sohra.*Shnonpedeng Riverside Camping/);
+    expect(OPERATING_MODEL).toMatch(/TAB Bistro by XTSY in New Shillong Township are direct franchises.*trusted accommodation partners of Voyage by XTSY/);
   });
 });

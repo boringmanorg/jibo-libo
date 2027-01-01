@@ -1,7 +1,8 @@
 /**
  * Partner stays outside New Shillong.
  *
- * XTSY owns one property, in New Shillong Township. Everywhere else, stays are arranged with
+ * XTSY Travellers Hostel is a direct franchise; House of XTSY, Sohra and the Shnonpedeng camp are accommodation
+ * partners with their own pages. On other trips, stays are arranged with
  * local homestays and guest houses we have stayed in ourselves, so the money stays with them and
  * XTSY is not competing with the people who live there.
  *

@@ -89,6 +89,7 @@ export const SOHRA_FAQS = [
   { q: 'How far is Sohra from Shillong, and how do I get there?', a: 'Sohra is about 54 km from Shillong by road. Most guests come by taxi or their own car from Shillong. From Guwahati, travel to Shillong first and continue to Sohra.' },
   { q: 'When is the best time to stay in Sohra?', a: 'December to February are the driest months, with clear views and cool days. June and July are the wettest, when the waterfalls are fullest but clouds can hide the views. Sohra gets more than 10,000 mm of rain in an average year, so pack rain gear in any season.' },
   { q: 'What is close to the house?', a: 'Mawsmai Cave and Orange Roots restaurant are each about 3 km away. Nohkalikai Falls, Seven Sisters Falls, Arwah Cave, Dainthlen Falls and the Nongriat living root bridges are all in the Sohra area.' },
+  { q: 'Who runs House of XTSY, Sohra?', a: 'House of XTSY, Sohra is a trusted accommodation partner of Voyage by XTSY. You book through the XTSY desk on WhatsApp, which stays your contact.' },
   { q: 'What are the check-in and check-out times?', a: `Check-in is from ${HOSTEL_POLICIES.checkIn} and check-out is by ${HOSTEL_POLICIES.checkOut}, the same as XTSY Travellers Hostel.` },
   { q: 'Are children and pets allowed?', a: 'Yes. Children are welcome, and children under 5 stay free. Pets are allowed with additional charges; ask the desk about your pet before booking.' },
   { q: 'Is smoking allowed?', a: 'Yes, smoking is allowed at the house.' },

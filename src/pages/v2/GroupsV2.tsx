@@ -108,7 +108,7 @@ export default function GroupsV2() {
         <section className={`${PAD} grid items-start gap-10 pb-16 lg:grid-cols-12`}>
           <div className="xt-reveal flex flex-col gap-4 lg:col-span-5">
             <h2 className="xt-display m-0 text-[48px] leading-[0.9] sm:text-[64px]">Tell us about your group</h2>
-            <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Your enquiry goes straight to the XTSY desk. Our own stay is in New Shillong Township; outside New Shillong, private group trips include hotels, transport and guides, with XTSY as your single point of contact.</p>
+            <p className="m-0 text-[16px] leading-relaxed text-xt-mute">Your enquiry goes straight to the XTSY desk. XTSY Travellers Hostel is in New Shillong Township, with trusted accommodation partners in Sohra and Shnonpedeng; private group trips include hotels, transport and guides, with XTSY as your single point of contact.</p>
           </div>
           <div className="lg:col-span-7">
             <EnquiryForm

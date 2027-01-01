@@ -96,7 +96,7 @@ export const MERGED_GUIDES: Record<string, string> = {
     'hostel-near-iit-guwahati', 'accommodation-near-iit-guwahati', 'student-accommodation-near-iit-guwahati', 'parent-stay-near-iit-guwahati',
     'best-hostel-in-guwahati', 'hostel-near-guwahati-airport', 'best-guesthouse-in-guwahati', 'guesthouse-near-guwahati-airport',
   ].map((s) => [s, STAYS])),
-  // XTSY has no stays or stay partners outside New Shillong and its Shnonpedeng franchise camp (owner, 5 Dec 2026).
+  // XTSY has no stays or stay partners outside New Shillong, Sohra and Shnonpedeng (owner, 1 Jan 2027).
   ...Object.fromEntries(['cherrapunji', 'kohima', 'imphal', 'guwahati'].flatMap((t) => [
     `best-hostel-in-${t}`, `hostel-near-${t}-airport`, `best-homestay-in-${t}`, `homestay-near-${t}-airport`,
     `best-guesthouse-in-${t}`, `guesthouse-near-${t}-airport`, `best-glamping-in-${t}`, `glamping-near-${t}-airport`,

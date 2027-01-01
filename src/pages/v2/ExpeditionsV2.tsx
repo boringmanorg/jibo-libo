@@ -17,7 +17,7 @@ import { RealPhotos } from '@/components/v2/RealPhotos';
 import { BOOKING_URL } from '@/data/booking';
 
 const typeLabel = (t: string) => (t === '4x4' ? '4x4' : 'Motorbike');
-const PARTNER_NOTE = 'XTSY’s own stay is in New Shillong Township. Vehicles, hotels and support further along each route are included, with the XTSY desk as your single point of contact.';
+const PARTNER_NOTE = 'XTSY Travellers Hostel is in New Shillong Township. Vehicles, hotels and support further along each route are included, with the XTSY desk as your single point of contact.';
 
 function RouteCard({ r, type }: { r: ExpeditionRouteStub; type: ExpeditionType }) {
   const d = r.byType[type];

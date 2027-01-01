@@ -9,7 +9,7 @@ export default function StayAndTourCTA({ place }: { place?: string }) {
       <p className="m-0 text-[16px] leading-relaxed text-xt-mute">
         Base yourself at <Link to="/stays/best-hostel-in-shillong" className="font-bold text-xt-crimson">XTSY Travellers Hostel</Link> in New Shillong Township (dorm beds from ₹450 a night), or book a{' '}
         <Link to="/tours/meghalaya-tour-packages" className="font-bold text-xt-crimson">private Meghalaya tour</Link> on your own dates.
-        {place ? ` Ask us how to fit ${place} in.` : ''} XTSY's only stay is in New Shillong; hotels are included on multi-day tours.
+        {place ? ` Ask us how to fit ${place} in.` : ''} You can also stay with our trusted accommodation partners in Sohra and Shnonpedeng, and multi-day tours include hotels.
       </p>
       <button
         type="button"

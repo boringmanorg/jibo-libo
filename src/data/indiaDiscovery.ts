@@ -27,7 +27,7 @@ const SEASON_SLUG: Record<'winter' | 'summer' | 'monsoon', string> = {
 const SOURCES_SEASONAL = `Seasonal advice: XTSY editorial, from each destination’s usual weather and opening seasons; check park and road status before you go. Checked ${CHECKED}.`;
 const PLAN_WITH_XTSY = {
   heading: 'Plan it with XTSY',
-  content: 'XTSY plans trips in Northeast India, Nepal, Bhutan, Kerala and Tamil Nadu, with hotels from its network and its own hostel in New Shillong Township. Message the desk with your dates.',
+  content: 'XTSY plans trips in Northeast India, Nepal, Bhutan, Kerala and Tamil Nadu, with hotels from its network and XTSY Travellers Hostel in New Shillong Township. Message the desk with your dates.',
   listItems: [
     'Private Meghalaya tours from Guwahati, on your own dates',
     'Nepal and Bhutan trips from India, planned on WhatsApp',

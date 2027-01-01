@@ -165,7 +165,7 @@ function stayPage(slug: string, p: NSPlace, who: string, extraFaq: { question: s
     quickAnswer: `XTSY Travellers Hostel is ${away(p)}. Dorm beds from ${dorm()} and the King Room at ${king()} a night, with TAB Bistro on site and pay-at-hotel booking.`,
     sections: [
       { heading: `About ${p.name}`, content: p.facts.length ? p.facts.join(' ') : `${p.name} is ${fmtKm(p.roadKm!)} by road from XTSY Travellers Hostel.`, listItems: [] },
-      { heading: 'Staying at XTSY', content: `XTSY Travellers Hostel is XTSY's own stay, on Mawdiangdiang Road in New Shillong Township.`, listItems: [
+      { heading: 'Staying at XTSY', content: `XTSY Travellers Hostel, a direct XTSY franchise, is on Mawdiangdiang Road in New Shillong Township.`, listItems: [
         `Distance: ${away(p)}`,
         `Dorm beds from ${dorm()} a night, including a women-only dorm`,
         `King Room with Mountain View: ${king()} a night`,
@@ -271,7 +271,7 @@ export const NEW_SHILLONG_PAGES: Page[] = [
       { heading: 'Distances from XTSY by road', content: 'Road distances from XTSY Travellers Hostel on Mawdiangdiang Road; allow extra time in traffic and rain.', listItems: [
         ...NS_PLACES.filter((p) => p.roadKm).sort((a, b) => a.roadKm! - b.roadKm!).map((p) => `${p.name}: ${fmtKm(p.roadKm!)}`),
       ] },
-      { heading: 'Where to stay and eat', content: `XTSY Travellers Hostel is XTSY's own stay here: dorm beds from ${dorm()}, the King Room at ${king()} and the Experience by XTSY glass suite. TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE} For stays elsewhere, the XTSY desk can help find a hotel through its accommodation network.`, listItems: [] },
+      { heading: 'Where to stay and eat', content: `XTSY Travellers Hostel has dorm beds from ${dorm()}, the King Room at ${king()} and the Experience by XTSY glass suite. TAB Bistro by XTSY is on site. ${BISTRO_HOURS_SENTENCE} For stays elsewhere, the XTSY desk can help find a hotel through its accommodation network.`, listItems: [] },
       { heading: 'Sources', content: `New Shillong (Wikipedia); Hub Network, 27 Aug 2026; Lokmat Times, 8 May 2025; IIM Shillong, NIFT Shillong, NEIGRIHMS and NEIAH official sites. Road distances confirmed by XTSY. Checked ${NS_CHECKED}.`, listItems: [] },
     ],
     faqs: [

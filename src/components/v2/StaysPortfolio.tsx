@@ -18,14 +18,14 @@ export function StaysPortfolio({ heading = 'Stay with XTSY', as: Heading = 'h2' 
       <div className="flex max-w-3xl flex-col gap-3">
         <Heading id="xtsy-stays" className="xt-display m-0 text-[44px] leading-[0.95] sm:text-[64px]">{tm(heading)}</Heading>
         <p className="m-0 text-[17px] leading-relaxed text-xt-mute">
-          Stay in New Shillong, beside the river at Shnonpedeng, or in Sohra (Cherrapunji). Only XTSY Travellers Hostel has online booking and live availability; check the camp and House of XTSY, Sohra on WhatsApp.
+          Stay in New Shillong, beside the river at Shnonpedeng, or in Sohra (Cherrapunji). The hostel is a direct XTSY franchise; the camp and House of XTSY, Sohra are trusted accommodation partners of Voyage by XTSY. Only XTSY Travellers Hostel has online booking and live availability; check the other two on WhatsApp.
         </p>
       </div>
       {/* /stays opens with an illustrated cover; every stay card below keeps its real photo. */}
       {Heading === 'h1' && <PageCover className="aspect-[4/3]" />}
       </div>
 
-      {/* Flagship: the one property XTSY runs itself, so it gets the full width. */}
+      {/* Flagship: XTSY's direct franchise, so it gets the full width. */}
       <article className="grid overflow-hidden rounded-[28px] bg-xt-ink text-xt-paper lg:grid-cols-12">
         <Photo src={COVERS.home} alt="XTSY Travellers Hostel entrance with its bamboo walkway and lit XTSY sign, New Shillong Township" className="aspect-[4/3] lg:col-span-7 lg:aspect-auto lg:min-h-[420px]" sizes="(max-width: 1024px) 100vw, 58vw" />
         <div className="flex flex-col gap-4 p-7 sm:p-10 lg:col-span-5">

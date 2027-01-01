@@ -1,6 +1,6 @@
 /**
  * /stays/campsite-dawki — Shnonpedeng riverside camping (the URL is kept for existing links).
- * The camp is an XTSY franchise accommodation partner; the partner runs the camp and its meals,
+ * The camp is a trusted accommodation partner of Voyage by XTSY; the partner runs the camp and its meals,
  * and the XTSY desk takes the booking. Prices come from src/data/shnonpedengCamp.ts.
  */
 import { PageCover } from '@/components/v2/RouteHeroCard';
@@ -12,7 +12,7 @@ const inr = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 
 const FAQS = [
   { q: 'Where is the camp?', a: `${CAMP.where}. Tell the XTSY desk your dates and it shares directions, or arranges a ride from New Shillong.` },
-  { q: 'Who runs the camp?', a: `${CAMP.name} is an XTSY franchise accommodation partner. The partner runs the camp and its meals; it is not run by TAB Bistro or XTSY Travellers Hostel. You book through the XTSY desk, which stays your contact.` },
+  { q: 'Who runs the camp?', a: `${CAMP.name} is a trusted accommodation partner of Voyage by XTSY. The partner runs the camp and its meals; it is not run by TAB Bistro or XTSY Travellers Hostel. You book through the XTSY desk, which stays your contact.` },
   { q: 'What does a tent cost?', a: `A full tent for two is ${inr(CAMP_PLANS.tent.price)} a night, with camping and bonfire. A tent for one is ${inr(CAMP_PLANS.bed.price)} a night.` },
   { q: 'Can I add meals?', a: `Yes, add them with your booking. Choose a breakfast and dinner combo at ${inr(CAMP_MEALS.combo.price)}, breakfast only at ${inr(CAMP_MEALS.breakfast.price)}, or vegetarian dinner only at ${inr(CAMP_MEALS.dinnerVeg.price)}, per person. The partner prepares the meals.` },
   { q: 'What is the cancellation policy?', a: 'Bookings are non-refundable. You can change your dates once, if you ask at least 14 days before check-in, subject to availability.' },
@@ -30,7 +30,7 @@ export default function CampsiteV2() {
           eyebrowColor="#F2B8C2"
           eyebrow={`${CAMP.name} · ${CAMP.partnerLine}`}
           title={CAMP.name}
-          text={`Riverside tents at Shnonpedeng with a bonfire in the evening. ${CAMP.name} is an XTSY franchise accommodation partner: the partner runs the camp and its kitchen, and the XTSY desk takes your booking and stays your contact.`}
+          text={`Riverside tents at Shnonpedeng with a bonfire in the evening. ${CAMP.name} is a trusted accommodation partner of Voyage by XTSY: the partner runs the camp and its kitchen, and the XTSY desk takes your booking and stays your contact.`}
           actions={<><Btn to={wa} className="h-auto min-h-14 whitespace-normal py-3 text-center">Check availability on WhatsApp</Btn></>}
           media={<PageCover />}
         />

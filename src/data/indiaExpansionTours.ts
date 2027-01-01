@@ -6,7 +6,7 @@
  * - Others are priced on request (price: "On request"): every trip is private and quoted for the
  *   traveller's dates, group size and hotel category. Cards and pages show "Price on request"
  *   and an Enquire / Get a quote button instead of a per-person price.
- * - XTSY's own property is only in New Shillong Township; on these tours stays, vehicles and
+ * - XTSY has no stays on these routes; on these tours stays, vehicles and
  *   local guides are included, XTSY is the single contact.
  * - Listing order across the site puts Meghalaya and Northeast tours first; these follow
  *   (see sortToursForDisplay in travelData.ts).
