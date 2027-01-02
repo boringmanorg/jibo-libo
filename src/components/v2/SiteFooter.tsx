@@ -4,9 +4,10 @@
  */
 import { tm } from '@/lib/tm';
 import { PlatformLogoStrip } from '@/components/v2/PlatformLogoStrip';
-import { LISTING_LOGOS, SOCIAL_LOGOS } from '@/data/platformLogos';
+import { LISTING_LOGOS } from '@/data/platformLogos';
 import { Link } from '@/lib/router-compat';
 import { Marquee, XtsyMark, WHATSAPP_DISPLAY } from './primitives';
+import { SocialLinks } from './SocialLinks';
 import { Skyline } from './Spot';
 import { BOOKING_URL } from '@/data/booking';
 
@@ -103,8 +104,8 @@ export default function SiteFooter() {
               <br />
               <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="inline-block py-1.5 text-xt-paper hover:text-xt-rose">Get directions</a>
             </p>
-            <PlatformLogoStrip logos={SOCIAL_LOGOS} size={28} label="Follow us" showNames className="text-xt-paper" />
-            <PlatformLogoStrip logos={LISTING_LOGOS} size={28} label="Find us on" className="text-xt-paper" />
+            <SocialLinks />
+            <div className="flex flex-col gap-1"><span className="text-[16px] font-extrabold text-white">Find us on</span><PlatformLogoStrip logos={LISTING_LOGOS} size={28} className="text-xt-paper" /></div>
           </div>
           {COLS.map((col) => (
             <nav key={col.title} aria-label={col.title} className="flex flex-col gap-2.5">

@@ -14,7 +14,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import DestinationCard from '@/components/destinations/DestinationCard';
 import PlanTripLinks from '@/components/PlanTripLinks';
 import { PhotoGallery } from '@/components/ui/photo-gallery';
-import { Calendar, Mountain, TreePine, Waves, ChevronDown } from 'lucide-react';
+import { Home, Calendar, Mountain, Waves, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   meghalayaDestinations,
@@ -238,7 +238,7 @@ const ThingsToDoInMeghalaya = () => {
           {/* Best Villages */}
           <section>
             <h2 className="text-2xl md:text-3xl font-bold text-foreground flex items-center gap-2">
-              <TreePine className="h-6 w-6 text-primary" />
+              <Home className="h-6 w-6 text-primary" />
               Best Villages to Visit
             </h2>
             <p className="mt-3 text-muted-foreground leading-relaxed">

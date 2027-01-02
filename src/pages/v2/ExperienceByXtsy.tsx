@@ -17,6 +17,7 @@ import B2BBookingForm from '@/components/B2BBookingForm';
 import { IMG } from '@/data/v2Images';
 import { PageShell, Btn, Section, H2, FeatureCards, PriceCards, FaqList, PAD } from '@/components/v2/blocks';
 import { Photo, waLink } from '@/components/v2/primitives';
+import type { SpotName } from '@/components/v2/Spot';
 import { inr, roomPrice } from '@/components/v2/pricing';
 import { PANORAMA_DECORATION } from '@/data/panoramaPricing';
 import { TiltedGridHero } from '@/components/ui/tilted-grid-hero';
@@ -34,19 +35,17 @@ function stripSrc(src: string): string {
 
 const LOVE: [string, string, number][] = [
   ['sparkles_3d', '-left-1 top-0 h-9 w-9 sm:left-0 sm:h-14 sm:w-14', 0],
-  ['shooting_star_3d', '-right-1 -top-2 h-9 w-9 sm:right-0 sm:h-14 sm:w-14', 1],
-  ['crescent_moon_3d', 'left-2 bottom-0 hidden h-12 w-12 sm:block', 2],
   ['heart_with_ribbon_3d', '-right-1 bottom-0 h-9 w-9 sm:right-2 sm:h-14 sm:w-14', 1],
 ];
 
-const FEATURES = [
-  { t: '270° glass walls', d: 'Mountains, forest and sky on three sides.' },
-  { t: 'Night views', d: 'Hills and sky through the glass. The UV-treated glass cuts visibility, and night views depend on the weather; stargazing is never promised.' },
-  { t: 'Queen bed', d: 'Hotel-grade linen and two comfort pillows each.' },
-  { t: 'Private en-suite', d: 'Premium fittings, with a view of its own.' },
-  { t: 'Air conditioning', d: 'Comfortable in every season.' },
-  { t: 'Stable business internet', d: 'Good for a morning call, if you must.' },
-  { t: 'QLED 4K TV', d: 'Netflix ready for rainy Meghalaya evenings.' },
+const FEATURES: { art: SpotName; t: string; d: string }[] = [
+  { art: 'window', t: '270° glass walls', d: 'Mountains, forest and sky on three sides.' },
+  { art: 'night', t: 'Night views', d: 'Hills and sky through the glass. The UV-treated glass cuts visibility, and night views depend on the weather; stargazing is never promised.' },
+  { art: 'double-bed', t: 'Queen bed', d: 'Hotel-grade linen and two comfort pillows each.' },
+  { art: 'bath', t: 'Private en-suite', d: 'Premium fittings, with a view of its own.' },
+  { art: 'aircon', t: 'Air conditioning', d: 'Comfortable in every season.' },
+  { art: 'laptop', t: 'Stable business internet', d: 'Good for a morning call, if you must.' },
+  { art: 'tv', t: 'QLED 4K TV', d: 'Netflix ready for rainy Meghalaya evenings.' },
 ];
 
 const FAQS = [
@@ -72,7 +71,7 @@ export default function ExperienceByXtsy() {
         <section className="xt-suite-motion relative overflow-hidden pt-14 sm:pt-20" style={{ background: '#1F2438', color: '#F4EFE8' }}>
           <div className={`${PAD} relative mx-auto flex max-w-[1400px] flex-col items-center gap-6 text-center`}>
             <PageCover className="aspect-[16/10] sm:aspect-[16/8]" figureClassName="w-full max-w-[860px]" />
-            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]" style={{ color: '#E07A8B' }}>India’s Most Romantic Couple <span className="relative inline-block">En-suite<img loading="lazy" src="/img/emoji/glowing_star_3d.png" alt="" aria-hidden="true" width={40} height={40} className="xt-love pointer-events-none absolute -top-8 left-1/2 h-7 w-7 -translate-x-1/2 sm:-top-10 sm:h-9 sm:w-9" /></span></div>
+            <div className="xt-in xt-eyebrow text-[15px] sm:text-[18px]" style={{ color: '#E07A8B' }}>India’s Most Romantic Couple En-suite</div>
             <div className="relative w-full px-6 sm:px-12">
               {LOVE.map(([f,c,k]) => (
                 <img loading="lazy" key={f} src={`/img/emoji/${f}.png`} alt="" aria-hidden="true" width={64} height={64} decoding="async" className={`xt-love pointer-events-none absolute select-none drop-shadow-[0_8px_18px_rgba(224,122,139,0.45)] ${c}`} style={{ animationDuration: `${4 + k * 1.1}s`, animationDelay: `${k * 0.7}s` }} />

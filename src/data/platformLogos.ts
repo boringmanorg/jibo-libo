@@ -3,8 +3,6 @@
  * they are never links, so no visitor is redirected off xtsy.one from the hero or footer strips.
  * Presence/reviews only — never implies booking availability on that platform.
  */
-import youtube from '@/assets/platforms/youtube-logo.webp.asset.json';
-import instagram from '@/assets/platforms/instagram-logo.webp.asset.json';
 import google from '@/assets/platforms/google-logo.webp.asset.json';
 import tripadvisor from '@/assets/platforms/tripadvisor-logo.webp.asset.json';
 import expedia from '@/assets/platforms/expedia-logo.webp.asset.json';
@@ -17,12 +15,6 @@ import airbnb from '@/assets/platforms/airbnb-logo-icon.webp.asset.json';
 import trip from '@/assets/platforms/trip-com-logo.png.asset.json';
 
 export type PlatformLogo = { name: string; src: string; ratio: number; href?: string };
-
-export const SOCIAL_LOGOS: PlatformLogo[] = [
-  { name: 'Instagram', src: instagram.url, ratio: 1, href: 'https://www.instagram.com/xtsy.shillong?utm_source=xtsy.one&utm_medium=referral&utm_campaign=footer' },
-  { name: 'TAB Bistro Instagram', src: instagram.url, ratio: 1, href: 'https://www.instagram.com/tabbistro.shillong?utm_source=xtsy.one&utm_medium=referral&utm_campaign=footer' },
-  { name: 'YouTube', src: youtube.url, ratio: 192 / 135, href: 'https://www.youtube.com/@voyagebyxtsy' },
-];
 
 export const LISTING_LOGOS: PlatformLogo[] = [
   { name: 'Google', src: google.url, ratio: 318 / 325 },
@@ -38,4 +30,4 @@ export const LISTING_LOGOS: PlatformLogo[] = [
 ];
 
 export const logoFor = (platform: string) =>
-  [...LISTING_LOGOS, ...SOCIAL_LOGOS].find((l) => l.name.toLowerCase() === platform.toLowerCase());
+  LISTING_LOGOS.find((l) => l.name.toLowerCase() === platform.toLowerCase());

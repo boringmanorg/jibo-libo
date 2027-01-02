@@ -1,3 +1,4 @@
+import { XTSY_SAME_AS } from '@/data/socialProfiles';
 import { XTSY_STAYS_ANSWER } from '@/data/hostelPolicies';
 /**
  * /about — About XTSY (redesign). Keeps the Organization + Hostel JSON-LD.
@@ -53,7 +54,7 @@ export default function AboutV2() {
     <>
       <SEOHead structuredDataOnly title={seo.title} description={seo.description} keywords={seo.keywords} canonicalUrl="https://xtsy.one/about" />
       <Helmet>
-        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: 'XTSY Travellers Hostel', url: 'https://xtsy.one', telephone: '+918837317070', email: 'booking@xtsy.one', address: ADDRESS, sameAs: ['https://www.instagram.com/xtsy.shillong', 'https://www.youtube.com/@voyagebyxtsy'] })}</script>
+        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Organization', name: 'XTSY Travellers Hostel', url: 'https://xtsy.one', telephone: '+918837317070', email: 'booking@xtsy.one', address: ADDRESS, sameAs: XTSY_SAME_AS })}</script>
         <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Hostel', name: 'XTSY Travellers Hostel', url: 'https://xtsy.one/about', telephone: '+918837317070', address: ADDRESS, petsAllowed: true })}</script>
       </Helmet>
       <PageShell>

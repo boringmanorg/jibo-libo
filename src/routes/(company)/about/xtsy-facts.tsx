@@ -1,3 +1,4 @@
+import { XTSY_SAME_AS } from '@/data/socialProfiles';
 import { createFileRoute } from "@tanstack/react-router";
 import XtsyFacts from "@/pages/XtsyFacts";
 import { buildRouteHead } from "@/lib/seo-head";
@@ -28,8 +29,7 @@ const organizationSchema = {
     { '@type': 'ContactPoint', contactType: 'customer support', email: 'admin@xtsy.one' },
   ],
   sameAs: [
-    'https://www.youtube.com/@XTSY_Voyage',
-    'https://www.instagram.com/xtsy.shillong',
+    ...XTSY_SAME_AS,
     'https://maps.google.com/maps?cid=8608608996389917352',
   ],
   // Brands it owns. The hostel and restaurant are franchise operations, so they are not listed as sub-organisations.

@@ -22,6 +22,7 @@ import { DINE_IN_DISCOUNT } from '@/data/tabBistroOffer';
 import { LiveTables } from '@/components/v2/LiveTables';
 import { BISTRO_BREAKFAST, BISTRO_BREAKFAST_LAST_ORDER, BISTRO_EVENING, BISTRO_HOURS_SENTENCE, BISTRO_HOURS_SHORT, BISTRO_LAST_ORDER, BISTRO_LUNCH_DETAILS } from '@/data/tabBistroHours';
 import { BistroArt } from '@/components/v2/bistro/BistroArt';
+import { Spot } from '@/components/v2/Spot';
 import { BistroMenu } from '@/components/v2/bistro/BistroMenu';
 import { BistroThanks } from '@/components/v2/bistro/BistroThanks';
 import { BOOKING_URL } from '@/data/booking';
@@ -132,12 +133,12 @@ export default function BistroV2() {
           <Photo src={first(IMG.bistro)} alt="TAB Bistro by XTSY" tone="sand" className="min-h-[320px] rounded-[32px]" />
           <ul className="m-0 flex list-none flex-col justify-center gap-6 rounded-[32px] bg-[#0B5A34] p-8 text-[#FFFDF6] sm:p-10">
             {[
-              { t: 'In the pines', d: 'Tables among the trees of New Shillong, a few steps from the hostel.', a: 'latte' as const },
-              { t: 'Laptop-friendly', d: 'Wi-Fi and plugs for remote workers during breakfast and dinner service.', a: 'cold-coffee' as const },
-              { t: 'Rooftop deck soon', d: 'A dining deck with panoramic views is on the way.', a: 'fresh-lime' as const },
+              { t: 'In the pines', d: 'Tables among the trees of New Shillong, a few steps from the hostel.', a: 'pines' as const },
+              { t: 'Laptop-friendly', d: 'Wi-Fi and plugs for remote workers during breakfast and dinner service.', a: 'laptop' as const },
+              { t: 'Rooftop deck soon', d: 'A dining deck with panoramic views is on the way.', a: 'terrace' as const },
             ].map((y) => (
               <li key={y.t} className="flex items-center gap-5">
-                <BistroArt name={y.a} decorative sizes="96px" className="h-auto w-[84px] shrink-0" />
+                <Spot name={y.a} size={84} />
                 <div>
                   <h3 className="xt-display m-0 text-[32px] font-normal leading-none">{tm(y.t)}</h3>
                   <p className="m-0 mt-1.5 text-[16px] leading-normal text-[#DCEBDF]">{y.d}</p>

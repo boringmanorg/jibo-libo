@@ -1,3 +1,4 @@
+import { REMOVED_PATHS } from '@/data/removedPages';
 import { CardPhoto } from '@/components/v2/CoverPhoto';
 import { PhotoRow } from '@/components/v2/PhotoRow';
 import { coverKey } from '@/data/photoLibrary';
@@ -40,7 +41,7 @@ const DestinationsIndex = () => (
               </h2>
               <p className="text-sm text-muted-foreground mb-4">{state.blurb}</p>
               <ul className="flex flex-wrap gap-2">
-                {state.cities.map(city => (
+                {state.cities.filter((city) => !(`/destinations/${state.slug}/${city.slug}` in REMOVED_PATHS)).map(city => (
                   <li key={city.slug}>
                     <Link
                       to={`/destinations/${state.slug}/${city.slug}`}

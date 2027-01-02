@@ -4049,5 +4049,51 @@ export const PLACE_PHOTOS: Record<string, SitePhoto> = {
   "page": "https://commons.wikimedia.org/wiki/File:Rock_Fortress_-_Tiruchirappalli_-_India.JPG",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "couple-laitlum": {
+  "w": 1280,
+  "h": 946,
+  "srcs": [
+   [
+    480,
+    "/img/pl/couple-laitlum-480.webp"
+   ],
+   [
+    640,
+    "/img/pl/couple-laitlum-640.webp"
+   ],
+   [
+    828,
+    "/img/pl/couple-laitlum-828.webp"
+   ],
+   [
+    1280,
+    "/img/pl/couple-laitlum-1280.webp"
+   ]
+  ],
+  "avifSrcs": [
+   [
+    480,
+    "/img/pl/couple-laitlum-480.avif"
+   ],
+   [
+    640,
+    "/img/pl/couple-laitlum-640.avif"
+   ],
+   [
+    828,
+    "/img/pl/couple-laitlum-828.avif"
+   ],
+   [
+    1280,
+    "/img/pl/couple-laitlum-1280.avif"
+   ]
+  ],
+  "alt": "Two visitors above the clouds at Laitlum, Meghalaya",
+  "by": "JyotiPN",
+  "source": "commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Laitlum_in_monsoon_season.jpg",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 };

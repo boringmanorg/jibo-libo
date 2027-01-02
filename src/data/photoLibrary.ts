@@ -12,6 +12,7 @@ export const LIBRARY: Record<string, readonly [original: string, shows: string]>
   'act-cherry-blossom-shillong': ['pl/1280', 'Cherry blossom in Shillong'],
   'act-kayaking-meghalaya': ['pl/1280', 'Kayaking on a river in India'],
   'act-zip-lining-meghalaya': ['pl/1280', 'Zip-line over a forest canopy'],
+  'couple-laitlum': ['pl/1280', 'Two visitors above the clouds at Laitlum, Meghalaya'],
   'couple-meghalaya-1': ['pl/1280', 'A couple setting off for the double-decker root bridge, Meghalaya'],
   'dest-arwah-cave': ['sp/1280', 'Arwah Cave'],
   'dest-balpakram-national-park': ['sp/1280', 'Balpakram National Park'],

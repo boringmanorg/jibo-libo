@@ -130,10 +130,10 @@ export default function RentalsV2() {
         <Section className="bg-xt-cream">
           <H2 eyebrow="Every rental">Included</H2>
           <FeatureCards items={[
-            { t: 'Free pickup in Guwahati', d: `At ${RENTAL_PICKUP_POINTS}. Shillong, Silchar and other areas are charged.` },
-            { t: 'No km limit', d: 'Drive as far as the trip takes you; fuel is extra.' },
-            { t: '24/7 support', d: 'Round-the-clock roadside assistance.' },
-            { t: 'Driver available', d: 'Experienced local drivers on request.' },
+            { art: 'map', t: 'Free pickup in Guwahati', d: `At ${RENTAL_PICKUP_POINTS}. Shillong, Silchar and other areas are charged.` },
+            { art: 'road', t: 'No km limit', d: 'Drive as far as the trip takes you; fuel is extra.' },
+            { art: 'wrench', t: '24/7 support', d: 'Round-the-clock roadside assistance.' },
+            { art: 'car', t: 'Driver available', d: 'Experienced local drivers on request.' },
           ]} />
         </Section>
 

@@ -1,3 +1,4 @@
+import { publicRate } from '@/data/publicRates';
 import { tm } from '@/lib/tm';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { RealPhotos } from '@/components/v2/RealPhotos';
@@ -12,7 +13,7 @@ import BookDirectComparison from '@/components/hostel/BookDirectComparison';
 import HostelDealsFAQ from '@/components/hostel/HostelDealsFAQ';
 import { hostelDealFaqEntities } from '@/data/hostelBookingFaqs';
 import { openWhatsApp } from '@/utils/privacyCompliantWhatsApp';
-import {
+import { BedDouble,
   Backpack, IndianRupee, Train, MapPin, CalendarCheck, MessageCircle,
   Bed, Check, Compass, Sun, Wallet, Shield,
 } from 'lucide-react';
@@ -321,7 +322,7 @@ const BackpackingIndia = memo(() => {
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
               {[
                 { name: '8-Bed Mixed Dorm', price: '₹450', note: 'Best budget-friendly bed, best for long stays' },
-                { name: '6-Bed Mixed Dorm', price: '₹469', note: 'More space, most popular with backpackers' },
+                { name: '6-Bed Mixed Dorm', price: `₹${publicRate('6-bed-mixed-dorm')}`, note: 'More space, most popular with backpackers' },
                 { name: 'Female-only Dorm', price: 'Sold out', note: 'Women only; no beds free at the moment' },
                 { name: 'Private Double Room', price: '₹2,600', note: 'For couples and rest days' },
               ].map((r) => (
@@ -329,7 +330,7 @@ const BackpackingIndia = memo(() => {
                   <CardContent className="p-5 flex items-start justify-between gap-4">
                     <div>
                       <h3 className="font-semibold text-foreground text-sm flex items-center gap-2">
-                        <Bed className="w-4 h-4 text-primary" aria-hidden="true" /> {r.name}
+                        {r.name.startsWith('Private') ? <BedDouble className="w-4 h-4 text-primary" aria-hidden="true" /> : <Bed className="w-4 h-4 text-primary" aria-hidden="true" />} {r.name}
                       </h3>
                       <p className="text-sm text-muted-foreground mt-1">{r.note}</p>
                     </div>

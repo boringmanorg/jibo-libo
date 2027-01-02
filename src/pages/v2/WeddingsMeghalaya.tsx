@@ -36,7 +36,7 @@ export default function WeddingsMeghalaya() {
     <>
       <Helmet><script type="application/ld+json">{JSON.stringify(ld)}</script></Helmet>
       <PageShell bar={{ label: 'Get a quote', to: weddingWa(), note: 'Meghalaya weddings' }} cta={{ title: 'Tell us your story.', sub: 'Share your dates and guest count on WhatsApp and we’ll send a first plan.' }}>
-        <WeddingHero photo="dest-nongjrong-sunrise-viewpoint" concept="XTSY Destination Weddings" title="Get married in Meghalaya" text="XTSY plans small destination weddings in Meghalaya: at sunrise above the clouds in Nongjrong, by the clear river at Dawki, or among the pines in New Shillong. Weddings start from ₹6 lakh.">
+        <WeddingHero photo="couple-laitlum" place="Laitlum, Meghalaya." position="50% 78%" concept="XTSY Destination Weddings" title="Get married in Meghalaya" text="XTSY plans small destination weddings in Meghalaya: at sunrise above the clouds in Nongjrong, by the clear river at Dawki, or among the pines in New Shillong. Weddings start from ₹6 lakh.">
           <Btn to="#enquire">Plan your wedding</Btn><Btn to={weddingWa()} kind="outline-light">WhatsApp us</Btn>
         </WeddingHero>
         <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Tours', to: '/tours' }, { label: 'Meghalaya weddings' }]} />

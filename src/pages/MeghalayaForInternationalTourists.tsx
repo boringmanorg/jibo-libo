@@ -6,7 +6,7 @@ import { NextReads } from '@/components/v2/NextReads';
 import { Link } from "@/lib/router-compat";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Plane, ShieldCheck, Smartphone, Wallet, Users, Car } from "lucide-react";
+import { Map as MapIcon, ShieldCheck, Smartphone, Wallet, Users, Car } from "lucide-react";
 
 import { internationalFaqs } from './internationalFaqs';
 import { BOOKING_URL } from '@/data/booking';
@@ -102,7 +102,7 @@ export default function MeghalayaForInternationalTourists() {
               <p className="text-sm text-muted-foreground">Buy an Airtel or Jio prepaid SIM at Guwahati airport with passport, visa and photo.</p>
             </Card>
             <Card className="p-5">
-              <Plane className="w-5 h-5 text-primary mb-2" />
+              <MapIcon className="w-5 h-5 text-primary mb-2" />
               <h3 className="font-semibold mb-1">Offline maps</h3>
               <p className="text-sm text-muted-foreground">Download Shillong, Cherrapunji and Dawki offline — data drops on root bridge trails.</p>
             </Card>

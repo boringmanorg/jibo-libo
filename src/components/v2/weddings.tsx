@@ -15,16 +15,16 @@ import { Photo, PhotoCaption, waLink } from './primitives';
 export const weddingWa = (place = 'Meghalaya') => waLink(`Hi XTSY! We are planning a wedding in ${place}. Dates: … Guests: …`, 'weddings');
 
 /** Full-width photo with the page's promise on it. */
-export function WeddingHero({ photo, concept, title, text, children }: { photo: string; concept: string; title: string; text: string; children: ReactNode }) {
+export function WeddingHero({ photo, place, position = '50% 60%', concept, title, text, children }: { photo: string; /** Named before the credit when the photo shows another place than the text. */ place?: string; position?: string; concept: string; title: string; text: string; children: ReactNode }) {
   return (
     <section className="bg-xt-ink text-xt-paper">
-      <div className="relative"><Photo src={photoFile(photo)} alt={LIBRARY[photo][1]} eager tone="night" sizes="100vw" position="50% 60%" className="h-[300px] sm:h-[420px] lg:h-[560px]" /><div className="flex items-center justify-between gap-3 px-4 pt-3 sm:px-8 lg:px-14"><PhotoRow className="p-0" /><RealPhotosButton /></div></div>
+      <div className="relative"><Photo src={photoFile(photo)} alt={LIBRARY[photo][1]} eager tone="night" sizes="100vw" position={position} className="h-[300px] sm:h-[420px] lg:h-[560px]" /><div className="flex items-center justify-between gap-3 px-4 pt-3 sm:px-8 lg:px-14"><PhotoRow className="p-0" /><RealPhotosButton /></div></div>
       <div className={cn(PAD, 'flex flex-col gap-5 py-10 sm:py-14')}>
         <p className="xt-in m-0 text-[18px] font-bold sm:text-[22px]">{concept}</p>
         <h1 className="xt-in xt-d1 xt-display m-0 max-w-[1100px] text-[56px] leading-[0.9] sm:text-[96px] lg:text-[120px]">{tm(title)}</h1>
         <p data-quick-answer className="xt-in xt-d2 m-0 max-w-[640px] text-[17px] leading-relaxed sm:text-[20px]">{text}</p>
         <div className="xt-in xt-d3 flex flex-wrap gap-3">{children}</div>
-        <PhotoCaption src={photoFile(photo)} color="text-white/80" className="[&_a]:text-inherit" />
+        <PhotoCaption src={photoFile(photo)} prefix={place ? `${place} Photo:` : undefined} color="text-white/80" className="[&_a]:text-inherit" />
       </div>
     </section>
   );
@@ -131,7 +131,7 @@ export function WeddingBand({ className }: { className?: string }) {
   return (
     <section className={cn(PAD, 'py-10', className)}>
       <div className="grid overflow-hidden rounded-[28px] bg-[#FBE7CF] text-xt-ink lg:grid-cols-[1fr_1.1fr]">
-        <Photo afterLoad src={photoFile('dest-nongjrong-sunrise-viewpoint')} alt="A walker above the clouds at Nongjrong, Meghalaya" peek="/tours/destination-wedding-meghalaya" peekTo="/tours/destination-wedding-meghalaya" tone="night" position="50% 60%" sizes="(max-width: 1023px) 92vw, 50vw" className="aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[520px]" />
+        <Photo afterLoad src={photoFile('couple-laitlum')} alt="Two visitors above the clouds at Laitlum, Meghalaya" peek="/tours/destination-wedding-meghalaya" peekTo="/tours/destination-wedding-meghalaya" tone="night" position="68% 80%" sizes="(max-width: 1023px) 92vw, 50vw" className="aspect-[4/3] lg:order-2 lg:aspect-auto lg:min-h-[520px]" />
         <div className="flex flex-col justify-center gap-4 p-7 sm:p-12">
           <h2 className="xt-display m-0 text-[48px] leading-[0.95] sm:text-[64px]">Get married in Meghalaya</h2>
           <p className="m-0 max-w-[520px] text-[17px] font-semibold leading-relaxed sm:text-[19px]">Vows above the clouds at Nongjrong, or by the clear river at Dawki, with a glass suite for the two of you.</p>
@@ -140,6 +140,7 @@ export function WeddingBand({ className }: { className?: string }) {
             {WEDDING_PLACES.map((x) => <Btn key={x.slug} to={x.path} kind="white">{x.concept}</Btn>)}
           </div>
           <PhotoRow peek="/tours/destination-wedding-meghalaya" to="/tours/destination-wedding-meghalaya" className="justify-start gap-x-4 p-0" />
+          <PhotoCaption src={photoFile('couple-laitlum')} prefix="Laitlum, Meghalaya. Photo:" />
         </div>
       </div>
     </section>
