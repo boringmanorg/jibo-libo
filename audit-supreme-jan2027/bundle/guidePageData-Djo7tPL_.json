@@ -1,15 +1,15 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/guidePageData-CSzFTYhV.js",
-      "totalBytes": 1188787,
-      "mappedBytes": 1188787,
+      "bundleName": ".output/public/assets/guidePageData-Djo7tPL_.js",
+      "totalBytes": 1189323,
+      "mappedBytes": 1189323,
       "unmappedBytes": 0,
       "eolBytes": 0,
       "sourceMapCommentBytes": 0,
       "files": {
         "[no source]": {
-          "size": 1783
+          "size": 1791
         },
         "../../../src/data/medicalTravel.ts": {
           "size": 20336
@@ -36,13 +36,13 @@
           "size": 26763
         },
         "../../../src/data/newShillong.ts": {
-          "size": 26357
+          "size": 26346
         },
         "../../../src/data/nepalBhutan.ts": {
           "size": 30351
         },
         "../../../src/data/seoPagesExpansion.ts": {
-          "size": 82759
+          "size": 82837
         },
         "../../../src/data/seoPillarPages.ts": {
           "size": 55860
@@ -108,7 +108,7 @@
           "size": 196187
         },
         "../../../src/data/guideUpgrades.ts": {
-          "size": 17720
+          "size": 17731
         },
         "../../../src/data/seoPagesOverrides.ts": {
           "size": 152432
@@ -120,10 +120,10 @@
           "size": 597
         },
         "../../../src/data/seoPages.ts": {
-          "size": 129555
+          "size": 129761
         },
         "../../../src/data/staticPageDirectory.ts": {
-          "size": 14902
+          "size": 15146
         },
         "../../../src/lib/seo/programmaticSeo.ts": {
           "size": 11535

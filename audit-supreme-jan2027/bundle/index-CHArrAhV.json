@@ -1,11 +1,11 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-B5esaNvp.js",
-      "totalBytes": 424444,
-      "mappedBytes": 405915,
-      "unmappedBytes": 18439,
-      "eolBytes": 90,
+      "bundleName": ".output/public/assets/index-CHArrAhV.js",
+      "totalBytes": 443517,
+      "mappedBytes": 418767,
+      "unmappedBytes": 24568,
+      "eolBytes": 182,
       "sourceMapCommentBytes": 0,
       "files": {
         "../../../node_modules/@tanstack/start-client-core/dist/esm/constants.js": {
@@ -93,7 +93,7 @@
           "size": 433
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/route.js": {
-          "size": 1337
+          "size": 1335
         },
         "../../../node_modules/@tanstack/router-core/dist/esm/ssr/serializer/transformer.js": {
           "size": 24
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 14445
+          "size": 14687
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -123,7 +123,7 @@
           "size": 1880
         },
         "../../../node_modules/@tanstack/store/dist/atom.js": {
-          "size": 1847
+          "size": 1859
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/useLoaderData.js": {
           "size": 148
@@ -428,6 +428,15 @@
         "../../../src/routes/(company)/about/refund-cancellation-policy.tsx": {
           "size": 344
         },
+        "../../../src/data/reviewsPage.ts": {
+          "size": 10750
+        },
+        "../../../src/data/reviewsFaqs.ts": {
+          "size": 805
+        },
+        "../../../src/routes/(company)/about/reviews.tsx": {
+          "size": 903
+        },
         "../../../src/routes/(company)/about/safety-house-rules.tsx": {
           "size": 609
         },
@@ -453,7 +462,7 @@
           "size": 1038
         },
         "../../../src/routes/(guides)/guides/$slug.tsx": {
-          "size": 560
+          "size": 559
         },
         "../../../src/routes/(guides)/guides/best-time-to-visit-meghalaya.tsx": {
           "size": 651
@@ -486,7 +495,7 @@
           "size": 493
         },
         "../../../src/routes/(guides)/places-to-visit/$slug.tsx": {
-          "size": 495
+          "size": 494
         },
         "../../../src/routes/(guides)/travel-guide/guwahati-to-shillong-transport.tsx": {
           "size": 192
@@ -510,19 +519,19 @@
           "size": 631
         },
         "../../../src/routes/(stays)/book/index.tsx": {
-          "size": 555
+          "size": 553
         },
         "../../../src/routes/(stays)/book/campsite.tsx": {
-          "size": 105
+          "size": 104
         },
         "../../../src/routes/(stays)/book/confirmation.tsx": {
-          "size": 90
+          "size": 89
         },
         "../../../src/routes/(stays)/book/manage.tsx": {
-          "size": 84
+          "size": 83
         },
         "../../../src/routes/(stays)/book/select.tsx": {
-          "size": 84
+          "size": 83
         },
         "../../../src/routes/(stays)/stays/index.tsx": {
           "size": 394
@@ -591,7 +600,7 @@
           "size": 508
         },
         "../../../src/data/coverPhotos.ts": {
-          "size": 6799
+          "size": 6830
         },
         "../../../src/data/photoLibrary.ts": {
           "size": 10412
@@ -603,7 +612,7 @@
           "size": 449
         },
         "../../../src/routes/(tours)/tours/$slug.tsx": {
-          "size": 602
+          "size": 604
         },
         "../../../src/routes/(tours)/tours/3-day-meghalaya-itinerary.tsx": {
           "size": 630
@@ -690,7 +699,7 @@
           "size": 1424
         },
         "../../../src/routeTree.gen.ts": {
-          "size": 10993
+          "size": 11110
         },
         "../../../src/router.tsx": {
           "size": 624
@@ -711,10 +720,10 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 18439
+          "size": 24568
         },
         "[EOLs]": {
-          "size": 90
+          "size": 182
         }
       }
     }

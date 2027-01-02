@@ -1,7 +1,7 @@
 {
  "site": "http://localhost:4174",
- "pages": 505,
- "pagesWithFindings": 42,
+ "pages": 506,
+ "pagesWithFindings": 37,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,7 +10,7 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 21243
+   "bytes": 21420
   },
   "/llms-full.txt": {
    "status": 200,
@@ -41,29 +41,29 @@
     "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
     "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/where-to-go-in-india-2027 — 2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\"",
-    "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
-    "/guides/northeast-india-travel-guide-for-first-timers — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \"",
+    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
    ]
   },
-  "price:king/private room": {
+  "rating:review count": {
    "pages": 9,
    "examples": [
-    "/tours/shillong-tour-package — ₹4100 — \"ook the 3-day Shillong tour ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong . Includes your \"",
-    "/tours/shillong-tour-package — ₹4100 — \" The 3-day Shillong tour is ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. The 5-day tour \"",
-    "/tours/dawki-crystal-waters-winter-escape — ₹4250 — \" tour in Meghalaya priced at ₹5,000 per person with private rooms, or ₹4,250 with dorm beds on the Shillong nights (mini\"",
-    "/tours/phe-phe-moopun-waterfalls-adventure — ₹4850 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,850 with dorm beds on the Shillong nights (mini\"",
-    "/tours/shillong-winter-cultural-sojourn — ₹4100 — \" tour in Meghalaya priced at ₹5,600 per person with private rooms, or ₹4,100 with dorm beds on the Shillong nights (mini\"",
-    "/guides/meghalaya-tour-package-3-days — ₹4100 — \"nd trek guide fees Pricing ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Prices are per \"",
-    "/guides/shillong-tour-package-2-days — ₹2550 — \" → Departure Package Price ₹3,300 per person with private rooms, or ₹2,550 with dorm beds in Shillong. It includes one\"",
-    "/guides/shillong-tour-package-2-days — ₹4100 — \"and Mawphlang Sacred Forest: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong. Can XTSY help \"",
-    "/guides/travel-agency-shillong — ₹4100 — \": ✓ 3-day Shillong weekend: ₹5,600 per person with private rooms, or ₹4,100 with dorm beds in Shillong ✓ 5-day Shillon\""
+    "/about/reviews — 206 (expected 274) — \" 27 3 star s 11 2 star s 1 1 star 8 What guests write about Staff and service 156 of 206 reviews Food 72 of 206 reviews Cle\"",
+    "/about/reviews — 206 (expected 274) — \" s 1 1 star 8 What guests write about Staff and service 156 of 206 reviews Food 72 of 206 reviews Clean rooms 60 of 206 revie\"",
+    "/about/reviews — 206 (expected 274) — \"te about Staff and service 156 of 206 reviews Food 72 of 206 reviews Clean rooms 60 of 206 reviews Views and quiet 44 of 206 r\"",
+    "/about/reviews — 206 (expected 274) — \"206 reviews Food 72 of 206 reviews Clean rooms 60 of 206 reviews Views and quiet 44 of 206 reviews Distance from the city 27 o\"",
+    "/about/reviews — 206 (expected 274) — \" rooms 60 of 206 reviews Views and quiet 44 of 206 reviews Distance from the city 27 of 206 reviews Counted from the 256 Google\"",
+    "/about/reviews — 256 (expected 274) — \"s and quiet 44 of 206 reviews Distance from the city 27 of 206 reviews Counted from the 256 Google reviews online on 21 November\"",
+    "/about/reviews — 256 (expected 274) — \"Y™ Travellers Hostel good? − It is rated 4.7 out of 5 on Google from 274 reviews. Of the 256 reviews online on 21 November 2026, \"",
+    "/guides/hostels-in-shillong-compared — 201 (expected 274) — \"M / 10 AM. ✓ Ratings: XTSY: 4.7/5 on Google from 274 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 \"",
+    "/guides/hostels-in-shillong-compared — 25 (expected 274) — \" Google from 274 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Trips: XTSY: Private Meg\""
    ]
   },
   "aeo:no concise answer paragraph under H1": {
    "pages": 3,
    "examples": [
-    "/about/xtsy-facts — 149",
     "/tours/xtsy-rentals — 83",
+    "/about/xtsy-facts — 149",
     "/stays/best-hostel-in-shillong — 115"
    ]
   },
@@ -78,8 +78,8 @@
   "seo:description > 160 chars": {
    "pages": 2,
    "examples": [
-    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…",
-    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…"
+    "/tours/xtsy-rentals — 205: Browse self-drive cars, Royal Enfield bikes, a TVS NTorq scooty in Shillong, a caravan, Fo…",
+    "/stays — 174: XTSY Travellers Hostel in New Shillong Township, Shnonpedeng riverside camping and House o…"
    ]
   },
   "contact:email": {
@@ -87,13 +87,6 @@
    "examples": [
     "/about/terms-of-service — admin@xtsy.one.",
     "/guides/neigrihms-international-patients — info.neigrihms@nic.in"
-   ]
-  },
-  "rating:review count": {
-   "pages": 2,
-   "examples": [
-    "/guides/hostels-in-shillong-compared — 201 (expected 274) — \"M / 10 AM. ✓ Ratings: XTSY: 4.7/5 on Google from 274 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 \"",
-    "/guides/hostels-in-shillong-compared — 25 (expected 274) — \" Google from 274 reviews. Zostel: 8.2/10 on Hostelz (201 reviews); 8.7/10 on Hostelworld (25 reviews). ✓ Trips: XTSY: Private Meg\""
    ]
   },
   "policy:pets": {
@@ -125,6 +118,12 @@
    "pages": 1,
    "examples": [
     "/guides/shillong-dormitory — ₹500 — \"XTSY Travellers Hostel in New Shillong: ₹450 in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers) and ₹\""
+   ]
+  },
+  "price:king/private room": {
+   "pages": 1,
+   "examples": [
+    "/guides/shillong-tour-package-2-days — ₹2550 — \" → Departure Package Price ₹3,300 per person with private rooms, or ₹2,550 with dorm beds in Shillong. It includes one\""
    ]
   },
   "price:old rate ₹2200": {

@@ -1,14 +1,14 @@
 {
  "site": "http://localhost:4174",
- "crawled": 508,
- "ok": 508,
- "sitemapUrls": 501,
+ "crawled": 509,
+ "ok": 509,
+ "sitemapUrls": 502,
  "broken": 0,
  "internalRedirects": 0,
  "orphans": 0,
  "depthHistogram": {
   "0": 1,
-  "1": 63,
+  "1": 64,
   "2": 179,
   "3": 265
  },
@@ -68,6 +68,7 @@
   "/gallery",
   "/guides/meghalaya-festivals",
   "/about",
+  "/about/reviews",
   "/about/faq",
   "/about/safety-house-rules",
   "/about/contact",
