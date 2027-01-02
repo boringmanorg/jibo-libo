@@ -2,7 +2,7 @@
 // Competitor capture, transport, travel agency, experience, accommodation, long-tail tourism
 
 import { longStayAnswer, stayTotal } from './publicRates';
-import { priceLine } from './meghalayaRates';
+import { DAY_TRIP_PER_PERSON, RATES, priceLine, rupees } from './meghalayaRates';
 import type { SEOPageData, SEOPageCategory, SchemaType } from './seoPages';
 import { BOOKING_URL } from '@/data/booking';
 import { MEGHALAYA_MONTHS } from '@/data/meghalayaMonths';
@@ -208,7 +208,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Tour Operators in Shillong', 'XTSY plans private tours from New Shillong, offering customized Meghalaya experiences. From budget backpacker tours to luxury getaways, we plan it all.',
     [
       { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['XTSY Travellers Hostel rated 4.7★ from 274 Google reviews', 'Hostel & restaurant in New Shillong Township', 'Vehicles through partner rental agencies', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
-      { heading: 'Day Trips from Shillong', content: 'Popular day tours we organize:', listItems: ['Cherrapunji Day Trip — ₹2,500/person', 'Dawki & Mawlynnong — ₹2,800/person', 'Laitlum Canyon Trek — ₹1,500/person', 'Shillong City Tour — ₹1,200/person', 'Nongjrong Sunrise Trip — ₹3,000/person'] },
+      { heading: 'Day Trips from Shillong', content: `Any of these by private cab with driver: ${rupees(RATES.cabPerDay)} a day for up to 4 guests, which is ${rupees(DAY_TRIP_PER_PERSON)} each for 4. Entry tickets, boating, guides and meals are extra.`, listItems: ['Cherrapunji day trip', 'Dawki and Mawlynnong', 'Laitlum Canyons', 'Shillong city tour', 'Nongjrong sunrise trip (starts before 8 AM, which may cost extra)'] },
     ],
     [
       { question: 'Can you arrange last-minute tours?', answer: 'Yes! We can organize day trips with as little as 12 hours notice, subject to vehicle and guide availability.' },

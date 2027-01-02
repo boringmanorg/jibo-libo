@@ -38,7 +38,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       activities: [
         "Sample plan: your dates, pace and stops are set with the XTSY desk on WhatsApp",
         "Pickup from Guwahati on request; stop at Umiam Lake on the way up",
-        "Check in at XTSY Travellers Hostel, New Shillong Township (dorm, female-only dorm or private room)",
+        "Check in at XTSY Travellers Hostel, New Shillong Township (dorm bed or private room)",
         "Meet other travellers at the evening bonfire for in-house guests"
       ],
       overnight: "XTSY Travellers Hostel, New Shillong"

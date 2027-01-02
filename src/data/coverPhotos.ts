@@ -49,7 +49,7 @@ export const COVER_PHOTO: Record<string, string> = {
     '': 'xtsy-property-images-27', '/best-hostel-in-shillong': 'xtsy-hostel-front', '/budget-hostels-shillong': 'xtsy-property-images-21', '/hostel-near-me': 'xtsy-property-images-9', '/experience-by-xtsy': 'xtsy-270-xtsy270-6', '/campsite-dawki': 'shnonpedeng-camp-3',
     '/cherrapunji-homestay': 'vx-nohkalikai', '/female-travellers': 'xtsy-property-images-22', '/group-bookings-meghalaya': 'xtsy-property-images-12', '/pet-friendly': 'xtsy-property-images-15', '/workation': 'xtsy-hostel-front',
   }),
-  ...g('/about', { '': 'xtsy-hostel-front', '/faq': 'xtsy-hostel-front', '/safety-house-rules': 'xtsy-property-images-21' }),
+  ...g('/about', { '': 'xtsy-hostel-front', '/faq': 'xtsy-hostel-front', '/reviews': 'xtsy-hostel-front', '/safety-house-rules': 'xtsy-property-images-21' }),
   '/destinations/assam/guwahati': 'exp-guwahati-to-shillong',
   '/guides/weekend-getaways-from-guwahati': 'exp-guwahati-to-shillong',
   '/guides/corporate-retreat-guwahati': 'exp-guwahati-to-shillong',

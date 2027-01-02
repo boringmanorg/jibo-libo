@@ -3,7 +3,7 @@ import { tm } from '@/lib/tm';
 import { tourCoverKey } from '@/data/tourCover';
 import { photoFile } from '@/data/photoLibrary';
 import { WaAnchor } from '@/components/WaAnchor';
-import { defaultExclusions, defaultInclusions, tourFaqs } from '@/data/tourFaqs';
+import { defaultExclusions, defaultInclusions, faqsFor } from '@/data/tourFaqs';
 /**
  * /tours/$slug — tour package detail (redesign). Same data, schema, booking
  * modal and permit advisory as before; only the presentation changed.
@@ -57,14 +57,14 @@ export default function TourDetailV2() {
   const basePrice = parseInt(tour.price.replace(/[^\d]/g, ''));
   // Tours quoted per trip carry price "On request" (no digits): no per-person figure, no booking calculator.
   const onRequest = !Number.isFinite(basePrice);
-  const displayPrice = onRequest ? 'Price on request' : (tour.fixedPrice || currency.code === 'INR') ? tour.price : formatPrice(Math.round(basePrice * 1.10));
+  const displayPrice = onRequest ? 'Price on request' : (tour.fixedPrice || currency.code === 'INR') ? tour.price : formatPrice(basePrice);
 
   // Defaults for tours without their own lists (10 Dec 2026): the XTSY tour model (hotels, vehicle
   // with driver, breakfast) instead of the old generic "all meals, guide, all entry fees" claims.
   const inclusions = tour.inclusions ?? defaultInclusions(tour);
-  const driver = hasDriver(tour.title);
+  const driver = hasDriver(tour.title) && !tour.ownTransport;
   const exclusions = [...(tour.exclusions ?? defaultExclusions(tour)), ...(driver ? [DRIVING_EXCLUSION] : [])];
-  const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop : tour.pickupDrop);
+  const faqs = faqsFor(tour, (slug && getSignaturePackageBySlug(slug)?.pickupDrop) || tour.pickupDrop);
 
   const tourUrl = `https://xtsy.one/tours/${slug}`;
   const numericPrice = parseInt(tour.price.replace(/[^\d]/g, '')) || undefined;

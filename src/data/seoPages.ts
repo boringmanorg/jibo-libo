@@ -1,6 +1,6 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
 import { LONG_STAY_OFFER, longStayAnswer, longStayList } from './publicRates';
-import { coupleLine, couplePrice, MIN_GUESTS, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
+import { coupleLine, couplePrice, DAY_TRIP_PER_PERSON, MIN_GUESTS, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
 import { TRENDING_NE_PAGES, TRENDING_NB_PAGES } from './trendingPages';
@@ -584,10 +584,10 @@ const tourPages: SEOPageData[] = [
     ['meghalaya honeymoon package', 'honeymoon in meghalaya', 'romantic trip meghalaya', 'couples meghalaya trip']
   ),
 
-  tour('nongjrong-tour-package', 'Nongjrong Tour Package from Shillong | XTSY', 'Book Nongjrong tour package from Shillong. Famous sunrise viewpoint, living root bridges, Khasi village trek. Full-day guided tour.', 'Nongjrong Sunrise & Living Root Bridges Day Tour', 'Nongjrong is one of Meghalaya\'s hidden gems, famous for its breathtaking sunrise viewpoint and living root bridges. This full-day guided tour from Shillong takes you through authentic Khasi village life.',
+  tour('nongjrong-tour-package', 'Nongjrong Tour Package from Shillong | XTSY', 'Book Nongjrong tour package from Shillong. Famous sunrise viewpoint, living root bridges, Khasi village trek. Full day by private cab.', 'Nongjrong Sunrise & Living Root Bridges Day Tour', 'Nongjrong is one of Meghalaya\'s hidden gems, famous for its breathtaking sunrise viewpoint and living root bridges. This full-day trip from Shillong by private cab takes you through authentic Khasi village life.',
     [
-      { heading: 'Tour Highlights', content: 'What you\'ll experience:', listItems: ['Pre-dawn departure for sunrise viewpoint', 'Panoramic views of river valleys & clouds', 'Living root bridge trek', 'Traditional Khasi village visit', 'Local Khasi lunch', 'Return to Shillong by evening'] },
-      { heading: 'Pricing', content: '₹2,500/person for full-day guided tour including transport, guide, and local lunch.' },
+      { heading: 'Tour Highlights', content: 'What you\'ll experience:', listItems: ['Pre-dawn departure for sunrise viewpoint', 'Panoramic views of river valleys & clouds', 'Living root bridge trek', 'Traditional Khasi village visit', 'Local Khasi lunch, on request', 'Return to Shillong by evening'] },
+      { heading: 'Pricing', content: `${rupees(RATES.cabPerDay)} for a private cab with driver for the day, up to 4 guests: ${rupees(DAY_TRIP_PER_PERSON)} each for 4. Setting off before 8 AM for the sunrise may cost extra. A local guide, lunch and entry tickets are extra; the desk quotes them for your date.` },
     ],
     [
       { question: 'How difficult is the Nongjrong trek?', answer: 'Moderate difficulty. The trek involves approximately 2,000 steps. Suitable for anyone with basic fitness.' },
@@ -596,10 +596,10 @@ const tourPages: SEOPageData[] = [
     ['nongjrong tour package', 'nongjrong sunrise', 'nongjrong viewpoint', 'nongjrong trek']
   ),
 
-  tour('cherrapunji-tour-package', 'Cherrapunji Tour Package From Shillong — ₹2,500/Day', 'Full-day Cherrapunji tour from Shillong at ₹2,500. Nohkalikai Falls, Mawsmai Cave, Seven Sisters Falls, Eco Park. Transport & guide included.', 'Cherrapunji Tour Package From Shillong', 'Experience Cherrapunji (Sohra), the wettest place on Earth, on our guided day trip from Shillong. Visit Nohkalikai Falls, Mawsmai Cave, Seven Sisters Falls, and the stunning Eco Park.',
+  tour('cherrapunji-tour-package', 'Cherrapunji Tour Package From Shillong | XTSY', 'Full-day Cherrapunji trip from Shillong by private cab: Nohkalikai Falls, Mawsmai Cave, Seven Sisters Falls and Eco Park.', 'Cherrapunji Tour Package From Shillong', 'Experience Cherrapunji (Sohra), the wettest place on Earth, on our guided day trip from Shillong. Visit Nohkalikai Falls, Mawsmai Cave, Seven Sisters Falls, and the stunning Eco Park.',
     [
       { heading: 'Full Day Cherrapunji Tour', content: 'Complete Cherrapunji experience:', listItems: ['Nohkalikai Falls — India\'s tallest plunge waterfall', 'Mawsmai Cave — illuminated limestone cave', 'Seven Sisters Falls (seasonal)', 'Eco Park — panoramic views', 'Thangkharang Park — cliff edge viewpoint', 'Optional: Double Decker Root Bridge trek'] },
-      { heading: 'Package Details', content: '₹2,500/person including private transport, guide, and entry fees. Meals extra. Depart 7 AM, return by 6 PM.' },
+      { heading: 'Package Details', content: `${rupees(RATES.cabPerDay)} for a private cab with driver for the day, up to 4 guests: ${rupees(DAY_TRIP_PER_PERSON)} each for 4. Guide, entry tickets and meals are extra. Depart 8 AM, return by 6 PM.` },
     ],
     [
       { question: 'How far is Cherrapunji from Shillong?', answer: 'Cherrapunji (Sohra) is 54 km from Shillong, approximately 2 hours by car through beautiful mountainous terrain.' },

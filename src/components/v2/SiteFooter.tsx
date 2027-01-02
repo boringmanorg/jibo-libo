@@ -54,6 +54,7 @@ const COLS = [
       { to: '/gallery', label: 'Real photo gallery' },
       { to: '/guides/meghalaya-festivals', label: 'Meghalaya festivals' },
       { to: '/about', label: 'About us' },
+      { to: '/about/reviews', label: 'Guest reviews' },
     ],
   },
   {

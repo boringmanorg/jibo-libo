@@ -5,6 +5,9 @@
  */
 import type { TourPackage } from './travelData';
 import { hasDriver } from './drivingHours';
+import { RATES, rupees } from './meghalayaRates';
+import { SOUTH_RATES } from './southRates';
+import { BIKE_FROM, CAR_FROM, SCOOTY_RATE } from './rentalFleet';
 
 const PERMITS: Record<string, string> = {
   'Arunachal Pradesh': 'Yes. Indian nationals need an Arunachal Inner Line Permit (ILP); foreign nationals need a Protected Area Permit. The XTSY desk helps with the paperwork once you book.',
@@ -51,4 +54,26 @@ export function tourFaqs(tour: TourPackage, pickupDrop?: string): { q: string; a
   if (permit) faqs.push({ q: `Do I need a permit for the ${name}?`, a: permit });
   if (!/fixed group departures/i.test(tour.groupSize ?? '')) faqs.push({ q: 'Is it a private trip, and can I change the plan?', a: 'Yes. XTSY plans tours for you and your own travel companions on your dates, and the route, pace and hotels can be adjusted. Ask the desk on WhatsApp.' });
   return faqs;
+}
+
+const SELF_DRIVE = `a self-drive car from ${rupees(CAR_FROM)} a day or a Royal Enfield from ${rupees(BIKE_FROM)} a day, subject to availability and a valid licence`;
+
+/** Guests choose how they travel; the private cab is charged only when they want it (owner, 2 Jan 2027). */
+export function transportFaq(tour: TourPackage): { q: string; a: string } | null {
+  if (ABROAD[tour.location] || !hasDriver(tour.title)) return null;
+  if (tour.ownTransport) {
+    const days = parseInt(tour.duration, 10);
+    return { q: 'Is transport included?', a: `No, you choose how you travel and pay for it separately: shared taxis, ${SELF_DRIVE}, a scooty in Shillong at ${rupees(SCOOTY_RATE.day)} a day, or a private cab with driver at ${rupees(RATES.cabPerDay)} a day (${rupees(days * RATES.cabPerDay)} for ${days} days).` };
+  }
+  const q = 'Can I drive myself instead of taking the private cab?';
+  if (!/\d/.test(tour.price)) return { q, a: `Yes. Tell the desk and your quote leaves the cab out. XTSY Rentals can arrange ${SELF_DRIVE}.` };
+  if (tour.location === 'Kerala' || tour.location === 'Tamil Nadu') return { q, a: `Yes. The price includes a private cab at ${rupees(SOUTH_RATES.cabPerDay)} a day. If you travel in your own or a rented vehicle, tell the desk and the cab fare comes off your quote.` };
+  const rate = tour.location === 'Meghalaya' || tour.location === 'Northeast India' ? ` of ${rupees(RATES.cabPerDay)} a day` : '';
+  return { q, a: `Yes. The price includes a private cab. If you would rather drive, tell the desk: the cab fare${rate} comes off your quote, and XTSY Rentals can arrange ${SELF_DRIVE}. You pay only for the vehicle you choose.` };
+}
+
+/** The questions on a tour page and in its structured data. */
+export function faqsFor(tour: TourPackage, pickupDrop?: string): { q: string; a: string }[] {
+  const transport = transportFaq(tour);
+  return [...(tour.faqs ?? tourFaqs(tour, pickupDrop)), ...(transport ? [transport] : [])];
 }

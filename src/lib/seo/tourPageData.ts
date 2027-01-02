@@ -10,7 +10,7 @@ import { fitTitle } from './fitTitle';
 import { getAllTours, mergeItinerary } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage } from '@/data/signaturePackages';
 import { describePage } from './metadataText';
-import { tourFaqs } from '@/data/tourFaqs';
+import { faqsFor } from '@/data/tourFaqs';
 
 const toSlug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -91,7 +91,7 @@ export function tourHead(slug: string): RouteHeadInput {
     jsonLd: [tourSchema, breadcrumb, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: (tour.faqs ?? tourFaqs(tour, getSignaturePackageBySlug(slug)?.pickupDrop)).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: faqsFor(tour, getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     }],
   };
 }

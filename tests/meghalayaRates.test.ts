@@ -18,7 +18,7 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
       '2d': [3300, 2550], '3d': [5600, 4100], '3d-dawki': [5000, 4250], '5d': [10200, 7200],
       '6d-shillong': [12500, 8750], '6d-circuit': [11900, 9650], '7d': [14200, 11950],
       'krang-suri': [3300, 3300], 'phe-phe': [5600, 4850], waterfalls: [5600, 5600], khaddum: [9175, 7675],
-      'double-decker': [10700, 9200], biodiversity: [16800, 13700], kaziranga: [20100, 16250],
+      'double-decker': [10700, 9200], biodiversity: [16800, 13700], kaziranga: [20100, 16250], ecological: [17600, 15350],
     });
   });
 

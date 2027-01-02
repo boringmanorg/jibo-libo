@@ -202,6 +202,7 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     title: "5 Nights 6 Days Tawang Tour",
     region: "Arunachal Pradesh",
     pricePerPerson: 24600,
+    minGroup: 4,
     duration: "5 Nights / 6 Days",
     nights: 5,
     days: 6,

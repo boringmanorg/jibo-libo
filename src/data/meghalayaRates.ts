@@ -85,6 +85,8 @@ export const PLANS = {
     groupExtras: 2 * RATES.kazirangaTransferDay + 2 * 2 * RATES.kazirangaRoom + 2 * RATES.kazirangaSafari,
   },
   '7d': { days: 7, shillong: 3, sohra: 2, camp: 1 },
+  // 8 days. The Mawsynram and Kongthong nights are at the Cherrapunji room rate (owner, 2 Jan 2027: price it by calculation).
+  'ecological': { days: 8, shillong: 3, sohra: 3, nongriat: 1, groupExtras: 2 * RATES.rootBridgeGuideOneWay },
 } as const satisfies Record<string, Nights>;
 
 export const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
@@ -239,3 +241,21 @@ export const KAZIRANGA_EXCLUSIONS = [
   'Flights or trains to and from Guwahati',
   'Personal expenses and tips',
 ];
+
+export const ECOLOGICAL_INCLUSIONS = [
+  'Private 5-seater car with driver for all 8 days',
+  'Pickup and drop in Guwahati (airport or railway station)',
+  'Shillong nights: private room for two, or a bed in the 6-bed dormitory',
+  'Cherrapunji, Mawsynram and Kongthong nights: a room for two, stay only',
+  'Nongriat night: a village stay with dinner and breakfast',
+  'Registered guide for the group, from Tyrna to Nongriat and back up',
+];
+export const ECOLOGICAL_EXCLUSIONS = [
+  'Meals outside Nongriat; meal plans can be added on request',
+  'Naturalist or specialist guides, and the guide on the Mawryngkhang bamboo trail; the desk quotes these for your dates',
+  'Entry tickets',
+  'Flights or trains to and from Guwahati',
+  'Personal expenses and tips',
+];
+/** A day trip from Shillong by private cab, each, for 4 guests. */
+export const DAY_TRIP_PER_PERSON = RATES.cabPerDay / MIN_GUESTS;

@@ -3,7 +3,7 @@
 // All tour packages, types, and constants
 // ============================================
 
-import { BIODIVERSITY_EXCLUSIONS, BIODIVERSITY_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, couplePrice, DOUBLE_DECKER_EXCLUSIONS, DOUBLE_DECKER_INCLUSIONS, FROM_SHILLONG, jaintiaInclusions, JAINTIA_EXCLUSIONS, KHADDUM_EXCLUSIONS, KHADDUM_INCLUSIONS, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, planPrice, rupees } from './meghalayaRates';
+import { BIODIVERSITY_EXCLUSIONS, BIODIVERSITY_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, couplePrice, DOUBLE_DECKER_EXCLUSIONS, DOUBLE_DECKER_INCLUSIONS, ECOLOGICAL_EXCLUSIONS, ECOLOGICAL_INCLUSIONS, FROM_SHILLONG, jaintiaInclusions, JAINTIA_EXCLUSIONS, KHADDUM_EXCLUSIONS, KHADDUM_INCLUSIONS, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, planPrice, rupees } from './meghalayaRates';
 import { tourItineraries } from "./tourItineraries";
 import { isDroppedTourSlug } from "./removedPages";
 import { indiaExpansionTours } from "./indiaExpansionTours";
@@ -45,6 +45,10 @@ import tamilNaduBrihadeeswraUnescoImg from "@/assets/tamil-nadu-brihadeeswara-un
 import ootyKodaikanalImg from "@/assets/ooty-kodaikanal.jpg";
 import nagalandHornbillImg from "@/assets/nagaland-hornbill-premium.jpg";
 import kohimaWarImg from "@/assets/kohima-war-cemetery-premium.jpg";
+
+/** The same six days, rate and inclusions as the 5 nights 6 days Tawang package (owner, 2 Jan 2027: ₹24,600, minimum 4, private cab). */
+const TAWANG_INCLUSIONS = ['Private cab with driver throughout the tour', 'Hotel nights on twin or triple sharing', 'Daily breakfast', 'Pickup and drop in Guwahati', 'All applicable permits and entry coordination'];
+const TAWANG_EXCLUSIONS = ['Flights or trains to and from Guwahati', 'Lunch and dinner', 'Entry tickets', 'Personal expenses and tips'];
 
 // ============================================
 // Types
@@ -98,6 +102,8 @@ export interface TourPackage {
   suiteOption?: { name: string; nights: string; standard: string };
   /** What meals the price covers, when there are some. */
   mealsNote?: string;
+  /** Transport is the guest's choice and not in the price (solo trips; owner, 2 Jan 2027). */
+  ownTransport?: true;
   /** Where the tour starts and ends, when it is not Guwahati. */
   pickupDrop?: string;
 }
@@ -133,7 +139,12 @@ const _exclusiveTours: TourPackage[] = [
     description: "Eight slow days in Meghalaya's forests, wetlands and villages, from Mawphlang's sacred grove to Nongriat, Mawsynram and Kongthong. A private trip for your own group; the desk quotes a naturalist guide for your dates.",
     duration: "8 Days",
     difficulty: "Easy",
-    price: "₹42,499",
+    price: rupees(planPrice('ecological').room),
+    dormPrice: rupees(planPrice('ecological').dorm),
+    mealsNote: 'Dinner and breakfast in Nongriat; other meals on request',
+    fixedPrice: true,
+    inclusions: ECOLOGICAL_INCLUSIONS,
+    exclusions: ECOLOGICAL_EXCLUSIONS,
     image: "/__l5e/assets-v1/91241911-20fb-4045-b5e9-9dee9e502947/xtsyvoyage-northeast-ecological-immersion.jpeg",
     rating: 4.7,
     category: "educational",
@@ -141,7 +152,7 @@ const _exclusiveTours: TourPackage[] = [
     highlights: ["Mawphlang Sacred Forest", "Living root bridges at Nongriat", "High-rainfall forest around Mawsynram", "Kongthong, the whistling village", "Bamboo and gorge country at Wahkhen", "Umiam Lake wetlands"],
     bestSeason: "Oct-Mar",
     exclusive: true,
-    groupSize: "Your own group of 6 to 10"
+    groupSize: "Min 4 people · 40+ call for quote"
   },
   {
     id: 204,
@@ -382,7 +393,11 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Discover the spiritual heart of Arunachal Pradesh — ancient monasteries, Bumla Pass at the India-China border, Sela Pass at 13,700 ft, and Monpa tribal culture.",
       duration: "6 Days",
       difficulty: "Moderate",
-    price: "₹38,999",
+      price: "₹24,600",
+      fixedPrice: true,
+      groupSize: "Min 4 travellers",
+      inclusions: TAWANG_INCLUSIONS,
+      exclusions: TAWANG_EXCLUSIONS,
       image: "/__l5e/assets-v1/7c3e89c9-cddc-4c6a-894d-fdc3baf45b1a/xtsyvoyage-arunachal-pradesh-cover-image.jpeg",
       rating: 4.7,
       category: "cultural",
@@ -951,6 +966,7 @@ const _soloAndBikeTours: TourPackage[] = [
     highlights: ["XTSY Travellers Hostel base in New Shillong", "Stays from XTSY's accommodation network", "Local Buddy on the Road", "24/7 WhatsApp Support", "Dorm Bed or Private Room", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
     groupSize: "Solo (1 person)",
+    ownTransport: true,
     inclusions: [
       "Nights at XTSY Travellers Hostel, New Shillong Township: dorm bed or private room",
       "Nights further out, for example near Cherrapunji or Dawki, in stays from XTSY's accommodation network",
@@ -958,6 +974,7 @@ const _soloAndBikeTours: TourPackage[] = [
       "The XTSY desk on WhatsApp 24/7 through the trip",
     ],
     exclusions: [
+      "Transport: shared taxis, self-drive or a private cab, whichever you choose",
       "Flights or trains to and from Guwahati",
       "Meals and drinks unless your quote says otherwise",
       "Entry tickets and personal expenses",
@@ -1013,7 +1030,19 @@ const _soloAndBikeTours: TourPackage[] = [
     location: "Northeast India",
     highlights: ["Dorm Bed or Private Room at XTSY", "Stays from XTSY's Accommodation Network", "Woman Guide Where Available", "Cultural Workshop Access", "24/7 WhatsApp Support", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
-    groupSize: "Solo Female (1 person)"
+    groupSize: "Solo Female (1 person)",
+    ownTransport: true,
+    inclusions: [
+      "Nights at XTSY Travellers Hostel, New Shillong Township: dorm bed or private room",
+      "Nights further out in stays from XTSY's accommodation network",
+      "A woman guide where one can be arranged",
+      "The XTSY desk on WhatsApp 24/7 through the trip",
+    ],
+    exclusions: [
+      "Transport: shared taxis, self-drive or a private cab, whichever you choose",
+      "Flights or trains to and from Guwahati",
+      "Meals, entry tickets and personal expenses",
+    ]
   },
 ];
 

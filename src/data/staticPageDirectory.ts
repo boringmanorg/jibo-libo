@@ -34,6 +34,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "The story of XTSY Travellers Hostel, New Shillong Township: Experience by XTSY, India's Most Romantic Couple En-suite, and a NEITA 2025 nomination."
   },
   {
+    "path": "/about/reviews",
+    "title": "XTSY Travellers Hostel Reviews: 4.7★ from 274",
+    "description": "What guests say about XTSY Travellers Hostel, Shillong: 4.7★ from 274 Google reviews, the latest in full, good and bad, plus scores on other sites."
+  },
+  {
     "path": "/about/xtsy-facts",
     "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
     "description": "XTSY Ventures Private Limited is the brand owner and franchisor of XTSY; the hostel and TAB Bistro run as franchises. Coimbatore, incorporated 2026."

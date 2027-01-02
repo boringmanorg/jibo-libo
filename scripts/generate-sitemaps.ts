@@ -37,6 +37,7 @@ const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = 
   { path: '/', priority: '1.0', changefreq: 'daily' },
   { path: '/about', priority: '0.7', changefreq: 'monthly' },
   { path: '/guides', priority: '0.7', changefreq: 'weekly' },
+  { path: '/about/reviews', priority: '0.7', changefreq: 'weekly' },
   { path: '/about/faq', priority: '0.6', changefreq: 'monthly' },
   { path: '/about/safety-house-rules', priority: '0.6', changefreq: 'monthly' },
   { path: '/tours', priority: '0.9', changefreq: 'daily' },
