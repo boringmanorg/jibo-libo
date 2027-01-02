@@ -1,157 +1,70 @@
 url	try	status	ttfb_s	total_s	bytes	cache-control	cf-cache-status	age	server	x-xtsy-cache	link	etag	last-modified	location
-/	1	200	0.063037	0.069643	41303	no-cache, must-revalidate, max-age=0			cloudflare					
-/	2	200	0.048767	0.053069	41276	no-cache, must-revalidate, max-age=0			cloudflare					
-/	3	200	0.075227	0.080010	41295	no-cache, must-revalidate, max-age=0			cloudflare					
-/about	1	200	0.088173	0.091684	26550	no-cache, must-revalidate, max-age=0			cloudflare					
-/about	2	200	0.067827	0.072107	26561	no-cache, must-revalidate, max-age=0			cloudflare					
-/about	3	200	0.052516	0.057897	26506	no-cache, must-revalidate, max-age=0			cloudflare					
-/about/faq	1	200	0.114213	0.119092	34262	no-cache, must-revalidate, max-age=0			cloudflare					
-/about/faq	2	200	0.058216	0.062795	34222	no-cache, must-revalidate, max-age=0			cloudflare					
-/about/faq	3	200	0.050310	0.054414	34244	no-cache, must-revalidate, max-age=0			cloudflare					
-/about/xtsy-facts	1	200	0.107989	0.111989	25590	no-cache, must-revalidate, max-age=0			cloudflare					
-/about/xtsy-facts	2	200	0.062650	0.066606	25592	no-cache, must-revalidate, max-age=0			cloudflare					
-/about/xtsy-facts	3	200	0.072719	0.077332	25620	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/best-chinese-restaurant-in-shillong	1	200	0.143709	0.147192	33390	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/best-chinese-restaurant-in-shillong	2	200	0.049657	0.052924	33411	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/best-chinese-restaurant-in-shillong	3	200	0.050107	0.053109	33390	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/birthday-party-restaurant-shillong	1	200	0.082003	0.085136	32077	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/birthday-party-restaurant-shillong	2	200	0.046922	0.050654	32083	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/birthday-party-restaurant-shillong	3	200	0.056761	0.060222	32081	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/biryani-in-shillong	1	200	0.082846	0.086378	32163	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/biryani-in-shillong	2	200	0.052339	0.055875	32158	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/biryani-in-shillong	3	200	0.054690	0.059665	32162	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/breakfast-in-shillong	1	200	0.078655	0.081572	32296	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/breakfast-in-shillong	2	200	0.049801	0.053414	32323	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/breakfast-in-shillong	3	200	0.049409	0.052895	32289	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/cafes-in-shillong	1	200	0.084999	0.089499	33768	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/cafes-in-shillong	2	200	0.064954	0.069285	33729	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/cafes-in-shillong	3	200	0.053270	0.056497	33695	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/christmas-in-shillong	1	200	0.082713	0.088034	35838	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/christmas-in-shillong	2	200	0.041170	0.045151	35795	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/christmas-in-shillong	3	200	0.045944	0.049454	35819	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/new-shillong-township-guide	1	200	0.083393	0.086570	32907	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/new-shillong-township-guide	2	200	0.040635	0.045444	32958	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/new-shillong-township-guide	3	200	0.034166	0.037255	32927	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pluxee-accepted-shillong	1	200	0.101907	0.106505	32785	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pluxee-accepted-shillong	2	200	0.048852	0.053571	32740	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pluxee-accepted-shillong	3	200	0.054431	0.054606	32790	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pre-wedding-shoot-venue-shillong	1	200	0.074914	0.078014	31926	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pre-wedding-shoot-venue-shillong	2	200	0.045979	0.050443	31952	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pre-wedding-shoot-venue-shillong	3	200	0.055909	0.061287	32014	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/private-rooms-in-shillong	1	200	0.243119	0.246220	32072	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/private-rooms-in-shillong	2	200	0.037532	0.040856	32058	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/private-rooms-in-shillong	3	200	0.064883	0.068558	32142	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pure-veg-restaurant-shillong	1	200	0.178315	0.182874	32354	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pure-veg-restaurant-shillong	2	200	0.048903	0.051818	32324	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/pure-veg-restaurant-shillong	3	200	0.060471	0.065510	32313	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-iim-shillong	1	200	0.104373	0.109471	32128	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-iim-shillong	2	200	0.060684	0.064693	32088	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-iim-shillong	3	200	0.036822	0.040415	32103	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-mlcu-shillong	1	200	0.108850	0.112257	32074	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-mlcu-shillong	2	200	0.072401	0.076679	32163	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-mlcu-shillong	3	200	0.045746	0.049024	32151	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-neiah-shillong	1	200	0.063520	0.066992	32093	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-neiah-shillong	2	200	0.080046	0.085444	32250	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-neiah-shillong	3	200	0.061443	0.066058	32229	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-neigrims-shillong	1	200	0.063361	0.066777	32191	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-neigrims-shillong	2	200	0.073614	0.077936	32196	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-neigrims-shillong	3	200	0.050310	0.054699	32187	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-nift-shillong	1	200	0.106690	0.111365	32197	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-nift-shillong	2	200	0.033091	0.037293	32188	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurant-near-nift-shillong	3	200	0.067328	0.070275	32134	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurants-in-new-shillong-township	1	200	0.116446	0.119727	32218	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurants-in-new-shillong-township	2	200	0.055383	0.058871	32214	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/restaurants-in-new-shillong-township	3	200	0.054976	0.058516	32124	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-iim-shillong	1	200	0.115471	0.121136	31119	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-iim-shillong	2	200	0.044430	0.049463	31117	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-iim-shillong	3	200	0.035359	0.038907	31024	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-laitumkhrah-shillong	1	200	0.081920	0.085223	31388	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-laitumkhrah-shillong	2	200	0.067572	0.072641	31476	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-laitumkhrah-shillong	3	200	0.069553	0.074103	31514	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-meghalaya-assembly	1	200	0.087790	0.092731	31399	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-meghalaya-assembly	2	200	0.081388	0.087175	31304	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-meghalaya-assembly	3	200	0.050660	0.055155	31362	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-mlcu-shillong	1	200	0.186253	0.191937	31255	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-mlcu-shillong	2	200	0.049405	0.052533	31259	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-mlcu-shillong	3	200	0.041452	0.046401	31272	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-mlcu-sti-hub	1	200	0.126771	0.131069	31475	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-mlcu-sti-hub	2	200	0.059792	0.065069	31504	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-mlcu-sti-hub	3	200	0.040895	0.044463	31475	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nehu	1	200	0.066266	0.069460	31275	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nehu	2	200	0.065833	0.069639	31419	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nehu	3	200	0.058412	0.062696	31328	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-neiah-shillong	1	200	0.066334	0.070786	31196	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-neiah-shillong	2	200	0.071105	0.075331	31195	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-neiah-shillong	3	200	0.034033	0.037550	31240	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-neigrihms	1	200	0.067625	0.070549	31294	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-neigrihms	2	200	0.035111	0.038962	31401	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-neigrihms	3	200	0.049133	0.052433	31273	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nielit-shillong	1	200	0.128551	0.132619	31242	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nielit-shillong	2	200	0.053373	0.056530	31304	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nielit-shillong	3	200	0.035741	0.039244	31305	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nift-shillong	1	200	0.093121	0.096342	31092	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nift-shillong	2	200	0.062941	0.067304	31071	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-nift-shillong	3	200	0.031777	0.034926	31160	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-police-bazar-shillong	1	200	0.083843	0.087977	31292	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-police-bazar-shillong	2	200	0.053491	0.056735	31299	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-police-bazar-shillong	3	200	0.049587	0.052930	31168	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-shillong-airport	1	200	0.102408	0.106192	31368	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-shillong-airport	2	200	0.035864	0.039591	31342	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-shillong-airport	3	200	0.060116	0.064969	31239	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-shillong-technology-park	1	200	0.058628	0.061570	31406	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-shillong-technology-park	2	200	0.031895	0.034987	31420	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-shillong-technology-park	3	200	0.058195	0.062960	31438	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-windermere-resort-shillong	1	200	0.082235	0.085529	31267	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-windermere-resort-shillong	2	200	0.050180	0.053099	31252	no-cache, must-revalidate, max-age=0			cloudflare					
-/guides/rooms-near-windermere-resort-shillong	3	200	0.048848	0.052070	31231	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/best-hostel-in-shillong	1	200	0.123937	0.128255	40859	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/best-hostel-in-shillong	2	200	0.044584	0.048790	40820	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/best-hostel-in-shillong	3	200	0.055238	0.060320	40909	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/budget-hostels-shillong	1	200	0.085015	0.089182	39483	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/budget-hostels-shillong	2	200	0.048074	0.051643	39444	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/budget-hostels-shillong	3	200	0.065310	0.070350	39451	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/workation	1	200	0.111186	0.117154	31648	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/workation	2	200	0.047593	0.051486	31598	no-cache, must-revalidate, max-age=0			cloudflare					
-/stays/workation	3	200	0.041915	0.045862	31613	no-cache, must-revalidate, max-age=0			cloudflare					
-/tab-bistro	1	200	0.078742	0.083487	44367	no-cache, must-revalidate, max-age=0			cloudflare					
-/tab-bistro	2	200	0.065831	0.073875	44409	no-cache, must-revalidate, max-age=0			cloudflare					
-/tab-bistro	3	200	0.035526	0.040359	44375	no-cache, must-revalidate, max-age=0			cloudflare					
-/tab-bistro/catering	1	200	0.140759	0.144198	26269	no-cache, must-revalidate, max-age=0			cloudflare					
-/tab-bistro/catering	2	200	0.067921	0.072243	26203	no-cache, must-revalidate, max-age=0			cloudflare					
-/tab-bistro/catering	3	200	0.036852	0.040441	26253	no-cache, must-revalidate, max-age=0			cloudflare					
-/img/bistro/menu-cover-l.avif	1	200	0.251502	0.255552	82823				cloudflare			"E6O3NJfKBWYFCzkLS9S-pA"		
-/img/bistro/menu-cover-l.avif	2	200	0.062915	0.066938	82823				cloudflare			"E6O3NJfKBWYFCzkLS9S-pA"		
-/img/bistro/menu-cover-l.avif	3	200	0.062160	0.066134	82823				cloudflare			"E6O3NJfKBWYFCzkLS9S-pA"		
-/img/bistro/dosa-s.webp	1	200	0.476297	0.476436	7440				cloudflare			"ueFhUgLDhjgERHOVHh7l-A"		
-/img/bistro/dosa-s.webp	2	200	0.030103	0.030265	7440				cloudflare			"ueFhUgLDhjgERHOVHh7l-A"		
-/img/bistro/dosa-s.webp	3	200	0.064945	0.065095	7440				cloudflare			"ueFhUgLDhjgERHOVHh7l-A"		
-/llms.txt	1	200	0.089353	0.089487	7325				cloudflare			W/"voVk-rGPBwW0ebsdhnrlIw"		
-/llms.txt	2	200	0.051175	0.051332	7325				cloudflare			W/"voVk-rGPBwW0ebsdhnrlIw"		
-/llms.txt	3	200	0.029473	0.029645	7325				cloudflare			W/"voVk-rGPBwW0ebsdhnrlIw"		
-/bike-trip-mawlynnong	1	301	0.666541	0.666650	0	public, max-age=3600			cloudflare					/guides/bike-trip-mawlynnong
-/bike-trip-mawlynnong	2	301	0.037698	0.037811	0	public, max-age=3600			cloudflare					/guides/bike-trip-mawlynnong
-/bike-trip-mawlynnong	3	301	0.042390	0.042509	0	public, max-age=3600			cloudflare					/guides/bike-trip-mawlynnong
-/assets/styles-CIP5oJ7H.css	1	200	0.159336	0.159525	29518	public, max-age=31536000, immutable			cloudflare			W/"xGoaoWQT5-F50rlSnWvrhg"		
-/assets/styles-CIP5oJ7H.css	2	200	0.040934	0.045253	29474	public, max-age=31536000, immutable			cloudflare			W/"xGoaoWQT5-F50rlSnWvrhg"		
-/assets/styles-CIP5oJ7H.css	3	200	0.038101	0.038468	29518	public, max-age=31536000, immutable			cloudflare			W/"xGoaoWQT5-F50rlSnWvrhg"		
-/assets/index-D6JuLRro.js	1	200	0.077863	0.082616	124781	public, max-age=31536000, immutable			cloudflare			W/"BEo_038E0VyERWJfYxB9xQ"		
-/assets/index-D6JuLRro.js	2	200	0.038229	0.052008	124787	public, max-age=31536000, immutable			cloudflare			W/"BEo_038E0VyERWJfYxB9xQ"		
-/assets/index-D6JuLRro.js	3	200	0.056362	0.060816	124860	public, max-age=31536000, immutable			cloudflare			W/"BEo_038E0VyERWJfYxB9xQ"		
-/assets/manrope-latin-DHIcAJRg.woff2	1	200	0.115439	0.115729	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/assets/manrope-latin-DHIcAJRg.woff2	2	200	0.046512	0.046766	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/assets/manrope-latin-DHIcAJRg.woff2	3	200	0.032904	0.033317	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/assets/manrope-latin-ext-Ch3YOpNY.woff2	1	200	0.211485	0.211733	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
-/assets/manrope-latin-ext-Ch3YOpNY.woff2	2	200	0.057635	0.057865	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
-/assets/manrope-latin-ext-Ch3YOpNY.woff2	3	200	0.060704	0.060940	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
-/assets/staatliches-latin-CssKf2bH.woff2	1	200	0.080910	0.081222	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
-/assets/staatliches-latin-CssKf2bH.woff2	2	200	0.054420	0.055265	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
-/assets/staatliches-latin-CssKf2bH.woff2	3	200	0.046740	0.046952	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
-/img/o/xtsy-hostel-front-portrait-828.avif	1	200	0.052221	0.053265	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
-/img/o/xtsy-hostel-front-portrait-828.avif	2	200	0.052258	0.053047	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
-/img/o/xtsy-hostel-front-portrait-828.avif	3	200	0.075538	0.075894	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
-/img/pl/vx-dawki-828.webp	1	200	0.058057	0.062232	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
-/img/pl/vx-dawki-828.webp	2	200	0.058204	0.062388	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
-/img/pl/vx-dawki-828.webp	3	200	0.055441	0.059691	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
-/fonts/manrope-latin.woff2	1	200	0.038930	0.039282	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/fonts/manrope-latin.woff2	2	200	0.033498	0.033729	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
-/fonts/manrope-latin.woff2	3	200	0.030654	0.030986	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/__l5e/assets-v1/20af030f-5940-46d5-afc0-faebeba8a851/cherrapunji-homestay-room-1.jpeg	1	200	0.381924	0.444554	475686	public, max-age=31536000, immutable			cloudflare			"340a50e2ec269db8ff3109e806eb2e88"		
+/__l5e/assets-v1/20af030f-5940-46d5-afc0-faebeba8a851/cherrapunji-homestay-room-1.jpeg	2	200	0.045579	0.049878	475686	public, max-age=31536000, immutable	HIT	0	cloudflare			"340a50e2ec269db8ff3109e806eb2e88"		
+/__l5e/assets-v1/20af030f-5940-46d5-afc0-faebeba8a851/cherrapunji-homestay-room-1.jpeg	3	200	0.084046	0.093484	475686	public, max-age=31536000, immutable	HIT	0	cloudflare			"340a50e2ec269db8ff3109e806eb2e88"		
+/__l5e/assets-v1/21329923-9fba-404b-87e2-fb1142414efd/booking-logo.webp	1	200	0.269033	0.269426	3050	public, max-age=31536000, immutable			cloudflare			"3d7504291b71104c8d1e50ca65779425"		
+/__l5e/assets-v1/21329923-9fba-404b-87e2-fb1142414efd/booking-logo.webp	2	200	0.045062	0.045216	3050	public, max-age=31536000, immutable	HIT	0	cloudflare			"3d7504291b71104c8d1e50ca65779425"		
+/__l5e/assets-v1/21329923-9fba-404b-87e2-fb1142414efd/booking-logo.webp	3	200	0.191061	0.191215	3050	public, max-age=31536000, immutable	HIT	0	cloudflare			"3d7504291b71104c8d1e50ca65779425"		
+/__l5e/assets-v1/22adde0c-1ee2-463c-a3c2-e71454d3575d/google-logo.webp	1	200	0.214947	0.215099	6330	public, max-age=31536000, immutable			cloudflare			"2cbe1420761ee414165903dd68ba0c14"		
+/__l5e/assets-v1/22adde0c-1ee2-463c-a3c2-e71454d3575d/google-logo.webp	2	200	0.048838	0.048988	6330	public, max-age=31536000, immutable	HIT	0	cloudflare			"2cbe1420761ee414165903dd68ba0c14"		
+/__l5e/assets-v1/22adde0c-1ee2-463c-a3c2-e71454d3575d/google-logo.webp	3	200	0.059385	0.059586	6330	public, max-age=31536000, immutable	HIT	0	cloudflare			"2cbe1420761ee414165903dd68ba0c14"		
+/__l5e/assets-v1/36e18ce8-7237-46b4-abf2-184a892d08a2/instagram-logo.webp	1	200	0.221565	0.221709	6124	public, max-age=31536000, immutable			cloudflare			"83c0b405137796d2ed98a2c683856ca6"		
+/__l5e/assets-v1/36e18ce8-7237-46b4-abf2-184a892d08a2/instagram-logo.webp	2	200	0.056146	0.056299	6124	public, max-age=31536000, immutable	HIT	0	cloudflare			"83c0b405137796d2ed98a2c683856ca6"		
+/__l5e/assets-v1/36e18ce8-7237-46b4-abf2-184a892d08a2/instagram-logo.webp	3	200	0.057310	0.057429	6124	public, max-age=31536000, immutable	HIT	0	cloudflare			"83c0b405137796d2ed98a2c683856ca6"		
+/__l5e/assets-v1/45400753-9d62-4292-b5fb-d24438c38fbe/tripadvisor-logo.webp	1	200	0.038446	0.038586	3538	public, max-age=31536000, immutable	HIT	614	cloudflare			"f3b3f2026eea879c64e49cd8b48e446d"		
+/__l5e/assets-v1/45400753-9d62-4292-b5fb-d24438c38fbe/tripadvisor-logo.webp	2	200	0.055287	0.055436	3538	public, max-age=31536000, immutable	HIT	614	cloudflare			"f3b3f2026eea879c64e49cd8b48e446d"		
+/__l5e/assets-v1/45400753-9d62-4292-b5fb-d24438c38fbe/tripadvisor-logo.webp	3	200	0.059593	0.059724	3538	public, max-age=31536000, immutable	HIT	614	cloudflare			"f3b3f2026eea879c64e49cd8b48e446d"		
+/__l5e/assets-v1/480a8878-cb85-498d-9288-f721deb88d6c/expedia-logo.webp	1	200	0.257111	0.257269	2074	public, max-age=31536000, immutable			cloudflare			"7bc22154437f021cd53bd805591199d3"		
+/__l5e/assets-v1/480a8878-cb85-498d-9288-f721deb88d6c/expedia-logo.webp	2	200	0.049958	0.050103	2074	public, max-age=31536000, immutable	HIT	0	cloudflare			"7bc22154437f021cd53bd805591199d3"		
+/__l5e/assets-v1/480a8878-cb85-498d-9288-f721deb88d6c/expedia-logo.webp	3	200	0.043994	0.044137	2074	public, max-age=31536000, immutable	HIT	0	cloudflare			"7bc22154437f021cd53bd805591199d3"		
+/__l5e/assets-v1/5ff2f3bd-67ae-4293-92eb-1b1b35ed5539/hostelworld-logo.webp	1	200	0.233039	0.233175	1440	public, max-age=31536000, immutable			cloudflare			"07bde3653251e06cce2d5d3cc8482448"		
+/__l5e/assets-v1/5ff2f3bd-67ae-4293-92eb-1b1b35ed5539/hostelworld-logo.webp	2	200	0.041632	0.041754	1440	public, max-age=31536000, immutable	HIT	0	cloudflare			"07bde3653251e06cce2d5d3cc8482448"		
+/__l5e/assets-v1/5ff2f3bd-67ae-4293-92eb-1b1b35ed5539/hostelworld-logo.webp	3	200	0.039757	0.039917	1440	public, max-age=31536000, immutable	HIT	0	cloudflare			"07bde3653251e06cce2d5d3cc8482448"		
+/__l5e/assets-v1/76965e14-89d2-4ddb-b0d4-481f0bff8618/airbnb-logo-icon.webp	1	200	0.255837	0.255994	5076	public, max-age=31536000, immutable			cloudflare			"331fa53ab03e319f78022c4b4bfbcee5"		
+/__l5e/assets-v1/76965e14-89d2-4ddb-b0d4-481f0bff8618/airbnb-logo-icon.webp	2	200	0.051033	0.051975	5076	public, max-age=31536000, immutable	HIT	0	cloudflare			"331fa53ab03e319f78022c4b4bfbcee5"		
+/__l5e/assets-v1/76965e14-89d2-4ddb-b0d4-481f0bff8618/airbnb-logo-icon.webp	3	200	0.033612	0.033779	5076	public, max-age=31536000, immutable	HIT	0	cloudflare			"331fa53ab03e319f78022c4b4bfbcee5"		
+/__l5e/assets-v1/8140140b-352d-4e8e-9258-57cf92355436/makemytrip-logo.webp	1	200	0.247314	0.248642	3464	public, max-age=31536000, immutable			cloudflare			"67c3f25d4e6fea056c472cea6cdf9375"		
+/__l5e/assets-v1/8140140b-352d-4e8e-9258-57cf92355436/makemytrip-logo.webp	2	200	0.045919	0.046203	3464	public, max-age=31536000, immutable	HIT	0	cloudflare			"67c3f25d4e6fea056c472cea6cdf9375"		
+/__l5e/assets-v1/8140140b-352d-4e8e-9258-57cf92355436/makemytrip-logo.webp	3	200	0.040790	0.040980	3464	public, max-age=31536000, immutable	HIT	0	cloudflare			"67c3f25d4e6fea056c472cea6cdf9375"		
+/__l5e/assets-v1/82bfa5b9-b38e-4658-9ad7-b8932e109b59/trip-com-logo.png	1	200	0.287753	0.288386	32655	public, max-age=31536000, immutable			cloudflare			"f0700ffb8596bf6e345a3cd81ab61315"		
+/__l5e/assets-v1/82bfa5b9-b38e-4658-9ad7-b8932e109b59/trip-com-logo.png	2	200	0.062522	0.062871	32655	public, max-age=31536000, immutable	HIT	0	cloudflare			"f0700ffb8596bf6e345a3cd81ab61315"		
+/__l5e/assets-v1/82bfa5b9-b38e-4658-9ad7-b8932e109b59/trip-com-logo.png	3	200	0.047507	0.047745	32655	public, max-age=31536000, immutable	HIT	0	cloudflare			"f0700ffb8596bf6e345a3cd81ab61315"		
+/__l5e/assets-v1/85ce19e9-7cf4-45da-8802-403b2e3dbf16/agoda-logo.webp	1	200	0.208409	0.208590	3264	public, max-age=31536000, immutable			cloudflare			"8fe43300f1768376f8c4ec5f6a7bb346"		
+/__l5e/assets-v1/85ce19e9-7cf4-45da-8802-403b2e3dbf16/agoda-logo.webp	2	200	0.072107	0.072224	3264	public, max-age=31536000, immutable	HIT	0	cloudflare			"8fe43300f1768376f8c4ec5f6a7bb346"		
+/__l5e/assets-v1/85ce19e9-7cf4-45da-8802-403b2e3dbf16/agoda-logo.webp	3	200	0.058108	0.058251	3264	public, max-age=31536000, immutable	HIT	0	cloudflare			"8fe43300f1768376f8c4ec5f6a7bb346"		
+/__l5e/assets-v1/9abe42de-cc4b-4109-80f9-a255c7e251db/xtsy-xtsy-travellers-hostel-header-color-logo-no-background.png	1	200	0.300307	0.302918	203566	public, max-age=31536000, immutable			cloudflare			"122d6fe6bf6ba054485bfe18e4a9d7ef"		
+/__l5e/assets-v1/9abe42de-cc4b-4109-80f9-a255c7e251db/xtsy-xtsy-travellers-hostel-header-color-logo-no-background.png	2	200	0.035083	0.039305	203566	public, max-age=31536000, immutable	HIT	0	cloudflare			"122d6fe6bf6ba054485bfe18e4a9d7ef"		
+/__l5e/assets-v1/9abe42de-cc4b-4109-80f9-a255c7e251db/xtsy-xtsy-travellers-hostel-header-color-logo-no-background.png	3	200	0.034369	0.037381	203566	public, max-age=31536000, immutable	HIT	0	cloudflare			"122d6fe6bf6ba054485bfe18e4a9d7ef"		
+/__l5e/assets-v1/9d8d3d4f-28a8-48ac-b8bb-e4ce0bc6bba5/cherrapunji-homestay-room-3.jpeg	1	200	0.366622	0.369056	139905	public, max-age=31536000, immutable			cloudflare			"eda0ff2c2f38e24bd48be1a8160cfa45"		
+/__l5e/assets-v1/9d8d3d4f-28a8-48ac-b8bb-e4ce0bc6bba5/cherrapunji-homestay-room-3.jpeg	2	200	0.035729	0.040808	139905	public, max-age=31536000, immutable	HIT	0	cloudflare			"eda0ff2c2f38e24bd48be1a8160cfa45"		
+/__l5e/assets-v1/9d8d3d4f-28a8-48ac-b8bb-e4ce0bc6bba5/cherrapunji-homestay-room-3.jpeg	3	200	0.030694	0.032794	139905	public, max-age=31536000, immutable	HIT	0	cloudflare			"eda0ff2c2f38e24bd48be1a8160cfa45"		
+/__l5e/assets-v1/f0fc9e63-7186-4303-9582-4ba85cbee0dd/goibibo-logo.webp	1	200	0.207907	0.208101	11276	public, max-age=31536000, immutable			cloudflare			"d735c9beeb26f96e39b6b1e9165a07f7"		
+/__l5e/assets-v1/f0fc9e63-7186-4303-9582-4ba85cbee0dd/goibibo-logo.webp	2	200	0.042695	0.042863	11276	public, max-age=31536000, immutable	HIT	0	cloudflare			"d735c9beeb26f96e39b6b1e9165a07f7"		
+/__l5e/assets-v1/f0fc9e63-7186-4303-9582-4ba85cbee0dd/goibibo-logo.webp	3	200	0.044755	0.045019	11276	public, max-age=31536000, immutable	HIT	0	cloudflare			"d735c9beeb26f96e39b6b1e9165a07f7"		
+/favicon.ico	1	200	0.065642	0.065824	6485				cloudflare			W/"3ol8v9kuFTImDzk4eXxWkA"		
+/favicon.ico	2	200	0.056380	0.056522	6485				cloudflare			W/"3ol8v9kuFTImDzk4eXxWkA"		
+/favicon.ico	3	200	0.058677	0.058814	6485				cloudflare			W/"3ol8v9kuFTImDzk4eXxWkA"		
+/assets/styles-GOsoAanc.css	1	200	0.133815	0.134062	30589	public, max-age=31536000, immutable			cloudflare			W/"LOq9-b2De5Y8Z5n-9o2NVg"		
+/assets/styles-GOsoAanc.css	2	200	0.057266	0.061734	30589	public, max-age=31536000, immutable			cloudflare			W/"LOq9-b2De5Y8Z5n-9o2NVg"		
+/assets/styles-GOsoAanc.css	3	200	0.061847	0.062224	30570	public, max-age=31536000, immutable			cloudflare			W/"LOq9-b2De5Y8Z5n-9o2NVg"		
+/assets/index-BpYvO8Wv.js	1	200	0.131908	0.134531	129517	public, max-age=31536000, immutable			cloudflare			W/"4NVQD-mzXQrJfPZgXjTRxQ"		
+/assets/index-BpYvO8Wv.js	2	200	0.059039	0.061452	129460	public, max-age=31536000, immutable			cloudflare			W/"4NVQD-mzXQrJfPZgXjTRxQ"		
+/assets/index-BpYvO8Wv.js	3	200	0.078746	0.080508	129517	public, max-age=31536000, immutable			cloudflare			W/"4NVQD-mzXQrJfPZgXjTRxQ"		
+/assets/manrope-latin-DHIcAJRg.woff2	1	200	0.049796	0.050100	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/assets/manrope-latin-DHIcAJRg.woff2	2	200	0.059289	0.059550	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/assets/manrope-latin-DHIcAJRg.woff2	3	200	0.048392	0.048889	24836	public, max-age=31536000, immutable			cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/assets/manrope-latin-ext-Ch3YOpNY.woff2	1	200	0.064030	0.064190	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
+/assets/manrope-latin-ext-Ch3YOpNY.woff2	2	200	0.055722	0.055889	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
+/assets/manrope-latin-ext-Ch3YOpNY.woff2	3	200	0.104298	0.104659	15120	public, max-age=31536000, immutable			cloudflare			"ORG2bZ8uAFpLmJIjQF0OUA"		
+/assets/staatliches-latin-CssKf2bH.woff2	1	200	0.061688	0.062132	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
+/assets/staatliches-latin-CssKf2bH.woff2	2	200	0.049205	0.049391	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
+/assets/staatliches-latin-CssKf2bH.woff2	3	200	0.069266	0.069471	16076	public, max-age=31536000, immutable			cloudflare			"jWyjKQsiOCbHAr1CiNTHkg"		
+/img/o/xtsy-hostel-front-portrait-828.avif	1	200	0.583013	0.583322	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
+/img/o/xtsy-hostel-front-portrait-828.avif	2	200	0.061261	0.061508	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
+/img/o/xtsy-hostel-front-portrait-828.avif	3	200	0.143103	0.143454	26629				cloudflare			"2qFxSDhhqI8XgvT-KrjaCA"		
+/img/pl/vx-dawki-828.webp	1	200	0.549348	0.550946	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
+/img/pl/vx-dawki-828.webp	2	200	0.108799	0.110181	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
+/img/pl/vx-dawki-828.webp	3	200	0.076426	0.077953	88778				cloudflare			"s_hV6Gjk_cUKMjqNNULrJg"		
+/fonts/manrope-latin.woff2	1	200	0.053367	0.053603	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/fonts/manrope-latin.woff2	2	200	0.056259	0.056570	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
+/fonts/manrope-latin.woff2	3	200	0.055557	0.055887	24836				cloudflare			"ow3c00lwOv90ZMNL7z__3w"		
