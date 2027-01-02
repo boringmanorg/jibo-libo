@@ -229,7 +229,7 @@ const hostelPages: SEOPageData[] = [
     ],
     [
       { question: 'Are there hostels in Cherrapunji?', answer: "For a private room in Cherrapunji, House of XTSY, Sohra has three bedrooms, each with its own bathroom, at ₹2,600 a night for two (₹2,900 with breakfast). For a dorm bed, stay at XTSY Travellers Hostel in New Shillong, about 2 hours away by road." },
-      { question: 'What is the best hostel in Meghalaya?', answer: 'XTSY Travellers Hostel in New Shillong Township is one of the highest-rated hostels in Meghalaya, with 4.7 stars from 267 Google reviews.' },
+      { question: 'What is the best hostel in Meghalaya?', answer: 'XTSY Travellers Hostel in New Shillong Township is one of the highest-rated hostels in Meghalaya, with 4.7 stars from 274 Google reviews.' },
     ],
     ['backpacker-hostel-shillong', 'budget-hostels-shillong', 'budget-stay-shillong'],
     ['hostels in meghalaya', 'best hostels meghalaya', 'meghalaya hostel', 'backpacker hostel meghalaya']
@@ -770,7 +770,7 @@ const guidePages: SEOPageData[] = [
     ['dawki river guide', 'umngot river travel', 'dawki boating', 'crystal clear river india']
   ),
 
-  { ...guide('budget-trip-meghalaya', 'Meghalaya Budget Trip: 5-Day Costs & Booking Guide', 'Plan a Meghalaya budget trip: compare four-night dorm costs, a 5-day private tour, exclusions and booking terms. Transport and activity costs need quotes.', 'Meghalaya Budget Trip: Plan Your 5-Day Costs', 'Build your Meghalaya budget trip from accommodation, transport, meals and activities rather than a guaranteed all-in total. This proposed five-day, four-night route starts and ends in Guwahati and uses Shillong as a base. The accommodation figures below come from the site’s published catalogue; the private-tour figures follow the already deployed owner-set calculation. Neither is a promise of availability. Shared transport, food and attraction charges need current quotes for your dates, so this guide does not promise that every traveller can complete the route for under ₹10,000.',
+  { ...guide('budget-trip-meghalaya', 'Meghalaya Budget Trip: 5 Days from ₹7,200 a Person', 'What 5 days in Meghalaya cost: a private car and dorm beds come to ₹7,200 each for 4 guests. Meals, entry tickets and boating are extra. Full breakdown.', 'Meghalaya Budget Trip: Plan Your 5-Day Costs', 'Build your Meghalaya budget trip from accommodation, transport, meals and activities rather than a guaranteed all-in total. This proposed five-day, four-night route starts and ends in Guwahati and uses Shillong as a base. The accommodation figures below come from the site’s published catalogue; the private-tour figures follow the already deployed owner-set calculation. Neither is a promise of availability. Shared transport, food and attraction charges need current quotes for your dates, so this guide does not promise that every traveller can complete the route for under ₹10,000.',
     [
       { heading: 'Four-night accommodation: what you are paying for', content: 'Dorm prices are per person per night, not for a whole room. Multiply your chosen bed rate by four nights and by the number of travellers. These are accommodation-only calculations, not complete trip budgets. Breakfast and payment gateway charges are excluded; review the final total for your dates on ZimmerStack.', listItems: [
         `8-bed mixed dorm: ${inr('8-bed-mixed-dorm')} a bed a night × 4 = ${rupees(publicRate('8-bed-mixed-dorm') * 4)} per person.`,

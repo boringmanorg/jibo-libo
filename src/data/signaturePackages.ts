@@ -1104,7 +1104,7 @@ export const signaturePackageToTourPackage = (p: SignaturePackage): TourPackage 
         { q: "How much does it cost?", a: `${formatPackagePrice(p.pricePerPerson)} per person with private rooms, or ${formatPackagePrice(p.dormPricePerPerson)} with dorm beds on the ${p.dormWhere ?? 'Shillong'} nights. ${p.mealsNote ? `Prices are per person for 4 guests, the minimum for a tour package. ${p.mealsNote}.` : PACKAGE_TERMS}` },
         { q: "Are meals included?", a: p.mealsNote ? `${p.mealsNote}.` : "No. The price covers the car, driver and stays. Tell the desk if you want a meal plan added." },
       ] : []),
-      { q: "Is this a fixed price?", a: `Yes — ${formatPackagePrice(p.pricePerPerson)} per person is a fixed, transparent rate. We never generate random pricing.` },
+      { q: "Is this a fixed price?", a: `Yes. ${formatPackagePrice(p.pricePerPerson)} per person${p.minGroup ? ` for ${p.minGroup} guests, the minimum for this package` : p.suitePricePerPerson ? ' for a couple' : ''}, for what is listed under Inclusions. The desk confirms your dates and total in writing before you pay.` },
       { q: "What is the pickup & drop point?", a: p.pickupDrop },
       { q: "Who is this package ideal for?", a: p.idealFor.join(", ") + "." },
       p.departures

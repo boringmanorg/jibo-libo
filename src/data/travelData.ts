@@ -130,7 +130,7 @@ const _exclusiveTours: TourPackage[] = [
   {
     id: 203,
     title: "Northeast Ecological Immersion",
-    description: "Winter biodiversity program exploring endemic species, conservation science, and climate research with expert ecologists. Small groups only.",
+    description: "Eight slow days in Meghalaya's forests, wetlands and villages, from Mawphlang's sacred grove to Nongriat, Mawsynram and Kongthong. A private trip for your own group; the desk quotes a naturalist guide for your dates.",
     duration: "8 Days",
     difficulty: "Easy",
     price: "₹42,499",
@@ -138,10 +138,10 @@ const _exclusiveTours: TourPackage[] = [
     rating: 4.7,
     category: "educational",
     location: "Northeast India",
-    highlights: ["Wildlife Photography Workshops", "Plant Identification Hikes", "Ecosystem Mapping", "Citizen Science Projects", "Climate Change Field Studies", "Butterfly Tracking", "Bird Migration Observation"],
+    highlights: ["Mawphlang Sacred Forest", "Living root bridges at Nongriat", "High-rainfall forest around Mawsynram", "Kongthong, the whistling village", "Bamboo and gorge country at Wahkhen", "Umiam Lake wetlands"],
     bestSeason: "Oct-Mar",
     exclusive: true,
-    groupSize: "6-10 people"
+    groupSize: "Your own group of 6 to 10"
   },
   {
     id: 204,
@@ -760,11 +760,11 @@ export const internationalTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "adventure",
       location: "Nepal",
-      highlights: ["Kathmandu Durbar Square", "Swayambhunath Stupa", "Pokhara Lakeside", "Poon Hill Sunrise Trek", "Annapurna Base Camp Views", "Nepali Thali Experience"],
+      highlights: ["Kathmandu Durbar Square", "Swayambhunath Stupa", "Pokhara Lakeside", "Poon Hill Sunrise Trek", "Annapurna South and Machapuchare Views", "Nepali Thali Experience"],
       bestSeason: "Oct-Apr",
       international: true,
       visaInfo: "No visa for Indians (passport or Voter ID); visa on arrival for most other nationalities",
-      groupSize: "6-12 people",
+      groupSize: "Your own group of 6 to 12",
       region: "South Asia"
     },
     {
@@ -782,7 +782,7 @@ export const internationalTours: Record<string, TourPackage[]> = {
       bestSeason: "Mar-May, Sep-Nov",
       international: true,
       visaInfo: "No visa for Indians: entry permit and SDF ₹1,200/night; others need a visa through a licensed operator",
-      groupSize: "6-10 people",
+      groupSize: "Your own group of 6 to 10",
       region: "South Asia"
     },
     {
@@ -940,7 +940,7 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 701,
     title: "XTSY Solo Traveller Pass — Meghalaya",
-    description: "A 5-day Meghalaya trip planned for one traveller: nights at XTSY Travellers Hostel in New Shillong (a mixed dorm bed or a private room) and vetted stays from XTSY's accommodation network further out, a local buddy on the road, and the XTSY desk on WhatsApp 24/7.",
+    description: "A 5-day Meghalaya trip planned for one traveller: nights at XTSY Travellers Hostel in New Shillong (a mixed dorm bed or a private room) and stays from XTSY's accommodation network further out, a local buddy on the road, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹17,999",
@@ -948,11 +948,11 @@ const _soloAndBikeTours: TourPackage[] = [
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["XTSY Travellers Hostel base in New Shillong", "Vetted stays from XTSY's accommodation network", "Local Buddy on the Road", "24/7 WhatsApp Support", "Female-only Dorm Option", "Bonfire Evenings with Other Travellers"],
+    highlights: ["XTSY Travellers Hostel base in New Shillong", "Stays from XTSY's accommodation network", "Local Buddy on the Road", "24/7 WhatsApp Support", "Dorm Bed or Private Room", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
     groupSize: "Solo (1 person)",
     inclusions: [
-      "Nights at XTSY Travellers Hostel, New Shillong Township: dorm bed, female-only dorm or private room",
+      "Nights at XTSY Travellers Hostel, New Shillong Township: dorm bed or private room",
       "Nights further out, for example near Cherrapunji or Dawki, in stays from XTSY's accommodation network",
       "A local buddy on the road",
       "The XTSY desk on WhatsApp 24/7 through the trip",
@@ -973,7 +973,7 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 702,
     title: "NE India Solo Bike Circuit — Meghalaya",
-    description: "Royal Enfield solo expedition through Meghalaya's stunning roads — mechanic support vehicle, all gear included, GPS-tracked for safety.",
+    description: "A 6-day Royal Enfield ride through Meghalaya, planned around one rider. Your quote lists the motorcycle, riding gear and any back-up vehicle before you pay.",
     duration: "6 Days",
     difficulty: "Challenging",
     price: "₹28,999",
@@ -981,14 +981,14 @@ const _soloAndBikeTours: TourPackage[] = [
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["Royal Enfield Himalayan Provided", "Mechanic Support Vehicle", "All Riding Gear Included", "GPS-Tracked Route", "Scenic Highway Stops", "Biker Community Meetup"],
+    highlights: ["Royal Enfield through the Khasi Hills", "Route planned day by day", "Back-up vehicle on request", "Scenic highway stops", "Evenings by the bonfire in New Shillong"],
     bestSeason: "Oct-Mar",
     groupSize: "Solo / Small Group"
   },
   {
     id: 703,
     title: "Arunachal Bike Expedition — Solo Friendly",
-    description: "Epic solo-friendly motorcycle journey through Arunachal — Sela Pass, Tawang, Bumla Pass with full support crew and safety net.",
+    description: "A motorcycle journey through Arunachal over Sela Pass to Tawang and Bumla Pass, planned for solo riders. Your quote lists the motorcycle, riding gear and any back-up vehicle before you pay.",
     duration: "8 Days",
     difficulty: "Challenging",
     price: "₹45,899",
@@ -996,14 +996,14 @@ const _soloAndBikeTours: TourPackage[] = [
     rating: 4.7,
     category: "adventure",
     location: "Arunachal Pradesh",
-    highlights: ["Sela Pass 13,700 ft Crossing", "Tawang Monastery Visit", "Bumla Pass Border Ride", "Full Support Crew", "Solo-Safe Route Planning", "Royal Enfield + Gear Included"],
+    highlights: ["Sela Pass 13,700 ft Crossing", "Tawang Monastery Visit", "Bumla Pass Border Ride", "Back-up vehicle on request", "Route planned for solo riders", "Royal Enfield roads"],
     bestSeason: "Apr-Oct",
     groupSize: "Solo / Small Group"
   },
   {
     id: 704,
     title: "Solo Female Traveller — NE Cultural Trail",
-    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (mixed dorm or a private room) and vetted stays from XTSY's accommodation network further out, a woman guide wherever one can be arranged, and the XTSY desk on WhatsApp 24/7.",
+    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (mixed dorm or a private room) and stays from XTSY's accommodation network further out, a woman guide wherever one can be arranged, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
     price: "₹22,899",
@@ -1011,7 +1011,7 @@ const _soloAndBikeTours: TourPackage[] = [
     rating: 4.7,
     category: "cultural",
     location: "Northeast India",
-    highlights: ["Women-only Dorm or Private Room at XTSY", "Vetted Stays from XTSY's Accommodation Network", "Woman Guide Where Available", "Cultural Workshop Access", "24/7 WhatsApp Support", "Bonfire Evenings with Other Travellers"],
+    highlights: ["Dorm Bed or Private Room at XTSY", "Stays from XTSY's Accommodation Network", "Woman Guide Where Available", "Cultural Workshop Access", "24/7 WhatsApp Support", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
     groupSize: "Solo Female (1 person)"
   },
@@ -1039,7 +1039,7 @@ export const reHimalayanExpedition: TourPackage = {
   highlights: ["Royal Enfield Himalayan Bike", "Sela Pass 13,700 ft", "Bumla Pass on the India–China border", "Bhutan border gate at Samdrup Jongkhar", "Tawang Monastery", "Kohima and Khonoma, Nagaland"],
   bestSeason: "Oct-Mar",
   exclusive: true,
-  groupSize: "6-10 riders",
+  groupSize: "Your own group of 6 to 10 riders",
   inclusions: [
     "Royal Enfield Himalayan for the full ride",
     "Riding gear: helmet, jacket, gloves and knee guards",

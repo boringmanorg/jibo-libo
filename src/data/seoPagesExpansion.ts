@@ -175,7 +175,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Best Travel Agency in Shillong', 'XTSY is Shillong\'s most trusted travel agency, offering end-to-end trip planning — from accommodation and transport to guided tours and curated experiences across Meghalaya.',
     [
       { heading: 'Our Services', content: 'Complete travel solutions:', listItems: ['Customized Meghalaya tour packages', 'Hotel & hostel bookings', 'Car & bike rentals', 'Airport/station transfers', 'Guided treks & adventure activities', 'Group & corporate travel planning'] },
-      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 267 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with XTSY Travellers Hostel, TAB Bistro by XTSY and rentals through partner agencies. Local expertise you can trust.' },
+      { heading: 'Why Choose XTSY', content: '4.7★ rated on Google with 274 Google reviews. We\'re not just a travel agency — we\'re a travel ecosystem with XTSY Travellers Hostel, TAB Bistro by XTSY and rentals through partner agencies. Local expertise you can trust.' },
       { heading: 'Popular Packages', content: 'Our bestselling packages:', listItems: [`3-day Shillong weekend: ${priceLine('3d')}`, `5-day Shillong and Meghalaya: ${priceLine('5d')}`, `7-day circuit with the root bridge trek: ${priceLine('7d')}`] },
     ],
     [
@@ -205,9 +205,9 @@ const travelAgencyPages: SEOPageData[] = [
 
   mkPage('tour-operators-shillong', 'tours', 'LocalBusiness',
     'Tour Operators in Shillong 2026 — Best Rated | XTSY', 'Find the best tour operators in Shillong. Customized packages, local expertise, 4.7★ rated. Book your Meghalaya tour with XTSY.',
-    'Tour Operators in Shillong', 'XTSY is among Shillong\'s highest-rated tour operators, offering customized Meghalaya experiences. From budget backpacker tours to luxury getaways, we plan it all.',
+    'Tour Operators in Shillong', 'XTSY plans private tours from New Shillong, offering customized Meghalaya experiences. From budget backpacker tours to luxury getaways, we plan it all.',
     [
-      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['4.7★ Google rating with 267 Google reviews', 'Hostel & restaurant in New Shillong Township', 'Vehicles through partner rental agencies', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
+      { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['XTSY Travellers Hostel rated 4.7★ from 274 Google reviews', 'Hostel & restaurant in New Shillong Township', 'Vehicles through partner rental agencies', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
       { heading: 'Day Trips from Shillong', content: 'Popular day tours we organize:', listItems: ['Cherrapunji Day Trip — ₹2,500/person', 'Dawki & Mawlynnong — ₹2,800/person', 'Laitlum Canyon Trek — ₹1,500/person', 'Shillong City Tour — ₹1,200/person', 'Nongjrong Sunrise Trip — ₹3,000/person'] },
     ],
     [
@@ -355,7 +355,7 @@ const experiencePages: SEOPageData[] = [
 const accommodationExpansionPages: SEOPageData[] = [
   mkPage('stays-in-shillong', 'accommodation', 'LodgingBusiness',
     'Best Stays in Shillong 2026 — Dorms to Glass Suite | XTSY', 'Find the best stays in Shillong. Hostels from ₹450, private rooms from ₹2,600, luxury glasshouse ₹5,400. All at XTSY Travellers Hostel.',
-    'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 267 Google reviews, in New Shillong Township with in-house dining.',
+    'Best Stays in Shillong', 'From dorm beds to the luxury glass suite — find your perfect stay in Shillong at XTSY. Rated 4.7★ on Google with 274 Google reviews, in New Shillong Township with in-house dining.',
     [
       { heading: 'Stay Options at XTSY', content: 'Something for every traveler:', listItems: ['8-Bed Mixed Dorm — ₹450/night', '6-Bed Mixed Dorm — ₹550/night', '4-Bed Female-Only Dorm — ₹650/night', 'King Room with Mountain View — ₹2,600/night', 'Experience by XTSY — ₹5,400/night'] },
       { heading: 'What\'s Included', content: 'Every stay includes free WiFi, hot water, an attached bathroom in every room, and lounge access. Reception is open from 9 AM to 11:30 PM. In-house TAB Bistro restaurant for meals.' },

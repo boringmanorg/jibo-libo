@@ -52,7 +52,7 @@ const StayEatExplore = ({
     {
       icon: Map,
       title: 'Tours & Experiences',
-      desc: `Let XTSY plan your trip with curated${place} tours, road trips, and Northeast India experiences with local expert guides.`,
+      desc: `Let XTSY plan your trip with curated${place} tours, road trips, and Northeast India experiences with a private car and local guides on request.`,
       to: tourLink,
       cta: tourLabel,
     },

@@ -30,7 +30,7 @@ const HostelNearMe = memo(() => {
     name: 'XTSY Travellers Hostel — New Shillong Township',
     alternateName: ['XTSY Hostel Shillong', 'XTSY New Shillong Township'],
     description:
-      'Backpacker hostel on Mawdiangdiang Road, New Shillong Township, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University — dorm beds from ₹450, 4.7★ from 267 Google reviews.',
+      'Backpacker hostel on Mawdiangdiang Road, New Shillong Township, near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University — dorm beds from ₹450, 4.7★ from 274 Google reviews.',
     url: 'https://xtsy.one/hostel-near-me',
     telephone: '+918837317070',
     email: 'booking@xtsy.one',
@@ -68,7 +68,7 @@ const HostelNearMe = memo(() => {
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: '4.7',
-      reviewCount: '267',
+      reviewCount: '274',
       bestRating: '5',
     },
     amenityFeature: [
@@ -123,7 +123,7 @@ const HostelNearMe = memo(() => {
     },
     {
       q: 'Are there other hostels near me in Shillong worth comparing?',
-      a: 'Shillong has ~6 verified hostels. XTSY is NEITA 2025-nominated, rated 4.7★ from 267 Google reviews and sits in quiet New Shillong Township. See all XTSY stays on /stays or the guide at /stays/best-hostel-in-shillong.',
+      a: 'Yes, Shillong has several. XTSY is NEITA 2025-nominated, rated 4.7★ from 274 Google reviews and sits in quiet New Shillong Township. See all XTSY stays on /stays or the guide at /stays/best-hostel-in-shillong.',
     },
     {
       q: 'Can I walk-in without booking online?',
@@ -147,7 +147,7 @@ const HostelNearMe = memo(() => {
       <Helmet>
         <meta
           name="description"
-          content="Looking for a hostel near you in Shillong? XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM Shillong — dorm beds from ₹450, rated 4.7★ from 267 Google reviews."
+          content="Looking for a hostel near you in Shillong? XTSY Travellers Hostel is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM Shillong — dorm beds from ₹450, rated 4.7★ from 274 Google reviews."
         />
         <meta
           name="keywords"
@@ -174,7 +174,7 @@ const HostelNearMe = memo(() => {
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-6 md:mx-0">
               XTSY Travellers Hostel is on <strong>Mawdiangdiang Road, New Shillong Township</strong>, near
               NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University —
-              a quiet, green base with TAB Bistro on site. Dorm beds from <strong>₹450</strong>, 4.7★ from 267 Google reviews.
+              a quiet, green base with TAB Bistro on site. Dorm beds from <strong>₹450</strong>, 4.7★ from 274 Google reviews.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 md:justify-start">
               <Button size="lg" asChild>
@@ -197,7 +197,7 @@ const HostelNearMe = memo(() => {
             </div>
             <div className="mt-6 flex items-center justify-center gap-2 text-sm md:justify-start text-muted-foreground">
               <Star className="h-4 w-4 fill-yellow-500 text-yellow-500" />
-              <span>4.7 / 5 · 267 Google reviews</span>
+              <span>4.7 / 5 · 274 Google reviews</span>
             </div>
             </HeroSplit>
           </div>
@@ -287,7 +287,7 @@ const HostelNearMe = memo(() => {
             <div className="grid gap-4 md:grid-cols-3">
               <Link to="/stays/best-hostel-in-shillong" className="rounded-xl border p-5 hover:border-primary transition">
                 <div className="font-semibold mb-1">Best Hostel in Shillong</div>
-                <div className="text-sm text-muted-foreground">Full comparison of every verified hostel.</div>
+                <div className="text-sm text-muted-foreground">How to choose, with rates and ratings.</div>
               </Link>
               <Link to="/stays/hostel-booking" className="rounded-xl border p-5 hover:border-primary transition">
                 <div className="font-semibold mb-1">Book a Hostel Online</div>
@@ -338,7 +338,7 @@ const HostelNearMe = memo(() => {
           <div className="container mx-auto max-w-3xl text-center">
             <h2 className="text-3xl font-bold mb-3">Ready when you are</h2>
             <p className="text-muted-foreground mb-6">
-              Same-day bookings, walk-ins, or planning ahead — the nearest verified hostel to
+              Same-day bookings, walk-ins, or planning ahead — a hostel within a cab ride of
               Shillong city centre is one tap away.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">

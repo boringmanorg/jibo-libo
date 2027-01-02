@@ -77,8 +77,8 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
   {
     "slug": "dorms-in-shillong",
     "quickAnswer": "Shillong's dorms are spread across the city; XTSY's are in New Shillong Township (Mawdiangdiang Road), offering mixed and female-only beds with amenities like personal lockers and hot showers.",
-    "title": "Dorms in Shillong | Best Hostels & Budget Stays",
-    "metaDescription": "Book budget dorms in Shillong with mixed and female-only options. Features include lockers, hot showers, and Wi-Fi. Perfect for solo travellers and backpackers.",
+    "title": "Dorms in Shillong: Beds from ₹450 a Night | XTSY",
+    "metaDescription": "Dorm beds in New Shillong Township from ₹450 a night, with hot showers, Wi-Fi, a nightly bonfire and TAB Bistro on site. Good for solo travellers.",
     "intro": "Finding the best dorms in Shillong is the most efficient way to explore the Scotland of the East while connecting with a vibrant community of global backpackers and solo travellers. These budget-friendly accommodations provide more than just a bed; they serve as social hubs where you can plan trips to Nohkalikai Falls or Krang Suri Falls with fellow explorers. Many Shillong hostels sit near Police Bazar or Laitumkhrah for transport and cafés; XTSY is on Mawdiangdiang Road in New Shillong Township, a quieter base a cab ride from Police Bazar. Whether you prefer mixed dormitories for a social atmosphere or dedicated female-only wings for added privacy, Shillong's hostel scene caters to diverse needs with modern amenities like Wi-Fi, personal lockers, and geyser-equipped bathrooms. Staying in a dormitory significantly reduces your travel costs, allowing you to spend more on experiences like caving in Mawsmai Cave or trekking the David Scott Trail. For those navigating the hills of Meghalaya, these communal stays offer invaluable local insights and reliable safety standards for long-term stays.",
     "keywords": [
       "dorms in shillong",

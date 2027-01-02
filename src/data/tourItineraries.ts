@@ -2733,15 +2733,15 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
       title: "Poon Hill Trek",
       route: "Trek: 2 days, moderate altitude",
       activities: [
-        "Drive to Nayapul — trek start point",
-        "Trek through Ghandruk village — Gurung culture",
-        "Overnight at mountain lodge",
+        "Jeep from Pokhara to Ulleri, 3 to 4 hours",
+        "Trek up to Ghorepani, 4 to 5 hours",
+        "Overnight at a mountain lodge in Ghorepani",
         "Pre-dawn trek to Poon Hill — 3,210m",
         "Sunrise panorama — Annapurna, Dhaulagiri, Machhapuchhre",
         "Descent through rhododendron forests",
-        "Return to Pokhara"
+        "Jeep back to Pokhara"
       ],
-      overnight: "Mountain Lodge / Pokhara"
+      overnight: "Ghorepani lodge / Pokhara"
     },
     {
       day: "Day 6",

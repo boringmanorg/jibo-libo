@@ -1,8 +1,9 @@
 import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
 import { tourCoverKey } from '@/data/tourCover';
+import { photoFile } from '@/data/photoLibrary';
 import { WaAnchor } from '@/components/WaAnchor';
-import { tourFaqs } from '@/data/tourFaqs';
+import { defaultExclusions, defaultInclusions, tourFaqs } from '@/data/tourFaqs';
 /**
  * /tours/$slug — tour package detail (redesign). Same data, schema, booking
  * modal and permit advisory as before; only the presentation changed.
@@ -51,7 +52,8 @@ export default function TourDetailV2() {
 
   // One real photo per day, where the day visits a place with a photo of its own.
   const dayPhotos = photosByDay(tour.itinerary ?? []);
-  const schemaImages = tour.images?.length ? [tour.image, ...tour.images] : [tour.image];
+  const ownCover = tourCoverKey(tour, slug);
+  const schemaImages = [ownCover ? `https://xtsy.one${photoFile(ownCover)}` : tour.image];
   const basePrice = parseInt(tour.price.replace(/[^\d]/g, ''));
   // Tours quoted per trip carry price "On request" (no digits): no per-person figure, no booking calculator.
   const onRequest = !Number.isFinite(basePrice);
@@ -59,19 +61,9 @@ export default function TourDetailV2() {
 
   // Defaults for tours without their own lists (10 Dec 2026): the XTSY tour model (hotels, vehicle
   // with driver, breakfast) instead of the old generic "all meals, guide, all entry fees" claims.
-  const inclusions = tour.inclusions ?? [
-    'Hotel nights on twin sharing (XTSY Travellers Hostel for nights in New Shillong)',
-    'Daily breakfast',
-    'Vehicle with driver for the itinerary',
-    'Trip planning and WhatsApp support from the XTSY desk',
-  ];
+  const inclusions = tour.inclusions ?? defaultInclusions(tour);
   const driver = hasDriver(tour.title);
-  const exclusions = [...(tour.exclusions ?? [
-    'Lunch and dinner, unless listed',
-    'Entry tickets, permits and activity fees, unless listed',
-    'Flights or trains to and from the start point',
-    'Personal expenses, tips and travel insurance',
-  ]), ...(driver ? [DRIVING_EXCLUSION] : [])];
+  const exclusions = [...(tour.exclusions ?? defaultExclusions(tour)), ...(driver ? [DRIVING_EXCLUSION] : [])];
   const faqs = tour.faqs ?? tourFaqs(tour, slug ? getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop : tour.pickupDrop);
 
   const tourUrl = `https://xtsy.one/tours/${slug}`;
@@ -158,7 +150,7 @@ export default function TourDetailV2() {
             </div>
             <h1 className="xt-in xt-d1 xt-display m-0 text-[52px] leading-[0.9] sm:text-[80px]">{tm(tour.h1 || tour.title)}</h1>
             <div className="xt-in xt-d2 flex flex-wrap gap-x-5 gap-y-2 text-[15px] font-bold text-xt-mute">
-              <span title="XTSY's rating on Google">★ {GOOGLE_RATING.label}</span>
+              <span>XTSY Travellers Hostel: {GOOGLE_RATING.label}</span>
               <span>{tour.location}</span>
               <span>{tour.duration}</span>
               {tour.groupSize && <span>{tour.groupSize}</span>}

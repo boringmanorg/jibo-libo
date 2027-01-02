@@ -36,8 +36,8 @@ export const BRAND = {
 } as const;
 
 /** XTSY's Google rating — used for the hostel, tours, travel and the Dawki campsite (booked via XTSY). */
-/** Google Business Profile, checked 21 Dec 2026 (Google hotel results: 4.7, 267 reviews). */
-export const GOOGLE_RATING = { value: '4.7', count: 267, label: '4.7★ · 267 Google reviews' } as const;
+/** Google Business Profile, as held by ZimmerStack on 1 Jan 2027 (4.7, 274 reviews). */
+export const GOOGLE_RATING = { value: '4.7', count: 274, label: '4.7★ · 274 Google reviews' } as const;
 
 /** TAB Bistro's own Google listing, read 17 November 2026; never use the hostel count. */
 export const BISTRO_GOOGLE_RATING = { value: '4.7', count: 34, label: '4.7★ · 34 Google reviews' } as const;
@@ -73,7 +73,7 @@ export const XTSY_PLACES_TO_STAY = [
 
 export const AWARDS = [
   'Nominated: Best Budget-Friendly Accommodation, Northeast India Tourism Awards (NEITA 2025)',
-  "Rated 4.7★ on Google from 267 reviews",
+  "Rated 4.7★ on Google from 274 reviews",
   "Experience by XTSY — India's Most Romantic Couple En-suite",
 ] as const;
 
@@ -128,7 +128,7 @@ export const whyXTSYSection = (): SEOSection => ({
     `XTSY is a Northeast Indian independent hospitality brand — Shillong-born and traveller-built, with stays, curated tours, weddings, catering and rentals. It was nominated for NEITA 2025 and runs XTSY Travellers Hostel and the glass suite Experience by XTSY, both in New Shillong Township.`,
   listItems: [
     "Experience by XTSY — India's Most Romantic Couple En-suite",
-    'Rated 4.7★ on Google from 267 reviews',
+    'Rated 4.7★ on Google from 274 reviews',
     'Pluxee cards (formerly Sodexo) accepted on direct bookings',
     `24/7 WhatsApp booking & on-trip support — ${BRAND.whatsappDisplay}`,
     'Stays in New Shillong, Sohra and Shnonpedeng; tours, transport and rentals across Northeast India',

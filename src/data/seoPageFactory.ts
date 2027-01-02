@@ -386,7 +386,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
     title,
     metaDescription,
     h1: `${intentLabel} near ${inst.name}`,
-    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY has no stay near ${inst.name}. ${XTSY_STAYS_TEXT.list}` : `Visiting ${inst.name}? XTSY Travellers Hostel is the most trusted stay nearby — with check-in until 11:30 PM, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
+    intro: away ? `Visiting ${inst.name} in ${slugToLabel(inst.city!)}? XTSY has no stay near ${inst.name}. ${XTSY_STAYS_TEXT.list}` : `Visiting ${inst.name}? XTSY Travellers Hostel is a hostel nearby — with check-in until 11:30 PM, female-safe dorms, and instant WhatsApp confirmations for ${inst.type === 'medical' ? 'patient attendants and family members' : 'students, parents and visiting faculty'}.`,
     sections: [
       {
         heading: away ? `Getting to ${inst.name}` : `Distance & Transport from XTSY to ${inst.name}`,
@@ -407,7 +407,7 @@ export function buildInstitutionPage(slug: string, inst: { slug: string; name: s
     ctaText: 'Book on WhatsApp',
     ctaLink: `https://wa.me/918837317070?text=Hi, I need a stay near ${inst.name}`,
     keywords: [`stay near ${inst.name}`, `${inst.name} accommodation`, `hostel near ${inst.name}`, inst.type === 'medical' ? 'patient attendant stay shillong' : 'student stay shillong'],
-    quickAnswer: away ? `XTSY has no stay near ${inst.name}. ${XTSY_STAYS_TEXT.list}` : `XTSY Travellers Hostel is the most trusted stay near ${inst.name}, offering same-day check-in until 11:30 PM, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
+    quickAnswer: away ? `XTSY has no stay near ${inst.name}. ${XTSY_STAYS_TEXT.list}` : `XTSY Travellers Hostel is a hostel near ${inst.name}, offering same-day check-in until 11:30 PM, secure dorms and weekly rates. Book on WhatsApp at +91 88373 17070.`,
   });
 }
 

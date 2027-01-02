@@ -14,7 +14,8 @@
  */
 import { GOOGLE_RATING } from './brandFacts';
 import { DINE_IN_DISCOUNT as D, ID_DINE_IN_DISCOUNT as ID } from './tabBistroOffer';
-import { publicRate } from './publicRates';
+import { isSoldOut, publicRate } from './publicRates';
+import { planPrice, rupees } from './meghalayaRates';
 
 export interface Headline { title: string; description: string }
 
@@ -23,6 +24,9 @@ export const CAMPUS_KM = { iim: 3.1, nift: 1.6, neigrihms: 2.2, neiah: 1.2, mlcu
 
 const OFFER = `${D}% off dine-in, ${ID}% with a nearby student or staff ID`;
 const DORM_FROM = `₹${publicRate('8-bed-mixed-dorm').toLocaleString('en-IN')}`;
+const WOMEN_DORM = !isSoldOut('4-bed-female-only-dorm');
+const FROM_3D = rupees(planPrice('3d').dorm);
+const FROM_2D = rupees(planPrice('2d').dorm);
 const campus = (name: string, km: number, who: string): Headline => ({
   title: `Restaurant Near ${name}: ${km} km, ${ID}% Off With Your ID`,
   description: `TAB Bistro is ${km} km from ${name}: tandoor, biryani, Indo-Chinese, breakfast. ${who} get ${ID}% off dine-in with an ID; everyone else ${D}%.`,
@@ -39,10 +43,19 @@ export const CTR_HEADLINES: Record<string, Headline> = {
     description: 'King and triple rooms with mountain views in New Shillong Township, TAB Bistro on site and a bonfire every night. Quieter than Police Bazar, 12 km away.',
   },
   // 21 Dec 2026: "dormitory in shillong" 170 impressions at position 10, 0 clicks. Show the price
-  // and the women-only dorm in the title.
+  // and the women-only dorm in the title. 2 Jan 2027: the women-only dorm is named only while it has beds to sell.
   '/guides/shillong-dormitory': {
-    title: `Dormitory in Shillong from ${DORM_FROM} a Bed: Mixed & Women-Only`,
-    description: `Four dorms in New Shillong Township: lockers, a women-only 4-bed dorm, a bonfire every night and TAB Bistro on site. Compare per-bed rates and live beds.`,
+    title: `Dormitory in Shillong from ${DORM_FROM} a Bed${WOMEN_DORM ? ': Mixed & Women-Only' : ' | XTSY Hostel'}`,
+    description: `${WOMEN_DORM ? 'Mixed and women-only dorms' : 'Mixed dorms'} in New Shillong Township, rated ${GOOGLE_RATING.value}★ on Google: bed prices for each dorm, hot showers, a bonfire every night and TAB Bistro on site.`,
+  },
+  // 2 Jan 2027: shown often (107 to 254 searches in 28 days, positions 6 to 8) and not clicked. Lead with the price.
+  '/guides/meghalaya-tour-package-3-days': {
+    title: `3 Day Meghalaya Tour Package from ${FROM_3D}: Stay & Cab`,
+    description: `Private 3-day trip from Guwahati for 4 guests: Shillong, Elephant Falls and Laitlum. ${FROM_3D} each with dorm beds, ${rupees(planPrice('3d').room)} with private rooms, car included.`,
+  },
+  '/guides/shillong-tour-package-2-days': {
+    title: `Shillong 2 Day Tour Package from ${FROM_2D}: Stay & Cab`,
+    description: `Shillong Peak, Elephant Falls, Police Bazar and Ward’s Lake in 2 days. ${FROM_2D} each with dorm beds, ${rupees(planPrice('2d').room)} with private rooms, for 4 guests with a private car.`,
   },
   '/stays/hotels-in-shillong': {
     title: 'Hotels in Shillong: Which Area Should You Stay In?',
