@@ -1,3 +1,4 @@
+import { publicRate } from '@/data/publicRates';
 import { tm } from '@/lib/tm';
 import { HeroSplit } from '@/components/v2/RouteHeroCard';
 import { RealPhotos } from '@/components/v2/RealPhotos';
@@ -321,7 +322,7 @@ const BackpackingIndia = memo(() => {
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
               {[
                 { name: '8-Bed Mixed Dorm', price: '₹450', note: 'Best budget-friendly bed, best for long stays' },
-                { name: '6-Bed Mixed Dorm', price: '₹469', note: 'More space, most popular with backpackers' },
+                { name: '6-Bed Mixed Dorm', price: `₹${publicRate('6-bed-mixed-dorm')}`, note: 'More space, most popular with backpackers' },
                 { name: 'Female-only Dorm', price: 'Sold out', note: 'Women only; no beds free at the moment' },
                 { name: 'Private Double Room', price: '₹2,600', note: 'For couples and rest days' },
               ].map((r) => (
