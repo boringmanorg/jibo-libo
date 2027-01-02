@@ -1,4 +1,5 @@
-import { coupleLine, PACKAGE_TERMS, priceLine } from './meghalayaRates';
+import { coupleLine, PACKAGE_TERMS, priceLine, rupees } from './meghalayaRates';
+import { quote, TRIPS } from './tripPricing';
 import { BOOKING_POLICY_ANSWER, BOOKING_POLICY_TEXT, HOSTEL_POLICIES } from '@/data/hostelPolicies';
 /**
  * Visible FAQs (with FAQPage markup) for guide and package pages that had none, flagged by the
@@ -55,18 +56,18 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'Where does the trip start?', a: 'Pick-up and drop are in Guwahati, at the airport or railway station.' },
     { q: 'Can the itinerary be changed?', a: 'Yes. Dates, pace and stays can be adjusted; message the XTSY desk with what you have in mind.' },
     { q: 'What is included in the Meghalaya couple tour package?', a: `A private car with driver, pickup and drop in Guwahati, and your stays. Five days cost ${coupleLine('5d')}. Meals, entry tickets, boating and flights are extra.` },
-    { q: 'Is there a private stay for couples at XTSY?', a: 'Yes. The King Room with Mountain View is ₹2,600 a night. Experience by XTSY, a glass sky room with a queen-size bed, is ₹5,400 a night for the stay (regular ₹9,999), without breakfast, with an optional decoration add-on at ₹2,500.' },
+    { q: 'Is there a private stay for couples at XTSY?', a: 'Yes. The King Room with Mountain View is ₹2,600 a night. Experience by XTSY, a glass sky room with a queen-size bed, is ₹5,400 a night for the stay, without breakfast, with an optional decoration add-on at ₹2,500.' },
     { q: 'When is the best time for a honeymoon in Meghalaya?', a: 'October to April. Skies are clearest, the Umngot River at Dawki runs glass-clear, and evenings are cool rather than cold. The monsoon from June to September is dramatic and green, but rain can shorten viewpoint days.' },
     { q: 'How many days do couples need in Meghalaya?', a: 'Five to six days is comfortable: two nights in or near Shillong, one or two near Sohra, and a night by the river at Dawki or Shnongpdeng, with time left for slow mornings.' },
     { q: 'Can you arrange a surprise or celebration?', a: 'Yes. Tell the XTSY desk before you arrive and the Experience by XTSY decoration add-on can be arranged for an anniversary, proposal or birthday, at ₹2,500, once per stay.' },
   ],
   '/tours/meghalaya-tour-packages': [
     { q: 'How much does a Meghalaya tour package cost?', a: `The 5-day tour is ${priceLine('5d')}. The 7-day tour is ${priceLine('7d')}. ${PACKAGE_TERMS}` },
-    { q: 'What is included in the price?', a: 'A private 5-seater car with driver for the whole trip, pickup and drop in Guwahati, and your stays. Meals, entry tickets, boating and trek guide fees are extra.' },
+    { q: 'What is included in the price?', a: 'For 4 guests: a private 5-seater cab with driver, pickup and drop in Guwahati, and your stays, with dorm beds in Shillong. Smaller parties can self-drive, and private rooms cost more. Meals, entry tickets, boating and trek guide fees are extra.' },
     { q: 'How many days do I need for Meghalaya?', a: 'Five to seven days covers Shillong, Sohra, Dawki, Mawlynnong and a root-bridge trek. Shorter trips work if you focus on Shillong and Sohra.' },
     { q: 'Can I join a group if I am travelling alone?', a: TOUR_OPTIONS },
     { q: 'Where do the tours start?', a: 'XTSY tours pick up and drop in Guwahati, at the airport or railway station.' },
-    { q: 'Are the tour prices fixed?', a: 'Each package lists a fixed per-person price on its page. Tour bookings are non-refundable once confirmed.' },
+    { q: 'Are the tour prices fixed?', a: 'The rates are fixed. Each tour page shows the price for 1 to 6 guests, with dorm beds or private rooms; 7 or more guests get a quote. Tour bookings are non-refundable once confirmed.' },
   ],
   '/tours/shillong-tour-package': [
     { q: 'What can I see in 3 days around Shillong?', a: 'Umiam Lake, Shillong Peak, Elephant Falls, Laitlum Canyons and Ward\'s Lake, with a day trip to Sohra (Cherrapunjee) for waterfalls and caves.' },
@@ -76,7 +77,7 @@ export const PAGE_FAQS: Record<string, PageFaq[]> = {
     { q: 'How much is a Shillong tour package per person?', a: `The 3-day Shillong tour is ${priceLine('3d')}. The 5-day tour that adds Sohra, Dawki and Mawlynnong is ${priceLine('5d')}. ${PACKAGE_TERMS}` },
     { q: 'How do I reach Shillong for the tour?', a: 'Fly or take a train to Guwahati, then drive about 3 to 3.5 hours to Shillong. Shared taxis run all day from Guwahati\'s Paltan Bazar, and XTSY can arrange a private cab. Shillong also has a small airport at Umroi with limited flights.' },
     { q: 'Can the Shillong package be customised?', a: 'Yes. Dates, stays and the pace can be changed, and the package can be extended into Sohra, Dawki or the Jaintia Hills. Message the XTSY desk with your dates and group size.' },
-    { q: 'Is this package suitable for solo travellers?', a: 'It can be run for one person as a private trip, which costs more per head. Ask the desk for a quote for your dates before making arrangements.' },
+    { q: 'Is this package suitable for solo travellers?', a: `Yes. For one person the 3-day trip is ${rupees(quote(TRIPS['3d'], 1).perPerson)} with a dorm bed and a self-drive Royal Enfield. You can switch to a car, a private cab or a private room.` },
   ],
   '/guides/meghalaya-photo-gallery': [
     { q: 'Where are these photos from?', a: 'From featured places across Meghalaya: Shillong, Sohra (Cherrapunjee), Dawki, Mawlynnong and the Khasi and Jaintia Hills. Each place is listed under "Where these photos were taken".' },

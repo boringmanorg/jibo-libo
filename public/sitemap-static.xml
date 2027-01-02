@@ -13,6 +13,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://xtsy.one/about/reviews</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://xtsy.one/about/xtsy-facts</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

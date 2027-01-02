@@ -16,6 +16,7 @@ export const STATIC_ROUTES: ReadonlyArray<string> = [
   '/',
   '/about',
   '/about/xtsy-facts',
+  '/about/reviews',
   '/tours',
   '/stays/experience-by-xtsy',
   '/stays/pet-friendly',

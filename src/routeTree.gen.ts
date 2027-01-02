@@ -20,6 +20,7 @@ import { Route as companyAboutPricingCancellationPolicyRouteImport } from './rou
 import { Route as companyAboutPrivacyRouteImport } from './routes/(company)/about/privacy'
 import { Route as companyAboutPrivacyPolicyRouteImport } from './routes/(company)/about/privacy-policy'
 import { Route as companyAboutRefundCancellationPolicyRouteImport } from './routes/(company)/about/refund-cancellation-policy'
+import { Route as companyAboutReviewsRouteImport } from './routes/(company)/about/reviews'
 import { Route as companyAboutSafetyHouseRulesRouteImport } from './routes/(company)/about/safety-house-rules'
 import { Route as companyAboutTermsOfServiceRouteImport } from './routes/(company)/about/terms-of-service'
 import { Route as companyAboutUnsubscribeRouteImport } from './routes/(company)/about/unsubscribe'
@@ -147,6 +148,11 @@ const companyAboutRefundCancellationPolicyRoute =
     path: '/about/refund-cancellation-policy',
     getParentRoute: () => rootRouteImport,
   } as any)
+const companyAboutReviewsRoute = companyAboutReviewsRouteImport.update({
+  id: '/(company)/about/reviews',
+  path: '/about/reviews',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const companyAboutSafetyHouseRulesRoute =
   companyAboutSafetyHouseRulesRouteImport.update({
     id: '/(company)/about/safety-house-rules',
@@ -544,6 +550,7 @@ export interface FileRoutesByFullPath {
   '/about/privacy': typeof companyAboutPrivacyRoute
   '/about/privacy-policy': typeof companyAboutPrivacyPolicyRoute
   '/about/refund-cancellation-policy': typeof companyAboutRefundCancellationPolicyRoute
+  '/about/reviews': typeof companyAboutReviewsRoute
   '/about/safety-house-rules': typeof companyAboutSafetyHouseRulesRoute
   '/about/terms-of-service': typeof companyAboutTermsOfServiceRoute
   '/about/unsubscribe': typeof companyAboutUnsubscribeRoute
@@ -625,6 +632,7 @@ export interface FileRoutesByTo {
   '/about/privacy': typeof companyAboutPrivacyRoute
   '/about/privacy-policy': typeof companyAboutPrivacyPolicyRoute
   '/about/refund-cancellation-policy': typeof companyAboutRefundCancellationPolicyRoute
+  '/about/reviews': typeof companyAboutReviewsRoute
   '/about/safety-house-rules': typeof companyAboutSafetyHouseRulesRoute
   '/about/terms-of-service': typeof companyAboutTermsOfServiceRoute
   '/about/unsubscribe': typeof companyAboutUnsubscribeRoute
@@ -707,6 +715,7 @@ export interface FileRoutesById {
   '/(company)/about/privacy': typeof companyAboutPrivacyRoute
   '/(company)/about/privacy-policy': typeof companyAboutPrivacyPolicyRoute
   '/(company)/about/refund-cancellation-policy': typeof companyAboutRefundCancellationPolicyRoute
+  '/(company)/about/reviews': typeof companyAboutReviewsRoute
   '/(company)/about/safety-house-rules': typeof companyAboutSafetyHouseRulesRoute
   '/(company)/about/terms-of-service': typeof companyAboutTermsOfServiceRoute
   '/(company)/about/unsubscribe': typeof companyAboutUnsubscribeRoute
@@ -790,6 +799,7 @@ export interface FileRouteTypes {
     | '/about/privacy'
     | '/about/privacy-policy'
     | '/about/refund-cancellation-policy'
+    | '/about/reviews'
     | '/about/safety-house-rules'
     | '/about/terms-of-service'
     | '/about/unsubscribe'
@@ -871,6 +881,7 @@ export interface FileRouteTypes {
     | '/about/privacy'
     | '/about/privacy-policy'
     | '/about/refund-cancellation-policy'
+    | '/about/reviews'
     | '/about/safety-house-rules'
     | '/about/terms-of-service'
     | '/about/unsubscribe'
@@ -952,6 +963,7 @@ export interface FileRouteTypes {
     | '/(company)/about/privacy'
     | '/(company)/about/privacy-policy'
     | '/(company)/about/refund-cancellation-policy'
+    | '/(company)/about/reviews'
     | '/(company)/about/safety-house-rules'
     | '/(company)/about/terms-of-service'
     | '/(company)/about/unsubscribe'
@@ -1034,6 +1046,7 @@ export interface RootRouteChildren {
   companyAboutPrivacyRoute: typeof companyAboutPrivacyRoute
   companyAboutPrivacyPolicyRoute: typeof companyAboutPrivacyPolicyRoute
   companyAboutRefundCancellationPolicyRoute: typeof companyAboutRefundCancellationPolicyRoute
+  companyAboutReviewsRoute: typeof companyAboutReviewsRoute
   companyAboutSafetyHouseRulesRoute: typeof companyAboutSafetyHouseRulesRoute
   companyAboutTermsOfServiceRoute: typeof companyAboutTermsOfServiceRoute
   companyAboutUnsubscribeRoute: typeof companyAboutUnsubscribeRoute
@@ -1182,6 +1195,13 @@ declare module '@tanstack/react-router' {
       path: '/about/refund-cancellation-policy'
       fullPath: '/about/refund-cancellation-policy'
       preLoaderRoute: typeof companyAboutRefundCancellationPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/(company)/about/reviews': {
+      id: '/(company)/about/reviews'
+      path: '/about/reviews'
+      fullPath: '/about/reviews'
+      preLoaderRoute: typeof companyAboutReviewsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/(company)/about/safety-house-rules': {
@@ -1676,6 +1696,7 @@ const rootRouteChildren: RootRouteChildren = {
   companyAboutPrivacyPolicyRoute: companyAboutPrivacyPolicyRoute,
   companyAboutRefundCancellationPolicyRoute:
     companyAboutRefundCancellationPolicyRoute,
+  companyAboutReviewsRoute: companyAboutReviewsRoute,
   companyAboutSafetyHouseRulesRoute: companyAboutSafetyHouseRulesRoute,
   companyAboutTermsOfServiceRoute: companyAboutTermsOfServiceRoute,
   companyAboutUnsubscribeRoute: companyAboutUnsubscribeRoute,

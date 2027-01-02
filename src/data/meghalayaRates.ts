@@ -85,20 +85,22 @@ export const PLANS = {
     groupExtras: 2 * RATES.kazirangaTransferDay + 2 * 2 * RATES.kazirangaRoom + 2 * RATES.kazirangaSafari,
   },
   '7d': { days: 7, shillong: 3, sohra: 2, camp: 1 },
+  // 8 days. The Mawsynram and Kongthong nights are at the Cherrapunji room rate (owner, 2 Jan 2027: price it by calculation).
+  'ecological': { days: 8, shillong: 3, sohra: 3, nongriat: 1, groupExtras: 2 * RATES.rootBridgeGuideOneWay },
 } as const satisfies Record<string, Nights>;
 
 export const rupees = (n: number) => `₹${n.toLocaleString('en-IN')}`;
 export const planPrice = (id: keyof typeof PLANS) => packagePrices(PLANS[id]);
-/** "₹10,200 per person with private rooms, or ₹7,200 with dorm beds" */
+/** "₹7,200 per person with dorm beds in Shillong, or ₹10,200 with private rooms": 4 guests, private cab. */
 export const priceLine = (id: keyof typeof PLANS) => {
   const p = planPrice(id);
-  return `${rupees(p.room)} per person with private rooms, or ${rupees(p.dorm)} with dorm beds in Shillong`;
+  return `${rupees(p.dorm)} per person with dorm beds in Shillong, or ${rupees(p.room)} with private rooms`;
 };
 
 export const PACKAGE_INCLUSIONS = [
-  'Private 5-seater car with driver for the whole trip',
+  'Private 5-seater cab with driver for the whole trip',
   'Pickup and drop in Guwahati (airport or railway station)',
-  'Shillong nights: private room for two, or a bed in the 6-bed dormitory',
+  'Shillong nights: a bed in the 6-bed dormitory, or a private room for two at the higher price',
   'Cherrapunji nights, where on the route: a room for two',
   'Shnonpedeng nights, where on the route: a riverside tent for two',
 ];
@@ -108,7 +110,7 @@ export const PACKAGE_EXCLUSIONS = [
   'Flights or trains to and from Guwahati',
   'Personal expenses and tips',
 ];
-export const PACKAGE_TERMS = `Prices are per person for 4 guests, the minimum for a tour package. For more guests, ask the desk for a quote. Meals are not included; meal plans can be added on request. ${DRIVING_TERMS}`;
+export const PACKAGE_TERMS = `Prices are per person for 4 guests with a private cab. Smaller parties can self-drive, 5 or 6 guests travel in a 7-seater with driver at ₹6,000 a day, and for 7 or more, contact us directly for a quote. Meals are not included; meal plans can be added on request. ${DRIVING_TERMS}`;
 
 const MEALS_EXTRA = PACKAGE_EXCLUSIONS[0];
 /** True for the packages sold without meals. */
@@ -118,9 +120,9 @@ const JOWAI_BREAKFAST = `Breakfast in Jowai: ${rupees((RATES.jowaiRoomWithBreakf
 /** Jaintia Hills waterfall tours start and end in Shillong, not Guwahati, and do not go to Dawki. */
 export const FROM_SHILLONG = 'Shillong';
 export const jaintiaInclusions = (withShillongNight: boolean) => [
-  'Private 5-seater car with driver for the whole trip',
+  'Private 5-seater cab with driver for the whole trip',
   'Start and finish in Shillong',
-  ...(withShillongNight ? ['Shillong night: private room for two, or a bed in the 6-bed dormitory'] : []),
+  ...(withShillongNight ? ['Shillong night: a bed in the 6-bed dormitory, or a private room for two at the higher price'] : []),
   'Jowai nights: a room for two, stay only',
 ];
 export const JAINTIA_EXCLUSIONS = [
@@ -132,9 +134,9 @@ export const JAINTIA_EXCLUSIONS = [
   'Personal expenses and tips',
 ];
 export const KHADDUM_INCLUSIONS = [
-  'Private 5-seater car with driver for all 4 days',
+  'Private 5-seater cab with driver for all 4 days',
   'Pickup and drop in Guwahati (airport or railway station)',
-  'Shillong nights: private room for two, or a bed in the 6-bed dormitory',
+  'Shillong nights: a bed in the 6-bed dormitory, or a private room for two at the higher price',
   'Jowai night: a room for two, stay only',
   'Local guide for the Krem Chympe trek and cave',
   'Safari from Khaddum village, up and down, to the halfway point; about 30 minutes on foot from there',
@@ -191,9 +193,9 @@ export const COUPLE_EXCLUSIONS = [
 
 export const GUIDE_LINE = `${rupees(RATES.rootBridgeGuideOneWay)} one way between Tyrna and Nongriat, for the whole group`;
 export const DOUBLE_DECKER_INCLUSIONS = [
-  'Private 5-seater car with driver for all 5 days',
+  'Private 5-seater cab with driver for all 5 days',
   'Pickup and drop in Guwahati (airport or railway station)',
-  'Shillong nights: private room for two, or a bed in the 6-bed dormitory',
+  'Shillong nights: a bed in the 6-bed dormitory, or a private room for two at the higher price',
   'Cherrapunji night: a room for two, stay only',
   'Nongriat night: a village stay with dinner and breakfast',
   'Registered guide for the group, from Tyrna to Nongriat and back up',
@@ -205,9 +207,9 @@ export const DOUBLE_DECKER_EXCLUSIONS = [
   'Personal expenses and tips',
 ];
 export const BIODIVERSITY_INCLUSIONS = [
-  'Private 5-seater car with driver for the 7 touring days',
-  'Guwahati nights: private room for two, or a bed in an 8-bed dormitory',
-  'Shillong nights: private room for two, or a bed in the 6-bed dormitory',
+  'Private 5-seater cab with driver for the 7 touring days',
+  'Guwahati nights: a bed in an 8-bed dormitory, or a private room for two at the higher price',
+  'Shillong nights: a bed in the 6-bed dormitory, or a private room for two at the higher price',
   'Cherrapunji and Jowai nights: a room for two, stay only',
   'Shnonpedeng night: a riverside tent for two',
 ];
@@ -223,10 +225,10 @@ export const BIODIVERSITY_EXCLUSIONS = [
 ];
 
 export const KAZIRANGA_INCLUSIONS = [
-  'Private 5-seater car with driver for all 8 days',
+  'Private 5-seater cab with driver for all 8 days',
   'Pickup and drop in Guwahati (airport or railway station)',
-  'Guwahati nights: private room for two, or a bed in an 8-bed dormitory',
-  'Shillong nights: private room for two, or a bed in the 6-bed dormitory',
+  'Guwahati nights: a bed in an 8-bed dormitory, or a private room for two at the higher price',
+  'Shillong nights: a bed in the 6-bed dormitory, or a private room for two at the higher price',
   'Kaziranga nights: a resort room for two, with breakfast',
   'Two private jeep safaris in Kaziranga, with pickup and drop at the hotel',
 ];
@@ -239,3 +241,21 @@ export const KAZIRANGA_EXCLUSIONS = [
   'Flights or trains to and from Guwahati',
   'Personal expenses and tips',
 ];
+
+export const ECOLOGICAL_INCLUSIONS = [
+  'Private 5-seater cab with driver for all 8 days',
+  'Pickup and drop in Guwahati (airport or railway station)',
+  'Shillong nights: a bed in the 6-bed dormitory, or a private room for two at the higher price',
+  'Cherrapunji, Mawsynram and Kongthong nights: a room for two, stay only',
+  'Nongriat night: a village stay with dinner and breakfast',
+  'Registered guide for the group, from Tyrna to Nongriat and back up',
+];
+export const ECOLOGICAL_EXCLUSIONS = [
+  'Meals outside Nongriat; meal plans can be added on request',
+  'Naturalist or specialist guides, and the guide on the Mawryngkhang bamboo trail; the desk quotes these for your dates',
+  'Entry tickets',
+  'Flights or trains to and from Guwahati',
+  'Personal expenses and tips',
+];
+/** A day trip from Shillong by private cab, each, for 4 guests. */
+export const DAY_TRIP_PER_PERSON = RATES.cabPerDay / MIN_GUESTS;

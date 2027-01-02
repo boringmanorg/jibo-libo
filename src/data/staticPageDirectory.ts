@@ -5,8 +5,8 @@ import { BISTRO_HOURS_META } from './tabBistroHours';
 export const STATIC_PAGE_DIRECTORY = [
   {
     path: '/guides/budget-trip-meghalaya',
-    title: 'Meghalaya Budget Trip: 5-Day Costs & Booking Guide',
-    description: 'Plan a Meghalaya budget trip: compare four-night dorm costs, a 5-day private tour, exclusions and booking terms. Transport and activity costs need quotes.',
+    title: 'Meghalaya Budget Trip: 5 Days from ₹7,200 a Person',
+    description: 'What 5 days in Meghalaya cost: a private car and dorm beds come to ₹7,200 each for 4 guests. Meals, entry tickets and boating are extra. Full breakdown.',
   },
   {
     "path": "/",
@@ -34,6 +34,11 @@ export const STATIC_PAGE_DIRECTORY = [
     "description": "The story of XTSY Travellers Hostel, New Shillong Township: Experience by XTSY, India's Most Romantic Couple En-suite, and a NEITA 2025 nomination."
   },
   {
+    "path": "/about/reviews",
+    "title": "XTSY Travellers Hostel Reviews: 4.7★ from 274",
+    "description": "What guests say about XTSY Travellers Hostel, Shillong: 4.7★ from 274 Google reviews, the latest in full, good and bad, plus scores on other sites."
+  },
+  {
     "path": "/about/xtsy-facts",
     "title": "XTSY Facts: Brand Owner, Franchise Model, Address & Policies",
     "description": "XTSY Ventures Private Limited is the brand owner and franchisor of XTSY; the hostel and TAB Bistro run as franchises. Coimbatore, incorporated 2026."
@@ -45,7 +50,7 @@ export const STATIC_PAGE_DIRECTORY = [
   },
   {
     "path": "/stays/best-hostel-in-shillong",
-    "title": "Best Hostel in Shillong: XTSY, 4.7★ from 267 Google Reviews",
+    "title": "Best Hostel in Shillong: XTSY, 4.7★ from 274 Google Reviews",
     "description": "A pine-forest hostel in New Shillong: mixed dorms, groups of 20 or more, pets welcome, a bonfire every night and TAB Bistro on site."
   },
   {
@@ -127,7 +132,7 @@ export const STATIC_PAGE_DIRECTORY = [
   {
     "path": "/stays/hostel-near-me",
     "title": "Hostel Near Me in Shillong — XTSY, New Shillong Township",
-    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 267 Google reviews."
+    "description": "Hostel near you in Shillong? XTSY is on Mawdiangdiang Road, New Shillong Township, near NIFT and IIM: dorms from ₹450, 4.7★ from 274 Google reviews."
   },
   {
     "path": "/stays/hotels-in-shillong",

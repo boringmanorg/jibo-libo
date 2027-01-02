@@ -65,6 +65,7 @@ const MENU_GROUPS = [
       { to: '/tours/destination-wedding-meghalaya', label: 'Meghalaya weddings' },
       { to: '/about/merch', label: 'XTSY merch' },
       { to: '/about', label: 'About us' },
+      { to: '/about/reviews', label: 'Guest reviews' },
       { to: '/about/faq', label: 'FAQs' },
       { to: '/about/contact', label: 'Contact' },
     ],

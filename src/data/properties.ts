@@ -115,7 +115,7 @@ export const PROPERTIES: Record<string, Property> = {
     amenities: ['Free WiFi', 'Common Area', 'Games Room', 'Hot Water', 'Lockers'],
     priceRange: { min: 450, max: 3250 },
     rating: 4.7,
-    reviewCount: 267,
+    reviewCount: 274,
     category: 'hostel',
     roomTypeIds: [
       'king-double-room',
@@ -138,7 +138,7 @@ export const PROPERTIES: Record<string, Property> = {
     amenities: ['Riverside tents', 'Bonfire', 'Breakfast on request', 'Dinner on request'],
     priceRange: { min: 750, max: 1400 },
     rating: 4.7,
-    reviewCount: 267, // XTSY Google reviews (the partner camp is booked via XTSY)
+    reviewCount: 274, // XTSY Google reviews (the partner camp is booked via XTSY)
     category: 'budget',
     roomTypeIds: [], // experience-based; no room cards
     isActive: true,

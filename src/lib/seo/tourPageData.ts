@@ -2,7 +2,7 @@
  * Tour page head data (title, schema, hero preload), imported dynamically by the /tours/$slug
  * loader so the full tour and package data never sits in the shared JavaScript bundle.
  */
-import { coverPreload } from '@/data/photoLibrary';
+import { coverPreload, photoFile } from '@/data/photoLibrary';
 import { tourCoverKey } from '@/data/tourCover';
 import type { RouteHeadInput } from '@/lib/seo-head';
 import { SIKKIM } from '@/data/seoServiceCoverage';
@@ -10,7 +10,7 @@ import { fitTitle } from './fitTitle';
 import { getAllTours, mergeItinerary } from '@/data/travelData';
 import { getSignaturePackageBySlug, signaturePackageToTourPackage } from '@/data/signaturePackages';
 import { describePage } from './metadataText';
-import { tourFaqs } from '@/data/tourFaqs';
+import { faqsFor } from '@/data/tourFaqs';
 
 const toSlug = (title: string) => title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 
@@ -37,7 +37,10 @@ export function tourHead(slug: string): RouteHeadInput {
   const sikkim = tour.location === 'Sikkim' || SIKKIM.test(slug);
   const absolute = `https://xtsy.one${url}`;
   const abs = (u: string) => (/^https?:/.test(u) ? u : `https://xtsy.one${u.startsWith('/') ? '' : '/'}${u}`);
-  const images = (tour.images?.length ? [tour.image, ...tour.images] : [tour.image]).filter(Boolean).map(abs);
+  // The photo on the page's own cover, so link previews and search results show the same picture.
+  const cover = tourCoverKey(tour, slug);
+  const image = cover ? photoFile(cover) : tour.image;
+  const images = [image].filter(Boolean).map(abs);
   const tourSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'TouristTrip',
@@ -69,7 +72,6 @@ export function tourHead(slug: string): RouteHeadInput {
       { '@type': 'ListItem', position: 3, name: tour.title, item: absolute },
     ],
   };
-  const cover = tourCoverKey(tour, slug);
   return {
     path: url,
     title: fitTitle([
@@ -81,7 +83,7 @@ export function tourHead(slug: string): RouteHeadInput {
     ]),
     description: describePage(String(tour.description), `Explore the ${tour.duration} itinerary and send your travel dates to the XTSY desk for a WhatsApp enquiry.`),
     keywords: `${tour.title}, ${tour.location} tour, ${tour.category} tour, ${tour.duration} ${tour.location} package, XTSY Travel`,
-    image: tour.image,
+    image,
     // The cover photo, same files and sizes as the page's <CoverPhoto>, or phones download it twice.
     ...(cover ? coverPreload(cover, '(max-width: 768px) 100vw, 50vw') : {}),
     ogType: 'website',
@@ -89,7 +91,7 @@ export function tourHead(slug: string): RouteHeadInput {
     jsonLd: [tourSchema, breadcrumb, {
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
-      mainEntity: (tour.faqs ?? tourFaqs(tour, getSignaturePackageBySlug(slug)?.pickupDrop)).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+      mainEntity: faqsFor(tour, getSignaturePackageBySlug(slug)?.pickupDrop ?? tour.pickupDrop).map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
     }],
   };
 }

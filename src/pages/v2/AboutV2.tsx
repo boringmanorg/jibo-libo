@@ -33,7 +33,7 @@ const ABOUT_FAQS = [
   { q: 'Where is XTSY Travellers Hostel?', a: 'On Mawdiangdiang Road, New Shillong Township, Shillong, Meghalaya 793018 — near NIFT Shillong, IIM Shillong, NEIGRIHMS, NEIAH and Martin Luther Christian University. It is not in Police Bazar or central Shillong.' },
   { q: 'What is Experience by XTSY?', a: "A 270° panoramic glass suite for two at XTSY Travellers Hostel in New Shillong Township, at ₹5,400 a night, stay only. Tap Book now on xtsy.one to check your dates." },
   { q: 'Does XTSY have properties outside Shillong?', a: `Yes. ${XTSY_STAYS_ANSWER}` },
-  { q: 'How highly rated is XTSY?', a: `XTSY Travellers Hostel is rated 4.7★ from 267 Google reviews. TAB Bistro by XTSY has its own Google profile.` },
+  { q: 'How highly rated is XTSY?', a: `XTSY Travellers Hostel is rated 4.7★ from 274 Google reviews. TAB Bistro by XTSY has its own Google profile.` },
 ];
 
 export default function AboutV2() {
@@ -69,7 +69,7 @@ export default function AboutV2() {
         <HostelPhotos />
 
         <section className={`${PAD} pt-16`}>
-          <StatRow stats={[{ v: '4.7', l: 'Google rating (267)' }, { v: HOSTELWORLD_SCORE, l: 'Hostelworld (out of 10)' }, { v: '30+', l: 'Tour packages' }]} />
+          <StatRow stats={[{ v: '4.7', l: 'Google rating (274)' }, { v: HOSTELWORLD_SCORE, l: 'Hostelworld (out of 10)' }, { v: '30+', l: 'Tour packages' }]} />
         </section>
 
         <section className={`${PAD} pt-12`}>
@@ -130,6 +130,7 @@ export default function AboutV2() {
               <li><strong className="text-xt-paper">By train:</strong> Guwahati Railway Station, then shared taxis to Shillong from ISBT.</li>
               <li><strong className="text-xt-paper">By road:</strong> NH6 from Guwahati through the Ri-Bhoi pine forests.</li>
               <li className="pt-2"><Btn to="/about/contact" kind="light">Contact the desk</Btn></li>
+              <li><Btn to="/about/reviews" kind="light">Guest reviews</Btn></li>
               <li><Btn to="/about/xtsy-facts" kind="light">XTSY fact sheet</Btn></li>
             </ul>
           </div>

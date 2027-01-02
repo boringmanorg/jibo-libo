@@ -6,7 +6,7 @@ import { Reviews as ReviewShowcase } from '@/components/v2/home/HomeReviews';
  * /tours — Voyage by XTSY tour packages (redesign). Signature packages (fixed
  * prices) first, then every tour in the catalogue with filters.
  */
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Helmet } from '@/lib/seo/helmet';
 import SEOHead from '@/components/SEOHead';
 import { Link, useSearchParams } from '@/lib/router-compat';
@@ -66,7 +66,10 @@ function TourCard({ to, title, duration, badge, text, price, photo, enquire }: {
 
 export default function ToursV2() {
   const [params, setParams] = useSearchParams();
-  const [group, setGroup] = useState(params.get('group') || 'all');
+  // The published page always opens on "all"; a ?group= link applies once the page has loaded, or React rebuilds the page.
+  const [group, setGroup] = useState('all');
+  const wanted = params.get('group');
+  useEffect(() => { if (wanted && GROUPS.some((g) => g.id === wanted)) setGroup(wanted); }, [wanted]);
   const tours = useMemo(() => getAllTours(), []);
   const current = GROUPS.find((g) => g.id === group) ?? GROUPS[0];
   const list = tours.filter(current.test);
@@ -112,7 +115,7 @@ export default function ToursV2() {
                 to={`/tours/${p.slug}`}
                 title={p.title}
                 duration={p.duration}
-                badge={p.suitePricePerPerson ? `For two · ${formatPackagePrice(p.suitePricePerPerson)} with Experience by XTSY` : p.dormPricePerPerson ? `Min ${p.minGroup} guests · dorm ${formatPackagePrice(p.dormPricePerPerson)}` : p.minGroup ? `Min ${p.minGroup} guests` : p.region}
+                badge={p.suitePricePerPerson ? `For two · ${formatPackagePrice(p.suitePricePerPerson)} with Experience by XTSY` : p.roomPricePerPerson ? `4 guests, dorm beds · private rooms ${formatPackagePrice(p.roomPricePerPerson)}` : p.region}
                 text={p.shortDescription}
                 price={formatPackagePrice(p.pricePerPerson)}
                 photo={tourCoverKey({ id: p.slug, title: p.title, location: p.region }, p.slug)}

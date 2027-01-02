@@ -94,7 +94,6 @@ export const NE_STATES: NEState[] = [
     nearestAirport: 'Bir Tikendrajit International, Imphal (IMF)',
     cities: [
       { slug: 'imphal', name: 'Imphal', blurb: 'Kangla Fort, Ima Keithel women’s market and WWII heritage sites.' },
-      { slug: 'loktak', name: 'Loktak (Moirang)', blurb: 'The floating-island lake and Keibul Lamjao National Park.' },
       { slug: 'ukhrul', name: 'Ukhrul', blurb: 'Shirui hills, the Shirui lily and Tangkhul Naga villages.' },
     ],
   },

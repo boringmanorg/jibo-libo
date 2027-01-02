@@ -32,20 +32,12 @@ interface SeasonalPrice {
 
 /**
  * Nightly rates come from the booking engine's catalogue (owner-confirmed 19 Nov 2026). No GST is
- * added (owner, 3 Dec 2026); breakfast and gateway charges are extra. "Original" prices are the earlier list prices shown struck
- * through; rooms without one show no strike-through.
+ * added (owner, 3 Dec 2026); breakfast and gateway charges are extra. No crossed-out prices: the old ones were never
+ * charged (owner, 2 Jan 2027). Set originalPrice above the rate only for a price guests really paid.
  */
-const ORIGINAL_PRICES: Record<string, number> = {
-  'xtsy-270': 9999,
-  'king-double-room': 3499,
-  '4-bed-female-only-dorm': 679,
-  '6-bed-mixed-dorm': 699,
-  '8-bed-mixed-dorm': 550,
-};
-
 function getSeasonalPrice(roomId: string): { discounted: number; original: number } {
   const now = publicRate(roomId);
-  return { discounted: now, original: Math.max(ORIGINAL_PRICES[roomId] ?? now, now) };
+  return { discounted: now, original: now };
 }
 
 /**

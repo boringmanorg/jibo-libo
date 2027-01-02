@@ -8,6 +8,7 @@ export const STATIC_ROUTES = [
   '/',
   '/about',
   '/about/faq',
+  '/about/reviews',
   '/tours',
   '/tours/travel',
   '/stays/experience-by-xtsy',

@@ -89,6 +89,9 @@ export default function DestinationV2() {
     .filter((f, i, all) => all.findIndex((g) => g.q.toLowerCase() === f.q.toLowerCase()) === i)
     .map((f) => ({ q: f.q, a: livePrice(f.a) }));
 
+  // Ranked questions have their own block higher up; the rest of the schema's questions must be on the page too.
+  const shownFaqs = rankedQuestions ? faqs.filter((f) => !rankedQuestions.some((r) => r.q === f.q)) : faqs;
+
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -356,10 +359,10 @@ export default function DestinationV2() {
           </section>
         )}
 
-        {!rankedQuestions && <section className={`${PAD} grid gap-10 pb-14 lg:grid-cols-12`}>
+        {shownFaqs.length > 0 && <section className={`${PAD} grid gap-10 pb-14 lg:grid-cols-12`}>
           <div className="lg:col-span-4"><H2>{destination.name} — FAQs</H2></div>
           <div className="flex flex-col gap-3 lg:col-span-8">
-            {faqs.map(({ q, a }) => (
+            {shownFaqs.map(({ q, a }) => (
               <div key={q} className="xt-reveal rounded-[18px] bg-white p-6">
                 <h3 className="m-0 text-[17px] font-extrabold">{tm(q)}</h3>
                 <p className="m-0 mt-2 text-[15px] leading-relaxed text-xt-mute">{a}</p>
