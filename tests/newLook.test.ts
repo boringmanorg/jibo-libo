@@ -7,6 +7,8 @@ import { coverKey, coverPreload, LIBRARY, photoFile } from '@/data/photoLibrary'
 import { tourCoverKey } from '@/data/tourCover';
 import { TOPIC_PHOTOS } from '@/data/topicPhotos';
 import { SOCIAL_PROFILES } from '@/data/socialProfiles';
+import { STATIC_PAGE_DIRECTORY } from '@/data/staticPageDirectory';
+import { guidePath } from '@/lib/guidePath';
 import { COVER_PHOTO } from '@/data/coverPhotos';
 import { creditFor } from '@/data/photoCredits';
 import { programmaticPayload } from '@/lib/seo/guidePageData';
@@ -99,6 +101,9 @@ describe('January 2027 look', () => {
     const suite = readFileSync(`${ROOT}src/pages/v2/ExperienceByXtsy.tsx`, 'utf8');
     expect(suite).toContain("art: 'double-bed'");
     expect(suite).not.toMatch(/star_3d|moon_3d/);
+  });
+  it('the guides page links every listed page at its real address', () => {
+    for (const p of STATIC_PAGE_DIRECTORY) expect(guidePath(p.path === '/' ? '' : p.path.slice(1)).replace(/\/$/, ''), p.path).toBe(p.path === '/' ? '' : p.path);
   });
   it('social links come from one list, with no dead handle', () => {
     expect(SOCIAL_PROFILES.map((p) => p.network)).toEqual(['Instagram', 'Instagram', 'Facebook', 'YouTube', 'LinkedIn']);

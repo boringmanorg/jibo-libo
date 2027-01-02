@@ -2,7 +2,7 @@
  * Guide pages live under /guides (owner approval, 18 Nov 2026). Slugs that already
  * contain a folder, or name a real top-level section, keep their own address.
  */
-const TOP_LEVEL = new Set(['', 'about', 'guides', 'book', 'tours', 'stays', 'tab-bistro', 'destinations', 'expeditions', 'travel-guide', 'places-to-visit']);
+const TOP_LEVEL = new Set(['gallery', '', 'about', 'guides', 'book', 'tours', 'stays', 'tab-bistro', 'destinations', 'expeditions', 'travel-guide', 'places-to-visit']);
 
 export function guidePath(slug: string): string {
   const clean = slug.replace(/^\/+|\/+$/g, '');

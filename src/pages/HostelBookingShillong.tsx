@@ -1,3 +1,4 @@
+import { publicRate } from '@/data/publicRates';
 import { tm } from '@/lib/tm';
 import { memo } from 'react';
 import { priceRange } from '@/data/publicRates';
