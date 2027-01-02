@@ -64,8 +64,8 @@ export default function ReviewsV2() {
 
       <Section>
         <H2>The latest {LATEST_REVIEWS.length} written reviews</H2>
-        <p className="m-0 max-w-[720px] text-[16px] leading-relaxed text-xt-mute">Newest first, low ratings included, in the guests’ own words from Google up to {REVIEWS_READ.on}.</p>
-        <ul className="m-0 grid list-none gap-4 p-0 md:grid-cols-2 lg:grid-cols-3">
+        <p className="m-0 max-w-[720px] text-[16px] leading-relaxed text-xt-mute">Newest first, low ratings included, in the guests’ own words from Google up to {REVIEWS_READ.on}. Some mention stars from the glass suite: that depends on the weather and is never promised.</p>
+        <ul className="m-0 grid list-none items-start gap-4 p-0 md:grid-cols-2 lg:grid-cols-3">
           {LATEST_REVIEWS.map((r) => (
             <li key={r.name + r.date} className="flex flex-col gap-3 rounded-[22px] bg-white p-6">
               <Stars n={r.rating} />
