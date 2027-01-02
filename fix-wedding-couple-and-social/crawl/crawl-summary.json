@@ -14,8 +14,12 @@
  },
  "deepPages": [],
  "unreachableFromHome": 0,
- "legacyDesignPages": [],
- "h1Problems": [],
+ "legacyDesignPages": [
+  "/stays/hostel-booking"
+ ],
+ "h1Problems": [
+  "0 /stays/hostel-booking"
+ ],
  "duplicateTitles": [
   {
    "value": "meghalaya, northeast india & beyond tour packages | xtsy",

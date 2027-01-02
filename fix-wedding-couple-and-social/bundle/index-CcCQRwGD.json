@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-C_vAXh_z.js",
-      "totalBytes": 423548,
-      "mappedBytes": 405147,
-      "unmappedBytes": 18311,
+      "bundleName": ".output/public/assets/index-CcCQRwGD.js",
+      "totalBytes": 423715,
+      "mappedBytes": 405194,
+      "unmappedBytes": 18431,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
       "files": {
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 14396
+          "size": 14442
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -603,7 +603,7 @@
           "size": 449
         },
         "../../../src/routes/(tours)/tours/$slug.tsx": {
-          "size": 601
+          "size": 602
         },
         "../../../src/routes/(tours)/tours/3-day-meghalaya-itinerary.tsx": {
           "size": 630
@@ -711,7 +711,7 @@
           "size": 0
         },
         "[unmapped]": {
-          "size": 18311
+          "size": 18431
         },
         "[EOLs]": {
           "size": 90
