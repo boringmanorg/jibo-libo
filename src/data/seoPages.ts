@@ -1,5 +1,6 @@
 // Programmatic SEO Page Registry — 1,400+ keyword-targeted pages
 import { LONG_STAY_OFFER, longStayAnswer, longStayList } from './publicRates';
+import { partyLine, partySizes } from './tripPricing';
 import { coupleLine, couplePrice, DAY_TRIP_PER_PERSON, MIN_GUESTS, PACKAGE_TERMS, priceLine, RATES, rupees } from './meghalayaRates';
 import { isRemovedBeforeCaps, isRemovedGuide } from './removedPages';
 import { GUIDE_NEWS_SECTIONS } from './timelyUpdates';
@@ -515,11 +516,11 @@ const rentalPages: SEOPageData[] = [
 // ============================================================================
 
 const tourPages: SEOPageData[] = [
-  tour('meghalaya-tour-package-3-days', '3 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 3-day Meghalaya tour from Guwahati: Shillong, Elephant Falls and Laitlum Canyons, with stay, car and driver. Minimum 4 guests.', '3-Day Meghalaya Tour Package', 'Short on time? Our 3-day Meghalaya package covers Shillong\'s best attractions with two nights at XTSY and a private car with driver.',
+  tour('meghalaya-tour-package-3-days', '3 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 3-day Meghalaya tour from Guwahati: Shillong, Elephant Falls and Laitlum Canyons, with stay, car and driver. Prices for 1 to 6 guests.', '3-Day Meghalaya Tour Package', 'Short on time? Our 3-day Meghalaya package covers Shillong\'s best attractions with two nights at XTSY and a private car with driver.',
     [
       { heading: 'Day-by-Day Itinerary', content: 'A compact but complete Meghalaya experience:', listItems: ['Day 1: Arrive Shillong → Umiam Lake → XTSY check-in → Police Bazaar evening', 'Day 2: Shillong Peak → Elephant Falls → Laitlum Canyons → Bonfire', 'Day 3: Ward\'s Lake → Don Bosco Museum → Departure'] },
-      { heading: 'What\'s Included', content: 'Everything you need:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: private rooms or dorm beds in Shillong', 'Not included: meals, entry tickets, boating and trek guide fees'] },
-      { heading: 'Pricing', content: `${priceLine('3d')}. ${PACKAGE_TERMS}` },
+      { heading: 'What\'s Included', content: 'Everything you need:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: dorm beds in Shillong, or private rooms at the higher price', 'Not included: meals, entry tickets, boating and trek guide fees'] },
+      { heading: 'Pricing', content: `${priceLine('3d')}. ${PACKAGE_TERMS}`, listItems: partySizes('3d') },
     ],
     [
       { question: 'Is 3 days enough for Meghalaya?', answer: 'Three days covers Shillong\'s highlights well. For Cherrapunji and Dawki, we recommend our 5-day or 7-day packages.' },
@@ -529,11 +530,11 @@ const tourPages: SEOPageData[] = [
     ['3 day meghalaya tour package', 'meghalaya 3 day trip', 'short trip meghalaya', 'weekend meghalaya package']
   ),
 
-  tour('meghalaya-tour-package-5-days', '5 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 5-day Meghalaya tour from Guwahati: Shillong, Cherrapunji, Dawki and Mawlynnong, with stays, car and driver. Minimum 4 guests.', '5-Day Meghalaya Tour Package — Complete Experience', 'Our most popular package! 5 days covering Shillong, Cherrapunji waterfalls, Dawki river, and Mawlynnong village. It includes four nights at XTSY and a private car with driver.',
+  tour('meghalaya-tour-package-5-days', '5 Day Meghalaya Tour Package with Stay and Cab | XTSY', 'Private 5-day Meghalaya tour from Guwahati: Shillong, Cherrapunji, Dawki and Mawlynnong, with stays, car and driver. Prices for 1 to 6 guests.', '5-Day Meghalaya Tour Package — Complete Experience', 'Our most popular package! 5 days covering Shillong, Cherrapunji waterfalls, Dawki river, and Mawlynnong village. It includes four nights at XTSY and a private car with driver.',
     [
       { heading: 'Complete Itinerary', content: 'The perfect Meghalaya exploration:', listItems: ['Day 1: Guwahati → Shillong, Umiam Lake, Police Bazaar', 'Day 2: Shillong Peak, Elephant Falls, Laitlum Canyons', 'Day 3: Cherrapunji — Nohkalikai Falls, Mawsmai Cave, Seven Sisters', 'Day 4: Dawki boating, Mawlynnong village, Living Root Bridge', 'Day 5: Local market shopping, departure'] },
-      { heading: 'Package Includes', content: 'What the price covers:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: private rooms or dorm beds in Shillong', 'Not included: meals, entry tickets, boating and trek guide fees'] },
-      { heading: 'Pricing', content: `${priceLine('5d')}. ${PACKAGE_TERMS}` },
+      { heading: 'Package Includes', content: 'What the price covers:', listItems: ['Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Your stays: dorm beds in Shillong, or private rooms at the higher price', 'Not included: meals, entry tickets, boating and trek guide fees'] },
+      { heading: 'Pricing', content: `${priceLine('5d')}. ${PACKAGE_TERMS}`, listItems: partySizes('5d') },
     ],
     [
       { question: 'Is this package suitable for families?', answer: 'Yes! We have family-friendly vehicles, kid-safe accommodations, and adjustable activity levels.' },
@@ -543,11 +544,11 @@ const tourPages: SEOPageData[] = [
     ['5 day meghalaya tour', 'meghalaya 5 day package', 'meghalaya tour 5 days', 'complete meghalaya tour']
   ),
 
-  tour('meghalaya-tour-package-7-days', '7 Day Meghalaya Tour Package with Stays and Cab | XTSY', 'Private 7-day Meghalaya tour from Guwahati: root bridge trek, Cherrapunji, Krang Suri and a riverside tent night, with car and driver. Minimum 4 guests.', '7-Day Complete Meghalaya Tour Package', 'The ultimate Meghalaya experience! 7 days covering every major destination including the Nongriat trek to Double Decker Root Bridge, Dawki camping, Shnongpdeng adventures, and all Cherrapunji waterfalls.',
+  tour('meghalaya-tour-package-7-days', '7 Day Meghalaya Tour Package with Stays and Cab | XTSY', 'Private 7-day Meghalaya tour from Guwahati: root bridge trek, Cherrapunji, Krang Suri and a riverside tent night, with car and driver. Prices for 1 to 6 guests.', '7-Day Complete Meghalaya Tour Package', 'The ultimate Meghalaya experience! 7 days covering every major destination including the Nongriat trek to Double Decker Root Bridge, Dawki camping, Shnongpdeng adventures, and all Cherrapunji waterfalls.',
     [
       { heading: 'Full 7-Day Itinerary', content: 'The complete Meghalaya circuit:', listItems: ['Day 1: Guwahati to Shillong, Umiam Lake', 'Day 2: Shillong and Mawphlang Sacred Forest', 'Day 3: Cherrapunji: Nohkalikai Falls, Mawsmai Cave; night in Cherrapunji', 'Day 4: Double-decker root bridge trek; night in Cherrapunji', 'Day 5: Krang Suri Falls and Dawki; night in a riverside tent at Shnonpedeng', 'Day 6: Mawlynnong, then back to Shillong', 'Day 7: Shillong to Guwahati'] },
       { heading: 'Adventure Highlights', content: 'This package includes thrilling experiences:', listItems: ['Nongriat trek (3,500 steps each way) to the double-decker root bridge, with a registered guide', 'Boating on the Umngot River at Dawki (paid at the river)', 'Krang Suri Falls', 'A night in a riverside tent'] },
-      { heading: 'Pricing Details', content: `${priceLine('7d')}. It includes a private car with driver, pickup and drop in Guwahati, your stays and the tent night. ${PACKAGE_TERMS}` },
+      { heading: 'Pricing Details', content: `${priceLine('7d')}. It includes a private car with driver, pickup and drop in Guwahati, your stays and the tent night. ${PACKAGE_TERMS}`, listItems: partySizes('7d') },
     ],
     [
       { question: 'Is the Nongriat trek difficult?', answer: 'The trek involves 3,500 steps down and up. It requires moderate fitness. A registered guide is compulsory and costs around ₹800 one way for the whole group. Not recommended for elderly or those with knee issues.' },
@@ -557,10 +558,10 @@ const tourPages: SEOPageData[] = [
     ['7 day meghalaya tour', 'meghalaya week trip', 'complete meghalaya package', 'meghalaya 7 day itinerary']
   ),
 
-  tour('shillong-tour-package-2-days', 'Shillong Tour Package 2 Days with Stay and Cab | XTSY', 'Private 2-day Shillong tour: Shillong Peak, Elephant Falls, Police Bazaar and Ward\'s Lake, with a night at XTSY, car and driver. Minimum 4 guests.', '2-Day Shillong Tour Package — Weekend Getaway', 'Perfect for a quick weekend escape! Our 2-day Shillong package covers the city\'s best attractions with a night at XTSY and a private car with driver.',
+  tour('shillong-tour-package-2-days', 'Shillong Tour Package 2 Days with Stay and Cab | XTSY', 'Private 2-day Shillong tour: Shillong Peak, Elephant Falls, Police Bazaar and Ward\'s Lake, with a night at XTSY, car and driver. Prices for 1 to 6 guests.', '2-Day Shillong Tour Package — Weekend Getaway', 'Perfect for a quick weekend escape! Our 2-day Shillong package covers the city\'s best attractions with a night at XTSY and a private car with driver.',
     [
       { heading: 'Weekend Itinerary', content: 'Pack the best of Shillong in 2 days:', listItems: ['Day 1: Arrive → Shillong Peak → Elephant Falls → Police Bazaar', 'Day 2: Ward\'s Lake → Cathedral → Don Bosco Museum → Departure'] },
-      { heading: 'Package Price', content: `${priceLine('2d')}. It includes one night at XTSY and a private car with driver. ${PACKAGE_TERMS}` },
+      { heading: 'Package Price', content: `${priceLine('2d')}. It includes one night at XTSY and a private car with driver. ${PACKAGE_TERMS}`, listItems: partySizes('2d') },
     ],
     [
       { question: 'Can I extend to 3 days?', answer: `Yes. The 3-day tour adds Laitlum Canyons and Mawphlang Sacred Forest: ${priceLine('3d')}.` },
@@ -783,7 +784,7 @@ const guidePages: SEOPageData[] = [
         'Includes a private 5-seater car with driver, pickup and drop in Guwahati, and four Shillong nights.',
         'Excludes meals, entry tickets, boating, trek guide fees, flights or trains to Guwahati, personal expenses and tips.',
         PACKAGE_TERMS,
-        'A party smaller than four must ask for a separate quote; do not divide the four-guest package price by a different group size.',
+        partyLine('5d'),
       ], links: [{ to: '/guides/meghalaya-tour-package-5-days', label: 'View the five-day Meghalaya private tour' }, { to: '/tours', label: 'Compare current trips and request a quote' }] },
       { heading: 'Variable costs and estimates: no guaranteed total', content: 'For independent travel, use this planning formula: four-night accommodation + arrival and departure transfers + local and day-trip transport + five days of meals + entry tickets and chosen activities + a contingency. Until those variable items have quotes, the result is an estimate, not a bookable package. This replaces the former ₹8,500 example and unsupported shared-Sumo fares; no published room or tour price has been changed.', listItems: [
         'Ask transport operators about the pickup point, destination, last return, luggage and any onward transfer to New Shillong Township. Do not assume shared taxis serve each sightseeing stop.',
@@ -807,7 +808,7 @@ const guidePages: SEOPageData[] = [
     [],
     ['shillong-dormitory', 'meghalaya-tour-package-5-days', 'meghalaya-itinerary-planning'],
     ['meghalaya budget trip', 'budget trip meghalaya', 'meghalaya trip costs', '5 day meghalaya budget']
-  ), quickAnswer: 'A five-day Meghalaya budget needs four nights of accommodation plus transfers, sightseeing transport, meals and activities. Compare the accommodation-only totals and the four-guest private-tour calculation below; independent-travel totals remain estimates until you have current quotes.', keyFacts: [{ k: 'Plan', v: '5 days / 4 nights; proposed route' }, { k: 'Start and finish', v: 'Guwahati' }, { k: 'Independent travel', v: 'Total needs current transport, meal and activity quotes' }, { k: 'Private tour', v: `${priceLine('5d')}; minimum 4 guests; exclusions below` }] },
+  ), quickAnswer: 'A five-day Meghalaya budget needs four nights of accommodation plus transfers, sightseeing transport, meals and activities. Compare the accommodation-only totals and the four-guest private-tour calculation below; independent-travel totals remain estimates until you have current quotes.', keyFacts: [{ k: 'Plan', v: '5 days / 4 nights; proposed route' }, { k: 'Start and finish', v: 'Guwahati' }, { k: 'Independent travel', v: 'Total needs current transport, meal and activity quotes' }, { k: 'Private tour', v: `${priceLine('5d')}; for 4 guests; exclusions below` }] },
 
   guide('meghalaya-itinerary-planning', 'Meghalaya Itinerary Planning — 3 to 10 Day Plans', 'Plan your perfect Meghalaya itinerary. Day-by-day plans for 3, 5, 7, 10-day trips. Routes, timings, and booking tips. Updated for 2026.', 'Meghalaya Itinerary Planning Guide — 3 to 10 Days', 'Not sure how to plan your Meghalaya trip? This guide provides ready-made itineraries for 3-day weekends to 10-day adventures, with flexible options for every travel style.',
     [

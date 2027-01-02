@@ -19,6 +19,8 @@ import { RENTAL_PICKUP_POINTS, RENTAL_TERMS } from '@/data/rentalTerms';
 import { DRIVING_TERMS } from '@/data/drivingHours';
 import { SOUTH_RATES } from '@/data/southRates';
 import { MIN_GUESTS, PACKAGE_TERMS } from '@/data/meghalayaRates';
+import { planOf } from '@/data/tourFaqs';
+import { basicDrive, driveLabel, hasDorm, MAX_PRICED, quote } from '@/data/tripPricing';
 import { WORKATION_PLANS } from '@/data/workationPlans';
 import { MEDICAL_ASSISTANCE } from '@/data/medicalTravel';
 import { WEDDING_COST, WEDDING_HUB, WEDDING_PLACES } from '@/data/weddings';
@@ -295,15 +297,22 @@ function tourDetail(t: Tour, f: Frame): HelplineReply {
     return say(`**${t.title}**, day by day:\n${bullets(t.itinerary.map((d) => `**${d.day}:** ${d.title}. ${d.activities.slice(0, 3).join(', ')}`))}`, { link, next: ['What is included?', 'What are the driving hours?'] });
   }
   if (/\bbest (time|season|month)|\bseason\b/.test(f.text)) return say(`The best season for ${t.title} is ${t.bestSeason}.`, { link });
-  const least = Number(/min(?:imum)? (\d+)/i.exec(t.groupSize ?? '')?.[1] ?? (t.forTwo ? 2 : 0));
   const g = f.guests;
-  let sum = '';
-  if (t.amount && g) {
-    if (t.forTwo && g === 2) sum = ` For the two of you that is ${inr(t.amount * 2)}${t.suitePrice ? `, or ${inr(Number(t.suitePrice.replace(/\D/g, '')) * 2)} with ${t.suiteOption?.name ?? 'Experience by XTSY'}` : ''}.`;
-    else if (least && g === least) sum = ` For ${g} guests that is ${inr(t.amount * g)}.`;
-    else sum = ` That price is for ${least ? `at least ${least} guests` : 'the standard group'}; for ${plural(g, 'guest')} the Help desk will give you a quote.`;
+  const plan = planOf(t);
+  let price = 'The price is on request.';
+  if (plan) {
+    const line = (n: number) => {
+      const q = quote(plan, n);
+      const room = quote(plan, n, 'room');
+      return `${inr(q.perPerson)} per person for ${plural(n, 'guest')} (${driveLabel(basicDrive(plan, n), n).toLowerCase()}${hasDorm(plan) ? ', dorm beds' : ''}; ${inr(q.total)} in total)${hasDorm(plan) ? `, or ${inr(room.perPerson)} each with private rooms` : ''}`;
+    };
+    price = g && g > (plan.bikeTrip ? 2 : MAX_PRICED)
+      ? `For ${plural(g, 'guest')}, please contact the Help desk directly for a quote. The listed price is ${line(plan.basis)}.`
+      : `${line(g || plan.basis)}. The price changes with your party size, room type and transport.`;
+  } else if (t.amount) {
+    const two = t.forTwo ? ` For the two of you that is ${inr(t.amount * 2)}${t.suitePrice ? `, or ${inr(Number(t.suitePrice.replace(/\D/g, '')) * 2)} with ${t.suiteOption?.name ?? 'Experience by XTSY'}` : ''}.` : '';
+    price = `${t.price} per person${t.forTwo ? ' with a private room and a private cab' : ''}.${g && g !== (t.forTwo ? 2 : 0) ? ` For ${plural(g, 'guest')} the Help desk will give you a quote.` : two}`;
   }
-  const price = t.amount ? `${t.price} per person${least && !t.forTwo ? ` for ${least} guests, the minimum` : ''}${t.dormPrice ? ` with private rooms, or ${t.dormPrice} with dorm beds` : ''}.${sum}` : 'The price is on request.';
   return say(`${price} ${t.description}`, { cards: [tourCard(t)], desk: true, link, next });
 }
 
@@ -313,16 +322,16 @@ const placeWords = (f: Frame) => words(f.text).filter((w) => !GENERIC.test(w));
 function tourRules({ text, guests }: Frame): HelplineReply | undefined {
   const link = { label: 'See the tours', to: '/tours' };
   const next = ['Meghalaya tours for 4 people', 'Kerala tours', 'What are the driving hours?'];
-  if (/\b(hotel|stay|room)s?\b.*\binclud|\binclud.*\b(hotel|stay|room)s?\b|^what is included|\bguide\b|\binclud/.test(text)) return say(`Tour prices include a private car with driver and the stays in the day plan. Meals are not included, and meal plans can be added on request. Entry tickets are extra unless the tour page lists them. A guide is included only where the tour page says so. Each tour page has its own list.`, { link, next });
-  if (/\bper person\b|\bper head\b|\bprice for (1|2|3|[5-9]|\d\d)\b/.test(text) || (guests && guests !== MIN_GUESTS && /\bprice\b/.test(text))) return say(`${PACKAGE_TERMS.split('. ').slice(0, 2).join('. ')}. Couple trips are priced for 2.`, { link, desk: true, next });
-  if (/\b(which|what) (car|vehicle)\b/.test(text)) return say('Tour prices are for a private 5-seater car with driver. For a bigger car or van, ask the Help desk.', { link, desk: true, next });
+  if (/\b(hotel|stay|room)s?\b.*\binclud|\binclud.*\b(hotel|stay|room)s?\b|^what is included|\bguide\b|\binclud/.test(text)) return say(`Tour prices include transport and the stays in the day plan. The basic price has dorm beds, with a private cab and driver for 4 guests or a self-drive vehicle for 1 to 3; couple trips have a private room and a private cab. Meals are not included, and meal plans can be added on request. Entry tickets are extra unless the tour page lists them. A guide is included only where the tour page says so. Each tour page has its own list.`, { link, next });
+  if (/\bper person\b|\bper head\b|\bprice for (1|2|3|[5-9]|\d\d)\b/.test(text) || (guests && guests !== MIN_GUESTS && /\bprice\b/.test(text))) return say(`${PACKAGE_TERMS.split('. ').slice(0, 2).join('. ')}. Couple trips are priced for 2, with a private room and a private cab.`, { link, desk: true, next });
+  if (/\b(which|what) (car|vehicle)\b/.test(text)) return say('For 4 guests, tours use a private 5-seater cab with driver; for 5 or 6, a 7-seater with driver at ₹6,000 a day in Meghalaya. You can also take a self-drive car or Royal Enfield. For 7 or more guests, ask the Help desk for a quote.', { link, desk: true, next });
   return undefined;
 }
 
 function tourAnswer(f: Frame): HelplineReply | undefined {
   if (/\bdriving hours|\bdrive at night|\bnight driv/.test(f.text)) return say(`${DRIVING_TERMS} This does not apply to self-drive rentals.`);
   if (/\b(join|group (tour|departure)|solo|alone)\b/.test(f.text) && !placeWords(f).filter((w) => !/^(join|solo|alone|departure)$/.test(w)).length) {
-    return say('XTSY tours are private, so there is no fixed group departure to join. Most prices are for at least 4 guests, or 2 for couple trips. If you are travelling alone, the Help desk can suggest a plan and a price.', { desk: true, link: { label: 'See the tours', to: '/tours' } });
+    return say('XTSY tours are private, so there is no fixed group departure to join. You can travel alone: the solo price has a dorm bed and a self-drive Royal Enfield, and you can switch to a car, a private cab or a private room.', { desk: true, link: { label: 'See the tours', to: '/tours' } });
   }
   if (!placeWords(f).length) {
     const rule = tourRules(f);
@@ -554,6 +563,8 @@ function decide(f: Frame, raw: string): HelplineReply | undefined {
   if (talk) return talk;
   if (/\b(merry christmas|happy (new year|christmas|holidays|diwali|anniversary))\b/.test(text) && text.split(' ').length <= 6) return say('Thank you, and the same to you from all of us at XTSY! How can I help?', { next: ['What are the room prices?', 'Plan a Meghalaya trip'] });
   if (topic === 'suite' && /\bkids?\b|\bchild|\bbaby\b/.test(text)) return suite(f);
+  // A bike tour's own price, not the rental rates or its permit notes.
+  if (/\bbike (expedition|circuit)s?\b/.test(text) && f.asksPrice) { const t = findTours(f).find((x) => /\bbike\b/i.test(x.tour.title)); if (t) return tourDetail(t.tour, f); }
   const asked = common(text) ?? monthly(text);
   if (asked) return asked;
   if (/\bhouseboats?\b/.test(text) && !/\b(tours?|packages?|trips?|honeymoon)\b/.test(text) && topic !== 'tours') return houseboat(f);

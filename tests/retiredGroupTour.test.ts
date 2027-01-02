@@ -17,7 +17,7 @@ describe('Retired Saturday group departure', () => {
   // Priced from the owner's rates of 24 Dec 2026 (tests/meghalayaRates.test.ts).
   it('preserves the private seven-day package, and its owner-set rate', () => {
     const tour = getSignaturePackageBySlug('6n-7d-meghalaya-tour');
-    expect(tour?.pricePerPerson).toBe(14200);
+    expect(tour?.pricePerPerson).toBe(11950);
     expect(tour?.days).toBe(7);
     expect(tour?.minGroup).toBe(4);
     expect(tour?.departures).toBeUndefined();

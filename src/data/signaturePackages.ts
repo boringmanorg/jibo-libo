@@ -2,9 +2,7 @@
 // XTSY — Signature Tour Package Catalog (SOURCE OF TRUTH)
 // ------------------------------------------------------------
 // These are the ONLY approved, real package prices.
-// Meghalaya packages are priced from the owner's rates in meghalayaRates.ts (24 Dec 2026).
-// Every other price here is a fixed per-person rate set by the owner (packages that leave Meghalaya went up 15%
-// on 25 Dec 2026, except the Kaziranga tour, which is worked out from the owner's rates in meghalayaRates.ts): never calculate or change it.
+// Every price is worked out in tripPricing.ts from the owner's rates (24 Dec 2026 and 2 Jan 2027).
 // ============================================================
 
 export type PackageRegion = "Meghalaya" | "Arunachal Pradesh" | "Assam & Meghalaya";
@@ -14,10 +12,12 @@ export interface SignaturePackage {
   slug: string;
   title: string;
   region: PackageRegion;
-  /** Exact per-person price in INR (number, no formatting). */
+  /** Basic per-person price in INR: 4 guests, dorm beds, private cab (couple trips: 2 guests, private room, private cab). */
   pricePerPerson: number;
-  /** Per-person price with dorm beds instead of private rooms on the Shillong nights. */
-  dormPricePerPerson?: number;
+  /** The plan in tripPricing.ts the price comes from. */
+  plan?: TripId;
+  /** Per-person price with private rooms; pricePerPerson is the basic one, with dorm beds. */
+  roomPricePerPerson?: number;
   /** Couple trips: per-person price with Experience by XTSY on the Shillong nights. */
   suitePricePerPerson?: number;
   /** Set when the dorm price, meals or lists differ from the standard Meghalaya package. */
@@ -25,7 +25,7 @@ export interface SignaturePackage {
   mealsNote?: string;
   inclusions?: string[];
   exclusions?: string[];
-  /** Minimum group size required for the listed price (undefined = no minimum). */
+  /** Party size the listed price is for. */
   minGroup?: number;
   /** Human-readable duration, e.g. "4 Nights / 5 Days". */
   duration: string;
@@ -50,8 +50,9 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "4n-5d-shillong-meghalaya-tour",
     title: "4 Nights 5 Days Shillong Meghalaya Tour",
     region: "Meghalaya",
-    pricePerPerson: planPrice('5d').room,
-    dormPricePerPerson: planPrice('5d').dorm,
+    plan: '5d',
+    pricePerPerson: quote(TRIPS['5d'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['5d'], 4, 'room').perPerson,
     minGroup: 4,
     duration: "4 Nights / 5 Days",
     nights: 4,
@@ -71,8 +72,9 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "6n-7d-meghalaya-tour",
     title: "6 Nights 7 Days Meghalaya Tour",
     region: "Meghalaya",
-    pricePerPerson: planPrice('7d').room,
-    dormPricePerPerson: planPrice('7d').dorm,
+    plan: '7d',
+    pricePerPerson: quote(TRIPS['7d'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['7d'], 4, 'room').perPerson,
     minGroup: 4,
     duration: "6 Nights / 7 Days",
     nights: 6,
@@ -92,8 +94,9 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "6d-shillong-meghalaya-tour",
     title: "6 Days Shillong Meghalaya Tour",
     region: "Meghalaya",
-    pricePerPerson: planPrice('6d-shillong').room,
-    dormPricePerPerson: planPrice('6d-shillong').dorm,
+    plan: '6d-shillong',
+    pricePerPerson: quote(TRIPS['6d-shillong'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['6d-shillong'], 4, 'room').perPerson,
     minGroup: 4,
     duration: "5 Nights / 6 Days",
     nights: 5,
@@ -113,8 +116,9 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "5d-meghalaya-trip-package",
     title: "5 Days Meghalaya Trip Package",
     region: "Meghalaya",
-    pricePerPerson: planPrice('5d').room,
-    dormPricePerPerson: planPrice('5d').dorm,
+    plan: '5d',
+    pricePerPerson: quote(TRIPS['5d'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['5d'], 4, 'room').perPerson,
     minGroup: 4,
     duration: "4 Nights / 5 Days",
     nights: 4,
@@ -134,8 +138,9 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "5n-6d-meghalaya-holiday-package",
     title: "5 Nights 6 Days Meghalaya Holiday Package",
     region: "Meghalaya",
-    pricePerPerson: planPrice('6d-circuit').room,
-    dormPricePerPerson: planPrice('6d-circuit').dorm,
+    plan: '6d-circuit',
+    pricePerPerson: quote(TRIPS['6d-circuit'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['6d-circuit'], 4, 'room').perPerson,
     minGroup: 4,
     duration: "5 Nights / 6 Days",
     nights: 5,
@@ -175,8 +180,9 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "7n-guwahati-shillong-kaziranga-tour",
     title: "7 Nights Guwahati Shillong Kaziranga Tour",
     region: "Assam & Meghalaya",
-    pricePerPerson: planPrice('kaziranga').room,
-    dormPricePerPerson: planPrice('kaziranga').dorm,
+    plan: 'kaziranga',
+    pricePerPerson: quote(TRIPS['kaziranga'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['kaziranga'], 4, 'room').perPerson,
     dormWhere: 'Shillong and Guwahati',
     mealsNote: 'Breakfast in Kaziranga; other meals on request',
     inclusions: KAZIRANGA_INCLUSIONS,
@@ -201,14 +207,19 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "5n-6d-tawang-tour",
     title: "5 Nights 6 Days Tawang Tour",
     region: "Arunachal Pradesh",
-    pricePerPerson: 24600,
+    plan: 'tawang-6d',
+    pricePerPerson: quote(TRIPS['tawang-6d'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['tawang-6d'], 4, 'room').perPerson,
+    dormWhere: '',
+    inclusions: northeastInclusions('Tawang'),
+    exclusions: northeastExclusions('Tawang'),
     minGroup: 4,
     duration: "5 Nights / 6 Days",
     nights: 5,
     days: 6,
     shortDescription:
       "A high-Himalayan Tawang journey over Sela Pass to the famed Tawang Monastery and Madhuri Lake.",
-    pickupDrop: "Guwahati / Tezpur",
+    pickupDrop: "Guwahati Airport / Railway Station",
     idealFor: ["Couples", "Adventure travellers", "Groups"],
     highlights: [
       "Sela Pass (13,700 ft)",
@@ -221,13 +232,19 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "6n-7d-arunachal-pradesh-tour",
     title: "6 Nights 7 Days Arunachal Pradesh Tour",
     region: "Arunachal Pradesh",
-    pricePerPerson: 26200,
+    plan: 'arunachal-7d',
+    pricePerPerson: quote(TRIPS['arunachal-7d'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['arunachal-7d'], 4, 'room').perPerson,
+    dormWhere: '',
+    inclusions: northeastInclusions('Tawang'),
+    exclusions: northeastExclusions('Tawang'),
+    minGroup: 4,
     duration: "6 Nights / 7 Days",
     nights: 6,
     days: 7,
     shortDescription:
       "A comprehensive Arunachal circuit through Bhalukpong, Dirang, Bomdila and Tawang with cultural immersion.",
-    pickupDrop: "Guwahati / Tezpur",
+    pickupDrop: "Guwahati Airport / Railway Station",
     idealFor: ["Explorers", "Groups", "Culture seekers"],
     highlights: [
       "Bomdila & Dirang valleys",
@@ -240,13 +257,19 @@ const ALL_SIGNATURE_PACKAGES: SignaturePackage[] = [
     slug: "7n-8d-tawang-tour",
     title: "7 Nights 8 Days Tawang Tour",
     region: "Arunachal Pradesh",
-    pricePerPerson: 27700,
+    plan: 'tawang-8d',
+    pricePerPerson: quote(TRIPS['tawang-8d'], 4).perPerson,
+    roomPricePerPerson: quote(TRIPS['tawang-8d'], 4, 'room').perPerson,
+    dormWhere: '',
+    inclusions: northeastInclusions('Tawang'),
+    exclusions: northeastExclusions('Tawang'),
+    minGroup: 4,
     duration: "7 Nights / 8 Days",
     nights: 7,
     days: 8,
     shortDescription:
       "An extended, well-acclimatised Tawang expedition with relaxed pacing across the Western Arunachal Himalayas.",
-    pickupDrop: "Guwahati / Tezpur",
+    pickupDrop: "Guwahati Airport / Railway Station",
     idealFor: ["Groups", "Slow travellers", "Photographers"],
     highlights: [
       "Acclimatised high-altitude pacing",
@@ -280,7 +303,9 @@ export const getRelatedPackages = (
 // Adapter: render a fixed Signature Package through the shared
 // /tours/:slug TourDetail page (TourPackage shape).
 // ------------------------------------------------------------
-import { KAZIRANGA_EXCLUSIONS, KAZIRANGA_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, coupleLine, couplePrice, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, PACKAGE_TERMS, planPrice } from './meghalayaRates';
+import { KAZIRANGA_EXCLUSIONS, KAZIRANGA_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, coupleLine, couplePrice, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, PACKAGE_TERMS } from './meghalayaRates';
+import { GROUP_LABEL, quote, TRIPS, type TripId } from './tripPricing';
+import { northeastExclusions, northeastInclusions } from './northeastLists';
 import type { TourPackage, ItineraryDay } from "./travelData";
 import { isDroppedTourSlug } from './removedPages';
 import { cdn } from "./cdnImages";
@@ -1075,14 +1100,15 @@ export const signaturePackageToTourPackage = (p: SignaturePackage): TourPackage 
     region: p.region,
     highlights: p.highlights,
     bestSeason: "Oct–Apr",
-    groupSize: p.suitePricePerPerson ? "2 people (Couples only)" : p.departures ? "Join solo — fixed group departures" : p.minGroup ? `Min ${p.minGroup} travellers` : undefined,
-    dormPrice: p.dormPricePerPerson ? formatPackagePrice(p.dormPricePerPerson) : undefined,
+    groupSize: p.suitePricePerPerson ? "2 people (Couples only)" : p.departures ? "Join solo — fixed group departures" : p.minGroup ? GROUP_LABEL : undefined,
+    plan: p.plan,
+    roomPrice: p.roomPricePerPerson ? formatPackagePrice(p.roomPricePerPerson) : undefined,
     suitePrice: p.suitePricePerPerson ? formatPackagePrice(p.suitePricePerPerson) : undefined,
     dormWhere: p.dormWhere,
     mealsNote: p.mealsNote,
     fixedPrice: true,
     itinerary: PACKAGE_ITINERARIES[p.slug],
-    inclusions: p.inclusions ?? (p.suitePricePerPerson ? COUPLE_INCLUSIONS : p.dormPricePerPerson ? PACKAGE_INCLUSIONS : [
+    inclusions: p.inclusions ?? (p.suitePricePerPerson ? COUPLE_INCLUSIONS : p.roomPricePerPerson ? PACKAGE_INCLUSIONS : [
       "Accommodation on twin/triple sharing",
       "Daily breakfast",
       p.departures ? "Shared group transport throughout the tour" : "Private transport throughout the tour",
@@ -1090,7 +1116,7 @@ export const signaturePackageToTourPackage = (p: SignaturePackage): TourPackage 
       "Experienced local driver-guide",
       "All applicable permits & entry coordination",
     ]),
-    exclusions: p.exclusions ?? (p.suitePricePerPerson ? COUPLE_EXCLUSIONS : p.dormPricePerPerson ? PACKAGE_EXCLUSIONS : [
+    exclusions: p.exclusions ?? (p.suitePricePerPerson ? COUPLE_EXCLUSIONS : p.roomPricePerPerson ? PACKAGE_EXCLUSIONS : [
       "Flights / trains to & from the start point",
       "Lunch & dinner (unless specified)",
       "Personal expenses, tips & shopping",
@@ -1101,11 +1127,11 @@ export const signaturePackageToTourPackage = (p: SignaturePackage): TourPackage 
         { q: "How much does it cost for a couple?", a: `${coupleLine('6d-honeymoon')}. Meals are extra.` },
         { q: "Are meals included?", a: "No. The price covers the car, driver and stays. Tell the desk if you want a meal plan or a candlelight dinner added." },
       ] : []),
-      ...(p.dormPricePerPerson ? [
-        { q: "How much does it cost?", a: `${formatPackagePrice(p.pricePerPerson)} per person with private rooms, or ${formatPackagePrice(p.dormPricePerPerson)} with dorm beds on the ${p.dormWhere ?? 'Shillong'} nights. ${p.mealsNote ? `Prices are per person for 4 guests, the minimum for a tour package. ${p.mealsNote}.` : PACKAGE_TERMS}` },
+      ...(p.roomPricePerPerson ? [
+        { q: "How much does it cost?", a: `${formatPackagePrice(p.pricePerPerson)} per person for 4 guests with dorm beds${p.dormWhere === '' ? '' : ` on the ${p.dormWhere ?? 'Shillong'} nights`} and a private cab, or ${formatPackagePrice(p.roomPricePerPerson)} with private rooms. ${p.mealsNote ? `${p.mealsNote}. ` : ''}${PACKAGE_TERMS.split('. ').slice(p.mealsNote ? 1 : 1, p.mealsNote ? 2 : undefined).join('. ').replace(/\.?$/, '.')}` },
         { q: "Are meals included?", a: p.mealsNote ? `${p.mealsNote}.` : "No. The price covers the car, driver and stays. Tell the desk if you want a meal plan added." },
       ] : []),
-      { q: "Is this a fixed price?", a: `Yes. ${formatPackagePrice(p.pricePerPerson)} per person${p.minGroup ? ` for ${p.minGroup} guests, the minimum for this package` : p.suitePricePerPerson ? ' for a couple' : ''}, for what is listed under Inclusions. The desk confirms your dates and total in writing before you pay.` },
+      { q: "Is this a fixed price?", a: `The rates are fixed. The total depends on your party size, room type and transport: ${formatPackagePrice(p.pricePerPerson)} per person is for ${p.suitePricePerPerson ? 'a couple with a private room and a private cab' : '4 guests with dorm beds and a private cab'}. The desk confirms your dates and total in writing before you pay.` },
       { q: "What is the pickup & drop point?", a: p.pickupDrop },
       { q: "Who is this package ideal for?", a: p.idealFor.join(", ") + "." },
       p.departures

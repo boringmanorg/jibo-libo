@@ -615,7 +615,7 @@ export const BOTTOM50_SEO_REWRITES: SEOOverride[] = [
         "question": "Are meals included in the tour packages?"
       },
       {
-        "answer": "Most packages include a dedicated private vehicle (SUV or Hatchback), professional driver-cum-guide, fuel, parking fees, and comfortable accommodation. Entry fees for specific monuments and personal activities like zip-lining are typically paid on-site.",
+        "answer": "For 4 guests, the basic price covers a private 5-seater cab with driver, pickup and drop in Guwahati, and your stays with dorm beds in Shillong. Private rooms cost more, and you can drive yourself instead. Meals, entry tickets, boating and guides are extra.",
         "question": "What is typically included in a tour package?"
       },
       {

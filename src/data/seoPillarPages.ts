@@ -225,12 +225,12 @@ export const PILLAR_PAGES: SEOPageData[] = [
   // Remaining pillar pages with shorter but still substantial content
   pillar('meghalaya-tour-packages-pillar',
     'Meghalaya Tour Packages 2026 — Curated by Local Experts',
-    'Private Meghalaya tour packages of 3, 5 and 7 days from Guwahati, with stays, a car and driver. Minimum 4 guests; meal plans on request.',
+    'Private Meghalaya tour packages of 3, 5 and 7 days from Guwahati, with stays, a car and driver. Prices for 1 to 6 guests; meal plans on request.',
     'Meghalaya Tour Packages — Curated by XTSY',
-    'Explore Meghalaya with expertly curated tour packages from XTSY. Based in Shillong with 5 years of local expertise, we design trips that cover the best of Meghalaya while supporting local communities and sustainable tourism. Choose from our popular packages or customize your own itinerary.',
+    'Explore Meghalaya with expertly curated tour packages from XTSY. Based in New Shillong Township, we design trips that cover the best of Meghalaya while supporting local communities and sustainable tourism. Choose from our popular packages or customize your own itinerary.',
     [
       { heading: 'Popular Tour Packages', content: 'Our most booked packages, designed for different trip lengths and interests:', listItems: [`3-day Shillong weekend: ${priceLine('3d')}`, `5-day Shillong, Cherrapunji, Dawki and Mawlynnong: ${priceLine('5d')}`, `7-day circuit with the root bridge trek and a tent night: ${priceLine('7d')}`, 'Custom Package — Price varies: Tell us your interests and duration, we\'ll design the perfect trip'] },
-      { heading: 'What\'s Included', content: 'All XTSY tour packages include:', listItems: ['Private rooms or dorm beds in Shillong, and the stays on your route', 'Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Emergency support and 24/7 contact', 'WhatsApp group for real-time trip coordination'] },
+      { heading: 'What\'s Included', content: 'All XTSY tour packages include:', listItems: ['Dorm beds in Shillong, or private rooms at the higher price, and the stays on your route', 'Private 5-seater car with driver', 'Pickup and drop in Guwahati', 'Emergency support and 24/7 contact', 'The XTSY desk on WhatsApp through the trip'] },
       { heading: 'Why Book with XTSY', content: 'Unlike large tour operators, XTSY packages are designed by locals who live in Meghalaya. We visit every destination ourselves, know the best times and angles for photography, recommend the best local eateries, and ensure our tours benefit local communities rather than extracting value from them.', listItems: ['Local expertise — team based in Shillong since 2024', 'Verified guides — all guides personally vetted', 'Flexible itineraries — customize any package', 'Fair pricing — no hidden costs or markups', 'Responsible tourism — supporting local communities'] },
     ],
     [

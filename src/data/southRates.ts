@@ -4,6 +4,7 @@
  */
 import { MIN_GUESTS, RATES, rupees } from './meghalayaRates';
 import type { TourPackage } from './travelData';
+import { GROUP_LABEL, quote, TRIP_RATES, type TripPlan } from './tripPricing';
 
 export const SOUTH_RATES = {
   /** 5-seater with driver, a day. */
@@ -61,11 +62,12 @@ export const SOUTH_PLANS: Record<number, Plan> = {
 };
 
 const carFare = ({ days, interstate, tolls }: Plan) => Math.round(days * SOUTH_RATES.cabPerDay * (interstate ? 1 + SOUTH_RATES.interstate : 1)) + tolls;
-/** Per person for 4 guests: one car, two rooms, and two houseboats where there is a houseboat night. */
-export function southPrice(plan: Plan, houseboat: number = SOUTH_RATES.houseboatFrom): number {
+/** The same tour in the calculator's terms: dorm beds at the set rate, or private rooms. */
+export const southTrip = (plan: Plan): TripPlan => {
   const boats = plan.houseboats ?? 0;
-  return Math.round((carFare(plan) + (plan.days - 1 - boats) * 2 * SOUTH_RATES.room + boats * 2 * houseboat) / MIN_GUESTS);
-}
+  return { days: plan.days, nights: { south: plan.days - 1 - boats, houseboat: boats }, region: 'South', basis: 4, tolls: plan.tolls, ...(plan.interstate && { uplift: true as const }) };
+};
+export const southTripById = (id: number): TripPlan | undefined => (SOUTH_PLANS[id] ? southTrip(SOUTH_PLANS[id]) : undefined);
 
 /** Kerala honeymoon (owner, 25 Dec 2026): 6 days, four room nights and one houseboat night. For the couple, not per person. */
 export const KERALA_HONEYMOON_ID = 94;
@@ -89,22 +91,28 @@ export function withSouthPrice(tour: TourPackage): TourPackage {
   const plan = forTwo ? HONEYMOON_PLAN : SOUTH_PLANS[tour.id];
   if (!plan) return tour;
   const nights = plan.days - 1 - (plan.houseboats ?? 0);
-  const price = rupees(forTwo ? KERALA_HONEYMOON.from / 2 : southPrice(plan));
+  const trip = southTrip(plan);
+  const four = quote(trip, 4).perPerson;
+  const topBoat = ((plan.houseboats ?? 0) * (SOUTH_RATES.houseboatTo - TRIP_RATES.houseboat) * 2) / MIN_GUESTS;
+  const price = rupees(forTwo ? KERALA_HONEYMOON.from / 2 : four);
+  const room = rupees(quote(trip, 4, 'room').perPerson);
+  const nightWord = `${nights} night${nights > 1 ? 's' : ''}`;
   const boat = plan.houseboats ? ' and one night on a private houseboat' : '';
   const cost = forTwo
     ? `${keralaHoneymoonLine}. That covers the car, driver, tolls, four room nights and the houseboat night. Meals are extra, on the houseboat too.`
-    : `${price} per person for 4 guests, the minimum for this tour${plan.houseboats ? `, with the standard houseboat; up to ${rupees(southPrice(plan, SOUTH_RATES.houseboatTo))} with the top type` : ''}. That covers the car, driver, road tolls and ${nights} night${nights > 1 ? 's' : ''} in a private room for two${boat}. Meals are extra. For a different number of guests, ask the desk for a quote.`;
+    : `${price} per person for 4 guests with dorm beds and a private cab, or ${room} with private rooms${plan.houseboats ? `, with the standard houseboat; the top type adds ${rupees(topBoat)} each` : ''}. That covers the car, driver, road tolls and ${nightWord}${boat}. Meals are extra. For 7 or more guests, contact us directly for a quote.`;
   return {
     ...tour,
     price,
+    ...(!forTwo && { plan: `south-${tour.id}` as const, roomPrice: room, dormWhere: '' }),
     fixedPrice: true,
     pickupDrop: plan.end ? `Starts in ${plan.start}, ends in ${plan.end}` : plan.start,
-    groupSize: forTwo ? '2 people (Couples only)' : 'Min 4 travellers',
+    groupSize: forTwo ? '2 people (Couples only)' : GROUP_LABEL,
     inclusions: [
-      forTwo ? 'Private car with driver for the whole trip, just for the two of you' : 'Private 5-seater car with driver for the whole trip',
+      forTwo ? 'Private car with driver for the whole trip, just for the two of you' : 'Private 5-seater cab with driver for the whole trip',
       plan.end ? `Pickup in ${plan.start} and drop in ${plan.end}` : `Pickup and drop in ${plan.start}`,
       'Road tolls on the planned route',
-      `${nights} night${nights > 1 ? 's' : ''} in a private room for two, stay only`,
+      forTwo ? `${nightWord} in a private room for two, stay only` : `${nightWord}: a dorm bed, or a private room for two at the higher price, stay only`,
       ...(plan.houseboats ? ['One night on a private houseboat at Alleppey'] : []),
     ],
     exclusions: [plan.houseboats ? MEALS_WITH_BOAT : MEALS, ...(forTwo ? ['Room decoration, candlelight dinner and photography; ask the desk for a quote'] : []), ...EXTRAS],

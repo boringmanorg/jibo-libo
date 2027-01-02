@@ -294,7 +294,7 @@ export function ToursRow() {
               <h3 className="m-0 text-[21px] font-extrabold leading-tight">{tm(p.title)}</h3>
               <p className="m-0 text-[15px] text-xt-mute">{p.shortDescription}</p>
               <div className="mt-1.5 flex items-center justify-between">
-                <span className="text-[18px] font-extrabold">{formatPackagePrice(p.pricePerPerson)} <span className="text-[13px] font-semibold text-xt-mute">/person{p.minGroup ? ` · min ${p.minGroup}` : ''}</span></span>
+                <span className="text-[18px] font-extrabold">{formatPackagePrice(p.pricePerPerson)} <span className="text-[13px] font-semibold text-xt-mute">/person{p.minGroup ? ` · for ${p.minGroup}, dorm beds` : ''}</span></span>
                 <span className="text-[15px] font-extrabold text-xt-crimson">Itinerary →</span>
               </div>
             </div>

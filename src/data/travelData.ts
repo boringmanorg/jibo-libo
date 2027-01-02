@@ -3,11 +3,13 @@
 // All tour packages, types, and constants
 // ============================================
 
-import { BIODIVERSITY_EXCLUSIONS, BIODIVERSITY_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, couplePrice, DOUBLE_DECKER_EXCLUSIONS, DOUBLE_DECKER_INCLUSIONS, ECOLOGICAL_EXCLUSIONS, ECOLOGICAL_INCLUSIONS, FROM_SHILLONG, jaintiaInclusions, JAINTIA_EXCLUSIONS, KHADDUM_EXCLUSIONS, KHADDUM_INCLUSIONS, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, planPrice, rupees } from './meghalayaRates';
+import { BIODIVERSITY_EXCLUSIONS, BIODIVERSITY_INCLUSIONS, COUPLE_EXCLUSIONS, COUPLE_INCLUSIONS, couplePrice, DOUBLE_DECKER_EXCLUSIONS, DOUBLE_DECKER_INCLUSIONS, ECOLOGICAL_EXCLUSIONS, ECOLOGICAL_INCLUSIONS, FROM_SHILLONG, jaintiaInclusions, JAINTIA_EXCLUSIONS, KHADDUM_EXCLUSIONS, KHADDUM_INCLUSIONS, PACKAGE_EXCLUSIONS, PACKAGE_INCLUSIONS, rupees } from './meghalayaRates';
 import { tourItineraries } from "./tourItineraries";
 import { isDroppedTourSlug } from "./removedPages";
 import { indiaExpansionTours } from "./indiaExpansionTours";
 import { withSouthPrice } from './southRates';
+import { fromPrice, GROUP_LABEL, roomPrice, SOLO_LABEL, type TripId } from './tripPricing';
+import { northeastExclusions, northeastInclusions } from './northeastLists';
 
 // Image imports — Domestic
 import meghalayaBiodiversityAuthenticImg from "@/assets/meghalaya-biodiversity-authentic.jpg";
@@ -46,9 +48,22 @@ import ootyKodaikanalImg from "@/assets/ooty-kodaikanal.jpg";
 import nagalandHornbillImg from "@/assets/nagaland-hornbill-premium.jpg";
 import kohimaWarImg from "@/assets/kohima-war-cemetery-premium.jpg";
 
-/** The same six days, rate and inclusions as the 5 nights 6 days Tawang package (owner, 2 Jan 2027: ₹24,600, minimum 4, private cab). */
-const TAWANG_INCLUSIONS = ['Private cab with driver throughout the tour', 'Hotel nights on twin or triple sharing', 'Daily breakfast', 'Pickup and drop in Guwahati', 'All applicable permits and entry coordination'];
-const TAWANG_EXCLUSIONS = ['Flights or trains to and from Guwahati', 'Lunch and dinner', 'Entry tickets', 'Personal expenses and tips'];
+/** Basic solo price (owner, 2 Jan 2027): dorm beds and a self-drive vehicle. */
+const SOLO_INCLUSIONS = [
+  'Royal Enfield for 5 days, self-drive; change it for a car or a private cab and the price follows',
+  'Two nights at XTSY Travellers Hostel, New Shillong Township: a dorm bed, or a private room at the higher price',
+  'One night in Cherrapunji: a private room, stay only',
+  'One night by the river at Shnonpedeng: a tent to yourself',
+  'The XTSY desk on WhatsApp 24/7 through the trip',
+];
+const SOLO_EXCLUSIONS = [
+  'Meals; meal plans can be added on request',
+  'Fuel, tolls, riding gear and any security deposit for the vehicle',
+  'A local guide, quoted on request',
+  'Entry tickets and boating',
+  'Flights or trains to and from Guwahati',
+  'Personal expenses and tips',
+];
 
 // ============================================
 // Types
@@ -92,9 +107,11 @@ export interface TourPackage {
   faqs?: { q: string; a: string }[];
   /** Fixed per-person price flag — disables currency multiplier on detail page. */
   fixedPrice?: boolean;
-  /** Price per person with dorm beds on the Shillong nights (Meghalaya packages, minimum 4 guests). */
-  dormPrice?: string;
-  /** Cities the dorm price covers, when it is not only Shillong. */
+  /** The plan in tripPricing.ts this tour is priced from. */
+  plan?: TripId | `south-${number}`;
+  /** Price per person with private rooms; `price` is the basic one, with dorm beds. */
+  roomPrice?: string;
+  /** Where the dorm beds are, when it is not only Shillong; empty when every night has one. */
   dormWhere?: string;
   /** Couple trips: per-person price with Experience by XTSY on the Shillong nights. */
   suitePrice?: string;
@@ -102,7 +119,7 @@ export interface TourPackage {
   suiteOption?: { name: string; nights: string; standard: string };
   /** What meals the price covers, when there are some. */
   mealsNote?: string;
-  /** Transport is the guest's choice and not in the price (solo trips; owner, 2 Jan 2027). */
+  /** Priced with a self-drive vehicle, not a cab and driver (solo trips; owner, 2 Jan 2027). */
   ownTransport?: true;
   /** Where the tour starts and ends, when it is not Guwahati. */
   pickupDrop?: string;
@@ -139,8 +156,9 @@ const _exclusiveTours: TourPackage[] = [
     description: "Eight slow days in Meghalaya's forests, wetlands and villages, from Mawphlang's sacred grove to Nongriat, Mawsynram and Kongthong. A private trip for your own group; the desk quotes a naturalist guide for your dates.",
     duration: "8 Days",
     difficulty: "Easy",
-    price: rupees(planPrice('ecological').room),
-    dormPrice: rupees(planPrice('ecological').dorm),
+    plan: 'ecological',
+      price: fromPrice('ecological'),
+    roomPrice: roomPrice('ecological'),
     mealsNote: 'Dinner and breakfast in Nongriat; other meals on request',
     fixedPrice: true,
     inclusions: ECOLOGICAL_INCLUSIONS,
@@ -152,7 +170,7 @@ const _exclusiveTours: TourPackage[] = [
     highlights: ["Mawphlang Sacred Forest", "Living root bridges at Nongriat", "High-rainfall forest around Mawsynram", "Kongthong, the whistling village", "Bamboo and gorge country at Wahkhen", "Umiam Lake wetlands"],
     bestSeason: "Oct-Mar",
     exclusive: true,
-    groupSize: "Min 4 people · 40+ call for quote"
+    groupSize: GROUP_LABEL
   },
   {
     id: 204,
@@ -168,7 +186,7 @@ const _exclusiveTours: TourPackage[] = [
     highlights: ["Wari Chora canyon", "Wooden boat ride through the gorge", "Jungle trek with a local guide", "Siju Cave visit", "Simsang River viewpoint", "Garo Hills drive"],
     bestSeason: "Oct-Mar",
     exclusive: true,
-    groupSize: "Min 4 people · 40+ call for quote"
+    groupSize: 'Quoted for your group'
   },
   {
     id: 201,
@@ -176,8 +194,9 @@ const _exclusiveTours: TourPackage[] = [
     description: "A private nature trip through Meghalaya: sacred forests, root bridges, caves, the Umngot River and the Jaintia Hills, with two nights in Guwahati. Specialist naturalist guides can be arranged and are quoted separately.",
     duration: "8 Nights / 9 Days",
     difficulty: "Moderate",
-    price: rupees(planPrice('biodiversity').room),
-    dormPrice: rupees(planPrice('biodiversity').dorm),
+    plan: 'biodiversity',
+      price: fromPrice('biodiversity'),
+    roomPrice: roomPrice('biodiversity'),
     dormWhere: 'Shillong and Guwahati',
     fixedPrice: true,
     inclusions: BIODIVERSITY_INCLUSIONS,
@@ -189,7 +208,7 @@ const _exclusiveTours: TourPackage[] = [
     highlights: ["Mawphlang Sacred Forest", "Double Decker Root Bridge trek", "Mawsmai Cave and Nohkalikai Falls", "Umngot River at Dawki", "Jaintia Hills and Krang Suri Falls", "Birds, butterflies and orchids in season"],
     bestSeason: "Oct-Mar",
     exclusive: true,
-    groupSize: "Min 4 people · 40+ call for quote"
+    groupSize: GROUP_LABEL
   },
   {
     id: 202,
@@ -213,8 +232,9 @@ const _exclusiveTours: TourPackage[] = [
     description: "Four days from Guwahati to Krem Chympe cave near Khaddum village, with cave boating and Moopun Falls. The price includes the guide, entry, life jackets and a safari from Khaddum village to the halfway point, with about 30 minutes on foot after that. A safari the full way costs ₹4,000 for a group of 4 instead of ₹2,500; caving still needs the trek and the guide.",
     duration: "3 Nights / 4 Days",
     difficulty: "Challenging",
-    price: rupees(planPrice('khaddum').room),
-      dormPrice: rupees(planPrice('khaddum').dorm),
+    plan: 'khaddum',
+      price: fromPrice('khaddum'),
+      roomPrice: roomPrice('khaddum'),
       fixedPrice: true,
       inclusions: KHADDUM_INCLUSIONS,
       exclusions: KHADDUM_EXCLUSIONS,
@@ -225,7 +245,7 @@ const _exclusiveTours: TourPackage[] = [
     highlights: ["Krem Chympe Cave Exploration", "Underground River & Cave Boating", "Stalactite & Stalagmite Photography", "Moopun Falls Trek & Swimming", "Local cave guide and safari included", "Jaintia Hills Scenic Drive"],
     bestSeason: "Oct-Mar",
     exclusive: true,
-    groupSize: "Min 4 people · 40+ call for quote"
+    groupSize: GROUP_LABEL
   },
   {
     id: 205,
@@ -259,8 +279,9 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Three days at Dawki in the dry months, when the Umngot runs clear enough to see the riverbed from the boats: the boat ride, the old suspension bridge, the Tamabil border, and a night by the river at Shnonpedeng.",
       duration: "3 Days",
       difficulty: "Easy",
-    price: rupees(planPrice('3d-dawki').room),
-      dormPrice: rupees(planPrice('3d-dawki').dorm),
+    plan: '3d-dawki',
+      price: fromPrice('3d-dawki'),
+      roomPrice: roomPrice('3d-dawki'),
       fixedPrice: true,
       inclusions: PACKAGE_INCLUSIONS,
       exclusions: PACKAGE_EXCLUSIONS,
@@ -270,7 +291,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
       location: "Meghalaya",
       highlights: ["Transparent River Boating", "Indo-Bangladesh Border Views", "Winter Photography", "Local Khasi Cuisine", "Riverside Camping"],
       bestSeason: "Oct-Mar",
-      groupSize: "Min 4 people · 40+ call for quote"
+      groupSize: GROUP_LABEL
     },
     {
       id: 1,
@@ -278,8 +299,9 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Five days from Guwahati with a night in Nongriat, beside the double-decker living root bridge, plus Cherrapunji, Dawki and Shillong. The guide, and dinner and breakfast in Nongriat, are in the price.",
       duration: "4 Nights / 5 Days",
       difficulty: "Moderate",
-    price: rupees(planPrice('double-decker').room),
-      dormPrice: rupees(planPrice('double-decker').dorm),
+    plan: 'double-decker',
+      price: fromPrice('double-decker'),
+      roomPrice: roomPrice('double-decker'),
       mealsNote: 'Dinner and breakfast in Nongriat; other meals on request',
       fixedPrice: true,
       inclusions: DOUBLE_DECKER_INCLUSIONS,
@@ -288,7 +310,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "adventure",
       location: "Meghalaya",
-      groupSize: "Min 4 people · 40+ call for quote",
+      groupSize: GROUP_LABEL,
       highlights: ["Double Decker Root Bridge Trek", "Rainbow Falls Swim", "Night in Nongriat with dinner and breakfast", "Guide included, down and back up", "Dawki and the Umngot River"],
       bestSeason: "Oct-Mar"
     },
@@ -298,8 +320,9 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Immerse in the Scotland of East during crisp winter months — explore colonial heritage, vibrant markets, and traditional Khasi culture.",
       duration: "2 Nights / 3 Days",
       difficulty: "Easy",
-    price: rupees(planPrice('3d').room),
-      dormPrice: rupees(planPrice('3d').dorm),
+    plan: '3d',
+      price: fromPrice('3d'),
+      roomPrice: roomPrice('3d'),
       fixedPrice: true,
       inclusions: PACKAGE_INCLUSIONS,
       exclusions: PACKAGE_EXCLUSIONS,
@@ -307,7 +330,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "cultural",
       location: "Meghalaya",
-      groupSize: "Min 4 people · 40+ call for quote",
+      groupSize: GROUP_LABEL,
       highlights: ["Air Force Museum", "Shillong Golf Course", "Don Bosco Centre for Indigenous Cultures", "Cathedral of Mary Help", "Ward's Lake & Lady Hydari Park", "Elephant Falls", "Police Bazaar & Live Music"],
       bestSeason: "Oct-Mar"
     },
@@ -317,7 +340,8 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Two days in the Jaintia Hills from Shillong: Krang Suri's turquoise pools, a night in Jowai, and a second, quieter visit in the morning.",
       duration: "1 Night / 2 Days",
       difficulty: "Easy",
-      price: rupees(planPrice('krang-suri').room),
+      plan: 'krang-suri',
+      price: fromPrice('krang-suri'),
       fixedPrice: true,
       inclusions: jaintiaInclusions(false),
       exclusions: JAINTIA_EXCLUSIONS,
@@ -326,7 +350,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "leisure",
       location: "Meghalaya",
-      groupSize: "Min 4 people · 40+ call for quote",
+      groupSize: GROUP_LABEL,
       highlights: ["Crystal Clear Turquoise Pools", "Natural Swimming Experience", "Scenic Jungle Trek", "Photography Paradise", "Night in Jowai", "Starts and ends in Shillong"],
       bestSeason: "Oct-Mar"
     },
@@ -336,8 +360,9 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Three days from Shillong to two Jaintia Hills waterfalls, Moopun and Phe Phe, with a night in Shillong and a night in Jowai.",
       duration: "2 Nights / 3 Days",
       difficulty: "Moderate",
-    price: rupees(planPrice('phe-phe').room),
-      dormPrice: rupees(planPrice('phe-phe').dorm),
+    plan: 'phe-phe',
+      price: fromPrice('phe-phe'),
+      roomPrice: roomPrice('phe-phe'),
       fixedPrice: true,
       inclusions: jaintiaInclusions(true),
       exclusions: JAINTIA_EXCLUSIONS,
@@ -347,7 +372,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "adventure",
       location: "Meghalaya",
-      groupSize: "Min 4 people · 40+ call for quote",
+      groupSize: GROUP_LABEL,
       highlights: ["Phe Phe Falls Trek", "Moopun Waterfall Swim", "Hidden Cascade Exploration", "Jungle Trail Adventures", "Night in Jowai", "Starts and ends in Shillong"],
       bestSeason: "Oct-Mar"
     },
@@ -357,7 +382,8 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Three days from Shillong covering Krang Suri, Moopun and Phe Phe falls, with both nights in Jowai.",
       duration: "2 Nights / 3 Days",
       difficulty: "Easy",
-    price: rupees(planPrice('waterfalls').room),
+    plan: 'waterfalls',
+      price: fromPrice('waterfalls'),
       fixedPrice: true,
       inclusions: jaintiaInclusions(false),
       exclusions: JAINTIA_EXCLUSIONS,
@@ -366,7 +392,7 @@ export const northeastTours: Record<string, TourPackage[]> = {
       rating: 4.7,
       category: "leisure",
       location: "Meghalaya",
-      groupSize: "Min 4 people · 40+ call for quote",
+      groupSize: GROUP_LABEL,
       highlights: ["Multiple Waterfall Visits", "Natural Swimming Pools", "Two nights in Jowai", "Starts and ends in Shillong", "Nature Photography"],
       bestSeason: "Oct-Mar"
     },
@@ -378,7 +404,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Immerse in vibrant tribal traditions during peak festival season with traditional dances, crafts, and mountain vistas.",
       duration: "6 Days",
       difficulty: "Moderate",
-    price: "₹36,699",
+      plan: 'arunachal-festival',
+      price: fromPrice('arunachal-festival'),
+      roomPrice: roomPrice('arunachal-festival'),
+      dormWhere: '',
+      fixedPrice: true,
+      groupSize: GROUP_LABEL,
+      inclusions: northeastInclusions('Arunachal Pradesh'),
+      exclusions: northeastExclusions('Arunachal Pradesh'),
       image: "/__l5e/assets-v1/e9ab2cad-6070-4063-bec2-f5c05f5669bb/xtsyvoyage-seven-sister-waterfalls.jpeg",
       images: ["/__l5e/assets-v1/e9ab2cad-6070-4063-bec2-f5c05f5669bb/xtsyvoyage-seven-sister-waterfalls.jpeg", arunachalTribalImg],
       rating: 4.7,
@@ -393,11 +426,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Discover the spiritual heart of Arunachal Pradesh — ancient monasteries, Bumla Pass at the India-China border, Sela Pass at 13,700 ft, and Monpa tribal culture.",
       duration: "6 Days",
       difficulty: "Moderate",
-      price: "₹24,600",
+      plan: 'tawang-6d',
+      price: fromPrice('tawang-6d'),
+      roomPrice: roomPrice('tawang-6d'),
+      dormWhere: '',
       fixedPrice: true,
-      groupSize: "Min 4 travellers",
-      inclusions: TAWANG_INCLUSIONS,
-      exclusions: TAWANG_EXCLUSIONS,
+      groupSize: GROUP_LABEL,
+      inclusions: northeastInclusions('Tawang'),
+      exclusions: northeastExclusions('Tawang'),
       image: "/__l5e/assets-v1/7c3e89c9-cddc-4c6a-894d-fdc3baf45b1a/xtsyvoyage-arunachal-pradesh-cover-image.jpeg",
       rating: 4.7,
       category: "cultural",
@@ -411,7 +447,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Epic motorcycle journey to the Indo-China border at 15,200 feet — conquer high-altitude mountain passes through breathtaking Himalayan landscapes.",
       duration: "8 Days",
       difficulty: "Challenging",
-    price: "₹53,999",
+    plan: 'arunachal-bike',
+    price: fromPrice('arunachal-bike'),
+    roomPrice: roomPrice('arunachal-bike'),
+    dormWhere: '',
+    fixedPrice: true,
+    groupSize: 'Price per rider',
+    inclusions: northeastInclusions('Arunachal bike'),
+    exclusions: northeastExclusions('Arunachal bike'),
       image: "/__l5e/assets-v1/d38fd978-2e2b-4f92-bd70-3e1dcc6f44c8/xtsyvoyage-bumla-pass-bike-expedition.jpeg",
       images: ["/__l5e/assets-v1/d38fd978-2e2b-4f92-bd70-3e1dcc6f44c8/xtsyvoyage-bumla-pass-bike-expedition.jpeg", motorcycleMountainRoadImg],
       rating: 4.7,
@@ -428,12 +471,20 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Winter wildlife safaris in Kaziranga followed by aromatic tea garden tours — perfect weather for rhino spotting.",
       duration: "6 Days",
       difficulty: "Easy",
-      price: "₹28,999",
+      plan: 'assam-6d',
+      price: fromPrice('assam-6d'),
+      roomPrice: roomPrice('assam-6d'),
+      dormWhere: '',
+      fixedPrice: true,
+      groupSize: GROUP_LABEL,
+      mealsNote: 'Breakfast in Kaziranga; other meals on request',
+      inclusions: northeastInclusions('Assam'),
+      exclusions: northeastExclusions('Assam'),
       image: assamTeaGardensImg,
       rating: 4.7,
       category: "leisure",
       location: "Assam",
-      highlights: ["Kaziranga Elephant Safari", "One-Horned Rhino Encounters", "Tea Estate Tours", "Tea Tasting Sessions", "River Island Majuli", "Kamakhya Temple"],
+      highlights: ["Two Private Jeep Safaris", "One-Horned Rhino Encounters", "Tea Estate Tours", "Tea Tasting Sessions", "River Island Majuli", "Kamakhya Temple"],
       bestSeason: "Oct-Mar"
     },
   ],
@@ -444,7 +495,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Trek through the Valley of Flowers of the East and explore Kohima's WWII heritage and vibrant Naga tribal culture.",
       duration: "5 Days",
       difficulty: "Moderate",
-    price: "₹25,999",
+      plan: 'nagaland-5d',
+      price: fromPrice('nagaland-5d'),
+      roomPrice: roomPrice('nagaland-5d'),
+      dormWhere: '',
+      fixedPrice: true,
+      groupSize: GROUP_LABEL,
+      inclusions: northeastInclusions('Nagaland'),
+      exclusions: northeastExclusions('Nagaland'),
       image: "/__l5e/assets-v1/6b08b14a-b9e7-40cc-a1af-966f16e43a5c/xtsyvoyage-nagaland-cover-image.jpeg",
       rating: 4.7,
       category: "adventure",
@@ -458,7 +516,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Walk through history at the pivotal WWII battleground and explore the resilient tribal heritage of the Naga people.",
       duration: "4 Days",
       difficulty: "Easy",
-    price: "₹19,999",
+      plan: 'kohima-4d',
+      price: fromPrice('kohima-4d'),
+      roomPrice: roomPrice('kohima-4d'),
+      dormWhere: '',
+      fixedPrice: true,
+      groupSize: GROUP_LABEL,
+      inclusions: northeastInclusions('Nagaland'),
+      exclusions: northeastExclusions('Nagaland'),
       image: "/__l5e/assets-v1/6b08b14a-b9e7-40cc-a1af-966f16e43a5c/xtsyvoyage-nagaland-cover-image.jpeg",
       rating: 4.7,
       category: "cultural",
@@ -507,7 +572,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Crystal-clear winter skies reveal stunning Kanchenjunga vistas — perfect season for Himalayan photography and monastery tours.",
       duration: "4 Days",
       difficulty: "Easy",
-    price: "₹25,199",
+      plan: 'sikkim-4d',
+      price: fromPrice('sikkim-4d'),
+      roomPrice: roomPrice('sikkim-4d'),
+      dormWhere: '',
+      fixedPrice: true,
+      groupSize: GROUP_LABEL,
+      inclusions: northeastInclusions('Sikkim'),
+      exclusions: northeastExclusions('Sikkim'),
       image: "/__l5e/assets-v1/0c7e1c39-db98-4e5d-893c-2f87e0506ca2/xtsyvoyage-sikkim-cover-image.jpeg",
       rating: 4.7,
       category: "leisure",
@@ -521,7 +593,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Adventure through snow-kissed valleys and pristine winter landscapes — challenging high-altitude exploration.",
       duration: "7 Days",
       difficulty: "Challenging",
-      price: "₹45,899",
+      plan: 'sikkim-7d',
+      price: fromPrice('sikkim-7d'),
+      roomPrice: roomPrice('sikkim-7d'),
+      dormWhere: '',
+      fixedPrice: true,
+      groupSize: GROUP_LABEL,
+      inclusions: northeastInclusions('Sikkim'),
+      exclusions: northeastExclusions('Sikkim'),
       image: gurudongmarLakeImg,
       rating: 4.7,
       category: "adventure",
@@ -535,7 +614,14 @@ export const northeastTours: Record<string, TourPackage[]> = {
       description: "Tranquil monastery stays and gentle valley walks during peaceful winter months — spiritual rejuvenation in the Himalayas.",
       duration: "4 Days",
       difficulty: "Moderate",
-    price: "₹25,199",
+      plan: 'sikkim-4d',
+      price: fromPrice('sikkim-4d'),
+      roomPrice: roomPrice('sikkim-4d'),
+      dormWhere: '',
+      fixedPrice: true,
+      groupSize: GROUP_LABEL,
+      inclusions: northeastInclusions('Sikkim'),
+      exclusions: northeastExclusions('Sikkim'),
       image: "/__l5e/assets-v1/0c7e1c39-db98-4e5d-893c-2f87e0506ca2/xtsyvoyage-sikkim-cover-image.jpeg",
       rating: 4.7,
       category: "leisure",
@@ -955,30 +1041,23 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 701,
     title: "XTSY Solo Traveller Pass — Meghalaya",
-    description: "A 5-day Meghalaya trip planned for one traveller: nights at XTSY Travellers Hostel in New Shillong (a mixed dorm bed or a private room) and stays from XTSY's accommodation network further out, a local buddy on the road, and the XTSY desk on WhatsApp 24/7.",
+    description: "A 5-day Meghalaya trip planned for one traveller: nights at XTSY Travellers Hostel in New Shillong (a mixed dorm bed or a private room) and stays from XTSY's accommodation network further out, a self-drive Royal Enfield for the route, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
-    price: "₹17,999",
+    plan: 'solo-5d',
+    price: fromPrice('solo-5d'),
+    roomPrice: roomPrice('solo-5d'),
+    fixedPrice: true,
     image: dawkiCrystalClearImg,
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
-    highlights: ["XTSY Travellers Hostel base in New Shillong", "Stays from XTSY's accommodation network", "Local Buddy on the Road", "24/7 WhatsApp Support", "Dorm Bed or Private Room", "Bonfire Evenings with Other Travellers"],
+    highlights: ["XTSY Travellers Hostel base in New Shillong", "Stays from XTSY's accommodation network", "Self-drive Royal Enfield, car or cab", "24/7 WhatsApp Support", "Dorm Bed or Private Room", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
-    groupSize: "Solo (1 person)",
+    groupSize: SOLO_LABEL,
     ownTransport: true,
-    inclusions: [
-      "Nights at XTSY Travellers Hostel, New Shillong Township: dorm bed or private room",
-      "Nights further out, for example near Cherrapunji or Dawki, in stays from XTSY's accommodation network",
-      "A local buddy on the road",
-      "The XTSY desk on WhatsApp 24/7 through the trip",
-    ],
-    exclusions: [
-      "Transport: shared taxis, self-drive or a private cab, whichever you choose",
-      "Flights or trains to and from Guwahati",
-      "Meals and drinks unless your quote says otherwise",
-      "Entry tickets and personal expenses",
-    ],
+    inclusions: SOLO_INCLUSIONS,
+    exclusions: SOLO_EXCLUSIONS,
     faqs: [
       { q: "Is the Solo Traveller Pass a group tour?", a: "No. It is planned for one traveller and runs on your dates. You can meet other travellers at the hostel and around the nightly bonfire, but you are not tied to a group." },
       { q: "Where do I stay?", a: "In New Shillong at XTSY Travellers Hostel, in a dorm bed or a private room. Nights further out, for example near Cherrapunji or Dawki, are in stays from XTSY's accommodation network, arranged by the desk." },
@@ -990,59 +1069,65 @@ const _soloAndBikeTours: TourPackage[] = [
   {
     id: 702,
     title: "NE India Solo Bike Circuit — Meghalaya",
-    description: "A 6-day Royal Enfield ride through Meghalaya, planned around one rider. Your quote lists the motorcycle, riding gear and any back-up vehicle before you pay.",
+    description: "A 6-day Royal Enfield ride through Meghalaya, planned around one rider. The price covers the motorcycle and your stays; riding gear and a back-up vehicle can be added.",
     duration: "6 Days",
     difficulty: "Challenging",
-    price: "₹28,999",
+    plan: 'meghalaya-bike',
+    price: fromPrice('meghalaya-bike'),
+    roomPrice: roomPrice('meghalaya-bike'),
+    dormWhere: 'Shillong',
+    fixedPrice: true,
+    groupSize: 'Price per rider',
+    inclusions: northeastInclusions('Meghalaya bike'),
+    exclusions: northeastExclusions('Meghalaya bike'),
     image: bumlaPassBikeExpeditionImg,
     rating: 4.7,
     category: "adventure",
     location: "Meghalaya",
     highlights: ["Royal Enfield through the Khasi Hills", "Route planned day by day", "Back-up vehicle on request", "Scenic highway stops", "Evenings by the bonfire in New Shillong"],
     bestSeason: "Oct-Mar",
-    groupSize: "Solo / Small Group"
   },
   {
     id: 703,
     title: "Arunachal Bike Expedition — Solo Friendly",
-    description: "A motorcycle journey through Arunachal over Sela Pass to Tawang and Bumla Pass, planned for solo riders. Your quote lists the motorcycle, riding gear and any back-up vehicle before you pay.",
+    description: "A motorcycle journey through Arunachal over Sela Pass to Tawang and Bumla Pass, planned for solo riders. The price covers the motorcycle and your stays; riding gear and a back-up vehicle can be added.",
     duration: "8 Days",
     difficulty: "Challenging",
-    price: "₹45,899",
+    plan: 'arunachal-bike',
+    price: fromPrice('arunachal-bike'),
+    roomPrice: roomPrice('arunachal-bike'),
+    dormWhere: '',
+    fixedPrice: true,
+    groupSize: 'Price per rider',
+    inclusions: northeastInclusions('Arunachal bike'),
+    exclusions: northeastExclusions('Arunachal bike'),
     image: "/__l5e/assets-v1/d38fd978-2e2b-4f92-bd70-3e1dcc6f44c8/xtsyvoyage-bumla-pass-bike-expedition.jpeg",
     rating: 4.7,
     category: "adventure",
     location: "Arunachal Pradesh",
     highlights: ["Sela Pass 13,700 ft Crossing", "Tawang Monastery Visit", "Bumla Pass Border Ride", "Back-up vehicle on request", "Route planned for solo riders", "Royal Enfield roads"],
     bestSeason: "Apr-Oct",
-    groupSize: "Solo / Small Group"
   },
   {
     id: 704,
     title: "Solo Female Traveller — NE Cultural Trail",
-    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (mixed dorm or a private room) and stays from XTSY's accommodation network further out, a woman guide wherever one can be arranged, and the XTSY desk on WhatsApp 24/7.",
+    description: "A 5-day cultural trip planned for one woman travelling alone: nights at XTSY Travellers Hostel in New Shillong (mixed dorm or a private room) and stays from XTSY's accommodation network further out, a self-drive Royal Enfield for the route, a woman guide on request where one can be arranged, and the XTSY desk on WhatsApp 24/7.",
     duration: "5 Days",
     difficulty: "Easy",
-    price: "₹22,899",
+    plan: 'solo-5d',
+    price: fromPrice('solo-5d'),
+    roomPrice: roomPrice('solo-5d'),
+    fixedPrice: true,
     image: "/__l5e/assets-v1/b9108ec6-9694-454d-a8b0-1a63e16f8520/xtsyvoyage-arunachal-winter-cultural-festival.jpeg",
     rating: 4.7,
     category: "cultural",
     location: "Northeast India",
-    highlights: ["Dorm Bed or Private Room at XTSY", "Stays from XTSY's Accommodation Network", "Woman Guide Where Available", "Cultural Workshop Access", "24/7 WhatsApp Support", "Bonfire Evenings with Other Travellers"],
+    highlights: ["Dorm Bed or Private Room at XTSY", "Stays from XTSY's Accommodation Network", "Woman Guide on Request", "Cultural Workshop Access", "24/7 WhatsApp Support", "Bonfire Evenings with Other Travellers"],
     bestSeason: "Oct-Mar",
-    groupSize: "Solo Female (1 person)",
+    groupSize: SOLO_LABEL,
     ownTransport: true,
-    inclusions: [
-      "Nights at XTSY Travellers Hostel, New Shillong Township: dorm bed or private room",
-      "Nights further out in stays from XTSY's accommodation network",
-      "A woman guide where one can be arranged",
-      "The XTSY desk on WhatsApp 24/7 through the trip",
-    ],
-    exclusions: [
-      "Transport: shared taxis, self-drive or a private cab, whichever you choose",
-      "Flights or trains to and from Guwahati",
-      "Meals, entry tickets and personal expenses",
-    ]
+    inclusions: SOLO_INCLUSIONS,
+    exclusions: SOLO_EXCLUSIONS
   },
 ];
 

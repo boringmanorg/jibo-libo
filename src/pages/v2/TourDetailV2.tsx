@@ -2,8 +2,9 @@ import { PhotoRow } from '@/components/v2/PhotoRow';
 import { tm } from '@/lib/tm';
 import { tourCoverKey } from '@/data/tourCover';
 import { photoFile } from '@/data/photoLibrary';
+import { TripPriceTable } from '@/components/v2/TripPriceTable';
 import { WaAnchor } from '@/components/WaAnchor';
-import { defaultExclusions, defaultInclusions, faqsFor } from '@/data/tourFaqs';
+import { defaultExclusions, defaultInclusions, faqsFor, planOf } from '@/data/tourFaqs';
 /**
  * /tours/$slug — tour package detail (redesign). Same data, schema, booking
  * modal and permit advisory as before; only the presentation changed.
@@ -97,16 +98,28 @@ export default function TourDetailV2() {
     mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 
-  // The second price: dorm beds for groups of 4, or Experience by XTSY for couples.
+  const plan = planOf(tour);
+  const where = tour.dormWhere === '' ? '' : ` in ${tour.dormWhere ?? 'Shillong'}`;
+  // The second price: private rooms instead of dorm beds, or Experience by XTSY for couples.
   const alt = tour.suitePrice
     ? tour.suiteOption
       ? { price: tour.suitePrice, short: `with ${tour.suiteOption.name}`, label: `With ${tour.suiteOption.name}`, base: `${tour.suiteOption.standard}, 2 guests` }
       : { price: tour.suitePrice, short: 'with Experience by XTSY', label: 'With Experience by XTSY in Shillong', base: 'Private rooms, 2 guests' }
-    : tour.dormPrice
-      ? { price: tour.dormPrice, short: 'with dorm beds', label: `With dorm beds in ${tour.dormWhere ?? 'Shillong'}`, base: 'Private rooms, 4 guests' }
+    : tour.roomPrice && tour.roomPrice !== tour.price
+      ? { price: tour.roomPrice, short: 'with private rooms', label: 'With private rooms', base: plan?.basis === 1 ? `Dorm bed${where}, self-drive, 1 guest` : `Dorm beds${where}, private cab, 4 guests` }
       : undefined;
   const mealsLine = tour.mealsNote ? tour.mealsNote : 'Not included; add on request';
-  const answerBlock = `${tour.title} is ${/^(8|11|18)\b/.test(tour.duration) ? "an" : "a"} ${tour.duration} ${tour.category} tour in ${tour.location} ${onRequest ? 'priced on request (quoted for your dates and group)' : alt ? `priced at ${displayPrice} per person with private rooms, or ${alt.price} ${tour.suiteOption ? `${alt.short} (2 guests` : tour.suitePrice ? 'with Experience by XTSY on the Shillong nights (2 guests' : `with dorm beds on the ${tour.dormWhere ?? 'Shillong'} nights (minimum 4 guests`}, ${tour.mealsNote ? `meals: ${tour.mealsNote[0].toLowerCase()}${tour.mealsNote.slice(1)}` : 'meals extra'})` : mealsExtra(tour.exclusions) ? `priced at ${displayPrice} per person for 4 guests (the minimum), meals extra` : `priced from ${displayPrice} per person`}. It is rated ${tour.difficulty} difficulty, runs best in ${tour.bestSeason}${tour.groupSize ? `, with group sizes of ${tour.groupSize}` : ''}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
+  const meals = tour.mealsNote ? `meals: ${tour.mealsNote[0].toLowerCase()}${tour.mealsNote.slice(1)}` : 'meals extra';
+  const priced = onRequest
+    ? 'priced on request (quoted for your dates and group)'
+    : tour.suiteOption && alt
+      ? `priced at ${displayPrice} per person with private rooms, or ${alt.price} ${alt.short} (2 guests, ${meals})`
+      : tour.suitePrice && alt
+        ? `priced at ${displayPrice} per person with a private room and a private cab, or ${alt.price} with Experience by XTSY on the Shillong nights (2 guests, ${meals})`
+        : plan
+          ? `priced at ${displayPrice} per person for ${plan.basis === 1 ? `1 guest on a self-drive Royal Enfield` : '4 guests with a private cab'}${alt ? ` and ${plan.basis === 1 ? 'a dorm bed' : 'dorm beds'}${where}, or ${alt.price} with private rooms` : ''} (${meals})`
+          : `priced from ${displayPrice} per person`;
+  const answerBlock = `${tour.title} is ${/^(8|11|18)\b/.test(tour.duration) ? 'an' : 'a'} ${tour.duration} ${tour.category} tour in ${tour.location} ${priced}. ${plan ? 'The price changes with your party size, room type and transport. ' : ''}It is rated ${tour.difficulty} difficulty and runs best in ${tour.bestSeason}. ${onRequest ? 'Hotels, vehicles and guides are included, with XTSY as your single point of contact.' : 'Booked direct with XTSY, with stays and transport arranged by the desk; see Inclusions for what this tour covers.'}`;
   const quickFacts = [
     { label: onRequest ? 'Price' : 'Price (per person)', value: onRequest ? 'On request' : displayPrice },
     ...(alt ? [{ label: alt.label, value: alt.price }] : []),
@@ -189,6 +202,8 @@ export default function TourDetailV2() {
                 ))}
               </dl>
             </section>
+
+            {plan && <TripPriceTable plan={plan} />}
 
             <TourPermitAdvisory location={tour.location} title={tour.title} />
 
@@ -281,7 +296,7 @@ export default function TourDetailV2() {
                 </>
               ) : (
                 <>
-                  <span className="text-[13px] font-bold text-xt-fog">Starting from</span>
+                  <span className="text-[13px] font-bold text-xt-fog">{plan ? (plan.basis === 1 ? 'For 1 guest' : 'For 4 guests') : tour.suitePrice ? 'For 2 guests' : 'Starting from'}</span>
                   <span className="font-display text-[52px] leading-none">{displayPrice}<span className="ml-1 font-sans text-[14px] font-semibold text-xt-fog">/person</span></span>
                   {alt && <span className="text-[14px] text-xt-fog">{alt.base}. {alt.label}: <strong className="text-xt-paper">{alt.price}</strong>. {tour.mealsNote ? `${tour.mealsNote}.` : 'Meals on request.'}</span>}
                 </>

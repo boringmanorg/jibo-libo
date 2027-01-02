@@ -6,8 +6,9 @@
 import type { TourPackage } from './travelData';
 import { hasDriver } from './drivingHours';
 import { RATES, rupees } from './meghalayaRates';
-import { SOUTH_RATES } from './southRates';
-import { BIKE_FROM, CAR_FROM, SCOOTY_RATE } from './rentalFleet';
+import { SOUTH_RATES, southTripById } from './southRates';
+import { CAR_FROM } from './rentalFleet';
+import { priceFaqs, TRIPS, type TripId, type TripPlan } from './tripPricing';
 
 const PERMITS: Record<string, string> = {
   'Arunachal Pradesh': 'Yes. Indian nationals need an Arunachal Inner Line Permit (ILP); foreign nationals need a Protected Area Permit. The XTSY desk helps with the paperwork once you book.',
@@ -46,7 +47,7 @@ export function tourFaqs(tour: TourPackage, pickupDrop?: string): { q: string; a
   const name = tour.title;
   const faqs: { q: string; a: string }[] = [];
   const perPerson = /\d/.test(tour.price) ? `${tour.price} per person` : 'quoted on request';
-  faqs.push({ q: `How much does the ${name} cost?`, a: `${perPerson[0].toUpperCase()}${perPerson.slice(1)}${tour.groupSize ? ` (${tour.groupSize})` : ''}, for ${tour.duration.toLowerCase()}. The desk confirms the final quote for your dates on WhatsApp before you pay.` });
+  faqs.push({ q: `How much does the ${name} cost?`, a: `${perPerson[0].toUpperCase()}${perPerson.slice(1)}${tour.groupSize ? ` (${tour.groupSize})` : ''}${tour.roomPrice && tour.roomPrice !== tour.price ? ` with dorm beds, or ${tour.roomPrice} with private rooms` : ''}, for ${tour.duration.toLowerCase()}. The desk confirms the final quote for your dates on WhatsApp before you pay.` });
   faqs.push({ q: `What is included in the ${name}?`, a: tour.inclusions?.length ? `${tour.inclusions.join('; ')}.` : `${defaultInclusions(tour).join('; ')}. Lunch, dinner, entry tickets and permits are extra unless listed.` });
   faqs.push({ q: `Where does the ${name} start?`, a: pickupDrop ? `Pickup and drop are at ${pickupDrop}.` : ABROAD[tour.location] ? `It starts and ends in ${ABROAD[tour.location]}. Travel from India to ${ABROAD[tour.location]} is not included; the desk can help you plan it.` : 'Most XTSY tours start and end in Guwahati (airport or railway station) or at XTSY Travellers Hostel in New Shillong; the desk sets the pickup point with you.' });
   faqs.push({ q: `When is the best time for the ${name}?`, a: `${tour.bestSeason}. ${ABROAD[tour.location] ? 'Mountain weather' : 'Weather in the Northeast'} changes fast, so the desk checks road and weather conditions before you travel.` });
@@ -56,24 +57,19 @@ export function tourFaqs(tour: TourPackage, pickupDrop?: string): { q: string; a
   return faqs;
 }
 
-const SELF_DRIVE = `a self-drive car from ${rupees(CAR_FROM)} a day or a Royal Enfield from ${rupees(BIKE_FROM)} a day, subject to availability and a valid licence`;
+/** The calculator plan behind a tour, if it has one. */
+export const planOf = (tour: Pick<TourPackage, 'plan'>): TripPlan | undefined =>
+  !tour.plan ? undefined : tour.plan.startsWith('south-') ? southTripById(Number(tour.plan.slice(6))) : TRIPS[tour.plan as TripId];
 
-/** Guests choose how they travel; the private cab is charged only when they want it (owner, 2 Jan 2027). */
-export function transportFaq(tour: TourPackage): { q: string; a: string } | null {
-  if (ABROAD[tour.location] || !hasDriver(tour.title)) return null;
-  if (tour.ownTransport) {
-    const days = parseInt(tour.duration, 10);
-    return { q: 'Is transport included?', a: `No, you choose how you travel and pay for it separately: shared taxis, ${SELF_DRIVE}, a scooty in Shillong at ${rupees(SCOOTY_RATE.day)} a day, or a private cab with driver at ${rupees(RATES.cabPerDay)} a day (${rupees(days * RATES.cabPerDay)} for ${days} days).` };
-  }
-  const q = 'Can I drive myself instead of taking the private cab?';
-  if (!/\d/.test(tour.price)) return { q, a: `Yes. Tell the desk and your quote leaves the cab out. XTSY Rentals can arrange ${SELF_DRIVE}.` };
-  if (tour.location === 'Kerala' || tour.location === 'Tamil Nadu') return { q, a: `Yes. The price includes a private cab at ${rupees(SOUTH_RATES.cabPerDay)} a day. If you travel in your own or a rented vehicle, tell the desk and the cab fare comes off your quote.` };
-  const rate = tour.location === 'Meghalaya' || tour.location === 'Northeast India' ? ` of ${rupees(RATES.cabPerDay)} a day` : '';
-  return { q, a: `Yes. The price includes a private cab. If you would rather drive, tell the desk: the cab fare${rate} comes off your quote, and XTSY Rentals can arrange ${SELF_DRIVE}. You pay only for the vehicle you choose.` };
-}
+/** Couple trips have one price; the cab still comes off if the couple would rather drive (owner, 2 Jan 2027). */
+const coupleTransport = (tour: TourPackage) => {
+  const south = tour.location === 'Kerala';
+  return { q: 'Can I drive myself instead of taking the private cab?', a: `Yes. The price includes a private cab at ${rupees(south ? SOUTH_RATES.cabPerDay : RATES.cabPerDay)} a day. If you would rather drive, tell the desk and the cab fare comes off your quote.${south ? '' : ` XTSY Rentals has self-drive cars from ${rupees(CAR_FROM)} a day, subject to availability and a valid licence.`}` };
+};
 
 /** The questions on a tour page and in its structured data. */
 export function faqsFor(tour: TourPackage, pickupDrop?: string): { q: string; a: string }[] {
-  const transport = transportFaq(tour);
-  return [...(tour.faqs ?? tourFaqs(tour, pickupDrop)), ...(transport ? [transport] : [])];
+  const plan = planOf(tour);
+  const own = tour.faqs ?? tourFaqs(tour, pickupDrop);
+  return [...own, ...(plan ? priceFaqs(plan) : tour.suitePrice ? [coupleTransport(tour)] : [])];
 }

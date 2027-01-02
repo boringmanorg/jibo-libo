@@ -45,7 +45,7 @@ export const tourItineraries: Record<number, ItineraryDay[]> = {
     },
     {
       day: "Day 2",
-      title: "Shillong with your local buddy",
+      title: "Shillong at your own pace",
       route: "Shillong",
       activities: [
         "Ward's Lake and Police Bazar in central Shillong",

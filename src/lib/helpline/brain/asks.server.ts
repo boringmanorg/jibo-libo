@@ -145,7 +145,7 @@ export const ASKS: Ask[] = [
   { when: /\battendants?\b|\bstay with (the )?patient\b/, not: /\bvisa\b/, at: [MEDICAL, /^Where to stay/] },
 
   // ---- Tours in general
-  { when: /\bsolo\b.*\bjoin\b|\bjoin\b.*\b(group|solo|tour|trip)\b|\bgroup (tour|departure)\b/, say: 'XTSY tours are private, so there is no group departure to join. Most prices are for at least 4 guests, or 2 for couple trips. If you are travelling alone, the Help desk can suggest a plan and a price.', desk: true, link: { label: 'See the tours', to: '/tours' } },
+  { when: /\bsolo\b.*\bjoin\b|\bjoin\b.*\b(group|solo|tour|trip)\b|\bgroup (tour|departure)\b/, say: 'XTSY tours are private, so there is no group departure to join. You can travel alone: the solo price has a dorm bed and a self-drive Royal Enfield, and you can switch to a car, a private cab or a private room.', desk: true, link: { label: 'See the tours', to: '/tours' } },
   { when: /\bemi\b|\binstal?ments?\b|\bpay later\b/, say: notYet('an instalment option'), desk: true },
   { when: /\badvance\b.*\btours?\b|\btours?\b.*\badvance\b/, say: 'The Help desk tells you the advance when it confirms your tour. Tours are non-refundable once confirmed.', desk: true },
   { when: /\bcustomi[sz]\w*|\bchange the (plan|itinerary)\b|\bown (plan|itinerary)\b/, at: ['/about/faq', /customise a trip/], desk: true },
@@ -155,7 +155,7 @@ export const ASKS: Ask[] = [
   { when: /\b(school|college|student|corporate|office|team)\b.*\b(trips?|tours?|outing|retreat|picnic)\b/, say: 'XTSY plans private trips for schools, colleges and company teams. Send the Help desk your dates, number of people and the places you want, and the team will send a price.', desk: true, link: { label: 'Group bookings', to: '/stays/group-bookings-meghalaya' } },
   { when: /\b(senior citizen|elderly|old (people|parents|age)|grandparents)\b/, not: /\broot bridge|\btrek|\bnongriat/, say: 'Yes, trips are private, so the pace, walks and stays can be planned around older travellers. In Meghalaya, the root bridge at Riwai is an easy 10 to 15 minute walk, while the Nongriat bridge has about 3,500 steps each way.', desk: true },
   { when: /\btours?\b.*\b(tomorrow|today)\b|\btour starting\b/, say: 'XTSY tours are private and start on the date you choose, if a car and rooms are free. For a start this soon, please message the Help desk now.', desk: true },
-  { when: /\b(girls|women)\b.*\btrip\b|\ball women\b/, say: 'XTSY plans private trips for groups of women, staying at the hostel in Shillong. The women-only dorm is currently sold out. Most tour prices are for at least 4 guests.', desk: true, link: { label: 'For women travellers', to: '/stays/female-travellers' }, next: ['Women-only dorm price', 'Meghalaya tours for 4 people'] },
+  { when: /\b(girls|women)\b.*\btrip\b|\ball women\b/, say: 'XTSY plans private trips for groups of women, staying at the hostel in Shillong. The women-only dorm is currently sold out. Tour prices are shown for 1 to 6 guests; for 7 or more, ask the desk for a quote.', desk: true, link: { label: 'For women travellers', to: '/stays/female-travellers' }, next: ['Women-only dorm price', 'Meghalaya tours for 4 people'] },
 
   // ---- Reaching Shillong
   { when: /\b(train|railway)\b.*\bshillong\b|\bshillong\b.*\b(train|railway)\b|\bnearest (railway|train)\b/, at: [REACH, /nearest railway station/] },

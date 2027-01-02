@@ -18,6 +18,9 @@ import { useApp } from "@/contexts/AppContext";
 import { createTourEnquiry } from "@/services/tourBookingService";
 import { toast } from "sonner";
 import { mealsExtra } from "@/data/meghalayaRates";
+import type { TourPackage as FullTourPackage } from "@/data/travelData";
+import { planOf } from "@/data/tourFaqs";
+import { basicDrive, driveLabel, driveOptions, hasDorm, MAX_PRICED, quote, type Drive, type Stay } from "@/data/tripPricing";
 
 interface TourPackage {
   id: number;
@@ -34,8 +37,8 @@ interface TourPackage {
   location: string;
   groupSize?: string;
   exclusions?: string[];
-  /** Price per person with dorm beds on the Shillong nights. */
-  dormPrice?: string;
+  plan?: FullTourPackage['plan'];
+  roomPrice?: string;
   dormWhere?: string;
   /** Couple trips: price per person with Experience by XTSY on the Shillong nights. */
   suitePrice?: string;
@@ -58,8 +61,6 @@ const GROUP_CONFIG: Record<GroupType, { label: string; discount: number; min: nu
   group6: { label: "Group of 6", discount: 0.15, min: 5, max: 6 },
 };
 
-/** One 5-seater car: 4 guests and the driver. */
-const MIN_FOUR = { label: '4 guests', discount: 0, min: 4, max: 4 };
 /** Trips priced for one couple in one car. */
 const FOR_TWO = { label: '2 guests', discount: 0, min: 2, max: 2 };
 
@@ -74,6 +75,10 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
   const [groupType, setGroupType] = useState<GroupType>("solo");
   const [partySize, setTravellers] = useState(1);
   const [stay, setStay] = useState<'room' | 'alt'>('room');
+  // Trips with a plan in the price calculator: party size, room type and transport set the price.
+  const [party, setParty] = useState<number>();
+  const [planStay, setPlanStay] = useState<Stay>('dorm');
+  const [drive, setDrive] = useState<Drive>();
   const [preferredDate, setPreferredDate] = useState<Date>();
 
   // Step 2 state
@@ -87,6 +92,9 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
     setStep(1);
     setGroupType("solo");
     setTravellers(1);
+    setParty(undefined);
+    setPlanStay('dorm');
+    setDrive(undefined);
     setPreferredDate(undefined);
     setGuestName("");
     setEmail("");
@@ -104,20 +112,24 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
 
   if (!tourPackage) return null;
 
-  // Packages priced for a 4-guest minimum: no group discount, no booking for fewer, larger parties are quoted.
-  const minFour = /^min 4/i.test(tourPackage.groupSize ?? '');
+  const plan = planOf(tourPackage);
+  const guests = party ?? plan?.basis ?? 1;
+  const driveChosen: Drive | undefined = plan && (drive && driveOptions(plan, guests).includes(drive) ? drive : basicDrive(plan, guests));
+  const planQuote = plan && quote(plan, guests, planStay, driveChosen);
   const forTwo = Boolean(tourPackage.suitePrice);
-  const fixedParty = minFour || forTwo;
-  const altPrice = tourPackage.suitePrice ?? tourPackage.dormPrice;
+  const fixedParty = Boolean(plan) || forTwo;
+  const altPrice = tourPackage.suitePrice;
   const roomLabel = tourPackage.suiteOption?.standard ?? 'Private rooms';
-  const altLabel = tourPackage.suiteOption ? 'Top houseboat type' : forTwo ? 'Experience by XTSY' : 'Dorm beds';
-  const nightsLabel = tourPackage.suiteOption?.nights ?? `${tourPackage.dormWhere ?? 'Shillong'} nights`;
+  const altLabel = tourPackage.suiteOption ? 'Top houseboat type' : 'Experience by XTSY';
+  const nightsLabel = tourPackage.suiteOption?.nights ?? 'Shillong nights';
   const altChosen = Boolean(altPrice) && stay === 'alt';
   const basePrice = parseInt((altChosen ? altPrice! : tourPackage.price).replace(/[^\d]/g, ''));
-  const config = forTwo ? FOR_TWO : minFour ? MIN_FOUR : GROUP_CONFIG[groupType];
-  const perPersonPrice = Math.round(basePrice * (1 - config.discount));
-  const travellers = forTwo ? 2 : minFour ? 4 : partySize;
-  const totalAmount = perPersonPrice * travellers;
+  const config = forTwo || plan ? FOR_TWO : GROUP_CONFIG[groupType];
+  const perPersonPrice = planQuote ? planQuote.perPerson : Math.round(basePrice * (1 - config.discount));
+  const travellers = plan ? guests : forTwo ? 2 : partySize;
+  const totalAmount = planQuote ? planQuote.total : perPersonPrice * travellers;
+  const choice = (on: boolean) => cn("px-3 py-2.5 rounded-lg border text-sm font-medium transition-all text-left", on ? "border-primary bg-primary/10 text-primary" : "border-border bg-card text-muted-foreground hover:border-primary/40");
+  const quoteLink = `https://wa.me/918837317070?text=${encodeURIComponent(`Hi XTSY! We are ${MAX_PRICED + 1} or more guests for ${tourPackage.title}. Please send a quote. Guests: … Dates: …`)}`;
 
   const handleGroupChange = (type: GroupType) => {
     setGroupType(type);
@@ -174,6 +186,8 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
         `Preferred date: ${format(preferredDate, 'dd MMM yyyy')}`,
         `Travellers: ${travellers}${fixedParty ? '' : ` (${groupType})`}`,
         altPrice ? `${nightsLabel}: ${altChosen ? altLabel : roomLabel.toLowerCase()}` : '',
+        plan && hasDorm(plan) ? `Stay: ${planStay === 'dorm' ? 'dorm beds' : 'private rooms'}` : '',
+        plan && driveChosen ? `Transport: ${driveLabel(driveChosen, guests)}` : '',
         mealsExtra(tourPackage.exclusions) ? `Meals: ${tourPackage.mealsNote ?? 'not included'}` : '',
         `Per person: Rs ${perPersonPrice.toLocaleString('en-IN')}`,
         `Total: Rs ${totalAmount.toLocaleString('en-IN')}`,
@@ -245,8 +259,45 @@ const TourBookingModal: React.FC<TourBookingModalProps> = ({ isOpen, onClose, to
                 </div>
               </div>
 
-              {minFour && (
-                <p className="text-sm text-muted-foreground">Priced for 4 guests, the minimum for this tour. For 5 or more, message the desk for a quote. {mealsExtra(tourPackage.exclusions) ? 'Meals can be added on request.' : ''}</p>
+              {plan && (
+                <>
+                  <div className="space-y-2">
+                    <Label className="text-sm font-semibold text-foreground">{plan.bikeTrip ? 'Riders' : 'Guests'}</Label>
+                    <div className="grid grid-cols-6 gap-2">
+                      {Array.from({ length: plan.bikeTrip ? 2 : MAX_PRICED }, (_, i) => i + 1).map((n) => (
+                        <button key={n} type="button" aria-pressed={guests === n} aria-label={`${n} guest${n > 1 ? 's' : ''}`} onClick={() => setParty(n)} className={cn(choice(guests === n), 'text-center')}>{n}</button>
+                      ))}
+                    </div>
+                    <p className="text-xs text-muted-foreground">{plan.bikeTrip ? '3' : MAX_PRICED + 1} or more? <a href={quoteLink} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary underline">Contact us directly for a quote</a>.</p>
+                  </div>
+                  {hasDorm(plan) && (
+                    <div className="space-y-2">
+                      <Label className="text-sm font-semibold text-foreground">Stay</Label>
+                      <div className="grid grid-cols-2 gap-2">
+                        {([['dorm', 'Dorm beds'], ['room', 'Private rooms']] as const).map(([key, label]) => (
+                          <button key={key} type="button" aria-pressed={planStay === key} onClick={() => setPlanStay(key)} className={choice(planStay === key)}>
+                            <span className="block">{label}</span>
+                            <span className="text-xs">{formatPrice(quote(plan, guests, key, driveChosen).perPerson)} per person</span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  {driveOptions(plan, guests).length > 1 && (
+                    <div className="space-y-2">
+                      <Label className="text-sm font-semibold text-foreground">Transport</Label>
+                      <div className="grid grid-cols-2 gap-2">
+                        {driveOptions(plan, guests).map((d) => (
+                          <button key={d} type="button" aria-pressed={driveChosen === d} onClick={() => setDrive(d)} className={choice(driveChosen === d)}>
+                            <span className="block">{driveLabel(d, guests)}</span>
+                            <span className="text-xs">{formatPrice(quote(plan, guests, planStay, d).perPerson)} per person</span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  <p className="text-xs text-muted-foreground">{driveChosen === 'bike' || driveChosen === 'car' ? 'Self-drive: fuel, tolls and any security deposit are extra.' : ''} {mealsExtra(tourPackage.exclusions) ? 'Meals can be added on request.' : ''}</p>
+                </>
               )}
               {forTwo && (
                 <p className="text-sm text-muted-foreground">Priced for two guests with a private car. Meals can be added on request.</p>

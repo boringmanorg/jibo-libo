@@ -23,15 +23,15 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
   });
 
   it('prices each package on the nights its itinerary really has', () => {
-    const priced = SIGNATURE_PACKAGES.filter((p) => p.dormPricePerPerson && p.region === 'Meghalaya');
+    const priced = SIGNATURE_PACKAGES.filter((p) => p.roomPricePerPerson && p.region === 'Meghalaya');
     expect(priced.length).toBeGreaterThanOrEqual(4);
     for (const p of priced) {
       const nights = (getPackageItinerary(p.slug) ?? []).map((d) => d.overnight ?? '');
       const n = { shillong: nights.filter((x) => /shillong/i.test(x)).length, sohra: nights.filter((x) => /cherrapunj/i.test(x)).length, camp: nights.filter((x) => /shnongpdeng/i.test(x)).length };
       expect(n.shillong + n.sohra + n.camp, p.slug).toBe(p.nights);
       const shared = p.days * 4000 + n.sohra * 5200 + n.camp * 2800;
-      expect(p.pricePerPerson, p.slug).toBe((shared + n.shillong * 5200) / 4);
-      expect(p.dormPricePerPerson, p.slug).toBe((shared + n.shillong * 2200) / 4);
+      expect(p.roomPricePerPerson, p.slug).toBe((shared + n.shillong * 5200) / 4);
+      expect(p.pricePerPerson, p.slug).toBe((shared + n.shillong * 2200) / 4);
       expect(JSON.stringify(signaturePackageToTourPackage(p)), p.slug).not.toMatch(/daily breakfast/i);
     }
   });
@@ -42,9 +42,10 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
     expect(text).toContain(priceLine('5d'));
   });
 
-  it('gives no group discount on 4-guest packages in the booking form', () => {
+  it('prices planned trips in the booking form from the calculator, with no group discount', () => {
     const form = readFileSync('src/components/TourBookingModal.tsx', 'utf8');
-    expect(form).toContain("const MIN_FOUR = { label: '4 guests', discount: 0, min: 4, max: 4 }");
+    expect(form).toContain('const planQuote = plan && quote(plan, guests, planStay, driveChosen);');
+    expect(form).toContain('planQuote ? planQuote.total');
   });
 
   it('runs the waterfall tours from Shillong, without Guwahati or Dawki, staying only in Shillong or Jowai', () => {
@@ -58,8 +59,8 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
   it('includes the Khaddum guide, safari, entry and life jacket, and quotes Wari Chora on request', () => {
     const tours = getAllTours();
     const khaddum = tours.find((t) => t.title.startsWith('Khaddum'))!;
-    expect(khaddum.price).toBe('₹9,175');
-    expect(khaddum.dormPrice).toBe('₹7,675');
+    expect(khaddum.price).toBe('₹7,675');
+    expect(khaddum.roomPrice).toBe('₹9,175');
     expect(khaddum.exclusions!.join(' ')).toContain('₹375 more per person');
     expect(tours.find((t) => t.title.startsWith('Wari Chora'))!.price).not.toMatch(/\d/);
   });
@@ -80,7 +81,7 @@ describe('Meghalaya package prices (owner rates, 24 Dec 2026)', () => {
     expect(nights(tourItineraries[603])).toEqual({ shillong: 2, sohra: 2, camp: 1, guwahati: 1 });
     for (const t of getAllTours().filter((x) => /Couples only/.test(x.groupSize ?? ''))) {
       expect(t.suitePrice, t.title).toMatch(/^₹/);
-      expect(t.dormPrice, t.title).toBeUndefined();
+      expect(t.roomPrice, t.title).toBeUndefined();
     }
   });
 

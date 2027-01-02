@@ -14,7 +14,7 @@ import StayAndTourCTA from '@/components/seo/StayAndTourCTA';
 
 const plan = (id: Parameters<typeof planPrice>[0], title: string, duration: string, highlights: string[], tag: string, to?: string) => {
   const p = planPrice(id);
-  return { title, duration, highlights, tag, to, price: rupees(p.room), unit: 'per person, private rooms', dorm: rupees(p.dorm) as string | undefined, suite: undefined as string | undefined };
+  return { title, duration, highlights, tag, to, price: rupees(p.dorm), unit: 'per person for 4, dorm beds in Shillong, private cab', room: rupees(p.room) as string | undefined, suite: undefined as string | undefined };
 };
 
 const packages = [
@@ -23,7 +23,7 @@ const packages = [
   plan('6d-circuit', '6-Day Meghalaya Circuit', '6 Days / 5 Nights', ['3 nights in New Shillong', '1 night in Cherrapunji', '1 night in a riverside tent at Shnonpedeng', 'Laitlum and Mawlynnong'], 'Stay along the way', '/tours/5n-6d-meghalaya-holiday-package'),
   plan('7d', '7-Day Meghalaya with the Root Bridge Trek', '7 Days / 6 Nights', ['Double-decker root bridge trek', '3 nights in New Shillong, 2 in Cherrapunji', '1 night in a riverside tent at Shnonpedeng', 'Krang Suri Falls and Mawphlang'], 'Most complete', '/tours/6n-7d-meghalaya-tour'),
   {
-    title: 'Couple Romantic Getaway', price: rupees(couplePrice('5d').room), unit: 'per couple, private room', dorm: undefined, suite: rupees(couplePrice('5d').suite) as string | undefined, to: '/tours/meghalaya-couple-tour-package',
+    title: 'Couple Romantic Getaway', price: rupees(couplePrice('5d').room), unit: 'per couple, private room, private cab', room: undefined, suite: rupees(couplePrice('5d').suite) as string | undefined, to: '/tours/meghalaya-couple-tour-package',
     duration: '5 Days / 4 Nights',
     highlights: ['Private car for the two of you', 'All 4 nights in New Shillong', 'Dawki and Cherrapunji day trips', 'Sunset at Laitlum'],
     tag: 'For Couples',
@@ -67,7 +67,7 @@ const MeghalayaTourPackages = () => {
           </section>
 
           <h2 className="mt-12 text-2xl font-bold text-foreground">Private Meghalaya tour packages</h2>
-          <p className="mt-2 text-sm text-muted-foreground">Included: a private 5-seater car with driver, pickup and drop in Guwahati, and your stays. Not included: meals, entry tickets, boating and trek guide fees.</p>
+          <p className="mt-2 text-sm text-muted-foreground">Included: a private cab with driver (or a self-drive vehicle, if you prefer), pickup and drop in Guwahati, and your stays. Not included: meals, entry tickets, boating and trek guide fees.</p>
           <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
             {packages.map((pkg) => (
               <div key={pkg.title} className="rounded-xl border border-border p-6 hover:border-primary/30 transition-colors">
@@ -81,7 +81,7 @@ const MeghalayaTourPackages = () => {
                   <span className="flex items-center gap-1"><Calendar className="h-4 w-4" />{pkg.duration}</span>
                 </div>
                 <p className="mt-4 text-3xl font-bold text-foreground">{pkg.price}<span className="text-sm font-normal text-muted-foreground"> {pkg.unit}</span></p>
-                {pkg.dorm && <p className="mt-1 text-sm font-semibold text-foreground">{pkg.dorm} per person with dorm beds in Shillong</p>}
+                {pkg.room && <p className="mt-1 text-sm font-semibold text-foreground">{pkg.room} per person with private rooms</p>}
                 {pkg.suite && <p className="mt-1 text-sm font-semibold text-foreground">{pkg.suite} per couple with Experience by XTSY</p>}
                 <ul className="mt-4 space-y-2">
                   {pkg.highlights.map((h, i) => (

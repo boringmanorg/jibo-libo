@@ -208,7 +208,7 @@ const travelAgencyPages: SEOPageData[] = [
     'Tour Operators in Shillong', 'XTSY plans private tours from New Shillong, offering customized Meghalaya experiences. From budget backpacker tours to luxury getaways, we plan it all.',
     [
       { heading: 'Our Expertise', content: 'What makes us Shillong\'s preferred tour operator:', listItems: ['XTSY Travellers Hostel rated 4.7★ from 274 Google reviews', 'Hostel & restaurant in New Shillong Township', 'Vehicles through partner rental agencies', 'Deep local knowledge & connections', 'Competitive, transparent pricing'] },
-      { heading: 'Day Trips from Shillong', content: `Any of these by private cab with driver: ${rupees(RATES.cabPerDay)} a day for up to 4 guests, which is ${rupees(DAY_TRIP_PER_PERSON)} each for 4. Entry tickets, boating, guides and meals are extra.`, listItems: ['Cherrapunji day trip', 'Dawki and Mawlynnong', 'Laitlum Canyons', 'Shillong city tour', 'Nongjrong sunrise trip (starts before 8 AM, which may cost extra)'] },
+      { heading: 'Day Trips from Shillong', content: `Any of these by private cab with driver: ${rupees(RATES.cabPerDay)} a day for up to 4 guests, which is ${rupees(DAY_TRIP_PER_PERSON)} each for 4; a 7-seater with driver is ₹6,000 a day, ${rupees(1000)} each for 6. Entry tickets, boating, guides and meals are extra.`, listItems: ['Cherrapunji day trip', 'Dawki and Mawlynnong', 'Laitlum Canyons', 'Shillong city tour', 'Nongjrong sunrise trip (starts before 8 AM, which may cost extra)'] },
     ],
     [
       { question: 'Can you arrange last-minute tours?', answer: 'Yes! We can organize day trips with as little as 12 hours notice, subject to vehicle and guide availability.' },

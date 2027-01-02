@@ -115,7 +115,7 @@ export default function ToursV2() {
                 to={`/tours/${p.slug}`}
                 title={p.title}
                 duration={p.duration}
-                badge={p.suitePricePerPerson ? `For two · ${formatPackagePrice(p.suitePricePerPerson)} with Experience by XTSY` : p.dormPricePerPerson ? `Min ${p.minGroup} guests · dorm ${formatPackagePrice(p.dormPricePerPerson)}` : p.minGroup ? `Min ${p.minGroup} guests` : p.region}
+                badge={p.suitePricePerPerson ? `For two · ${formatPackagePrice(p.suitePricePerPerson)} with Experience by XTSY` : p.roomPricePerPerson ? `4 guests, dorm beds · private rooms ${formatPackagePrice(p.roomPricePerPerson)}` : p.region}
                 text={p.shortDescription}
                 price={formatPackagePrice(p.pricePerPerson)}
                 photo={tourCoverKey({ id: p.slug, title: p.title, location: p.region }, p.slug)}
