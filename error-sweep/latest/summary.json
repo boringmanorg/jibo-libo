@@ -1,0 +1,24 @@
+{
+ "checkedAt": "2027-01-02T06:04:50.003Z",
+ "site": "https://xtsy.one",
+ "pages": 516,
+ "sitemapPages": 501,
+ "appRoutes": 14,
+ "statusCounts": {
+  "200": 515,
+  "404": 1
+ },
+ "pagesWithHigh": 513,
+ "pagesWithMedium": 0,
+ "pagesClean": 3,
+ "distinctErrors": 17,
+ "byKind": {
+  "Broken image": 13,
+  "JavaScript exception": 1,
+  "Hydration": 1,
+  "SEO": 1,
+  "Link redirect": 1
+ },
+ "internalLinksChecked": 7,
+ "brokenInternalLinks": 0
+}
