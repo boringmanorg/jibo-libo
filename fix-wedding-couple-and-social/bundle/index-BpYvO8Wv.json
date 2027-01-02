@@ -1,9 +1,9 @@
 {
   "results": [
     {
-      "bundleName": ".output/public/assets/index-CcCQRwGD.js",
-      "totalBytes": 423715,
-      "mappedBytes": 405194,
+      "bundleName": ".output/public/assets/index-BpYvO8Wv.js",
+      "totalBytes": 423728,
+      "mappedBytes": 405207,
       "unmappedBytes": 18431,
       "eolBytes": 90,
       "sourceMapCommentBytes": 0,
@@ -108,7 +108,7 @@
           "size": 181
         },
         "[no source]": {
-          "size": 14442
+          "size": 14445
         },
         "../../../node_modules/@tanstack/react-router/dist/esm/utils.js": {
           "size": 30
@@ -447,7 +447,7 @@
           "size": 3231
         },
         "../../../src/lib/guidePath.ts": {
-          "size": 330
+          "size": 340
         },
         "../../../src/routes/(guides)/guides/index.tsx": {
           "size": 1038

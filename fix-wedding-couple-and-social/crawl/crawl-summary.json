@@ -1,9 +1,9 @@
 {
  "site": "http://localhost:4174",
- "crawled": 510,
+ "crawled": 509,
  "ok": 508,
  "sitemapUrls": 501,
- "broken": 1,
+ "broken": 0,
  "internalRedirects": 1,
  "orphans": 0,
  "depthHistogram": {
@@ -14,12 +14,8 @@
  },
  "deepPages": [],
  "unreachableFromHome": 0,
- "legacyDesignPages": [
-  "/stays/hostel-booking"
- ],
- "h1Problems": [
-  "0 /stays/hostel-booking"
- ],
+ "legacyDesignPages": [],
+ "h1Problems": [],
  "duplicateTitles": [
   {
    "value": "meghalaya, northeast india & beyond tour packages | xtsy",
@@ -79,24 +75,14 @@
   "/about/privacy-policy",
   "/about/terms-of-service"
  ],
- "brokenList": [
-  {
-   "url": "/guides/gallery",
-   "status": 404,
-   "from": [
-    "/guides"
-   ],
-   "fromCount": 1
-  }
- ],
+ "brokenList": [],
  "redirectList": [
   {
    "url": "/destinations/manipur/loktak",
    "to": "/tours",
-   "fromCount": 2,
+   "fromCount": 1,
    "from": [
-    "/destinations/manipur",
-    "/destinations"
+    "/destinations/manipur"
    ]
   }
  ],
