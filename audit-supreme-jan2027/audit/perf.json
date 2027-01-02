@@ -2,11 +2,11 @@
  {
   "route": "/",
   "status": 200,
-  "wallMs": 9457,
-  "ttfb": 157,
-  "fcp": 592,
+  "wallMs": 9578,
+  "ttfb": 156,
+  "fcp": 568,
   "lcp": {
-   "t": 924,
+   "t": 904,
    "size": 85410,
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -15,7 +15,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 592,
+    "t": 568,
     "size": 46410,
     "url": "",
     "tag": "H1",
@@ -23,7 +23,7 @@
     "text": "XTSY™ Travellers Hostel"
    },
    {
-    "t": 924,
+    "t": 904,
     "size": 85410,
     "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -62,7 +62,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CHArrAhV.js",
+    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
     "type": "script",
     "bytes": 443517,
     "kb": 433
@@ -98,7 +98,7 @@
     "kb": 79
    },
    {
-    "url": "http://localhost:4174/assets/routes-DQ0RkWoJ.js",
+    "url": "http://localhost:4174/assets/routes-D86cBmfw.js",
     "type": "script",
     "bytes": 47345,
     "kb": 46
@@ -138,11 +138,11 @@
  {
   "route": "/best-hostel-in-shillong",
   "status": 200,
-  "wallMs": 9317,
-  "ttfb": 315,
-  "fcp": 708,
+  "wallMs": 9253,
+  "ttfb": 307,
+  "fcp": 644,
   "lcp": {
-   "t": 708,
+   "t": 644,
    "size": 90252,
    "url": "",
    "tag": "P",
@@ -151,7 +151,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 708,
+    "t": 644,
     "size": 90252,
     "url": "",
     "tag": "P",
@@ -186,7 +186,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CHArrAhV.js",
+    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
     "type": "script",
     "bytes": 443517,
     "kb": 433
@@ -216,7 +216,7 @@
     "kb": 171
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-CIW52PNk.js",
+    "url": "http://localhost:4174/assets/HomeReviews-CDDWcjEQ.js",
     "type": "script",
     "bytes": 161423,
     "kb": 158
@@ -262,11 +262,11 @@
  {
   "route": "/cheap-hostels-shillong",
   "status": 200,
-  "wallMs": 9350,
+  "wallMs": 9333,
   "ttfb": 307,
-  "fcp": 652,
+  "fcp": 640,
   "lcp": {
-   "t": 652,
+   "t": 640,
    "size": 58206,
    "url": "",
    "tag": "P",
@@ -275,7 +275,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 652,
+    "t": 640,
     "size": 58206,
     "url": "",
     "tag": "P",
@@ -310,7 +310,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CHArrAhV.js",
+    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
     "type": "script",
     "bytes": 443517,
     "kb": 433
@@ -340,7 +340,7 @@
     "kb": 171
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-CIW52PNk.js",
+    "url": "http://localhost:4174/assets/HomeReviews-CDDWcjEQ.js",
     "type": "script",
     "bytes": 161423,
     "kb": 158
@@ -386,11 +386,11 @@
  {
   "route": "/shillong-dormitory",
   "status": 200,
-  "wallMs": 9255,
-  "ttfb": 308,
-  "fcp": 628,
+  "wallMs": 9265,
+  "ttfb": 306,
+  "fcp": 612,
   "lcp": {
-   "t": 628,
+   "t": 612,
    "size": 92364,
    "url": "",
    "tag": "P",
@@ -399,7 +399,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 628,
+    "t": 612,
     "size": 92364,
     "url": "",
     "tag": "P",
@@ -438,7 +438,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CHArrAhV.js",
+    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
     "type": "script",
     "bytes": 443517,
     "kb": 433
@@ -514,11 +514,11 @@
  {
   "route": "/xtsy-270",
   "status": 200,
-  "wallMs": 11210,
-  "ttfb": 307,
-  "fcp": 668,
+  "wallMs": 11218,
+  "ttfb": 308,
+  "fcp": 624,
   "lcp": {
-   "t": 1116,
+   "t": 1084,
    "size": 81812,
    "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-6-828.avif",
    "tag": "IMG",
@@ -527,7 +527,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 668,
+    "t": 624,
     "size": 48564,
     "url": "",
     "tag": "H1",
@@ -535,7 +535,7 @@
     "text": "Experience by XTSY™: The Romantic Couple Stay in India is no"
    },
    {
-    "t": 1116,
+    "t": 1084,
     "size": 81812,
     "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-6-828.avif",
     "tag": "IMG",
@@ -547,7 +547,7 @@
   "shifts": [
    {
     "v": 0.0058,
-    "t": 1168,
+    "t": 1151,
     "nodes": [
      "#text.",
      "DIV.xt-in xt-d2 flex items-end gap-4",
@@ -556,7 +556,7 @@
     ],
     "rects": [
      "14,657 362x78 -> 14,657 362x78",
-     "25,749 342x70 -> 16,749 359x70",
+     "25,748 342x70 -> 16,748 359x70",
      "60,456 271x23 -> 57,456 277x23",
      "68,0 105x32 -> 71,0 103x32"
     ],
@@ -597,7 +597,7 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-CHArrAhV.js",
+    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
     "type": "script",
     "bytes": 443517,
     "kb": 433
@@ -627,7 +627,7 @@
     "kb": 171
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-CIW52PNk.js",
+    "url": "http://localhost:4174/assets/HomeReviews-CDDWcjEQ.js",
     "type": "script",
     "bytes": 161423,
     "kb": 158
@@ -673,11 +673,11 @@
  {
   "route": "https://xtsy.one/",
   "status": 200,
-  "wallMs": 9937,
-  "ttfb": 175,
-  "fcp": 604,
+  "wallMs": 9911,
+  "ttfb": 191,
+  "fcp": 572,
   "lcp": {
-   "t": 2384,
+   "t": 2388,
    "size": 85410,
    "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -686,7 +686,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 604,
+    "t": 572,
     "size": 23754,
     "url": "",
     "tag": "P",
@@ -694,7 +694,7 @@
     "text": "Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Exp"
    },
    {
-    "t": 660,
+    "t": 648,
     "size": 46410,
     "url": "",
     "tag": "H1",
@@ -702,7 +702,7 @@
     "text": "XTSY™ Travellers Hostel"
    },
    {
-    "t": 2384,
+    "t": 2388,
     "size": 85410,
     "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -714,7 +714,7 @@
   "shifts": [
    {
     "v": 0,
-    "t": 2622,
+    "t": 2638,
     "nodes": [
      "A.flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offse"
     ],
@@ -726,7 +726,7 @@
     ]
    }
   ],
-  "requests": 98,
+  "requests": 99,
   "byType": {
    "image": {
     "n": 15,
@@ -751,6 +751,10 @@
    "stylesheet": {
     "n": 2,
     "kb": 181
+   },
+   "other": {
+    "n": 1,
+    "kb": 0
    }
   },
   "biggest": [
