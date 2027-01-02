@@ -1,7 +1,7 @@
 {
  "site": "http://localhost:4174",
  "pages": 506,
- "pagesWithFindings": 37,
+ "pagesWithFindings": 36,
  "siteFiles": {
   "/robots.txt": {
    "status": 200,
@@ -10,7 +10,7 @@
   },
   "/llms.txt": {
    "status": 200,
-   "bytes": 21420
+   "bytes": 21914
   },
   "/llms-full.txt": {
    "status": 200,
@@ -41,8 +41,8 @@
     "/guides/mechuka-travel-guide — 2025 — \"edia (Mechuka: district, distance from Aalo, airstrip); NE Now (3 Dec 2025) on the Adventure Racing World Series qu\"",
     "/guides/haa-valley-bhutan — 2025 — \"permit. Sources Asia News Network (4 Mar 2026) on the Haa brand and 2025 arrivals; Consulate General of India, Ph\"",
     "/guides/where-to-go-in-india-2027 — 2025 — \" (8 Oct 2026); CREA monthly air-quality snapshot of CPCB data (August 2025). Checked 22 Dec 2026. Why Travellers P\"",
-    "/guides/northeast-india-itinerary-10-days — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\"",
-    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \""
+    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"galand, Mizoram and Manipur (reimposed for the last three in December 2024), usually arranged through a registered \"",
+    "/guides/northeast-india-itinerary-2-weeks — 2024 — \"in); Business Today, 17 Oct 2026 (ILP states); Morung Express, 18 Dec 2024 (PAP reimposed); Northeast Now, 17 Nov 2\""
    ]
   },
   "rating:review count": {
@@ -62,16 +62,16 @@
   "aeo:no concise answer paragraph under H1": {
    "pages": 3,
    "examples": [
-    "/tours/xtsy-rentals — 83",
     "/about/xtsy-facts — 149",
+    "/tours/xtsy-rentals — 83",
     "/stays/best-hostel-in-shillong — 115"
    ]
   },
   "aeo:no FAQ or question headings": {
    "pages": 3,
    "examples": [
-    "/about/privacy-policy — ",
     "/about/terms-of-service — ",
+    "/about/privacy-policy — ",
     "/expeditions — "
    ]
   },
@@ -118,12 +118,6 @@
    "pages": 1,
    "examples": [
     "/guides/shillong-dormitory — ₹500 — \"XTSY Travellers Hostel in New Shillong: ₹450 in the 8-bed mixed dorm, ₹500 in the 6-bed standard dorm (no lockers) and ₹\""
-   ]
-  },
-  "price:king/private room": {
-   "pages": 1,
-   "examples": [
-    "/guides/shillong-tour-package-2-days — ₹2550 — \" → Departure Package Price ₹3,300 per person with private rooms, or ₹2,550 with dorm beds in Shillong. It includes one\""
    ]
   },
   "price:old rate ₹2200": {

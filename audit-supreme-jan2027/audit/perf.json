@@ -2,11 +2,11 @@
  {
   "route": "/",
   "status": 200,
-  "wallMs": 9578,
+  "wallMs": 9499,
   "ttfb": 156,
-  "fcp": 568,
+  "fcp": 680,
   "lcp": {
-   "t": 904,
+   "t": 1032,
    "size": 85410,
    "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -15,7 +15,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 568,
+    "t": 680,
     "size": 46410,
     "url": "",
     "tag": "H1",
@@ -23,7 +23,7 @@
     "text": "XTSY™ Travellers Hostel"
    },
    {
-    "t": 904,
+    "t": 1032,
     "size": 85410,
     "url": "http://localhost:4174/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -33,7 +33,7 @@
   ],
   "cls": 0,
   "shifts": [],
-  "requests": 98,
+  "requests": 97,
   "byType": {
    "image": {
     "n": 15,
@@ -44,8 +44,8 @@
     "kb": 227
    },
    "script": {
-    "n": 73,
-    "kb": 1393
+    "n": 74,
+    "kb": 1402
    },
    "font": {
     "n": 5,
@@ -54,23 +54,19 @@
    "stylesheet": {
     "n": 2,
     "kb": 181
-   },
-   "other": {
-    "n": 2,
-    "kb": 0
    }
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
+    "url": "http://localhost:4174/assets/index-BFuDuqva.js",
     "type": "script",
-    "bytes": 443517,
+    "bytes": 443662,
     "kb": 433
    },
    {
     "url": "http://localhost:4174/",
     "type": "document",
-    "bytes": 232919,
+    "bytes": 232950,
     "kb": 227
    },
    {
@@ -86,9 +82,9 @@
     "kb": 181
    },
    {
-    "url": "http://localhost:4174/assets/styles-BmHAj-UL.css",
+    "url": "http://localhost:4174/assets/styles-Ct1tmwqs.css",
     "type": "stylesheet",
-    "bytes": 175149,
+    "bytes": 175252,
     "kb": 171
    },
    {
@@ -98,9 +94,9 @@
     "kb": 79
    },
    {
-    "url": "http://localhost:4174/assets/routes-D86cBmfw.js",
+    "url": "http://localhost:4174/assets/routes-D1jvNRaX.js",
     "type": "script",
-    "bytes": 47345,
+    "bytes": 47356,
     "kb": 46
    },
    {
@@ -138,11 +134,11 @@
  {
   "route": "/best-hostel-in-shillong",
   "status": 200,
-  "wallMs": 9253,
-  "ttfb": 307,
-  "fcp": 644,
+  "wallMs": 9382,
+  "ttfb": 313,
+  "fcp": 784,
   "lcp": {
-   "t": 644,
+   "t": 784,
    "size": 90252,
    "url": "",
    "tag": "P",
@@ -151,7 +147,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 644,
+    "t": 784,
     "size": 90252,
     "url": "",
     "tag": "P",
@@ -186,9 +182,9 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
+    "url": "http://localhost:4174/assets/index-BFuDuqva.js",
     "type": "script",
-    "bytes": 443517,
+    "bytes": 443662,
     "kb": 433
    },
    {
@@ -210,13 +206,13 @@
     "kb": 181
    },
    {
-    "url": "http://localhost:4174/assets/styles-BmHAj-UL.css",
+    "url": "http://localhost:4174/assets/styles-Ct1tmwqs.css",
     "type": "stylesheet",
-    "bytes": 175149,
+    "bytes": 175252,
     "kb": 171
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-CDDWcjEQ.js",
+    "url": "http://localhost:4174/assets/HomeReviews-CFK6Vw9N.js",
     "type": "script",
     "bytes": 161423,
     "kb": 158
@@ -262,11 +258,11 @@
  {
   "route": "/cheap-hostels-shillong",
   "status": 200,
-  "wallMs": 9333,
+  "wallMs": 9411,
   "ttfb": 307,
-  "fcp": 640,
+  "fcp": 708,
   "lcp": {
-   "t": 640,
+   "t": 708,
    "size": 58206,
    "url": "",
    "tag": "P",
@@ -275,7 +271,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 640,
+    "t": 708,
     "size": 58206,
     "url": "",
     "tag": "P",
@@ -310,9 +306,9 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
+    "url": "http://localhost:4174/assets/index-BFuDuqva.js",
     "type": "script",
-    "bytes": 443517,
+    "bytes": 443662,
     "kb": 433
    },
    {
@@ -334,13 +330,13 @@
     "kb": 181
    },
    {
-    "url": "http://localhost:4174/assets/styles-BmHAj-UL.css",
+    "url": "http://localhost:4174/assets/styles-Ct1tmwqs.css",
     "type": "stylesheet",
-    "bytes": 175149,
+    "bytes": 175252,
     "kb": 171
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-CDDWcjEQ.js",
+    "url": "http://localhost:4174/assets/HomeReviews-CFK6Vw9N.js",
     "type": "script",
     "bytes": 161423,
     "kb": 158
@@ -386,11 +382,11 @@
  {
   "route": "/shillong-dormitory",
   "status": 200,
-  "wallMs": 9265,
-  "ttfb": 306,
-  "fcp": 612,
+  "wallMs": 9288,
+  "ttfb": 308,
+  "fcp": 648,
   "lcp": {
-   "t": 612,
+   "t": 648,
    "size": 92364,
    "url": "",
    "tag": "P",
@@ -399,7 +395,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 612,
+    "t": 648,
     "size": 92364,
     "url": "",
     "tag": "P",
@@ -409,7 +405,7 @@
   ],
   "cls": 0,
   "shifts": [],
-  "requests": 86,
+  "requests": 85,
   "byType": {
    "document": {
     "n": 2,
@@ -421,7 +417,7 @@
    },
    "script": {
     "n": 75,
-    "kb": 1351
+    "kb": 1352
    },
    "font": {
     "n": 4,
@@ -430,17 +426,13 @@
    "stylesheet": {
     "n": 2,
     "kb": 181
-   },
-   "other": {
-    "n": 1,
-    "kb": 0
    }
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
+    "url": "http://localhost:4174/assets/index-BFuDuqva.js",
     "type": "script",
-    "bytes": 443517,
+    "bytes": 443662,
     "kb": 433
    },
    {
@@ -456,9 +448,9 @@
     "kb": 181
    },
    {
-    "url": "http://localhost:4174/assets/styles-BmHAj-UL.css",
+    "url": "http://localhost:4174/assets/styles-Ct1tmwqs.css",
     "type": "stylesheet",
-    "bytes": 175149,
+    "bytes": 175252,
     "kb": 171
    },
    {
@@ -514,11 +506,11 @@
  {
   "route": "/xtsy-270",
   "status": 200,
-  "wallMs": 11218,
-  "ttfb": 308,
-  "fcp": 624,
+  "wallMs": 11296,
+  "ttfb": 307,
+  "fcp": 724,
   "lcp": {
-   "t": 1084,
+   "t": 1112,
    "size": 81812,
    "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-6-828.avif",
    "tag": "IMG",
@@ -527,7 +519,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 624,
+    "t": 724,
     "size": 48564,
     "url": "",
     "tag": "H1",
@@ -535,7 +527,7 @@
     "text": "Experience by XTSY™: The Romantic Couple Stay in India is no"
    },
    {
-    "t": 1084,
+    "t": 1112,
     "size": 81812,
     "url": "http://localhost:4174/img/o/xtsy-270-xtsy270-6-828.avif",
     "tag": "IMG",
@@ -547,7 +539,7 @@
   "shifts": [
    {
     "v": 0.0058,
-    "t": 1151,
+    "t": 1189,
     "nodes": [
      "#text.",
      "DIV.xt-in xt-d2 flex items-end gap-4",
@@ -555,9 +547,9 @@
      "A.flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offse"
     ],
     "rects": [
-     "14,657 362x78 -> 14,657 362x78",
-     "25,748 342x70 -> 16,748 359x70",
-     "60,456 271x23 -> 57,456 277x23",
+     "14,661 362x78 -> 14,661 362x78",
+     "25,753 342x70 -> 16,753 359x70",
+     "60,457 271x23 -> 57,457 277x23",
      "68,0 105x32 -> 71,0 103x32"
     ],
     "text": [
@@ -568,7 +560,7 @@
     ]
    }
   ],
-  "requests": 111,
+  "requests": 113,
   "byType": {
    "document": {
     "n": 2,
@@ -587,8 +579,8 @@
     "kb": 181
    },
    "script": {
-    "n": 85,
-    "kb": 1590
+    "n": 87,
+    "kb": 1600
    },
    "other": {
     "n": 2,
@@ -597,9 +589,9 @@
   },
   "biggest": [
    {
-    "url": "http://localhost:4174/assets/index-tRySiUBG.js",
+    "url": "http://localhost:4174/assets/index-BFuDuqva.js",
     "type": "script",
-    "bytes": 443517,
+    "bytes": 443662,
     "kb": 433
    },
    {
@@ -621,13 +613,13 @@
     "kb": 179
    },
    {
-    "url": "http://localhost:4174/assets/styles-BmHAj-UL.css",
+    "url": "http://localhost:4174/assets/styles-Ct1tmwqs.css",
     "type": "stylesheet",
-    "bytes": 175149,
+    "bytes": 175252,
     "kb": 171
    },
    {
-    "url": "http://localhost:4174/assets/HomeReviews-CDDWcjEQ.js",
+    "url": "http://localhost:4174/assets/HomeReviews-CFK6Vw9N.js",
     "type": "script",
     "bytes": 161423,
     "kb": 158
@@ -673,11 +665,11 @@
  {
   "route": "https://xtsy.one/",
   "status": 200,
-  "wallMs": 9911,
-  "ttfb": 191,
-  "fcp": 572,
+  "wallMs": 9967,
+  "ttfb": 196,
+  "fcp": 708,
   "lcp": {
-   "t": 2388,
+   "t": 2428,
    "size": 85410,
    "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
    "tag": "IMG",
@@ -686,7 +678,7 @@
   },
   "lcpCandidates": [
    {
-    "t": 572,
+    "t": 708,
     "size": 23754,
     "url": "",
     "tag": "P",
@@ -694,7 +686,7 @@
     "text": "Wake up in the pines. Dorms from ₹450, King Room ₹2,600, Exp"
    },
    {
-    "t": 648,
+    "t": 800,
     "size": 46410,
     "url": "",
     "tag": "H1",
@@ -702,7 +694,7 @@
     "text": "XTSY™ Travellers Hostel"
    },
    {
-    "t": 2388,
+    "t": 2428,
     "size": 85410,
     "url": "https://xtsy.one/img/o/xtsy-hostel-front-828.avif",
     "tag": "IMG",
@@ -714,7 +706,7 @@
   "shifts": [
    {
     "v": 0,
-    "t": 2638,
+    "t": 2667,
     "nodes": [
      "A.flex h-full items-center gap-1.5 whitespace-nowrap text-xt-paper underline-offse"
     ],
@@ -726,15 +718,15 @@
     ]
    }
   ],
-  "requests": 99,
+  "requests": 98,
   "byType": {
-   "image": {
-    "n": 15,
-    "kb": 96
-   },
    "document": {
     "n": 1,
     "kb": 228
+   },
+   "image": {
+    "n": 15,
+    "kb": 96
    },
    "script": {
     "n": 74,
@@ -744,15 +736,11 @@
     "n": 5,
     "kb": 92
    },
-   "fetch": {
-    "n": 1,
-    "kb": 0
-   },
    "stylesheet": {
     "n": 2,
     "kb": 181
    },
-   "other": {
+   "fetch": {
     "n": 1,
     "kb": 0
    }
